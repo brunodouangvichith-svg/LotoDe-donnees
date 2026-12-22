@@ -63,11 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Italian Exhibition Group S.p.A. (IEGM) Capitalisation : Oct 1, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Italian Exhibition Group S.p.A. car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/CHIX:IEGM/explorer/marketcap)
+- Italian Exhibition Group S.p.A.: Sector comparison by ... : Sector comparison Italian Exhibition Group S.p.A. Exhibition & Conference Services (Industrials) - Sector performance IEG:BIT (https://www.marketscreener.com/quote/stock/ITALIAN-EXHIBITION-GROUP--60037313/sector-ratings/)
+- Italian Exhibition Group S.p.A. (IEGM) Bêta (5 ans ... : La section suivante rassemble les informations en termes de Bêta (5 ans) pour Italian Exhibition Group S.p.A. : Nous avons identifié les entreprises suivantes comme étant similaires à... (https://fr.investing.com/pro/CHIX:IEGM/explorer/beta)
+- Italian Exhibition Group Spa Competitors  Companies like ... : View Italian Exhibition Group Spa's top competitors like BolognaFiere Group, Canton Fair, and Fiera Milano SpA. (https://rocketreach.co/italian-exhibition-group-spa-competitors_b561d4ddf92c4309)
 
 ## Recherche web : résultats et perspectives
 
-- Statements and Reports - Italian Exhibition Group - iegexpo.it : Apr 21, 2026 · Italian Exhibition Group Spa è il primo player fieristico del Paese per manifestazioni organizzate direttamente (al 90% di proprietà). Il Gruppo IEG conta su 28. (https://www.iegexpo.it/en/investor-relations/statements-and-reports)
-- Bilanci e Relazioni - Italian Exhibition Group - iegexpo.it : Mar 31, 2026 · Italian Exhibition Group Spa è il primo player fieristico del Paese per manifestazioni organizzate direttamente (al 90% di proprietà). Il Gruppo IEG conta su 28. (https://www.iegexpo.it/it/investor-relations/bilanci-e-relazioni)
-- Italian Exhibition Group S.p.A. publie ses résultats annuels ... : Mar 19, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 266,38 millions d'euros, contre 249,81 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/italian-exhibition-group-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-202-ce7e5edcd88bfe27)
-- Italian Exhibition Group S.p.A. — 2025 filings : All 45 regulatory filings released by Italian Exhibition Group S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/italian-exhibition-group/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

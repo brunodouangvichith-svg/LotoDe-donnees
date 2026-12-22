@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 240,071,737,344
 - PER (12 mois) : 38.213074
-- PER (prévu) : 29.280544
+- PER (prévu) : 29.360142
 - Cours / valeur comptable : 7.08195
 - Marge nette : 13.9%
 - Marge opérationnelle : 20.3%
@@ -76,5 +76,5 @@ Ratios calculés :
 
 - Résultats annuels 2025  L'Oréal Finance : Feb 12, 2026 · Chiffre d'affaires : 44,05 milliards d’euros, + 4,0 % à données comparables 1 et + 1,3 % à données publiées. Nouvelle année de surperformance dans un marché de la beauté qui s’améliore. (https://www.loreal-finance.com/fr/communique-de-presse/resultats-annuels-2025)
 - Résultats Annuels 2025 - L'Oréal : En Amérique latine, le chiffre d’affaires progresse de + 8,3 % à données comparables et de - 0,7 % à données publiées. Cette forte croissance est réalisée malgré le ralentissement des conditions de marché, démontrant la résilience de L’Oréal. (https://www.loreal.com/fr/press-release/finance/resultats-annuels-2025/)
-- Rapport annuel 2025 de L'Oréal  L'Oréal Finance : Découvrez le rapport annuel 2025 de L'Oréal et explorez la stratégie, les performances et le modèle de création de valeur du Groupe. Découvrez comment L'Oréal continue de façonner l'avenir de la beauté à travers le monde. (https://www.loreal-finance.com/fr/rapport-annuel-2025)
-- L'Oréal : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de L'Oréal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/l-oreal-FR0000120321-comptes.html)
+- L'Oréal : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de L'Oréal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/l-oreal-FR0000120321-comptes.html)
+- Chiffre d’affaires au 30 septembre 2026 - L'Oréal : Notre performance à neuf mois me rend confiant dans notre capacité à réaliser une nouvelle année de croissance de notre chiffre d’affaires et de progression de notre rentabilité, tout en renforçant notre leadership mondial. (https://www.loreal.com/fr/press-release/finance/chiffre-d’affaires-au-30-septembre-2026/)

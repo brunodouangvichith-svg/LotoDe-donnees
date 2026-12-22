@@ -10,7 +10,7 @@
 - Effectif : 1,100
 - Devise : EUR
 - Capitalisation : 88,803,000
-- PER (12 mois) : 12.745098
+- PER (12 mois) : 12.836624
 - PER (prévu) : 8.323632
 - Cours / valeur comptable : 0.67004657
 - Marge nette : 4.3%
@@ -74,7 +74,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - Miko Group : Welcome to Miko NV’s Annual Reports and Half-Yearly Results page. Here, you’ll find comprehensive insights into our financial performance, strategic developments, and operational highlights. (https://mikogroup.be/investor-relations/financial-reports/)
-- Comptes et résultats Miko : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Miko : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/miko-BE0003731453-comptes.html)
-- Miko N.V. 2026 filings — annual reports & disclosures : All 19 regulatory filings released by Miko N.V. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/miko-nv/2026/)
-- Miko N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Miko N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/miko-nv/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -66,14 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Neurones (NRO) Comparaison des Concurrents Déclarés ... : Neurones (NRO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/neurones-NRO/concurrents)
-- Chiffres clés - NEURONES : Created with Highcharts 5.0.0 Répartition sectorielle du chiffre d'affaires 2025 Services/ Biens de consommation 20 % Énergie/Utilities/Santé 20% Secteur public 14 % Industrie / BTP 8% Technologies/Média/ Télécoms 4 % Banque / Assurance 35% (https://www.neurones.net/fr/societe/chiffrescles/finance/resultats)
-- Key figures - NEURONES : Effectifs Chiffre d'affaires consolidé Taux de résultat opérationnel Résultat net part du groupe Répartition par secteurs économiques Répartition par secteurs économiques Répartition par mode d'intervention Répartition par mode d'intervention (https://www.neurones.net/en/compagny/keyfigures/financial/profit)
-- Neurones : secteur d’activité, comparables et performances ...Neurones SA, NRO:PAR profile - FT.com - Financial TimesNEU : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 1 day ago · Neurones SA is a France-based company, which pro (https://www.abcbourse.com/marches/secteur/NROp)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- NEURONES : Résultat net part du groupe stable en 2025  Le Devoir : March 11, 2026 - INFORMATION PRESSE Rubrique : Résultats annuels 2025 Nanterre, le 11 mars 2026 (après Bourse) Résultat net part du groupe… 
-- Neurones : comptes, chiffre d'affaires, résultat net et bilan : October 29, 2026 - Le groupe Neurones a publié sur l'exercice 2025 un chiffre d'affaires de 857 M€ (+5,8 % vs 2024). Le résultat net s'élève à 52 M€, pour une marge opérationnelle de 8,82 %. 
-- Lettre aux actionnaires Avril 2026 / n°48 CHIFFRE D’AFFAIRES : 9,6 % TAUX DE RÉSULTAT OPÉRATIONNEL · D’ACTIVITÉ 2025 · 7 210 · COLLABORATEURS · AU 31 DÉCEMBRE 2025 · + 5,8 % CROISSANCE GLOBALE · DU CHIFFRE D’AFFAIRES 2025 · 
-- Société Actions Neurones - NRO FR0004050250 - Investir : Profil de la société: 857,00 M € · Résultat net 2025 · 57,00 M € Chiffre d’affaires 2026 (est.) 
+- Chiffres clés - NEURONES : Répartition sectorielle du chiffre d'affaires 2025 Répartition sectorielle du chiffre d'affaires 2025 Services/ Biens de consommation 20 % Énergie/Utilities Santé 20 % Technologies/Média/ Télécoms 4 % (https://www.neurones.net/fr/societe/chiffrescles/finance/resultats)
+- Rapport annuel - neurones.net : Avec plus de 7 200 collaborateurs et un chiffre d’affaires proche de 860 millions d’euros, NEURONES s’est hissé parmi les cinq premières capitalisations du marché français du Conseil et des Services Numériques (sociétés de Conseil en Technologies inc (https://www.neurones.net/sites/default/files/documents/NEURONES-rapport-annuel-document-d-enregistrement-universel-2025.pdf)
+- Comptes et résultats Neurones : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Neurones : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/neurones-FR0004050250-comptes.html)
+- Société NEURONES : Chiffre d'affaires, statuts, extrait d ... : Conseils pour concevoir et améliorer la réalisation et la gestion des systèmes d'informations, informations ou renseignements d'affaires. Gestion de fichiers informatiques. (https://www.pappers.fr/entreprise/neurones-331408336)

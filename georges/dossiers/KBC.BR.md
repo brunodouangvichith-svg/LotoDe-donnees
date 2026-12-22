@@ -10,7 +10,7 @@
 - Effectif : 39,803
 - Devise : EUR
 - Capitalisation : 41,784,868,864
-- PER (12 mois) : 11.214057
+- PER (12 mois) : 11.060925
 - PER (prévu) : 9.472048
 - Cours / valeur comptable : 1.591933
 - Marge nette : 29.9%
@@ -56,12 +56,12 @@ Ratios calculés :
 
 - KBC Group Competitors and Alternatives (2026)  BankingNewsAI : 6 days ago · KBC competitors by market: BNP Paribas Fortis, ING and Belfius in Belgium, Revolut and bunq in payments, UniCredit in Central Europe. (https://www.bankingnewsai.com/banks/kbc/competitors)
 - KBC Competitors & Alternatives (2026) - ZoomInfo : Compare KBC competitors and alternatives. Explore top Universal Banking Services tools, key differences, features, and use cases to find the best fit. (https://www.zoominfo.com/competitors/kbc-group-nv/102810731)
-- KBC Group NV (PK) (KBCSY) Comparaison des Concurrents ... : Sep 26, 2026 · KBC Group NV (PK) (KBCSY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/KBCSY/concurrents)
 - KBC Group NV Peers & Key Competitors - GlobalData : Discover information and data insights on KBC Group NV's key competitors and market peers. KBC Group NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kbc-group-nv/competitors/)
+- KBC Group NV (PK) (KBCSY) Comparaison des Concurrents ... : Sep 26, 2026 · KBC Group NV (PK) (KBCSY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/KBCSY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations - KBC : 22 hours ago · KBC Groupe: Bénéfice de 1 152 millions d'euros pour le deuxième trimestre Voir plus de communiqués de presse (https://www.kbc.com/fr/investor-relations.html)
-- Comptes et résultats KBC : chiffre d'affaires, résultat net ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de KBC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kbc-BE0003565737-comptes.html)
+- Investor Relations - KBC : 23 hours ago · KBC Groupe: Bénéfice de 1 152 millions d'euros pour le deuxième trimestre Voir plus de communiqués de presse (https://www.kbc.com/fr/investor-relations.html)
+- Comptes et résultats KBC : chiffre d'affaires, résultat net ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de KBC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kbc-BE0003565737-comptes.html)
+- KBC Group NV (EBR:KBC) Financials Overview - Stock Analysis : 6 hours ago · Financials overview for KBC Group NV (EBR:KBC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/KBC/financials/)
 - Corporate information - KBC Group RE : Annual report 2020 © KBC GROUP RE - 2026 Legal Disclaimer - Privacy Policy (https://www.kbcgroupre.lu/index.php?page=corporate_information&tab=annual_reports)
-- KBC Group NV (EBR:KBC) Financials Overview - Stock Analysis : 5 hours ago · Financials overview for KBC Group NV (EBR:KBC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/KBC/financials/)

@@ -67,8 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Umicore SA (UMICY) Stock Competitors & Similar Stocks ...Top Umicore Competitors and Alternatives  Craft.coUmicore NV/SA : Umicore SA (UMICY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Umicore's main competitors include BASF Environmental Catalyst and Metal Solutions, Johnson  (https://seekingalpha.com/symbol/UMICY/peers/comparison)
 - Top Umicore Competitors and Alternatives  Craft.co : Umicore's main competitors include BASF Environmental Catalyst and Metal Solutions, Johnson Matthey, Arkema and Solvay. Compare Umicore to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/umicore/competitors)
+- Umicore SA (UMICY) Stock Competitors & Similar Stocks ...Umicore NV/SA Peers & Key Competitors - GlobalDataUmicore Compe : Umicore SA (UMICY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Umicore NV/SA's key competitors and market peers.  (https://seekingalpha.com/symbol/UMICY/peers/comparison)
 - Umicore NV/SA Peers & Key Competitors - GlobalData : Discover information and data insights on Umicore NV/SA's key competitors and market peers. (https://www.globaldata.com/company-profile/umicore-nvsa/competitors/)
 - Umicore Competitors and Alternatives - Owler : Umicore's top competitors include Corning, Clariant and AeriNOx. See the full list of Umicore alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/umicore/competitors)
 

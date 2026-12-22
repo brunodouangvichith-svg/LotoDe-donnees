@@ -68,10 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de SalMar  Similarweb : Voir les performances de SalMar en février 2026, analyser l'état des actions et la situation financière de SalMar, découvrir les principaux concurrents de SalMar, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/salmar.no/)
-- SalMar ASA (SALRF) Stock Competitors & Similar Stocks ... : SalMar ASA (SALRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SALRF/peers/comparison)
 - Salmar ASA (PK) (SALRY) Comparaison des Concurrents Déclarés ... : Salmar ASA (PK) (SALRY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SALRY/concurrents)
-- SalMar - Passion for Salmon : SalMar is the second largest salmon farmer in the world, and has production in Norway, Offshore, Iceland and Scotland. With a passion for salmon, SalMar has been a driver for sustainable development of the aquaculture industry since 1991. (https://www.salmar.no/en/front-page/)
+- SalMar ASA (SALRY) Stock Competitors & Similar Stocks ...SalMar ASA : Performances sectorielles - Préparation et ...Acti : SalMar ASA (SALRY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle SalMar ASA Préparation et conditionnement de produits de mer (Consom (https://seekingalpha.com/symbol/SALRY/peers/comparison)
+- SalMar ASA : Performances sectorielles - Préparation et ... : Comparaison sectorielle SalMar ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles SALM: (https://www.zonebourse.com/cours/action/SALMAR-ASA-1413264/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - Salmar : Apr 28, 2023 · salmarasa-2024-12-31-0-en Download (https://www.salmar.no/en/investor/annual-reports/)
+- Reports & Presentations - Salmar : Aug 25, 2026 · Reports & Presentations Financial & Sustainability Reports 2026 Report Presentation Sustainability Webcast NO Webcast EN ESEF SalMar – Q3 2026 03.11.26 (https://www.salmar.no/en/investor/reports-presentations/)
+- SalMar ASA 2026 filings — annual reports & disclosures : All 169 regulatory filings released by SalMar ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/salmar-asa/2026/)
+- Salmar ASA (SALM) Chiffre d'affaires - Investing.com : Dec 31, 2021 · En termes de chiffre d'affaires, Salmar a affiché une médiane de 26,318 milliards pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/OB:SALM/explorer/total_rev)

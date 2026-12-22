@@ -64,11 +64,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Aperçu financier de Frey SA (FREY.PA) - CompaniesMarketCap.com : Frey SA est une foncière française basée à Bezannes, près de Reims. Elle développe, détient et exploite des centres commerciaux à ciel ouvert et des retail parks en Europe. Elle détient et gère aussi des villages de marques, dont Designer Outlet Berl (https://companiesmarketcap.com/fr/frey-sa/apercu/)
+- Frey SA, FREY:PAR profile - FT.com - Financial Times : 23 hours ago · Frey SA, (formerly Immobiliere Frey SA), is a France-based company engaged in the real estate investment activities. The Company specializes mainly in the retail parks and operates as... (https://markets.ft.com/data/equities/tearsheet/profile?s=FREY:PAR)
+- FREY: Actionnaires Dirigeants et Profil Société  FREY ... : 23 hours ago · Développeur, investisseur et gestionnaire, FREY est une foncière spécialisée dans le développement et l'exploitation de centres commerciaux de plein air en Europe. (https://www.zonebourse.com/cours/action/FREY-2320963/societe/)
+- Frey : secteur d’activité, comparables et performances ...Indicateurs opérationnels de Frey SA (FREY.PA)Frey SA (FREY) v : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Frey SA est une foncière française basée à Bezannes, près de (https://www.abcbourse.com/marches/secteur/FREYp)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Frey : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Frey : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/frey-FR0010588079-comptes.html)
-- RÉSULTATS ANNUELS 2025 FREY : une plateforme pan-européenne ... : res d’affaires des commerçants dans les centres FREY ont progressé de +2,0 % en 2025. A noter une nouvelle fois, les excellentes performances des centres FREY de la péninsul (https://freygroup.com/app/uploads/2026/03/frey-resultats-annuels-2025-cp.pdf)
-- Résultats entreprise FREY, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FREY FREY Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFREY/)
-- Société FREY (398248591) : Chiffre d'affaires, statuts ... : FREY à BEZANNES (51430) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/frey-398248591)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Profil société Docks Petroles d'Ambes - Boursier.comLES DOCKS DES PETROLES D’AMBES - actusnews.comLes Docks des Pétroles : Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques boursières de la valeur. Les stocks de matières sont en augmentation à fin juin 2025 de 130 816 € comparés à leur niveau au 31  (https://www.boursier.com/actions/societe/profil/docks-petroles-d-ambes-FR0000065260,FR.html)
+- LES DOCKS DES PETROLES D’AMBES - actusnews.com : Les stocks de matières sont en augmentation à fin juin 2025 de 130 816 € comparés à leur niveau au 31 décembre 2024. Les créances clients sont en hausse de 21,8% à fin juin 2025 vs 31 décembre 2024. Les disponibilités et les placements sont en baisse (https://www.actusnews.com/fr/telechargement/docks-petroles-dambes/2025/09/25/94200-rapport-financier-30-06-2025.pdf)
+- Les Docks des Pétroles d'Ambès, entreprise quasi inconnue ... : Nov 24, 2024 · La société, dont TotalEnergies et Esso sont les grands actionnaires, exploite des dépôts de pétrole situés près de Bordeaux. Elle présente une belle performance grâce à des profits... (https://investir.lesechos.fr/conseils-boursiers/conseils-actions/les-docks-des-petroles-dambes-entreprise-quasi-inconnue-brille-en-bourse-2133964)
+- Chiffre d'affaires et résultat Docks Petroles d'Ambes ... : Consultez les comptes détaillés de la société Docks Petroles d'Ambes. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/docks-petroles-d-ambes-FR0000065260,FR.html)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffre d'affaires et résultat Docks Petroles d'Ambes ... : Consultez les comptes détaillés de la société Docks Petroles d'Ambes. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/docks-petroles-d-ambes-FR0000065260,FR.html)
-- LES DOCKS DES PETROLES D’AMBES - actusnews.com : Il est en légère hausse de 0,95 % par rapport au 1er semestre 2024. Les variations principales portent sur : − La hausse des recettes de l’activité d’expéditions et de réceptions de 1,06% liée à l’accroissement des activités « essences », « GNR » et  (https://www.actusnews.com/fr/telechargement/docks-petroles-dambes/2025/09/25/94200-rapport-financier-30-06-2025.pdf)
-- DOCKS PETR.D'AMBE Cours Action DPAM, Cotation ... - Boursorama : Au 1er semestre 2025, le chiffre d'affaires de Docks Pétroles d'Ambès s'élève à 10,29 M€ (10,20 M€ au 30 juin 2024). Il est en hausse de +0,95% par rapport au 1er semestre 2024. (https://www.boursorama.com/cours/1rPDPAM/)
-- LES DOCKS DES PETROLES D AMBES - Verif.com : Selon les comptes publiés le 30/12/2025, l’entreprise LES DOCKS DES PETROLES D AMBES a réalisé un résultat net de 5 117 281 euros pour un chiffre d’affaires de 20 330 324 euros. (https://www.verif.com/societe/LES-DOCKS-DES-PETROLES-D-AMBES-585420078/)
+- recherche indisponible (No results found.)

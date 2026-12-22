@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Proximar Seafood AS : Comparaison Sectorielle (Aquaculture ... : Comparaison sectorielle Proximar Seafood AS Aquaculture (Consommation non cyclique) - Performances sectorielles 84Q.FRA (https://www.zonebourse.com/cours/action/PROXIMAR-SEAFOOD-AS-122419080/secteur-consensus/)
+- Proximar Seafood : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Proximar Seafood Aquaculture (Consommation non cyclique) - Performances sectorielles PROXI. (https://www.zonebourse.com/cours/action/PROXIMAR-SEAFOOD-118501089/secteur-valorisation/)
+- PROXIMAR SEAFOOD  NO0010893902  Euronext exchange Live quotes : 1 day ago · Stock PROXIMAR SEAFOOD AS Common Stock NO0010893902 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NO0010893902-MERK)
+- Proximar Seafood AS: Sector Comparison (Aquaculture) by ... : Sector comparison Proximar Seafood AS Aquaculture (Consumer Non-Cyclicals) - Sector performance 84Q:FRA (https://www.marketscreener.com/quote/stock/PROXIMAR-SEAFOOD-AS-122419080/sector-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Proximar Seafood AS 2026 filings — annual reports ... : All 76 regulatory filings released by Proximar Seafood AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/proximar-seafood-as/2026/)
+- Proximar Seafood - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🍴 Alimentation Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/proximar-seafood-as/rapports-annuels/)
 - Proximar Seafood - Annual Reports - CompaniesMarketCap.com : Proximar Seafood Annual Reports from 2020 to 2025 (https://companiesmarketcap.com/proximar-seafood-as/annual-reports/)
 - Proximar Seafood AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Proximar Seafood AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/proximar-seafood-as/)
-- Proximar Seafood - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🍴 Alimentation Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/proximar-seafood-as/rapports-annuels/)

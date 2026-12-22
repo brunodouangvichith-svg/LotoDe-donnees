@@ -61,13 +61,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Investor-developer in logistics real estate  Montea : Dec 3, 2026 · Montea — a leading investor and developer in logistics real estate. Explore financial reports, key figures, and Montea share details supporting our… (https://montea.com/en/investor-relations)
-- Montea  Leading European Logistics Real Estate Investor ... : Montea develops and manages high-quality logistics and industrial space across Belgium, the Netherlands, France, Germany and Italy. With a portfolio of more than 2.4 million m² at 127 strategic locations, we combine the strength of a BEL20-listed pla (https://montea.com/)
-- Montea Comm. VA (EBR:MONT) Stock Forecast & Price Targets : 5 hours ago · Stock forecasts and analyst price target predictions for Montea Comm. VA (EBR:MONT) stock. (https://stockanalysis.com/quote/ebr/MONT/forecast/)
 - Montea Comm. VA (EBR:MONT) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Montea Comm. VA (EBR:MONT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MONT/revenue/)
+- Montea Comm. VA (EBR:MONT) Stock Forecast & Price Targets : 10 hours ago · Stock forecasts and analyst price target predictions for Montea Comm. VA (EBR:MONT) stock. (https://stockanalysis.com/quote/ebr/MONT/forecast/)
+- Montea  Leading European Logistics Real Estate Investor ... : Montea develops and manages high-quality logistics and industrial space across Belgium, the Netherlands, France, Germany and Italy. With a portfolio of more than 2.4 million m² at 127 strategic locations, we combine the strength of a BEL20-listed pla (https://montea.com/)
 
 ## Recherche web : résultats et perspectives
 
 - Investor News & Press Releases  Montea : Oct 29, 2026 · Explore Montea’s investor updates and press releases on logistics real estate performance and strategy. (https://montea.com/en/investor-relations/financial-reports)
 - Annual report & ESG report - Montea : Apr 17, 2020 · Montea is the investor-developer in logistics real estate. We anticipate both your needs and societal changes. (https://montea.com/en/corporate-documents/annual-financial-esg-reports)
 - Résultats entreprise MONTEA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MONTEA MONT Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-MONT/)
-- Comptes et résultats Montea : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Montea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/montea-BE0003853703-comptes.html)
+- Comptes et résultats Montea : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Montea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/montea-BE0003853703-comptes.html)

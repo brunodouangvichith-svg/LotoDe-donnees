@@ -59,10 +59,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Amoéba : Comparaison Sectorielle (Pesticides) par Révisions ... : Oct 8, 2026 · Comparaison sectorielle Amoéba Pesticides (Matériaux de base) - Performances sectorielles ALMIB:EPA (https://www.zonebourse.com/cours/action/AMOEBA-112388609/secteur-revisions/)
+- Amoéba : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Amoéba Pesticides (Matériaux de base) - Performances sectorielles ALMIB:EPA (https://www.zonebourse.com/cours/action/AMOEBA-112388609/secteur-finances/)
 - Amoéba : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle Amoéba Pesticides (Matériaux de base) - Performances sectorielles ALMIB:EPA (https://www.zonebourse.com/cours/action/AMOEBA-112388609/secteur-notations/)
 - Amoéba S.A. (ALMIB.PA) - Aperçu financier : Amoéba S.A. est une biotech française basée à Chassieu. Elle développe des produits naturels de protection des cultures à partir de l'amibe Willaertia magna C2c Maky. Son fongicide de biocontrôle cible des maladies comme le mildiou de la vigne et de  (https://companiesmarketcap.com/fr/amoeba-sa/apercu/)
-- Amoéba S.a Stock Price Forecast. Should You Buy ALMIB.PA? : 4 days ago · Explore ALMIB.PA buy/hold/sell evaluation, technical score, 3-month trend forecast, price charts, support and resistance, and performance. (https://stockinvest.us/stock/ALMIB.PA)
+- Amoeba SA, ALMIB:PAR summary - FT.com - Financial TimesALMIB Stock Price (XPAR) & Analyst Rating  MorningstarAmoeba SA,  : 23 hours ago · Latest Amoeba SA (ALMIB:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 1 day ago · See Amoeba SA (ALMIB) stock price (XPAR), Morningstar's analyst take & fair va (https://markets.ft.com/data/equities/tearsheet/summary?s=ALMIB:PAR)
 
 ## Recherche web : résultats et perspectives
 

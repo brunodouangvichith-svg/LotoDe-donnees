@@ -54,7 +54,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapporter og presentasjoner  SpareBank 1 Østlandet : Rapporter og presentasjoner Kvartals- og årsrapporter - SpareBank 1 Østlandet Gjeldspresentasjoner (https://www.sparebank1.no/nb/ostlandet/om-oss/investor/rapporter.html)
+- Reports and presentations  SpareBank 1 Østlandet : Reports and presentations Quarterly and annual reports - SpareBank 1 Østlandet Debt investor presentations (https://www.sparebank1.no/en/ostlandet/about-us/investor/reports.html)
+- SpareBank 1 Østlandet : Comparaison Sectorielle de la ... : Comparaison sectorielle SpareBank 1 Østlandet Banques - Autres (Services Financiers) - Performances sectorielles 2SF: (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTLANDET-105958464/secteur-valorisation/)
+- SpareBank 1 Østlandet : Comparaison Sectorielle (Banques ... : Comparaison sectorielle SpareBank 1 Østlandet Banques - Autres (Services Financiers) - Performances sectorielles 2SF: (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTLANDET-105958464/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 

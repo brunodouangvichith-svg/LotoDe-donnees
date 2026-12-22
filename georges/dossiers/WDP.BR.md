@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Warehouses De Pauw SA : Comparaison sectorielle par Notation ... : Oct 9, 2026 · Comparaison sectorielle Warehouses De Pauw SA Sociétés de placement immobilier industriel (Immobilier) - Performances sectorielles WDP: (https://www.zonebourse.com/cours/action/WAREHOUSES-DE-PAUW-SA-111966595/secteur-notations/)
+- Warehouses De Pauw SA : Comparaison Sectorielle de la ... : Comparaison sectorielle Warehouses De Pauw SA Sociétés de placement immobilier industriel (Immobilier) - Performances sectorielles WDPSF: (https://www.zonebourse.com/cours/action/WAREHOUSES-DE-PAUW-SA-120795872/secteur-valorisation/)
+- Warehouses De Pauw NV (PK) (WDPSF) Comparaison des ... : Sep 25, 2026 · Warehouses De Pauw NV (PK) (WDPSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/WDPSF/concurrents)
+- Aperçu financier de Warehouses De Pauw (WDP.BR) : WDP NV/SA (Warehouses De Pauw) est une société immobilière belge cotée (REIT) basée à Wolvertem. Elle développe, possède et loue des entrepôts logistiques en Belgique, aux Pays-Bas, au Luxembourg, en France, en Allemagne et en Roumanie. Elle investit (https://companiesmarketcap.com/fr/warehouses-de-pauw/apercu/)
 
 ## Recherche web : résultats et perspectives
 
 - Société WDP WAREHOUSES DE PAUW : Chiffre d'affaires, statuts ... : Dec 15, 2004 · Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Modification survenue sur l'administration. (https://www.pappers.fr/entreprise/wdp-warehouses-de-pauw-480128800)
 - Warehouses de Pauw (WDP.BR) Annual Report : 5 days ago · Warehouses de Pauw (WDP.BR) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/wdp-br/annual-report/)
-- Warehouses De Pauw (EBR:WDP) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for Warehouses De Pauw SA (EBR:WDP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/WDP/revenue/)
 - Warehouses De Pauw SA publie ses résultats financiers pour l ... : Jan 30, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 451,76 millions EUR, contre 398,18 millions EUR l'année précédente. Le résultat net s'est établi à 353,92 millions EUR ... (https://www.zonebourse.com/actualite-bourse/warehouses-de-pauw-sa-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5bdcd089fe27)
+- Warehouses De Pauw - Rapports annuels - CompaniesMarketCap.com : WDP NV/SA (Warehouses De Pauw) est une société immobilière belge cotée (REIT) basée à Wolvertem. Elle développe, possède et loue des entrepôts logistiques en Belgique, aux Pays-Bas, au Luxembourg, en France, en Allemagne et en Roumanie. (https://companiesmarketcap.com/fr/warehouses-de-pauw/rapports-annuels/)

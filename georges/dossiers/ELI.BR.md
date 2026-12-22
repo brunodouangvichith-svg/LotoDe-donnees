@@ -10,8 +10,8 @@
 - Effectif : 4,572
 - Devise : EUR
 - Capitalisation : 17,492,518,912
-- PER (12 mois) : 24.689653
-- PER (prévu) : 19.416107
+- PER (12 mois) : 24.904346
+- PER (prévu) : 19.295368
 - Cours / valeur comptable : 1.9905475
 - Marge nette : 13.9%
 - Marge opérationnelle : 40.3%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Elia Group SA NV (0NTU) Publicly Disclosed Competitors ... : Elia Group SA NV (0NTU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/london/0NTU/competitors)
 - Elia Group SA/NV (ELIAF) Stock Competitors & Similar Stocks ...Elia Group SA NV (0NTU) Comparaison des Concurrents Décla : Elia Group SA/NV (ELIAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Elia Group SA NV (0NTU) comparaison des indicateurs - comparez les concurrents par cap (https://seekingalpha.com/symbol/ELIAF/peers/comparison)
 - Elia Group SA NV (0NTU) Comparaison des Concurrents Déclarés ... : Elia Group SA NV (0NTU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NTU/concurrents)
 - Secteur Elia Group NV/SA - Zonebourse.com : 1 day ago · Comparaison sectorielle Elia Group NV/SA Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles ELI:EBR (https://www.zonebourse.com/cours/action/ELIA-GROUP-NV-SA-5989/secteur/)
-- Elia Group SA/NV (ELI.BR) Stock: Valuation, Revenue & Peers : Dec 7, 2026 · Elia Group SA/NV (plein) face aux 29 autres entreprises du secteur des services aux collectivités parmi les 600 entreprises du STOXX Europe 600. Touchez ou survolez un point pour le lire. (https://andramarkets.com/fr/companies/eli-br/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports for Elia Group : Elia Group attaches great importance to transparent dialogue with shareholders, investors and other stakeholders. Our reports and results showcase the latest financial developments within the Group. (https://investor.eliagroup.eu/en/reports-and-results/reports-for-elia-group)
 - Reports and results - Elia Group : Elia is committed to regular and transparent dialogue with its shareholders, investors and other stakeholders. Our reports and results showcase the latest financial developments within Elia Transmission Belgium. (https://investor.eliagroup.eu/en/reports-and-results)
 - Elia Group NV/SA Investor Relations — Annual Reports ... : Dec 31, 2025 · Elia Group NV/SA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/elia-group-nvsa/)
-- Elia Group NV/SA 2026 filings — annual reports & disclosures : All 286 regulatory filings released by Elia Group NV/SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/elia-group-nvsa/2026/)
+- Comptes et résultats Elia Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Elia Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/elia-group-BE0003822393-comptes.html)

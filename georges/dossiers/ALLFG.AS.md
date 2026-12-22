@@ -68,13 +68,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Allfunds Group PLC (XAMS:ALLFG) Competitors 2026 - GuruFocus : Compare Allfunds Group PLC (XAMS:ALLFG) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XAMS:ALLFG/analysis)
+- Allfunds Group Ltd Compare against Competitors - Investing.com : Compare Allfunds Group Ltd against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/ENXTAM:ALLFG/compare/DB:84NDUSE:ADEDB:2FQ0DB:O4BMUN:B3P)
 - Allfunds Group Plc (ALLFG) Comparaison des Concurrents ... : Sep 19, 2026 · Allfunds Group Plc (ALLFG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/allfunds-ALLFG/concurrents)
 - Concurrents de allfunds.com - Top sites comme allfunds.com ... : Les 10 sites les plus performants comme allfunds.com en octobre 2026 sont classés par leur affinité avec allfunds.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/allfunds.com/competitors/)
-- Allfunds Group Ltd Compare against Competitors - Investing.com : Compare Allfunds Group Ltd against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/ENXTAM:ALLFG/compare/DB:84NDUSE:ADEDB:2FQ0DB:O4BMUN:B3P)
 
 ## Recherche web : résultats et perspectives
 
-- Access all the financial information you need about Allfunds. : Access all the financial information you need about Allfunds. Check our calendar of all quarterly trading statements, interim and preliminary results, and financial events. (https://allfunds.com/en/investors/financial/financial-reports/)
-- Allfunds Annual Report 2025 : Allfunds is a leading global dealing and distribution platform within the wealth management industry. (https://allfunds.com/en/annual-report-2025/)
-- Comptes et résultats Allfunds Group : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Allfunds Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/allfunds-group-GB00BNTJ3546-comptes.html)
-- Allfunds Group PLC 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Allfunds Group PLC in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/allfunds-group-plc/2026/)
+- recherche indisponible (No results found.)

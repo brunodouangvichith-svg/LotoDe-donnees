@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Powersoft - Wikipedia : Powersoft S.p.A. is a worldwide company, headquartered in Scandicci, Florence, Italy, that specialises in design, production and marketing of high-end patented technologies for professional audio market. (https://en.wikipedia.org/wiki/Powersoft)
 - Top Powersoft Competitors and Alternatives  Craft.co : Powersoft's main competitors include Transcend Information, Bicker Elektronik, Zurich Instruments and J Tech Photonics. Compare Powersoft to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/powersoft/competitors)
 - Powersoft S.p.A. : Comparaison Sectorielle (Equipements et ... : Comparaison sectorielle Powersoft S.p.A. Equipements et services de production de films (Consommation cyclique) - Performances sectorielles PWS:BIT (https://www.zonebourse.com/cours/action/POWERSOFT-S-P-A-49518137/secteur-consensus/)
 - Powersoft S.p.A. : Performances sectorielles - Equipements et ... : Comparaison sectorielle Powersoft S.p.A. Equipements et services de production de films (Consommation cyclique) - Performances sectorielles PWS:BIT (https://www.zonebourse.com/cours/action/POWERSOFT-S-P-A-49518137/secteur/)
+- Powersoft SpA (PWS) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Powersoft SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XMIL:PWS/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats entreprise POWERSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de POWERSOFT PWS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPWS/)
 - Powersoft 2026 filings — annual reports & disclosures : All 25 regulatory filings released by Powersoft in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/powersoft/2026/)
-- Powersoft (BIT:PWS) Revenue - Stock Analysis : 7 hours ago · Current and historical revenue information for Powersoft S.p.A. (BIT:PWS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/PWS/revenue/)
 - Résultats entreprise POWERSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de POWERSOFT IT0005353815 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005353815/)
+- Powersoft (BIT:PWS) Revenue - Stock Analysis : 9 hours ago · Current and historical revenue information for Powersoft S.p.A. (BIT:PWS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/PWS/revenue/)

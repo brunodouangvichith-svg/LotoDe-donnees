@@ -66,10 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- D'Ieteren — Wikipédia : En 2021, D'Ieteren Group annonce l'acquisition d'une participation de 40 % dans TVH Parts. Établi à Waregem, en Belgique, TVH Parts est un distributeur international de pièces détachées pour les équipements de manutention, de construction, industriel (https://fr.wikipedia.org/wiki/D'Ieteren)
 - D'Ieteren Group - Chiffres-clés : Les chiffres "part du Groupe" tiennent compte d'un intérêt économique moyen dans Belron de 53,75% en 2020, 52,88% en 2021, 50,01% en 2022, 50,20% en 2023 et 50.30% in 2024; et un intérêt économique de 40% dans TVH pour toutes les années (https://www.dieterengroup.com/fr/chiffres-cles/)
+- D'Ieteren Group - Annual Reports  D’Ieteren Group : Since its foundation in 1805 in Brussels, D’Ieteren has been the name of a family of entrepreneurs, that has grown into what is called today the D’Ieteren Group. It is the mission of our Group to build a family of businesses that reinvent industries  (https://www.dieterengroup.com/annual-reports/)
 - Rapport Annuel 2025  D'Ieteren Group : En 2025, D’Ieteren Automotive a consolidé sa position de leader sur le marché belge des véhicules électriques à batterie, atteignant une part de marché de 28,8%, soit une progression de près de cinq points de pourcentage par rapport à 2024. (https://dieteren-group.com/fr/rapports-annuels/annual-report-2025/)
-- D'Ieteren Group - Rapports annuels : Depuis 1805, D'Ieteren est le nom d'une famille d'entrepreneurs qui a évolué pour devenir le groupe D’Ieteren tel que nous le connaissons aujourd’hui : une société dont la mission est de construire une famille d’entreprises qui réinventent leur indus (https://www.dieterengroup.com/fr/rapports-annuels/)
-- D'Ieteren Group SA, DIE:BRU profile - FT.com - Financial Times : 22 hours ago · D'Ieteren Group SA (DIE:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DIE:BRU)
 
 ## Recherche web : résultats et perspectives
 

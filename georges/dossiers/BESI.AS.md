@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- BE Semiconductor Industries N.V. (BESIY) Stock Competitors ...BE Semiconductor Industries NV (PK) (BESIY) Comparaison de : BE Semiconductor Industries N.V. (BESIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. BE Semiconductor Industries NV (PK) (BESIY) comparaison des indicateur (https://seekingalpha.com/symbol/BESIY/peers/comparison)
-- BE Semiconductor Industries NV (PK) (BESIY) Comparaison des ... : BE Semiconductor Industries NV (PK) (BESIY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BESIY/concurrents)
-- BE Semiconductor Industries NV (XAMS:BESI) Competitors 2026 : Compare BE Semiconductor Industries NV (XAMS:BESI) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XAMS:BESI/analysis)
-- Be Semiconductor Industries NV (BESI) Publicly Disclosed ... : Be Semiconductor Industries NV (BESI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BESI/competitors)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- BE Semiconductor Industries : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de BE Semiconductor Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/be-semiconductor-NL0012866412-comptes.html)
+- BE Semiconductor Industries N.V. Announces Q4-25 and Full ... : Feb 19, 2026 · BE Semiconductor Industries N.V. Announces Q4-25 and Full Year 2025 Results Q4-25 Revenue of € 166.4 Million and Net Income of € 42.8 Million Up 25.4% and 69.2%, Respectively, vs Q3-25. (https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-q4-25-and-full-year-2025-results/)
+- Chiffre d'affaires et résultat BE SEMICONDUCTOR INDUSTRIES ... : Consultez les comptes détaillés de la société BE SEMICONDUCTOR INDUSTRIES. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/be-semiconductor-industries-NL0012866412,NL.html)
+- BESVF  BE Semiconductor Industries N.V. Financial Statements ...BESI - BE Semiconductor Industries NV Financials  Mornin : BE Semiconductor Industries N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BESVF financial statements in full. Dec 15, 2026 · Review quarterly and annual revenue, net income, and cash flow for BE Semico (https://www.wsj.com/market-data/quotes/BESVF/financials)

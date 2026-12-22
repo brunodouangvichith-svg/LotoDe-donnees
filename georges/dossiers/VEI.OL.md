@@ -10,7 +10,7 @@
 - Effectif : 7,858
 - Devise : NOK
 - Capitalisation : 33,064,286,208
-- PER (12 mois) : 17.975056
+- PER (12 mois) : 18.014706
 - PER (prévu) : 18.617022
 - Cours / valeur comptable : 10.437524
 - Marge nette : 4.0%
@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Veidekke - Wikipedia : Veidekke's contracts include construction of residential and non-residential buildings, schools and other public buildings and renovation of buildings in addition to heavy construction projects such as roads, railways and industrial development proje (https://en.wikipedia.org/wiki/Veidekke)
 - Veidekke ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Veidekke ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles VEIo: (https://www.zonebourse.com/cours/action/VEIDEKKE-ASA-111962857/secteur-valorisation/)
+- Veidekke ASA: Actionnaires Dirigeants et Profil Société  VEI ... : 23 hours ago · Veidekke ASA est la société mère du groupe Veidekke, un entrepreneur en bâtiment qui développe, construit et assure la maintenance de projets de construction et d’infrastructure. (https://www.zonebourse.com/cours/action/VEIDEKKE-ASA-1413310/societe/)
 - Veidekke  One of Scandinavia's largest construction groups : The project, which is currently in the production phase, is being carried out by Veidekke in close collaboration with the customer Syvab, as a combination of execution and turnkey contracts. (https://www.veidekke.com/)
-- Veidekke ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Veidekke ASA key competitors and market peers. (https://www.globaldata.com/company-profile/veidekke-asa/competitors/)
+- Veidekke: Expects moderate growth from 2026 onwards : Oct 16, 2025 · Veidekke is one of Scandinavia’s largest contractors. In addition to undertaking all types of building and civil engineering assignments, the group also maintains roads and produces asphalt and aggregates. (https://www.veidekke.com/investor-relations/company-disclosures/veidekke-expects-moderate-growth-from-2026-onwards/)
 
 ## Recherche web : résultats et perspectives
 
 - Investor  Veidekke : These pages provide investors and capital markets with precise, equable and reliable information about Veidekke. Results of the 4th quarter 2026. (https://www.veidekke.com/investor-relations/)
-- Veidekke ASA (OSL:VEI) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Veidekke ASA (OSL:VEI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VEI/revenue/)
-- Veidekke 2026 filings — annual reports & disclosures : All 264 regulatory filings released by Veidekke in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/veidekke/2026/)
+- Veidekke ASA (OSL:VEI) Revenue - Stock Analysis : 8 hours ago · Current and historical revenue information for Veidekke ASA (OSL:VEI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VEI/revenue/)
 - Résultats entreprise VEIDEKKE, chiffre d'affaires (CA) et ... : Consultez les données financières de VEIDEKKE VDEKF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kVDEKF/)
+- Investor - Veidekke : Her finner du som er investor og i kapitalmarkeder presis, likeverdig og pålitelig informasjon fra og om Veidekke. (https://www.veidekke.no/investor/)

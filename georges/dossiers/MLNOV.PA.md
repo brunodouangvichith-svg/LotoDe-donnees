@@ -66,8 +66,8 @@ Ratios calculés :
 
 - Société NOVATECH INDUSTRIES : Chiffre d'affaires, statuts ... : NOVATECH INDUSTRIES à LANNION (22300) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/novatech-industries-415003748)
 - Novatech : Novatech est un groupe français spécialisé dans la conception, l’industrialisation, et la fabrication de cartes et systèmes électroniques complexes pour les secteurs de l’aéronautique, du spatial, de la défense, du naval, de la mobilité, de l’énergie (https://www.novatech-groupe.com/)
+- Novatech Industries (FR0000185464) : cours, analyse ... : Dec 11, 2026 · Cette page centralise les principales données de marché et financières de Novatech Industries : le cours de Bourse, la variation, la valorisation, le dividende et les résultats publiés. (https://www.ideal-investisseur.fr/actions/novatech-ind-FR0000185464.html)
 - NOVATECH INDUSTRIES Cours Action MLNOV, Cotation Bourse ... : Le cours de l'action NOVATECH INDUSTRIES MLNOV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations... (https://www.boursorama.com/cours/1rPMLNOV-OTC/)
-- Novatech Industries: Shareholders Board Members Managers and ... : Jul 25, 2008 · Novatech Industries specialises in electronic sub-contracting services. The group's activity is organized around two sectors: - assembly of electric components: assembly of components supplied by a contractor for the manufacture of ass (https://www.marketscreener.com/quote/stock/NOVATECH-INDUSTRIES-5567/company/)
 
 ## Recherche web : résultats et perspectives
 

@@ -74,7 +74,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Publications - DELFINGEN : 5 février 2021 : Chiffre d’affaires du 4ème trimestre 2020 23 décembre 2020 : DELFINGEN révise nettement à la hausse ses anticipations de performance pour l’année 2020 (https://delfingen.com/publications-financieres/)
-- Publications - DELFINGEN : 23 December 2020 : DELFINGEN revises its performance expectations significantly upwards for the year 2020 23 December 2020 : DELFINGEN finalized the acquisition from Intercable of its shares in their Joint Venture (https://delfingen.com/en/publications/)
-- Comptes et résultats Delfingen : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Delfingen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/delfingen-FR0000054132-comptes.html)
-- Société DELFINGEN : Chiffre d'affaires, statuts, extrait d ... : Jul 4, 2025 · Les comptes annuels et les comptes consolidés arrêtés au 31 décembre 2024 ainsi que l’affectation du résultat tels qu’ils figurent dans le Rapport Financier Annuel publié le 29 avril 2025 via le site de l’AMF et sur le site Internet de  (https://www.pappers.fr/entreprise/delfingen-354013575)
+- recherche indisponible (No results found.)

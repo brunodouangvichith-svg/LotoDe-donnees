@@ -10,8 +10,8 @@
 - Effectif : 613
 - Devise : EUR
 - Capitalisation : 1,193,012,736
-- PER (12 mois) : 16.857141
-- PER (prévu) : 10.010604
+- PER (12 mois) : 15.733332
+- PER (prévu) : 9.94857
 - Cours / valeur comptable : 1.5701928
 - Marge nette : 9.7%
 - Marge opérationnelle : 14.0%
@@ -67,10 +67,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Glenveagh Properties PLC Compare against Competitors : Compare Glenveagh Properties PLC against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/ISE:GVR/compare/ISE:C5HLSE:PSNNYSE:CSWLSE:0KS6LSE:0NW7)
-- Analyse Glenveagh Properties de la part de marché pour ... : Voir les performances de Glenveagh Properties en février 2025, analyser l'état des actions et la situation financière de Glenveagh Properties, découvrir les principaux concurrents de Glenveagh Properties, son empreinte numérique et bien plus encore - (https://www.similarweb.com/fr/company/glenveagh.ie/)
-- Glenveagh Properties PLC (GLVHF) Stock Competitors & Similar ... : Glenveagh Properties PLC (GLVHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/GLVHF/peers/comparison)
-- Glenveagh Properties Plc (GLV) Comparaison des Concurrents ... : Glenveagh Properties Plc (GLV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/GLV/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

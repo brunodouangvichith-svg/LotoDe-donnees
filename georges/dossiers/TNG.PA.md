@@ -58,11 +58,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Transgene (company) - Wikipedia : Transgene has two technological platforms based on these respective approaches: individual therapeutic vaccines, shared antigens cancer vaccines oncolytic viruses. Transgene's portfolio consists of four products currently in clinical development. (https://en.wikipedia.org/wiki/Transgene_(company))
-- Transgene SA (0OCQ) Comparaison des Concurrents Déclarés ... : Sep 24, 2026 · Transgene SA (0OCQ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OCQ/concurrents)
-- Transgene : secteur d’activité, comparables et performances ...Transgene SA : Segments d'activités et Répartition ...Tra : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/TNGp)
-- Transgene SA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Transgene SA (). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/TRANSGENE-SA-185297268/finances-segments/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Transgene : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Transgene : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/transgene-FR0005175080-comptes.html)
+- Transgene poursuit ses avancées pour transformer lavenir du ... : Des résultats translationnels convaincants issus de la Phase 1 chez les patients traités par TG4050 confirment des réponses T durables et spécifiques des néoantigènes. (https://www.transgene.com/wp-content/uploads/20260324_Transgene_Resultats_annuels_2025_FR.pdf)
+- Société TRANSGENE : Chiffre d'affaires, statuts, extrait d ... : TRANSGENE à ILLKIRCH-GRAFFENSTADEN (67400) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/transgene-317540581)
+- Résultats entreprise TRANSGENE, chiffre d'affaires (CA) et ... : Consultez les données financières de TRANSGENE TNG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTNG/)

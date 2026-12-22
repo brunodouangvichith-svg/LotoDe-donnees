@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 625,505,408
 - PER (12 mois) : 17.0
-- PER (prévu) : 15.750178
+- PER (prévu) : 15.823479
 - Cours / valeur comptable : 0.69371104
 - Marge nette : 13.3%
 - Marge opérationnelle : 37.6%
@@ -64,14 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ascopiave (ASC) Comparaison des Concurrents Déclarés ... : Ascopiave (ASC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ASC/concurrents)
-- Ascopiave SpA, ASC:MIL profile - FT.com - Financial Times : 1 day ago · Ascopiave SpA is an Italy-based company engaged in the utilities sector. The Company is primarily active in the distribution and sale of natural gas. Ascopiave SpA is also involved in the... (https://markets.ft.com/data/equities/tearsheet/profile?s=ASC:MIL)
-- Gruppo Ascopiave: distribuzione gas naturale ed energia : Sep 23, 2026 · Azienda del Nord Est distributrice di gas metano naturale, partecipata da 91 comuni e con partecipazioni in altre 16 aziende del settore energia. (https://www.gruppoascopiave.it/)
-- ASC Stock Price (XMIL) & Analyst Rating  MorningstarAscopiave - Annual Reports - CompaniesMarketCap.comAscopiave S p A : : 1 day ago · Ascopiave SpA is an Italy-based company engaged in the utility sector. It operates mainly in the field of natural gas distribution through its natural gas and LPG distribution networks across... Ascopiave S.p.A. is an Italian gas utility  (https://www.morningstar.com/stocks/xmil/asc/quote)
+- Ascopiave S.p.A. (ASC.MI) Stock Research Report  Flash : June 20, 2026 - A.), water services (Cogeide S.p. A.), and telecommunications (Herabit S.p. Ascopiave is a defensive Italian infrastructure utility transformed into a regulated… 
+- Ascopiave - Multiples.vc - Public Comps and Valuation Multiples : September 14, 2026 - · Ascopiave main competitors include Shizuoka Gas Co, Rio Paranapanema Energia, Litgrid, Cloudberry Clean Energy, Caribbean Utilities… 
+- Ascopiave S.p.A. : Sector performance - Natural Gas Distribution : A. Natural Gas Distribution (Utilities) - Sector performance ASC:BIT Stock ASC ASCOPIAVE S.P.A. 
+- Ascopiave S.P.A. (ASC) stock: price, P/E, dividend and financials  FINILA : Ascopiave S.P.A.: share price €2.84, P/E 7.1, dividend yield 5.3%, revenue €0.24B, net margin 35.5%. 
 
 ## Recherche web : résultats et perspectives
 
 - Bilanci annuali - Ascopiave Group : Mar 31, 2026 · Explore Ascopiave Group's annual reports and financial data for comprehensive insights into the company's performance and achievements. (https://www.gruppoascopiave.it/en/investor-relations/financial-data/annual-reports)
-- Financial data - Ascopiave Group : Mar 9, 2026 · Financial data of Ascopiave Group, company owned by 91 municipalities and active in the energy sector in the North East (Italy) and expanding all over the country. (https://www.gruppoascopiave.it/en/investor-relations/financial-data)
-- Ascopiave 2026 filings — annual reports & disclosures : All 108 regulatory filings released by Ascopiave in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ascopiave/2026/)
+- Bilanci annuali - Gruppo Ascopiave : Bilanci Annuali del Gruppo Ascopiave Ultimo aggiornamento: 31/03/2026 20:18 (https://www.gruppoascopiave.it/investor-relations/dati-finanziari/bilanci-annuali)
+- Ascopiave - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports de durabilité (https://companiesmarketcap.com/fr/ascopiave-spa/rapports-annuels/)
 - Ascopiave SpA (ASC.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Ascopiave SpA (ASC.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/asc-mi/annual-report/)

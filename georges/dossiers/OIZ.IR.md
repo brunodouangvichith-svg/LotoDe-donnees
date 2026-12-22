@@ -63,7 +63,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors - Origin Enterprises Plc : Investors Origin Enterprises is a leading international group focused on improving how land is managed – providing advice, products, and supporting services across the agriculture, sports & recreation, urban & infrastructure development, and environm (https://originenterprises.com/investors/)
+- Origin Enterprises plc, OIZ:ISE profile - FT.com : 4 days ago · Origin Enterprises plc (OIZ:ISE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OIZ:ISE)
+- Origin Enterprises plc, ORENF:PKL profile - FT.com : Dec 7, 2026 · Origin Enterprises plc is engaged in offering a range of technically led solutions, products and services across the agriculture, sports, landscapes and environmental markets. The Company’s... (https://markets.ft.com/data/equities/tearsheet/profile?s=ORENF:PKL)
+- Origin Enterprises Competitive Landscape and Rival Strategy : Sep 2, 2026 · Explore how Origin Enterprises competes in agronomy, which rivals pressure it most, and where its strengths and vulnerabilities lie across key regions. (https://bcgmatrixtemplate.com/blogs/company-competition/originenterprises)
 
 ## Recherche web : résultats et perspectives
 

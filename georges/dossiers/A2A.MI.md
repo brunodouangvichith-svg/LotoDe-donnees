@@ -10,8 +10,8 @@
 - Effectif : 14,959
 - Devise : EUR
 - Capitalisation : 6,788,220,928
-- PER (12 mois) : 9.872727
-- PER (prévu) : 10.870327
+- PER (12 mois) : 10.342857
+- PER (prévu) : 10.834538
 - Cours / valeur comptable : 1.3131801
 - Marge nette : 3.7%
 - Marge opérationnelle : 6.4%
@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- A2A - Wikipedia : A2A S.p.A. (branded as A2A Life Company) is an Italian company, organised as a società per azioni, that generates, distributes, and markets renewable energy, electricity, gas, integrated water supply, and waste management services. 34 The company has (https://en.wikipedia.org/wiki/A2A)
-- A2A Spa (A2A) Publicly Disclosed Competitors Comparison  ADVFN : A2A Spa (A2A) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/A2A/competitors)
-- A2A SpA Peers & Key Competitors - GlobalData : Discover information and data insights on A2A SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/a2a-spa/competitors/)
-- A2A S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle A2A S.p.A. Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles A2Am: (https://www.zonebourse.com/cours/action/A2A-S-P-A-111961838/secteur-notations/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements, statements and reports  A2A - Gruppo A2A : Read the latest documents and A2A's historical performance archive. (https://www.gruppoa2a.it/en/investors/financial-sustainability-documents)
-- Corporate informative report archive  A2A - Gruppo A2A : A2A informs that annual financial report - including A2A S.p.A. draft financial statements and consolidated financial statements of A2A Group for the year ended December 31st, 2024, together with the management report (including the Sustainability Re (https://www.gruppoa2a.it/en/investors/governance/informative-report)
+- Résultats entreprise A2A, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de A2A A2A MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gA2A/)
+- A2A - Rapports annuels - CompaniesMarketCap.com : A2A S.p.A. est un groupe italien de services publics basé à Brescia. Il produit de l'électricité à partir d'eau, de soleil, de gaz et de déchets. Il vend de l'électricité et du gaz, surtout dans le nord de l'Italie. Il gère aussi des réseaux, le chau (https://companiesmarketcap.com/fr/a2a/rapports-annuels/)
 - A2A - Annual Reports - CompaniesMarketCap.com : A2A S.p.A. is an Italian utility based in Brescia. It generates electricity in hydroelectric, solar, gas-fired and waste-to-energy plants. It sells electricity and gas, mainly in northern Italy. It also runs power grids, gas networks, district heatin (https://companiesmarketcap.com/a2a/annual-reports/)
-- A2a 2026 filings — annual reports & disclosures : All 87 regulatory filings released by A2a in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/a2a/2026/)

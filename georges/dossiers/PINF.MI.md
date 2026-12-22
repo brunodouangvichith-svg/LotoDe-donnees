@@ -65,14 +65,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Pininfarina S.p.A ... : Voir les performances de Pininfarina S.p.A en septembre 2026, analyser l'état des actions et la situation financière de Pininfarina S.p.A, découvrir les principaux concurrents de Pininfarina S.p.A, son empreinte numérique et bien plus encore - Clique (https://www.similarweb.com/fr/company/pininfarina.it/)
-- Pininfarina Spa (PINF) Publicly Disclosed Competitors ... - ADVFN : Pininfarina Spa (PINF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/PINF/competitors)
-- Pininfarina S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Pininfarina S.p.A. (PINF). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/PININFARINA-S-P-A-92079/finances-segments/)
-- Pininfarina S.p.A. : Performances sectorielles - Automobiles ... : Comparaison sectorielle Pininfarina S.p.A. Automobiles et véhicules utilitaires (Consommation cyclique) - Performances sectorielles PINF:BIT (https://www.zonebourse.com/cours/action/PININFARINA-S-P-A-92079/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- PININFARINA S - d3rnwp0hscz1j9.cloudfront.net : Turning to the performance of the various group companies, Pininfarina S.p.A.’s revenue rose by roughly 9% over 2020, recording an operating profit and a returning to making a profit for the year. (https://d3rnwp0hscz1j9.cloudfront.net/storage/uploads/322da692-5ff4-47cf-8b27-17e7588e1026/2021-annual-financial-report.pdf)
-- Résultats entreprise PININFARINA, chiffre d'affaires (CA) et ... : Consultez les données financières de PININFARINA PINF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPINF/)
-- PININFARINA GROUP - d3rnwp0hscz1j9.cloudfront.net : Pininfarina of America reports total revenue of EUR 9.3 million (EUR 9.0 million for 2024) and an operating profit of EUR 2.0 million, compared to an operating profit of EUR 1.7 million for the previous year. (https://d3rnwp0hscz1j9.cloudfront.net/storage/uploads/c3222d5b-f1a2-410f-8830-f2c230c69ea0/2025-annual-report-en.pdf)
-- Pininfarina 2026 filings — annual reports & disclosures : All 71 regulatory filings released by Pininfarina in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/pininfarina/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

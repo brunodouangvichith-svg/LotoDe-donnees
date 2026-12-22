@@ -59,22 +59,19 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Simply Wall St. · How Investors Are Reacting To ArcelorMittal Stock (ENXTAM:MT) Margin Recovery Outlook
 - 2026-12-22 · Simply Wall St. · Missed MTN Group (JSE:MTN)'s Run? What Holders Had To Believe
 - 2026-12-21 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Rise Monday
 - 2026-12-21 · Investing.com · Morgan Stanley names preferred European steel plays as January resets promise marg
 - 2026-12-19 · Simply Wall St. · MTN Group (JSE:MTN) Stock Fair Value Edges Higher As Analysts Weigh Growth And Risks
-- 2026-12-19 · Simply Wall St. · Vail Resorts (MTN) Faces A Board Reset, Is The Stock Still Cheap?
 
 ## Recherche web : secteur et parts de marché
 
-- ArcelorMittal (MT) Comparaison des Concurrents Déclarés ... : ArcelorMittal (MT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arcelormittal-MT/concurrents)
-- Concurrents de ARCELORMITTAL - FranceEnvironnement : Concurrents potentiels de ARCELORMITTAL Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ARCELORMITTAL. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exh (https://www.franceenvironnement.com/entreprise/arcelormittal-400038611/concurrents)
-- Arcelormittal Market share relative to its competitors, as of ... : Oct 30, 2026 · Market share of Arcelormittal relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relati (https://csimarket.com/stocks/competitionSEG2.php?code=MT)
-- Arcelormittal Competitors: Market Share & Financial ... : 3 days ago · Arcelormittal's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/MT-Competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats ArcelorMittal : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés U.S. GAAP d'ArcelorMittal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/arcelormittal-sa-LU1598757687-comptes.html)
+- Comptes et résultats ArcelorMittal : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP d'ArcelorMittal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/arcelormittal-sa-LU1598757687-comptes.html)
 - Reports and presentations  Investors  ArcelorMittal : ArcelorMittal Water strategy update 2026 Download:ArcelorMittal Water strategy update 2026 01 December 2026 (https://corporate.arcelormittal.com/investors/reports-and-presentations)
 - Résultats entreprise ARCELORMITTAL, chiffre d'affaires (CA ... : Consultez les données financières de ARCELORMITTAL MT Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAMT/)
-- Arcelormittal Ommis : chiffre d'affaires, santé financière ... : Dec 5, 2026 · Analyse financière et comptes expliqués d'Arcelormittal Ommis Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2025, et ce qui a chan (https://www.lescomptes.com/entreprise/arcelormittal-ommis-911043636)
+- Chiffre d'affaires et résultat ArcelorMittal, comptes ... : Consultez les comptes détaillés de la société ArcelorMittal. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/arcelormittal-LU1598757687,NL.html)

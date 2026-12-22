@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Marr Alternatives, Competitors - CB Insights : See how Marr compares to similar products. Marr 's top competitors include Ambrosi, Bonta Italia, and BRT. Ambrosi is a company that produces traditional Italian cheeses. The company offers a range of cheeses, including Parmigiano Reggiano and Grana  (https://www.cbinsights.com/company/marr-spa/alternatives-competitors)
+- Marr SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Marr SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/marr-spa/competitors/)
+- Concurrents de marr.it - Top sites comme marr.it  Similarweb : marr.it, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme marr.it classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/marr.it/competitors/)
+- MARR’s Competitors, Revenue, Number of Employees, Funding ... : MARR is an Italy-based foodservice firm that distributes fresh, dried, and frozen food products to restaurants, hotels, and canteens. MARR’s primary competitors include Sligro, Nippon Meat Packers, Ki Group and 6 more. (https://www.owler.com/company/marr)
 
 ## Recherche web : résultats et perspectives
 
 - MARR S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 13, 2026 · Le chiffre d'affaires s'établit à 2 127,42 millions d'euros, comparativement aux 2 097,96 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/marr-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d188f025)
 - Résultats entreprise MARR, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MARR MARR MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMARR/)
-- MARR - Marr SpA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Marr SpA (MARR:XMIL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xmil/marr/financials)
 - MARR S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports de durabilité (https://companiesmarketcap.com/fr/marr/rapports-annuels/)
+- MARR - Marr SpA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Marr SpA (MARR:XMIL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xmil/marr/financials)

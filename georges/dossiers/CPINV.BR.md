@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports et présentations - Care Property Invest : Les comptes annuels statutaires sont disponibles exclusivement en néerlandais. Les documents antérieurs à 2014 sont également publiés uniquement en néerlandais. Des questions sur nos activités, notre stratégie ou nos résultats ? (https://carepropertyinvest.be/fr/investisseurs/rapports-et-presentations/)
 - Publication chiffres clés résultats annuels de l’exercice ... : Le 2 mars 2026, Care Property Invest a publié ses résultats annuels pour l’exercice 2025. Vous trouverez ci-dessous le lien vers les chiffres clés et le rapport complet en anglais. (https://carepropertyinvest.be/fr/publication-chiffres-cles-resultats-annuels-de-lexercice-2025/)
 - Care Property Invest : comptes, chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Care Property Invest : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/care-property-inv-BE0974273055-comptes.html)
-- Care Property Invest NV/SA 2026 filings — annual reports ... : All 39 regulatory filings released by Care Property Invest NV/SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/care-property-invest-nvsa/2026/)
+- Care Property Invest / : Publication Chiffres clés résultats ... : Mar 2, 2026 · Care Property Invest is a Belgian Public Regulated Real Estate Company (RREC) investing purely within the market segment of housing for seniors and people with disabilities. At the end of 2025, the group's real estate assets amounted in (https://www.marketscreener.com/news/care-property-invest-publication-chiffres-cles-resultats-annuels-de-la-exercice-2025-ce7e5cdddb8df427)

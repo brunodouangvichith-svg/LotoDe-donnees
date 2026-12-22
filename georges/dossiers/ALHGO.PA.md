@@ -61,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hamilton Global Opportunities – : Hamilton Global Opportunities plc (“HGO”), founded in 2009 and listed on the Euronext Growth market since April 2021, focuses on providing capital solutions to growth stage companies which have a strong technology bias. (https://hamiltongo.eu/)
-- Hamilton Global Opportunities PLC (ALHGO) vs. Competitors ... : Find Hamilton Global Opportunities PLC Stock competitors. Compare other Stocks that are similar to ALHGO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:alhgo/similar-stocks)
-- Hamilton Global Opportunities – Investor Relations : Jul 5, 2024 · Share Information Ticker Code: ALHGO ISIN Code: GB00BMDXQ672 Name: Hamilton Global Opportunities Trading Market: Euronext Growth Paris (https://hamiltongo.eu/ir/)
 - Hamilton Global Opportunities PLC, ALHGO:PAR profile - FT.com : 6 days ago · Use our equities screener to discover other potential opportunities. Hamilton Global Opportunities PLC (ALHGO:PAR) company profile with history, revenue, mergers & acquisitions, peer... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHGO:PAR)
+- Hamilton Global Opportunities – : Hamilton Global Opportunities plc (“HGO”), founded in 2009 and listed on the Euronext Growth market since April 2021, focuses on providing capital solutions to growth stage companies which have a strong technology bias. (https://hamiltongo.eu/)
+- Hamilton Global Opportunities – Investor Relations : Jul 5, 2024 · Share Information Ticker Code: ALHGO ISIN Code: GB00BMDXQ672 Name: Hamilton Global Opportunities Trading Market: Euronext Growth Paris (https://hamiltongo.eu/ir/)
+- Hamilton Global Opportunities PLC, ALHGO:PAR summary - FT.comHamilton Global Opportunities PLC - Company Profile and New : Nov 18, 2026 · Latest Hamilton Global Opportunities PLC (ALHGO:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Jun 2, 2009 · Hamilton Global Opportunities PLC operates as an inv (https://markets.ft.com/data/equities/tearsheet/summary?s=ALHGO:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Hamilton Global Opportunities plc (ALHGO.PA) annonce ses ... : • Hamilton Global Opportunties plc (« HGO ») a profité des bonnes performances boursières de Miami International (« MIAX ») suite à son introduction en bourse en août 2025 pour céder la majeure partie de sa participation dans la société, générant ain (https://hamiltongo.eu/wp-content/uploads/2026/04/HGO-2025-Financial-Statements-CP-FR.pdf)
-- Hamilton Global Opportunities : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Hamilton Global Opportunities : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/hamilton-global-op-GB00BMDXQ672-comptes.html)
-- Hamilton Global Opportunities – Investor Relations : Jul 5, 2024 · Share Information Ticker Code: ALHGO ISIN Code: GB00BMDXQ672 Name: Hamilton Global Opportunities Trading Market: Euronext Growth Paris (https://hamiltongo.eu/ir/)
-- Hamilton Global Opportunities plc (ALHGO.PA) published its ... : Apr 21, 2026 · Hamilton Global Opportunities PLC ("HGO") is an investment company listed on the Euronext Growth Market in Paris (ALHGO) focusing on investments in Tech, Fintech and MedTech principally in... (https://finance.yahoo.com/markets/stocks/articles/hamilton-global-opportunities-plc-alhgo-063000519.html?fr=sycsrp_catchall)
+- recherche indisponible (No results found.)

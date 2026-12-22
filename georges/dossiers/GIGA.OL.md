@@ -61,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Gigante Salmon AS, GIGA:OSL profile - FT.com : Gigante Salmon AS (GIGA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. 
-- Gigante Salmon AS (GIGA.OL) Stock Price, News, Quote & History - Yahoo Finance : Farm Products · Find the latest Gigante Salmon AS (GIGA.OL) stock quote, history, news and other vital information to help you with your… 
-- Gigante Salmon AS (GIGA.OL) Company Profile & Facts - Yahoo Finance : See the company profile for Gigante Salmon AS (GIGA.OL) including business summary, industry/sector information, number of employees… 
-- Salmon Market Size, Competitors, Trends & Forecast Report : Salmon Market Size, Share, Trends and Forecast by Type, Species, End Product Type, Distribution Chanel and Region, 2026-2034 
+- Top Gigante Salmon Alternatives, Competitors - CB Insights : Gigante Salmon 's top competitors include Froy, Andfjord Salmon, and AquaMaof Aquaculture Technologies. Froy specializes in maritime services for the aquaculture industry. The company offers a range of services including wellboat transport, sea freig (https://www.cbinsights.com/company/gigante-salmon/alternatives-competitors)
+- Salmon Market Size, Competitors, Trends & Forecast ReportMarché du saumon en conserve Taille et part 2026-2035Marché du  : Salmon Market Size, Share, Trends and Forecast by Type, Species, End Product Type, Distribution Chanel and Region, 2026-2034 Cette décision montre que la demande de produits de la mer de longue conservation, notamment de saumon en conserve dans le ca (https://www.researchandmarkets.com/report/salmon)
+- Marché du saumon : taille, part de marché, rapport du secteur ... : Le segment Atlantique devrait détenir une part importante du marché mondial. Le saumon de l'Atlantique est l'espèce de saumon la plus élevée commercialement. (https://www.fortunebusinessinsights.com/fr/salmon-fish-market-109137)
+- Investor - Gigante Salmon : 5 days ago · Bodø, Norway, 29 November 2026 - Gigante Salmon AS (OSE: GIGA, the "Company") announces a new strategy for post-smolt sales to increase capacity utilisation at the facility, together with measures to address mortality in the 2026 generat (https://gigantesalmon.no/en/investor-2/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Gigante Salmon : Jan 8, 2026 · Gigante Salmon AS builds and operates land-based aquaculture facilities. Our headquarters are in Bodø, Norway, and we are listed on the Euronext Growth exchange. (https://gigantesalmon.no/en/investor-2/rapporter-og-presentasjoner2/)
-- Gigante Salmon AS 2026 filings — annual reports & disclosures : All 95 regulatory filings released by Gigante Salmon AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gigante-salmon-as/2026/)
-- Investor - Gigante Salmon : 5 days ago · Bodø, Norway, 29 November 2026 - Gigante Salmon AS (OSE: GIGA, the "Company") announces a new strategy for post-smolt sales to increase capacity utilisation at the facility, together with measures to address mortality in the 2026 generat (https://gigantesalmon.no/investor-2/)
-- Gigante Salmon AS (GIGA) Chiffre d'affaires - Investing.com : Le maximum en termes de chiffre d'affaires pour Gigante Salmon sur les 5 dernières années a été atteint en décembre 2021 à 1,902 millions. La performance de Gigante Salmon en termes de... (https://fr.investing.com/pro/OB:GIGA/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

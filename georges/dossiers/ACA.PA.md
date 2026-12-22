@@ -10,7 +10,7 @@
 - Effectif : 79,848
 - Devise : EUR
 - Capitalisation : 46,816,874,496
-- PER (12 mois) : 7.336493
+- PER (12 mois) : 7.478261
 - PER (prévu) : 6.2988534
 - Cours / valeur comptable : 0.58685267
 - Marge nette : 26.0%
@@ -57,14 +57,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Chiffres clés Crédit Agricole S.A. : Retrouvez les principaux chiffres clés sur le Crédit Agricole S.A. et le Groupe : effectifs, répartition du capital, statuts, données financières (https://www.credit-agricole.com/finance/blocs-finance/chiffres-cles-credit-agricole-s.a)
-- Crédit Agricole : analyse du groupe et chiffres clés - XerfiAnalyse & Aperçu des parts de marché de Credit Agricole ...C : VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. L'organisation du groupe 1. Les chiffres clés des grands pôles d'activité 1. La répartition de l'activité par métier 1. La répartition de l'activité par zone géographique LE (https://www.xerfi.com/presentationetude/credit-agricole-etude-groupe_ent52)
-- Analyse & Aperçu des parts de marché de Credit Agricole ... : Voir les performances de Credit Agricole Franche-Comte en juin 2026, analyser l'état des actions et la situation financière de Credit Agricole Franche-Comte, découvrir les principaux concurrents de Credit Agricole Franche-Comte, son empreinte numériq (https://www.similarweb.com/fr/company/credit-agricole.fr/)
-- Credit Agricole SA (ACA) Comparaison des Concurrents Déclarés ... : Credit Agricole SA (ACA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/credit-agricole-ACA/concurrents)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers de Crédit Agricole S.A.Banque des ... : Oct 30, 2026 · Résultats financiers de Crédit Agricole S.A. Retrouvez les derniers résultats financiers de Crédit Agricole S.A. & les interviews organisées pour la présentation des résultats. (https://www.credit-agricole.com/finance/resultats-financiers)
 - Chiffres clés Crédit Agricole S.A. : Retrouvez les principaux chiffres clés sur le Crédit Agricole S.A. et le Groupe : effectifs, répartition du capital, statuts, données financières (https://www.credit-agricole.com/finance/blocs-finance/chiffres-cles-credit-agricole-s.a)
-- Crédit Agricole S.A. : comptes, chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Crédit Agricole S.A. : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/credit-agricole-FR0000045072-comptes.html)
+- Crédit Agricole S.A. : comptes, chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Crédit Agricole S.A. : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/credit-agricole-FR0000045072-comptes.html)
 - Financial results  Crédit agricole : Oct 30, 2026 · Financial results Access quarterly documents and interviews presenting Crédit Agricole S.A.’s latest financial results. (https://invest.credit-agricole.com/en/financial-and-non-financial-information/financial-results)

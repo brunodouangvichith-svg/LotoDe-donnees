@@ -10,7 +10,7 @@
 - Effectif : 3,425
 - Devise : EUR
 - Capitalisation : 518,632,576
-- PER (12 mois) : 38.129498
+- PER (12 mois) : 38.97059
 - PER (prévu) : 13.118812
 - Cours / valeur comptable : 1.2987332
 - Marge nette : 1.8%
@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Floridienne SA competitors and similar companies  Seedtable : Who Floridienne SA competes with and the companies most like it, including Hilong Holding Ltd., Corticeira Amorim SGPS SA, First Majestic Silver, on Seedtable. (https://seedtable.com/companies/floridienne-sa/competitors)
 - Annual Report – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/annual-report/)
+- Floridienne SA competitors and similar companies  Seedtable : Who Floridienne SA competes with and the companies most like it, including Hilong Holding Ltd., Corticeira Amorim SGPS SA, First Majestic Silver, on Seedtable. (https://seedtable.com/companies/floridienne-sa/competitors)
 - Top Floridienne Competitors and Alternatives  Craft.co : Floridienne's main competitors include Standard Diversified, Ratos, Eagle Investment Systems and HAL Holding. Compare Floridienne to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/floridienne/competitors)
-- Financial information – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/financial-information/)
+- Floridienne S.A.: Sector Comparison (Other Commodity ... : Dec 31, 2025 · Sector comparison Floridienne S.A. Other Commodity Chemicals (Basic Materials) - Sector performance FLOB:EBR. (https://www.marketscreener.com/quote/stock/FLORIDIENNE-S-A-6082/sector-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/annual-report/)
-- Financial information – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/financial-information/)
-- Comptes et résultats Floridienne : chiffre d'affaires ... : May 12, 2026 · Retrouvez les comptes consolidés IFRS de Floridienne : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/floridienne-BE0974502347-comptes.html)
-- Floridienne S.A. 2026 filings — annual reports & disclosures : All 24 regulatory filings released by Floridienne S.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/floridienne-sa/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 301
 - Devise : EUR
-- Capitalisation : 625,026,048
-- PER (12 mois) : 26.851852
+- Capitalisation : 632,412,480
+- PER (12 mois) : 27.531645
 - PER (prévu) : 14.417778
 - Cours / valeur comptable : 2.3384583
 - Marge nette : 5.6%
@@ -59,11 +59,11 @@ Ratios calculés :
 - Rating  REVO - Revo Insurance : REVO Insurance S.p.A. (www.revoinsurance.com) is an insurance company based in Italy, listed on the Euronext STAR Milan market and active in non-life insurance with a focus on specialty lines and parametric risks and mainly oriented to the SME sector (https://www.revoinsurance.com/en/investor-relations/rating)
 - REVO Insurance: Specialty Lines and Parametric Policies : Every company is unique, which is why business insurance solutions can’t be standardised. REVO is the go-to specialty insurer to protect SMEs and professionals from non-traditional risks. (https://www.revoinsurance.com/en)
 - REVO Insurance S.p.A. : Comparaison Sectorielle (Assureurs et ... : Comparaison sectorielle REVO Insurance S.p.A. Assureurs et courtiers généralistes - Autres (Services Financiers) - Performances sectorielles ZB_190252100: (https://www.zonebourse.com/cours/action/REVO-INSURANCE-S-P-A-190252100/secteur-consensus/)
-- REVO Insurance S.p.A. (REVO.MI) Stock Price, News, Quote ... : REVO Insurance S.p.A. operates as an insurance company in Italy. The company offers non-life insurance with a focus on specialty lines and parametric risks business. (https://finance.yahoo.com/quote/REVO.MI/?fr=sycsrp_catchall)
+- REVO Insurance SpA : Jul 20, 2026 · REVO is a leading company in surety insurance for SMEs in Italy. In recent years, the company has diversified its operations in several specialty lines of business. Its new strategic plan includes expansion in Spain. (https://assets.ctfassets.net/1av5ihc3jxow/18EC2uCLKhvpAPHjJnaKpP/51871672d31ad7df87056a0414480590/RatingsDirect_REVOInsuranceSpA_3597287_Jul-20-2026.pdf)
 
 ## Recherche web : résultats et perspectives
 
 - Bilanci  REVO - Revo Insurance : I principali documenti societari relativi a bilanci annuali, relazioni semestrali e resoconti di gestione di REVO Insurance sono disponibili per la consultazione e il download a partire dall’esercizio 2022. (https://www.revoinsurance.com/investor-relations/bilanci)
+- Financial data - Revo Insurance : With the transition to the regulated Euronext STAR Milan Segment and the completion of the merger between REVO and Elba Assicurazioni, REVO Insurance presents its financial data starting from 2022 financial statements. The historical data are availab (https://www.revoinsurance.com/en/investor-relations/financial-data)
 - REVO Insurance S.p.A. - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏦 Assurance Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/revo-insurance/rapports-annuels/)
-- Revo Insurance -Annual Report 2025 - Consolidated Financial… : Mar 31, 2026 · On 12 March, the Board of Directors of REVO Insurance S.p.A., parent company of the REVO Insurance Group, approved the consolidated results for the year ended 31 December 2024. (https://financialfilings.com/filings/revo-insurance/annual-report/2026/33119479/)
 - REVO INSURANCE S.P.A. : Chiffre d'affaires, statuts, extrait ... : REVO INSURANCE S.P.A. à VERONNE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/revo-insurance-spa-950915231)

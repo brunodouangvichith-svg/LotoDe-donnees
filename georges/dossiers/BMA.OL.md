@@ -67,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Byggma ASA : Performances sectorielles - Fournitures et ... : Comparaison sectorielle Byggma ASA Fournitures et équipements de construction - Autres (Consommation cyclique) - Performances sectorielles DR5: (https://www.zonebourse.com/cours/action/BYGGMA-ASA-131860783/secteur/)
-- Byggma ASA : Performances sectorielles - Fournitures et ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/BYGGMA-ASA-198299490/secteur/)
+- Byggma ASA : Performances sectorielles - Fournitures et ... : Fournitures et équipements de construction - Autres Bourse Actions Action BMA Secteur Byggma ASA (https://www.zonebourse.com/cours/action/BYGGMA-ASA-1413098/secteur/)
 - Byggma ASA (OSL:BMA) Competitors 2025 - GuruFocus : Compare Byggma ASA (OSL:BMA) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:BMA/analysis)
-- Byggma ASA : Sector performance - Other Construction Supplies ... : Sector comparison Byggma ASA Other Construction Supplies & Fixtures (Consumer Cyclicals) - Sector performance DR5:FRA (https://www.marketscreener.com/quote/stock/BYGGMA-ASA-198299490/sector/)
+- Byggma ASA Company Profile  VENNESLA, AGDER  Competitors ...Byggma ASA : Sector performance - Other Construction Supplie : Find company research, competitor information, contact details & financial data for Byggma ASA of VENNESLA, AGDER. Get the latest business insights from Dun & Bradstreet. Sector comparison Byggma ASA Other Construction Supplies & Fixtures (Consumer C (https://www.dnb.com/business-directory/company-profiles.byggma_asa.97e6ed3532777ee7ed82d22a81138c98.html)
 
 ## Recherche web : résultats et perspectives
 
-- Byggma ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Byggma ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/byggma-group/)
 - Byggma ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Byggma ASA de 2000 à 2025 (https://companiesmarketcap.com/fr/byggma-asa/rapports-annuels/)
+- Byggma ASA 2026 filings — annual reports & disclosures : All 45 regulatory filings released by Byggma ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/byggma-group/2026/)
+- Byggma ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Byggma ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/byggma-group/)
 - Byggma ASA (OSL:BMA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Byggma ASA (OSL:BMA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BMA/revenue/)
-- Byggma ASA (OSL:BMA) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Byggma ASA (OSL:BMA) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BMA/financials/)

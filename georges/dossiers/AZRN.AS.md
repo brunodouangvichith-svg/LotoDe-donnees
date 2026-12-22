@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Azerion - Financials : Apr 25, 2024 · Azerion Group N.V. – Annual Report and Audited Financial Statements 2022 Download (https://www.azerion.com/azerion-financials/)
-- Annual Report 2024 - azerion.com : As at December 2024, Azerion’s platform had a portfolio of more than 20,000 game titles and more than 10,000 exclusive publisher websites. The Azerion Group is headquartered in the Netherlands and operates and reports under two segments: Platform and (https://www.azerion.com/wp-content/uploads/2025/06/Azerion-Group-N.V.-–-Annual-Report-and-Audited-Financial-Statements-2024-1.pdf)
-- Azerion Group N.V. : Performances sectorielles - Logiciel d ... : Comparaison sectorielle Azerion Group N.V. Logiciel d'application (Technologie) - Performances sectorielles AZRN:AMS (https://www.zonebourse.com/cours/action/AZERION-GROUP-N-V-120380175/secteur/)
-- Azerion Group N.V. : Performances sectorielles - Logiciel d ... : Comparaison sectorielle Azerion Group N.V. Logiciel d'application (Technologie) - Performances sectorielles 9Q9: (https://www.zonebourse.com/cours/action/AZERION-GROUP-N-V-121022446/secteur/)
+- Azerion Group N.V. - Company Profile and News - Bloomberg MarketsAzerion Group (AMS:AZRN) Stock Price, Chart & NewsAzeri : 4 days ago · Company profile page for Azerion Group N.V. including stock price, company news, executives, board members, and contact information 4 days ago · Get the latest Azerion Group N.V. (AMS:AZRN) stock price quote with financials, statistics,  (https://www.bloomberg.com/profile/company/9Q9:GR)
+- Azerion Group (AMS:AZRN) Stock Price, Chart & NewsAzerion Group NV, AZRN:AEX summary - FT.comAzerion Group NV, AZRN:AEX  : 4 days ago · Get the latest Azerion Group N.V. (AMS:AZRN) stock price quote with financials, statistics, dividends, charts, historical data and more. 6 days ago · Latest Azerion Group NV (AZRN:AEX) share price with interactive charts, historical pric (https://stockanalysis.com/quote/ams/AZRN/)
+- Azerion Group NV, AZRN:AEX summary - FT.comAzerion Group NV, AZRN:AEX profile - FT.com - Financial TimesAzerion Group (A : 6 days ago · Latest Azerion Group NV (AZRN:AEX) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 4 days ago · Azerion Group NV, formerly known as European FinTech IPO Co 1 BV, is a so (https://markets.ft.com/data/equities/tearsheet/summary?s=AZRN:AEX)
+- Azerion Group NV, AZRN:AEX profile - FT.com - Financial Times : 4 days ago · Azerion Group NV, formerly known as European FinTech IPO Co 1 BV, is a software publishing company based in the Netherlands. The Company is principally engaged in delivering digital... (https://markets.ft.com/data/equities/tearsheet/profile?s=AZRN:AEX)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Azerion - Financials : Apr 25, 2024 · Azerion Group N.V. – Annual Report and Audited Financial Statements 2021 Download (https://www.azerion.com/azerion-financials/)
+- Annual reports Archives - azerion : Apr 26, 2023 · Azerion Group N.V. – Annual Report and Audited Financial Statements 2021 December 7th, 2021 (https://www.azerion.com/report_formats/annual-reports/)
+- Comptes et résultats Azerion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Azerion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/azerion-NL00150006Z9-comptes.html)
+- Azerion Group N.V. 2026 filings — annual reports & disclosures : All 23 regulatory filings released by Azerion Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/azerion-group-nv/2026/)

@@ -11,7 +11,7 @@
 - Devise : NOK
 - Capitalisation : 14,978,151,424
 - PER (12 mois) : 16.57558
-- PER (prévu) : 10.004632
+- PER (prévu) : 9.866145
 - Cours / valeur comptable : 1.6291429
 - Marge nette : 2.3%
 - Marge opérationnelle : 4.3%
@@ -66,11 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Norwegian Air Shuttle ASA (NWARF) Stock Competitors & Similar ...Norwegian Air Shuttle ASA (PK) (NWARF) Publicly Disclos : Norwegian Air Shuttle ASA (NWARF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Norwegian Air Shuttle ASA (PK) (NWARF) key stats comparison - compare competi (https://seekingalpha.com/symbol/NWARF/peers/comparison)
-- Norwegian Air Shuttle ASA (PK) (NWARF) Publicly Disclosed ... : Norwegian Air Shuttle ASA (PK) (NWARF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/NWARF/competitors)
-- Norwegian Air Shuttle ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Norwegian Air Shuttle ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/norwegian-air-shuttle-asa/competitors/)
-- Norwegian Air Shuttle ASA (PK) (NWARF) Comparaison des ... : Norwegian Air Shuttle ASA (PK) (NWARF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NWARF/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relations - Norwegian : Oct 28, 2026 · Norwegian presents financial data through its quarterly reports and presentations, as well as a monthly traffic development report. Our investor relations section is published in English only. (https://www.norwegian.com/en/about/company/investor-relations/)
+- NAS - Norwegian Air Shuttle ASA Financials  Morningstar : 4 days ago · Review quarterly and annual revenue, net income, and cash flow for Norwegian Air Shuttle ASA (NAS:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/nas/financials)
+- Société NORWEGIAN AIR SHUTTLE ASA : Chiffre d'affaires ... : NORWEGIAN AIR SHUTTLE ASA à 1330 FORNEBU () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/norwegian-air-shuttle-asa-810456822)
+- NAS.NO  Norwegian Air Shuttle ASA Financial Statements - WSJNorwegian Air Shuttle ASA (OSL:NAS) Revenue - Stock Analysis : Norwegian Air Shuttle ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NAS.NO financial statements in full. 12 hours ago · Current and historical revenue information for Norwegian Air Shuttle ASA (OSL:NAS) (https://www.wsj.com/market-data/quotes/NO/NAS/financials)

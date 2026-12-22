@@ -64,6 +64,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Financial Statements & Periodic Disclosures  Smart Capital : Access Smart Capital’s financial statements and periodic disclosures, providing transparent and timely financial information for investors (https://smart-capital.it/investor-relations/financial-statements-and-periodic-communications/)
+- Investor Relations  Smart Capital : Smart Capital’s Investor Relations section provides financial information, corporate updates and disclosures for investors and stakeholders. (https://smart-capital.it/investor-relations/)
 - Smart Capital S.p.A. 2026 filings — annual reports ... : All 77 regulatory filings released by Smart Capital S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/smart-capital-spa/2026/)
 - Smart Capital S.p.A. 2025 filings — annual reports ... : All 26 regulatory filings released by Smart Capital S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/smart-capital-spa/2025/)
-- Investor Relations  Smart Capital : Smart Capital’s Investor Relations section provides financial information, corporate updates and disclosures for investors and stakeholders. (https://smart-capital.it/investor-relations/)

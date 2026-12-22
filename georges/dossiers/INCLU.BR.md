@@ -57,8 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Inclusio SA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Inclusio SA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles INCLU:EBR (https://www.zonebourse.com/cours/action/INCLUSIO-SA-116373805/secteur-notations/)
+- Inclusio SA : Segments d'activités et Répartition ... : Jun 17, 2026 · Comprendre l'activité et la répartition du chiffre d'affaires de Inclusio SA (INCLU). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/INCLUSIO-SA-116373805/finances-segments/)
+- Meilleures alternatives et concurrents de 10 inclusio dans ... : Trouvez des applications gratuites et payantes de premier plan similaires à inclusio pour vos besoins en Plateformes de micro-apprentissage. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/inclusio/competitors/alternatives)
+- Marché de l'inclusion - beta.gouv.fr : Face aux 6 grandes catégories d’irritants identifiés, une solution de place de marché numérique commune à l’ensemble de l’inclusion et destinée à des acheteurs professionnels (publics ou privés) a été retenue. (https://beta.gouv.fr/startups/place-de-marche-inclusion.html)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - Inclusio : All Inclusio's annual financial reports and results. Here you can find the financial statements and the explanation of these results for each financial year. (https://www.inclusio.be/en/investeerders/financiele-verslagen/jaarlijkse-verslagen)
+- Rapports annuels - Inclusio : Les rapports financiers annuels et les résultats d'Inclusio. Vous trouverez ici les états financiers et l'explication de ces résultats pour chaque exercice. (https://www.inclusio.be/fr/investeerders/financiele-verslagen/jaarlijkse-verslagen)
+- Comptes et résultats Inclusio : chiffre d'affaires, résultat ... : Dec 7, 2026 · Retrouvez les comptes consolidés IFRS d'Inclusio : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/inclusio-sa-nv-BE0974374069-comptes.html)
+- Inclusio - Annual Reports - CompaniesMarketCap.com : Inclusio Annual Reports from 2020 to 2025 (https://companiesmarketcap.com/inclusio-sa/annual-reports/)

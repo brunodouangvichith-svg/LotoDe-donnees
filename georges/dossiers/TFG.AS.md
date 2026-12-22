@@ -40,10 +40,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Tetragon Financial Group (TGONF) Stock Competitors & Similar ... : 1 day ago · Tetragon Financial Group (TGONF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/TGONF/peers/comparison)
-- Top Tetragon Financial (TFG) Competitors 2026  MarketBeat : 4 days ago · Is Tetragon Financial (LON:TFG) the best stock in the Capital Markets industry? Compare TFG to competitors like AAVC and ASTO with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/TFG/competitors-and-alternatives/)
-- Tetragon - Extracting Alpha. Compounding value. : Our portfolio spans a diversified range of alternatives, from idiosyncratic, one-off opportunities to long-term partnerships with entrepreneurial CIOs on our Tetragon Partners platform. (https://www.tetragoninv.com/)
-- Analyse & Aperçu des parts de marché de Tetragon Financial ... : Voir les performances de Tetragon Financial Group Limited en février 2025, analyser l'état des actions et la situation financière de Tetragon Financial Group Limited, découvrir les principaux concurrents de Tetragon Financial Group Limited, son empre (https://www.similarweb.com/fr/company/tetragoninv.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -71,6 +71,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Financial Statements and Periodic Reports - Altea Green Power : Mar 31, 2026 · Financial Statements and Periodic Reports Altea Green Power financials always available for investors and lenders 2026 2025 2024 2023 2022 2021 2020 (https://www.alteagreenpower.com/investor-relations/financial-statements-periodic-reports/)
-- Financial Press Releases - Altea Green Power : Nov 12, 2026 · Stay informed about Altea Green Power’s financial results and business operations through dedicated press releases (https://www.alteagreenpower.com/investor-relations/financial-press-releases/)
+- Résultats entreprise ALTEA GR POW, chiffre d'affaires (CA) et ... : Consultez les données financières de ALTEA GR POW AGP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gAGP/)
 - ALTEA GREEN POWER S.P.A. Total Revenue (TTM) 2024-2026  Atlantis : The table above shows the trailing twelve-month revenue for ALTEA GREEN POWER S.P.A. over the last 1 years. TTM revenue sums the most recent four quarters of reported revenue. (https://atlantisdatasolutions.com/europe/altea-green-power-s-p-a/revenue)
-- Altea Green Power S.p.A. - Annual Reports : Altea Green Power S.p.A. Annual Reports from 2024 to 2025 (https://companiesmarketcap.com/altea-green-power/annual-reports/)
+- AGP.IT  Altea Green Power S.p.A. Financial Statements - WSJ : Altea Green Power S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View AGP.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/AGP/financials)

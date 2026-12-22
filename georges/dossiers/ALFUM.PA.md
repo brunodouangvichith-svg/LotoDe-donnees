@@ -61,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Fill Up Media SA (ALFUM) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Fill Up Media SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XPAR:ALFUM/explorer/marketcap)
-- Fill Up Media : secteur d’activité, comparables et ...Société FILL UP MEDIA à LYON (69006). Chiffre d'affaires ...FILL U : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Jun 17, 2022 · Accédez à une synthèse de toutes les informat (https://www.abcbourse.com/marches/secteur/ALFUMp)
-- FILL UP MEDIA Cours Action ALFUM, Cotation ... - Boursorama : Le cours de l'action FILL UP MEDIA ALFUM en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALFUM/)
-- Fill Up Media SA (ALFUM) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Fill Up Media SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XPAR:ALFUM/explorer/total_rev)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Fill Up Media : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Fill Up Media : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fill-up-media-FR001400AEM6-comptes.html)
-- Société FILL UP MEDIA : Chiffre d'affaires, statuts, extrait ... : FILL UP MEDIA à LYON (69006) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fill-up-media-527691679)
+- Comptes et résultats Fill Up Media : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Fill Up Media : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fill-up-media-FR001400AEM6-comptes.html)
+- Société FILL UP MEDIA à LYON (69006). Chiffre d'affaires ... : Jun 17, 2022 · Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. (https://www.societe.com/societe/fill-up-media-527691679.html)
 - Résultats annuels 2025, Fill Up Média signe une année record ... : Mar 12, 2026 · En 2025, la Société enregistre un chiffre d’affaires de 16,4 M€, en progression de +68% par rapport à 2024 et signe un 14ᵉ exercice de croissance consécutif. (https://www.businesswire.com/news/home/20260311731045/fr)
 - Résultats entreprise FILL UP MEDIA, chiffre d'affaires (CA ... : Consultez les données financières de FILL UP MEDIA ALFUM Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALFUM/)

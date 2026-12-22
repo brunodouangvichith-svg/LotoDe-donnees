@@ -10,8 +10,8 @@
 - Effectif : 11,894
 - Devise : EUR
 - Capitalisation : 5,769,473,536
-- PER (12 mois) : 17.72549
-- PER (prévu) : 16.529127
+- PER (12 mois) : 17.842106
+- PER (prévu) : 16.60005
 - Cours / valeur comptable : 2.5057747
 - Marge nette : 8.7%
 - Marge opérationnelle : 12.9%
@@ -67,10 +67,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- JCDecaux SE (DEC) Comparaison des Concurrents Déclarés ... : JCDecaux SE (DEC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/jcdecaux-DEC/concurrents)
-- JCDecaux – Analyse du groupe et chiffres clés - Xerfi : Jun 8, 2026 · Il a réalisé 83% de son chiffre d’affaires hors de l’Hexagone en 2025. Afin de dynamiser son activité, le groupe n’a cessé de se développer sur les marchés émergents (Asie, Amérique latine, Moyen-Orient, etc.) au cours des dernières ann (https://www.xerfi.com/presentationetude/jcdecaux-etude-groupe_ent07)
-- JCDecaux (DEC) Analyse et présentation de la part de marché ... : Consultez les performances de JCDecaux pendant janvier 2026, analysez l'état des actions JCDecaux et la situation financière, découvrez les principaux concurrents de JCDecaux, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/jcdecaux.com/)
-- Les marques concurrente de JCDecaux : Créée en 1964 (France), JCDecaux possède 85 marques sœurs et 845 marques concurrentes. La marque JCDecaux est détenue par JCDECAUX, société cotée à Paris. Le code ISIN de JCDECAUX (numéro mondial de société cotée) est FR0000077919. Le secteur de JCDe (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-jcdecaux-20496145400-fr0000077919/marques-concurrentes/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

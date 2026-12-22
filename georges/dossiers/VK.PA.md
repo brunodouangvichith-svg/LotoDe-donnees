@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats financiers - Vallourec : Dans cette rubrique, retrouvez toutes nos informations sur nos résultats financiers (présentations, communiqués de presse...) (https://www.vallourec.com/fr/investisseurs/informations-financieres/resultats-financiers/)
+- Comptes et résultats Vallourec : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vallourec : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vallourec-FR0013506730-comptes.html)
+- Résultats entreprise VALLOUREC, chiffre d'affaires (CA) et ... : Consultez les données financières de VALLOUREC VK Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVK/)
+- Vallourec - Rapports annuels - CompaniesMarketCap.com : Vallourec S.A. est un fabricant français de tubes en acier sans soudure de Meudon. Il est réputé pour ses tubes premium et ses connexions filetées VAM pour puits de pétrole et de gaz. Il fait aussi des tubes pour la géothermie, le stockage d'hydrogèn (https://companiesmarketcap.com/fr/vallourec/rapports-annuels/)

@@ -61,7 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Teixeira Duarte - Wikipedia : Having expanded and diversified its distribution business, the Group currently operates in several markets, namely Angola (through DCG and CND), Brazil (through TDD Brazil), Portugal (through TDD) and South Africa (through GND). (https://en.wikipedia.org/wiki/Teixeira_Duarte)
+- Analyse & Aperçu des parts de marché de Teixeira Duarte ... : Voir les performances de Teixeira Duarte en septembre 2026, analyser l'état des actions et la situation financière de Teixeira Duarte, découvrir les principaux concurrents de Teixeira Duarte, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/teixeiraduarte.pt/)
+- Teixeira Duarte SA, TDSA:LIS profile - FT.com - Financial Times : 23 hours ago · Teixeira Duarte SA is a Portugal-based company primarily engaged in the construction sector. (https://markets.ft.com/data/equities/tearsheet/profile?s=TDSA:LIS)
+- Top Teixeira Duarte Alternatives, Competitors - CB Insights : Explore Teixeira Duarte's alternatives and competitors. (https://www.cbinsights.com/company/teixeira-duarte/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 

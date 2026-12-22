@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Exor (company) - Wikipedia : On 29 September 2013, Fiat Industrial and CNH Global merged to form CNH Industrial N.V., a new leader in trucking, agricultural machinery and construction equipment. The company is headquartered in London, incorporated in the Netherlands, and is list (https://en.wikipedia.org/wiki/Exor_(company))
+- Exor NV (EXO) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Exor NV (EXO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/exor-nv-EXO/concurrents)
+- Concurrents de exor.com - Top sites comme exor.com  Similarweb : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de exor.com en octobre 2026 est naspers.com. Le deuxième site le plus similaire à exor.com est prosus.com, tandis que dubaiholding.com complète le podium. (https://www.similarweb.com/fr/website/exor.com/competitors/)
+- Exor NV (EXO) Publicly Disclosed Competitors Comparison  ADVFN : Exor NV (EXO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EXO/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025  EXOR : Mar 23, 2026 · Mon, 03/23/2026 - 02:00 Financial reports Full Year Exor NV 2025 Download pdf 35.51 MB (https://exor.com/documents/financial-reports/2026-03-23/annual-report-2025)
 - Financial Results - Exor : Sep 23, 2026 · First Half 4 September 2019 press release Exor’s Board of Directors approves H1 2019 consolidated results 1.24 MB 30 June 2019 document Half Year Financial Report (https://www.exor.com/pages/investors-media/financial-results)
+- Annual Report 2025  EXOR : Mar 23, 2026 · Mon, 03/23/2026 - 02:00 Financial reports Full Year Exor NV 2025 Download pdf 35.51 MB (https://exor.com/documents/financial-reports/2026-03-23/annual-report-2025)
 - Comptes et résultats Exor : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Exor : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/exor-nv-NL0012059018-comptes.html)
 - Exor 2025 : résultats, cessions et perspectives décryptés : Apr 3, 2026 · Exor 2026 : résultats, cessions et perspectives décryptés La holding Agnelli accuse une NAV en baisse de 8%, solde ses actifs non stratégiques et accumule €3,5 Mds de cash pour frapper fort. (https://www.bourse123.com/p/exor-2026-resultats-cessions-et-perspectives)

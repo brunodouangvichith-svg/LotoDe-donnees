@@ -10,7 +10,7 @@
 - Effectif : 1,525
 - Devise : EUR
 - Capitalisation : 572,038,400
-- PER (12 mois) : 7.850043
+- PER (12 mois) : 7.7438717
 - Cours / valeur comptable : 0.17720872
 - Marge nette : 27.0%
 - Marge opérationnelle : 30.6%
@@ -54,7 +54,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Caisse Regionale de Credit Agricole Mutuel de la Touraine et ... : View Caisse Regionale de Credit Agricole Mutuel de la Touraine et du Poitou (www.credit-agricole.fr/ca-tourainepoitou/particulier.html) location in Centre, France , revenue, industry and description. Find related and similar companies as well as empl (https://www.zoominfo.com/c/caisse-regionale-de-credit-agricole-mutuel-de-la-touraine-et-du-poitou/430302935)
+- Profil société Credit Agricole de Touraine PoitouCaisse Régionale de Crédit Agricole Mutuel de la Touraine et ...Caisse  : Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques boursières de la valeur. 1 day ago · Current and historical revenue information for Caisse Régionale de Crédit Agricole Mutuel  (https://www.boursier.com/actions/societe/profil/credit-agricole-de-touraine-poitou-FR0000045304,FR.html)
+- Caisse Régionale de Crédit Agricole Mutuel de la Touraine et ... : 1 day ago · Current and historical revenue information for Caisse Régionale de Crédit Agricole Mutuel de la Touraine et du Poitou Société Coopérative (EPA:CRTO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/CRTO/revenue/)
+- Caisse Regionale de Credit Agricole Mutuel de la Touraine et ...Classement des banques françaises 2026 : top 10 et compa : Jan 30, 1995 · Company profile page for Caisse Regionale de Credit Agricole Mutuel de la Touraine et du Poitou including stock price, company news, executives, board members, and contact... Dec 13, 2026 · Classement des meilleures banques françaises  (https://www.bloomberg.com/profile/company/0IQP:LN)
 
 ## Recherche web : résultats et perspectives
 

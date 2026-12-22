@@ -10,7 +10,7 @@
 - Effectif : 2,248
 - Devise : EUR
 - Capitalisation : 206,210,016
-- PER (12 mois) : 19.259928
+- PER (12 mois) : 18.985765
 - PER (prévu) : 7.6873198
 - Cours / valeur comptable : 1.9360574
 - Marge nette : 3.9%
@@ -64,9 +64,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Concurrents de GROUPE PIZZORNO ENVIRONNEMENT ... : Concurrents potentiels de GROUPE PIZZORNO ENVIRONNEMENT Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à GROUPE PIZZORNO ENVIRONNEMENT. Bien que cette liste soit la plus précise possible au vu des informations dont no (https://www.franceenvironnement.com/entreprise/groupe-pizzorno-environnement--draguignan-400082937/concurrents)
-- Groupe Pizzorno Environnement SA, GPE:PAR profile - FT.com : 1 day ago · Groupe Pizzorno Environnement SA (GPE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GPE:PAR)
-- La transition écologique des territoires - Accueil Pizzorno : Groupe familial à taille humaine, engagé auprès de ses clients et usagers, nous accompagnons collectivités et professionnels avec des solutions responsables pour relever les défis environnementaux et accélérer la transition écologique des territoires (https://www.pizzorno.com/)
-- Groupe Pizzorno Environnement : secteur d’activité ...Groupe Pizzorno Environnement: Actionnaires Dirigeants et ...Group : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Nov 20, 2025 · Groupe Pizzorno Environnement figure parmi le (https://www.abcbourse.com/marches/secteur/GPEp)
+- Groupe Pizzorno Environnement SA, GPE:PAR profile - FT.com : 23 hours ago · Groupe Pizzorno Environnement SA (GPE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GPE:PAR)
+- Groupe Pizzorno Environnement : secteur d’activité ...GPEP.PA -  Stock Price & Latest News  ReutersGouvernance du Groupe : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 23 hours ago · Get Groupe Pizzorno Environnement SA (GPEP.PA (https://www.abcbourse.com/marches/secteur/GPEp)
+- Gouvernance du Groupe Pizzorno Environnement : Présente au sein du groupe depuis 1995, Maria De Via Carrozza supervise l’ensemble des services administratifs et financiers du groupe. Diplômée d’un Master 2 en Management de Paris Dauphine, elle a enrichi son expertise financière dans les secteurs  (https://www.pizzorno.com/groupe/gouvernance/)
 
 ## Recherche web : résultats et perspectives
 

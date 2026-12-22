@@ -9,7 +9,7 @@
 - Pays : Italy
 - Effectif : 136
 - Devise : EUR
-- Capitalisation : 74,362,624
+- Capitalisation : 74,348,976
 - PER (12 mois) : 20.222221
 - PER (prévu) : 18.2
 - Cours / valeur comptable : 2.7492447
@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Cyberoo - 2025 Company Profile & Competitors - TracxnInvestors Relations  CyberooCYBEROO  Above The Rest  Cybersecurity  : Jun 23, 2025 · Cyberoo is a public company based in Reggio Emilia (Italy), founded in 2008. It operates as a Provider of cybersecurity services. The company has 1188 active competitors, including 56 funded and 85 that have exited. Its top competitor  (https://tracxn.com/d/companies/cyberoo/__G6lpHhE5MArtYYEZtpbxQr3w3adfYhwGF4W4NZvf1wc)
-- Investors Relations  Cyberoo : 1 day ago · Cyberoo invests in technological skills for data and behavioural analysis, including AI, machine learning, deep learning and big data, for maximum impact. (https://cyberoo.com/en/investors-relations/)
+- Investors Relations  Cyberoo : 23 hours ago · Cyberoo invests in technological skills for data and behavioural analysis, including AI, machine learning, deep learning and big data, for maximum impact. (https://cyberoo.com/en/investors-relations/)
+- Cyberoo - 2025 Company Profile & Competitors - TracxnCyberoo clôture le semestre dans le rouge, mais son chiffre d ...CY : Jun 23, 2025 · Cyberoo is a public company based in Reggio Emilia (Italy), founded in 2008. It operates as a Provider of cybersecurity services. The company has 1188 active competitors, including 56 funded and 85 that have exited. Its top competitor  (https://tracxn.com/d/companies/cyberoo/__G6lpHhE5MArtYYEZtpbxQr3w3adfYhwGF4W4NZvf1wc)
+- Cyberoo clôture le semestre dans le rouge, mais son chiffre d ... : 23 hours ago · Cyberoo Spa a annoncé mardi avoir clôturé les six premiers mois de l'exercice au 30 septembre sur une perte de 1,0 million d'euros, contre un bénéfice de 310.000 euros enregistré au 30 juin ... (https://www.zonebourse.com/actualite-bourse/cyberoo-cloture-le-semestre-dans-le-rouge-mais-son-chiffre-d-affaires-progresse-a-deux-chiffres-ce7959dad98ef123)
 - CYBEROO  Above The Rest  Cybersecurity Solutions : Our Partner Program is constantly expanding: Partners who choose to join become invaluable allies in our ability to combat and ward off cyber attacks and threats. A fully managed Managed Detection & Response process that harnesses the capabilities of (https://cyberoo.com/en/)
-- Cyberoo clôture le semestre dans le rouge, mais son chiffre d ... : 22 hours ago · Cyberoo Spa a annoncé mardi avoir clôturé les six premiers mois de l'exercice au 30 septembre sur une perte de 1,0 million d'euros, contre un bénéfice de 310.000 euros enregistré au 30 juin ... (https://www.zonebourse.com/actualite-bourse/cyberoo-cloture-le-semestre-dans-le-rouge-mais-son-chiffre-d-affaires-progresse-a-deux-chiffres-ce7959dad98ef123)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors Relations  Cyberoo : 23 hours ago · Cyberoo invests in technological skills for data and behavioural analysis, including AI, machine learning, deep learning and big data, for maximum impact. (https://cyberoo.com/en/investors-relations/)
+- Investors Relations  Cyberoo : Oct 3, 2019 · La comunicazione deve essere effettuata utilizzando il modulo allegato, anticipato via e-mail all’indirizzo amministrazione@pec.cyberoo.com e successivamente inviata in originale tramite raccomandata a: CYBEROO S.p.A. – Via Brigata Emil (https://cyberoo.com/investors-relations/)
+- Résultats entreprise CYBEROO, chiffre d'affaires (CA) et ... : Consultez les données financières de CYBEROO CYB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCYB/)
+- Cyberoo SpA (CYB.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Cyberoo SpA (CYB.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/cyb-mi/annual-report/)

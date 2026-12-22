@@ -34,14 +34,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Volta Finance (VTA) Competitors 2026  MarketBeat : 22 hours ago · Volta Finance's main competitors and comparable companies include JPMorgan European Growth & Income (JEGI), Ruffer Investment (RICA), Capital Gearing (CGT), AVI Global Trust (AGT.LN), and Oakley Capital Investments (OCI). Companies are (https://www.marketbeat.com/stocks/LON/VTA/competitors-and-alternatives/)
+- Top Volta Finance (VTA) Competitors 2026  MarketBeat : 23 hours ago · Volta Finance's main competitors and comparable companies include JPMorgan European Growth & Income (JEGI), Ruffer Investment (RICA), Capital Gearing (CGT), AVI Global Trust (AGT.LN), and Oakley Capital Investments (OCI). Companies are (https://www.marketbeat.com/stocks/LON/VTA/competitors-and-alternatives/)
 - Volta Finance : Volta Finance Limited ("Volta") is an investment company forming part of AXA IM Alts platform that manages alternative credit investment solutions. (https://www.voltafinance.com/)
 - Volta Finance Limited (VTA) Peers & Similar Stocks ... - ADVFN : Volta Finance Limited (VTA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/VTA/peers-comparison)
-- Volta Finance Ltd. (VLTFF) Stock Competitors & Similar Stocks ... : Apr 6, 2026 · Volta Finance Ltd. (VLTFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VLTFF/peers/comparison)
+- Top Volta Finance Alternatives, Competitors - CB Insights : See how Volta Finance compares to similar products. Volta Finance 's top competitors include PEI Group, Constant, and Tennenbaum Capital Partners. PEI Group operates as a business intelligence company. It focuses on providing insights and data to inv (https://www.cbinsights.com/company/volta-finance/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Volta Finance : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Volta Finance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/volta-finance-GG00B1GHHH78-comptes.html)
-- Résultats entreprise VOLTA FINANCE -NPV-, chiffre d'affaires ... : Consultez les données financières de VOLTA FINANCE -NPV- VTA Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAVTA/)
-- Comptes et résultats Foncière Volta : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Foncière Volta : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-volta-FR0000053944-comptes.html)
-- VOLTA FINANCE LIMITED : Volta’s CLO portfolios are invested in leveraged loans, which have performed strongly over the year. Demand for the asset class has outstripped supply, leading prices to rise to 2-year highs. (https://www.voltafinance.com/media/1ctnsdb5/20240731-vfl-annual-report-final.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

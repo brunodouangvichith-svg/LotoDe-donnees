@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aker Solutions (AKSO) Competitors & Peer Analysis  Macroaxis : August 14, 2026 - The set below is sector-level rather than industry-level - the closest available comparison group for Aker Solutions: Prosafe SE (PRS)… 
-- Aker Solutions Asa SupplierIQ Procurement Profile  IBISWorld : The 2026 report identifies all NAICS-coded product and service markets Aker Solutions Asa participates in, including market share, concentration… 
-- Aker Solutions in the Carbon Capture, Utilization, And Storage Market:Company Profile & Analysis : 1 month ago - According to Marketsandmarkets Research, With revenue of 59,238 and 11,731 employees, Aker Solutions sits in the upper tier of… 
-- Aker Solutions: Revenue, Competitors, Alternatives : Aker Solutions top competitors are TechnipFMC and they have annual revenue of $10.1B and 29307 employees. 
+- Aker Solutions ASA (AKRTF) Stock Competitors & Similar Stocks ...Aker Solutions ASA Peers & Key Competitors - GlobalData : Aker Solutions ASA (AKRTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Aker Solutions ASA's key competitors and m (https://seekingalpha.com/symbol/AKRTF/peers/comparison)
+- Aker Solutions ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Aker Solutions ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/aker-solutions-asa/competitors/)
+- Aker Solutions ASA, AKRTF:PKL profile - FT.com : Dec 8, 2026 · Aker Solutions ASA is a Norway-based provider of integrated solutions, products and services to the global energy industry. The Company owns and manages the group’s subsidiaries. (https://markets.ft.com/data/equities/tearsheet/profile?s=AKRTF:PKL)
+- Aker Solutions ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Aker Solutions ASA Services liés au pétrole (Energie) - Performances sectorielles AKRYY: (https://www.zonebourse.com/cours/action/AKER-SOLUTIONS-ASA-120795887/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - 20 Annual 25 Report - akerasa.com : Holds overall responsibility for the implementation and monitoring of Aker ASA’s approach, policies, ambitions and sustainability reporting, including the Aker Group’s DMA. (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)
-- Aker Solutions ASA (OSL:AKSO) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Aker Solutions ASA (OSL:AKSO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AKSO/revenue/)
+- Aker Solutions ASA publie ses résultats annuels pour l ... : Feb 6, 2026 · Aker Solutions ASA a publié ses résultats financiers pour l'exercice complet clos au 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 62... (https://www.zonebourse.com/actualite-bourse/aker-solutions-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5ad9df8cf526)
+- Aker Solutions ASA (OSL:AKSO) Revenue - Stock Analysis : 7 hours ago · Current and historical revenue information for Aker Solutions ASA (OSL:AKSO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AKSO/revenue/)
 - AKER SOLUTIONS AS (102843653) : Chiffre d'affaires, statuts ... : Jun 28, 2026 · AKER SOLUTIONS AS à LYSAKER (1366) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/aker-solutions-as-102843653)
-- Annual Reports - Aker Solutions : Our annual reports provide detailed information about our business, people and how we operate. (https://www.akersolutions.com/investors/annual-reports/)

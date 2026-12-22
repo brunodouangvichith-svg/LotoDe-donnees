@@ -10,7 +10,7 @@
 - Effectif : 31,361
 - Devise : EUR
 - Capitalisation : 4,293,344,768
-- PER (12 mois) : 21.459229
+- PER (12 mois) : 21.276596
 - PER (prévu) : 13.791963
 - Cours / valeur comptable : 4.03812
 - Marge nette : 4.2%
@@ -69,8 +69,8 @@ Ratios calculés :
 
 - Arcadis (ARCAD) Analyse et présentation de la part de marché ... : Consultez les performances de Arcadis pendant novembre 2026, analysez l'état des actions Arcadis et la situation financière, découvrez les principaux concurrents de Arcadis, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/arcadis.com/)
 - Arcadis NV (ARCAD) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Arcadis NV (ARCAD) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arcadis-nv-ARCAD/concurrents)
-- Arcadis NV (ARCAY) Stock Competitors & Similar Stocks ...Arcadis Competitors - ComparablyArcadis NV (ARCAD) Publicly Dis : Arcadis NV (ARCAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. See below how Arcadis compares to its competitors with CEO Rankings, Product & Services, NPS (https://seekingalpha.com/symbol/ARCAY/peers/comparison)
 - Arcadis Competitors - Comparably : See below how Arcadis compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/arcadis/competitors)
+- Arcadis NV (ARCAD) Publicly Disclosed Competitors ... - ADVFN : What companies are the main competitors of Arcadis NV (ARCAD)? The main competitors of Arcadis NV (ARCAD) are Vinci SA, Accenture plc and International Business Machines Corporation. (https://www.advfn.com/stock-market/EURONEXT/ARCAD/competitors)
 
 ## Recherche web : résultats et perspectives
 

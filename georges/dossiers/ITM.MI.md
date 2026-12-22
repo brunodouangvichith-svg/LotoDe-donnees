@@ -38,7 +38,6 @@ Italmobiliare S.p.A., an investment holding company, owns and manages a portfoli
 | Résultat net | 56 | 94 | 67 | 21 |
 | Total actif | 2,545 | 2,416 | 2,240 | 2,087 |
 | Actif courant | 908 | 844 | 726 | 579 |
-| Passif courant | 550 | n/d | n/d | n/d |
 | Capitaux propres | 1,499 | 1,481 | 1,499 | 1,427 |
 | Dette brute | 564 | 487 | 344 | 147 |
 | Dette nette | 363 | 280 | 156 | 0 |
@@ -69,7 +68,7 @@ Ratios calculés :
 
 - Compare Italmobiliare SPA (ITM) vs. Competitors - TipRanks : Find Italmobiliare SPA Stock competitors. Compare other Stocks that are similar to ITM in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:itm/similar-stocks)
 - Italmobiliare S.p.A. (IMSMF) Stock Competitors & Similar ... : Italmobiliare S.p.A. (IMSMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/IMSMF/peers/comparison)
-- Italmobiliare S.p.A., ITM:MIL profile - FT.com : 22 hours ago · Italmobiliare SpA is an Italy-based investment holding company engaged in investing in securities and/or minority and majority stakes of other companies for their own profits. (https://markets.ft.com/data/equities/tearsheet/profile?s=ITM:MIL)
+- Italmobiliare S.p.A., ITM:MIL profile - FT.com : 23 hours ago · Italmobiliare SpA is an Italy-based investment holding company engaged in investing in securities and/or minority and majority stakes of other companies for their own profits. (https://markets.ft.com/data/equities/tearsheet/profile?s=ITM:MIL)
 - Italmobiliare S.p.A. (DB:ITM1) Market Cap - Investing.com : Dec 1, 2026 · We've identified the following companies as similar to Italmobiliare S.p.A. because they operate in a related industry or sector. (https://www.investing.com/pro/DB:ITM1/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
@@ -77,4 +76,4 @@ Ratios calculés :
 - 2025 Annual Report  Italmobiliare : Mar 24, 2026 · Investor Letter to the Stakeholders Highlights Italmobiliare Spa Italmobiliare Group NAV Information to shareholders (https://www.italmobiliare.it/en/archive/financial-reports/2025-annual-report)
 - Italmobiliare - Annual Reports - CompaniesMarketCap.com : Italmobiliare S.p.A. is an Italian investment holding company based in Milan and controlled by the Pesenti family. Its portfolio includes Caffè Borbone coffee, the perfumer Santa Maria Novella and the CDS-Casa della Salute clinics. It also invests in (https://companiesmarketcap.com/italmobiliare/annual-reports/)
 - Résultats entreprise ITALMOBILIARE, chiffre d'affaires (CA ... : Consultez les données financières de ITALMOBILIARE ITM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gITM/)
-- Italmobiliare (ITM) Annual Reports & Filings : Italmobiliare annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/italmobiliare/)
+- Italmobiliare - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports de durabilité (https://companiesmarketcap.com/fr/italmobiliare/rapports-annuels/)

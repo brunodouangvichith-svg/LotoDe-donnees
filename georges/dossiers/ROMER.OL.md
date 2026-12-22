@@ -10,7 +10,7 @@
 - Effectif : 89
 - Devise : NOK
 - Capitalisation : 1,231,015,296
-- PER (12 mois) : 2.3371532
+- PER (12 mois) : 2.3294258
 - PER (prévu) : 11.850153
 - Cours / valeur comptable : 0.5105267
 - Marge nette : 40.6%
@@ -49,7 +49,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse Romerike Sparebank de la part de marché pour mars 2026 : Voir les performances de Romerike Sparebank en mars 2026, analyser l'état des actions et la situation financière de Romerike Sparebank, découvrir les principaux concurrents de Romerike Sparebank, son empreinte numérique et bien plus encore - Cliquez  (https://www.similarweb.com/fr/company/rsbank.no/)
+- Top Romerike Sparebank Alternatives, Competitors - CB Insights : Romerike Sparebank 's top competitors include Spar Nord, Fynske Bank, and MelhusBanken. Spar Nord offers a range of personal banking services and financial products. The bank provides home financing solutions, digital banking tools, and personalized  (https://www.cbinsights.com/company/romerike-sparebank/alternatives-competitors)
+- Romerike Sparebank : Comparaison Sectorielle de la ... : Comparaison sectorielle Romerike Sparebank Banques commerciales (Services Financiers) - Performances sectorielles 92I: (https://www.zonebourse.com/cours/action/ROMERIKE-SPAREBANK-148282466/secteur-valorisation/)
+- Romerike Sparebank (OSL:ROMER) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Romerike Sparebank (OSL:ROMER) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ROMER/revenue/)
 
 ## Recherche web : résultats et perspectives
 

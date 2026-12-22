@@ -62,13 +62,19 @@ Ratios calculés :
 - 2026-11-04 · GuruFocus.com · Cloudberry Clean Energy ASA (STU:52K) (Q3 2026) Earnings Call Highlights: Record Revenues, ...
 - 2026-08-19 · GuruFocus.com · Cloudberry Clean Energy ASA (STU:52K) (Q2 2026) Earnings Call Highlights: EBITDA Nearly Doubles ...
 - 2026-05-12 · GuruFocus.com · Cloudberry Clean Energy ASA (STU:52K) Q1 2026 Earnings Call Highlights: Strategic Expansion and ...
-- 2026-03-16 · Power Technology · Cloudberry to acquire 50% stake in onshore wind farm in Finland
 - 2026-03-16 · Energy Monitor · Cloudberry to acquire 50% stake in onshore wind farm in Finland
+- 2026-03-16 · Power Technology · Cloudberry to acquire 50% stake in onshore wind farm in Finland
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Q3 2026 report - cloudberry.no : • The Nordics is emerging as Europe’s hub for large-scale data centers, enabled by clean electricity and a resilient grid • Local networks, stakeholder relationships, and grid expertise critical to develop sites • Cloudberry has deep in-house experti (https://www.cloudberry.no/assets/261104-Cloudberry-Clean-Energy-ASA-Q3-2026-presentation.pdf)
+- Compare Cloudberry Clean Energy ASA (52K) vs. Competitors : Find Cloudberry Clean Energy ASA Stock competitors. Compare other Stocks that are similar to 52K in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:52k/similar-stocks)
+- Secteur Cloudberry Clean Energy ASA Nasdaq Stockholm : Comparaison sectorielle Cloudberry Clean Energy ASA Producteurs indépendants dénergie renouvelable (Services aux collectivités) - Performances sectorielles CLOUD O:STO (https://www.zonebourse.com/cours/action/CLOUDBERRY-CLEAN-ENERGY-A-124007861/secteur/)
+- CLOUD  Cloudberry Clean Energy ASA Stock Overview (Norway ... : 23 hours ago · Complete Cloudberry Clean Energy ASA stock information by Barron's. View real-time CLOUD stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/cloud)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cloudberry Clean Energy - Annual report 2025 : Cloudberry – Well-positioned for the new energy reality 2025 was another year of pivotal and transformative progress for Cloudberry. We executed a series of strategic transactions, materially reshaped our portfolio, and strengthened our industrial pl (https://www.cloudberry.no/assets/Cloudberry-Clean-Energy-2025-Annual-report.pdf)
+- Reports and Presentations – Cloudberry : Cloudberry’s annual and interim financial reports and presentations, recordings of webinars and investors calls, and other documents that are considered relevant for our investors and the capital market, are listed below. (https://www.cloudberry.no/investor-relations/reports-and-presentations)
+- Cloudberry Clean Energy ASA 2026 filings — annual reports ... : All 85 regulatory filings released by Cloudberry Clean Energy ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cloudberry-clean-energy-asa/2026/)
+- Cloudberry Clean Energy Annual Report 2025 - 2025 Annual ... : Mar 27, 2026 · Cloudberry is organized in three revenue generating segments and one cost-efficient corporate segment. Our strong commitment to local communities and our integrated and responsible focus on the value chain ensure value creation and opt (https://financialfilings.com/filings/cloudberry-clean-energy-asa/annual-report/2026/33055297/)

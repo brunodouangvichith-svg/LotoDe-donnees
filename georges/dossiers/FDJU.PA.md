@@ -66,9 +66,9 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- FDJ United — Wikipédia : La Française des Jeux se trouve ainsi concurrencée par des loteries ou sociétés de paris en ligne sur Internet. (https://fr.wikipedia.org/wiki/FDJ_United)
 - FDJ United (FDJU) Comparaison des Concurrents Déclarés ... : FDJ United (FDJU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fdj-united-FDJU/concurrents)
-- FDJ United : secteur d’activité, comparables et performances ...FDJ United : Performances sectorielles - Casinos et cent : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comparaison sectorielle FDJ United Casinos et centres de jeu (https://www.abcbourse.com/marches/secteur/FDJUp)
-- FDJ United : Performances sectorielles - Casinos et centres ... : Comparaison sectorielle FDJ United Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles 1WE: (https://www.zonebourse.com/cours/action/FDJ-UNITED-112014474/secteur/)
+- FDJ United : secteur d’activité, comparables et performances ...FDJ United : Comparaison Sectorielle (Casinos et centres : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Oct 9, 2026 · Comparaison sectorielle FDJ United Casinos et  (https://www.abcbourse.com/marches/secteur/FDJUp)
 - FDJ United : Comparaison Sectorielle (Casinos et centres de ... : Oct 9, 2026 · Comparaison sectorielle FDJ United Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles FDJU:EPA (https://www.zonebourse.com/cours/action/FDJ-UNITED-75739100/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
