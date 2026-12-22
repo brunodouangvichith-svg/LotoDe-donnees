@@ -1,0 +1,36 @@
+# Note comptable : ID Logistics Group SA (IDL.PA)
+
+*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+
+**Solidité comptable : à surveiller**
+
+## Repères
+
+- Secteur : Industrials, industrie : Integrated Freight & Logistics, pays : France.
+- Chiffre d'affaires 2025 : 3 737 millions (+14,2% sur un an).
+- Résultat net 2025 : 63 millions (+18,9% sur un an).
+- EBITDA 2025 : 583 millions (+14,1% sur un an).
+- Dette nette 2025 : 200 millions (+75,4% sur un an).
+- Free cash flow 2025 : 331 millions (-14,0% sur un an).
+
+## Ratios (calculés par programme, sans IA)
+
+| Ratio | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge opérationnelle | 4.3% | 4.3% | 4.4% | 4.2% |
+| Marge nette | 1.7% | 1.6% | 1.9% | 1.5% |
+| ROE | 9.9% | 8.5% | 12.6% | 12.3% |
+| Autonomie financière (capitaux propres / actif) | 19.6% | 20.8% | 15.9% | 13.6% |
+| Conversion (flux d'exploitation / résultat net) | 7.89 | 9.09 | 8.27 | 9.03 |
+| Free cash flow / résultat net | 5.25 | 7.26 | 6.83 | 7.26 |
+| Liquidité générale | 0.86 | 0.88 | 0.78 | 0.65 |
+| Dette nette / EBITDA | 0.34 | 0.22 | 0.63 | 0.83 |
+| Goodwill / capitaux propres | 82.3% | 88.7% | 129.4% | 152.9% |
+
+## Alertes comptables
+
+- dette nette en hausse de 75% sur un an
+- liquidité générale sous 1 (0.86)
+- goodwill supérieur à la moitié des capitaux propres (82%)
+
+Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.

@@ -1,0 +1,35 @@
+# Note comptable : Bohus ASA (BOHUS.OL)
+
+*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+
+**Solidité comptable : à surveiller**
+
+## Repères
+
+- Secteur : Consumer Cyclical, industrie : Specialty Retail, pays : Norway.
+- Chiffre d'affaires 2025 : 3 588 millions (+105,1% sur un an).
+- Résultat net 2025 : 164 millions (+168,9% sur un an).
+- EBITDA 2025 : 653 millions (+240,1% sur un an).
+- Dette nette 2025 : 165 millions.
+- Free cash flow 2025 : 487 millions (+302,5% sur un an).
+
+## Ratios (calculés par programme, sans IA)
+
+| Ratio | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge opérationnelle | 9.5% | 5.7% | 6.1% | n/d |
+| Marge nette | 4.6% | 3.5% | 3.4% | n/d |
+| ROE | 15.3% | 23.6% | 21.3% | n/d |
+| Autonomie financière (capitaux propres / actif) | 27.1% | 20.4% | 22.3% | 22.6% |
+| Conversion (flux d'exploitation / résultat net) | 3.31 | 2.52 | 1.65 | n/d |
+| Free cash flow / résultat net | 2.97 | 1.98 | 1.24 | n/d |
+| Liquidité générale | 0.92 | 0.87 | 0.83 | 0.86 |
+| Dette nette / EBITDA | 0.25 | 1.03 | 1.77 | n/d |
+| Goodwill / capitaux propres | 110.7% | 31.3% | 30.6% | 28.1% |
+
+## Alertes comptables
+
+- liquidité générale sous 1 (0.92)
+- goodwill supérieur à la moitié des capitaux propres (111%)
+
+Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.

@@ -1,0 +1,35 @@
+# Note comptable : ADLPartner SA (DKUPL.PA)
+
+*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+
+**Solidité comptable : à surveiller**
+
+## Repères
+
+- Secteur : Communication Services, industrie : Advertising Agencies, pays : France.
+- Chiffre d'affaires 2025 : 243 millions (+11,5% sur un an).
+- Résultat net 2025 : 10 millions (+0,0% sur un an).
+- EBITDA 2025 : 27 millions (+8,0% sur un an).
+- Dette nette 2025 : 6 millions.
+- Free cash flow 2025 : 15 millions (-6,2% sur un an).
+
+## Ratios (calculés par programme, sans IA)
+
+| Ratio | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge opérationnelle | 6.2% | 7.3% | 8.5% | 9.4% |
+| Marge nette | 4.1% | 4.6% | 6.0% | 6.1% |
+| ROE | 33.3% | 34.5% | 35.3% | 45.8% |
+| Autonomie financière (capitaux propres / actif) | 12.5% | 12.4% | 17.2% | 13.0% |
+| Conversion (flux d'exploitation / résultat net) | 1.80 | 2.00 | 2.00 | 1.36 |
+| Free cash flow / résultat net | 1.50 | 1.60 | 1.75 | 1.09 |
+| Liquidité générale | 1.23 | 1.14 | 1.38 | 1.39 |
+| Dette nette / EBITDA | 0.22 | 0.88 | -0.08 | 0.26 |
+| Goodwill / capitaux propres | 216.7% | 196.6% | 114.7% | 129.2% |
+
+## Alertes comptables
+
+- marge opérationnelle en recul de 3.2 points sur la période
+- goodwill supérieur à la moitié des capitaux propres (217%)
+
+Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
