@@ -58,7 +58,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports – Circio : Circio Holding ASA (OSE:TRVX, to be changed to CRNA), a biotechnology company developing novel circular RNA and immunotherapy medicines. (https://www.circio.com/en/financial-reports/)
+- Circio : Nov 20, 2026 · Circio Holding ASA (OSE:TRVX, to be changed to CRNA), a biotechnology company developing novel circular RNA and immunotherapy medicines. (https://www.circio.com/en/)
+- Circio Holding ASA, CRNA:OSL profile - FT.com : 23 hours ago · Circio Holding ASA, formerly Targovax ASA, is a Norway-based company active within the healthcare sector. The Company is engaged in the biotechnology and develops ribonucleic acid (RNA) and... (https://markets.ft.com/data/equities/tearsheet/profile?s=CRNA:OSL)
+- CIRCIO HOLDING  NO0013033795  Euronext exchange Live quotesCircio Holding ASA (OSL:CRNA) Company Profile & DescriptionCi : Stock CIRCIO HOLDING ASA Common Stock NO0013033795 XOSL Oslo Børs Live Euronext quotes, realtime prices, charts and regulated news 8 hours ago · Company profile for Circio Holding ASA (OSL:CRNA) with a description, list of executives, contact details (https://live.euronext.com/en/product/equities/NO0013033795-XOSL)
 
 ## Recherche web : résultats et perspectives
 

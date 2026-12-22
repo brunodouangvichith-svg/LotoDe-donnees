@@ -60,7 +60,7 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Theraclion SA (TCLIF) Stock Competitors & Similar Stocks ... : Theraclion SA (TCLIF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/TCLIF/peers/comparison)
-- Theraclion SA, ALTHE:PAR profile - FT.com - Financial Times : Theraclion SA (ALTHE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALTHE:PAR)
+- Action Theraclion  Cours ALTHE Bourse Euronext Paris ... : 23 hours ago · Le CA par activité se répartit comme suit : - vente de consommables (52,8%) ; - vente d'équipements (28,8%) ; - prestations de services après-vente (18,4%). La grande majorité du CA est... (https://www.zonebourse.com/cours/action/THERACLION-16421462/)
 - THERACLION Cours Action ALTHE, Cotation Bourse ... - Boursorama : Le cours de l'action THERACLION ALTHE en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALTHE/)
 - Consensus des analystes Theraclion, objectif cours action ... : Découvrez le consensus Bourse des analystes financiers pour l'action Theraclion. Les derniers avis et recommandations des brokers, les objectifs de cours et les prévisions financières. (https://www.boursier.com/actions/consensus/theraclion-FR0010120402,FR.html)
 
@@ -68,5 +68,5 @@ Ratios calculés :
 
 - Annual Financial Report 2025* - theraclion.com : We have called this meeting to report on the activities of Theraclion (hereinafter the "Company") during the fiscal year ended 31 December 2025, and to submit for your approval the annual financial statements of the Company for that fiscal year. (https://www.theraclion.com/wp-content/uploads/2026/06/Theraclion_Annual-Financial-Report_2025_ENG.pdf)
 - Comptes et résultats Theraclion : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Theraclion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/theraclion-FR0010120402-comptes.html)
-- Theraclion SA (ALTHE) Annual Reports & Filings : Theraclion SA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/theraclion/)
+- Theraclion SA 2025 filings — annual reports & disclosures : All 32 regulatory filings released by Theraclion SA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/theraclion/2025/)
 - Theraclion SA (941) Chiffre d'affaires - Investing.com : Jul 3, 2025 · La performance de Theraclion en termes de chiffre d'affaires a baissé en 2020 (743,997 mille, -76,2%), 2022 (1,235 millions, -16,6%) et 2024 (830,209 mille, -54,4%) et a augmenté en 2021... (https://fr.investing.com/pro/XMUN:941/explorer/total_rev)

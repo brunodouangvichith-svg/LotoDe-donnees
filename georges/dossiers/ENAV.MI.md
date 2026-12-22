@@ -67,10 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Enav S.p.A., ENV:MUN profile - FT.com - Financial Times : 4 days ago · Enav S.p.A. (ENV:MUN) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENV:MUN)
+- Enav S.p.A., ENAV:MIL summary - FT.com - Financial TimesEnav S.p.A., ENAV:MIL profile - FT.com - Financial TimesENAV S.p : 4 days ago · Latest Enav S.p.A. (ENAV:MIL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 1 day ago · Enav SpA is an Italy-based company active in the air traffic control (ATC) indu (https://markets.ft.com/data/equities/tearsheet/summary?s=ENAV:MIL)
 - Enav S.p.A., ENAV:MIL profile - FT.com - Financial Times : 1 day ago · Enav SpA is an Italy-based company active in the air traffic control (ATC) industry. It operates three sectors: Air Navigation Services, Maintenance Services and Other Services. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENAV:MIL)
 - ENAV S.p.A. (BIT:ENAV) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for ENAV S.p.A. (BIT:ENAV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/ENAV/revenue/)
-- ENAV S.p.A. (BIT:ENAV) Stock Price, Chart & NewsENAV Stock Price (XMIL) & Analyst Rating  MorningstarENAV.MI -  Stock Pr : 4 days ago · Get the latest ENAV S.p.A. (BIT:ENAV) stock price quote with financials, statistics, dividends, charts, historical data and more. 1 day ago · ENAV SpA is an Italy-based company engaged in providing air navigation and air traffic manageme (https://stockanalysis.com/quote/bit/ENAV/)
+- ENAV Stock Price (XMIL) & Analyst Rating  MorningstarENAV.MI -  Stock Price & Latest News  ReutersENAV S.p.A.: prezzo ob : 1 day ago · ENAV SpA is an Italy-based company engaged in providing air navigation and air traffic management services. The Group operates through three segments: Air Navigation Services, Maintenance... 23 hours ago · Get Enav S.p.A. (ENAV.MI) real-t (https://www.morningstar.com/stocks/xmil/enav/quote)
 
 ## Recherche web : résultats et perspectives
 

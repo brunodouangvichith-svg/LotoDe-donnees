@@ -73,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports  Hydratec Industries : These financial publications can be accessed by clicking on the button below. This page contains the financial reports of Hydratec Industries. (https://www.hydratec.nl/en/investors/reporting/)
+- Hydratec : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Hydratec : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hydratec-NL0009391242-comptes.html)
+- Hydratec Industries NV (AMS:HYDRA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Hydratec Industries NV (AMS:HYDRA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/HYDRA/revenue/)
+- Hydratec Industries - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Hydratec Industries de 2013 à 2025 (https://companiesmarketcap.com/fr/hydratec-industries/rapports-annuels/)

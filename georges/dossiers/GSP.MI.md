@@ -64,9 +64,9 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Gas Plus Spa (GSP) Peers & Similar Stocks Comparison  ADVFN : 22 hours ago · Gas Plus Spa (GSP) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/BIT/GSP/peers-comparison)
+- Gas Plus Spa (GSP) Peers & Similar Stocks Comparison  ADVFN : 23 hours ago · Gas Plus Spa (GSP) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/BIT/GSP/peers-comparison)
+- Gas Plus SpA, GSP:MIL profile - FT.com - Financial Times : 23 hours ago · Gas Plus SpA is an Italy-based company engaged in the natural gas sector. Its activities follow the whole energy chain, including exploration and production of hydrocarbons; natural gas... (https://markets.ft.com/data/equities/tearsheet/profile?s=GSP:MIL)
 - Gas Plus S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-4006635/secteur-notations/)
-- Gas Plus SpA, GSP:MIL profile - FT.com - Financial Times : 22 hours ago · Gas Plus SpA is an Italy-based company engaged in the natural gas sector. Its activities follow the whole energy chain, including exploration and production of hydrocarbons; natural gas... (https://markets.ft.com/data/equities/tearsheet/profile?s=GSP:MIL)
 - Gas Plus S.p.A. : Performances sectorielles - Pétrole et gaz ... : Comparaison sectorielle Gas Plus S.p.A. Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles 0EMK: (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-16417999/secteur/)
 
 ## Recherche web : résultats et perspectives

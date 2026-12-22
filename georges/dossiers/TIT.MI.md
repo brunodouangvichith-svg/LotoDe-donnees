@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Taille du marché MNO des télécommunications en Italie et ... : Les services de données et d'internet représentent la plus grande part des revenus, tandis que les connexions IoT et la numérisation des entreprises stimulent la croissance incrémentale. (https://www.mordorintelligence.com/fr/industry-reports/italy-telecom-market)
-- Telecom Italia S.p.A. : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Telecom Italia S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles TIT:BIT (https://www.zonebourse.com/cours/action/TELECOM-ITALIA-S-P-A-102978/secteur-consensus/)
-- Telecom Italia S.p.A. : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Telecom Italia S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles TQI0:ETR (https://www.zonebourse.com/cours/action/TELECOM-ITALIA-S-P-A-457225/secteur-consensus/)
-- Italy Telecom MNO Market Size, Competitors & Forecast : The Italy Telecom MNO market size, aligned with IoT gains, is expected to experience momentum in sectors such as logistics, smart agriculture, and utilities, where wide-area NB-IoT coverage provides economical and battery-efficient connectivity. (https://www.researchandmarkets.com/report/italy-telecoms-market)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Telecom Italia SpA (TIT.MI) Annual Report : 22 hours ago · Telecom Italia SpA (TIT.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/tit-mi/annual-report/)
+- Telecom Italia SpA (TIT.MI) Annual Report : 23 hours ago · Telecom Italia SpA (TIT.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/tit-mi/annual-report/)
 - Résultats entreprise TELECOM ITALIA-RG, chiffre d'affaires ... : Consultez les données financières de TELECOM ITALIA-RG TIT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gTIT/)
 - Résultats entreprise TELECOM ITALIA, chiffre d'affaires (CA ... : Consultez les données financières de TELECOM ITALIA TIT Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-TIT/)
 - Telecom Italia S.p.A. publie ses résultats annuels pour l ... : Mar 11, 2026 · Le chiffre d’affaires s’établit à 14 988 millions d’euros, comparativement aux 13 884 millions d’euros de l’exercice antérieur. (https://www.zonebourse.com/actualite-bourse/telecom-italia-s-p-a-publie-ses-resultats-annuels-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fddda89f121)

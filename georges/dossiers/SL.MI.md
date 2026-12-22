@@ -66,14 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Sanlorenzo SpA (PK) (SNLRF) Publicly Disclosed Competitors ... : Sanlorenzo SpA (PK) (SNLRF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/SNLRF/competitors)
-- Sanlorenzo Spa (SL) Publicly Disclosed Competitors ... - ADVFN : Sanlorenzo Spa (SL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/SL/competitors)
-- Sanlorenzo SpA (PK) (SNLRF) Comparaison des Concurrents ... : Sep 25, 2026 · Sanlorenzo SpA (PK) (SNLRF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SNLRF/concurrents)
-- Sanlorenzo SpA (SL) Capitalisation - Investing.com : Oct 31, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Sanlorenzo SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/BIT:SL/explorer/marketcap)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Investors - sanlorenzoyacht.com : In our investors section, you’ll find easy access to financial results, insights into our business model and an overview of our outlook. Sanlorenzo S.p.A. welcomes investors who wish to join a distinctive, long-term growth journey. (https://www.sanlorenzoyacht.com/en/investors)
-- Sanlorenzo S.p.A. publie ses résultats annuels pour l ... : Mar 10, 2026 · Sanlorenzo S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/sanlorenzo-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fddda81ff24)
 - Sanlorenzo -Annual Report 2025 - financialfilings.com : Mar 27, 2026 · It gives me great pleasure to share with you the 2025 results of the Sanlorenzo Group, a year that once again confirmed the enduring strength of our brand and the consistency with which we execute our vision. (https://financialfilings.com/filings/sanlorenzo/annual-report/2026/33063555/)
 - Sanlorenzo 2026 filings — annual reports & disclosures : Jul 31, 2026 · All 235 regulatory filings released by Sanlorenzo in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/sanlorenzo/2026/)
+- Sanlorenzo S.p.A. publie ses résultats annuels pour l ... : Mar 10, 2026 · Sanlorenzo S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/sanlorenzo-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fddda81ff24)

@@ -63,9 +63,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de AQUALIS  Similarweb : Voir les performances de AQUALIS en mai 2026, analyser l'état des actions et la situation financière de AQUALIS, découvrir les principaux concurrents de AQUALIS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/aqualisco.com/)
-- Concurrents de AQUALIS - FranceEnvironnement : Concurrents potentiels de AQUALIS Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à AQUALIS. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/aqualis-400031937/concurrents)
 - Aqualis ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Aqualis ASA (AQUA). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/AQUALIS-ASA-17491259/finances-segments/)
-- Aqualis ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Aqualis ASA Services liés au pétrole (Energie) - Performances sectorielles AQUA: (https://www.zonebourse.com/cours/action/AQUALIS-ASA-17491259/secteur-notations/)
+- Concurrents de AQUALIS - FranceEnvironnement : Concurrents potentiels de AQUALIS Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à AQUALIS. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/aqualis-400031937/concurrents)
+- Aqualis ASA : Comparaison Sectorielle (Services liés au ... : Aug 25, 2026 · Comparaison sectorielle Aqualis ASA Services liés au pétrole (Energie) - Performances sectorielles AQUAo: (https://www.zonebourse.com/cours/action/AQUALIS-ASA-111966881/secteur-revisions/)
 
 ## Recherche web : résultats et perspectives
 

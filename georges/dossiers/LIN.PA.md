@@ -64,8 +64,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Linedata Services SA (LIN) Publicly Disclosed Competitors ... : Linedata Services SA (LIN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/LIN/competitors)
 - Linedata Services SA (0F2S) Comparaison des Concurrents ... : Oct 7, 2026 · Linedata Services SA (0F2S) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0F2S/concurrents)
+- Linedata Services SA (LIN) Peers & Similar Stocks Comparison ... : Linedata Services SA (LIN) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/LIN/peers-comparison)
 - Linedata Services : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/LINp)
 - Linedata’s Competitors, Revenue, Number of ... - Owler : Linedata is a France-based financial technology firm that offers services such as data analytics and fund accounting for the financial sector. Linedata’s primary competitors include SS&C Advent, Charles River Systems, SimCorp and 30 more. (https://www.owler.com/company/linedata)
 
@@ -73,5 +73,5 @@ Ratios calculés :
 
 - Résultats annuels 2025  Linedata : Feb 11, 2026 · Le Groupe a réalisé en 2025 un chiffre d’affaires de 169,6 M€, en diminution de 7,7% en données publiées et de 6,1% en organique. L’incident cyber intervenu en août 2025 a ralenti le rythme des nouveaux projets et concentré l’attention (https://fr.linedata.com/resultats-annuels-2025)
 - Rapports Financiers Annuels - Linedata : Accueil Relations investisseurs Informations réglementées Rapports Financiers Annuels (https://fr.linedata.com/relations-investisseurs/informations-reglementees/rapports-financiers-annuels)
-- Investor Relations - Linedata : Annual Financial Results Linedata Group 2025 Consolidated Accounts Download Investors Presentation First-Half 2026 Results (in French) Download (https://www.linedata.com/investor-relations)
 - 2025 Annual Results - linedata.com : Neuilly-sur-Seine, 11 February 2026 - The Board of Directors of Linedata (LIN:FP), the global solutions and outsourcing services provider to the investment management and credit finance industries, closed the 2025 financial statements on February 10, (https://www.linedata.com/sites/default/files/2026-02/Linedata+-+PR+2025+Annual+Results.pdf)
+- Investor Relations - Linedata : Annual Financial Results Linedata Group 2025 Consolidated Accounts Download Investors Presentation First-Half 2026 Results (in French) Download (https://www.linedata.com/investor-relations)

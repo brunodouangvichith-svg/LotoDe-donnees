@@ -60,9 +60,9 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents potentiels de GENFIT : Concurrents potentiels de GENFIT Découvrez les entreprises qui peuvent aussi proposer des prestations de Pharmacologie, similaires à GENFIT. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas (https://www.francebiotechnologies.fr/entreprise/genfit-loos/concurrents)
-- Genfit S.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GENFIT-S-A-56358429/secteur-notations/)
+- Genfit — Wikipédia : Genfit est une société de biotechnologie française 2. Ses recherches et essais cliniques, dans les domaines des maladies cardio-vasculaires et des maladies du foie, notamment d'origine métabolique 3, n'ont pas permis, depuis 1999, la mise sur le marc (https://fr.wikipedia.org/wiki/Genfit)
 - Genfit (GNFT) Comparaison des Concurrents Déclarés ... : Genfit (GNFT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/genfit-GNFT/concurrents)
+- Genfit SA, GNFT:PAR profile - FT.com - Financial Times : 1 day ago · Genfit SA (GNFT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GNFT:PAR)
 - Homepage - Genfit : Today, GENFIT focuses on Acute on-chronic Liver Failure (ACLF) and associated conditions such as acute decompensation (AD) and hepatic encephalopathy (HE). It develops therapeutic assets which have complementary mechanisms of action, selected to addr (https://www.genfit.com/)
 
 ## Recherche web : résultats et perspectives

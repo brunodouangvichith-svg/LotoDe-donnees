@@ -60,11 +60,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Analyse & Aperçu des parts de marché de VALBIOTIS  Similarweb : Voir les performances de VALBIOTIS en avril 2026, analyser l'état des actions et la situation financière de VALBIOTIS, découvrir les principaux concurrents de VALBIOTIS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/valbiotis.com/)
+- Les marques concurrente de Valbiotis : La marque Valbiotis, fondée en 2014 (France), fait partie de notre Top 50 Croissance Web Biotechnologie, a 1738 marques concurrentes. Valbiotis est une marque de la société VALBIOTIS, cotée à la bourse de Paris. Le code ISIN de VALBIOTIS (numéro mond (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-valbiotis-40000008877-fr0013254851/marques-concurrentes/)
+- Valbiotis : secteur d’activité, comparables et performances ...Valbiotis SA, ALVAL:PAR profile - FT.com - Financial Time : Valbiotis évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché (https://www.abcbourse.com/marches/secteur/ALVALp)
+- Valbiotis SA, ALVAL:PAR profile - FT.com - Financial Times : 4 days ago · Valbiotis SA (ALVAL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALVAL:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 Perspectives 2026 : Valbiotis anticipe une poursuite de l'accélération de la dynamique commerciale au cours de l'exercice 2026, qui devrait également intégrer les premiers revenus attendus à l'international, via la co-entreprise en Chine et l'accord de distribution au M (https://investisseurs.valbiotis.com/wp-content/uploads/2026/03/CP-Valbiotis-RA-FR-OK.pdf)
-- Rapport financier annuel - investisseurs.valbiotis.com : La société vise un chiffre d’affaires supérieur à 25 M€ adossé à un EBITDA positif pour 2027, et pour 2030 : franchissement du cap des 100 M€ de chiffre d’affaires, dont au moins 30% à l’international, assorti d’une marge d’EBITDA dans une fourchette (https://investisseurs.valbiotis.com/wp-content/uploads/2026/03/Valbiotis_Rapport_Annuel_2025.pdf)
-- Comptes et résultats Valbiotis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Valbiotis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valbiotis-FR0013254851-comptes.html)
-- Société VALBIOTIS : Chiffre d'affaires, statuts, extrait d ... : VALBIOTIS à PERIGNY (17180) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/valbiotis-800297194)
+- recherche indisponible (No results found.)

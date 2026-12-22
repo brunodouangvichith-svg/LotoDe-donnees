@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Abivax — Wikipédia : Abivax est une société de biotechnologie cotée à la bourse de Paris. Ses recherches et essais cliniques exploitent le système immunitaire afin de développer des nouveaux traitements contre les maladies inflammatoires, les maladies virales et le cance (https://fr.wikipedia.org/wiki/Abivax)
-- Abivax - Wikipedia : Abivax SA is a clinical stage biotechnology company focused on developing innovative treatments that harness the body’s natural regulatory mechanisms to modulate the immune response in patients with chronic inflammatory diseases. (https://en.wikipedia.org/wiki/Abivax)
-- Investor Relations  Abivax : Dec 14, 2026 · Abivax is a clinical-stage biotechnology company focused on developing therapeutics that harness the body’s natural regulatory mechanisms to stabilize the immune response in patients with chronic inflammatory diseases. (https://ir.abivax.com/investor-relations)
-- ABIVAX Cours Action ABVX, Cotation Bourse Euronext Paris ... : Le cours de l'action ABIVAX ABVX en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPABVX/)
+- ABIVAX Société Anonyme : Comparaison Sectorielle (Recherche biotechnologique et médicale - Autres) par Révisions des Est : Comparaison sectorielle ABIVAX Société Anonyme Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles 2X10: 
+- ABIVAX Société Anonyme (ENXTPA:ABVX) - Stock Analysis - Simply Wall St : October 20, 2026 - Research ABIVAX Société Anonyme's (ENXTPA:ABVX) fundamentals, past performance, valuation, dividends and more. 
+- Document d'Enregistrement Universel 2023  Abivax : May 4, 2023 - Les fusions et acquisitions dans les secteurs · pharmaceutique et biotechnologique peuvent avoir pour effet de concentrer encore plus de ressources sur un · nombre plus… 
+- Document d'enregistrement universel 2020  Abivax : Néanmoins pour ces derniers marchés, le potentiel de · développement est tel que l’arrivée de nouveaux concurrents est probable. 
 
 ## Recherche web : résultats et perspectives
 
+- ABIVAX Société Anonyme: Prévisions et Estimations des Analystes  ABVX  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 9,7; 2022: 0,1; 2023: 4,6; 2024: 12,5; 2025: 4,6; 2026: 88,04; 2027: 71,93; 2028: 338,6 
 - Données financières ABIVAX Société Anonyme (ABVX.PA) : Le chiffre d'affaires 2024 de la société ABIVAX Société Anonyme est de 10.79 M (EUR), en augmentation de 133.54%. 
 - ABIVAX Société Anonyme au capital de 634.542,05 euros : ABTECT-2 sur le traitement d’induction de la RCH prévue au troisième trimestre 2025. Société Anonyme au capital de 634.542,05 euros · Siège social : 7-11 Boulevard Haussmann 
-- ABIVAX Société Anonyme: Prévisions et Estimations des Analystes  ABVX  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 9,7; 2022: 0,1; 2023: 4,6; 2024: 12,5; 2025: 4,6; 2026: 3,678; 2027: 71,87; 2028: 339,2 
 - Abivax : comptes, chiffre d'affaires, résultat net et bilan : September 24, 2026 - Le chiffre d'affaires consolidé s'établit à 0 k€. Le résultat net s'établit à -336 M€ (-90,7 % vs 2024). 

@@ -65,14 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Foncière Volta - Foncière Volta : Foncière Volta est une société foncière cotée sur Euronext à Paris (compartiment C), ayant bénéficié en mars 2008 de l'apport des Sociétés WGS, Criquet et Saint Martin. (https://www.foncierevolta.com/)
-- Foncière VOLTA: Actionnaires Dirigeants et Profil Société ... : 22 hours ago · Foncière VOLTA: Présentation de la société Foncière VOLTA, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées ... (https://www.zonebourse.com/cours/action/FONCIERE-VOLTA-5360/societe/)
+- Foncière Volta - Foncière Volta : Foncière Volta est une société foncière cotée sur Euronext à Paris (compartiment C), ayant bénéficié en mars 2008 de l'apport des Sociétés WGS, Criquet et Saint Martin. Au 31 décembre 2024, son patrimoine est évalué par des experts indépendants à plu (https://www.foncierevolta.com/)
 - Fonciere Volta SA, SPEL:PAR profile - FT.com : 5 days ago · Fonciere Volta SA (SPEL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SPEL:PAR)
-- Action - Foncière Volta : 5 days ago · Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/bourse/action.html)
+- Foncière Volta (FR0000053944): price, analysis, analyst ... : 23 hours ago · Cette page centralise les principales données de marché et financières de Foncière Volta : le cours de Bourse, la variation, la valorisation, le dividende, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/en/stocks/fonciere-volta-FR0000053944.html)
+- Foncière Volta - Informations réglementées : Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/information-financiere/informations-reglementees.html)
 
 ## Recherche web : résultats et perspectives
 
-- Foncière Volta - Documents : Nov 13, 2026 · Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/information-financiere/documents.html)
 - Comptes et résultats Foncière Volta : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Foncière Volta : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-volta-FR0000053944-comptes.html)
+- Foncière Volta - Documents : Nov 13, 2026 · Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/information-financiere/documents.html)
 - Foncière Volta - Information Financière : Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/information-financiere/?annee=2025)
 - Société FONCIERE VOLTA : Chiffre d'affaires, statuts, extrait ... : FONCIERE VOLTA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fonciere-volta-338620834)

@@ -67,12 +67,9 @@ Ratios calculés :
 
 - Analyse Cellularline de la part de marché pour septembre 2026 : Voir les performances de Cellularline en septembre 2026, analyser l'état des actions et la situation financière de Cellularline, découvrir les principaux concurrents de Cellularline, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/cellularline.com/)
 - Cellularline S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Cellularline S.p.A. Détaillants de téléphones mobiles (Consommation cyclique) - Performances sectorielles CELL:BIT (https://www.zonebourse.com/cours/action/CELLULARLINE-S-P-A-34281604/secteur-valorisation/)
+- Cellularline - 14 Competitors and alternatives in Jul 2024 ... : Jul 29, 2024 · How many competitors does Cellularline have? Cellularline has 16 competitors, of which 14 are active, 3 are funded and 1 have exited. (https://tracxn.com/d/companies/cellularline/__VeciBGLFmBziEPrIykc1nOjrKE4LLX6NL9ROYtoLNjI/competitors)
 - Top Cellularline Competitors and Alternatives  Craft.co : Cellularline's main competitors include Helukabel, Prysmian Australia, United Avionics and Ripley Tools. Compare Cellularline to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/cellularline/competitors)
-- Analyse & Aperçu des parts de marché de Celio  Similarweb : Voir les performances de Celio en novembre 2026, analyser l'état des actions et la situation financière de Celio, découvrir les principaux concurrents de Celio, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/celio.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports and Presentations - Cellularline : Nov 6, 2026 · May Financial Reports Cellularline S.p.A.  Published: 07 May 2026 CELLULARLINE GROUP -Q1 2026 Financial Results Presentation (https://investors.cellularlinegroup.com/en/reports/)
-- Société CELLULARLINE SPA : Chiffre d'affaires, statuts ... : Feb 22, 2019 · Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que CELLULARLINE SPA applique soit différente. (https://www.pappers.fr/entreprise/cellularline-spa-849189964)
-- Cellularline 2026 filings — annual reports & disclosures : All 77 regulatory filings released by Cellularline in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cellularline/2026/)
-- Cellularline (BIT:CELL) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Cellularline S.p.A. (BIT:CELL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CELL/revenue/)
+- recherche indisponible (No results found.)

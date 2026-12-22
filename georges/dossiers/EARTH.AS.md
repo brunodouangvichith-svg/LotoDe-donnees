@@ -59,11 +59,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Green Earth Group N.V. (EARTH) Stock Price Today - WSJ : View the latest Green Earth Group N.V. (EARTH) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/NL/XAMS/EARTH)
-- EARTH.NL  Green Earth Group N.V. Company Profile ... : Company profile for Green Earth Group N.V. including key executives, insider trading, ownership, revenue and average growth rates. View detailed EARTH.NL description & address. (https://www.wsj.com/market-data/quotes/NL/XAMS/EARTH/company-people)
-- GREEN EARTH GROUP  NL0009169515  Euronext exchange Live quotes : Stock GREEN EARTH GROUP N.V. Common Stock NL0009169515 XAMS Euronext Amsterdam Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NL0009169515-XAMS/market-information)
+- Green Earth Group NV (EARTH) Peers & Similar Stocks ... - ADVFN : Green Earth Group NV (EARTH) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/EARTH/peers-comparison)
+- Business Segments Green Earth Group N.V. - MarketScreener.com : Understand how activity and revenue gets distributed for Green Earth Group N.V. (EARTH). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/GREEN-EARTH-GROUP-N-V-6434/finances-segments/)
 - Green Earth Group NV, EARTH:AEX profile - FT.com : 4 days ago · Green Earth Group NV, formerly DGB Group NV, is a Netherlands-based Company that operates as an environmental and sustainable commodities enterprise that integrates nature restoration with... (https://markets.ft.com/data/equities/tearsheet/profile?s=EARTH:AEX)
+- Green Earth Group N.V. (EARTH) Stock Price Today - WSJ : View the latest Green Earth Group N.V. (EARTH) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/NL/XAMS/EARTH)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Green Earth  Financial reports : The Green Earth annual reports and publication archive, with information about our financial performance since 2016 in carbon market and carbon finance. (https://www.green.earth/financial-reports)
+- Comptes et résultats Green Earth Group : chiffre d'affaires ... : Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Green Earth Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/dgb-group-n-v-NL0009169515-comptes.html)
+- Green Earth publishes audited 2025 annual report and convenes AGM : Apr 30, 2026 · This press release contains statements that could be construed as forward-looking statements, including about the financial position of Green Earth, the results it achieved and the business (es) it runs. (https://www.green.earth/press-releases/green-earth-publishes-audited-2025-annual-report-and-convenes-agm)
+- Green Earth Group NV 2026 filings — annual reports ... : All 9 regulatory filings released by Green Earth Group NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/dgb-group-nv/2026/)

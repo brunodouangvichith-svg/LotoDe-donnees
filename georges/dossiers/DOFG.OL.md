@@ -66,10 +66,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - DOF ASA - Wikipedia : Founded in 1981, the DOF Group is a global offshore services company combining asset ownership and project engineering to deliver integrated services to the offshore energy sector. (https://en.wikipedia.org/wiki/DOF_ASA)
+- DOF ASA — Wikipédia : DOF ASA est une compagnie maritime norvégienne cotée en bourse créée en 1981 à Austevoll. Le siège social est à Storebø et la société opère dans les segments offshore et sous-marin en génie maritime. (https://fr.wikipedia.org/wiki/DOF_ASA)
 - Action DOF Group ASA  Cours DOFG Bourse Oslo Bors - Zonebourse : 1 day ago · DOF Group ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action DOF Group ASA  DOFG  NO0012851874  Oslo... (https://www.zonebourse.com/cours/action/DOF-GROUP-ASA-155689952/)
 - Investor relations  DOF Group ASA : Delivering trust & confidence. Presenting key information for DOF's financial performance, including investor news and announcements. DOF Group ASA is the parent company for: DOF Subsea AS, Norskan Offshore Ltda, DOF Rederi AS, & DOF Management AS. (https://www.dof.com/investor-relations)
-- DOF Group ASA : Comparaison sectorielle par Notation ... : Principaux concurrents ... Services et équipements liés au pétrole - Autres Bourse Actions (https://www.zonebourse.com/cours/action/DOF-GROUP-ASA-167578576/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Key figures  DOF : Dec 8, 2026 · Discover key financial figures for DOF, offering a snapshot of the company’s performance, profitability, and growth indicators. (https://www.dof.com/shareholder-information/key-figures)
+- DOF Group ASA – Annual Report 2025 : Apr 8, 2026 · The Board of Directors of DOF Group ASA ("DOF") has approved the annual accounts for 2025. The Integrated Annual Report for 2025 in PDF and European Single Electronic Format (ESEF) are attached to this release and available at DOF's web (https://www.dof.com/news/dof-group-asa---annual-report-2025)
+- DOF Group ASA - Q3 2026 Financial Report : Based on the audited consolidated annual accounts of the former DOF ASA for the period from 2016-2021 and DOF Group ASA for 2022. Historical figures (2016-2022) are adjusted using the average USD/NOK rates. 157 owned vessels, 9 vessels hired in and 1 (https://cdn.prod.website-files.com/629f1b36bee3b058907852a0/6af558ea5b8d71d3def35728_DOF+Group+ASA+Financial+Report+Q3+2026.pdf)
+- DOF Group ASA Financial Report Q1 2026 : Q1 2026 financial report for DOF Group ASA will be presented on 22 May 2026. A webcast will be held at 14:00 (CET) and will be available on the Company website: www.dof.com. (https://files.dof.com/documents/6a0fe3b8ea2fb2b82bbd9f5d_DOF-Group-ASA-Financial-Report-Q1-2026.pdf)

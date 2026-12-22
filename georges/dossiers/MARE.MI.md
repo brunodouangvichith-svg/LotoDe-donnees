@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Mare Group S.p.A. : Comparaison Sectorielle de la ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Valorisations sectorielles (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-valorisation/)
 - Mare Group S.p.A. : Comparaison Sectorielle (Services et ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Consensus sectoriel (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-consensus/)
-- Mare Group — High-technology engineering : Founded in 2001, Mare Group is a high-technology engineering company active in sectors that are strategic for business competitiveness, national security and technological sovereignty: Aerospace & Defence, Industry & Transportation, Infrastructure &  (https://www.maregroup.it/en/)
-- Investor Relations - Mare Group : 4 days ago · In 2001 he was among the founding partners of Mare Group S.p.A., a company providing innovative technologies and services to small, medium and large enterprises and to the public administration. (https://www.maregroup.it/en/investor-relations)
+- Mare Group S.p.A. : Comparaison Sectorielle de la ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Valorisations sectorielles (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-valorisation/)
+- Mare Group (BIT:MARE) Revenue - Stock Analysis : 7 hours ago · Current and historical revenue information for Mare Group S.p.A. (BIT:MARE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/MARE/revenue/)
+- Mare Group S.p.A.: Financial Data Forecasts Estimates and ... : Mar 27, 2025 · Mare Group S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Mare Group S.p.A. Stock  MARE  IT0005588626 (https://www.marketscreener.com/quote/stock/MARE-GROUP-S-P-A-170520600/finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Mare Nostrum : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Mare Nostrum : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/mare-nostrum-FR0013400835-comptes.html)
+- Résultats entreprise MARE GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de MARE GROUP MARE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMARE/)
+- Résultats entreprise MARE GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de MARE GROUP IT0005588626 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005588626/)
+- Information réglementée - Mare Nostrum : Résultats annuels 2021 : Promesses tenues et retour à la profitabilité nette anticipé dès 2022 – 1er trimestre 2022 supérieur aux performances historiques – Ambition 2024 confirmée d’un CA de 240 M€ (https://www.mare-nostrum.eu/finances/information-reglementee/)

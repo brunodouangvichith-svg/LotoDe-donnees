@@ -54,9 +54,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse Banca Profilo S.p.A de la part de marché pour juin 2026 : Voir les performances de Banca Profilo S.p.A en juin 2026, analyser l'état des actions et la situation financière de Banca Profilo S.p.A, découvrir les principaux concurrents de Banca Profilo S.p.A, son empreinte numérique et bien plus encore - Cliqu (https://www.similarweb.com/fr/company/bancaprofilo.it/)
-- Banca Profilo S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banca Profilo S.p.A. Banques privées (Services Financiers) - Performances sectorielles PROm: (https://www.zonebourse.com/cours/action/BANCA-PROFILO-S-P-A-111962726/secteur-notations/)
 - Banca Profilo S.p.A. : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Banca Profilo S.p.A. Banques privées (Services Financiers) - Performances sectorielles PRO:BIT (https://www.zonebourse.com/cours/action/BANCA-PROFILO-S-P-A-76221/secteur-consensus/)
-- Banca Profilo SPA (0FP9) Comparaison des Concurrents Déclarés ... : Banca Profilo SPA (0FP9) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0FP9/concurrents)
+- Banca Profilo S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banca Profilo S.p.A. Banques privées (Services Financiers) - Performances sectorielles PROm: (https://www.zonebourse.com/cours/action/BANCA-PROFILO-S-P-A-111962726/secteur-notations/)
+- Banca Profilo Competitors  Companies like Banca Profilo : View Banca Profilo's top competitors like BNP Paribas Personal Investors, Banca IMI, and Banca Mediolanum. (https://rocketreach.co/banca-profilo-competitors_b5c67f5ef42e0c81)
 
 ## Recherche web : résultats et perspectives
 

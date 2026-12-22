@@ -69,7 +69,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Vow ASA 2026 filings — annual reports & disclosures : All 42 regulatory filings released by Vow ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vow-asa/2026/)
 - Vow ASA publie ses résultats annuels pour l'exercice clos au ... : Feb 25, 2026 · Vow ASA a publié ses résultats financiers pour l'exercice clos au 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 1 034,2 millions de NOK... (https://www.zonebourse.com/actualite-bourse/vow-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cd8db81f724)
+- Vow ASA 2026 filings — annual reports & disclosures : All 42 regulatory filings released by Vow ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vow-asa/2026/)
 - Vow ASA (OSL:VOW) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Vow ASA (OSL:VOW) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VOW/revenue/)
 - Vow ASA (VOW) Annual Reports & Filings  FinancialFilings : Vow ASA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/vow-asa/)

@@ -61,7 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Compare New Amsterdam Invest NV (NAI) vs. Competitors - TipRanks : Find New Amsterdam Invest NV Stock competitors. Compare other Stocks that are similar to NAI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:nai/similar-stocks)
+- New Amsterdam Invest NV (NAI) Peers & Similar Stocks ... - ADVFN : New Amsterdam Invest NV (NAI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/NAI/peers-comparison)
+- New Amsterdam Invest NV, NAI:AEX profile - FT.com : 1 day ago · New Amsterdam Invest N.V. is a Netherlands-based operational company that is active in real estate industry. The Company is not active in the field of research and development. The... (https://markets.ft.com/data/equities/tearsheet/profile?s=NAI:AEX)
+- New Amsterdam Invest NV, NAI:AEX summary - FT.com : 23 hours ago · Latest New Amsterdam Invest NV (NAI:AEX) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=NAI:AEX)
 
 ## Recherche web : résultats et perspectives
 

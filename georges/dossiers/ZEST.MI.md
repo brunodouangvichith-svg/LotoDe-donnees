@@ -57,8 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Zest  Similarweb : Voir les performances de Zest en avril 2026, analyser l'état des actions et la situation financière de Zest, découvrir les principaux concurrents de Zest, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/zest.ai/)
+- Zest S.p.A.: Shareholders Board Members Managers and Company ... : Oct 31, 2010 · Zest SpA, formerly known as LVenture Group SpA, is an Italy-based company engaged in the financial industry. The Company focuses on acceleration of startups and acquiring shares in entities operating primarily in the Information Techno (https://www.marketscreener.com/quote/stock/ZEST-S-P-A-16441330/company/)
+- Meilleures alternatives et concurrents de 10 Zest dans 2026  G2 : Trouvez des applications gratuites et payantes de premier plan similaires à Zest pour vos besoins en Logiciel d'analyse de contenu. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/zest-is-zest/competitors/alternatives)
+- ZEST  Zest S.p.A. Stock Overview (Italy: Milan)  Barron's : Zest SpA is a holding company, which engages in venture capital sector. It focuses on digital technology startups and manages startup accelerator LUISS EnLabs. The firm also provides... (https://www.barrons.com/market-data/stocks/zest?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Zest S.p.A. (DM) Chiffre d'affaires - Investing.com : Jun 22, 2025 · Le minimum en termes de chiffre d'affaires pour Zest sur les 5 dernières années a été atteint en décembre 2020 à 2,612 millions. La performance de Zest en termes de chiffre d'affaires... (https://fr.investing.com/pro/XMIL:DM/explorer/total_rev)
+- Société ZEST (505294157) : Chiffre d'affaires, statuts ... : Aug 18, 2026 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/zest-505294157)
+- Résultats entreprise ZEST, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ZEST ZEST MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gZEST/)
+- Zest SpA (ZEST) Chiffre d'affaires - Investing.com : Dec 31, 2021 · Le minimum en termes de chiffre d'affaires pour Zest sur les 5 dernières années a été atteint en décembre 2021 à 3,21 millions. La chiffre d'affaires de Zest a augmenté au cours de... (https://fr.investing.com/pro/BIT:ZEST/explorer/total_rev)

@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Fope Competitors and Alternatives  Craft.co : Fope's main competitors include Chrono24, Balenciaga, Watchmaster and Worthy. Compare Fope to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/fope-srl/competitors)
 - Fope Competitors and Alternatives - Owler : Fope's top competitors include Cartier, Repossi and Damiani. See the full list of Fope alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/fope/competitors)
+- Top Fope Competitors and Alternatives  Craft.co : Fope's main competitors include Chrono24, Balenciaga, Watchmaster and Worthy. Compare Fope to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/fope-srl/competitors)
 - Compare FOPE S.p.A. (FPE) vs. Competitors - TipRanks : Find FOPE S.p.A. Stock competitors. Compare other Stocks that are similar to FPE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:fpe/similar-stocks)
 - Fope S.p.A.: Shareholders Board Members Managers and Company ... : Dec 31, 2004 · Business description: Fope S.p.A. Fope SpA is an Italy-based company engaged in the fashion industry. The Company designs, manufactures and markets jewelry. Its product's portfolio encompasses bracelets, necklaces, rings, earrings and  (https://www.marketscreener.com/quote/stock/FOPE-S-P-A-32089782/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fope 2026 filings — annual reports & disclosures : Jun 9, 2026 · All 57 regulatory filings released by Fope in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fope/2026/)
+- Fope : chiffre d'affaires préliminaire annuel de 93,6 ... : Jan 15, 2026 · Profil Société Fope SpA est une société basée en Italie qui opère dans le secteur de la mode. La société conçoit, fabrique et commercialise des bijoux. (https://www.zonebourse.com/actualite-bourse/fope-chiffre-d-affaires-preliminaire-annuel-de-93-6-millions-eur-ce7e58d9dd8bf320)
+- Fope SpA (FPE.MI) Annual Report, Segments & Filings : Nov 26, 2026 · Fope SpA (FPE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/fpe-mi/annual-report/)
+- Résultats entreprise FOPE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FOPE FPE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gFPE/)

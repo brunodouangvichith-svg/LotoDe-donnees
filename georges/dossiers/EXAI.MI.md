@@ -62,9 +62,9 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Expert.ai S.p.A. (EXSPF) Stock Competitors & Similar Stocks ...EXAI  Expert.AI S.p.A. Stock Overview (Italy: Milan)  Bar : Expert.ai S.p.A. (EXSPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 22 hours ago · Complete Expert.AI S.p.A. stock information by Barron's. View real-time (https://seekingalpha.com/symbol/EXSPF/peers/comparison)
-- EXAI  Expert.AI S.p.A. Stock Overview (Italy: Milan)  Barron's : 22 hours ago · Complete Expert.AI S.p.A. stock information by Barron's. View real-time EXAI stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/exai?countrycode=it)
+- Expert.ai S.p.A. (EXSPF) Stock Competitors & Similar Stocks ...Financial Reports - expert.aiEXAI  Expert.AI S.p.A. Stock : Expert.ai S.p.A. (EXSPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sep 30, 2026 · Expert.ai Group Half Year Report 2026 – IFRS (Italian) 23 hours ago · C (https://seekingalpha.com/symbol/EXSPF/peers/comparison)
 - Financial Reports - expert.ai : Sep 30, 2026 · Expert.ai Group Half Year Report 2026 – IFRS (Italian) (https://www.expert.ai/investors/financial-reports/)
+- EXAI  Expert.AI S.p.A. Stock Overview (Italy: Milan)  Barron's : 23 hours ago · Complete Expert.AI S.p.A. stock information by Barron's. View real-time EXAI stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/exai?countrycode=it)
 - EXPERT.AI SPA Company Profile  ROVERETO, TRENTO ... : Find company research, competitor information, contact details & financial data for EXPERT.AI SPA of ROVERETO, TRENTO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.expertai_spa.ec5fba8c44d02f4bea3f9fa77725e851.html)
 
 ## Recherche web : résultats et perspectives

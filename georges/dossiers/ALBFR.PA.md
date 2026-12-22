@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Sidetrade Competitors & Alternatives 2026 - Gartner : Learn more about the top Sidetrade competitors & alternatives. Read the latest reviews and find the best Invoice-to-Cash Applications (Transitioning to Accounts Receivable Solutions) software. (https://www.gartner.com/reviews/market/invoice-to-cash-applications/vendor/sidetrade/alternatives)
-- Sidetrade’s Competitors, Revenue, Number of Employees ... : Sidetrade is a France-based SaaS platform that provides solutions such as credit risk management and business intelligence reporting for sectors including retail and finance. Sidetrade’s primary competitors include InvoiceCloud, HighRadius, Axway and (https://www.owler.com/company/sidetrade)
-- Sidetrade (ALBFR) Peers & Similar Stocks Comparison  ADVFN : Sidetrade (ALBFR) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALBFR/peers-comparison)
-- Sidetrade S.A.: Actionnaires Dirigeants et Profil Société ... : Feb 22, 2000 · Sidetrade S.A. est une entreprise IA native dédiée à l'Order-to-Cash (O2C) qui redéfinit la manière dont les organisations sécurisent et accélèrent leurs flux de trésorerie. Sa plateforme ... (https://www.zonebourse.com/cours/action/SIDETRADE-S-A-3033378/societe/)
+- Action Sidetrade - Guide bourse complet : 15. Dans quel type de portefeuille peut-on mettre l'action Sidetrade ? 16. Sidetrade : Ses principaux concurrents 
+- Sidetrade - Market Share, Competitor Insights in Accounts Receivable : The top three of Sidetrade’s competitors in the Accounts Receivable category are Resolve with 53.03%, NetSuite with 9.43%, Xero with 6.86% market share. 
+- Sidetrade : secteur d’activité, comparables et performances boursières  ABC Bourse : Sidetrade évolue au sein du secteur Logiciels et services informatiques. Sidetrade et son secteur d’activité en bourse : comparaison avec les sociétés du secteur Biens personnels… 
+- Sidetrade’s Competitors, Revenue, Number of Employees, Funding, Acquisitions & News - Owler Company Profile : …intelligence reporting for sectors including retail and finance. Sidetrade’s primary competitors include InvoiceCloud, HighRadius, Axway and 14 more. 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Résultats annuels 2025 - sidetrade.com : Sur l'exercice 2025, Sidetrade enregistre un chiffre d'affaires consolidé de 61,4 M€, en progression de +14% à taux de change constant (+12% en données publiées). (https://www.sidetrade.com/wp-content/uploads/2026/03/PR_2025_Results_FR.pdf)
+- AR Automation and Cash Collection: Résultats annuels 2025 ... : Mar 30, 2026 · Sur l’exercice 2025, Sidetrade enregistre un chiffre d’affaires consolidé de 61,4 M€, en progression de + 14% à taux de change constant (+12% en données publiées). (https://www.sidetrade.com/fr/news/resultats-annuels-2025/)
+- Comptes et résultats Sidetrade : chiffre d'affaires, résultat ... : Dec 14, 2026 · Retrouvez les comptes consolidés IFRS de Sidetrade : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sidetrade-FR0010202606-comptes.html)
+- Sidetrade SA publie ses résultats annuels pour l'exercice ... : Apr 23, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 61,42 millions d'euros, contre 54,98 millions d'euros un an plus tôt. Le résultat net s'est établi à 9,02 millions d'euros,... (https://www.zonebourse.com/actualite-bourse/sidetrade-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59dfdf88f520)

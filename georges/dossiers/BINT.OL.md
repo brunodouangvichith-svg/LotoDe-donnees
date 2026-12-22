@@ -61,11 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bevest ASA : Performances sectorielles - Développement de l ... : Jun 26, 2026 · Comparaison sectorielle Bevest ASA Développement de l'immobilier de bureau (Immobilier) - Performances sectorielles BINT: (https://www.zonebourse.com/cours/action/BEVEST-ASA-6368884/secteur/)
+- Bevest ASA, BINT:OSL profile - FT.com - Financial Times : 1 day ago · Bevest ASA (BINT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BINT:OSL)
+- Bevest ASA : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Bevest ASA Développement de l'immobilier de bureau (Immobilier) - Performances sectorielles BINTO:STO (https://www.zonebourse.com/cours/action/BEVEST-ASA-61747399/secteur-finances/)
+- Bevest ASA (OSL:BINT) Statistics & Valuation Metrics : 1 day ago · Detailed statistics for Bevest ASA (OSL:BINT) stock, including valuation metrics, financial numbers, share information and more. (https://stockanalysis.com/quote/osl/BINT/statistics/)
 
 ## Recherche web : résultats et perspectives
 
-- BEVEST à Quint-fonsegrives  Chiffre d'Affaires, Statuts : Pierre Brisebois est Président de SAS de la société BEVEST. Chiffre d'affaires 79.25 K € 2024 · Effectif NC - Marge brute -56.61 K € 2024 
-- Action Bevest ASA  Cours BINT Bourse Oslo Bors - Zonebourse Suisse : Bevest ASA est une société d'investissement et de portefeuille industrielle basée en Norvège, qui privilégie une approche axée sur la détention à long… 
-- Bevest ASA (LON:0N0L) Stock Price & Overview : Get the latest Bevest ASA (LON:0N0L) stock price quote with financials, statistics, dividends, charts, historical data and more. 
-- Bouvet ASA: Prévisions et Estimations des Analystes  BOUV  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 695; 2022: 3 085; 2023: 3 526; 2024: 3 921; 2025: 3 912; 2026: 3 970; 2027: 4 278; 2028: 4… 
+- Reports and presentations - ir.bevest.com : Creating value for society and owners BEVEST is a committed and responsible owner with a long-term perspective. We invest in companies operating in the industrial manufacturing, seafood and real estate sectors. (https://ir.bevest.com/reports-and-presentations)
+- Bevest ASA (BINT) Chiffre d'affaires - Investing.com : Dec 31, 2020 · Le maximum en termes de chiffre d'affaires pour Bevest sur les 5 dernières années a été atteint en décembre 2023 à 409 millions. La performance de Bevest en termes de chiffre d'affaires... (https://fr.investing.com/pro/OB:KMCP/explorer/total_rev)
+- Bevest ASA 2026 filings — annual reports & disclosures : All 50 regulatory filings released by Bevest ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kmc-properties-asa/2026/)
+- Bevest ASA (OSL:BINT) Revenue - Stock Analysis : Dec 4, 2026 · Current and historical revenue information for Bevest ASA (OSL:BINT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BINT/revenue/)

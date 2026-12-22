@@ -64,7 +64,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats IDI : chiffre d'affaires, résultat net ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'IDI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/idi-FR0000051393-comptes.html)
+- Comptes et résultats IDI : chiffre d'affaires, résultat net ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'IDI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/idi-FR0000051393-comptes.html)
 - Résultats entreprise IDI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IDI IDIP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPIDIP/)
 - Société IDI (328479753) : Chiffre d'affaires, statuts ... : Feb 7, 2022 · Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. IDI. (https://www.pappers.fr/entreprise/idi-328479753)
 - Idi - Le Groupe IDI est un spécialiste du capital ... : Dec 16, 2020 · Capitaux propres consolidés : 462 M€. 3 investissements et une cession réalisés depuis le 1er janvier 2020. Capacité d'investissement de 131 M€ au 01/09/2020. IDI : Information financière trimestrielle - 3ème trimestre 2019. Hausse de  (https://www.idi.fr/en/investors/regulated-information)

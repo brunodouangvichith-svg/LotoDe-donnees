@@ -66,9 +66,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Odfjell SE (0J78) Comparaison des Concurrents Déclarés ... : Odfjell SE (0J78) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J78/concurrents)
-- Odfjell SE : Comparaison sectorielle de la santé financière ... : Sep 18, 2026 · Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles O7F1:FRA (https://www.zonebourse.com/cours/action/ODFJELL-SE-3009993/secteur-finances/)
 - Odfjell SE : Comparaison Sectorielle (Pétroliers) par ... : Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles ODFO:STO (https://www.zonebourse.com/cours/action/ODFJELL-SE-61747346/secteur-consensus/)
-- Our organization  Odfjell : Organization Odfjell SE is the ultimate parent company of the Odfjell Group, consisting of Odfjell Tankers, Odfjell Terminals and other subsidiaries/joint ventures. (https://www.odfjell.com/about/our-organization/)
+- Odfjell SE : Comparaison sectorielle de la santé financière ... : Sep 18, 2026 · Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles O7F1:FRA (https://www.zonebourse.com/cours/action/ODFJELL-SE-3009993/secteur-finances/)
+- Odfjell SE Peers & Key Competitors - GlobalData : Discover information and data insights on Odfjell SE key competitors and market peers. (https://www.globaldata.com/company-profile/odfjell-se/competitors/)
 
 ## Recherche web : résultats et perspectives
 

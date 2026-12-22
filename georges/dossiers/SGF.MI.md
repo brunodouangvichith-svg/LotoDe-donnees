@@ -71,7 +71,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Société SOGEFI S.P.A. : Chiffre d'affaires, statuts, extrait ... : Oct 4, 2026 · Activité : organisation et coordination de processus de fabrication des filiales françaises du groupe Sogefi. La cartographie est vide. Comment contacter SOGEFI S.P.A. ? Cette entreprise s'est opposée à l'utilisation de ses données à de (https://www.pappers.fr/entreprise/sogefi-spa-812247146)
-- Société SOGEFI (378972970) : Chiffre d'affaires, statuts ... : SOGEFI à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sogefi-378972970)
-- Résultats entreprise SOGEFI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOGEFI SO MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSO/)
-- Sogefi S.p.A. (GEF) Chiffre d'affaires - Investing.com : Nov 30, 2026 · La performance de Sogefi en termes de chiffre d'affaires a baissé en 2023 (1,04 milliards, -32,6%), 2024 (1,022 milliards, -1,7%) et 2025 (984,8 millions, -3,7%) et a augmenté en 2021... (https://fr.investing.com/pro/XFRA:GEF/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

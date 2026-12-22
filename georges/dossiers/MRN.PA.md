@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Mersen  Chiffres Clés  CA  EBITDA  marge : Découvrez une sélection de chiffres clés et d'indicateurs financiers du Groupe Mersen. (https://www.mersen.com/fr/investisseurs/chiffres-cles)
+- Publications - Mersen : Dec 14, 2026 · Mersen développe des solutions sur- mesure et fournit des produits clés à ses clients pour répondre aux nouveaux défis technologiques qui façonneront le monde de demain. (https://www.mersen.com/fr/groupe/publications/resultats)
+- Comptes et résultats Mersen : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Mersen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mersen-FR0000039620-comptes.html)
+- Key Figures  Mersen : Download the Excel file Corporate documents Mersen 2025 Key Figures xlsx - 16.64 KB  Apr. 7, 2026 Mersen, Energy to innovate Find out more about us (https://us.mersen.com/en/investors/key-figures)

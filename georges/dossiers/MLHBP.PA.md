@@ -56,14 +56,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- investors  Hoteles BESTPRICE : Invest in Hoteles BESTPRICE. STOCK EURONEXT. Hoteles BESTPRICE is a new hotel chain that breaks into the hotel restaurant market with an innovative, unique, exclusive and very attractive concept for all our guests in terms of value for money and for  (https://hotelesbestprice.com/en/investors/)
 - Hoteles Bestprice SA (MLHBP) Peers & Similar Stocks ... - ADVFN : Nov 29, 2026 · Hoteles Bestprice SA (MLHBP) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/MLHBP/peers-comparison)
+- investors  Hoteles BESTPRICE : Invest in Hoteles BESTPRICE. STOCK EURONEXT. Hoteles BESTPRICE is a new hotel chain that breaks into the hotel restaurant market with an innovative, unique, exclusive and very attractive concept for all our guests in terms of value for money and for  (https://hotelesbestprice.com/en/investors/)
 - HOTELES BESTPRICE  ES0105664009  Euronext exchange Live quotes : Nov 12, 2026 · Stock HOTELES BESTPRICE Common Stock ES0105664009 XMLI Euronext Access Paris Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/ES0105664009-XMLI)
 - Hoteles BESTPRICE SA (MLHBP) PER - Investing.com : Mar 17, 2025 · Plus de 2.490 entreprises ont été prises en compte dans cette analyse, et 2.395 avaient des valeurs significatives. Le PER moyen des entreprises dans Secteur est de 9,7x avec un écart-type de... (https://fr.investing.com/pro/ENXTPA:MLHBP/explorer/pe_ltm)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Hoteles BestPrice : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Hoteles BestPrice : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/hoteles-bestprice-ES0105664009-comptes.html)
-- investors  Hoteles BESTPRICE : Hoteles BESTPRICE is a new hotel chain that breaks into the hotel restaurant market with an innovative, unique, exclusive and very attractive concept for all our guests in terms of value for money and for the investment community due to the high inte (https://hotelesbestprice.com/en/investors/)
-- Hoteles BESTPRICE : résultats, chiffre d'affaires et PER : Consultez les données financières de Hoteles BESTPRICE (EPA MLHBP) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/mlhbp-hoteles-bestprice/finances)
-- Chiffre d'affaires et résultat Hoteles Bestprices, comptes ... : Consultez les comptes détaillés de la société Hoteles Bestprices. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/hoteles-bestprices-ES0105664009,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

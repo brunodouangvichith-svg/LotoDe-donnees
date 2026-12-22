@@ -67,7 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- JENSEN-GROUP Competitors  Companies like JENSEN-GROUP : View JENSEN-GROUP's top competitors like Alliance Pressure Washing and Striping, Diversey Nederland, and Ecolab. (https://rocketreach.co/jensen-group-competitors_b5cfca83f42e0a64)
+- Top Jensen Group Competitors and Alternatives  Craft.co : Jensen Group's main competitors include Bailey Pottery Equipment, Systems & Space, Inada USA and Delta Plus Group. Compare Jensen Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/jensen-group/competitors)
+- Relations investisseurs - jensen-group.com : We have operations in 23 countries and distribution in more than 50 countries. The JENSEN-GROUP, listed on Euronext Brussels, assists heavy-duty laundries worldwide to provide quality textile services economically. (https://www.jensen-group.com/fr/relations-investisseurs/)
+- Jensen-Group’s Competitors, Revenue, Number of Employees ... : Jensen-Group is a Switzerland-based holding company that operates businesses offering automated laundry technology solutions for the commercial sector across the globe. Jensen-Group’s primary competitors include Pellerin Milnor, Alliance Laundry Syst (https://www.owler.com/company/jensen-group)
 
 ## Recherche web : résultats et perspectives
 

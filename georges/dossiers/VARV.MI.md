@@ -63,4 +63,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bilanci e relazioni – VESCOVINI GROUP : Jun 30, 2026 · Per la trasmissione e stoccaggio delle Informazioni Regolamentate, la Società si avvale del sistema di 1INFO-SDIR, gestito da Computershare S.p.A. con sede legale in via L. Mascheroni 19, Milano e autorizzato da CONSOB. (https://www.sbe-varvit.com/it/investor-relations/bilanci-e-relazioni/)
+- SBE-Varvit 2026 filings — annual reports & disclosures : All 51 regulatory filings released by SBE-Varvit in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sbe-varvit/2026/)
+- SBE-Varvit Investor Relations — Annual Reports & Filings ... : SBE-Varvit investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sbe-varvit/)
+- Sbe - Varvit - Societa' Per Azioni: Financial Data Forecasts ... : Mar 21, 2024 · Sbe - Varvit - Societa' Per Azioni: Forcasts, revenue, earnings, analysts expectations, ratios for Sbe - Varvit - Societa' Per Azioni Stock  VARV  IT0005568461 (https://www.marketscreener.com/quote/stock/SBE-VARVIT-SOCIETA-PER-AZ-161745377/finances/)

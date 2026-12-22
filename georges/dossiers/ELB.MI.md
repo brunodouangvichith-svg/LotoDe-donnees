@@ -55,13 +55,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Edgelab (ELB) Comparaison des Concurrents Déclarés ... : Edgelab (ELB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ELB/concurrents)
-- EdgeLab S.p.A. : Performances sectorielles - Machines et ... : Machines et équipements industriels - Autres Bourse Actions Action ELB Secteur EdgeLab S.p.A. (https://www.zonebourse.com/cours/action/EDGELAB-S-P-A-180619537/secteur/)
-- Meilleures alternatives et concurrents de 10 EdgeLab ... - G2 : Les évaluateurs explorant EdgeLab Laboratory Information Management System considèrent souvent aussi ces options très bien notées dans la même catégorie de logiciels. Dans la plupart des cas, les utilisateurs comparent les alternatives en fonction de (https://www.g2.com/fr/products/edgelab-laboratory-information-management-system/competitors/alternatives)
+- Edgelab SpA - Company Profile and News - Bloomberg Markets : Dec 11, 2026 · Edgelab S.P.A. provides marine and underwater technology solutions. The Company develops autonomous underwater vehicles, underwater robotics, marine technologies, and sensors. (https://www.bloomberg.com/profile/company/ELB:IM)
+- Our history - Edgelab : Recognizing a market demand for a more compact, cost-effective, and lightweight AUV, EdgeLab introduced U_Tracker®, positioning itself among the pioneering companies worldwide to address this need. (https://www.edgelab.eu/our-history/)
 - EdgeLab S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle EdgeLab S.p.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ELB:BIT (https://www.zonebourse.com/cours/action/EDGELAB-S-P-A-180619537/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations - Edgelab : Oct 4, 2026 · Welcome to the EdgeLab Investor Relations section. This area is designed to efficiently and transparently meet the informational needs of the entire financial community. (https://www.edgelab.eu/investorrelations/)
+- Société EDGELAB (811003763) : Chiffre d'affaires, statuts ... : Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/edgelab-811003763)
 - EdgeLab S.p.A. 2026 filings — annual reports & disclosures ... : All 6 regulatory filings released by EdgeLab S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/edgelab-spa/2026/)
 - Résultats entreprise EDGELAB, chiffre d'affaires (CA) et ... : Consultez les données financières de EDGELAB ELB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gELB/)
-- Société EDGELAB (811003763) : Chiffre d'affaires, statuts ... : Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/edgelab-811003763)

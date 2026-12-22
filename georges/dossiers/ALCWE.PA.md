@@ -64,7 +64,7 @@ Ratios calculés :
 - Charwood Energy : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALCWEp)
 - CHARWOOD ENERGY GROUP - Energy solutions : An integrated and independent French player offering industrials, communities and agriculturalists tailor-made, decarbonised energy solutions from biomass recovery. (https://charwood.energy/en/)
 - Investors - CHARWOOD ENERGY : By the end of 2021, Charwood Energy had already completed more than a hundred projects for third parties, representing a cumulative installed capacity of more than 54 MW and over 26 km of heating networks for several prestigious industrial companies  (https://charwood.energy/en/investors/)
-- CHARWOOD ENERGY Cours Action ALCWE, Cotation ... - Boursorama : Le cours de l'action CHARWOOD ENERGY ALCWE en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALCWE/)
+- Charwood Energy (EPA:ALCWE) Stock Price, Chart & NewsCHARWOOD ENERGY Cours Action ALCWE, Cotation ... - BoursoramaPerfor : 4 days ago · Get the latest Charwood Energy SA (EPA:ALCWE) stock price quote with financials, statistics, dividends, charts, historical data and more. Le cours de l'action CHARWOOD ENERGY ALCWE en temps réel sur Boursorama : historique de la cotation (https://stockanalysis.com/quote/epa/ALCWE/)
 
 ## Recherche web : résultats et perspectives
 

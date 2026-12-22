@@ -55,14 +55,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Dedem S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Dedem S.p.A. Services à la personne - Autres (Consommation non cyclique) - Performances sectorielles DDM:BIT (https://www.zonebourse.com/cours/action/DEDEM-S-P-A-192456048/secteur-valorisation/)
 - Dedem S.p.A. Competitors  Companies like Dedem S.p.A. : View Dedem S.p.A.'s top competitors like Arredo3, Atlas Concorde, and Azzurra Ceramica S.p.A. (https://rocketreach.co/dedem-spa-competitors_b5ed272ff42e7e65)
+- Dedem S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Dedem S.p.A. Services à la personne - Autres (Consommation non cyclique) - Performances sectorielles DDM:BIT (https://www.zonebourse.com/cours/action/DEDEM-S-P-A-192456048/secteur-valorisation/)
 - Dedem SpA (DDM) Peers & Similar Stocks Comparison  ADVFN : Dedem SpA (DDM) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/BIT/DDM/peers-comparison)
-- Dedem S.p.A.: Sector comparison by Surperformance© Rating : Sector comparison Dedem S.p.A. Other Personal Services (Consumer Non-Cyclicals) - Sector performance DDM:BIT (https://www.marketscreener.com/quote/stock/DEDEM-S-P-A-192456048/sector-ratings/)
+- Dedem SpA (DDM) Chiffre d'affaires - Investing.com : Jul 24, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à Dedem SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/BIT:DDM/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
 - Dedem SpA 2026 filings — annual reports & disclosures : All 14 regulatory filings released by Dedem SpA in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/dedem-spa/2026/)
 - Résultats entreprise DEDEM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de DEDEM DDM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDDM/)
-- Dedem S.p.A. publie ses résultats pour le semestre clos le 30 ... : Oct 1, 2026 · Sur la période, le chiffre d’affaires de l’entreprise s’est établi à 59,72 millions d’euros, contre 49,76 millions d’euros un an plus tôt. Les produits se sont élevés à 61,85 millions d’euros,... (https://www.zonebourse.com/actualite-bourse/dedem-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ddadd88f223)
 - Dedem SpA (DDM) Annual Reports & Filings  FinancialFilings : Dedem SpA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/dedem-spa/)
+- Dedem S.p.A. publie ses résultats pour le semestre clos le 30 ... : Oct 1, 2026 · Sur la période, le chiffre d’affaires de l’entreprise s’est établi à 59,72 millions d’euros, contre 49,76 millions d’euros un an plus tôt. Les produits se sont élevés à 61,85 millions d’euros,... (https://www.zonebourse.com/actualite-bourse/dedem-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ddadd88f223)

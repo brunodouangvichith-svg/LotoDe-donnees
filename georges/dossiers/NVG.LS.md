@@ -73,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Report 2024 - The Navigator Company : 23 hours ago · The Navigator Company presents its Annual Report, highlighting its activity and performance during 2024. (https://thenavigatorcompany.com/en/investors/annual-report-2023/)
+- The Navigator Company : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de The Navigator Company : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/the-navigator-comp-PTPTI0AM0006-comptes.html)
+- THE NAVIGATOR COMPANY SA : Chiffre d'affaires, statuts ...Société NAVIGATOR COMPANY : Chiffre d'affaires, statuts ...Soc : Jan 1, 2017 · THE NAVIGATOR COMPANY SA à 2901-861 SETUBAL () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. Oct 19, 2026 · NAVIGATOR COMPANY à NOGENT-SUR-MARNE (94 (https://www.pappers.fr/entreprise/the-navigator-company-sa-824296008)
+- Société NAVIGATOR COMPANY : Chiffre d'affaires, statuts ... : Oct 19, 2026 · NAVIGATOR COMPANY à NOGENT-SUR-MARNE (94130) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/navigator-company-999446842)

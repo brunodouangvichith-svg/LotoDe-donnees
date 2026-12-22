@@ -56,10 +56,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de UniCredit  Similarweb : Voir les performances de UniCredit en mars 2024, analyser l'état des actions et la situation financière de UniCredit, découvrir les principaux concurrents de UniCredit, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/unicreditbank.rs/)
-- Unicredit Spa (UCG) Publicly Disclosed Competitors ... - ADVFN : Unicredit Spa (UCG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/UCG/competitors)
-- Analyse UniCredit Bank de la part de marché pour avril 2026 : Voir les performances de UniCredit Bank en avril 2026, analyser l'état des actions et la situation financière de UniCredit Bank, découvrir les principaux concurrents de UniCredit Bank, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/unicreditbank.ba/)
+- UniCredit Competitors & Alternatives (2026) - ZoomInfo : Compare UniCredit competitors and alternatives. Explore top Pan-European Commercial Banking tools, key differences, features, and use cases to find the best fit. (https://www.zoominfo.com/competitors/unicredit/343980640)
 - UniCredit S.p.A. : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle UniCredit S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles UCG:SWX (https://www.zonebourse.com/cours/action/UNICREDIT-S-P-A-33364081/secteur-consensus/)
+- Analyse UniCredit Bank de la part de marché pour avril 2026 : Voir les performances de UniCredit Bank en avril 2026, analyser l'état des actions et la situation financière de UniCredit Bank, découvrir les principaux concurrents de UniCredit Bank, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/unicreditbank.ba/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Report - UniCredit : Explore UniCredit’s Annual Reports and Accounts: key financial results, strategic progress, sustainability achievements and insights into our performance across all geographies. (https://www.unicreditgroup.eu/en/investors/annual-report.html)
+- Group Results - UniCredit : Nov 9, 2026 · Presentation of the UniCredit's consolidated financial statements. Join the live streaming or download presentation, press releases and audio webcast about Group results. (https://www.unicreditgroup.eu/en/investors/financial-reporting/group-results.html)
+- Résultats entreprise UNICREDIT, chiffre d'affaires (CA) et ... : Consultez les données financières de UNICREDIT UCG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gUCG/)
+- Société UNICREDIT : Chiffre d'affaires, statuts, extrait d ... : Jan 1, 2000 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés (https://www.pappers.fr/entreprise/unicredit-428760847)

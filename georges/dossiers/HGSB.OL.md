@@ -50,11 +50,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Haugesund Sparebank Alternatives, Competitors - CB Insights : Haugesund Sparebank 's top competitors include Spar Nord, Flekkefjord Sparebank, and Sparebanken More. Spar Nord offers a range of personal banking services and financial products. The bank provides home financing solutions, digital banking tools, an (https://www.cbinsights.com/company/haugesund-sparebank/alternatives-competitors)
+- Haugesund Sparebank : Comparaison Sectorielle de la ... : Comparaison sectorielle Haugesund Sparebank Banques commerciales (Services Financiers) - Performances sectorielles Y7I:FRA (https://www.zonebourse.com/cours/action/HAUGESUND-SPAREBANK-194611594/secteur-valorisation/)
+- Haugesund Sparebank : Performances sectorielles - Banques ... : Comparaison sectorielle Haugesund Sparebank Banques commerciales (Services Financiers) - Performances sectorielles HGSB: (https://www.zonebourse.com/cours/action/HAUGESUND-SPAREBANK-172239629/secteur/)
+- Haugesund Sparebank: Sector Comparison (Commercial Banks) by ... : Sector comparison Haugesund Sparebank Commercial Banks (Financials) - Sector performance Y7I:FRA (https://www.marketscreener.com/quote/stock/HAUGESUND-SPAREBANK-194676259/sector-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Haugesund Sparebank 2026 filings — annual reports ... : All 238 regulatory filings released by Haugesund Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/haugesund-spb/2026/)
 - Haugesund Sparebank 2025 filings — annual reports ... : All 124 regulatory filings released by Haugesund Sparebank in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/haugesund-spb/2025/)
+- Haugesund Sparebank (OSL:HGSB) Revenue - Stock Analysis : Nov 23, 2026 · Current and historical revenue information for Haugesund Sparebank (OSL:HGSB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HGSB/revenue/)
 - Haugesund Sparebank (HGSB) Chiffre d'affaires - Investing.com : La chiffre d'affaires de Haugesund Sparebank a augmenté au cours de chacun des 5 derniers exercices financiers de 257,9 millions en 2019 à 372,1 millions en 2023. (https://fr.investing.com/pro/XOSL:HGSB/explorer/total_rev)
-- Haugesund Sparebank (HGSB) Compte de résultats : Vous trouverez sur cette page les comptes de résultats (bilan/résultat net) de Haugesund Sparebank, présentant les performances financières de l'entreprise pour ses activités hors... (https://fr.investing.com/equities/haugesund-sparebank-income-statement)

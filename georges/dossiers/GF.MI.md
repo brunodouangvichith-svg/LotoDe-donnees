@@ -60,12 +60,9 @@ Ratios calculés :
 
 - Home - Generalfinance : Generalfinance provides flexible services to address a company’s issues related to credits, that can also involve clients and suppliers. (https://generalfinance.eu/)
 - GENERALFINANCE  IT0005144784  Euronext exchange Live quotes : Stock GENERALFINANCE Common Stock IT0005144784 MTAA Euronext Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005144784-MTAA)
-- Generalfinance S.p.A.: Actionnaires Dirigeants et Profil ... : Oct 23, 1990 · GeneralFinance SpA est une société basée en Italie et active dans le secteur financier. La société est spécialisée dans les services destinés à la résolution des problèmes de crédit des... (https://www.zonebourse.com/cours/action/GENERALFINANCE-S-P-A-140214411/societe/)
+- Generalfinance Spa (GF) Comparaison des Pairs et Actions ... : Generalfinance Spa (GF) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/GF/comparaison-des-pairs)
 - GeneralFinance SpA (GF) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à GeneralFinance SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/BIT:GF/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- Generalfinance_Release of the annual financial report a : Mar 14, 2024 · Generalfinance_Release of the annual financial report and documentation Published: 14 March 2024 Download your copy Previous Press Release Next Press Release (https://investors.generalfinance.it/en/press-releases/generalfinancerelease-of-the-annual-financial-report-and-documentation/)
-- Generalfinance 2026 filings — annual reports & disclosures : All 134 regulatory filings released by Generalfinance in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/generalfinance/2026/)
-- Generalfinance - Rapports annuels - CompaniesMarketCap.com : Generalfinance S.p.A. est une société d'affacturage italienne basée à Milan. Elle finance des petites et moyennes entreprises en difficulté en rachetant leurs créances ou en leur avançant des fonds. C'est un intermédiaire financier supervisé, présent (https://companiesmarketcap.com/fr/generalfinance/rapports-annuels/)
-- Résultats financiers - Generali : Nov 15, 2024 · Nouveau record pour le chiffre d’affaires et le résultat opérationnel de Generali France en 2025, confirmant la solidité de sa trajectoire à un an du lancement du plan Boost 2027 (https://presse.generali.fr/resultats-financiers.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

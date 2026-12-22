@@ -64,7 +64,7 @@ Ratios calculés :
 - Roctool SA, ALROC:PAR profile - FT.com - Financial Times : Dec 9, 2026 · Roctool SA (ALROC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALROC:PAR)
 - Roctool S.A.: Actionnaires Dirigeants et Profil Société ... : 4 days ago · Le CA par marché se répartit comme suit : automobile (62%), produits de grande consommation (13%), industrie (11%), aéronautique et spatial (7%), produits de beauté (5%), électronique (1%) et ... (https://www.zonebourse.com/cours/action/ROCTOOL-S-A-14912735/societe/)
 - Action Roctool S.A.  Cours ALROC Bourse Euronext Paris ... : Dec 11, 2026 · Le CA par marché se répartit comme suit : automobile (62%), produits de grande consommation (13%), industrie (11%), aéronautique et spatial (7%), produits de beauté (5%), électronique (1%) et... (https://www.zonebourse.com/cours/action/ROCTOOL-S-A-14912735/)
-- Roctool S.A. Research & Ratings  ALROC  Barron's : 4 days ago · Roctool S.A. research and ratings by Barron's. View ALROC revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/alroc/research-ratings?countrycode=fr)
+- Roctool (FR0010523167): price, analysis, analyst consensus ... : 2 days ago · Cette page centralise les principales données de marché et financières de Roctool : le cours de Bourse, la variation, la valorisation, le calendrier financier, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/en/stocks/roctool-FR0010523167.html)
 
 ## Recherche web : résultats et perspectives
 

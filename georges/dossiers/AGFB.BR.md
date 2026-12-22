@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Agfa-Gevaert Competitors and Alternatives  Craft.co : Agfa-Gevaert's main competitors include GE Global Research, Siemens Healthineers, Eastman Kodak and Konica Minolta. Compare Agfa-Gevaert to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/agfa-gevaert/competitors)
-- Agfa-Gevaert NV (AFGVF) Stock Competitors & Similar Stocks ... : Agfa-Gevaert NV (AFGVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/AFGVF/peers/comparison)
-- Agfa Gevaert NV (EM) (AFGVF) Publicly Disclosed ... - ADVFN : Agfa Gevaert NV (EM) (AFGVF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/AFGVF/competitors)
-- Agfa-Gevaert NV : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Agfa-Gevaert NV (AGE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse. (https://www.zonebourse.com/cours/action/AGFA-GEVAERT-NV-441421/finances-segments/)
+- Données boursières Agfa-Gevaert: prix, objectif de cours  Bourse24.be : Année: 2021; Chiffre d'affaires: 1,760; Total du secteur: 358,235; Part de marché: 0.49 % 
+- Agfa-Gevaert NV (Equipement et technologie médicale de pointe - Autres) : Comparaisons des Dividendes & Rendements : 28/09 · Electronics for Imaging, Inc. Marché Fermé - Euronext Bruxelles 17:55:00 09/10/2026 · Varia. 5j. · Varia. 1 janv. 
+- Agfa-Gevaert NV Peers & Key Competitors - GlobalData : Competitor comparison: United States of America · No. of employees · Discover information and data insights on Agfa-Gevaert NV key competitors and market peers. 
+- Agfa-Gevaert (DB:AGE) - Analyse des actions - Simply Wall St : September 18, 2026 - Recherchez les fondamentaux de Agfa-Gevaert (DB:AGE), les performances passées, l'évaluation, les dividendes et plus encore. 
 
 ## Recherche web : résultats et perspectives
 
-- Agfa-Gevaert : comptes, chiffre d'affaires, résultat net et bilan : 4 weeks ago - Le chiffre d'affaires recule de 4,6 %, à 1,09 Md€ contre 1,14 Md€ sur l'exercice précédent. 
-- Résultats entreprise AGFA-GEVAERT, chiffre d'affaires (CA) et bilan AGFA-GEVAERT AGFB Euronext Bruxelles - Boursorama : Milliers EUR: Chiffre d'affaires; 12.22: 1 857 000; 12.23: 1 150 000; 12.24: 1 138 000; 12.25: 1 086 000 
-- Agfa-Gevaert (BE0003755692): price, analysis, analyst consensus and financial data : October 19, 2026 - Chiffre d'affaires IFRS; Annuels 2025: 1,1 Md€ 
-- Données financières Agfa-Gevaert NV (AGFB.BR) : Le chiffre d'affaires 2025 de la société Agfa-Gevaert NV est de 1.09 Mrd (EUR), en diminution de -4.57%. 
+- Agfa-Gevaert Annual Report 2025 2520 : Agfa HealthCare also received the 1 Best in KLAS award for its Vendor Neutral Archive (VNA), enabling healthcare providers to simplify their IT landscape and support enterprise-wide image access and collab-oration through a unified multimedia archive (https://www.agfa.com/corporate/wp-content/uploads/sites/2/2026/04/Agfa_AnnualReport25_ONLINE_.pdf)
+- Comptes et résultats Agfa-Gevaert : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Agfa-Gevaert : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/agfa-gevaert-BE0003755692-comptes.html)
+- Agfa-Gevaert Annual Report 2025 - Annual financial report (HTML) : Apr 10, 2026 · Agfa-Gevaert NV (Company number 0404.021.727, Register of Legal Entities Antwerp) is a listed company under Belgian law, incorporated on June 10, 1964. The registered office of the Company is located at Septestraat 27, 2640 Mortsel, Be (https://financialfilings.com/filings/agfa-gevaert-nv/annual-report/2026/33976359/)
+- AGFB.BE  Agfa-Gevaert N.V. Annual Income Statement - WSJRésultats entreprise AGFA-GEVAERT, chiffre d'affaires (CA) et .. : Agfa-Gevaert N.V. annual income statement. View AGFB.BE financial statements in full, including balance sheets and ratios. Consultez les données financières de AGFA-GEVAERT AGE Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et t (https://www.wsj.com/market-data/quotes/BE/XBRU/AGFB/financials/annual/income-statement)

@@ -63,14 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Ateme - Wikipedia : Ateme has been listed on the Paris Euronext market since 2014 and in November 2020 it acquired Anevia, a provider of OTT and IPTV software solutions. In 2023, Ateme earned €100 million in revenues, of which more than 90% outside its home market. (https://en.wikipedia.org/wiki/Ateme)
 - Ateme (ATEME) Publicly Disclosed Competitors Comparison  ADVFN : Ateme (ATEME) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ATEME/competitors)
+- Investisseur - Ateme : Pour compléter notre technologie de pointe, ATEME est partenaire de fleurons technologiques comme Intel, Apple et Microsoft dans le but de créer les meilleures solutions de diffusion vidéo. ATEME est un membre actif de groupes et organisations comme  (https://www.ateme.com/fr/investisseurs/)
 - Documents financiers - Ateme : Recevez gratuitement par email toute l'information financière d'ATEME en vous inscrivant ici. (https://www.ateme.com/fr/documents-financiers/)
-- Financial Documents - Ateme : Financial Documents of Ateme. If you would like to receive free financial information about ATEME, register here. (https://www.ateme.com/investor/financial-documents/)
-- Ateme : Performances sectorielles - Communications et réseaux ... : Comparaison sectorielle Ateme Communications et réseaux - Autres (Technologie) - Performances sectorielles ATEME:EPA (https://www.zonebourse.com/cours/action/ATEME-16917716/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Documents financiers - Ateme : Recevez gratuitement par email toute l'information financière d'ATEME en vous inscrivant ici. (https://www.ateme.com/fr/documents-financiers/)
 - Financial Documents - Ateme : Financial Documents of Ateme. If you would like to receive free financial information about ATEME, register here. (https://www.ateme.com/investor/financial-documents/)
 - Ateme : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Les comptes 2025 d'Ateme marquent un retour à la profitabilité après un exercice déficitaire. Le chiffre d'affaires progresse de 2,2 %, à 96 M€ contre 94 M€ sur l'exercice précédent. Retour à un résultat net part du Groupe positif de 950  (https://www.ideal-investisseur.fr/actions/ateme-FR0011992700-comptes.html)
-- ATEME Annual Report 2025 (Apr 15, 2026) - financialfilings.com : Apr 15, 2026 · Grâce à cette dynamique, Ateme génère chaque année environ 100 % de son chiffre d'affaires de l'année précédente avec sa base de clients existants, tandis que la croissance provient de nouveaux clients. (https://financialfilings.com/filings/ateme/annual-report/2026/34587072/)
+- Résultats entreprise ATEME, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ATEME ATEME Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPATEME/)

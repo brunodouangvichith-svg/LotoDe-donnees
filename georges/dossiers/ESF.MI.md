@@ -62,14 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Edil San Felice - 2026 Company Profile & Team - Tracxn : Jun 1, 2026 · Explore Edil San Felice's in-depth company profile, including leadership and competitors. (https://tracxn.com/d/companies/edil-san-felice/__Pf4404ucGA6fYSZ4N_9eob-0QiO49OeKxpJDgzJ972A)
-- Edil San Felice S.P.A. (ESF) Stock Competitors & Similar ... : Find Edil San Felice S.P.A. Stock competitors. Compare other Stocks that are similar to ESF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:esf/similar-stocks)
-- Secteur Edil San Felice S.p.A. - Zonebourse.com : Comparaison sectorielle Edil San Felice S.p.A. Construction d'autoroutes et ponts (Valeurs industrielles) - Performances sectorielles ESF:BIT (https://www.zonebourse.com/cours/action/EDIL-SAN-FELICE-S-P-A-159683293/secteur/)
-- Edil San Felice SpA Societa Benefit, ESF:MIL profile - FT.com : 1 day ago · Edil San Felice SpA Societa Benefit (ESF) is an Italy-based Company engaged in the Highway & Bridge Construction Industry. The Firm is engaged in the construction (new work, reconstruction,... (https://markets.ft.com/data/equities/tearsheet/profile?s=ESF:MIL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Statements and Periodic Reports - Edil San Felice : Sicurezza stradale, edilizia, servizi ambientali. Dal 1979, Edil San Felice è specializzata nella realizzazione di opere edilizie e bonifiche ambientali. (https://www.edilsanfelice.it/investor-relations/financial-statements-and-periodic-reports/)
 - Résultats entreprise EDIL SAN FELICE, chiffre d'affaires (CA ... : Consultez les données financières de EDIL SAN FELICE ESF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gESF/)
+- Financial Statements and Periodic Reports - Edil San Felice : Sicurezza stradale, edilizia, servizi ambientali. Dal 1979, Edil San Felice è specializzata nella realizzazione di opere edilizie e bonifiche ambientali. (https://www.edilsanfelice.it/investor-relations/financial-statements-and-periodic-reports/)
 - Edil San Felice SpA 2026 filings — annual reports & disclosures : All 29 regulatory filings released by Edil San Felice SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/edil-san-felice-spa/2026/)
-- Edil San Felice SpA Investor Relations — Annual Reports ... : Dec 31, 2025 · Edil San Felice SpA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/edil-san-felice-spa/)
+- Edil San Felice S.p.A. publie ses résultats pour l'exercice ... : Mar 27, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 52,45 millions d'euros, contre 39,23 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/edil-san-felice-s-p-a-publie-ses-resultats-pour-l-exercice-clos-au-31-decembre-2025-ce7e51ddda8ef52c)

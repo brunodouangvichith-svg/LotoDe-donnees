@@ -57,13 +57,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Pharol SA (PHR) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · Pharol SA (PHR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/pharol-PHR/concurrents)
+- Pharol SA (PHR) Publicly Disclosed Competitors Comparison  ADVFN : Pharol SA (PHR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/PHR/competitors)
 - Pharol SA competitors and similar companies  Seedtable : Who Pharol SA competes with and the companies most like it, including Nicox SA, Rein Therapeutics, Inc., Magnitude Biosciences, on Seedtable. (https://seedtable.com/companies/pharol-sa/competitors)
-- Pharol, S.A. (PHRZF) Stock Competitors & Similar Stocks ...Pharol, S.A. : Performances sectorielles - Autres services .. : Pharol, S.A. (PHRZF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Pharol, S.A. Autres services intégrés de télécommunications (Techn (https://seekingalpha.com/symbol/PHRZF/peers/comparison)
 - Pharol, S.A. : Performances sectorielles - Autres services ... : Comparaison sectorielle Pharol, S.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles PHRZF: (https://www.zonebourse.com/cours/action/PHAROL-S-A-120788224/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Pharol : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Pharol : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/pharol-PTPTC0AM0009-comptes.html)
-- PHAROL, SGPS, S.A. 2026 filings — annual reports ... : All 15 regulatory filings released by PHAROL, SGPS, S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pharol/2026/)
-- PHAROL, SGPS, S.A. - Annual Report 2025  FinancialFilings : Feb 27, 2026 · PHAROL, SGPS, S.A. (PHR · PTPTC0AM0009) Annual Report 2025, published Feb. 27, 2026. (https://financialfilings.com/filings/pharol/annual-report/2026/32845748/)
-- Pharol, SGPS S.A. - Rapports annuels - CompaniesMarketCap.com : Pharol, SGPS S.A. PHR.LS 9886 Rang €73.96 M Capitalisation boursière Portugal Pays 0,09000 € Prix de l'action -0.44% Changement (1 jour) 49.81% Changement (1 an) 📡 Télécommunication Catégories Capitalisation boursière Revenus Bénéfices Historique des (https://companiesmarketcap.com/fr/pharol-sgps-sa/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

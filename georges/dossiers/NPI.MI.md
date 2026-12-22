@@ -65,4 +65,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Notorious Pictures 2026 filings — annual reports & disclosures : All 19 regulatory filings released by Notorious Pictures in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/notorious-pictures/2026/)
+- Notorious Pictures S.p.A. publie ses résultats annuels pour l ... : Apr 16, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 30,64 millions d'euros, contre 88,18 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/notorious-pictures-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59dcdb89f020)
+- Société NOTORIOUS : Chiffre d'affaires, statuts, extrait d ... : NOTORIOUS à VITROLLES (13127) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/notorious-981945413)
+- NPI.IT  Notorious Pictures S.p.A. Financial Statements - WSJ : Notorious Pictures S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NPI.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/NPI/financials)

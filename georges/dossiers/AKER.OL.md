@@ -68,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Aker ASA - Wikipedia : Aker ASA is a Norwegian industrial investment company with ownership interests concentrated in oil and gas, renewable energy and green technologies, industrial software, seafood and marine biotechnology sectors. The company is listed on Oslo Stock Ex (https://en.wikipedia.org/wiki/Aker_ASA)
-- Aker (entreprise) — Wikipédia : Aker ASA est une société holding norvégienne regroupant des activités dans les domaines de la pêche, la construction navale et l' ingénierie. La compagnie est cotée à la bourse d'Oslo. (https://fr.wikipedia.org/wiki/Aker_(entreprise))
 - Aker ASA : Performances sectorielles - Pétrole - exploration ... : 5 days ago · Comparaison sectorielle Aker ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles AKER: (https://www.zonebourse.com/cours/action/AKER-ASA-1413076/secteur/)
+- Aker ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Aker ASA key competitors and market peers. (https://www.globaldata.com/company-profile/aker-asa/competitors/)
 - Aker ASA : Combining industrial expertise with global megatrends, Aker invests in market-leading companies with growth potential. Proven track record and positioned for continued growth. (https://www.akerasa.com/)
 
 ## Recherche web : résultats et perspectives
 
 - 20 Annual 25 Report - akerasa.com : Aker ASA’s overall objective is to create value for shareholders through an attractive total return in the form of dividend payments and growth in share value over time. (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)
 - Aker ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏙 Conglomérats Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/aker-asa/rapports-annuels/)
-- Résultats entreprise AKER -A-, chiffre d'affaires (CA) et ... : Consultez les données financières de AKER -A- 0MJX LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/2u0MJX.LQ/)
 - Aker ASA : Combining industrial expertise with global megatrends, Aker invests in market-leading companies with growth potential. Proven track record and positioned for continued growth. (https://www.akerasa.com/)
+- Aker ASA (OSL:AKER) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Aker ASA (OSL:AKER) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AKER/revenue/)

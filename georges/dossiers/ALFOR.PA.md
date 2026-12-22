@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Forsee Power SA (ALFOR) Comparaison des Concurrents Déclarés ... : Forsee Power SA (ALFOR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/forsee-power-ALFOR/concurrents)
-- Forsee Power : secteur d’activité, comparables et ... : Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de leur secteur ou sous-secteur d'activité. (https://www.abcbourse.com/marches/secteur/ALFORp)
-- Forsee Power – Competitor List & Expansion Signals – 2026 : Discover Forsee Power's estimated revenue, valuation, funding history, employee data, and top competitors. (https://compworth.com/company/forsee-power)
-- Forsee Power: Revenue, Competitors, Alternatives - Growjo : Forsee Power top competitors are NantEnergy, PTI Security Systems and Privoro and they have annual revenue of $141.8M and 463 employees. (https://growjo.com/company/Forsee_Power)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats ForSee Power : chiffre d'affaires ... : Nov 23, 2026 · Retrouvez les comptes consolidés IFRS de ForSee Power : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/forsee-power-FR0014005SB3-comptes.html)
+- Société FORSEE POWER : Chiffre d'affaires, statuts, extrait d ... : Il est précisé que l’ensemble des questions écrites posées par les actionnaires et les réponses qui y sont apportées seront publiées sur le site internet de la Société Forsee Power. (https://www.pappers.fr/entreprise/forsee-power-494605488)
+- Résultats entreprise FORSEE POWER, chiffre d'affaires (CA) et ... : Consultez les données financières de FORSEE POWER ALFOR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALFOR/)
+- Résultats annuels 2023 de Forsee Power : très bonnes ... : Apr 23, 2024 · Forsee Power a réalisé un chiffre d’affaires 2023 de 171,2 M€, soit une hausse de 54% par rapport à l’année 2022. Cette bonne performance commerciale résulte d’une demande globale toujours soutenue, en particulier sur le segment des vé (https://www.forseepower.com/fr/communique-de-presse/resultats-annuels-2023-de-forsee-power-tres-bonnes-performances-commerciales-et-financieres/)

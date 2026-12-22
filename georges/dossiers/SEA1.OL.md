@@ -66,13 +66,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Sea1 Offshore Inc (0I21) Comparaison des Concurrents Déclarés ... : Sea1 Offshore Inc (0I21) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0I21/concurrents)
-- Sea1 Offshore Inc. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sea1 Offshore Inc. Services liés au pétrole (Energie) - Performances sectorielles SIOMF: (https://www.zonebourse.com/cours/action/SEA1-OFFSHORE-INC-159091249/secteur-notations/)
-- 0I21 Sea1 Offshore Inc (0I21) Competitors - ADVFN : Sea1 Offshore Inc (0I21) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/sea1-offshore-0I21/competitors)
 - Sea1 Offshore Inc (OSL:SEA1) Competitors 2025 - GuruFocus : Compare Sea1 Offshore Inc (OSL:SEA1) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:SEA1/analysis)
+- 0I21 Sea1 Offshore Inc (0I21) Competitors - ADVFN : Sea1 Offshore Inc (0I21) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/sea1-offshore-0I21/competitors)
+- Sea1 Offshore Inc. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sea1 Offshore Inc. Services liés au pétrole (Energie) - Performances sectorielles SIOMF: (https://www.zonebourse.com/cours/action/SEA1-OFFSHORE-INC-159091249/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise SEA1 OFFSHORE, chiffre d'affaires (CA ... : Consultez les données financières de SEA1 OFFSHORE S5H0 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTS5H0/)
-- Sea1 Offshore 2026 filings — annual reports & disclosures : All 36 regulatory filings released by Sea1 Offshore in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sea1-offshore/2026/)
-- Sea1 Offshore Inc. publie ses résultats pour le troisième ... : Nov 6, 2026 · Au troisième trimestre, le chiffre d’affaires s’est élevé à 79,72 millions de dollars des États-Unis (USD), contre 63,44 millions de dollars un an plus tôt. Le résultat net s’est établi à 20,12... (https://www.zonebourse.com/actualite-bourse/sea1-offshore-inc-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-30-sept-ce785fd2df8cf12d)
-- Sea1 Offshore (OSL:SEA1) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for Sea1 Offshore Inc. (OSL:SEA1) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SEA1/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Coty (COTY) Competitors 2026  MarketBeat $COTY : 23 hours ago · Should you buy Coty stock or one of its competitors? Coty's main competitors and comparable companies include Celsius (CELH), e.l.f. Beauty (ELF), Interparfums (IPAR), Herbalife (HLF), and Edgewell Personal Care (EPC). Companies are se (https://www.marketbeat.com/stocks/NYSE/COTY/competitors-and-alternatives/)
+- Coty Inc Competitors: Market Share & Financial Comparison ... : 3 days ago · Coty Inc's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/COTY-Competitors)
+- Top Coty Competitors and Alternatives  Craft.co : Coty's main competitors include Shiseido, Estee Lauder, L'Oreal and Sally Beauty. Compare Coty to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/coty/competitors)
+- Coty Inc Market share relative to its competitors, as of Q1 ... : Nov 12, 2026 · Market share of Coty Inc relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationshi (https://csimarket.com/stocks/competitionSEG2.php?code=COTY)
 
 ## Recherche web : résultats et perspectives
 

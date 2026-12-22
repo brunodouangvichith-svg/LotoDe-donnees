@@ -67,13 +67,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - BasicNet S.p.A. (BAN.MI) Stock Price, News, Quote & History ... : BasicNet S.p.A., together with its subsidiaries, operates in the sports and casual clothing, footwear, and accessories sectors in Europe, the Americas, Asia, Oceania, the Middle East, and... (https://finance.yahoo.com/quote/BAN.MI/?fr=sycsrp_catchall)
-- BasicNet S.p.A.: Actionnaires Dirigeants et Profil Société ... : Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/societe/)
 - BasicNet SpA Competitors  Companies like BasicNet SpA : Top BasicNet SpA Employees Alessandro Boglione Chief Executive Officer at BasicNet SpA Turin, IT View (https://rocketreach.co/basicnet-spa-competitors_b5c6faf2f42e0cd0)
-- Action BasicNet S.p.A.  Cours BAN Bourse Borsa Italiana ... : Apr 17, 2025 · Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/)
+- BasicNet S.p.A.: Actionnaires Dirigeants et Profil Société ... : Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/societe/)
+- Revenues BasicNet 2026  Statista : Jul 13, 2026 · BasicNet Group Founded in 1995 in Turin, the group is active in the sector of branded leisurewear and sportswear, footwear, and accessories with a collection of well-known registered trademarks. (https://www.statista.com/statistics/679740/revenues-of-italian-group-basicnet-by-leading-brand/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise BASICNET, chiffre d'affaires (CA) et ... : Consultez les données financières de BASICNET BAN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gBAN/)
-- Revenues BasicNet 2026  Statista : Jul 13, 2026 · Thanks to the acquisition of several brands over the course of the year, BasicNet Group was able to expand its revenues and registered increasing net profits during the period from 2013 to 2023... (https://www.statista.com/statistics/679740/revenues-of-italian-group-basicnet-by-leading-brand/)
-- Résultats entreprise BASICNET, chiffre d'affaires (CA) et ... : Consultez les données financières de BASICNET IT0001033700 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0001033700/)
-- BasicNet S.p.A. (0N6O) Chiffre d'affaires - Investing.com : La performance de BasicNet en termes de chiffre d'affaires a baissé en 2020 (213,8 millions, -14,5%) et a augmenté en 2019 (250,1 millions, +60,7%), 2021 (241,6 millions, +13,0%), 2022... (https://fr.investing.com/pro/LSE:0N6O/explorer/total_rev)
+- recherche indisponible (No results found.)

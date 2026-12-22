@@ -67,10 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Kingspan Group plc (KGSPF) Stock Competitors & Similar Stocks ...Kingspan Group Plc Peers & Key Competitors - GlobalData : Kingspan Group plc (KGSPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Kingspan Group Plc's key competitors and m (https://seekingalpha.com/symbol/KGSPF/peers/comparison)
 - Kingspan Group Plc Peers & Key Competitors - GlobalData : Discover information and data insights on Kingspan Group Plc's key competitors and market peers. Kingspan Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kingspan-group-plc/competitors/)
-- Analyse & Aperçu des parts de marché de Kingspan Group ... : Voir les performances de Kingspan Group en décembre 2024, analyser l'état des actions et la situation financière de Kingspan Group, découvrir les principaux concurrents de Kingspan Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/kingspangroup.com/)
+- Kingspan Group plc (KGSPF) Stock Competitors & Similar Stocks ...Top Kingspan Group Competitors and Alternatives  Craft. : Kingspan Group plc (KGSPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Kingspan Group's main competitors include Etex Group, Centrotec, Builders FirstSourc (https://seekingalpha.com/symbol/KGSPF/peers/comparison)
 - Top Kingspan Group Competitors and Alternatives  Craft.co : Kingspan Group's main competitors include Etex Group, Centrotec, Builders FirstSource, Knauf, Mohawk Industries and DuPont. Compare Kingspan Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/kingspan-group/competitors)
+- Analyse & Aperçu des parts de marché de Kingspan Group ... : Voir les performances de Kingspan Group en décembre 2024, analyser l'état des actions et la situation financière de Kingspan Group, découvrir les principaux concurrents de Kingspan Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/kingspangroup.com/)
 
 ## Recherche web : résultats et perspectives
 

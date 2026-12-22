@@ -71,7 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- STMicroelectronics : comptes, chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés U.S. GAAP de STMicroelectronics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stmicroelectronics-NL0000226223-comptes.html)
+- STMicroelectronics : comptes, chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés U.S. GAAP de STMicroelectronics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stmicroelectronics-NL0000226223-comptes.html)
 - Résultats entreprise STMICROELECTRONICS, chiffre d'affaires ... : Consultez les données financières de STMICROELECTRONICS STMPA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSTMPA/)
 - Chiffre d'affaires et résultat STMicroelectronics, comptes ... : Consultez les comptes détaillés de la société STMicroelectronics. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/stmicroelectronics-NL0000226223,FR.html)
 - STMicroelectronics NV : STMicroelectronics NV (https://investors.st.com/financials/annual-and-semi-annual-reports)

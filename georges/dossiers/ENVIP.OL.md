@@ -65,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Envipco Holdings NV (ENVI) Comparaison des Concurrents ... : Envipco Holdings NV (ENVI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/envipco-holdings-nv-ENVI/concurrents)
-- Envipco Holding N.V. (ENVHF) Stock Competitors & Similar ...Envipco Holdings NV (ENVI) Publicly Disclosed Competitors .. : Envipco Holding N.V. (ENVHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Envipco Holdings NV (ENVI) key stats comparison - compare competitors by market ca (https://seekingalpha.com/symbol/ENVHF/peers/comparison)
-- Envipco Holdings NV (ENVI) Publicly Disclosed Competitors ... : Envipco Holdings NV (ENVI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ENVI/competitors)
-- Compare Envipco Holding (ENVI) vs. Competitors - TipRanks : Find Envipco Holding Stock competitors. Compare other Stocks that are similar to ENVI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:envi/similar-stocks)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financials / AGM Publications - Envipco : As the innovation leader in the Reverse Vending industry, Envipco has been revolutionising deposit return scheme technology. Working with our partners across the globe, we deliver tailor-made solutions for any size customer – from the local corner st (https://www.envipco.com/investors/financials-agm-publications)
 - Comptes et résultats Envipco : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Envipco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/envipco-NL0015000GX8-comptes.html)
-- Envipco Holding N.V. -Annual Report 2025 - financialfilings.com : Jul 11, 2026 · Envipco Holding N.V. is the parent of operating subsidiaries across Europe and North America, covering manufacturing, assembly, distribution and service activities. (https://financialfilings.com/filings/envipco-holding-nv/annual-report/2026/49298178/)
 - Investor relations - Envipco : Stay updated with our press releases, featuring Envipco’s latest updates on business developments, financial results, and technological advancements. Stay updated about the latest summary or access to the company's financial performance for the most  (https://www.envipco.com/investor-relations)
+- Envipco Holding N.V. -Annual Report 2025 - financialfilings.com : Jul 11, 2026 · Envipco Holding N.V. is the parent of operating subsidiaries across Europe and North America, covering manufacturing, assembly, distribution and service activities. (https://financialfilings.com/filings/envipco-holding-nv/annual-report/2026/49298178/)

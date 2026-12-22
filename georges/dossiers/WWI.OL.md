@@ -66,10 +66,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Wilh. Wilhelmsen Holding ASA : Comparaison sectorielle par ... : Comparaison sectorielle Wilh. Wilhelmsen Holding ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles WWI: (https://www.zonebourse.com/cours/action/WILH-WILHELMSEN-HOLDING-A-1413317/secteur-notations/)
-- Wilh. Wilhelmsen Holding ASA : Comparaison Sectorielle (Fret ... : Comparaison sectorielle Wilh. Wilhelmsen Holding ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles WWIo: (https://www.zonebourse.com/cours/action/WILH-WILHELMSEN-HOLDING-A-111965879/secteur-consensus/)
-- Analyse de la part de marché de Wallenius Wilhelmsen ASA pour ... : Voir les performances de Wallenius Wilhelmsen ASA en mars 2024, analyser l'état des actions et la situation financière de Wallenius Wilhelmsen ASA, découvrir les principaux concurrents de Wallenius Wilhelmsen ASA, son empreinte numérique et bien plus (https://www.similarweb.com/fr/company/walleniuswilhelmsen.com/)
-- Wilh. Wilhelmsen Holding ASA : Wilhelmsen Holding ASA is the group's holding company. Our goal is to provide shareholders with a high return over time through a combination of rising value for the company's shares and payment of dividend. (https://www.wilhelmsen.com/about-wilhelmsen/companies/wilh.-wilhelmsen-holding-asa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -58,11 +58,11 @@ Ratios calculés :
 - Action Abc arbitrage - Guide bourse complet : 9. Abc arbitrage et son secteur d'activité : Activités financières spécialisées 
 - ABC ARBITRAGE FR0004040608 · ABCA · Euronext Paris · Capitalisation 344 M€ · : September 22, 2026 - Les concurrents les plus directs, fonds quantitatifs et teneurs de marché comme Jane Street, Optiver, Two Sigma ou Citadel 
 - ABC arbitrage: Shareholders Board Members Managers and Company Profile  FR0004040608  MarketScreener : ABC arbitrage specializes in the design of arbitration strategies on most European and American financial markets. 
-- ABC Arbitrage — Wikipédia : August 23, 2026 - ABC Arbitrage est une société française spécialisée dans la conception de stratégies d'arbitrages sur la plupart des marchés financiers européens et américains. 
+- Abc Arbitrage : cours de l'action et cotation en bourse en direct  ABC Bourse : 1 month ago - Ses concurrents comprennent notamment Jane Street, Citadel Securities, Optiver, IMC et Susquehanna, sur le trading systématique et l’apport de liquidité. 
 
 ## Recherche web : résultats et perspectives
 
 - » Financial information  ABC arbitrage : ABC arbitrage - Webinar pre-AGM June 2024 4 June 2024 Consult Annual Financial Report 2023 - ESEF (xHTML - French Version) 24 April 2024 Consult 2023 Annual results presentation ver. 27/03/2024 27 March 2024 Consult 2023 Annual Results 26 March 2024  (https://www.abc-arbitrage.com/financial-informations/)
-- Société ABC ARBITRAGE : Chiffre d'affaires, statuts, extrait ... : ABC ARBITRAGE à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/abc-arbitrage-400343182)
 - Comptes et résultats ABC Arbitrage : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'ABC Arbitrage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/abc-arbitrage-FR0004040608-comptes.html)
+- Société ABC ARBITRAGE : Chiffre d'affaires, statuts, extrait ... : ABC ARBITRAGE à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/abc-arbitrage-400343182)
 - ABCA - ABC arbitrage SA Key Metrics  Morningstar : 1 day ago · Review the current ABC arbitrage SA (ABCA:XPAR) growth, profitability and efficiency, financial health, and cash flow key metrics to decide if ABCA is the best investment for you. (https://www.morningstar.com/stocks/xpar/abca/key-metrics)

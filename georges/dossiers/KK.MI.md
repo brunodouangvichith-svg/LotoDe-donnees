@@ -57,4 +57,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results & Reports  Kruso Kapital : Access Kruso Kapital quarterly, half-year and annual results, consolidated financial statements and financial results press releases. (https://www.krusokapital.com/en/investor/results-and-presentations/results)
+- Risultati finanziari e bilanci  Kruso Kapital : Consulta risultati trimestrali, semestrali e annuali di Kruso Kapital, bilanci consolidati e comunicati sui risultati finanziari. (https://www.krusokapital.com/investor/risultati-e-presentazioni/risultati)
+- Kruso Kapital 2026 filings — annual reports & disclosures : All 63 regulatory filings released by Kruso Kapital in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kruso-kapital/2026/)
+- Kruso Kapital 2025 filings — annual reports & disclosures : All 16 regulatory filings released by Kruso Kapital in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/kruso-kapital/2025/)

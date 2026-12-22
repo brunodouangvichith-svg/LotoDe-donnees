@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Carvolix SA, CVX:PAR profile - FT.com - Financial Times : 23 hours ago · Carvolix SA (CVX:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CVX:PAR)
 - Carvolix : Performances sectorielles - Equipement médical : Dec 4, 2026 · Comparaison sectorielle Carvolix Equipement médical (Santé) - Performances sectorielles CVX:EPA (https://www.zonebourse.com/cours/action/CARVOLIX-44377662/secteur/)
-- Carvolix SA, 0JZ:FRA profile - FT.com - Financial Times : 4 days ago · Carvolix SA (0JZ:FRA) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=0JZ:FRA)
 - Carvolix : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Carvolix Equipement médical (Santé) - Performances sectorielles 0JZ: (https://www.zonebourse.com/cours/action/CARVOLIX-123863793/secteur-finances/)
-- Carvolix : chiffres clés et profil de la société : Son positionnement combine robotique médicale et implants, face à des concurrents beaucoup plus capitalisés comme Abbott, Boston Scientific, Edwards Lifesciences et Medtronic. Carvolix est une société du secteur Autres biens d'équipement, cotée sur l (https://www.abcbourse.com/analyses/chiffres/CVXp)
+- Carvolix Stock (CVX) - Quote Euronext Paris- MarketScreener : 6 hours ago · Carvolix (CVX:EPA): Stock quote, stock chart, quotes, analysis, advice, financials and news for Stock Carvolix  Euronext Paris: CVX  Euronext Paris (https://www.marketscreener.com/quote/stock/CARVOLIX-44377662/)
 
 ## Recherche web : résultats et perspectives
 
 - COMMUNIQUE DE PRESSE RESULTATS ANNUELS ESTIMÉES 2025 : Carvolix publie des informations financières estimées pour l'exercice 2025 et confirme sa transformation stratégique vers la robotique médicale et les implants cardiovasculaires innovants (https://www.carvolix.eu/wp-content/uploads/2026/03/20260319_Carvolix_Resultats-financiers-2025.pdf)
+- Société CARVOLIX : Chiffre d'affaires, statuts, extrait d ... : CARVOLIX à AIX-EN-PROVENCE (13290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/carvolix-837722560)
 - Comptes et résultats Carvolix : chiffre d'affaires, résultat ... : Nov 19, 2026 · Retrouvez les comptes consolidés IFRS de Carvolix : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/affluent-medical-FR0013333077-comptes.html)
 - Résultats entreprise CARVOLIX, chiffre d'affaires (CA) et ... : Consultez les données financières de CARVOLIX CVX Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPCVX/)
-- Société CARVOLIX : Chiffre d'affaires, statuts, extrait d ... : CARVOLIX à AIX-EN-PROVENCE (13290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/carvolix-837722560)

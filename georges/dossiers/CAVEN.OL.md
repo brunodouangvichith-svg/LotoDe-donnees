@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Cavendish Hydrogen ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles V07: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171176600/secteur-finances/)
+- Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburant ... : Aug 19, 2026 · Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles V07: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171176600/secteur-revisions/)
 - Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburant ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles ZB_171638411: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-consensus/)
 - Cavendish Hydrogen ASA : As the market for long-distance heavy-duty hydrogen transportation develops, Cavendish Hydrogen remains focused on expanding its product portfolio to meet its needs. (https://cavendishh2.com/wp-content/uploads/2026/11/Cavendish-Hydrogen-ASA-Q3-2026-Report.pdf)
-- Investor Relations - Cavendish HydrogenCavendish Hydrogen ASA 2026 filings — annual reports ...Cavendish Hydrogen ASA (C : Whether you’re interested in our products, have questions about hydrogen technology, or want to explore partnership opportunities, we’re here to help. Please fill out the form and a member of our team will get back to you as soon as possible. All 66  (https://cavendishh2.com/investor-relations/)
+- Investor Relations - Cavendish HydrogenCavendish Hydrogen ASA Research & Ratings  CAVEN  Barron'sCavendish Hydrogen ASA  : Whether you’re interested in our products, have questions about hydrogen technology, or want to explore partnership opportunities, we’re here to help. Please fill out the form and a member of our team will get back to you as soon as possible. 4 days  (https://cavendishh2.com/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 2025 - cavendishh2.com : We reached record levels of hydrogen dispensed, driven both by increased real‐world usage and the strong availability and performance of our stations. These results demonstrate the maturity of our technology, and pave the way for continued commercial (https://cavendishh2.com/wp-content/uploads/2026/05/cavendish-hydrogen-asa-annual-report-2025.pdf)
+- Cavendish Hydrogen ASA : Cavendish Hydrogen ASA (Cavendish Hydrogen) is a leading hydrogen fueling company that specializes in the development, production, sales, installation, commissioning and service of equipment for fueling hydrogen to onroad vehicles. (https://cavendishh2.com/wp-content/uploads/2026/11/Cavendish-Hydrogen-ASA-Q3-2026-Report.pdf)
+- Cavendish Hydrogen ASA 2026 filings — annual reports ... : All 66 regulatory filings released by Cavendish Hydrogen ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cavendish-hydrogene/2026/)
+- Cavendish Hydrogen ASA Investor Relations — Annual Reports ... : Cavendish Hydrogen ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/cavendish-hydrogene/)
