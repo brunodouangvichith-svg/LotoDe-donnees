@@ -1,0 +1,34 @@
+name: Georges, dossiers économiques du panier
+
+# Une fois par semaine (lundi, avant l'ouverture), et lancement manuel possible.
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georges
+
+jobs:
+  dossiers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r georges/requirements.txt
+      - name: Un dossier Markdown par valeur du panier
+        run: python -X utf8 georges/dossier_ci.py
+      - name: Enregistrer les dossiers
+        run: |
+          git add georges/dossiers
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Dossiers du panier Georges du $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
