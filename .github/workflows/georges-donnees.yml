@@ -1,7 +1,7 @@
 name: Georges, dossiers économiques du panier
 
 # Une fois par semaine (lundi, avant l'ouverture), et lancement manuel possible.
-# 1. la liste des actions Euronext est rafraîchie ; 2. six tranches font chacune une partie des dossiers ; 3. l'index est reconstruit.
+# 1. la liste des actions Euronext est rafraîchie ; 2. six tranches font chacune une partie des dossiers ; 3. l'index et les notes comptables sont reconstruits.
 on:
   schedule:
     - cron: "30 5 * * 1"
@@ -78,9 +78,11 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r georges/requirements.txt
       - run: python -X utf8 georges/dossier_ci.py --index
-      - name: Enregistrer l'index
-        env: { BRANCHE: "${{ github.ref_name }}", MESSAGE: "Index des dossiers Georges" }
+      - name: Notes comptables (ratios, alertes, solidité), sans IA
+        run: python -X utf8 georges/notes_ci.py
+      - name: Enregistrer l'index et les notes
+        env: { BRANCHE: "${{ github.ref_name }}", MESSAGE: "Index des dossiers et notes comptables Georges" }
         run: |
-          git add georges/dossiers/README.md
-          if git diff --cached --quiet; then echo "Index inchangé."; exit 0; fi
+          git add georges/dossiers/README.md georges/notes
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
           eval "$PUBLIER"
