@@ -65,10 +65,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Information for Dellia Group investors : Aug 28, 2026 · The investor pages contain key public information regarding your investment in Dellia Group AS, along with company key figures and shareholder overview. (https://www.dellia.com/en/investors)
 - Dellia Group ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Dellia Group ASA Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles DELIA: (https://www.zonebourse.com/cours/action/DELLIA-GROUP-ASA-195897774/secteur-notations/)
+- Dellia Group ASA : Comparaison Sectorielle (Industrie ... : Comparaison sectorielle Dellia Group ASA Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles DELIA O:STO (https://www.zonebourse.com/cours/action/DELLIA-GROUP-ASA-196124364/secteur-revisions/)
 - Dellia Group Asa (DELIA) Capitalisation - Investing.com : Nov 29, 2026 · La section suivante rassemble les informations en termes de Capitalisation pour Dellia Group Asa : Nous avons identifié les entreprises suivantes comme étant similaires à Dellia Group... (https://fr.investing.com/pro/OB:DELIA/explorer/marketcap)
-- Dellia Group ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Dellia Group ASA (O6Q0). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/DELLIA-GROUP-ASA-196124360/finances-segments/)
+- Dellia Group ASA Stock (DELIA) - Quote Oslo Bors- MarketScreener : Company Profile Dellia Group ASA is a Norway-based manufacturer of foods. The Company develops and sells food products under the brand names Sunshine Delights, Dippies and A date with, in addition to private label production of non-food items and die (https://www.marketscreener.com/quote/stock/DELLIA-GROUP-ASA-195897774/)
 
 ## Recherche web : résultats et perspectives
 

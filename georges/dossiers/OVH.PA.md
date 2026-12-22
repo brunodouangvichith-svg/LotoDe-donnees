@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 2,622,204,672
 - PER (12 mois) : 285.83334
-- PER (prévu) : 37.179153
+- PER (prévu) : 40.678368
 - Cours / valeur comptable : 35.14344
 - Marge nette : 0.8%
 - Marge opérationnelle : 7.2%
@@ -69,12 +69,12 @@ Ratios calculés :
 
 - OVH Groupe S.A. (OVHGY) Stock Competitors & Similar Stocks ...OVH Groupe (OVH) Publicly Disclosed Competitors Comparison : OVH Groupe S.A. (OVHGY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. OVH Groupe (OVH) key stats comparison - compare competitors by market cap, revenue, net (https://seekingalpha.com/symbol/OVHGY/peers/comparison)
 - OVH Groupe (OVH) Publicly Disclosed Competitors Comparison ... : OVH Groupe (OVH) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/OVH/competitors)
-- Ovh Groupe SA, OVH:PAR profile - FT.com - Financial Times : 22 hours ago · Ovh Groupe SAS is a France-based company which is an Internet services provider. Its product and service portfolio comprises domain names, e-mail services, hosting, cloud solutions,... (https://markets.ft.com/data/equities/tearsheet/profile?s=OVH:PAR)
-- Concurrents de ovh.com - Top sites comme ovh.com  Similarweb : Les 10 sites les plus performants comme ovh.com en novembre 2025 sont classés par leur affinité avec ovh.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/ovh.com/competitors/)
+- Concurrents d’OVH : 7 alternatives à OVHcloud en 2026 : Nov 4, 2026 · Les sept concurrents ci-dessous couvrent l’hébergement web, le WordPress infogéré et le cloud. Ils n’ont pas tous le même périmètre qu’OVHcloud. (https://www.lafabriquedunet.fr/logiciels/alternatives/alternative-ovhcloud)
+- Ovh Groupe SA, OVH:PAR profile - FT.com - Financial Times : 23 hours ago · Ovh Groupe SAS is a France-based company which is an Internet services provider. Its product and service portfolio comprises domain names, e-mail services, hosting, cloud solutions,... (https://markets.ft.com/data/equities/tearsheet/profile?s=OVH:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats Financiers - OVHcloudFinancial Results - OVHcloudComptes et résultats OVH : chiffre d'affaires, résultat net . : 7 janvier 2027 : Chiffre d’affaires du premier trimestre 2027 Agenda 7 janvier 2027 : Chiffre d’affaires du premier trimestre 2027 Confcall : https://engagestream.euronext.com/ovhcloud/q1-fy2027-results/dial-in Webcast : https://ovhcloud.engagestream (https://corporate.ovhcloud.com/fr/investor-relations/financial-results/)
-- Financial Results - OVHcloudComptes et résultats OVH : chiffre d'affaires, résultat net ...Résultats FY2026 et perspecti : Agenda 7 January 2027: Q1 2027 revenue Webcast: https://ovhcloud.engagestream.euronext.com/q1-fy2027-results Confcall: https://engagestream.euronext.com/ovhcloud/q1 ... Retrouvez les comptes consolidés IFRS d'OVH : chiffre d'affaires, résultat net, m (https://corporate.ovhcloud.com/en/investor-relations/financial-results/)
-- Comptes et résultats OVH : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'OVH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ovh-FR0014005HJ9-comptes.html)
+- Résultats Financiers - OVHcloudFinancial Results - OVHcloudRésultats FY2026 et perspectives FY2027 du Groupe OVHComptes  : 7 janvier 2027 : Chiffre d’affaires du premier trimestre 2027 Agenda 7 janvier 2027 : Chiffre d’affaires du premier trimestre 2027 Confcall : https://engagestream.euronext.com/ovhcloud/q1-fy2027-results/dial-in Webcast : https://ovhcloud.engagestream (https://corporate.ovhcloud.com/fr/investor-relations/financial-results/)
+- Financial Results - OVHcloudRésultats FY2026 et perspectives FY2027 du Groupe OVHComptes et résultats OVH : chiffre d'af : Agenda 7 January 2027: Q1 2027 revenue Webcast: https://ovhcloud.engagestream.euronext.com/q1-fy2027-results Confcall: https://engagestream.euronext.com/ovhcloud/q1 ... Oct 18, 2026 · Résultats annuels FY2026 et perspectives FY2027 : découvrez la let (https://corporate.ovhcloud.com/en/investor-relations/financial-results/)
 - Résultats FY2026 et perspectives FY2027 du Groupe OVH : Oct 18, 2026 · Résultats annuels FY2026 et perspectives FY2027 : découvrez la lettre d’Octave Klaba aux actionnaires, collaborateurs et clients du Groupe OVH. (https://blog.ovhcloud.com/fr/posts/fy2026-annual-results-fy2027-outlook/)
+- Comptes et résultats OVH : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'OVH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ovh-FR0014005HJ9-comptes.html)

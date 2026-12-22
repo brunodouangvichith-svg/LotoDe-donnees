@@ -61,10 +61,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investor Relation  Grupo Ibersol : Representative To The Market Relations. General Contacts: Address: 4150- 146 Porto, Portugal. © 2025 Ibersol Restauração, S.A. All rights reserved. (https://www.ibersol.pt/en/investors/investor-relation/)
-- Ibersol, SGPS, S.A. : Comparaison sectorielle par Notation ... : Sep 29, 2026 · Comparaison sectorielle Ibersol, SGPS, S.A. Restauration rapide (Consommation cyclique) - Performances sectorielles IBSu: (https://www.zonebourse.com/cours/action/IBERSOL-SGPS-S-A-111965662/secteur-notations/)
-- Ibersol, S.G.P.S. (ELI:IBS) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Ibersol, S.G.P.S., S.A. (ELI:IBS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/eli/IBS/revenue/)
-- Ibersol, SGPS, S.A. : Comparaison Sectorielle (Restauration ... : Aug 25, 2026 · Comparaison sectorielle Ibersol, SGPS, S.A. Restauration rapide (Consommation cyclique) - Performances sectorielles IBSu: (https://www.zonebourse.com/cours/action/IBERSOL-SGPS-S-A-111965662/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Kongsberg Automotive ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Kongsberg Automotive ASA Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles KOAo: (https://www.zonebourse.com/cours/action/KONGSBERG-AUTOMOTIVE-ASA-111964222/secteur-valorisation/)
 - Kongsberg Automotive ASA : Comparaison Sectorielle (Pièces ... : Comparaison sectorielle Kongsberg Automotive ASA Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles 0HW0:LON (https://www.zonebourse.com/cours/action/KONGSBERG-AUTOMOTIVE-ASA-4005180/secteur-consensus/)
 - Les marques concurrente de KONGSBERG AUTOMOTIVE : La marque KONGSBERG AUTOMOTIVE, fondée en 2002 (Norvège), a 13 marques sœurs et 2259 marques concurrentes. KONGSBERG AUTOMOTIVE appartient à Kongsberg Auto, cotée à la bourse de Francfort. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-kongsberg-automotive-20286368600-no0003033102/marques-concurrentes/)
-- Kongsberg Automotive ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Kongsberg Automotive ASA Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles KOAo: (https://www.zonebourse.com/cours/action/KONGSBERG-AUTOMOTIVE-ASA-111964222/secteur-valorisation/)
 - Kongsberg Automotive ASA (0HW0) Comparaison des Concurrents ... : Oct 8, 2026 · Kongsberg Automotive ASA (0HW0) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HW0/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Kongsberg Automotive ASA: Annual Report 2025 : Mar 26, 2026 · The Annual Report 2025 is attached to this release and is available on KA’s website. Kongsberg Automotive provides cutting-edge technology to the global vehicle industry. We drive the global transition to sustainable mobility by puttin (http://www.kongsbergautomotive.com/media-news/press-releases/2026/kongsberg-automotive-asa-annual-report-2025/)
-- Investor relations - KongsbergAutomotive.Web : Dec 11, 2026 · December 11, 2026 KOA01 – Exercise of Call Option December 10, 2026 Kongsberg Automotive signs new five-year bank financing with DNB and Danske Bank, improving credit terms October 22, 2026 Kongsberg Automotive’s transformation continu (http://www.kongsbergautomotive.com/investor-relations/)
+- ANNUAL REPORT A - kongsbergautomotive.com : NOK weakened. In line with the relocation of the operational headquarters back to Norway, the functional currency of the ultimate parent Kongsberg Automotive ASA and its holding subsidiary was changed to EUR, which will eliminate FX gains or losses o (https://www.kongsbergautomotive.com/globalassets/investor-relations/financial-reports/financial-reports-2024/kongsberg_automotive-annual_report_2024.pdf)
 - Kongsberg Automotive ASA - Rapports annuels : Rapports annuels Kongsberg Automotive ASA de 2007 à 2025 (https://companiesmarketcap.com/fr/kongsberg-automotive-asa/rapports-annuels/)
-- Kongsberg Automotive ASA (OSL:KOA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Kongsberg Automotive ASA (OSL:KOA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOA/revenue/)
+- Kongsberg Automotive ASA - Annual Reports : Kongsberg Automotive ASA Annual Reports from 2007 to 2025 (https://companiesmarketcap.com/kongsberg-automotive-asa/annual-reports/)

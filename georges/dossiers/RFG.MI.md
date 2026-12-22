@@ -58,10 +58,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Racing Force S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Racing Force S.p.A. Articles de sport et de plein air (Consommation cyclique) - Performances sectorielles ALRFG:EPA (https://www.zonebourse.com/cours/action/RACING-FORCE-S-P-A-144378248/secteur-valorisation/)
 - Racing Force SpA, ALRFG:PAR profile - FT.com : Dec 11, 2026 · Racing Force SpA is a manufacturer of sporting and athletic goods. The Company was founded in 2021 and is located in Ronco Scrivia, Italy. Racing Force SpA (ALRFG:PAR) company profile... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALRFG:PAR)
 - Racing Force SpA - Excellent : Sans surprise, la croissance est notamment portée par la vente de casques, et plus particulièrement de la gamme de casques open-face à destination du rallye qui affiche des taux de croissance à trois chiffres similaires à ceux de 2021. (https://www.racingforce.com/wp-content/uploads/2025/05/analysts_coverage-187.pdf)
-- Racing Force S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Racing Force S.p.A. Articles de sport et de plein air (Consommation cyclique) - Performances sectorielles ALRFG:EPA (https://www.zonebourse.com/cours/action/RACING-FORCE-S-P-A-144378248/secteur-valorisation/)
-- Home  Racing Force Group : Founded by innovators, our brands embody the Group’s vision of being the industry leader by delivering the best possible experience to partners and customers. We prioritize safety, performance, technology, style, and comfort in every product we creat (https://www.racingforce.com/)
+- Racing Force (IT0005466963) : cours, analyse, consensus des ... : Dec 7, 2026 · Cette page centralise les principales données de marché et financières de Racing Force : le cours de Bourse, la variation, la valorisation, le consensus des analystes, le dividende, le calendrier financier, les résultats publiés et les  (https://www.ideal-investisseur.fr/actions/racing-force-IT0005466963.html)
 
 ## Recherche web : résultats et perspectives
 

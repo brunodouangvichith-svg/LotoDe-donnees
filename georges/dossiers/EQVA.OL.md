@@ -61,9 +61,9 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Eqva  Leading Sustainable Solutions for Industrial Services : Eqva ASA is a knowledge-based active owner of industrial service companies that contribute to the green transition in maritime, power-intensive, and renewable industries. (https://www.eqva.no/)
-- Eqva Group  Reports and Presentations : Access Eqva Group's reports and presentations. Stay updated on our financial performance, strategic initiatives, and commitment to sustainable growth. (https://www.eqva.no/reports-presentations)
 - Eqva ASA (0QWR) Peers & Similar Stocks Comparison  ADVFN : Eqva ASA (0QWR) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/0QWR/peers-comparison)
+- Eqva ASA : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Eqva ASA Construction navale - Autres (Valeurs industrielles) - Performances sectorielles 1H2: (https://www.zonebourse.com/cours/action/EQVA-ASA-117750979/secteur-finances/)
+- Eqva ASA (OSL:EQVA) Stock Price, Chart & NewsEqva ASA (OB:EQVA) Market Cap - Investing.comEqva  Leading Sustainable Solu : Dec 14, 2026 · Get the latest Eqva ASA (OSL:EQVA) stock price quote with financials, statistics, dividends, charts, historical data and more. 1 day ago · Eqva ASA (OB:EQVA) Market Cap as of today is 175.8 M. Compare the current Market Cap against his (https://stockanalysis.com/quote/osl/EQVA/)
 - Eqva ASA (OB:EQVA) Market Cap - Investing.com : 1 day ago · Eqva ASA (OB:EQVA) Market Cap as of today is 175.8 M. Compare the current Market Cap against historical performance and benchmark the EQVA Market Cap against competitors. (https://www.investing.com/pro/OB:EQVA/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives

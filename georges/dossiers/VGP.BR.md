@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- VGP NV (VGPBF) Stock Competitors & Similar Stocks Comparison ...VGP NV, VGP:BRU profile - FT.com - Financial TimesAction : VGP NV (VGPBF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 23 hours ago · VGP NV is a Belgium-based real estate development company that constructs and dev (https://seekingalpha.com/symbol/VGPBF/peers/comparison)
+- VGP NV, VGP:BRU profile - FT.com - Financial Times : 23 hours ago · VGP NV is a Belgium-based real estate development company that constructs and develops industrial real estate and ancillary offices, which are rented out to clients on long term lease contracts. (https://markets.ft.com/data/equities/tearsheet/profile?s=VGP:BRU)
+- Action VGP NV  Cours VGP Bourse Euronext Bruxelles - ZonebourseVGP Cours Action VGP, Cotation Bourse Euronext Bruxelles  : 4 days ago · VGP NV est spécialisé dans la détention, le développement et la gestion d'actifs immobiliers semi-industriels situés en Europe centrale et en Allemagne. A fin 2025, le portefeuille immobilier... Le cours de l'action VGP VGP sur Boursoram (https://www.zonebourse.com/cours/action/VGP-NV-418007/)
+- VGP Cours Action VGP, Cotation Bourse Euronext Bruxelles ... : Le cours de l'action VGP VGP sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-VGP/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports - VGP : Nov 5, 2026 · VGP reports results for first half 2020 – Press Release (including notes) – 24.08.2020 .pdf (https://www.vgpparks.eu/investors/reports/)
+- Reports - VGP : VGP reports results for first half 2020 – Press Release (including notes) – 24.08.2020 .pdf (https://www.vgpparks.eu/investors/reports/)
 - Comptes et résultats VGP : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de VGP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vgp-BE0003878957-comptes.html)
+- VGP NV 2026 filings — annual reports & disclosures : All 55 regulatory filings released by VGP NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vgp-nv/2026/)
 - Résultats entreprise VGP, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VGP VGP Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-VGP/)
-- VGP NV (EBR:VGP) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for VGP NV (EBR:VGP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/VGP/revenue/)

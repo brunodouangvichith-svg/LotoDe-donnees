@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 1,534,458,112
 - PER (12 mois) : 28.672197
-- PER (prévu) : 22.496271
+- PER (prévu) : 22.192816
 - Cours / valeur comptable : 5.5479727
 - Marge nette : 8.0%
 - Marge opérationnelle : 10.8%
@@ -65,11 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- LU-VE S.p.A. (0RQV) Comparaison des Concurrents Déclarés ... : LU-VE S.p.A. (0RQV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0RQV/concurrents)
-- LU-VE SpA (LUVE) Capitalisation - Investing.com : Dec 8, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à LU-VE SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/XMIL:LUVE/explorer/marketcap)
-- LU-VE S.p.A.: Actionnaires Dirigeants et Profil Société ... : LU-VE SpA est une société basée en Italie et active dans le secteur des composants et équipements électriques. La société fournit principalement des produits de réfrigération et de... (https://www.zonebourse.com/cours/action/LU-VE-S-P-A-22619643/societe/)
-- Top LU-VE Group Alternatives, Competitors - CB Insights : LU-VE Group 's top competitors include Onda, Bambi Air Compressors, and FIC. Onda is a company specializing in the production of heat exchangers for industrial refrigeration and air conditioning applications. The company offers a range of produc… (https://www.cbinsights.com/company/lu-ve-group/alternatives-competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- LU-VE S.p.A. publie ses résultats annuels pour l exercice ... : Mar 13, 2026 · LU-VE S.p.A. a communiqué ses résultats financiers pour l’ensemble de l’exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d’affaires de... (https://www.zonebourse.com/actualite-bourse/lu-ve-s-p-a-publie-ses-resultats-annuels-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd3d188f024)
+- Résultats entreprise LU-VE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de LU-VE LUVE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gLUVE/)
+- Société LU-VE FRANCE : Chiffre d'affaires, statuts, extrait d ... : LU-VE FRANCE à LYON (69007) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/lu-ve-france-321155954)
+- LUVE LEADERSHIP WITH PASSION - LU-VE Group : LU-VE S.p.A. Registered office: Via Vittorio Veneto, 11 - 21100 Varese (VA) - Italia Head Office: Via Caduti della Liberazione, 53 - 21040 Uboldo (VA) - Italia Share Capital 62.704.488,80 i.v. - Registro Imprese di Varese, C.F. e P. IVA 01570130128 - (https://investor.luvegroup.com/en/investor-relations/balances-relations/)

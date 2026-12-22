@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bouvet ASA - Wikipedia : Bouvet ASA is a Norwegian IT consulting company, headquartered in Oslo, Norway. The company is the result of a merger between Mandator AS and Cell Network AS in 2001 with Cell Network as the acquiring company. (https://en.wikipedia.org/wiki/Bouvet_ASA)
+- Bouvet Asa (0HDU) Publicly Disclosed Competitors Comparison ... : 4 days ago · Bouvet Asa (0HDU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/bouvet-asa-0HDU/competitors)
+- Bouvet ASA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Bouvet ASA (BV4). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/BOUVET-ASA-165185717/finances-segments/)
+- Bouvet ASA: Industry and Sector Chart  BOUVO  NO0010360266 ... : Bouvet ASA: Industry and sector chart comparison Software & IT Services Stock Bouvet ASA  BOUVO  NO0010360266  Nasdaq Stockholm (https://www.marketscreener.com/quote/stock/BOUVET-ASA-39433245/graphics-sector/)
 
 ## Recherche web : résultats et perspectives
 
 - Bouvet ASA publie ses résultats annuels pour l'exercice clos ... : Apr 16, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 3 912,34 millions de NOK, contre 3 921,4 millions de NOK un an plus tôt. (https://www.zonebourse.com/actualite-bourse/bouvet-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d2db89fe24)
-- Investor - Bouvet English : The Bouvet share is intended to be a profitable investment for its shareholders through value appreciation and dividend payments. A substantial share of last year’s net profit will be distributed to the owners. (https://en.bouvet.no/investor)
 - Bouvet ASA (OSL:BOUV) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Bouvet ASA (OSL:BOUV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BOUV/revenue/)
 - Résultats entreprise BOUVET, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BOUVET BV4 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTBV4/)
+- Investor - Bouvet English : The Bouvet share is intended to be a profitable investment for its shareholders through value appreciation and dividend payments. A substantial share of last year’s net profit will be distributed to the owners. (https://en.bouvet.no/investor)

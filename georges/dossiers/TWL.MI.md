@@ -69,4 +69,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Trawell - financial statement 2025 26 : The Parent Company TraWell Co S.p.A. ended 2025 with Revenues of €9,9 million (-€0,05 million compared to 2024), Ebitda of +€3,3 million (+€0,3 million compared to 2024) and Net Profit of €0,5 million (+€0,3 million compared to 2024). (https://www.trawellco.com/wp-content/uploads/2026/10/Trawell-financial-statement-2025-26.05.26-signed.pdf)
+- TraWell Group financial statement 30 : During the year, TraWell Co. S.p.A. joined the Intermonte Valore Italia Index, which comprises one hundred SMEs listed on Borsa Italiana with a market capitalization below 1 billion euro, selected based on liquidity, governance, analyst coverage and  (https://www.trawellco.com/wp-content/uploads/2026/10/TraWell-Group-financial-statement-30.06.26-signed.pdf)
+- Trawell Co 2026 filings — annual reports & disclosures : Jul 6, 2026 · All 21 regulatory filings released by Trawell Co in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/trawell-co/2026/)
+- TraWell Co (BIT:TWL) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for TraWell Co S.p.A. (BIT:TWL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/TWL/revenue/)

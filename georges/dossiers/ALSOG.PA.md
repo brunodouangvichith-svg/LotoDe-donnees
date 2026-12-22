@@ -10,7 +10,7 @@
 - Effectif : 1,271
 - Devise : EUR
 - Capitalisation : 89,514,896
-- PER (12 mois) : 13.755867
+- PER (12 mois) : 13.198197
 - PER (prévu) : 13.257918
 - Cours / valeur comptable : 1.8338861
 - Marge nette : 4.3%
@@ -68,9 +68,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Sogeclair  Similarweb : Voir les performances de Sogeclair en novembre 2026, analyser l'état des actions et la situation financière de Sogeclair, découvrir les principaux concurrents de Sogeclair, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/sogeclair.com/)
+- Sogeclair SA, ALSOG:PAR profile - FT.com - Financial Times : 4 days ago · Sogeclair SA (ALSOG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALSOG:PAR)
 - Sogeclair (ALSOG) Comparaison des Concurrents Déclarés ... : Sogeclair (ALSOG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sogeclair-ALSOG/concurrents)
 - Les marques concurrente de SOGECLAIR : La marque SOGECLAIR, fondée en 2011 (France), fait partie de notre Top 50 Croissance Web Aérospatial et Défense, a 6 marques sœurs et 2173 marques concurrentes. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-sogeclair-10108793300-fr0000065864/marques-concurrentes/)
-- Sogeclair S.A : Comparaison Sectorielle (Industrie ... : Oct 9, 2026 · Principaux concurrents ... Industrie aérospatiale et de défense - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SOGECLAIR-S-A-130163378/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 

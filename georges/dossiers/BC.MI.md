@@ -10,8 +10,8 @@
 - Effectif : 3,542
 - Devise : EUR
 - Capitalisation : 4,760,000,000
-- PER (12 mois) : 35.17588
-- PER (prévu) : 26.31559
+- PER (12 mois) : 34.482758
+- PER (prévu) : 26.42816
 - Cours / valeur comptable : 8.687019
 - Marge nette : 9.4%
 - Marge opérationnelle : 16.9%
@@ -68,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Brunello Cucinelli SpA (PK) (BCUCY) Comparaison des ... : Dec 12, 2026 · Brunello Cucinelli SpA (PK) (BCUCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BCUCY/concurrents)
-- Brunello Cucinelli S.p.A. (BCUCY) Stock Competitors & Similar ... : Brunello Cucinelli S.p.A. (BCUCY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BCUCY/peers/comparison)
 - Top Brunello Cucinelli Competitors & Lookalikes : Discover Brunello Cucinelli's top competitors in 2026: Columbia Sportswear Company, Crocs, Inc., Van Cleef & Arpels. Get real-time competitive intelligence and market analysis. (https://markets.apistemic.com/companies/brunello-cucinelli-s-p-a-89k7g)
+- Brunello Cucinelli S.p.A. (BCUCY) Stock Competitors & Similar ... : Brunello Cucinelli S.p.A. (BCUCY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BCUCY/peers/comparison)
 - Brunello Cucinelli SpA (BCUCF) Competitors 2026 - GuruFocus : Compare Brunello Cucinelli SpA (BCUCF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/BCUCF/analysis)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports  Investor  Services  Brunello Cucinelli : Visit investor.brunellocucinelli.com and discover the Financial Reports from 2009 till date by Brunello Cucinelli S.p.A.. Download the documents. (https://investor.brunellocucinelli.com/en/services/archive/investor/financial-reports/2025)
 - Brunello Cucinelli S.p.A. publie ses résultats annuels pour l ... : Feb 18, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 1 407,95 millions EUR contre 1 278,54 millions EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/brunello-cucinelli-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ddddf8dfe26)
-- BCUCF  Brunello Cucinelli S.p.A. Annual Income Statement - WSJBrunello Cucinelli SpA (BC.MI) Annual ReportSociété BRUNEL : Brunello Cucinelli S.p.A. annual income statement. View BCUCF financial statements in full, including balance sheets and ratios. 4 days ago · Brunello Cucinelli SpA (BC.MI) annual report: fiscal-year results, revenue by business segment and region, a (https://www.wsj.com/market-data/quotes/BCUCF/financials/annual/income-statement)
-- Brunello Cucinelli SpA (BC.MI) Annual Report : 4 days ago · Brunello Cucinelli SpA (BC.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/bc-mi/annual-report/)
+- BCUCF  Brunello Cucinelli S.p.A. Annual Income Statement - WSJSociété BRUNELLO CUCINELLI FRANCE : Chiffre d'affaires ... : Brunello Cucinelli S.p.A. annual income statement. View BCUCF financial statements in full, including balance sheets and ratios. BRUNELLO CUCINELLI FRANCE à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fond (https://www.wsj.com/market-data/quotes/BCUCF/financials/annual/income-statement)
+- Société BRUNELLO CUCINELLI FRANCE : Chiffre d'affaires ... : BRUNELLO CUCINELLI FRANCE à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/brunello-cucinelli-france-521440206)

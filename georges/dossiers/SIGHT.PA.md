@@ -57,14 +57,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Best GENSIGHT BIOLOGICS Alternatives & Competitors (2026) : How GENSIGHT BIOLOGICS compares in its market GENSIGHT BIOLOGICS operates in biotech and serves businesses in New York City, New York, United States. Below is a curated list of companies that buyers most often evaluate alongside GENSIGHT BIOLOGICS, w (https://compworth.com/company/gensight-biologics/alternatives)
 - GenSight Biologics S.A. : Comparaison Sectorielle ... : Comparaison sectorielle GenSight Biologics S.A. Médicaments bio-thérapeutiques (Santé) - Performances sectorielles SIGHT:EPA (https://www.zonebourse.com/cours/action/GENSIGHT-BIOLOGICS-S-A-29750724/secteur-consensus/)
-- GenSight Biologics S.A. : Comparaison Sectorielle ... : Comparaison sectorielle GenSight Biologics S.A. Médicaments bio-thérapeutiques (Santé) - Performances sectorielles SIGHTp: (https://www.zonebourse.com/cours/action/GENSIGHT-BIOLOGICS-S-A-111967289/secteur-consensus/)
-- GENSIGHT BIOLOGICS Cours Action SIGHT, Cotation Bourse ... : Le cours de l'action GENSIGHT BIOLOGICS SIGHT en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations... (https://www.boursorama.com/cours/1rPSIGHT/)
 - GenSight Biologics : secteur d’activité, comparables et ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/SIGHTp)
+- Relations investisseurs  GenSight Biologics : Accédez aux informations investisseurs de GenSight Biologics : actualités de la société, information financière et ressources dédiées aux investisseurs. (https://www.gensight-biologics.com/fr/investisseurs/)
 
 ## Recherche web : résultats et perspectives
 
-- GenSight Biologics : comptes, chiffre d'affaires, résultat ... : Dec 10, 2026 · Retrouvez les comptes consolidés IFRS de GenSight Biologics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gensight-biologics-FR0013183985-comptes.html)
-- GenSight Biologics publie ses résultats financiers consolidés ... : Mar 27, 2026 · Voir le paragraphe sur les Résultats financiers consolidés estimés pour l’année 2025 à la fin du présent communiqué de presse Paris, France, le 27 mars 2026, 07h30 CET – GenSight Biologics (Euronext : SIGHT, ISIN: FR0013183985, éligibl (https://www.gensight-biologics.com/fr/2026/03/27/gensight-biologics-publie-ses-resultats-financiers-consolides-estimes-pour-lannee-2025/)
-- GenSight Biologics S.A. 2026 filings — annual reports ... : All 64 regulatory filings released by GenSight Biologics S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gensight-biologics-sa/2026/)
-- GenSight Biologics publie ses résultats financiers consolidés ... : A la suite des difficultés de production rencontrées chez le partenaire de la Société, les dernières doses disponibles avaient été utilisées en mars 2022 et le chiffre d’affaires généré sur le premier trimestre 2022 s’était élevé à 2,6 millions d’eur (https://www.gensight-biologics.com/wp-content/uploads/2026/07/GENSIGHT-BIOLOGICS-CP-2023-Financial-Results-vdef.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

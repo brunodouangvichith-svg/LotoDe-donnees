@@ -56,8 +56,8 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Home Invest Belgium - Corporate  Home Invest Belgium : Jun 30, 2026 · Home Invest Belgium is the the Belgian listed market leader in the leasing of residential property, with more than 2,500 (residential) units and a property portfolio of € 983 million. HOMI has completed the City Dox residential project (https://www.homeinvestbelgium.be/)
-- Shareholders  Home Invest Belgium : Shareholders © Home Invest Belgium Privacy policy Cookie policy (https://corporate.homeinvest.be/en/investors/)
 - Home Invest Belgium SA, HOMI:BRU profile - FT.com : 1 day ago · Home Invest Belgium SA is a Belgium-based regulated real estate company. The Company specializes in the acquisition, sale, development, and management of residential real estate properties. (https://markets.ft.com/data/equities/tearsheet/profile?s=HOMI:BRU)
+- Shareholders  Home Invest Belgium : Shareholders © Home Invest Belgium Privacy policy Cookie policy (https://corporate.homeinvest.be/en/investors/)
 - HOME INVEST BE.  BE0974409410  Euronext exchange Live quotes : Stock HOME INVEST BELGIUM Common Stock BE0974409410 XBRU Euronext Brussels Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/BE0974409410-XBRU)
 
 ## Recherche web : résultats et perspectives

@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 70,464,897,024
 - PER (12 mois) : 8.486216
-- PER (prévu) : 8.298878
+- PER (prévu) : 8.087051
 - Cours / valeur comptable : 1.3817291
 - Marge nette : 85.5%
 - Marge opérationnelle : -0.4%
@@ -70,7 +70,7 @@ Ratios calculés :
 - Prosus - Wikipedia : Prosus N.V. is a Dutch investment group that invests and operates across sectors and markets with long-term growth potential. It is among the largest technology investors in the world. (https://en.wikipedia.org/wiki/Prosus)
 - Prosus — Wikipédia : Prosus a investi dans de nombreux secteurs liés à la technologie comme les réseaux sociaux, les jeux vidéo, les petites annonces, les paiements, les fintechs, les EdTechs, la livraison de repas, l' immobilier et le e-commerce 3. (https://fr.wikipedia.org/wiki/Prosus)
 - Prosus NV (PRX) Comparaison des Concurrents Déclarés ... : Quelles sociétés sont les principaux concurrents de Prosus NV (PRX) ? Les principaux concurrents de Prosus NV (PRX) sont Amazon.com, Inc., Alphabet Inc. et Meta Platforms, Inc.. (https://fr.advfn.com/bourses/EURONEXT/prosus-nv-PRX/concurrents)
-- Analyse & Aperçu des parts de marché de Prosus  Similarweb : Voir les performances de Prosus en février 2026, analyser l'état des actions et la situation financière de Prosus, découvrir les principaux concurrents de Prosus, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/prosus.com/)
+- Prosus N.V. (PROSY) Stock Competitors & Similar Stocks ...Analyse & Aperçu des parts de marché de Prosus  SimilarwebPros : Prosus N.V. (PROSY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Prosus en février 2026, analyser l'état des actions et la situatio (https://seekingalpha.com/symbol/PROSY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 

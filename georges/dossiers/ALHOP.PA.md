@@ -65,11 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hopscotch Groupe — Wikipédia : Depuis Paris, le groupe s'internationalise en Irlande (Hopscotch Europe), en Chine (Hopscotch Asia), au Maroc (Hopscotch Africa) et au Brésil (Hopscotch Americas). (https://fr.wikipedia.org/wiki/Hopscotch_Groupe)
-- Analyse HOPSCOTCH Groupe de la part de marché pour août 2026 : Comprendre la part de marché et la portée potentielle du marché de HOPSCOTCH Groupe. Analyser les métriques d'engagement HOPSCOTCH Groupe. Découvrez comment HOPSCOTCH Groupe maintenir l'engagement des utilisateurs, nourrir leur intérêt et les encoura (https://www.similarweb.com/fr/company/hopscotchgroupe.com/)
-- Les marques concurrente de HOPSCOTCH : La marque HOPSCOTCH, fondée en 1968 (France), a 4 marques sœurs et 845 marques concurrentes. La marque HOPSCOTCH est détenue par HOPSCOTCH GROUPE, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-hopscotch-20960776300-fr0000065278/marques-concurrentes/)
-- HOPSCOTCH Global PR Group 2026 Company Profile: Valuation ...Société HOPSCOTCH GROUPE : Chiffre d'affaires, statuts ...H : Apr 14, 2016 · Information on acquisition, funding, investors, and executives for HOPSCOTCH Global PR Group. Use the PitchBook Platform to explore the full profile. Divertissement ; éducation ; formation ; académies (éducation) ; activités sportives  (https://pitchbook.com/profiles/company/111488-41)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- HOPSCOTCH GROUPE Résultats annuels 2025 : Sur l’exercice 2025, le chiffre d’affaires consolidé du Groupe s’élève à 270,8 millions d’euros (- 15,1%), et la Marge Brute consolidée à 98,8 millions d’euros (-5,7%). (https://hopscotch.one/wp-content/uploads/2026/03/HOPSCOTCH_CP-Resultats-annuels-2025-1.pdf)
+- Résultats annuels 2025 - hopscotch.one : Le réseau Hopscotch, avec une capacité d'intervention dans plus de 60 pays à travers le monde (https://hopscotch.one/wp-content/uploads/2026/04/Presentation-Resultats-annuels-2025.pdf)
+- Comptes et résultats Hopscotch Groupe : chiffre d'affaires ... : Dec 14, 2026 · Retrouvez les comptes consolidés IFRS d'Hopscotch Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/hopscotch-groupe-FR0000065278-comptes.html)
+- Hopscotch Global PR Group publie ses résultats annuels pour l ... : Mar 31, 2026 · Hopscotch Global PR Group a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires... (https://www.zonebourse.com/actualite-bourse/hopscotch-global-pr-group-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dcda8af72c)

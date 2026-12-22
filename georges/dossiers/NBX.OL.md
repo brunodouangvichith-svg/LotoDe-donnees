@@ -61,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Norwegian Block Exchange competitors and similar companies ... : Who Norwegian Block Exchange competes with and the companies most like it, including Credix Finance, PlutoPe, Paradigm, on Seedtable. (https://seedtable.com/companies/norwegian-block-exchange/competitors)
-- Top Norwegian Block Exchange Competitors and Alternatives ... : Norwegian Block Exchange's main competitors include Continental Currency Exchange, ValueBit, HubrisOne and Drops. Compare Norwegian Block Exchange to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/norwegian-block-exchange/competitors)
-- Secteur Norwegian Block Exchange - Zonebourse.com : Comparaison sectorielle Norwegian Block Exchange Plates-formes de négociation de Cryptomonnaies (Bourses) (Technologie) - Performances sectorielles NBX: (https://www.zonebourse.com/cours/action/NORWEGIAN-BLOCK-EXCHANGE-130615471/secteur/)
-- Norwegian Block Exchange : Performances sectorielles - Plates ... : Principaux concurrents ... Plates-formes de négociation de Cryptomonnaies (Bourses) Bourse Actions (https://www.zonebourse.com/cours/action/NORWEGIAN-BLOCK-EXCHANGE-130728176/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Norwegian Block Exchange AS 2026 filings — annual reports ... : Jun 30, 2026 · All 101 regulatory filings released by Norwegian Block Exchange AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/norwegian-block-exchange-as/2026/)
-- Norwegian Block Exchange AS (OSL:NBX) Revenue - Stock Analysis : 10 hours ago · Current and historical revenue information for Norwegian Block Exchange AS (OSL:NBX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NBX/revenue/)
+- Norwegian Block Exchange AS (OSL:NBX) Revenue - Stock Analysis : 11 hours ago · Current and historical revenue information for Norwegian Block Exchange AS (OSL:NBX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NBX/revenue/)
 - Norwegian Block Exchange AS Annual Report 2025 : Apr 9, 2026 · Norwegian Block Exchange AS (NBX) is a financial services company building products and services based on digital assets, and operates one of the largest platforms for trading cryptocurrencies in the Nordics. (https://financialfilings.com/filings/norwegian-block-exchange-as/annual-report/2026/33928069/)
 - Norwegian Block Exchange AS (OSL:NBX) Filings & Investor ... : Sep 18, 2026 · Filings and investor relations documents for Norwegian Block Exchange AS, including annual reports, quarterly reports, earnings releases and slides. (https://stockanalysis.com/filings/OSL:NBX/)

@@ -9,7 +9,7 @@
 - Pays : France
 - Effectif : 28
 - Devise : EUR
-- Capitalisation : 1,591,416,704
+- Capitalisation : 1,591,750,400
 - PER (12 mois) : 6.0
 - PER (prévu) : 10.088725
 - Cours / valeur comptable : 0.64278585
@@ -69,8 +69,8 @@ Ratios calculés :
 
 - Taille du marché de l'huile d'argan, part et prévisions de ... : Dec 15, 2026 · L’huile d’argan liquide détient la plus grande part de marché, en raison de sa polyvalence et de son acceptation élevée par les consommateurs dans diverses applications, allant de la cuisine à la cosmétique. (https://www.marketresearchfuture.com/fr/reports/argan-oil-market-3752)
 - Taille et part du marché de l'huile d'argan - Tendances de ... : 5 days ago · Par application, les cosmétiques et soins personnels représentaient 58,73 % de la taille du marché de l'huile d'argan en 2026, tandis que les compléments alimentaires devraient enregistrer la croissance la plus rapide, avec un CAGR de 11 (https://www.mordorintelligence.com/fr/industry-reports/argan-oil-market)
-- Global Argan Oil Market Size, Trends, Share, Forecast 2035Argan Oil Market Size, Share & Trends Report, 2026-2033Marché  : Nov 17, 2026 · Market size, share and growth analysis by type, form, application and distribution channel, across all major regions and key countries, with forecasts for 2026–2035. The competitive landscape profiles 9+ companies. Worked out from this (https://www.custommarketinsights.com/report/argan-oil-market/)
 - Argan Oil Market Size, Share & Trends Report, 2026-2033 : Natural argan oil generated the highest revenue contribution in 2025, capturing 59.0% of the global market. Its leadership position is supported by strong consumer demand for unrefined, plant-based oils widely incorporated in clean-label skincare and (https://www.grandviewresearch.com/industry-analysis/argan-oil-market)
+- Marché de l’huile d’argan : taille, part de marché et ... : Aug 28, 2026 · La part de marché de l’huile d’argan est concentrée dans les produits de soins personnels de marque, les circuits de distribution de produits biologiques, la vente directe aux consommateurs et les produits professionnels pour salons de (https://www.theinsightpartners.com/fr/reports/argan-oil-market)
 
 ## Recherche web : résultats et perspectives
 

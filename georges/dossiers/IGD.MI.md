@@ -10,7 +10,7 @@
 - Effectif : 162
 - Devise : EUR
 - Capitalisation : 561,640,320
-- PER (12 mois) : 12.725
+- PER (12 mois) : 13.051283
 - PER (prévu) : 11.395438
 - Cours / valeur comptable : 0.55362195
 - Marge nette : 31.2%
@@ -70,7 +70,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financials Immobiliare Grande Distribuzione SIIQ S.p.A. : 13 hours ago · Immobiliare Grande Distribuzione SIIQ S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Immobiliare Grande Distribuzione SIIQ S.p.A. Stock  IGD  IT0005322612 (https://www.marketscreener.com/quote/stock/IMMOBILIARE-GRANDE-DISTRI-40892885/finances/)
+- Financials Immobiliare Grande Distribuzione SIIQ S.p.A. : 14 hours ago · Immobiliare Grande Distribuzione SIIQ S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Immobiliare Grande Distribuzione SIIQ S.p.A. Stock  IGD  IT0005322612 (https://www.marketscreener.com/quote/stock/IMMOBILIARE-GRANDE-DISTRI-40892885/finances/)
 - Immobiliare Grande Distribuzione SIIQ S.p.A. publie ses ... : Feb 26, 2026 · Immobiliare Grande Distribuzione SIIQ S.p.A. a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré... (https://www.zonebourse.com/actualite-bourse/immobiliare-grande-distribuzione-siiq-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-ce7e5cd3da8ef022)
+- IGD.IT  IGD Immobiliare Grande Distribuzione SIIQ S.p.A ...Immobiliare Grande Distribuzione SIIQ - Annual ReportsImmobil : IGD Immobiliare Grande Distribuzione SIIQ S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IGD.IT financial statements in full. Immobiliare Grande Distribuzione SIIQ S.p.A. is an Italian real estate inv (https://www.wsj.com/market-data/quotes/IT/IGD/financials)
 - Immobiliare Grande Distribuzione SIIQ - Annual Reports : Immobiliare Grande Distribuzione SIIQ S.p.A. is an Italian real estate investment trust based in Bologna. It owns and manages shopping centers, malls and hypermarkets across Italy. (https://companiesmarketcap.com/immobiliare-grande-distribuzione-siiq/annual-reports/)
-- IGD.IT  IGD Immobiliare Grande Distribuzione SIIQ S.p.A ... : IGD Immobiliare Grande Distribuzione SIIQ S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IGD.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/IGD/financials)

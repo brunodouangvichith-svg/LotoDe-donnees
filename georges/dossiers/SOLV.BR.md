@@ -61,10 +61,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Solvac S.A. (SLVAF) Stock Competitors & Similar Stocks ... : Solvac S.A. (SLVAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SLVAF/peers/comparison)
-- Solvac S.A. : Comparaison Sectorielle (Produits chimiques de ... : Comparaison sectorielle Solvac S.A. Produits chimiques de diversification (Matériaux de base) - Performances sectorielles SOLV:EBR (https://www.zonebourse.com/cours/action/SOLVAC-S-A-6094/secteur-consensus/)
-- Solvac S.A. : Performances sectorielles - Produits chimiques ... : Comparaison sectorielle Solvac S.A. Produits chimiques de diversification (Matériaux de base) - Performances sectorielles SOLV:EBR (https://www.zonebourse.com/cours/action/SOLVAC-S-A-6094/secteur/)
-- Solvac SA - Company Profile and News - Bloomberg MarketsSolvac SA, SOLV:BRU profile - FT.com - Financial TimesLes marque : Company profile page for Solvac SA including stock price, company news, executives, board members, and contact information 1 day ago · Solvac SA is a Belgium-based holding company. The Company's sole investment is an equity stake in Solvay SA, an int (https://www.bloomberg.com/profile/company/SOLV:BB)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -10,7 +10,7 @@
 - Effectif : 20,786
 - Devise : EUR
 - Capitalisation : 28,712,445,952
-- PER (prévu) : 27.79848
+- PER (prévu) : 27.734045
 - Cours / valeur comptable : 1.6491922
 - Marge nette : -15.2%
 - Marge opérationnelle : 6.8%
@@ -73,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial results & presentations - investors.dsm-firmenich.com : Mar 12, 2026 · Whether you’re a shareholder, potential shareholder, or analyst, our Investor relations team is on hand to answer your questions. The sell-side analysts covering dsm-firmenich and latest Vara consensus figures. All the key details on h (https://investors.dsm-firmenich.com/en/investors/results-center/financial-results-presentations.html)
+- Comptes et résultats DSM-Firmenich : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de DSM-Firmenich : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/dsm-firmenich-ag-CH1216478797-comptes.html)
+- Downloads - dsm-firmenich Integrated Annual Report 2025 : Feb 20, 2026 · This download of the 2025 dsm-firmenich Integrated Annual Report is in the ESEF format as specified by the European Commission in the Regulatory Technical Standard on ESEF (Regulation (EU) 2019/815). (https://annualreport.dsm-firmenich.com/2025/services/downloads.html)
+- Consolidated Financial Statements - dsm-firmenich Integrated ... : Feb 20, 2026 · The Group’s parent company, DSM-Firmenich AG, is domiciled in Kaiseraugst (Switzerland) and listed on the Euronext Amsterdam stock exchange. The following Consolidated Financial Statements comprise DSM-Firmenich AG and its subsidiaries (https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements.html)

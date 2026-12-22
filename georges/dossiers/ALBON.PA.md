@@ -67,10 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Compagnie Lebon : Comparaison sectorielle de la santé financière (Gestion des placements et exploitants de fonds - Autre : Comparaison sectorielle Compagnie Lebon Gestion des placements et exploitants de fonds - Autres (Services Financiers) - Performances… 
-- Les marques concurrente de Compagnie Lebon : Compagnie Lebon appartient au secteur d’activité Gestion d'actifs. 
-- COMPAGNIE LEBON (EPA:LBON)  COMPAGNIE LEBON : Résultats semestriels 2025 : October 2, 2025 - La Compagnie Lebon, société cotée sur Euronext Growth, est contrôlée par la famille Paluel-Marmont et s’appuie sur deux pôles… 
-- Compagnie Lebon - Multiples.vc - Public Comps and Valuation Multiples : May 14, 2026 - Compagnie Lebon competitors include Heliad, Advance Terrafund, Siemel, Bb Premium Malls FII, Compañía de Inversiones La… 
+- Analyse & Aperçu des parts de marché de Leboncoin  Similarweb : Voir les performances de Leboncoin en novembre 2026, analyser l'état des actions et la situation financière de Leboncoin, découvrir les principaux concurrents de Leboncoin, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/leboncoin.fr/)
+- Compagnie Lebon - Products, Competitors, Financials ... : Dec 7, 2026 · Compagnie Lebon is an investment company that focuses on developing French expertise and supporting companies in the hospitality and thermal spa sectors. The company provides operational services and capital investment in these industri (https://www.cbinsights.com/company/compagnie-lebon)
+- Compagnie Lebon: Shareholders Board Members Managers and ... : Jun 30, 2026 · Compagnie Lebon is a holding company organized into 5 areas of activity: - hotel management (48.2% of net sales; Esprit de France): owned and operated 12 hotels at the end of 2025; (https://www.marketscreener.com/quote/stock/COMPAGNIE-LEBON-5400/company/)
+- Compagnie Lebon SA, ALBON:PAR profile - FT.com : 4 days ago · Compagnie Lebon SA (ALBON:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBON:PAR)
 
 ## Recherche web : résultats et perspectives
 

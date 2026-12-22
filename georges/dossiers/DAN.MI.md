@@ -72,4 +72,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors - Danieli : The financial year ended 30 June 2026 was a positive one for Danieli and in line with last year, although the margins achieved were still impacted by certain extraordinary expenses and charges which negatively influenced the result. (https://www.danieli.com/en/investors.htm)
+- Investors / Annual reports ‹ Danieli Automation : Danieli Automation S.p.A. Via B. Stringher, 4 33042 Buttrio (UD) – Italy Phone (+39) 0432 518111 Fax (+39) 0432 673177 E-mail info@dca.it P.IVA 00162990303 cookies policy  privacy policy  accessibility FOLLOW US Company subject to management and coor (https://www.dca.it/en/investors_28.htm)
+- Danieli & C. Officine Meccaniche S.p.A.: Financial Data ... : Dec 3, 2026 · Danieli & C. Officine Meccaniche S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Danieli & C. Officine Meccaniche S.p.A. Stock  DANR  IT0000076486 (https://www.marketscreener.com/quote/stock/DANIELI-C-OFFICINE-MECCAN-76181/finances/)
+- Danieli & C. Officine Meccaniche S.p.A. Reports Earnings ... : Sep 26, 2025 · Danieli & C. Officine Meccaniche S.p.A. reported earnings results for the full year ended June 30, 2025. For the full year, the company reported sales was EUR 4,200 million compared to EUR 4,349.8 million a year ago. Net income was EUR (https://www.marketscreener.com/news/danieli-c-officine-meccaniche-s-p-a-reports-earnings-results-for-the-full-year-ended-june-30-20-ce7d5bdada81f12d)

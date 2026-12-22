@@ -10,8 +10,8 @@
 - Effectif : 4,963
 - Devise : EUR
 - Capitalisation : 4,454,370,304
-- PER (12 mois) : 22.20482
-- PER (prévu) : 11.969448
+- PER (12 mois) : 21.940477
+- PER (prévu) : 12.025062
 - Cours / valeur comptable : 2.636525
 - Marge nette : 5.8%
 - Marge opérationnelle : 9.6%
@@ -69,12 +69,9 @@ Ratios calculés :
 
 - Glanbia plc Peers & Key Competitors - GlobalData : Discover information and data insights on Glanbia plc's key competitors and market peers. Glanbia plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/glanbia-plc/competitors/)
 - Glanbia PLC (PK) (GLAPY) Comparaison des Concurrents Déclarés ... : Oct 3, 2026 · Glanbia PLC (PK) (GLAPY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GLAPY/concurrents)
-- Glanbia plc : Performances sectorielles - Produits laitiers : Comparaison sectorielle Glanbia plc Produits laitiers (Consommation non cyclique) - Performances sectorielles GL9: (https://www.zonebourse.com/cours/action/GLANBIA-PLC-1412376/secteur/)
-- Glanbia (GLB) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Glanbia (GLB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/GLB/concurrents)
+- Glanbia (GLB) Publicly Disclosed Competitors Comparison  ADVFN : Glanbia (GLB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/GLB/competitors)
+- Glanbia plc (GLAPF) Stock Competitors & Similar Stocks ...Glanbia plc : Performances sectorielles - Produits laitiersGla : Glanbia plc (GLAPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Glanbia plc Produits laitiers (Consommation non cyclique) - Perform (https://seekingalpha.com/symbol/GLAPF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Key financials - Glanbia : Find key financial information for Glanbia in this financial year's group statement of cashflows.  Glanbia (https://www.glanbia.com/investors/key-financials)
-- Résultats entreprise GLANBIA, chiffre d'affaires (CA) et ... : Consultez les données financières de GLANBIA GLAPF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kGLAPF/)
-- Glanbia PLC (GL9) Chiffre d'affaires - Investing.com : La performance de Glanbia en termes de chiffre d'affaires a baissé en 2021 (3,823 milliards, -1,4%) et 2023 (4,914 milliards, -11,5%) et a augmenté en 2020 (3,876 milliards, +22,2%), 2022... (https://fr.investing.com/pro/ISE:GL9/explorer/total_rev)
-- Glanbia Plc Investor Relations — Annual Reports & Filings ... : Jan 3, 2026 · Glanbia Plc investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/glanbia-plc/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -65,7 +65,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nyxoah SA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NYXOAH-SA-116960804/secteur-valorisation/)
+- Nyxoah SA : Comparaison Sectorielle (Equipement et ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NYXOAH-SA-116960804/secteur-consensus/)
+- Nyxoah (NYXH) Stock Price, Chart & Newsinvestors.nyxoah.comHome  Nyxoah InvestorsNyxoah (ENXTBR:NYXH) - Stock Analysis - : 1 day ago · A detailed overview of Nyxoah SA (NYXH) stock, including real-time price, chart, key statistics, news, and more. En appliquant un modèle de commercialisation directe dans la plupart de nos marchés-cibles, nous prévoyons de recourir à des  (https://stockanalysis.com/stocks/nyxh/)
+- investors.nyxoah.com : En appliquant un modèle de commercialisation directe dans la plupart de nos marchés-cibles, nous prévoyons de recourir à des gestionnaires de comptes pour soutenir ces Centres d’Excellence afin de renforcer le réseau de référence des médecins et d’or (https://investors.nyxoah.com/sites/default/files/2026-03/263010_Nyxoah+Annual+report+2025_FR_full.pdf)
 
 ## Recherche web : résultats et perspectives
 

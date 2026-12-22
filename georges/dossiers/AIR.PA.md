@@ -65,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Airbus SE Competitive Landscape: 3 Rivals, 2025 Outlook – Pestel-analysis.com : September 9, 2026 - Airbus SE led 2024 deliveries, held 8,600+ backlog, and faces Boeing, COMAC, and Embraer as 2025 supply chains and SAF rules reshape demand. 
-- Airbus SE: Business Model, SWOT Analysis, and Competitors 2026 - PitchGrade : October 7, 2025 - Airbus SE competes in the Aerospace & Defense sector against companies including Honeywell (HON), Caterpillar (CAT), 3M (MMM). 
-- Airbus (EADSY) & Its Rivals Financial Review - Daily Political : 4 days ago - Airbus is trading at a higher price-to-earnings ratio than its rivals, indicating that it is currently more expensive than other… 
-- Airbus in the Evtol Aircraft Market:Company Profile & Analysis : 1 month ago - Airbus SE, together with its subsidiaries, engages in the design, manufacture, and delivery of aeronautics and aerospace products… 
+- Concurrence entre Airbus et Boeing — Wikipédia : La concurrence entre Airbus et Boeing est décrite comme un duopole dans le marché des avions de ligne de grande taille depuis les années 1990. Ce duopole est la suite d'une série de fusions de l'industrie aéronautique mondiale entre les années 1970 e (https://fr.wikipedia.org/wiki/Concurrence_entre_Airbus_et_Boeing)
+- Airbus (société) — Wikipédia : Il regroupe de nombreuses entreprises internationales avec des lieux de production situés essentiellement en France, en Allemagne, en Espagne et au Royaume-Uni. Ses filiales les plus notoires sont Airbus Commercial Aircraft, Airbus Defence and Space  (https://fr.wikipedia.org/wiki/Airbus_(société))
+- Les 4 principaux concurrents de Boeing en 2026 Comparaison ... : Dec 16, 2025 · Les principaux concurrents de Boeing dans le domaine de l'aviation commerciale en 2026 sont clairement Airbus, Comac, Embraer et Bombardier. Airbus est désormais le rival le plus direct et le plus dangereux, avec des lignes de produits (https://brand24.com/blog/fr/concurrents-de-boeing/)
+- Airbus reste le numéro un mondial de l’aéronautique, mais ... : Jan 12, 2026 · Il n’empêche, si Airbus reste dominateur, 2025 aura marqué le retour en force de son concurrent américain. (https://www.lemonde.fr/economie/article/2026/01/12/airbus-reste-le-numero-un-mondial-de-l-aeronautique-mais-boeing-revient-en-force_6661545_3234.html)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results  Airbus : Access Airbus' financial results, including reports, presentations, webcasts, and consensus data. Stay updated on our performance and guidance. (https://www.airbus.com/en/investors/financial-results)
-- Annual Reports  Airbus : Access Airbus' comprehensive annual reports, financial statements, and registration documents. Stay informed about our performance and milestones. (https://www.airbus.com/en/investors/annual-reports)
-- Comptes et résultats Airbus : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Airbus : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/airbus-NL0000235190-comptes.html)
-- Airbus SE: Financial Data Forecasts Estimates and ... : 5 hours ago · Airbus SE: Forcasts, revenue, earnings, analysts expectations, ratios for Airbus SE Stock  AIR  NL0000235190 (https://www.marketscreener.com/quote/stock/AIRBUS-SE-4637/finances/)
+- recherche indisponible (No results found.)

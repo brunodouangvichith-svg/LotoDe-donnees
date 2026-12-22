@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kendrion NV (KENDR) Publicly Disclosed Competitors ... - ADVFN : Kendrion NV (KENDR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/KENDR/competitors)
+- Kendrion NV (KENDR) Comparaison des Concurrents Déclarés ... : Kendrion NV (KENDR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/kendrion-nv-KENDR/concurrents)
+- Kendrion N.V. : Comparaison Sectorielle (Pièces auto, camion ... : Comparaison sectorielle Kendrion N.V. Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles 0G68:LON (https://www.zonebourse.com/cours/action/KENDRION-N-V-4006929/secteur-consensus/)
+- Kendrion NV Competitors  Companies like Kendrion NV : View Kendrion NV's top competitors like Bosch Rexroth, Eaton, and Honeywell. Siemens AG (Berlin and Munich) is a leading technology company focused on industry, infrastructure, mobility, and healthcare. The company’s purpose is to create technology t (https://rocketreach.co/kendrion-nv-competitors_b5c7de31f42e0d5e)
 
 ## Recherche web : résultats et perspectives
 
 - Archive - Financial Results & Reports - kendrion.com : Here you will find all Kendrion's financial results annual integrated reports presentations financial statements & other disclosures Get access now (https://www.kendrion.com/en/about-kendrion/investor-relations/financial-results-and-reports/archive-financial-results-and-reports)
 - Comptes et résultats Kendrion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Kendrion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kendrion-NL0000852531-comptes.html)
 - Kendrion N.V. 2026 filings — annual reports & disclosures : All 30 regulatory filings released by Kendrion N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kendrion-nv/2026/)
-- Kendrion - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports financiers (https://companiesmarketcap.com/fr/kendrion/rapports-annuels/)
+- Kendrion N.V. publie ses résultats annuels pour l'exercice ... : Feb 27, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 245,5 millions d'euros contre 247,5 millions d'euros un an plus tôt. Les revenus se sont élevés à 249,9 millions... (https://www.zonebourse.com/actualite-bourse/kendrion-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5fdbd888ff27)

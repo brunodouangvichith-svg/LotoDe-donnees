@@ -10,7 +10,7 @@
 - Effectif : 185
 - Devise : NOK
 - Capitalisation : 3,984,639,744
-- PER (12 mois) : 82.99999
+- PER (12 mois) : 80.32258
 - PER (prévu) : 20.100096
 - Cours / valeur comptable : 8.571428
 - Marge nette : 5.5%
@@ -65,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Cambi ASA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Cambi ASA (3W7). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/CAMBI-ASA-122370008/finances-segments/)
-- Segments d'Activités Cambi ASA - Zonebourse.com : Comprendre l'activité et la répartition du chiffre d'affaires de Cambi ASA (CAMBI). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/CAMBI-ASA-118683105/finances-segments/)
-- Results and reports - Cambi : Results and reports Central hub for all data related to Cambi's financial performance. (https://www.investors.cambi.com/results-and-reports)
-- Cambi - World Leader in Thermal Hydrolysis : Cambi is the world leader in thermal hydrolysis. Discover advanced anaerobic digestion solutions for optimal sludge management. (https://www.cambi.com/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Results and reports - Cambi : Results and reports Central hub for all data related to Cambi's financial performance. (https://www.investors.cambi.com/results-and-reports)
 - Annual Report 2025 - investors.cambi.com : The Board of Directors has reviewed Cambi ASA’s outlook, financial plans, and key risk factors and considers the company to be well positioned to meet its obligations. (https://www.investors.cambi.com/hubfs/Investors/IR-results-and-reports/cambi-asa-annual-report-2025.pdf)
+- Quarterly report  Cambi ASA Q2 2025 : The report contains forward-looking statements related to Cambi ASA's current plans, objectives, forecasts and estimates. These statements only consider available information up to and including the date that this report was prepared. (https://www.cambi.com/hubfs/IR+-+results+and+reports/cambi-q2-2025-report.pdf?hsLang=en)
 - Cambi ASA Chiffre d'affaires - Investing.com : La performance de Cambi en termes de chiffre d'affaires a baissé en 2019 (280,6 millions, -20,0%) et 2022 (440,4 millions, -3,8%) et a augmenté en 2020 (367 millions, +30,8%), 2021 (457,7... (https://fr.investing.com/pro/OB:CAMBI/explorer/total_rev)
-- Cambi ASA 2025 filings — annual reports & disclosures : All 69 regulatory filings released by Cambi ASA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cambi-asa/2025/)

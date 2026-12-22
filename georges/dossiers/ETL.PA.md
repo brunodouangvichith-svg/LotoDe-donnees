@@ -69,8 +69,11 @@ Ratios calculés :
 - Eutelsat Communications (ETL) Comparaison des Concurrents ... : Eutelsat Communications (ETL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/ETL/concurrents)
 - Eutelsat Communications : Comparaison Sectorielle (Opérateurs ... : Comparaison sectorielle Eutelsat Communications Opérateurs de services satellitaires (Technologie) - Performances sectorielles E3B:FRA (https://www.zonebourse.com/cours/action/EUTELSAT-COMMUNICATIONS-477067/secteur-consensus/)
 - Eutelsat Communications (ETL) Publicly Disclosed Competitors ... : Eutelsat Communications (ETL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ETL/competitors)
-- Eutelsat Communications S.A. : Comparaison Sectorielle ... : Comparaison sectorielle Eutelsat Communications S.A. Opérateurs de services satellitaires (Technologie) - Performances sectorielles E3B0:FRA (https://www.zonebourse.com/cours/action/EUTELSAT-COMMUNICATIONS-S-128358134/secteur-consensus/)
+- Eutelsat Communications SA (ETL) PER - Investing.com : Nov 4, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Eutelsat Communications SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu... (https://fr.investing.com/pro/WBAG:ETL/explorer/pe_ltm)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- INFORMATIONS FINANCIÈRES  Eutelsat : Dec 31, 2024 · Consultez les résultats financiers d'Eutelsat, incluant les rapports annuels, trimestriels et les présentations aux investisseurs. (https://www.eutelsat.com/fr/investisseurs/informations-financieres)
+- FINANCIAL INFORMATION  Eutelsat : Dec 31, 2024 · Access Eutelsat’s financial results, reports, presentations, investor information and Universal Registration Documents. (https://www.eutelsat.com/investors/financial-information)
+- Eutelsat : comptes, chiffre d'affaires, résultat net et bilan : 23 hours ago · Retrouvez les comptes consolidés IFRS d'Eutelsat : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/eutelsat-communic-FR0010221234-comptes.html)
+- EUTELSAT COMMUNICATIONS : RÉSULTATS ANNUELS 2025-26 : Aug 7, 2026 · Ainsi, Eutelsat prévoit une légère hausse du chiffre d'affaires issu de ses quatre activités opérationnelles et une marge d’EBITDA globalement au même niveau que l’exercice précédent. (https://www.businesswire.com/news/home/20260806443017/fr)

@@ -57,11 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Eurogroup Laminations SpA, EGLA:MIL profile - FT.com : 22 hours ago · Eurogroup Laminations SpA, formerly Euro Group SpA, is an Italy-based holding company. The Company, through its subsidiaries, is engaged in the design, production and distribution of... (https://markets.ft.com/data/equities/tearsheet/profile?s=EGLA:MIL)
+- Eurogroup Laminations SpA, EGLA:MIL profile - FT.com : 23 hours ago · Eurogroup Laminations SpA, formerly Euro Group SpA, is an Italy-based holding company. The Company, through its subsidiaries, is engaged in the design, production and distribution of... (https://markets.ft.com/data/equities/tearsheet/profile?s=EGLA:MIL)
 - EuroGroup Laminations S.p.A.: Shareholders Board Members ... : Jan 28, 2008 · Eurogroup Laminations SpA, formerly Euro Group SpA, is an Italy-based holding company. The Company, through its subsidiaries, is engaged in the design, production and distribution of stators and rotors for electric motors and generator (https://www.marketscreener.com/quote/stock/EUROGROUP-LAMINATIONS-S-P-150653353/company/)
-- EuroGroup Laminations - Share Informations for investors : EuroGroup Laminations is the leading developer and producer of the motor core and the first buyer of electrical steel globally by volume. (https://www.eglagroup.com/share-information)
-- EuroGroup Laminations S.p.A. Analysis & Market Share Overview ... : See EuroGroup Laminations S.p.A.s performance during December 2025, analyze EuroGroup Laminations S.p.A. stock status and financial standing, discover EuroGroup Laminations S.p.A.s main competitors, digital footprints and more - Click here (https://www.similarweb.com/company/euro-group.it/)
+- EuroGroup Laminations S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle EuroGroup Laminations S.p.A. Moteurs et générateurs portables (Valeurs industrielles) - Performances sectorielles EGLA:BIT (https://www.zonebourse.com/cours/action/EUROGROUP-LAMINATIONS-S-P-150653353/secteur-valorisation/)
+- EuroGroup Laminations S.p.A. Research & Ratings  EGLA  Barron's : 4 days ago · About EuroGroup Laminations S.p.A. EuroGroup Laminations SpA engages in the design, production, and distribution of the motor core for electric motors and generators. (https://www.barrons.com/market-data/stocks/egla/research-ratings?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- EuroGroup Laminations - Financial Informations for investors : EuroGroup Laminations is the leading developer and producer of the motor core and the first buyer of electrical steel globally by volume. (https://www.eglagroup.com/financial-information)
+- EuroGroup Laminations S.p.A. 2026 filings — annual reports ... : All 64 regulatory filings released by EuroGroup Laminations S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eurogroup-lam/2026/)
+- EuroGroup Laminations S.p.A. 2025 filings — annual reports ... : All 62 regulatory filings released by EuroGroup Laminations S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eurogroup-lam/2025/)
+- Eurogroup Laminations SpA, EGLA:MIL profile - FT.com : 23 hours ago · Eurogroup Laminations SpA (EGLA:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EGLA:MIL)

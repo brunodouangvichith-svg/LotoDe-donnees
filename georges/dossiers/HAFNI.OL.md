@@ -10,7 +10,7 @@
 - Effectif : 4,876
 - Devise : NOK
 - Capitalisation : 46,092,013,568
-- PER (12 mois) : 5.9874825
+- PER (12 mois) : 6.123755
 - PER (prévu) : 8.724067
 - Cours / valeur comptable : 1.4958981
 - Marge nette : 26.6%
@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hafnia Limited (HAFN) Stock Competitors & Similar Stocks ...Hafnia Limited (HAFN) Competitive Analysis & Comparison ...H : Hafnia Limited (HAFN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Aug 30, 2026 · Competition analysis of Hafnia Limited (HAFN). Compares it with key compet (https://seekingalpha.com/symbol/HAFN/peers/comparison)
+- Hafnia Limited (HAFN) Stock Competitors & Similar Stocks ...Top Hafnia (HAFN) Competitors 2026  MarketBeatHafnia Limited : Hafnia Limited (HAFN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 23 hours ago · Is Hafnia (NYSE:HAFN) the best stock in the Oil, Gas & Consumable Fuels in (https://seekingalpha.com/symbol/HAFN/peers/comparison)
+- Top Hafnia (HAFN) Competitors 2026  MarketBeat : 23 hours ago · Is Hafnia (NYSE:HAFN) the best stock in the Oil, Gas & Consumable Fuels industry? Compare HAFN to competitors like TRMD and ASC with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/HAFN/competitors-and-alternatives/)
 - Hafnia Limited (HAFN) Competitive Analysis & Comparison ... : Aug 30, 2026 · Competition analysis of Hafnia Limited (HAFN). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NYSE/HAFN/competition)
 - Hafnia Limited Market share relative to its competitors, as ... : Market share of Hafnia Limited relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships such a (https://csimarket.com/stocks/competitionSEG2.php?code=HAFN)
-- Hafnia Limited (HAFN) Competitors Analysis – Financhill : 3 days ago · Who are Hafnia Limited's biggest competitors? Compare Hafnia Limited (HAFN) vs. main competitors. (https://financhill.com/stocks/nyse/hafn/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Hafnia - Financials - Annual Reports : Shareholders may also request a printed copy of the 2025 Annual Report, including the Audited Financial Statements 2025, on Form 20-F free of charge by email to ir@hafnia.com. (https://investor.hafnia.com/financials/annual-reports/default.aspx)
-- Hafnia - Financials - Quarterly Results : Unsubscribe Cookie Information Privacy Policy LinkedIn Instagram © Hafnia 2026 Powered By Q4 Inc. 5.195.2.1 (https://investor.hafnia.com/financials/quarterly-results/default.aspx)
-- Hafnia (HAFN) Revenue 2017-2026 - Stock Analysis : 1 day ago · Current and historical revenue information for Hafnia Limited (HAFN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/hafn/revenue/)
+- Hafnia - Financial Calendar & Presentations : Financial Calendar & Presentations Upcoming Events Hafnia Financial Calendar 2025-2027 (PDF) December 2026 Mon Tue (https://investor.hafnia.com/events-and-presentations/default.aspx)
+- Hafnia Limited 2026 filings — annual reports & disclosures : All 145 regulatory filings released by Hafnia Limited in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hafnia-limited/2026/)
 - Hafnia Limited Q2 and H1 2026 : In Q2 2026, Hafnia recorded a net profit of USD 277.8 million, equivalent to a profit of USD 0.56 per share1 (Q2 2025: USD 75.3 million, equivalent to a profit of USD 0.15 per share). (https://hafnia.com/wp-content/uploads/sites/5/2026/08/Hafnia-Q2-2026-Earnings-Report-vF.pdf)

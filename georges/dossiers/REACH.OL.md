@@ -11,7 +11,7 @@
 - Devise : NOK
 - Capitalisation : 1,634,795,008
 - PER (prévu) : 4.310345
-- Cours / valeur comptable : 1.3419216
+- Cours / valeur comptable : 1.4684289
 - Marge nette : -5.1%
 - Marge opérationnelle : -3.1%
 - ROE : -12.6%
@@ -66,14 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Reach Subsea ASA : Comparaison sectorielle par Notation ... : Principaux concurrents ... Services et équipements liés au pétrole - Autres Bourse Actions (https://www.zonebourse.com/cours/action/REACH-SUBSEA-ASA-1413162/secteur-notations/)
-- Reach Subsea ASA (OSL:REACH) Competitors 2025 - GuruFocus : Compare Reach Subsea ASA (OSL:REACH) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:REACH/analysis)
-- Action Reach Subsea ASA  Cours REACH Bourse Oslo Bors ...Home - Reach SubseaReach Subsea ASA Stock (REACH) - Quote Oslo  : Reach Subsea ASA, anciennement Transit Invest ASA, est une société norvégienne opérant dans le secteur maritime. Elle offre des services sous-marins en tant que sous-traitant directement aux... Reach Subsea, offering high-quality solutions and techno (https://www.zonebourse.com/cours/action/REACH-SUBSEA-ASA-1413162/)
-- Home - Reach Subsea : Reach Subsea, offering high-quality solutions and technology to clients in need of ocean data and services, recently announced a notable accomplishment. The company has been awarded a contract encompassing surveying, monitoring, and subsea services,  (https://reachsubsea.no/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Annual and Sustainability Report 2025 - Reach Subsea : The Reach Subsea ASA Annual and Sustainability Report 2025, along with the company’s annual financial statements in European Single Electronic Format (ESEF), is enclosed and available on the company’s website. (https://reachsubsea.no/annual-and-sustainability-report-2025/)
 - Reach Subsea ASA publie ses résultats annuels pour l'exercice ... : Feb 12, 2026 · Sur l'année, la société affiche un chiffre d'affaires de 2,674.63 millions de NOK, contre 2,717.02 millions de NOK l'année précédente. (https://www.zonebourse.com/actualite-bourse/reach-subsea-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5ad3d888f225)
 - Reach Subsea ASA (OSL:REACH) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Reach Subsea ASA (OSL:REACH) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/REACH/revenue/)
-- Reach Subsea ASA (OSL:REACH) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Reach Subsea ASA (OSL:REACH) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/REACH/financials/)
+- Reach Subsea ASA Annual Income Statement - MarketWatch : View the latest REACH financial statements, income statements and financial ratios. (https://www.marketwatch.com/investing/stock/reach/financials?countrycode=no)

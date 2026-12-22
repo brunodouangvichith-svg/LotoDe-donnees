@@ -9,7 +9,7 @@
 - Pays : France
 - Effectif : 1,200
 - Devise : EUR
-- Capitalisation : 2,739,351,808
+- Capitalisation : 2,716,398,080
 - PER (12 mois) : 10.271464
 - PER (prévu) : 14.471433
 - Cours / valeur comptable : 5.0151033
@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Vusion — Wikipédia : Vusion (anciennement VusionGroup) 4 est une entreprise internationale cotée en bourse au SBF 120 spécialisée dans les solutions IoT et de données pour le commerce physique. (https://fr.wikipedia.org/wiki/Vusion)
-- VusionGroup - Wikipedia : In 2025, Vusion had sold 650 million Electronic Shelf Labels in 75,000 stores and has nearly 500 customers in more than 60 countries. Its main contracts are: Carrefour, Colruyt, Darty, Decathlon, Edeka, Fnac, Lidl, Jysk, Monoprix, Morrisson's, Spar,  (https://en.wikipedia.org/wiki/VusionGroup)
-- Vusion (VU) Comparaison des Concurrents Déclarés Publiquement ... : Vusion (VU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/vusion-VU/concurrents)
-- Vusion : secteur d’activité, comparables et performances ...Vusion — WikipédiaTop Vusion Alternatives, Competitors - CB  : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/VUp)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025 de Vusion  Vusion : Feb 26, 2026 · Découvrez nos derniers résultats annuels pour l'année 2025 et comment Vusion maintient sa forte croissance. (https://www.vusion.com/fr/newsroom/resultats-annuels-2025-vusion-forte-croissance-du-chiffre-daffaires-et-de-la-rentabilite)
+- Comptes et résultats Vusion : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Vusion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vusiongroup-FR0010282822-comptes.html)
+- Résultats annuels 2025 de Vusion : Forte croissance du ... : Le chiffre d’affaires des VAS2 a doublé en 2025 pour atteindre 211 M€. Sur l’ensemble de l’année, le chiffre d’affaires des VAS aura représenté environ 14% du chiffre d’affaires total du Groupe, en nette progression par rapport aux 10% de 2024. (https://s203.q4cdn.com/882900163/files/doc_financials/2025/q4/Vusion_CP_Resultats-2025_vFR-3.pdf)
+- Vusion - Résultats annuels 2025 : Forte croissance du chiffre ... : Feb 26, 2026 · Sur l'ensemble de l'année, le chiffre d'affaires des VAS aura représenté environ 14% du chiffre d'affaires total du Groupe, en nette progression par rapport aux 10% de 2024. (https://www.abcbourse.com/marches/vusion--resultats-annuels-2025-forte-croissance-du-chiffre-d-affaires-et-de-l_690335)

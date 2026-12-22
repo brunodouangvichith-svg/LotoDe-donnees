@@ -68,8 +68,11 @@ Ratios calculés :
 - Imerys (NK) Comparaison des Concurrents Déclarés Publiquement ... : Imerys (NK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/imerys-NK/concurrents)
 - Imerys Competitors - Comparably : Imerys competitors include Omya, Eramet, Arkema, Lomiko Metals and Technologies and Terreal. Imerys ranks 1st in Overall Culture Score on Comparably vs its competitors. (https://www.comparably.com/companies/350444/competitors)
 - Imerys SA Peers & Key Competitors - GlobalData : Discover information and data insights on Imerys SA's key competitors and market peers. (https://www.globaldata.com/company-profile/imerys-sa/competitors/)
-- Analyse Imerys S.A. de la part de marché pour mars 2024 : Consultez les performances de Imerys S.A. pendant mars 2024, analysez l'état des actions Imerys S.A. et la situation financière, découvrez les principaux concurrents de Imerys S.A., les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/imerys.co.jp/)
+- Top Imerys Competitors and Alternatives  Craft.co : Imerys's main competitors include BHP, Rio Tinto, Doe Run and Fireweed Metals. Compare Imerys to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/imerys/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats financiers - Imerys : Calendrier Financier 18 fév 2027 — 18:30 (CET) Résultats annuels 2026 Ajouter au calendrier 29 avr 2027 — 18:00 (CEST) (https://www.imerys.com/fr/investisseurs/resultats-financiers)
+- Comptes et résultats Imerys : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Imerys : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/imerys-FR0000120859-comptes.html)
+- Résultats entreprise IMERYS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IMERYS NK Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNK/)
+- Chiffre d'affaires et résultat Imerys, comptes détaillés ... : Consultez les comptes détaillés de la société Imerys. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/imerys-FR0000120859,FR.html)

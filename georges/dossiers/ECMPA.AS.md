@@ -66,10 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Eurocommercial Properties N.V. : Performances sectorielles ... : 22 hours ago · Comparaison sectorielle Eurocommercial Properties N.V. Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ECMPA:AMS (https://www.zonebourse.com/cours/action/EUROCOMMERCIAL-PROPERTIES-27314/secteur/)
-- Eurocommercial Properties NV Peers & Key Competitors - GlobalData : Discover information and data insights on Eurocommercial Properties NV key competitors and market peers. (https://www.globaldata.com/company-profile/eurocommercial-properties-nv/competitors/)
-- Eurocommercial Properties NV (ECMPA) Peers & Similar Stocks ... : Eurocommercial Properties NV (ECMPA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ECMPA/peers-comparison)
-- Eurocommercial Properties : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Eurocommercial Properties : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurocommercial-NL0015000K93-comptes.html)
+- Eurocommercial Properties N.V. : Performances sectorielles ... : 23 hours ago · Comparaison sectorielle Eurocommercial Properties N.V. Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ECMPA:AMS (https://www.zonebourse.com/cours/action/EUROCOMMERCIAL-PROPERTIES-27314/secteur/)
+- Portfolio - Eurocommercial Properties : 4 days ago · We own eight Swedish properties, all located in major provincial cities and represent the main retail attraction in their respective regions. Our assets are leaders in their catchment with most retailers represented including a hypermark (https://www.eurocommercialproperties.com/portfolio)
+- Eurocommercial Properties NV (ECMPA) Publicly Disclosed ... : Eurocommercial Properties NV (ECMPA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ECMPA/competitors)
+- Eurocommercial Properties N.V. : Comparaison Sectorielle ... : Comparaison sectorielle Eurocommercial Properties N.V. Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ECMPA:AMS (https://www.zonebourse.com/cours/action/EUROCOMMERCIAL-PROPERTIES-27314/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 

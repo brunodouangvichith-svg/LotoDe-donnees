@@ -66,7 +66,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relator  Documenti - S.S. Lazio : STATUTO S.S. LAZIO rif. CdG 8-7-2013. (https://www.sslazio.it/en/investor-relators/documenti)
+- Investor Relator  Documenti - S.S. Lazio : STATUTO S.S. LAZIO rif. CdG 8-7-2013. (https://www.sslazio.it/it/investor-relators/documenti)
 - S.S. Lazio 2026 filings — annual reports & disclosures : All 33 regulatory filings released by S.S. Lazio in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/ss-lazio/2026/)
-- S.S. Lazio S.p.A. (SSL.MI) Income Statement - Yahoo Finance : Get the detailed quarterly/annual income statement for S.S. Lazio S.p.A. (SSL.MI). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/SSL.MI/financials/?fr=sycsrp_catchall)
-- La SS Lazio réduit sa perte annuelle ; le chiffre d'affaires ... : Sep 22, 2026 · La SS Lazio Spa a annoncé lundi que son conseil d'administration a approuvé le projet de comptes sociaux et consolidés pour l'exercice clos au 30 juin 2026, affichant une perte de 10,0... (https://www.zonebourse.com/actualite-bourse/la-ss-lazio-reduit-sa-perte-annuelle-le-chiffre-d-affaires-est-en-baisse-ce785ad8d98ff425)
+- Documenti Societari S.S. Lazio - Borsa Italiana : 1 day ago · Documenti societari Documenti societari disponibili in formato elettronico Bilanci, Semestrali, Trimestrali, Statuti S.S. Lazio (https://www.borsaitaliana.it/borsa/azioni/elenco-completo-documenti-societari.html?isin=IT0003621783)
+- Résultats entreprise SS LAZIO, chiffre d'affaires (CA) et ... : Consultez les données financières de SS LAZIO SSL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSSL/)

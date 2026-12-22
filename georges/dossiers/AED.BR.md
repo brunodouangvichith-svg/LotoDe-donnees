@@ -10,7 +10,7 @@
 - Effectif : 127
 - Devise : EUR
 - Capitalisation : 6,169,324,032
-- PER (12 mois) : 6.7820773
+- PER (12 mois) : 6.7682924
 - PER (prévu) : 12.055389
 - Cours / valeur comptable : 0.8438283
 - Marge nette : 125.3%
@@ -62,14 +62,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aedifica NV/SA (AEDFF) Stock Competitors & Similar Stocks ...Aedifica SA (AOO) Publicly Disclosed Competitors Comparison : Aedifica NV/SA (AEDFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Aedifica SA (AOO) key stats comparison - compare competitors by market cap, revenue, net (https://seekingalpha.com/symbol/AEDFF/peers/comparison)
-- Aedifica SA (AOO) Publicly Disclosed Competitors Comparison ... : Aedifica SA (AOO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/TG/AOO/competitors)
-- Homepage – Aedifica : Oct 23, 2026 · Aedifica made its first investments in Germany in 2013. Since then, our German portfolio has grown significantly through the acquisition of large portfolios and individual buildings, including care homes, rehabilitation and psychiatric (https://aedifica.eu/)
-- Investors – Aedifica : Financial information relevant for the assessment of Aedifica’s share as an investment is available on this page. We aim at keeping capital markets continuously informed about Aedifica’s latest updates. (https://aedifica.eu/investors/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports & présentations – Aedifica : Aedifica is a listed Belgian healthcare real estate company investing in sustainable care properties and elderly housing across Europe. (https://aedifica.eu/fr/investisseurs/rapports-presentations/)
-- Financial information – Aedifica : Aedifica is a listed Belgian healthcare real estate company investing in sustainable care properties and elderly housing across Europe. (https://aedifica.eu/financial-information/)
-- Aedifica : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Aedifica : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aedifica-BE0003851681-comptes.html)
-- Société AEDIFICA : Chiffre d'affaires, statuts, extrait d ... : Aug 29, 2026 · AEDIFICA à VIENNE (38200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/aedifica-807581103)
+- recherche indisponible (No results found.)

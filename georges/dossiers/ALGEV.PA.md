@@ -10,7 +10,7 @@
 - Effectif : 753
 - Devise : EUR
 - Capitalisation : 135,462,016
-- PER (12 mois) : 16.81416
+- PER (12 mois) : 17.463236
 - PER (prévu) : 20.342611
 - Cours / valeur comptable : 0.64340043
 - Marge nette : 5.3%
@@ -68,9 +68,12 @@ Ratios calculés :
 
 - Gévelot - Accueil : Le chiffre d’affaires consolidé du Groupe s’élève à 81,8 M€, en progression de 2,1 % par rapport au premier semestre 2025, soit 3,9 % à taux de change constants. Cette croissance, mesurée, recouvre des situations contrastées selon les zones géographi (https://www.gevelot-sa.fr/)
 - Gévelot S.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Gévelot S.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ALGEV:EPA (https://www.zonebourse.com/cours/action/GEVELOT-S-A-9293384/secteur-notations/)
-- GEVELOT Cours Action ALGEV, Cotation Bourse ... - BoursoramaGévelot S.A.: Actionnaires Dirigeants et Profil Société ...G : Jun 1, 2013 · Le cours de l'action GEVELOT ALGEV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières Nov 16, 2026 · Gévelot S.A. est spécialisé dans la (https://www.boursorama.com/cours/1rPALGEV/)
+- Gévelot SA - Rapports annuels - CompaniesMarketCap.com : Gévelot S.A. est une holding industrielle française basée à Levallois-Perret. Par sa filiale PCM, elle fabrique des pompes et des équipements de manutention des fluides. Ses clients appartiennent aux industries pétrolière et gazière, agroalimentaire, (https://companiesmarketcap.com/fr/gevelot-sa/rapports-annuels/)
 - Gévelot S.A.: Actionnaires Dirigeants et Profil Société ... : Nov 16, 2026 · Gévelot S.A. est spécialisé dans la conception, la fabrication et la commercialisation de pompes, de systèmes de carburation et d'équipements d'appareils à gaz. Le CA par famille de produits... (https://www.zonebourse.com/cours/action/GEVELOT-S-A-9293384/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Rapports Annuels - Gévelot - gevelot-sa.fr : Rapports Annuels 2026 2025 2024 Archives GEVELOT - Rapport financier semestriel 2026 Télécharger (https://www.gevelot-sa.fr/fr/investors/annual-reports)
+- Comptes et résultats Gevelot : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Gevelot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gevelot-FR0000033888-comptes.html)
+- Gévelot S.A. - Annual Report 2025  FinancialFilings : Jun 11, 2026 · Le chiffre d'affaires de Gévelot SA sera à nouveau constitué de produits locatifs et de prestations de services. En termes de produits financiers, un dividende en augmentation par rapport à 2025 devrait être perçu de notre filiale PCM  (https://financialfilings.com/filings/gevelot-sa/annual-report/2026/48048085/)
+- Gévelot SA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports financiers Rapports ESG (https://companiesmarketcap.com/fr/gevelot-sa/rapports-annuels/)

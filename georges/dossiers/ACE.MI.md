@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ACEA S.p.A (ACEJF) Analyse des actions : Secteur, Industrie ... : Analysez et comparez les actions ACEA S.p.A (ACEJF) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/OTC/ACEJF/industry-analysis)
-- ACEA - Auto Infos : L’ACEA rappelle que la compétitivité d’un camion zéro émission ne peut pas être appréciée à partir de son seul tarif. Pour les constructeurs européens, l’accélération du marché dépend désormais ... (https://www.auto-infos.fr/acea/)
-- ACEA SpA : Comparaison sectorielle par Notation ... : Comparaison sectorielle ACEA SpA Services multiples aux collectivités (Services aux collectivités) - Performances sectorielles ZB_34030733: (https://www.zonebourse.com/cours/action/ACEA-SPA-34030733/secteur-notations/)
-- ACEA SpA Competitors  ACE - Macroaxis : ACEA SpA competes with Alphabet, Banco Santander, TotalEnergies, Amazon, and Volkswagen; as well as few others. The company operates under Multi-Utilities sector and is part of Utilities industry. (https://www.macroaxis.com/competition/ACE.MI)
+- Top ACEA Competitors & Lookalikes : ACEA operates in the scale segment, competing directly with 11 other companies of similar scale. 
+- ACEA S.p.A. Business Model & Cyborg Score 7/10 (2026)  AskCyborg : November 9, 2026 - ACEA competes in Italy's utility sector as a multi-utility operator with integrated water, energy, and environmental services. 
+- ACEA (DB:DCA) - Stock Analysis - Simply Wall St : October 8, 2026 - Research ACEA's (DB:DCA) fundamentals, past performance, valuation, dividends and more. 
+- Acea SpA (ACE) - Financial and Strategic SWOT Analysis Review : Acea provides integrated water services such as aqueducts, sewerage and purification in Rome and Frosinone and in the respective provinces, as well as in other parts of Tuscany, Lazio… 
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise ACEA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ACEA ACE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gACE/)
-- ACEA (BIT ACE) : résultats, chiffre d'affaires et PER : Consultez les données financières d'ACEA (BIT ACE, IT0001207098) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/ace-acea/finances)
-- Acea SpA (ACE.MI) Annual Report, Segments & Filings : Acea SpA (ACE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ace-mi/annual-report/)
-- Financial statements and results - acea.it : This page includes all the reference documents pertaining to the annual, half-year and quarterly financial results: financial statements, presentations, press releases and webcasts, as well as interactive summary data concerning the economic and fina (https://www.acea.it/en/financial-statements-and-results)
+- Données financières ACEA S.p.A. (ACE.MI) : Le chiffre d'affaires 2025 de la société ACEA S.p. A. est de 2.7 Mrd (EUR), en diminution de -36.69%. 
+- ACEA affiche de solides résultats sur 9 mois 2026, l’action recule Par Investing.com : November 13, 2026 - La direction a indiqué qu’elle anticipe une croissance de l’EBITDA de 3 % à 5 % pour l’année et estime que les résultats se situeront en… 
+- ACEA (DB:DCA) - Résultats et recettes - Simply Wall St : ACEA a connu une croissance annuelle moyenne de ses bénéfices de 9.1%, tandis que le secteur Integrated Utilities a vu ses bénéfices augmenter de en… 
+- ▷Société ACEA à GUNDERSHOFFEN : CA, résultats, bilan gratuit, SIRET, dirigeants, solvabilité, n° TVA - manageo.fr : Selon le dernier bilan publié il y a 2 ans, cette structure par actions simplifiée a déclaré un chiffre d'affaires de 8 295 929 €, ce qui la place… 

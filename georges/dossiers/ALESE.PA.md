@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Entech SA (FRA:0AS) Competitors 2025 - GuruFocus : Compare Entech SA (FRA:0AS) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:0AS/analysis)
+- Top Entech Competitors and Alternatives  Craft.co : Entech's main competitors include CHINT, Woodward, Wabtec and TTM Technologies. Compare Entech to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/entech-464/competitors)
+- Analyse Entech Industrial Solution de la part de marché pour ... : Voir les performances de Entech Industrial Solution en septembre 2025, analyser l'état des actions et la situation financière de Entech Industrial Solution, découvrir les principaux concurrents de Entech Industrial Solution, son empreinte numérique e (https://www.similarweb.com/fr/company/entech.co.th/)
+- Entech : Comparaison sectorielle par Notation Surperformance© : Aug 27, 2026 · Principaux concurrents ... Equipement et composants électriques - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ENTECH-214866172/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Chiffre d’affaires annuel consolidé 2025 - Entech : Le chiffre d’affaires consolidé 2025 s’élève à 76 M€, soit une progression de 62% (prorata temporis) comparé au chiffre d’affaires de l’exercice 2024 (exercice exceptionnel de 9 mois). (https://entech-se.com/chiffre-daffaires-annuel-consolide-2025/)
 - Comptes et résultats Entech : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Entech : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/entech-FR0014004362-comptes.html)
 - Résultats semestriels 2026 - Entech : Le chiffre d’affaires consolidé du 1er semestre 2026 s’élève à 71,8 M€, contre 27,4 M€ au 1er semestre 2025, sur une base comparable de deux périodes de six mois. Cette progression traduit la conversion en chiffre d’affaires à l’avancement du carnet  (https://entech-se.com/resultats-semestriels-2026/)
-- Entech 2026 filings — annual reports & disclosures : Entech : Résultats du 1er semestre 2026. H1 2026 · 2026-09-23 Chiffre d’affaires semestriel consolidé 2026 : 71,8 M€ H1 2026 · 2026-09-08 Résultats annuels consolidés 2025 FY 2025 · 2026-03-24 Entech : Chiffre d’affaires annuel consolidé 2025 : 76 M€ (https://financialfilings.com/companies/entech/2026/)
+- Résultats entreprise ENTECH, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENTECH ALESE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALESE/)

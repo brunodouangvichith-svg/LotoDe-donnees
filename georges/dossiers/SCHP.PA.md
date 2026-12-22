@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de Séché Environnement - FranceEnvironnement : Concurrents potentiels de Séché Environnement Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à Séché Environnement. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n (https://www.franceenvironnement.com/entreprise/seche-environnement-400036320/concurrents)
-- Séché_Environnement_DEU_2024_FR - groupe-seche.com : Ainsi, Séché Environnement a conforté ses positions sur ses marchés en France comme à l'International grâce à la signature de contrats de services de moyen et long terme d'importance significative qui ajoutent pérennité et visibilité à l'activité des (https://www.groupe-seche.com/uploads/2025/04/24-rapport-annuel_ex-2024-fr.pdf)
-- Séché Environnement SA (SECVY) Stock Competitors & Similar ... : Séché Environnement SA (SECVY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/SECVY/peers/comparison)
-- Seche Environnement (SCHP) Comparaison des Concurrents ... : Seche Environnement (SCHP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/seche-environnement-SCHP/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Documents Publications financières - Séché Environnement : May 4, 2026 · Une performance extra-financière renforcée et à nouveau récompensée pour Séché Environnement Téléchargez le communiqué 23 avril 2026 Documents financiers (https://www.groupe-seche.com/documents/publications-financieres)
 - Résultats annuels 2024 - Séché Environnement : Mar 5, 2025 · Au 31 décembre 2024, Séché Environnement affiche un chiffre d'affaires contributif de 1 110,4 M€, en progression de + 9,6 % par rapport à 2023. à périmètre et change constants, l'activité affiche une quasi-stabilité (- 0,6 %) par rappor (https://www.groupe-seche.com/actualites/finance/resultats-annuels-2024)
 - Comptes et résultats Séché Environnement : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Séché Environnement : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/seche-environnem-FR0000039109-comptes.html)
-- Résultats entreprise SECHE ENVIRONNEMENT, chiffre d'affaires ... : Consultez les données financières de SECHE ENVIRONNEMENT SCHP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSCHP/)
+- Chiffre d'affaires et résultat Séché Environnement, comptes ... : Consultez les comptes détaillés de la société Séché Environnement. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/seche-environnement-FR0000039109,FR.html)

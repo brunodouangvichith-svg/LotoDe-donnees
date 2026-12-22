@@ -10,7 +10,7 @@
 - Effectif : 329
 - Devise : EUR
 - Capitalisation : 33,250,202
-- PER (12 mois) : 9.4
+- PER (12 mois) : 9.038462
 - PER (prévu) : 6.527777
 - Cours / valeur comptable : 1.0604693
 - Marge nette : 1.8%
@@ -75,5 +75,5 @@ Ratios calculés :
 
 - Comptes et résultats CTAC : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de CTAC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ctac-NL0000345577-comptes.html)
 - Press release Annual results 2025 Ctac N.V. : Feb 27, 2026 · Ctac proposes to pay-out a cash dividend of € 0.11 per ordinary share for the financial year 2025, expressing confidence in the company's financial position and future prospects. (https://www.ctacnv.com/app/uploads/2026/02/20260227-Ctac-N.V.-press-release-annual-results-2025.pdf)
-- Ctac N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Ctac N.V. is an IT and business consulting services provider that develops and implements industry-focused solutions. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from (https://financialfilings.com/companies/ctac-nv/)
 - Ctac N.V. 2025 filings — annual reports & disclosures : All 22 regulatory filings released by Ctac N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ctac-nv/2025/)
+- Ctac N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Ctac N.V. is an IT and business consulting services provider that develops and implements industry-focused solutions. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from (https://financialfilings.com/companies/ctac-nv/)

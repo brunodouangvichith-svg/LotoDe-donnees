@@ -10,8 +10,8 @@
 - Effectif : 13,000
 - Devise : EUR
 - Capitalisation : 4,319,242,240
-- PER (12 mois) : 29.32374
-- PER (prévu) : 11.994938
+- PER (12 mois) : 28.704226
+- PER (prévu) : 11.903858
 - Cours / valeur comptable : 1.811153
 - Marge nette : 4.9%
 - Marge opérationnelle : 10.9%
@@ -66,13 +66,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Aalberts - Wikipedia : Aalberts N.V. is a Dutch company founded by Jan Aalberts in 1975. It became public in 1987 and is currently listed in the AEX index. (https://en.wikipedia.org/wiki/Aalberts)
-- Aalberts NV (AALB) Publicly Disclosed Competitors ... - ADVFN : Aalberts NV (AALB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AALB/competitors)
 - Aalberts NV (AALB) Comparaison des Concurrents Déclarés ... : Aalberts NV (AALB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/aalberts-nv-AALB/concurrents)
+- Aalberts NV (AALB) Publicly Disclosed Competitors ... - ADVFN : Aalberts NV (AALB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AALB/competitors)
 - Top Aalberts Competitors and Alternatives  Craft.co : Aalberts's main competitors include Euro-Composites, CoorsTek, TPI Composites and Premier Composite Technologies. Compare Aalberts to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/aalberts/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Données financières Aalberts N.V. (AALB.AS) : Le chiffre d'affaires 2025 de la société Aalberts N.V. est de 3.09 Mrd (EUR), en diminution de -1.84%. 
-- Société Actions Aalberts - AALB NL0000852564 - Investir : 3 090 800 · Profil société de l’action Aalberts N.V. - AALB - NL0000852564 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués… 
-- Aalberts NV: Prévisions et Estimations des Analystes  AALB  Zonebourse Suisse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 979; 2022: 3 230; 2023: 3 324; 2024: 3 149; 2025: 3 091; 2026: 2 939; 2027: 3 066; 2028: 3… 
+- Société Actions Aalberts - AALB NL0000852564 - Investir : 3 090 800 · Profil société de l’action Aalberts N.V. - AALB - NL0000852564 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués financiers… 
+- Aalberts NV: Prévisions et Estimations des Analystes  AALB  Zonebourse Suisse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 979; 2022: 3 230; 2023: 3 324; 2024: 3 149; 2025: 3 091; 2026: 2 939; 2027: 3 066… 
 - Aalberts N.V. (AALB.AS) : cours, analyse et score  Investlytic : Chiffre d'affaires, bénéfice net et marge nette publiés par Aalberts N.V. sur les derniers exercices. 

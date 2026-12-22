@@ -10,7 +10,7 @@
 - Effectif : 7,077
 - Devise : NOK
 - Capitalisation : 11,928,864,768
-- PER (12 mois) : 20.37234
+- PER (12 mois) : 20.157894
 - PER (prévu) : 13.888787
 - Cours / valeur comptable : 3.9537523
 - Marge nette : 4.7%
@@ -73,6 +73,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Norconsult Investor Relations : 2022 Norconsult Holding Annual Report 2022 (IFRS) Download (PDF) Norconsult Holding Annual Report 2022 (NGAAP) Download (PDF) (https://investor.norconsult.com/financial-information/annual-reports/)
-- Reports, presentations and webcasts - Norconsult Investor ... : Mar 11, 2026 · Norconsult financial reports, presentations and webcasts Year Documents and links 30.11.2026 Norconsult Public Country by Country Report 2025 (https://investor.norconsult.com/financial-information/reports-presentations-and-webcasts/)
 - Norconsult ASA (OSL:NORCO) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Norconsult ASA (OSL:NORCO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NORCO/revenue/)
-- Norconsult Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Norconsult investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/norconsult/)
+- NORCO - Norconsult ASA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Norconsult ASA (NORCO:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/norco/financials)
+- Norconsult Chiffre d'affaires 2019-2025  NORCO Historique : De NOK 6,29B en FY2019 à NOK 11,40B en FY2025, le niveau de chiffre d'affaires de Norconsult a progressé de +10,42% par an en rythme composé. C'est un taux annuel composé, pas la moyenne des variations annuelles : cette moyenne surestime la croissanc (https://marketgenius.app/stocks/quotes/NORCO:XOSL/statistics/revenue?lang=fr)

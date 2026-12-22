@@ -10,7 +10,7 @@
 - Effectif : 2,220
 - Devise : EUR
 - Capitalisation : 824,116,288
-- PER (12 mois) : 7.8578467
+- PER (12 mois) : 7.8193283
 - Cours / valeur comptable : 0.18302038
 - Marge nette : 23.1%
 - Marge opérationnelle : 25.4%
@@ -55,13 +55,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée ... : Comparaison sectorielle Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée Banques commerciales (Services Financiers) - Performances sectorielles CRAV:EPA (https://www.zonebourse.com/cours/action/CAISSE-REGIONALE-DE-CREDI-5783/secteur-finances/)
-- Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée ... : Mar 10, 2026 · Understand how activity and revenue gets distributed for Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée (). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/CAISSE-REGIONALE-DE-CREDI-205450599/finances-segments/)
 - Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée ... : Dec 31, 1999 · The Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée (a cooperative company with variable capital) is a regional bank and member of the national Crédit Agricole Group. (https://www.marketscreener.com/quote/stock/CAISSE-REGIONALE-DE-CREDI-5783/company/)
-- Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée : Dec 14, 2026 · We've identified the following companies as similar to Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée because they operate in a related industry or sector. We also considered size ... (https://www.investing.com/pro/LSE:0OQK/explorer/marketcap)
+- Caisse Regionale De Credit Agricole Mutuel Atlantique Vendee : Dec 15, 2026 · Caisse Regionale de Credit Agricole Mutuel Atlantique Vendee SC offers a number of services that include real estate loans, saving accounts, card issue, insurance, and also performs... (https://markets.ft.com/data/equities/tearsheet/profile?s=CRAV:PAR)
+- CRÉDIT AGRICOLE ATLANTIQUE VENDÉE RAPPORT ANNUEL : Dans le domaine environnemental et social, le Crédit Agricole Atlantique Vendée a fait le choix de confier au Comité d’audit l’examen de l’information extra-financière et particulièrement l’établissement et le suivi de l’élaboration de l’état de dura (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2025.pdf)
 
 ## Recherche web : résultats et perspectives
 
 - CRÉDIT AGRICOLE ATLANTIQUE VENDÉE RAPPORT ANNUEL : Dans le domaine environnemental et social, le Crédit Agricole Atlantique Vendée a fait le choix de confier au Comité d’audit l’examen de l’information extra-financière et particulièrement l’établissement et le suivi de l’élaboration de l’état de dura (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2025.pdf)
 - Au Crédit Agricole Atlantique Vendée, nous croyons au pouvoir ... : Ce sujet est présenté dans le Rapport de gouvernement d’entre-prise, partie 3.1.1 « Présentation du Conseil d’administration » du chapitre 3 du rapport annuel du Crédit Agricole Atlantique Vendée. (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2024.pdf)
-- Crédit Agricole Mutuel Atlantique Vendée: 2025 filings : All 13 regulatory filings released by Crédit Agricole Mutuel Atlantique Vendée in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/credit-agricole-mutuel-atlantique-vendee/2025/)
 - Résultats Financiers annuels du Crédit Agricole Atlantique ... : Feb 2, 2026 · - Avec plus de 31 000 nouveaux clients, la Caisse régionale confirme son attractivité, et plus particulièrement sur les marchés des entreprises (+4%) et des professionnels (+2%). L'équipement... (https://lesechos-comfi.lesechos.fr/press-release/crcam-atlantique-vendee-epa-crav-resultats-financiers-annuels-du-credit-agricole-atlantique-vendee-au-31-decembre-2025-sZPmy4IxPZy)
+- Crédit Agricole Mutuel Atlantique Vendée: 2025 filings : All 13 regulatory filings released by Crédit Agricole Mutuel Atlantique Vendée in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/credit-agricole-mutuel-atlantique-vendee/2025/)

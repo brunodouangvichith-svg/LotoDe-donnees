@@ -10,8 +10,8 @@
 - Effectif : 74,846
 - Devise : EUR
 - Capitalisation : 119,237,828,608
-- PER (12 mois) : 28.699423
-- PER (prévu) : 10.480322
+- PER (12 mois) : 28.86628
+- PER (prévu) : 10.603005
 - Cours / valeur comptable : 1.6350255
 - Marge nette : 8.2%
 - Marge opérationnelle : 22.3%
@@ -63,13 +63,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Sanofi : analyse du groupe et chiffres clés - Xerfi : Mar 31, 2026 · Il opère principalement dans la recherche, le développement, la production et la commercialisation de médicaments. Grâce à sa filiale Sanofi Pasteur, il est l’un des leaders mondiaux sur le marché des vaccins humains. (https://www.xerfi.com/presentationetude/sanofi-etude-groupe_ent25)
-- Sanofi Competitors: Complete List & Market Landscape : Sanofi competitors View the competitive landscape for Sanofi, featuring companies like AstraZeneca, Eli Lilly and Company, and Novartis. Mapping a different industry? Browse our competitor database or generate a competitor list for any company. (https://www.distillintelligence.com/competitors/sanofi)
-- Top Sanofi (SNY) Competitors 2026  MarketBeat : 22 hours ago · Sanofi's main competitors and comparable companies include Merck & Co., Inc. (MRK), Novartis (NVS), AstraZeneca (AZN), Novo Nordisk A/S (NVO), and Pfizer (PFE). Companies are selected based on similarities in market, industry, and size (https://www.marketbeat.com/stocks/NASDAQ/SNY/competitors-and-alternatives/)
+- Top Sanofi (SNY) Competitors 2026  MarketBeat : 23 hours ago · Sanofi's main competitors and comparable companies include Merck & Co., Inc. (MRK), Novartis (NVS), AstraZeneca (AZN), Novo Nordisk A/S (NVO), and Pfizer (PFE). Companies are selected based on similarities in market, industry, and size (https://www.marketbeat.com/stocks/NASDAQ/SNY/competitors-and-alternatives/)
 - Sanofi Market share relative to its competitors, as of Q4 ... : 5 days ago · Market share of Sanofi relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships s (https://csimarket.com/stocks/competitionSEG2.php?code=SNY)
+- Sanofi Competitors: Complete List & Market Landscape : Sanofi competitors View the competitive landscape for Sanofi, featuring companies like AstraZeneca, Eli Lilly and Company, and Novartis. Mapping a different industry? Browse our competitor database or generate a competitor list for any company. (https://www.distillintelligence.com/competitors/sanofi)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers et autres publications l Sanofi - Sanofi : Téléchargez les rapports financiers annuels et semestriels de Sanofi, le Document d’Enregistrement Universel, le Formulaire 20-F et les rapports ESG. (https://www.sanofi.com/fr/investisseurs/rapports-financiers-et-information-reglementee)
 - Résultats Financiers et Évènements l Sanofi : Consultez les résultats financiers, rapports annuels et événements investisseurs de Sanofi. Restez informé des performances et perspectives du groupe. (https://www.sanofi.com/fr/investisseurs/resultats-et-evenements)
-- Comptes et résultats Sanofi : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Sanofi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sanofi-FR0000120578-comptes.html)
+- Comptes et résultats Sanofi : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Sanofi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sanofi-FR0000120578-comptes.html)
 - Résultats entreprise SANOFI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SANOFI SAN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSAN/)

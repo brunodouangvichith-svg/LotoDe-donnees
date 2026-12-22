@@ -8,7 +8,7 @@
 - Industrie : Real Estate Services
 - Pays : France
 - Devise : EUR
-- Capitalisation : 336,479,040
+- Capitalisation : 336,484,288
 - PER (12 mois) : 124.4
 - PER (prévu) : 12.616633
 - Cours / valeur comptable : 0.6692058
@@ -61,7 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fonciere Inea SA, INEA:PAR profile - FT.com - Financial Times : Dec 14, 2026 · Fonciere Inea SA is a France-based company that specializes in owning and managing commercial real estate properties. The Company's portfolio consists of office buildings, e-mail platforms,... (https://markets.ft.com/data/equities/tearsheet/profile?s=INEA:PAR)
+- Société FONCIERE INEA : Chiffre d'affaires, statuts, extrait ... : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que FONCIERE INEA applique soit différente. (https://www.pappers.fr/entreprise/fonciere-inea-420580508)
+- INEA, foncière engagée pour un immobilier durable et humain ! : Depuis 20 ans, INEA mise sur les régions, en y déployant un immobilier tertiaire de haute qualité. Un positionnement pionnier à sa création, qui en fait aujourd’hui LA foncière cotée spécialiste de l’immobilier d’entreprise durable en régions. (https://fonciere-inea.com/)
+- FONCIERE INEA Cours Action INEA, Cotation Bourse Euronext ... : Jan 27, 2013 · Le cours de l'action FONCIERE INEA INEA en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPINEA/)
 
 ## Recherche web : résultats et perspectives
 

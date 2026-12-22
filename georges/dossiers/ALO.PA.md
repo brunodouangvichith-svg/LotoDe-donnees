@@ -67,9 +67,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Alstom — Wikipédia : Fin avril 2006, Alstom et Bouygues annoncent la reprise par ce dernier de la part de l'État français, cette transaction ayant été finalisée le 26 juin 2006 après autorisation de la Commission européenne, ce qui porte à 25,1 % la part de Bouygues dans (https://fr.wikipedia.org/wiki/Alstom)
-- Top Alstom Competitors and Alternatives  Craft.co : Alstom's main competitors include CRRC, Wabtec, KTK Group, Dellner Couplers, Voith Group, Siemens Global and SNCF Group. Compare Alstom to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/alstom/competitors)
 - Top Alstom Alternatives, Competitors - CB Insights : Alstom 's top competitors include Delachaux, TTTech Computertechnik, and OTIV. Delachaux is a family-owned company with a focus on engineered solutions in the rail infrastructure, energy and data management systems, and chromium metal production s… (https://www.cbinsights.com/company/alstom/alternatives-competitors)
-- Alstom (ALO) Comparaison des Concurrents Déclarés ... : Alstom (ALO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/alstom-ALO/concurrents)
+- Top Alstom Competitors and Alternatives  Craft.co : Alstom's main competitors include CRRC, Wabtec, KTK Group, Dellner Couplers, Voith Group, Siemens Global and SNCF Group. Compare Alstom to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/alstom/competitors)
+- Alstom SA Peers & Key Competitors - GlobalData : Discover information and data insights on Alstom SA's key competitors and market peers. (https://www.globaldata.com/company-profile/alstom-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 

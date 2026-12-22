@@ -65,7 +65,7 @@ Ratios calculés :
 - Marché des casinos en France 2026 : étude de marché : Aux exploitants et groupes de casinos, aux fournisseurs de jeux et d’équipements, aux collectivités qui délèguent l’exploitation d’un casino, ainsi qu’aux consultants, banquiers et investisseurs qui doivent comprendre le marché des casinos en France. (https://www.businesscoot.com/fr/etude/le-marche-des-casinos-france)
 - Casinos français : chiffres clés et performances 2024/2025 : Jan 16, 2026 · Derrière les 2,8 milliards d’euros de PBJ, les écarts se creusent entre grands établissements moteurs du marché et casinos de taille intermédiaire, plus exposés aux contraintes locales et à la capacité d’investissement. (https://les-enjeux.com/2026/01/16/casinos-francais-chiffres-marche-2/)
 - Le marché des casinos et tables de jeux : étude de ... - Xerfi : Feb 23, 2026 · Cette étude vous livre les prévisions actualisées du marché, décrypte les transformations en cours dans les modèles économiques des casinotiers et la cartographie les acteurs du secteur. (https://www.xerfi.com/presentationetude/le-marche-des-casinos-et-jeux-de-table_sme23)
-- Société Française de Casinos : Sector performance - Casinos : Aug 28, 2026 · Sector comparison Société Française de Casinos Casinos (Consumer Cyclicals) - Sector performance SFCA:EPA (https://www.marketscreener.com/quote/stock/SOCIETE-FRANCAISE-DE-CASI-5283/sector/)
+- Société Française de Casinos : Sector performance - Casinos : 6 hours ago · Sector comparison Société Française de Casinos Casinos (Consumer Cyclicals) - Sector performance SFCA:EPA (https://www.marketscreener.com/quote/stock/SOCIETE-FRANCAISE-DE-CASI-5283/sector/)
 
 ## Recherche web : résultats et perspectives
 

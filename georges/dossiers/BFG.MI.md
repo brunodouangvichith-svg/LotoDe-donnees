@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- B.F. S.p.A.: Shareholders Board Members Managers and Company ... : May 29, 2014 · Business description: B.F. S.p.A. BF SpA, formerly B.F. Holding SpA, is an Italy-based company that provides agricultural activities. Number of employees: 1,684 (https://www.marketscreener.com/quote/stock/B-F-S-P-A-35928769/company/)
-- Action B.F. S.p.A.  Cours BFG Bourse Borsa Italiana - Zonebourse : May 30, 2014 · BF SpA, anciennement B.F. Holding SpA, est une société basée en Italie qui fournit des activités agricoles. La société est active dans la culture et la commercialisation de produits... (https://www.zonebourse.com/cours/action/B-F-S-P-A-35928769/)
-- B.F. S.p.A.: Actionnaires Dirigeants et Profil Société  BFG ... : May 30, 2014 · BF SpA, anciennement B.F. Holding SpA, est une société basée en Italie qui fournit des activités agricoles. La société est active dans la culture et la commercialisation de produits... (https://www.zonebourse.com/cours/action/B-F-S-P-A-35928769/societe/)
-- B.F. S.p.A. (BFG.MI) - Financial overview : B.F. S.p.A. Overview: yearly and quarterly history taken from the company reports. (https://companiesmarketcap.com/eur/bfspa/overview/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - B.F. S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 24, 2026 · B.F. S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 1 638,55... (https://www.zonebourse.com/actualite-bourse/b-f-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5bded18dfe27)
 - B.F. S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Bilans Financiers Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/bfspa/rapports-annuels/)
 - B.F. S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 24, 2026 · B.F. S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 1 638,55... (https://ch.zonebourse.com/actualite-bourse/b-f-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5bded18dfe27)
-- B.F. S.p.A. CONSOLIDATED ANNUAL FINANCIAL REPORT AT 31 ... : As a result of this transaction, the controlling shareholding in CAI S.p.A. at 31 December 2022 was 35.89%, and remained unchanged during 2023. (https://www.bfspa.it/files/02678/bfrelazionefinanziariaconso1223finale1en.pdf)
+- B.F. S.p.A. ANNUAL FINANCIAL REPORT AT 31 DECEMBER 2023 : Milling Hub S.p.A. ("Milling Hub"), 51% owned by BF, as part of the Group's reorganisation process, which will be disclosed in the section "Significant events in 2023" below, Milling Hub was transferred to BF Agro-Industriale effective 1 July 2023. (https://www.bfspa.it/files/02678/bfs.p.a.relazionefinanziariaannualeal31dicembre2023en.pdf)

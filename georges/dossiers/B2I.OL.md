@@ -61,13 +61,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - B2 Impact ASA (0RIT) Comparaison des Concurrents Déclarés ... : B2 Impact ASA (0RIT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0RIT/concurrents)
+- B2 Impact ASA (0RIT) Publicly Disclosed Competitors ... - ADVFN : B2 Impact ASA (0RIT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/b2-impact-asa-0RIT/competitors)
 - B2 Impact ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle B2 Impact ASA Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles B2H: (https://www.zonebourse.com/cours/action/B2-IMPACT-ASA-27891175/secteur-valorisation/)
 - B2 Impact ASA : Comparaison Sectorielle (Services financiers ... : Comparaison sectorielle B2 Impact ASA Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles B2HO:STO (https://www.zonebourse.com/cours/action/B2-IMPACT-ASA-61747218/secteur-consensus/)
-- Reports and presentations - B2 Impact : Nov 5, 2026 · Here you will find all relevant reports and presentations related to the B2 Impact share (https://www.b2-impact.com/investors/reports-and-presentations/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - B2 Impact : Feb 12, 2026 · Here you will find financial reports for B2 Impact. Interim reports and annual reports related to the share. (https://www.b2-impact.com/investors/reports-and-presentations/financial-reports/)
-- B2 Impact ASA 2026 filings — annual reports & disclosures : All 147 regulatory filings released by B2 Impact ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/b2holding/2026/)
-- B2 Impact ASA: Annual report 2024 : Apr 30, 2025 · The Board of Directors of B2 Impact ASA has approved the Annual report for 2024. There are no material adjustments in the final accounts compared with the preliminary financial statements published on 13 February 2025. (https://www.b2-impact.com/about-us/news/all/b2-impact-asa-annual-report-2024/)
-- B2 Impact ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · B2 Impact ASA is a pan-European debt management company specializing in the acquisition and management of non-performing loans (NPLs). Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 year (https://financialfilings.com/companies/b2holding/)
+- recherche indisponible (No results found.)

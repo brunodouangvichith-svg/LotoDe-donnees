@@ -58,11 +58,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Green Minerals : Comparaison sectorielle par Notation ... : Comparaison sectorielle Green Minerals Exploitation minière en roche (Matériaux de base) - Performances sectorielles GEM: (https://www.zonebourse.com/cours/action/GREEN-MINERALS-120405753/secteur-notations/)
+- Green Minerals : Comparaison sectorielle par Notation ... : Comparaison sectorielle Green Minerals Exploitation minière en roche (Matériaux de base) - Performances sectorielles 5IP: (https://www.zonebourse.com/cours/action/GREEN-MINERALS-122799556/secteur-notations/)
+- Top Green Minerals Alternatives, Competitors - CB Insights : See how Green Minerals compares to similar products. Green Minerals 's top competitors include Serra Verde Group, Global Sea Mineral Resources, and GreenMet. Serra Verde Group produces Rare Earth Elements (REEs) with a focus on diversifying global su (https://www.cbinsights.com/company/green-minerals/alternatives-competitors)
+- Green Minerals AS (GEM.OL) Stock Price, News, Quote & History ... : Find the latest Green Minerals AS (GEM.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/GEM.OL/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
 - Green Minerals AS: Annual Report 2025 - Green Minerals : Apr 30, 2026 · Oslo, Norway – 30 April 2026 – Please find attached Green Minerals AS annual report and sustainability report for 2025. The reports are attached and will also be available on our webpage. (https://greenminerals.no/2026/04/green-minerals-as-annual-report-2025/)
 - Société GREEN MINERALS : Chiffre d'affaires, statuts, extrait ... : Jul 17, 2024 · GREEN MINERALS à TARASCON (13150) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/green-minerals-977887090)
-- Green Minerals AS (GEM) Earnings Date & Report - Investing.com : Nov 29, 2026 · Get the latest Green Minerals AS earnings report, revenues and EPS as well as upcoming GEM earnings dates. (https://www.investing.com/equities/green-minerals-as-earnings)
-- Green Minerals AS: Annual Report 2025 - Euronext Live : Apr 30, 2026 · Oslo, Norway – 30 April 2026 – Please find attached Green Minerals AS annual report and sustainability report for 2025. The reports are attached and will also be available on our webpage. (https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/04/30/672158_Download+announcement+as+PDF.pdf)
+- Résultats de Green Minerals AS - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Green Minerals AS (GEM). (https://fr.investing.com/equities/green-minerals-as-earnings)
+- Green Minerals AS (OSL:GEM) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Green Minerals AS (OSL:GEM) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/GEM/revenue/)

@@ -10,7 +10,7 @@
 - Effectif : 103
 - Devise : EUR
 - Capitalisation : 394,866,048
-- PER (12 mois) : 26.484846
+- PER (12 mois) : 22.701298
 - PER (prévu) : 4.316049
 - Cours / valeur comptable : 8.493683
 - Marge nette : 4.4%
@@ -64,14 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- 2crsi : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/AL2SIp)
-- 2CRSI SA (AL2SI) Comparaison des Concurrents Déclarés ... : 2CRSI SA (AL2SI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/2crsi-AL2SI/concurrents)
-- Concurrents de 2crsi.com - Top sites comme 2crsi.com  Similarweb : 2crsi.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme 2crsi.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/2crsi.com/competitors/)
-- Résultats annuels 2025-2026  Investors 2CRSi : Oct 30, 2026 · Ils intègrent un contrat de prestations de services et de cession exclusive des droits de propriété intellectuelle avec Holding Alain Wilmouth (HAW), société mère du Groupe et partie liée, pour un montant global de 14,04 M€ HT. (https://investors.2crsi.com/blog/communiques-de-presse-3/resultats-annuels-2025-2026-184)
+- 2CRSI S.a. (2CRSI.PA) : cours, analyse et score  Investlytic : …même secteur cotées sur la même place, relevée le 02/11/2026. Concurrents : sociétés comparables désignées par le fournisseur de données. 
+- Cours 2CRSI : Ascension Explosive ou Risque Caché ? in 2026 - CreativeSurge : June 22, 2026 - 5. Quels sont les concurrents de 2CRSI ? Ses principaux concurrents sont Dell, HPE, Supermicro, Lenovo et Inspur sur le marché… 
+- Action 2crsi - Guide bourse complet : 3. 2crsi et son secteur d'activité : Matériels informatiques 4. Acheter ou vendre 2crsi en 2023 
+- 2CRSi : Comparaison Sectorielle de la Valorisation (Matériel informatique - Autres) : July 23, 2024 - 09:48 · 2CRSi et Chemours unissent leurs forces pour accélérer le développement du refroidissement liquide biphasé · RE 
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025-2026  Investors 2CRSi : Oct 30, 2026 · « L’exercice 2025-2026 marque un changement d’échelle pour 2CRSi : notre chiffre d’affaires progresse de 75 % et notre EBITDA est multiplié par six, portés par le succès de la gamme Godì et par une demande soutenue en infrastructures d (https://investors.2crsi.com/blog/communiques-de-presse-3/resultats-annuels-2025-2026-184)
+- Rapport financier annuel 2025/2026  Investors 2CRSi : Oct 31, 2026 · 2CRSi publie son rapport financier annuel pour l'exercice fiscal 2025/2026. (https://investors.2crsi.com/blog/rapports-financiers-4/rapport-financier-annuel-2025-2026-185)
 - 2CRSI : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Retrouvez les comptes consolidés IFRS de 2CRSI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/2crsi-FR0013341781-comptes.html)
-- Rapports financiers annuels & semestriels  2CRSi Investisseurs : Oct 30, 2025 · Consultez les rapports financiers de 2CRSi : rapports annuels et semestriels, résultats et documents financiers publiés par le Groupe. (https://investors.2crsi.com/blog/rapports-financiers-4)
 - Résultats entreprise 2CRSI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de 2CRSI AL2SI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPAL2SI/)

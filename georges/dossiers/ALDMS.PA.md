@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Diagnostic Medical Systems : Comparaison Sectorielle de la ... : Comparaison sectorielle Diagnostic Medical Systems Systèmes d'imagerie médical (Santé) - Performances sectorielles ALDMS:EPA (https://www.zonebourse.com/cours/action/DIAGNOSTIC-MEDICAL-SYSTEM-30049815/secteur-valorisation/)
+- Diagnostic Medical Systems SA (ALDMS) Chiffre d'affaires : Nous avons identifié les entreprises suivantes comme étant similaires à Diagnostic Medical Systems SA car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/ENXTPA:ALDMS/explorer/total_rev)
+- Diagnostic Medical Systems SA, ALDMS:PAR profile - FT.com : 23 hours ago · About the company DIAGNOSTIC MEDICAL SYSTEMS SA, (formerly known as DMS), is a France-based company, which together with its subsidiaries, designs, produces and markets medical imagery... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALDMS:PAR)
+- Diagnostic Medical Systems SA, ALDMS:PAR summary - FT.com : Latest Diagnostic Medical Systems SA (ALDMS:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets-origin.ft.com/data/equities/tearsheet/summary?s=ALDMS:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Diagnostic Medical Systems 2026 filings — annual reports ... : All 47 regulatory filings released by Diagnostic Medical Systems in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/diagnostic-medical-systems/2026/)
-- Société DMS DIAGNOSTIC MEDICAL SYSTEMS : Chiffre d'affaires ... : Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que DMS DIAGNOSTIC MEDICAL SYSTEMS applique soit différente. (https://www.pappers.fr/entreprise/dms-diagnostic-medical-systems-389873142)
-- DIAGNOSTIC MEDICAL SYSTEMS : Jul 2, 2017 · Valorisation Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. (https://www.societe.com/societe/diagnostic-medical-systems-389873142.html)
-- Diagnostic Medical Systems (EPA:ALDMS) Revenue - Stock Analysis : Dec 8, 2026 · Diagnostic Medical Systems had revenue of 22.15M EUR in the half year ending June 30, 2026, a decrease of 3.18%. This brings the company's total for the last twelve months to 48.55M, up 3.79% year-over-year. In the year 2025, Diagnostic (https://stockanalysis.com/quote/epa/ALDMS/revenue/)
+- DIAGNOSTIC MEDICAL (EPA:ALDMS)  NOUVELLE FORTE PROGRESSION DES RÉSULTATS ANNUELS SUR L'EXERCICE 2025 : April 14, 2026 - …annuels 2025 avec une croissance de 8,5% du chiffre d'affaires à 50 M€, une marge d'EBITDA de 9,1% et un résultat net… 
+- Diagnostic Medical Systems : Amélioration de +2,8 ME du résultat net, désormais positif : April 15, 2026 - Le chiffre d'affaires consolidé de DMS Group a atteint 50 ME, un niveau annuel historique en croissance purement organique de +8,5% par rapport à 2024, concrétisant l'accélération annoncée… 
+- DIAGNOSTIC MEDICAL (EPA:ALDMS)  DMS Group : RÉSULTATS ANNUELS 2024 - CROISSANCE SOUTENUE ET AMÉLIORATION DE LA RENTABILI : April 14, 2025 - …annuels 2024 avec un Chiffre d'affaires de 46,1 M€, en progression de 9 % par rapport à 2023 et une marge d'EBITDA à… 
+- 50,0 M€ DE CHIFFRE D’AFFAIRES ANNUEL 2025 EN CROISSANCE ORGANIQUE DE +9% : DMS GROUP • Chiffre d’affaires annuel 2025 · COMMUNIQUÉ DE PRESSE • DMS GROUP 

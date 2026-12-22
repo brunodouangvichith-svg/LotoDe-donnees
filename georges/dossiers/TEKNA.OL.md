@@ -61,10 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- 2025 Annual Report - Tekna : Apr 9, 2026 · Tekna (OSE: TEKNA), a world-leading provider of plasma technology and advanced materials to industry, today published its 2025 Annual Report. The Annual Report contains the Sustainability Report for 2025, including Carbon Accounting, EU (https://www.tekna.com/tekna-2025-annual-report/)
-- Tekna Holding ASA (OSL:TEKNA) Stock Price, Chart & NewsTekna Holding ASA (OSL:TEKNA) Company Profile & DescriptionTekna  : 22 hours ago · Tekna Holding ASA engages in the development, manufacture, and sale of micron and nanopowders, and plasma process solutions in North America, Europe, Asia, and internationally. 4 days ago · It serves aviation, aerospace, medical, minin (https://stockanalysis.com/quote/osl/TEKNA/)
-- Tekna Holding ASA (OSL:TEKNA) Company Profile & Description : 4 days ago · It serves aviation, aerospace, medical, mining and drilling, energy storage, and microelectronics industries. The company was founded in 1990 and is headquartered in Sherbrooke, Canada. Tekna Holding ASA is a subsidiary of Arendals Fosse (https://stockanalysis.com/quote/osl/TEKNA/company/)
+- Tekna Holding ASA (OSL:TEKNA) Stock Price, Chart & News : 23 hours ago · Tekna Holding ASA engages in the development, manufacture, and sale of micron and nanopowders, and plasma process solutions in North America, Europe, Asia, and internationally. (https://stockanalysis.com/quote/osl/TEKNA/)
+- Tekna Holding ASA, TEKNA:OSL profile - FT.com : 23 hours ago · About the company Tekna Holding ASA is a Norway-based provider of advanced materials to industry. The Company produces high purity, micron and nano-sized metal powders for applications such... (https://markets.ft.com/data/equities/tearsheet/profile?s=TEKNA:OSL)
 - Tekna Holding ASA : Performances sectorielles - Machines ... : Comparaison sectorielle Tekna Holding ASA Machines industrielles (Valeurs industrielles) - Performances sectorielles TEKNA O:STO (https://www.zonebourse.com/cours/action/TEKNA-HOLDING-ASA-140490261/secteur/)
+- Tekna Holding ASA (OSL:TEKNA) Company Profile & Description : 4 days ago · It serves aviation, aerospace, medical, mining and drilling, energy storage, and microelectronics industries. The company was founded in 1990 and is headquartered in Sherbrooke, Canada. Tekna Holding ASA is a subsidiary of Arendals Fosse (https://stockanalysis.com/quote/osl/TEKNA/company/)
 
 ## Recherche web : résultats et perspectives
 

@@ -9,6 +9,7 @@
 - Pays : Canada
 - Devise : NOK
 - Capitalisation : 710,879,552
+- PER (prévu) : 4.763636
 - Cours / valeur comptable : 1.6715733
 - Marge nette : -51.2%
 - Marge opérationnelle : -7.3%
@@ -63,12 +64,12 @@ Ratios calculés :
 
 - Questerre Energy - Wikipedia : Questerre Energy Corporation (QEC) is an international energy exploration company 4 headquartered in Calgary, Canada, and listed on the Toronto Stock Exchange and the Oslo Stock Exchange. It holds the largest acreage position in the Utica Shale in th (https://en.wikipedia.org/wiki/Questerre_Energy)
 - Top Questerre Energy (QEC) Competitors 2026  MarketBeat : 1 day ago · Is Questerre Energy (TSE:QEC) the best stock in the Oil, Gas & Consumable Fuels industry? Compare QEC to competitors like FO and JOY with MarketBeat's latest data. (https://www.marketbeat.com/stocks/TSE/QEC/competitors-and-alternatives/)
-- Questerre Energy Corporation Compare against Competitors : Compare Questerre Energy Corporation against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BATE:QECO/compare)
 - Questerre Energy Corporation (QEC) Competitive Analysis : Nov 19, 2025 · Competition analysis of Questerre Energy Corporation (QEC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/TSX/QEC/competition)
+- Questerre Energy – Acquisition, exploration, and development ... : Questerre is actively engaged in the acquisition, exploration, and development of oil and gas projects. Stay up-to-date with the latest and most important Clean Energy News from the Questerre team. (https://www.questerre.com/)
 
 ## Recherche web : résultats et perspectives
 
 - QEC Reports & Presentations – Questerre Energy : Questerre Energy Corporation has two share classes with different purposes. The Common Shares represent the Company’s existing operations and give shareholders exposure to the overall business and its ongoing performance. (https://www.questerre.com/investor-centre-qec/reports-presentations/)
 - ESTMA Reporting – Questerre Energy : Facebook-f Twitter Linkedin Search × Home About Operations Responsibility Energy News QEC Investor Centre QGAS Investor Centre (https://www.questerre.com/estma-reportings/)
-- Questerre Energy - Annual Report 2025  FinancialFilings : Apr 1, 2026 · QUESTERRE ENERGY CORPORATION is an energy technology and innovation company focused on responsibly developing oil and gas resources. It is leveraging its expertise gained through early exposure to low permeability reservoirs to acquire  (https://financialfilings.com/filings/questerre-energy/annual-report/2026/47104135/)
+- Questerre Energy 2026 filings — annual reports & disclosures : Jul 1, 2026 · All 168 regulatory filings released by Questerre Energy in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/questerre-energy/2026/)
 - QUESTERRE ENERGY CORPORATION ANNUAL INFORMATION FORM For the ... : Apr 3, 2026 · In this Annual Information Form (“AIF”), the terms “Questerre or the “Company” means Questerre Energy Corporation and its subsidiaries and partnership interests on a consolidated basis including information with respect to predecessor c (https://docs.publicnow.com/viewDoc?filename=73165\EXT\09E95846A66F587D1108F1DD9F7891811FEF35A5_160E9DB3B120EC2ABBB60E25DC6B6DEBF6E2BCCB.PDF)

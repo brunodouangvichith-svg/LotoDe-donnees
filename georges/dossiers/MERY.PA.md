@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Mercialys — Wikipédia : Mercialys est spécialisée dans la détention, la gestion et la transformation d’espaces commerciaux, pour son compte comme pour le compte de tiers. (https://fr.wikipedia.org/wiki/Mercialys)
 - Mercialys (MERY) Comparaison des Concurrents Déclarés ... : Mercialys (MERY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/mercialys-MERY/concurrents)
-- Mercialys SA, MERY:PAR profile - FT.com - Financial Times : 22 hours ago · Mercialys SA (MERY:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MERY:PAR)
+- Mercialys SA, MERY:PAR profile - FT.com - Financial Times : 23 hours ago · Mercialys SA (MERY:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MERY:PAR)
 - Mercialys: Shareholders Board Members Managers and Company ... : Oct 28, 2026 · Mercialys is one of France's leading real estate companies. It is specialized in the holding, management and transformation of retail spaces, anticipating consumer trends, on its own behalf and for third parties. (https://www.marketscreener.com/quote/stock/MERCIALYS-5135/company/)
-- Société MERCIALYS MERY Euronext Paris : Secteur d'activité ...Mercialys - Rapports annuels - CompaniesMarketCap.comMerci : 22 hours ago · Mercialys figure parmi les principales sociétés foncières françaises, spécialisée dans la détention, la gestion et la transformation d'espaces commerciaux en anticipation des tendances de... Rapports annuels Mercialys de 2005 à 2025 Me (https://www.boursorama.com/cours/societe/profil/1rPMERY/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual financial reports  Mercialys : Mercialys' annual financial reports, available as PDF downloads. (https://www.mercialys.com/publication-1/regulated-information/annual-financial-reports)
-- Rapports financiers annuels - Mercialys : Retrouver les rapports financiers annuels téléchargeables en PDF. (https://www.mercialys.fr/publication/informations-reglementees/rapports-financiers-annuels)
-- Résultats annuels 2025  Mercialys : Feb 17, 2026 · Son niveau soutenable, même après l’impact de l’indexation constaté depuis 2022, reflète les excellentes performances des commerçants en termes de chiffre d’affaires, témoignage de l’attractivité du patrimoine de Mercialys. (https://www.mercialys.fr/investisseurs/actualites-et-communiques/communiques-de-presse/resultats-annuels-2025)
-- Comptes et résultats Mercialys : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Mercialys : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mercialys-FR0010241638-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
