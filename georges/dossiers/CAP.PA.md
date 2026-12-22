@@ -1,0 +1,77 @@
+# Capgemini SE (CAP.PA)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Technology
+- Industrie : Information Technology Services
+- Pays : France
+- Effectif : 417,610
+- Devise : EUR
+- Capitalisation : 20,812,865,536
+- PER (12 mois) : 16.194408
+- PER (prévu) : 9.04878
+- Cours / valeur comptable : 1.847155
+- Marge nette : 5.9%
+- Marge opérationnelle : 11.2%
+- ROE : 12.2%
+- Dette / capitaux propres (%) : 87.509
+- Liquidité générale : 1.279
+- Rendement du dividende (%) : 2.76
+- Bêta : 0.651
+- Plus haut 52 sem. : 152.75
+- Plus bas 52 sem. : 85.62
+
+## Activité (Yahoo Finance)
+
+Capgemini SE, together with its subsidiaries, provides consulting, digital transformation, technology, and engineering services primarily in North America, France, the United Kingdom, Ireland, the rest of Europe, the Asia-Pacific, and Latin America. It offers strategy and transformation services in strategy, technology, engineering, data science, and creative design fields to support companies and organizations in creating new models and new products within the digital economy. The company provides applications and technology services to help clients to develop, modernize, extend, and secure IT and digital environment, as well as designs and develops technological solutions in data strategy and architecture, data engineering, information governance, data science and analytics, artificial intelligence, and data-driven innovation fields. In addition, it offers cloud infrastructure services
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 22,465 | 22,096 | 22,522 | 21,995 |
+| Marge brute | 6,075 | 6,052 | 6,048 | 5,832 |
+| Résultat opérationnel | 2,501 | 2,532 | 2,584 | 2,559 |
+| EBITDA | 3,345 | 3,434 | 3,429 | 3,307 |
+| Résultat net | 1,601 | 1,671 | 1,663 | 1,547 |
+| Total actif | 29,060 | 25,660 | 24,700 | 25,479 |
+| Actif courant | 9,496 | 9,308 | 9,744 | 10,342 |
+| Passif courant | 7,855 | 7,709 | 7,249 | 8,065 |
+| Capitaux propres | 11,648 | 11,775 | 10,454 | 9,727 |
+| Dette brute | 9,458 | 6,077 | 6,595 | 7,547 |
+| Dette nette | 5,524 | 2,355 | 2,210 | 2,955 |
+| Trésorerie | 2,814 | 2,789 | 3,536 | 3,802 |
+| Goodwill | 14,858 | 12,343 | 11,213 | 11,090 |
+| Flux d'exploitation | 2,482 | 2,526 | 2,525 | 2,517 |
+| Free cash flow | 2,195 | 2,211 | 2,266 | 2,227 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 27.0% | 27.4% | 26.9% | 26.5% |
+| Marge opérationnelle | 11.1% | 11.5% | 11.5% | 11.6% |
+| Marge nette | 7.1% | 7.6% | 7.4% | 7.0% |
+| ROE | 13.7% | 14.2% | 15.9% | 15.9% |
+| Croissance du CA | 1.7% | -1.9% | 2.4% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-21 · Oilprice.com · Big Oil Resists Spending Spree Despite Record 2026 Windfall
+- 2026-12-21 · 24/7 Wall St. · Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test
+- 2026-12-21 · CanadianMarkets.news · Papua LNG Project Sanctioned, Paving Way for Robinson Energy’s Triceratops Third-Party Access (TSXV:ROB)
+- 2026-12-21 · Simply Wall St. · 3 Oil Stocks to Watch as Higher Crude Prices Lift Shell and BP
+- 2026-12-20 · MoneyLion · Is a $1 Million Net Worth by Age 30 Possible or a Fairy Tale?
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (No results found.)
+
+## Recherche web : résultats et perspectives
+
+- Capgemini_-_2026-02-13-_-2025_Resultats_Annuels : Le résultat d'exploitation de Capgemini s'établit à 2 199 millions d'euros, soit 9,8 % du chiffre d'affaires, contre 2 356 millions d'euros et 10,7 % du chiffre d'affaires en 2024. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/02/Capgemini_-_2026-02-13-_-2025_Resultats_Annuels.pdf)
+- FY 2025 Results – Capgemini Investors FR : Feb 13, 2026 · Le résultat d’exploitation de Capgemini s’établit à 2 199 millions d’euros, soit 9,8 % du chiffre d’affaires, contre 2 356 millions d’euros et 10,7 % du chiffre d’affaires en 2024. (https://investors.capgemini.com/fr/publication/resultats-annuels-2025/)
+- Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels : Au cours du 1er semestre 2026, le Groupe a réalisé un chiffre d'affaires de 12 082 millions d'euros, en hausse de +8,8 % sur un an en données publiées. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/07/Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels.pdf)
+- Résultats de l’année 2025 - Capgemini France : Feb 13, 2026 · Le résultat d’exploitation de Capgemini s’établit à 2 199 millions d’euros, soit 9,8 % du chiffre d’affaires, contre 2 356 millions d’euros et 10,7 % du chiffre d’affaires en 2024. (https://www.capgemini.com/fr-fr/actualites/communiques-de-presse/resultats-de-lannee-2025/)
