@@ -57,22 +57,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · GuruFocus.com · ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%
-- 2026-12-22 · TIKR · Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks
-- 2026-12-22 · TIKR · Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump
-- 2026-12-22 · Motley Fool · Why ASML Holding Stock Slumped Today
-- 2026-12-22 · TIKR · Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”
+- 2026-12-22 · NY Post · Nasdaq tanks, Nvidia slides as new China chip export rules spook investors
+- 2026-12-22 · Yahoo Finance Video · Wall Street weighs the fallout from new AI chip restrictions
+- 2026-12-22 · Simply Wall St. · ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk
+- 2026-12-22 · Investing.com · ASML China export curbs outlook: scenarios, odds, and key triggers
+- 2026-12-22 · Bloomberg · Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies
 
 ## Recherche web : secteur et parts de marché
 
 - Top ASML (ASML) Competitors 2026  MarketBeat $ASML : 21 hours ago · Should you buy ASML stock or one of its competitors? ASML's main competitors and comparable companies include Applied Materials (AMAT), Lam Research (LRCX), KLA (KLAC), Teradyne (TER), and Qnity Electronics (Q). Companies are selected  (https://www.marketbeat.com/stocks/NASDAQ/ASML/competitors-and-alternatives/)
 - 13 ASML Competitors and Alternatives As of 2026 - RankRed : Apr 8, 2026 · Below, I’ve featured the top ASML competitors from a broader perspective (not just traditional market-share comparisons). This is not a typical winner-takes-all market; it is a deeply interconnected ecosystem, where companies compete, c (https://www.rankred.com/asml-competitors-alternatives/)
-- ASML Holding NV (ASML) Competitors 2026 - GuruFocus : Compare ASML Holding NV (ASML) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/ASML/analysis)
 - Asml Holding Nv Competitors: Market Share & Financial ... : 21 hours ago · A competitive positioning analysis and financial ratio benchmarking of Asml Holding Nv (ASML) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each peer's market capital (https://csimarket.com/stocks/ASML-Competitors)
+- Les marques concurrente de ASML : ASML, créée en 2000 (Pays-Bas), appartient à notre Top 50 Croissance Web Semi-conducteurs, a 34 marques sœurs et 392 marques concurrentes. ASML appartient à ASML Holding, cotée à la bourse de Amsterdam. L'ISIN, code boursier de la société, est NL0010 (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-asml-21063416100-nl0010273215/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats ASML Holding : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'ASML Holding : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/asml-holding-NL0010273215-comptes.html)
+- Résultats de ASML Holding - Investing.com : Oct 13, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de ASML Holding (ASML). (https://fr.investing.com/equities/asml-holding-earnings)
+- ASML  The world's supplier to the semiconductor industry : ASML  The world's supplier to the semiconductor industry (https://investor.asml.com/annual-reports)
 - Financial overview  ASML - Supplying the semiconductor industry : View ASML's five-year financial overview, which gives you a look at the financial history of our R&D costs, net profit and more. (https://www.investor.asml.com/investor-resources/financial-overview)
-- ASML Holding NV (ASML N) Chiffre d'affaires - Investing.com : Dec 15, 2026 · La chiffre d'affaires de ASML a augmenté au cours de chacun des 5 derniers exercices financiers de 434,7 milliards en 2021 à 691,2 milliards en 2025. Nous avons identifié les entreprises... (https://fr.investing.com/pro/BMV:ASMLN/explorer/total_rev)
-- ASML reports €32.7 billion total net sales and €9.6 billion ... : Jan 28, 2026 · Today, ASML Holding NV (ASML) has published its 2025 fourth-quarter and full-year results. (https://investor.asml.com/news-releases/news-release-details/q4-2025-financial-results)

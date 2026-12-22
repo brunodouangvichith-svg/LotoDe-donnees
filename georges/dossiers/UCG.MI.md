@@ -47,22 +47,19 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Moby · UniCredit Is Finally Getting the Commerzbank It Wants
 - 2026-12-22 · Euronews · Commerzbank CEO to step down amid takeover by UniCredit
 - 2026-12-22 · Euronews · Commerzbank CEO to step down amid takeover by UniCredit
 - 2026-12-22 · AFP · Commerzbank CEO to step down amid takeover by UniCredit
 - 2026-12-18 · IntelliNews · CORPWATCH: Russia reportedly softens on Western bank exits, giving Raiffeisen chance to sell at a 60% discount
-- 2026-12-17 · Simply Wall St. · 3 Eurozone Bank Stocks Facing A New ECB Rate Test
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de UniCredit  Similarweb : Voir les performances de UniCredit en mars 2024, analyser l'état des actions et la situation financière de UniCredit, découvrir les principaux concurrents de UniCredit, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/unicreditbank.rs/)
-- UniCredit Competitors & Alternatives (2026) - ZoomInfo : Compare UniCredit competitors and alternatives. Explore top Pan-European Commercial Banking tools, key differences, features, and use cases to find the best fit. (https://www.zoominfo.com/competitors/unicredit/343980640)
+- Unicredit Spa (UCG) Publicly Disclosed Competitors ... - ADVFN : Unicredit Spa (UCG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/UCG/competitors)
+- Analyse UniCredit Bank de la part de marché pour avril 2026 : Voir les performances de UniCredit Bank en avril 2026, analyser l'état des actions et la situation financière de UniCredit Bank, découvrir les principaux concurrents de UniCredit Bank, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/unicreditbank.ba/)
 - UniCredit S.p.A. : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle UniCredit S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles UCG:SWX (https://www.zonebourse.com/cours/action/UNICREDIT-S-P-A-33364081/secteur-consensus/)
-- Controlled companies - UniCredit : Jun 30, 2026 · The list of the companies included in the scope of consolidation of UniCredit SpA, that includes the companies both belonging and not belonging to the Banking Group, is available on our Annual Report. (https://www.unicreditgroup.eu/en/unicredit-at-a-glance/organizational-structure/controlled-companies.html)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report - UniCredit : Explore UniCredit’s Annual Reports and Accounts: key financial results, strategic progress, sustainability achievements and insights into our performance across all geographies. (https://www.unicreditgroup.eu/en/investors/annual-report.html)
-- Group Results - UniCredit : Nov 9, 2026 · Presentation of the UniCredit's consolidated financial statements. Join the live streaming or download presentation, press releases and audio webcast about Group results. (https://www.unicreditgroup.eu/en/investors/financial-reporting/group-results.html)
-- Résultats entreprise UNICREDIT, chiffre d'affaires (CA) et ... : Consultez les données financières de UNICREDIT UCG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gUCG/)
-- Société UNICREDIT : Chiffre d'affaires, statuts, extrait d ... : Jan 1, 2000 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés (https://www.pappers.fr/entreprise/unicredit-428760847)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

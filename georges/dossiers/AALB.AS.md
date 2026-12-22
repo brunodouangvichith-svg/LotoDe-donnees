@@ -72,7 +72,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Aalberts : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Aalberts : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aalberts-nv-NL0000852564-comptes.html)
-- investors  Aalberts - mission critical technologies : Please note that any opinions, estimates or forecasts regarding Aalberts' performance made by the analysts at these brokerage firms are theirs alone and do not represent opinions, forecasts or predictions of Aalberts N.V. or its management. (https://aalberts.com/investors/results-and-presentations)
-- Résultats entreprise AALBERTS, chiffre d'affaires (CA) et ... : Consultez les données financières de AALBERTS 0NX1 LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1u0NX1.L/)
-- Aalberts N.V. publie ses résultats annuels pour l'exercice ... : Feb 26, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 3 090,8 millions EUR, contre 3 148,6 millions EUR l'année précédente. Le résultat net s'est établi à 149 millions EUR ... (https://www.zonebourse.com/actualite-bourse/aalberts-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cd9dc81fe20)
+- Données financières Aalberts N.V. (AALB.AS) : Le chiffre d'affaires 2025 de la société Aalberts N.V. est de 3.09 Mrd (EUR), en diminution de -1.84%. 
+- Société Actions Aalberts - AALB NL0000852564 - Investir : 3 090 800 · Profil société de l’action Aalberts N.V. - AALB - NL0000852564 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués… 
+- Aalberts NV: Prévisions et Estimations des Analystes  AALB  Zonebourse Suisse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 979; 2022: 3 230; 2023: 3 324; 2024: 3 149; 2025: 3 091; 2026: 2 939; 2027: 3 066; 2028: 3… 
+- Aalberts N.V. (AALB.AS) : cours, analyse et score  Investlytic : Chiffre d'affaires, bénéfice net et marge nette publiés par Aalberts N.V. sur les derniers exercices. 

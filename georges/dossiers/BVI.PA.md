@@ -74,7 +74,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés  Bureau Veritas : Chiffres clés Principaux éléments consolidés ... information sur le titre Bureau Veritas ... * Division par 4 de la valeur nominale des actions de la Société intervenue le 21 juin 2013. Chiffre d'affaires par division ... Résultat opérationnel ajusté (https://group.bureauveritas.com/fr/investisseurs/notre-profil/chiffres-cles)
-- Comptes et résultats Bureau Veritas : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Bureau Veritas : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bureau-veritas-FR0006174348-comptes.html)
-- La stratégie LEAP  28 de Bureau Veritas affiche des ... : Feb 25, 2025 · Dès sa première année, nous avons obtenu des résultats tangibles, conformément à notre engagement de franchir une nouvelle étape en matière de croissance et de rendement. (https://www.bureauveritas.fr/newsroom/la-strategie-leap-28-de-bureau-veritas-affiche-des-resultats-remarquables-en-2024)
-- Croissance totale du CA à 2 chiffres au T3 2026 ... : Oct 21, 2026 · « Le troisième trimestre 2026 est marqué par une solide exécution, avec une croissance organique du chiffre d’affaires de 6,2 % dans un environnement géopolitique et macroéconomique volatil. Je tiens à remercier l’ensemble de nos colla (https://www.bureauveritas.fr/newsroom/croissance-totale-du-ca-2-chiffres-au-t3-2026-amelioration-sequentielle-de-la-croissance)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

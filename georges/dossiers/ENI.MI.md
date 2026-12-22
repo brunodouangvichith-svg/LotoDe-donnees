@@ -69,8 +69,8 @@ Ratios calculés :
 
 - Eni Spa Market share relative to its competitors, as of Q4 ... : 5 days ago · Market share of Eni Spa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships  (https://csimarket.com/stocks/competitionSEG2.php?code=E)
 - Eni Spa Competitors: Market Share & Financial Comparison ... : 3 days ago · Eni Spa's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/E-Competitors)
-- ENI S.p.A. Competitors - Comparably : ENI S.p.A. competitors include Saipem, Engie, Chiyoda Corporation and Poste Italiane. ENI S.p.A. ranks 1st in CEO Score on Comparably vs its competitors. See below how ENI S.p.A. compares to its competitors with CEO Rankings, Overall Culture Score, e (https://www.comparably.com/companies/en/competitors)
 - Market Share - Eni : Eni’s management intends to maintain the company’s market share in both the wholesale and retail segments, increasing the value of its customer base by developing innovative products, introducing integrated services and optimising its commercial and  (https://www.eni.com/en-IT/company/market-share.html)
+- ENI S.p.A. Competitors - Comparably : ENI S.p.A. competitors include Saipem, Engie, Chiyoda Corporation and Poste Italiane. ENI S.p.A. ranks 1st in CEO Score on Comparably vs its competitors. See below how ENI S.p.A. compares to its competitors with CEO Rankings, Overall Culture Score, e (https://www.comparably.com/companies/en/competitors)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,0 +1,80 @@
+# ENAV S.p.A. (ENAV.MI)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Industrials
+- Industrie : Airports & Air Services
+- Pays : Italy
+- Effectif : 4,605
+- Devise : EUR
+- Capitalisation : 3,198,725,632
+- PER (12 mois) : 25.73913
+- PER (prévu) : 25.61329
+- Cours / valeur comptable : 2.9119527
+- Marge nette : 11.2%
+- Marge opérationnelle : 14.8%
+- ROE : 10.5%
+- Dette / capitaux propres (%) : 52.064
+- Liquidité générale : 2.805
+- Rendement du dividende (%) : 4.99
+- Bêta : 0.603
+- Plus haut 52 sem. : 6.0
+- Plus bas 52 sem. : 4.604
+
+## Activité (Yahoo Finance)
+
+ENAV S.p.A. provides air traffic control and management, and other air navigation services in Italy, the rest of Europe, and internationally. It operates through three segments: Air Navigation Services, Maintenance Services, and Aeronautical Information Management (AIM) Software Solutions. The company offers technical management and maintenance services for air traffic control equipment and systems, as well as for air infrastructure. It also develops software solutions for the management of aeronautical information and air traffic; and provides associated commercial and maintenance services. In addition, the company offers air traffic flow management, air traffic management and weather, communication navigation and surveillance, digital aeronautical information management, flight procedure design and validation, and unmanned aircraft system traffic management. Further, it provides consul
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,041 | 1,049 | 1,011 | 953 |
+| Marge brute | 375 | 413 | 402 | 370 |
+| Résultat opérationnel | 173 | 217 | 201 | 178 |
+| EBITDA | 312 | 366 | 341 | 314 |
+| Résultat net | 93 | 126 | 113 | 105 |
+| Total actif | 2,317 | 2,367 | 2,335 | 2,419 |
+| Actif courant | 1,048 | 899 | 715 | 701 |
+| Passif courant | 768 | 364 | 406 | 764 |
+| Capitaux propres | 1,168 | 1,228 | 1,218 | 1,206 |
+| Dette brute | 579 | 590 | 528 | 601 |
+| Dette nette | 120 | 228 | 298 | 329 |
+| Trésorerie | 448 | 357 | 225 | 268 |
+| Goodwill | 93 | 93 | 93 | 93 |
+| Flux d'exploitation | 341 | 278 | 211 | 237 |
+| Free cash flow | 228 | 159 | 100 | 139 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 36.0% | 39.4% | 39.7% | 38.8% |
+| Marge opérationnelle | 16.6% | 20.7% | 19.8% | 18.7% |
+| Marge nette | 8.9% | 12.0% | 11.2% | 11.0% |
+| ROE | 8.0% | 10.2% | 9.3% | 8.7% |
+| Croissance du CA | -0.7% | 3.7% | 6.1% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-11-20 · Simply Wall St. · Top 3 Dividend Stocks To Watch In November 2026
+- 2026-11-12 · Simply Wall St. · ENAV (BIT:ENAV) Stock Could Be 25% Overvalued On Cash Flow
+- 2026-09-27 · Simply Wall St. · ENAV (BIT:ENAV) Points To Undervaluation, Is The P E Concern Already Priced In?
+- 2026-08-05 · GuruFocus.com · ENAV SpA (FRA:ENV) (Q2 2026) Earnings Call Highlights: Record Traffic and Upgraded Guidance ...
+- 2026-05-21 · GuruFocus.com · ENAV SpA (STU:ENV) Q1 2026 Earnings Call Highlights: Navigating Growth Amidst Volatility
+
+## Recherche web : secteur et parts de marché
+
+- Enav S.p.A., ENV:MUN profile - FT.com - Financial Times : 4 days ago · Enav S.p.A. (ENV:MUN) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENV:MUN)
+- Enav S.p.A., ENAV:MIL profile - FT.com - Financial Times : 1 day ago · Enav SpA is an Italy-based company active in the air traffic control (ATC) industry. It operates three sectors: Air Navigation Services, Maintenance Services and Other Services. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENAV:MIL)
+- ENAV S.p.A. (BIT:ENAV) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for ENAV S.p.A. (BIT:ENAV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/ENAV/revenue/)
+- ENAV S.p.A. (BIT:ENAV) Stock Price, Chart & NewsENAV Stock Price (XMIL) & Analyst Rating  MorningstarENAV.MI -  Stock Pr : 4 days ago · Get the latest ENAV S.p.A. (BIT:ENAV) stock price quote with financials, statistics, dividends, charts, historical data and more. 1 day ago · ENAV SpA is an Italy-based company engaged in providing air navigation and air traffic manageme (https://stockanalysis.com/quote/bit/ENAV/)
+
+## Recherche web : résultats et perspectives
+
+- financial statements, presentations and reports  Enav : ENAV's financial and non-financial documentation downloadable in pdf format. (https://www.enav.it/en/investors/financial-statements-presentations-reports)
+- financial statements, presentations and reports  Enav : bilanci, presentazioni, altri documenti La documentazione finanziaria e non finanziaria di ENAV scaricabile in PDF Prospetto IPO Download (https://www.enav.it/investitori/bilanci-presentazioni-documenti)
+- ENAV S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 23, 2026 · ENAV S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/enav-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dadc8bf721)
+- Résultats entreprise ENAV, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENAV ENAV MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENAV/)

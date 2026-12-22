@@ -1,0 +1,77 @@
+# STMicroelectronics N.V. (STMMI.MI)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Technology
+- Industrie : Semiconductors
+- Pays : Switzerland
+- Effectif : 49,000
+- Devise : EUR
+- Capitalisation : 37,268,545,536
+- PER (12 mois) : 85.255104
+- PER (prévu) : 29.419016
+- Cours / valeur comptable : 2.352071
+- Marge nette : 3.8%
+- Marge opérationnelle : 7.9%
+- ROE : 3.0%
+- Dette / capitaux propres (%) : 18.743
+- Liquidité générale : 3.125
+- Rendement du dividende (%) : 0.79
+- Bêta : 1.554
+- Plus haut 52 sem. : 70.86
+- Plus bas 52 sem. : 21.995
+
+## Activité (Yahoo Finance)
+
+STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. The company operates through Analog products, MEMS and Sensors Group (AM&S); Power and Discrete products (P&D); Embedded Processing (EMP); and RF Products (D&RF) segments. It offers industrial application-specific integrated circuits (ASICs) and application-specific standard products (ASSPs); power management solutions; custom analog ICs, wireless charging solutions; galvanic isolated gate and LED drivers; converters, transistors, intelligent power switches, clocks and timers, comparators, and current-sense amplifiers; micro-electro-mechanical systems (MEMS) sensors, including accelerometers, gyroscopes, magnetic sensors, pressure, temperature, presence detection, biosensors, machine learning, 
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 11,800 | 13,269 | 17,286 | 16,128 |
+| Marge brute | 3,999 | 5,220 | 8,287 | 7,635 |
+| Résultat opérationnel | 323 | 1,494 | 4,556 | 4,280 |
+| EBITDA | 2,591 | 3,787 | 6,514 | 5,729 |
+| Résultat net | 166 | 1,557 | 4,211 | 3,960 |
+| Total actif | 24,800 | 24,743 | 24,453 | 19,982 |
+| Actif courant | 11,271 | 11,734 | 11,807 | 9,805 |
+| Passif courant | 3,351 | 3,773 | 3,730 | 3,837 |
+| Capitaux propres | 17,828 | 17,449 | 16,729 | 12,693 |
+| Dette brute | 2,354 | 3,167 | 3,173 | 2,910 |
+| Dette nette | n/d | 671 | n/d | n/d |
+| Trésorerie | 2,837 | 2,282 | 3,222 | 3,258 |
+| Goodwill | 315 | 290 | 303 | 297 |
+| Flux d'exploitation | 2,152 | 2,965 | 5,992 | 5,202 |
+| Free cash flow | -52 | -216 | 1,456 | 1,566 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 33.9% | 39.3% | 47.9% | 47.3% |
+| Marge opérationnelle | 2.7% | 11.3% | 26.4% | 26.5% |
+| Marge nette | 1.4% | 11.7% | 24.4% | 24.6% |
+| ROE | 0.9% | 8.9% | 25.2% | 31.2% |
+| Croissance du CA | -11.1% | -23.2% | 7.2% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
+- 2026-12-22 · TIKR · Lumentum Is Up 79% in 2026 as Amazon Backs a New Laser Rival: Take Profits, or Buy More?
+- 2026-12-22 · Investing.com · Global chip stocks tumble after U.S. House passes sweeping export-control bill
+- 2026-12-21 · Investing.com · Global chip stocks climb as Asian gains spark hopes for AI rebound
+- 2026-12-20 · Simply Wall St. · STMicroelectronics (ENXTPA:STMPA) Stock Gets Fair Value Trim As Analysts Weigh Growth And Risks
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+
+## Recherche web : résultats et perspectives
+
+- STMicroelectronics : comptes, chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés U.S. GAAP de STMicroelectronics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stmicroelectronics-NL0000226223-comptes.html)
+- Résultats entreprise STMICROELECTRONICS, chiffre d'affaires ... : Consultez les données financières de STMICROELECTRONICS STMPA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSTMPA/)
+- Chiffre d'affaires et résultat STMicroelectronics, comptes ... : Consultez les comptes détaillés de la société STMicroelectronics. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/stmicroelectronics-NL0000226223,FR.html)
+- STMicroelectronics NV : STMicroelectronics NV (https://investors.st.com/financials/annual-and-semi-annual-reports)

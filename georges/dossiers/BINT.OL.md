@@ -1,0 +1,71 @@
+# Bevest ASA (BINT.OL)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Financial Services
+- Industrie : Asset Management
+- Pays : Norway
+- Effectif : 3,208
+- Devise : NOK
+- Capitalisation : 1,991,954,048
+- Cours / valeur comptable : 0.10340984
+- Marge nette : -3.2%
+- Marge opérationnelle : 2.8%
+- ROE : -4.5%
+- Dette / capitaux propres (%) : 137.874
+- Liquidité générale : 1.234
+- Rendement du dividende (%) : 0.0
+- Bêta : 0.808
+- Plus haut 52 sem. : 40.079998
+- Plus bas 52 sem. : 18.5
+
+## Activité (Yahoo Finance)
+
+BEVEST ASA operates as an investment firm, primarily investing in companies within industrial production, seafood, and property sectors. The company provides products and services through its portfolio companies, including machinery, mechanical services, automation, robotics, welding, surface treatment, assembly, and series production in industrial production. It develops and supplies universal protectors for tubulars in the oil and gas sector, energy-efficient insulation solutions for buildings, and circular packaging solutions such as expanded polystyrene products. The company offers fresh food packaging, collaborates in the supply of closed fish cages for aquaculture, and invests in industrial, logistics, and light industrial real estate. BEVEST ASA was formerly known as BEWI Invest ASA and changed its name to BEVEST ASA in June 2026. The company was founded in 1980 and is based in Tr
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 9,632 | 9,353 | 409 | 273 |
+| Marge brute | 3,189 | 2,900 | 404 | 271 |
+| Résultat opérationnel | -20 | 53 | 348 | 219 |
+| EBITDA | 1,100 | 1,377 | 273 | 314 |
+| Résultat net | -75 | 0 | -78 | 163 |
+| Total actif | 16,598 | 18,055 | 6,641 | 5,781 |
+| Actif courant | 3,213 | 5,492 | 304 | 200 |
+| Passif courant | 2,504 | 2,926 | 501 | 1,984 |
+| Capitaux propres | 3,300 | 4,664 | 2,798 | 2,377 |
+| Dette brute | 8,140 | 8,056 | 3,551 | 3,141 |
+| Dette nette | 4,048 | 4,258 | 3,253 | 2,936 |
+| Trésorerie | 854 | 605 | 274 | 186 |
+| Goodwill | 2,646 | 2,695 | n/d | n/d |
+| Flux d'exploitation | -9 | 165 | 357 | 279 |
+| Free cash flow | -9 | 165 | 357 | 140 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 33.1% | 31.0% | 98.8% | 99.4% |
+| Marge opérationnelle | -0.2% | 0.6% | 85.1% | 80.4% |
+| Marge nette | -0.8% | 0.0% | -19.1% | 59.8% |
+| ROE | -2.3% | 0.0% | -2.8% | 6.9% |
+| Croissance du CA | 3.0% | 2186.7% | 50.0% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- aucune
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+
+## Recherche web : résultats et perspectives
+
+- BEVEST à Quint-fonsegrives  Chiffre d'Affaires, Statuts : Pierre Brisebois est Président de SAS de la société BEVEST. Chiffre d'affaires 79.25 K € 2024 · Effectif NC - Marge brute -56.61 K € 2024 
+- Action Bevest ASA  Cours BINT Bourse Oslo Bors - Zonebourse Suisse : Bevest ASA est une société d'investissement et de portefeuille industrielle basée en Norvège, qui privilégie une approche axée sur la détention à long… 
+- Bevest ASA (LON:0N0L) Stock Price & Overview : Get the latest Bevest ASA (LON:0N0L) stock price quote with financials, statistics, dividends, charts, historical data and more. 
+- Bouvet ASA: Prévisions et Estimations des Analystes  BOUV  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 695; 2022: 3 085; 2023: 3 526; 2024: 3 921; 2025: 3 912; 2026: 3 970; 2027: 4 278; 2028: 4… 

@@ -69,12 +69,9 @@ Ratios calculés :
 
 - Concurrents de Danone : Nestlé, Lactalis, Unilever : 6 days ago · Nestlé, Lactalis, Unilever, PepsiCo : tour d'horizon des rivaux de Danone par secteur, avec chiffres de performance comparés. (https://www.coincapital.fr/danone-concurrents/)
 - Les marques concurrente de DANONE : La marque DANONE, fondée en 1919 (France), a 480 marques sœurs et 4628 marques concurrentes. DANONE est une marque de la société Danone, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-danone-20676505100-fr0000120644/marques-concurrentes/)
+- Les Géants du Secteur Agroalimentaire face à Danone : Sep 15, 2026 · Découvrez les principaux concurrents de Danone et les acteurs majeurs du secteur agroalimentaire en France et à l'international. (https://www.dev-co.fr/concurrent-danone-agroalimentaire/)
 - Top Danone Competitors and Alternatives  Craft.co : Danone's main competitors include Ingredion, COFCO, Mondelez International, Unilever, PepsiCo, Nestle and Kraft Heinz. Compare Danone to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/danone/competitors)
-- Danone SA Peers & Key Competitors - GlobalData : Discover information and data insights on Danone SA's key competitors and market peers. (https://www.globaldata.com/company-profile/danone-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats  Groupe Danone : Oct 27, 2026 · Retrouvez l'ensemble des résultats relatifs à l'actionnariat du groupe Danone. Consultez le site en ligne pour plus d'informations. (https://www.danone.com/fr/investisseurs/publications-et-evenements/resultats.html)
-- Comptes et résultats Danone : chiffre d'affaires, résultat ... : 20 hours ago · Retrouvez les comptes consolidés IFRS de Danone : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/danone-FR0000120644-comptes.html)
-- Danone réalise à nouveau une forte performance en 2025 : Le chiffre d'affaires en données comparables a progressé de +4,5%, porté par un volume/mix positif et soutenu par notre modèle de croissance diversifié. (https://www.danone.com/content/dam/corp/global/danonecom/investors/fr-all-publications/2026/pressreleases/danonecp200226.pdf)
-- Danone (BN) : chiffre d’affaires et résultats 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Danone sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. (https://www.getinvestiq.com/fr/companies/danone)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
