@@ -65,8 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SOCIÉTÉ INDUSTRIELLE ET FINANCIÈRE DE L’ARTOIS : La Société Industrielle et Financière de l'Artois est une société anonyme de droit français soumise à l’ensemble des textes applicables aux sociétés commerciales en France, et en particulier aux dispositions du Code de commerce. (https://www.sif-artois.com/wp-content/uploads/2026/07/sif_artois_rs_2025.pdf)
+- SOCIÉTÉ INDUSTRIELLE ET FINANCIÈRE DE L'ARTOIS : La Société Industrielle et Financière de l'Artois est une société anonyme de droit français soumise à l’ensemble des textes applicables aux sociétés commerciales en France, et en particulier aux dispositions du Code de commerce. (https://www.sif-artois.com/wp-content/uploads/2026/09/RFS_SIF_Artois_2026_MEL.pdf)
+- Company Société Industrielle et Financière de l'Artois : Dec 26, 1994 · Société Industrielle et Financière de l'Artois is a holding company organized around the electricity storage and manufacturing of specialized terminals (access control systems, terminals, automated systems, etc.). (https://www.marketscreener.com/quote/stock/SOCIETE-INDUSTRIELLE-ET-F-5420/company/)
+- Société Société Industrielle et Financière de l'Artois : Dec 27, 1994 · Société Industrielle et Financière de l'Artois est une société holding organisée autour du stockage d'électricité et de la fabrication de terminaux spécialisés (systèmes de contrôle d ... (https://www.zonebourse.com/cours/action/SOCIETE-INDUSTRIELLE-ET-F-5420/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

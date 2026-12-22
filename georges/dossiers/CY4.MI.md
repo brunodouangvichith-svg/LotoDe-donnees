@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comparatif Cy4Gate et Concurrents Cybersecurité - Scribd : Tableau Comparatif : Cy4Gate et ses Concurrents Ce document présente un tableau comparatif des principaux concurrents de Cy4Gate dans les domaines de la cybersécurité, du renseignement et de la cyber-intelligence. Chaque acteur est analysé selon des  (https://fr.scribd.com/document/811821920/Tableau-Comparatif-Cy4Gate)
+- Comparatif des concurrents de Cy4Gate  PDF  Surveillance ... : Comparatif des concurrents de Cy4Gate Entreprise Pays d'origine Domaines Coût indicatif principaux Palantir USA Analyse de données Très élevé (contrats Technologies massives, cyber- gouvernementaux) intelligence NSO Group Israël Surveillance, Très él (https://fr.scribd.com/document/811821913/Comparatif-Concurrents-Cy4Gate-Updated)
+- Compare CY4Gate SpA (CY4) vs. Competitors - TipRanks : Find CY4Gate SpA Stock competitors. Compare other Stocks that are similar to CY4 in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:cy4/similar-stocks)
+- Cy4gate S.p.A.: Shareholders Board Members Managers and ... : May 14, 2020 · Business description: Cy4gate S.p.A. Cy4gate SpA is an Italy based company operating in the cybersecurity, cyber intelligence, and defense technology sector. The Company designs, develops, and provides software, systems, and services f (https://www.marketscreener.com/quote/stock/CY4GATE-S-P-A-108852329/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Presentations and Financial Highlights – Cy4gate : Cy4Gate Italian Excellences 2023 Cy4Gate Intermonte “Made in Italy Excellence” Cy4Gate 1H 2023 Financial Results Cy4Gate Mid & Small - Virtual 2023 (https://www.cy4gate.com/en/investor-relations/presentations-and-financial-highlights/)
+- CY4GATE S.p.A. 2026 filings — annual reports & disclosures : All 103 regulatory filings released by CY4GATE S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cy4gate-spa/2026/)
+- Résultats entreprise CY4GATE, chiffre d'affaires (CA) et ... : Consultez les données financières de CY4GATE CY4 MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCY4/)
+- Cy4gate - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Cy4gate de 2021 à 2025 CY4GATE S.p.A. est une entreprise italienne de cyber-renseignement et de cybersécurité. Ses logiciels aident les forces armées, la police et les parquets à collecter et analyser du renseignement. Elle vend auss (https://companiesmarketcap.com/fr/cy4gate/rapports-annuels/)

@@ -10,7 +10,7 @@
 - Effectif : 437
 - Devise : EUR
 - Capitalisation : 4,854,913,024
-- PER (12 mois) : 29.954336
+- PER (12 mois) : 30.091742
 - PER (prévu) : 10.000092
 - Cours / valeur comptable : 0.47837815
 - Marge nette : 18.4%
@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Gecina Alternatives, Competitors - CB Insights : Gecina 's alternatives and competitors See how Gecina compares to similar products. Gecina 's top competitors include Galia Group, Redman, and Befimmo. (https://www.cbinsights.com/company/gecina/alternatives-competitors)
+- Gecina : Comparaison Sectorielle (Sociétés de placement ... : Sep 24, 2026 · Comparaison sectorielle Gecina Sociétés de placement immobilier diversifié (Immobilier) - Performances sectorielles GI6A: (https://www.zonebourse.com/cours/action/GECINA-55942408/secteur-consensus/)
+- Gecina - Gecina : 1 day ago · Gecina has identified the fraudulent use of its name and logo — and those of several subsidiaries, including Cofitem, Gec 7 and Khapa — to market unauthorized savings and investment products. (https://www.gecina.fr/en)
+- Aperçu financier de Gecina (GFC.PA) - CompaniesMarketCap.com : Gecina est une société d'investissement immobilier cotée française basée à Paris. Elle détient, développe et gère des bureaux au cœur de Paris et en proche banlieue. Elle possède aussi des logements en région parisienne, dont des appartements avec se (https://companiesmarketcap.com/fr/gecina/apercu/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ANNUAL REPORT - Gecina : Apr 11, 2022 · ANNUAL REPORT All contents Gecina is proud to announce the publication of its 2025 Integrated report Paris, France, February 18, 2026 ANNUAL REPORT (https://press.gecina.fr/annual-report.html)
+- RAPPORT ANNUEL - Gecina : Apr 11, 2022 · Gecina a le plaisir de vous présenter l'édition 2024 de son Rapport intégré Paris, France, 28 février 2025 RAPPORT ANNUEL (https://presse.gecina.fr/rapport-annuel.html)
+- RESULTATS - Gecina : Feb 10, 2026 · A ce niveau de prix, « nous dépassons ainsi très largement les derniers deals sur le quartier central des affaires », s’est félicité vendredi Beñat Ortega, le directeur général de Gecina, à l’occasion de la présentation des résultats d (https://presse.gecina.fr/resultats.html)
+- Comptes et résultats Gecina : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Gecina : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gecina-FR0010040865-comptes.html)

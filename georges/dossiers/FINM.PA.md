@@ -56,8 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financiere Marjos (FINM) Peers & Similar Stocks Comparison ... : Financiere Marjos (FINM) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/FINM/peers-comparison)
+- Financière Marjos (EPA:FINM) Stock Price, Chart & NewsSociété FINANCIERE MARJOS : Chiffre d'affaires, statuts ...Action  : 5 days ago · Get the latest Financière Marjos SA (EPA:FINM) stock price quote with financials, statistics, dividends, charts, historical data and more. FINANCIERE MARJOS à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, (https://stockanalysis.com/quote/epa/FINM/)
+- Société FINANCIERE MARJOS : Chiffre d'affaires, statuts ... : FINANCIERE MARJOS à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/financiere-marjos-725721591)
+- Action Financière Marjos  Cours FINM Bourse Euronext Paris ... : 6 days ago · Financière Marjos: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Financière Marjos  FINM  FR0000060824 ... (https://www.zonebourse.com/cours/action/FINANCIERE-MARJOS-5712/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports financiers annuels (RFA) — Financière Marjos : Rapports financiers annuels (RFA) Tous les rapports financiers annuels de Financière Marjos, accessibles en PDF et en version XHTML. (https://www.financiere-marjos.com/rfa.html)
+- FINANCIERE MARJOS : Il est rappelé que la Société n’a pas réalisé de chiffre d’affaires au cours de la période du 1er janvier 2025 au 31 décembre 2025. La Société a enregistré des charges d'exploitation d’un montant de 252.014,00 euros sur l'exercice et des produits d’e (https://www.financiere-marjos.com/docs/FINANCIERE+MARJOS+RFA+2025+-+avec+annexes+CAC+et+comptes+annuels+2025+-+23.04.2026.pdf)
+- Comptes et résultats Financière Marjos : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Financière Marjos : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/financiere-marjos-FR0000060824-comptes.html)
+- Société FINANCIERE MARJOS : Chiffre d'affaires, statuts ... : FINANCIERE MARJOS à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/financiere-marjos-725721591)

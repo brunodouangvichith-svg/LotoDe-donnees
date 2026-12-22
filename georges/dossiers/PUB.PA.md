@@ -9,9 +9,8 @@
 - Pays : France
 - Effectif : 115,782
 - Devise : EUR
-- Capitalisation : 26,020,935,680
 - PER (12 mois) : 16.23053
-- PER (prévu) : 11.949952
+- PER (prévu) : 12.073054
 - Cours / valeur comptable : 2.473708
 - Marge nette : 9.2%
 - Marge opérationnelle : 14.9%
@@ -68,4 +67,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors & Analysts: Financial Results  Publicis Groupe : Access Publicis Groupe’s comprehensive financial results and key indicators for informed investment decisions. (https://www.publicisgroupe.com/en/investors/investors-analysts/financial-results)
+- Publicis Groupe : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Publicis Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/publicis-groupe-sa-FR0000130577-comptes.html)
+- Société PUBLICIS GROUPE SA : Chiffre d'affaires, statuts ... : PUBLICIS GROUPE SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/publicis-groupe-sa-542080601)
+- FULL YEAR 2025 RESULTS - documents.publicisgroupe.com : Issued under Publicis Groupe SA's Euro Medium Term Note Program dated May 16, 2025 . (https://documents.publicisgroupe.com/resultats2025/FY-2025-ENG-Mise-en-ligne.pdf)

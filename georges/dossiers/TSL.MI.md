@@ -57,7 +57,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Tessellis SpA Peers & Key Competitors - GlobalData : Tessellis SpA - Company Profile Powered by All the sales intelligence you need on Tessellis SpA in one solution. (https://www.globaldata.com/company-profile/tiscali-group/competitors/)
+- Tessellis spa (TSL) Peers & Similar Stocks Comparison  ADVFN : Tessellis spa (TSL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/TSL/peers-comparison)
+- Tessellis spa (0LLP) Peers & Similar Stocks Comparison ... : Tessellis spa (0LLP) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://investorshub.advfn.com/stock-market/london/0LLP/peers-comparison)
+- Tessellis S.p.A. : Performances sectorielles - Autres ... : Comparaison sectorielle Tessellis S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles TIQ:FRA (https://www.zonebourse.com/cours/action/TESSELLIS-S-P-A-5573354/secteur/)
 
 ## Recherche web : résultats et perspectives
 

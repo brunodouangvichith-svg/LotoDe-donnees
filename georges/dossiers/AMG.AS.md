@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- AMG Critical Materials N.V. (AMVMF) Stock Competitors ...AMG Critical Materials NV (AMG) Comparaison des Concurrents ... : AMG Critical Materials N.V. (AMVMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Sep 17, 2026 · AMG Critical Materials NV (AMG) comparaison des indicateurs - comp (https://seekingalpha.com/symbol/AMVMF/peers/comparison)
+- AMG Critical Materials NV (AMG) Comparaison des Concurrents ... : Sep 17, 2026 · AMG Critical Materials NV (AMG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/amg-critical-materials-nv-AMG/concurrents)
+- AMG Critical Materials NV (AMG) Peers & Similar Stocks ... : AMG Critical Materials NV (AMG) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/AMG/peers-comparison)
+- Home - AMG Corporate : AMG is a global critical materials company at the forefront of CO 2 reduction trends. AMG Critical Materials N.V. produces highly engineered specialty materials and provides vacuum furnace systems and services to the transportation, infrastructure, e (https://amg-nv.com/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials - AMG Corporate : Email distribution is only available in English at this time. In compliance with the EU’s General Data Protection Regulation (GDPR) regulation, by providing the information above, you grant AMG the right to store your customer data and receive emails (https://amg-nv.com/investors/financials/)
+- Investors - AMG Corporate : AMG Critical Materials N.V. (“AMG”) is covered by various national and international financial analysts. The consensus (majority of opinion) reflects their earnings projections for AMG and is an important guidance for the capital market. (https://amg-nv.com/investors/)
+- AMG Annual Report 2025 - AMG NV : Mar 17, 2026 · Learn more about AMG's commitment to the saving of energy and sustainable initiatives in the 2025 Annual Report. Discover the Letter to the Shareholders, gain detailed insights into the company's divisions and explore key financial per (https://reports.amg-nv.com/2025/)
+- AMG Critical Materials N.V. 2026 filings — annual reports ... : Jun 23, 2026 · All 144 regulatory filings released by AMG Critical Materials N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/amg-advanced-metallurgical-group-nv/2026/)

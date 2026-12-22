@@ -60,8 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Markbass S.p.A. : Performances sectorielles - Commerce de ... : Comparaison sectorielle Markbass S.p.A. Commerce de gros de produits de loisirs (Consommation cyclique) - Performances sectorielles MARK:BIT (https://www.zonebourse.com/cours/action/MARKBASS-S-P-A-196043270/secteur/)
+- Markbass Spa (MARK) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Markbass Spa car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissance et de divers paramètres financiers pour r (https://fr.investing.com/pro/BIT:MARK/explorer/total_rev)
+- Markbass SpA (MARK) Comparaison des Pairs et Actions ... : Markbass SpA (MARK) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/MARK/comparaison-des-pairs)
+- Markbass S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Markbass S.p.A. Commerce de gros de produits de loisirs (Consommation cyclique) - Performances sectorielles MARK:BIT (https://www.zonebourse.com/cours/action/MARKBASS-S-P-A-196043270/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements and Reports – Markbass Investors Center : MARKBASS S.p.A. Via Po, 52 66020 San Giovanni Teatino CHIETI ITALY P.IVA: IT01927720696 (https://investors.markbass.it/en/category/financial-statements-and-reports/)
+- Bilanci e relazioni – Markbass Investors Center : Dec 31, 2023 · MARKBASS S.p.A. Via Po, 52 66020 San Giovanni Teatino CHIETI ITALY P.IVA: IT01927720696 (https://investors.markbass.it/bilanci-e-relazioni/)
+- Résultats entreprise MARKBASS, chiffre d'affaires (CA) et ... : Consultez les données financières de MARKBASS MARK MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMARK/)
+- Résultats entreprise MARKBASS, chiffre d'affaires (CA) et ... : Consultez les données financières de MARKBASS IT0005670960 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005670960/)

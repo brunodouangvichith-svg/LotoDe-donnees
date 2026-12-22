@@ -61,4 +61,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Présentations des résultats – Patrimoine & Commerce : Jul 23, 2026 · Présentation résultats annuels 2025 P&C RESULTATS ANNUELS 2025 FR_254x195_VDEF Patrimoine & Commerce 18 février 20261 min read Documents financiers, Présentations des résultats (https://patrimoine-commerce.com/category/documents-financiers/presentations-fr/)
+- Résultats annuels 2025 – Patrimoine & Commerce : Feb 18, 2026 · Résultats annuels 2025 FR_CP Résultats Annuels 2025 Patrimoine & Commerce 18 février 2026 Informations reglementées, Communiqués de Presse (https://patrimoine-commerce.com/resultats-annuels-2025/)
+- Patrimoine et Commerce : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Patrimoine et Commerce : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/patrimoine-et-comm-FR0011027135-comptes.html)
+- Société PATRIMOINE ET COMMERCE : Chiffre d'affaires, statuts ... : PATRIMOINE ET COMMERCE à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/patrimoine-et-commerce-395062540)

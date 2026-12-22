@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Titan Company - Competitors/Peers Analysis - Trendlyne : 23 hours ago · Titan Company revenue mix: sales, profit, and capital employed breakups by segment (https://trendlyne.com/fundamentals/peer-group/1403/TITAN/titan-company-ltd/)
+- Titan SA Peers & Key Competitors - GlobalData : Discover information and data insights on Titan SA key competitors and market peers. (https://www.globaldata.com/company-profile/titan-cement-international-sa/competitors/)
+- Titan S.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Titan S.A. Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles TTCIF: (https://www.zonebourse.com/cours/action/TITAN-S-A-105996793/secteur-notations/)
+- Titan S.A. : Comparaison Sectorielle (Fabrication de ciment ... : Comparaison sectorielle Titan S.A. Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles TTCIF: (https://www.zonebourse.com/cours/action/TITAN-S-A-105996793/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Titan : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Titan : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/titan-cement-BE0974338700-comptes.html)
+- 27 mars 2026 Le Groupe TITAN a publié son Rapport Annuel ... : Ayant atteint les objectifs du plan stratégique « Croissance 2026 » avec un an d’avance, le Groupe TITAN a établi des bases solides pour sa prochaine phase de croissance. Dévoilée lors de la Journée investisseurs de novembre 2025 à Athènes, la straté (https://www.titanmaterials.com/wp-content/uploads/2026/03/27032026_TITAN_2025_Integrated_Annual_Report_fr.pdf)
+- Groupe TITAN : Résultats annuels 2025 - Euronext Live : Mar 19, 2026 · Une performance très solide se traduit par une nouvelle année record Regulatory News: Titan SA (Euronext Bruxelles, ATHEX et Euronext Paris, TITC) annonce ses résultats financiers du quatrième trimestre 2025 et de l’année 2025. Faits m (https://live.euronext.com/fr/products/equities/company-news/2026-03-19-groupe-titan-resultats-annuels-2025)
+- Groupe TITAN : Résultats annuels 2025 - Business Wire : Mar 19, 2026 · Le chiffre d’affaires (LfL1) a progressé dans toutes les régions : États-Unis, Grèce, Europe du Sud-Est et Méditerranée orientale. (https://www.businesswire.com/news/home/20260319492278/fr)

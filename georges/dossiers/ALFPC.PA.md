@@ -67,4 +67,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Communiqués financiers Fountaine Pajot  Actionnariat : Apr 29, 2025 · 21 décembre 2022 Résultats Annuels 2021/2022 25 octobre 2022 Chiffre d'affaires 2021-2022 22 juin 2022 Communiqué Alternatives Energies & Comptes Semestriels 2021-2022 06 mai 2022 Partenariat Fountaine Pajot – Couach 26 avril 2022 Comm (https://www.fountaine-pajot.com/actionnaires-communiques/)
+- Société FOUNTAINE PAJOT : Chiffre d'affaires, statuts ... : FOUNTAINE PAJOT à AIGREFEUILLE D'AUNIS (17290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... (https://www.pappers.fr/entreprise/fountaine-pajot-307309898)
+- Fountaine Pajot : comptes, chiffre d'affaires, résultat net ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Fountaine Pajot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/fountaine-pajot-FR0010485268-comptes.html)
+- Rapport annuel consolidé - Fountaine Pajot : Il est à noter que le chiffre d’affaires de MCC est constitué exclusivement de facturation intragroupe vers FOUNTAINE PAJOT. Au titre de l’exercice clos le 31 août 2021, les charges chez FOUNTAINE PAJOT concernant MCC s’élèvent à un montant total d’e (https://www.fountaine-pajot.com/wp-content/uploads/2023/10/comptes-consolids-annuels-min.pdf)

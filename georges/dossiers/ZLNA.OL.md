@@ -58,7 +58,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Shares - Zelluna : 5 days ago · Zelluna ASA (OSE: ZLNA) share information and an overview of the company’s 20 largest shareholders. (https://zelluna.com/investors/share-information)
+- Zelluna ASA : Performances sectorielles - Recherche ... : Comparaison sectorielle Zelluna ASA Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles ULTIO:STO (https://www.zonebourse.com/cours/action/ZELLUNA-ASA-59297687/secteur/)
+- Zelluna ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Zelluna ASA Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles 7UM0: (https://www.zonebourse.com/cours/action/ZELLUNA-ASA-127643682/secteur-valorisation/)
+- Zelluna ASA (OSL:ZLNA) Stock Price, Chart & NewsZelluna ASA (OB:ZLNA) Market Cap - Investing.comZelluna ASA, ZLNA:OSL pr : 12 hours ago · Get the latest Zelluna ASA (OSL:ZLNA) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 5, 2026 · Zelluna ASA (OB:ZLNA) Market Cap as of today is 518.1 M. Compare the current Market Cap aga (https://stockanalysis.com/quote/osl/ZLNA/)
 
 ## Recherche web : résultats et perspectives
 

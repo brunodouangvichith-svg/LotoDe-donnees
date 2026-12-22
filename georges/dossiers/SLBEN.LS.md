@@ -60,7 +60,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sport Lisboa e Benfica-Futebol : Comparaison sectorielle de ... : Comparaison sectorielle Sport Lisboa e Benfica-Futebol Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles M0W:FRA (https://www.zonebourse.com/cours/action/SPORT-LISBOA-E-BENFICA-FU-144232248/secteur-finances/)
+- Sport Lisboa e Benfica-Futebol : Comparaison sectorielle de ... : 10/04 SL Benfica SAD : le bénéfice net part du groupe s'élève à 29,5 millions d'euros au premier semestre 2025/2026 RE 03/03 Sport Lisboa e Benfica - Futebol, SAD présente ses résultats ... (https://www.zonebourse.com/cours/action/SPORT-LISBOA-E-BENFICA-FU-51092/secteur-finances/)
+- Sport Lisboa e Benfica - Futebol, SAD (DB:M0W) Market Cap : Sport Lisboa e Benfica - Futebol, SAD (DB:M0W) Market Cap as of today is 144.9 M. Compare the current Market Cap against historical performance and benchmark the M0W Market Cap against competitors. (https://www.investing.com/pro/DB:M0W/explorer/marketcap)
+- Sport Lisboa e Benfica - Futebol, SAD (0M7V) Capitalisation : Nous avons identifié les entreprises suivantes comme étant similaires à Sport Lisboa e Benfica - Futebol, SAD car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissance et de divers par (https://fr.investing.com/pro/LSE:0M7V/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 

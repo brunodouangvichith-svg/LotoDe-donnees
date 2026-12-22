@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Lanson-BCC - Wikipedia : Lanson-BCC is a French group of Champagne houses headquartered in Reims. Founded in 1991, it became the Boizel Chanoine Champagne group (BCC) in 1994, acquired Lanson International in 2006 and took its current name in 2010. (https://en.wikipedia.org/wiki/Lanson-BCC)
+- Lanson BCC (ALLAN) Publicly Disclosed Competitors Comparison ... : Nov 25, 2026 · Lanson BCC (ALLAN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/EURONEXT/ALLAN/competitors)
+- Chiffres clés - LANSON-BCC : Le Groupe Profil Historique Organisation Les Maisons Le Marché Actualités Communiqués de presse Informations réglementées Agenda Finance Chiffres clés Cours de bourse Documents à télécharger Actionnaires Mode de détention Dividendes Assemblée général (https://www.lanson-bcc.com/fr/finance/chiffres)
+- Le Marché  LANSON-BCC : Le rendement AOC tirable 2025 = 9.000 kg / hectare, représentant 260 millions de bouteilles ; R endements agronomiques énormes, atteignent 10.000kg/ hectare en moyenne sur la Champagne. La révision en cours de l’AOC est un processus long qui devrait  (https://www.lansonbcc.com/fr/groupe/marche)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- RÉSULTATS ANNUELS 2025 - lanson-bcc.com : La Champagne Le Groupe LANSON-BCC Les résultats L’actualité des Maisons du Groupe Les perspectives Les données boursières (https://www.lanson-bcc.com/sites/default/files/telechargements/LANSON-BCC_presentation_resultats+annuels+2025_0.pdf)
+- RESULTATS ANNUELS 2025 - lanson-bcc.com : • Nos Maisons Dans ce contexte de marché, le Groupe LANSON-BCC enregistre une baisse de ses volumes en 2025. Le chiffre d'affaires consolidé s'établit à 233,3 M€, en recul de 8,7 % par rapport à l'exercice précédent. Le quatrième trimestre a été marq (https://www.lanson-bcc.com/sites/default/files/communiques/LBCC+Communiqué+résultats+annuels+2025_F.pdf)
+- Comptes et résultats Lanson-Bcc : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Lanson-Bcc : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lanson-bcc-FR0004027068-comptes.html)
+- Société LANSON-BCC : Chiffre d'affaires, statuts, extrait d ... : LANSON-BCC à REIMS (51100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/lanson-bcc-389391434)

@@ -54,8 +54,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bank of Ireland Group Competitors and Alternatives (2026) : 3 days ago · Who are Bank of Ireland Group's competitors, and what are the alternatives? Bank of Ireland competes mainly in Ireland, where Reuters describes AIB and Bank of Ireland as the dominant players in a concentrated market and its CEO counts a (https://www.bankingnewsai.com/banks/bank-of-ireland/competitors)
+- Bank of Ireland Group Plc Peers & Key Competitors - GlobalData : Bank of Ireland Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/bank-of-ireland-group-plc/competitors/)
+- Bank of Ireland Group PLC (BIRG) Competitive Analysis : Sep 30, 2026 · Competition analysis of Bank of Ireland Group PLC (BIRG). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/LSE/BIRG/competition)
+- Bank of Ireland Group plc SWOT Analysis 2026: Strengths ... : Bank of Ireland Group plc SWOT analysis 2026: strengths, weaknesses, opportunities, threats and key rivals, with a free summary and full Premium report. (https://www.platformexecutive.com/swot_analysis/bank-of-ireland/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bank of Ireland Group plc (the “Group”) 2024 Annual Results : 24 February 2025 Bank of Ireland has today published its Full Year 2024 Annual Results reporting profit before tax of €1.9 billion, an adjusted Return on Tangible Equity of 16.8% and shareholder distributions of €1.2 billion. This very strong perform (https://investorrelations.bankofireland.com/app/uploads/BOI-FY24-RNS-Final.pdf)
+- Bank of Ireland Group plc 2025 Annual Report – Company ... : Bank of Ireland Group plc issued its Annual Report for the year ended 31 December 2025 ("2025 Annual Report") on 2 March 2026. The 2025 Annual Report is available to view and download on the Group's website (including ESEF format) at: (https://markets.ft.com/data/announce/detail?dockey=1323-17511405-6FDD14T42LVTLE30LKUQOSNGN9)
+- Bank of Ireland Group plc révise ses prévisions de résultats ... : Jul 31, 2026 · Bank of Ireland Group plc a révisé ses perspectives de résultats pour les années 2026, 2027 et 2028. Le groupe anticipe désormais un revenu net d'intérêts d'environ 3,5 milliards d'euros ... (https://www.zonebourse.com/actualite-bourse/bank-of-ireland-group-plc-revise-ses-previsions-de-resultats-pour-les-exercices-2026-2027-et-2028-ce7f50d3d088f321)
+- Bank of Ireland Group plc 2025 Annual Report - (BIRG ... : Mar 19, 2026 · Bank of Ireland Group plc issued its Annual Report for the year ended 31 December 2025 ("2025 Annual Report") on 2 March 2026. The 2025 Annual Report is available to view and download on the Group's website (including ESEF format) at: (https://www.londonstockexchange.com/en/news/article/BIRG/bank-of-ireland-group-plc-2025-annual-report/17511405)

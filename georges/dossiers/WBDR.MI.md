@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- WeBuild SpA (WBDR) Comparaison des Concurrents Déclarés ... : WeBuild SpA (WBDR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/WBDR/concurrents)
+- WeBuild SpA (WBD) Publicly Disclosed Competitors Comparison ... : WeBuild SpA (WBD) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/WBD/competitors)
+- WeBuild SpA (WBD) Peers & Similar Stocks Comparison  ADVFN : WeBuild SpA (WBD) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/WBD/peers-comparison)
+- Les marques concurrente de WEBUILD : WEBUILD, créée en 2014 (Italie), appartient à notre Top notoriété web Construction, a 5 marques sœurs et 1080 marques concurrentes. La marque WEBUILD est détenue par WEBUILD S.P.A., société cotée à Milan. Le code ISIN de WEBUILD S.P.A. (numéro mondia (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-webuild-40000026671-it0003865570/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société WEBUILD S.P.A. : Chiffre d'affaires, statuts, extrait ... : Jan 1, 2016 · Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que WEBUILD S.P.A. applique soit différente. (https://www.pappers.fr/entreprise/webuild-spa-817723554)
+- Société WEBUILD (901806000) : Chiffre d'affaires, statuts ... : Jul 19, 2021 · WEBUILD à MARSEILLE (13006) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/webuild-901806000)
+- Webuild results at december 31, 2025  Webuild Group : Mar 12, 2026 · Webuild entered the CDP Climate Change 2025 A-List, obtaining an “A” rating, the highest recognition awarded by CDP, and ranking among the top 4% of the more than 24,800 companies assessed globally. This result confirms the soundness o (https://www.webuildgroup.com/en/media/press-releases/webuild-results-december-31-2025/)
+- Webuild S.p.A. - Annual Reports - CompaniesMarketCap.com : Webuild S.p.A. is an Italian construction and civil engineering group based in Rozzano, near Milan. It builds large infrastructure such as railways, metros, roads, bridges and dams. (https://companiesmarketcap.com/webuild/annual-reports/)

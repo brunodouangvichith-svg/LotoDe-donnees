@@ -61,8 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial statements and reports - Mexedia : Dec 31, 2025 · In this section, you can consult Mexedia 's financial statements and reports, in PDF format, starting from 2021. (https://mexedia.com/en/financial-statements-and-reports/)
+- Mexedia : comptes, chiffre d'affaires, résultat net et bilan : 6 days ago · Retrouvez les comptes consolidés IFRS de Mexedia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mexedia-IT0005450819-comptes.html)
+- Communiqué de Presse relative aux résultats 2025 : Mise à jour informative relative aux résultats 2025 Rome (Italie), 10 avril 2026 – Mexedia S.p.A. Società Benefit (Euronext Growth Paris : ALMEX, ISIN : IT0005450819), faisant suite au communiqué de presse diffusé le 30 mars 2026 relatif à l’approbat (https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/04/10/Connect_communique-presse-relative-aux-resultats-2025.pdf)
+- Bilanci e relazioni - Mexedia : Jun 30, 2026 · Bilanci e relazioni 2025 Relazione Finanziaria Semestrale consolidata 2025 13/10/2025 Download Aggiornamenti per gli investitori Iscriviti per ricevere la newsletter di Mexedia Investors. (https://mexedia.com/it/bilanci-e-relazioni/)

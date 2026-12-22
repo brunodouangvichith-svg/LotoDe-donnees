@@ -56,8 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Secteur Whitestone Group SA - Zonebourse.com : Comparaison sectorielle Whitestone Group SA Services d'imprimeries- Autres (Valeurs industrielles) - Performances sectorielles ROCK:EBR (https://www.zonebourse.com/cours/action/WHITESTONE-GROUP-SA-29423299/secteur/)
+- Structure Whitestone : Cours de bourse, structure du groupe, actionnariat, rapports annuels et gouvernance de Whitestone Group, holding coté sur Euronext Growth Bruxelles. (https://www.whitestone.eu/investisseurs/)
+- Whitestone Group SA, ROCK:BRU profile - FT.com : 23 hours ago · Whitestone Group SA (ROCK:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ROCK:BRU)
+- Action Whitestone Group SA  Cours ROCK Bourse Euronext ... : 4 days ago · Whitestone Group SA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Whitestone Group SA  ROCK  BE0974401334 ... (https://www.zonebourse.com/cours/action/WHITESTONE-GROUP-SA-29423299/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ANNUAL REPORT 2025 - whitestone.eu : 1 Évènements marquants de l'année 2025 L'exercice 2025 a été marqué par plusieurs événe- ments structurants pour Whitestone Group. Sur le plan des cessions, le groupe a réalisé sa première sortie avec la vente de sa participation dans European Capita (https://www.whitestone.eu/wp-content/uploads/2026/05/Whitestone-Group-Rapport-de-gestion-2025-incl.-rapport-auditeur.pdf)
+- Résultats annuels 2025 - whitestone.eu : Résultats annuels 2025 Information réglementée - Communication à caractère promotionnel ANR en hausse de 21,7% sur 2025 à 129 M€ correspondant à 18,1 € par action (+19,1%). Résultats nets en hausse et positifs à tous les niveaux de reporting. Créatio (https://www.whitestone.eu/wp-content/uploads/2026/04/WG-CP-01.04.2026.pdf)
+- Comptes et résultats Whitestone Group : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Whitestone Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/whitestone-group-BE0974401334-comptes.html)
+- Whitestone Group 2026 filings — annual reports & disclosures : All 10 regulatory filings released by Whitestone Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/whitestone-group/2026/)

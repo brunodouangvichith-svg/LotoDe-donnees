@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Caleffi SpA Competitors  Companies like Caleffi SpA : View Caleffi SpA's top competitors like Ariston, Design Service, and Giacomini S.p.A.. (https://rocketreach.co/caleffi-spa-competitors_b4460b04faf33c6c)
+- Concurrents de caleffi.com - Top sites comme caleffi.com ... : caleffi.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme caleffi.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/caleffi.com/competitors/)
+- Le groupe - Caleffi S.p.a. : Caleffi est une société de premier plan du Made in Italy. Productrice de composants pour installations de chauffage, de climatisation et d’eau sanitaire pour les secteurs résidentiels ou industriels, experte en solutions d’avant garde. L'entreprise c (https://www.caleffi.com/fr-fr/societe/le-groupe)
+- Caleffi’s Competitors, Revenue, Number of Employees ... - Owler : Caleffi’s Profile, Revenue and Employees. Caleffi is an Italy-based manufacturer of and marketer of products such as control valves, balancing devices, and flow switches for plumbing, heating, and energy projects. Caleffi’s primary competitors includ (https://www.owler.com/company/caleffi)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats entreprise CALEFFI, chiffre d'affaires (CA) et ... : Consultez les données financières de CALEFFI CLF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCLF/)
+- Société CALEFFI FRANCE : Chiffre d'affaires, statuts, extrait ... : Sep 12, 2003 · CALEFFI FRANCE à VALENCE (26000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/caleffi-france-450181383)
+- Caleffi -Annual Report 2025 - financialfilings.com : Apr 20, 2026 · Caleffi (CLF · IT0003025019) Annual Report 2025, published April 20, 2026. "Relazione Finanziaria 2025" (https://financialfilings.com/filings/caleffi/annual-report/2026/34690340/)
+- Résultats entreprise CALEFFI, chiffre d'affaires (CA) et ... : Jul 3, 2026 · Consultez les données financières de CALEFFI IT0003025019 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0003025019/)

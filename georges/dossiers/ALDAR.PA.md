@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Analyse & Aperçu des parts de marché de Damartex  Similarweb : Voir les performances de Damartex en septembre 2026, analyser l'état des actions et la situation financière de Damartex, découvrir les principaux concurrents de Damartex, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/damartex.com/)
+- Finance - Damartex : Jan 9, 2016 · Lire la suite 7 jan Bilan semestriel contrat de liquidité Damartex au 31 décembre 2025 Lire la suite 9 dec - 17h45 Damartex engage des négociations exclusives afin de céder sa filiale Santéol Lire la suite 15 oct - 17h45 Chiffre d'affai (https://damartex.com/actualites-financieres/)
+- Résultats de l’exercice 2025/2026 - Damartex : Sep 8, 2026 · Damartex clôture une période de transition et engage un nouveau projet stratégique ACTIVITE ET PERFORMANCE PAR POLE Damartex conclut l’exercice 2025/2026 avec un chiffre d’affaires à 503,5 M€, en retrait par rapport à l’exercice précéde (https://damartex.com/resultats-de-lexercice-2025-2026/)
+- Damartex : secteur d’activité, comparables et performances ... : Damartex et son secteur Détaillants : comparaison avec 23 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ALDARp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Finance - Damartex : Jan 9, 2016 · Damartex engage des négociations exclusives afin de céder sa filiale Santéol Lire la suite 15 oct - 17h45 Chiffre d'affaires 1er trimestre 2026-27 Lire la suite 9 sept - 17h30 Information Financière Résultats annuels 2025-26 Lire la sui (https://damartex.com/actualites-financieres/)
+- Comptes et résultats Damartex : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Damartex : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/damartex-FR0000185423-comptes.html)
+- COMMUNIQUE 8 SEPTEMBRE 2026 Résultats de l’exerie 202 5/2026 : ACTIVITE ET PERFORMANCE PAR POLE Damartex conclut l’exercice 2025/2026 avec un chiffre d’affaires à 503,5 M€, en retrait par rapport à l’exercice précédent (-3,4% à taux de change réels, -2,6% à taux de change constants). Dans un contexte de marché t (https://damartex.com/assets/uploads/2026/09/Damartex_Communique_Resultats-annuels-2025-2026.pdf)
+- Société DAMARTEX : Chiffre d'affaires, statuts, extrait d ... : DAMARTEX à ROUBAIX (59100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/damartex-441378312)

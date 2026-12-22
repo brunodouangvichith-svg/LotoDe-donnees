@@ -56,8 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- THX PHARMA (EX THERANEXUS) Cours Action ALTHX, Cotation ... : Le cours de l'action THX PHARMA (EX THERANEXUS) ALTHX en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations ... (https://www.boursorama.com/cours/1rPALTHX/)
+- THX Pharma : secteur d’activité, comparables et performances ... : THX Pharma évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du march (https://www.abcbourse.com/marches/secteur/ALTHXp)
+- THX Pharma : Comparaison sectorielle par Notation ... : Comparaison sectorielle THX Pharma Médicaments bio-thérapeutiques (Santé) - Performances sectorielles ALTHX:EPA (https://www.zonebourse.com/cours/action/THX-PHARMA-38226962/secteur-notations/)
+- Action THX Pharma  Cours ALTHX Bourse Euronext Paris ... : 4 days ago · THX Pharma (ex Theranexus) est une société biopharmaceutique innovante, issue du CEA et spécialisée dans le traitement des maladies neurologiques et pionnière dans le développement de ... (https://www.zonebourse.com/cours/action/THX-PHARMA-38226962/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société THX PHARMA : Chiffre d'affaires, statuts, extrait d ... : THX PHARMA à LYON (69008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/thx-pharma-791889777)
+- Comptes et résultats THX Pharma : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de THX Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/thx-pharma-FR0013286259-comptes.html)
+- THX Pharma Société Anonyme publie ses résultats annuels pour ... : Apr 28, 2026 · THX Pharma Société Anonyme a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état d'un chiffre d'affaires ... (https://www.zonebourse.com/actualite-bourse/thx-pharma-societe-anonyme-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58dad080f52d)
+- Société THX PHARMA à LYON (69008). Chiffre d'affaires ... : Jan 2, 2013 · THX PHARMA à LYON (69008). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 791889777 (https://www.societe.com/societe/thx-pharma-791889777.html)

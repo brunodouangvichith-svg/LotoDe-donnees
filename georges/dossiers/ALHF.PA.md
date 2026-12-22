@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- HF Company SA, ALHF:PAR profile - FT.com - Financial Times : 1 day ago · HF Company SA (ALHF:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHF:PAR)
+- HF company - Intégrateur de solutions technologiques : Maîtriser les technologies du digital et créer des produits en fonction des besoins du marché, tout en anticipant ses attentes grâce à l'innovation, tels sont les fondementsde la stratégie de recherche et développement du Groupe HF COMPANY (https://www.hfcompany.com/)
+- Positionnement et stratégie - HF company - Intégrateur de ... : Positionnement et Stratégie HF COMPANY est un intégrateur de solutions technologiques qui se distingue par : – sa connaissance unique des marchés des réseaux Broadband, Image et Energie – sa maîtrise totale de la supply chain, de ses partenaires à se (https://www.hfcompany.com/positionnement-et-strategie/)
+- HF COMPANY Cours Action ALHF, Cotation Bourse ... - BoursoramaHF Company (FR0000038531) : cours, analyse, consensus des  : Le cours de l'action HF COMPANY ALHF en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières 4 days ago · Cours de l'action HF Company (FR0000038531), anal (https://www.boursorama.com/cours/1rPALHF/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- rapport financier annuel 2025 def 28-04-26 - hfcompany.com : Local-Network, Destinée aux réseaux domestiques (kits CPL, switches), cette activité ne représente que 3% du chiffre d’affaires global de LEA Networks. Bien que son impact financier reste limité, des efforts de développement sont en cours pour le lan (https://www.hfcompany.com/wp-content/uploads/2026/04/Rapport-financier-annuel-2025.pdf)
+- Comptes annuels 2025 - HF company - Intégrateur de solutions ... : Résultats annuels 2025 K€ 12-2025 12-2024 *Retraité Chiffre d’affaires 369 870 Résultat d’exploitation -1 295 -1 384 Résultat Financier 2 229 302 Résultat Exceptionnel 0 1 477 Quote-part de Résultat des MEE -26 -36 Résultat net part du Groupe 835 389 (https://www.hfcompany.com/actualites/comptes-annuels-2025/)
+- Comptes et résultats HF Company : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'HF Company : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hf-company-FR0000038531-comptes.html)
+- Chiffre d'affaires et résultat HF Company, comptes détaillés ... : Consultez les comptes détaillés de la société HF Company. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/hf-company-FR0000038531,FR.html)

@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- TEXAF - Wikipedia : TEXAF (officially Société Financière et de Gestion TEXAF) 12 is a Belgian investment company listed on Euronext, with diversified operations in the Democratic Republic of the Congo spanning real estate, industry, and digital sectors. 34 With its corp (https://en.wikipedia.org/wiki/TEXAF)
+- Analyse & Aperçu des parts de marché de TEXA  Similarweb : Voir les performances de TEXA en avril 2026, analyser l'état des actions et la situation financière de TEXA, découvrir les principaux concurrents de TEXA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/texa.com/)
+- Texaf S.A.: Actionnaires Dirigeants et Profil Société  TEXF ... : Jun 30, 2026 · A fin 2025, le patrimoine immobilier s'élève en valeur de marché à 135,5 MEUR ; - production de concassés de grès (11,7%) ; - investissement dans le secteur des technologies numériques (3,1%). (https://www.zonebourse.com/cours/action/TEXAF-S-A-10015067/societe/)
+- Texaf S.A.: Shareholders Board Members Managers and Company ... : Texaf S.A. is a holding company organized around 3 areas of activity: - ownership and leasing of real estate assets (85.2% of net sales): residential and business properties located in Kinshasa. (https://www.marketscreener.com/quote/stock/TEXAF-S-A-10015067/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Texaf : comptes, chiffre d'affaires, résultat net et bilan : 4 days ago · Retrouvez les comptes consolidés IFRS de Texaf : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/texaf-BE0974263924-comptes.html)
+- Bilans de TEXAF 2020–2025 – BCE 0403.218.607 : Comptes annuels de TEXAF (BCE 0403.218.607) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 4,6 M€ en 2025. (https://be.welipro.com/c/texaf-texaf-38550803/comptes)
+- Texaf S.A. Annual Report 2025 - Rapport financier annuel… : Apr 10, 2026 · Le chiffre d'affaires s'établit à 4.227 kEUR, en baisse de -17 % par rapport à 2024 malgré une légère reprise au quatrième trimestre. Le résultat opérationnel de l'année s'est soldé par une perte de -487 kEUR affectant ainsi sa contrib (https://financialfilings.com/filings/texaf-sa/annual-report/2026/33976927/)
+- Texaf S.A. —Annual Report 2025 - FinancialFilings : Apr 10, 2026 · Texaf S.A. (TEXF · BE0974263924) Annual Report 2025 (ZIP), published April 10, 2026. "Rapport financier annuel" (https://financialfilings.com/filings/texaf-sa/annual-report/2026/33976892/)

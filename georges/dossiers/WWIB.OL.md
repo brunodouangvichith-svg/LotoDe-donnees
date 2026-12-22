@@ -10,7 +10,7 @@
 - Effectif : 19,895
 - Devise : NOK
 - Capitalisation : 39,380,553,728
-- PER (12 mois) : 7.5913925
+- PER (12 mois) : 7.642748
 - PER (prévu) : 15.030092
 - Cours / valeur comptable : 1.1020622
 - Marge nette : 42.8%
@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse de la part de marché de Wilh. Wilhelmsen Holding ASA ... : Voir les performances de Wilh. Wilhelmsen Holding ASA en mars 2024, analyser l'état des actions et la situation financière de Wilh. Wilhelmsen Holding ASA, découvrir les principaux concurrents de Wilh. Wilhelmsen Holding ASA, son empreinte numérique  (https://www.similarweb.com/fr/company/wilhelmsen.com/)
+- Wilh. Wilhelmsen Holding ASA : Comparaison sectorielle par ... : Comparaison sectorielle Wilh. Wilhelmsen Holding ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles WWI: (https://www.zonebourse.com/cours/action/WILH-WILHELMSEN-HOLDING-A-1413317/secteur-notations/)
+- Analyse de la part de marché de Wallenius Wilhelmsen ASA pour ... : Voir les performances de Wallenius Wilhelmsen ASA en mars 2024, analyser l'état des actions et la situation financière de Wallenius Wilhelmsen ASA, découvrir les principaux concurrents de Wallenius Wilhelmsen ASA, son empreinte numérique et bien plus (https://www.similarweb.com/fr/company/walleniuswilhelmsen.com/)
+- Wilh. Wilhelmsen Holding ASA : Comparaison Sectorielle (Fret ... : 12/08 Wilh. Wilhelmsen Holding ASA publie ses résultats pour le deuxième trimestre et le premier semestre clos le 30 juin 2026 CI ... (https://www.zonebourse.com/cours/action/WILH-WILHELMSEN-HOLDING-A-111965879/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - Wilhelmsen : Dec 31, 2025 · Download the PDF of the Remuneration report 2025 for Wilh. Wilhelmsen Holding ASA: WWH Remuneration report 2025.pdf Previous annual reports download Wilhelmsen 2024 annual report page Wilhelmsen 2023 annual report page Wilhelmsen 2022  (https://www.wilhelmsen.com/investors/reports-and-presentations/annual-and-sustainability-reports/)
+- Annual report 2025 - Wallenius Wilhelmsen : Wallenius Wilhelmsen exceeded its over-the-cycle financial targets by a solid margin also in 2025. We continued to make important progress towards our sustainability goals, with improvements in safety statistics. (https://www.walleniuswilhelmsen.com/who-we-are/investors/annual-report)
+- Wilh. Wilhelmsen ASA 2026 filings — annual reports ... : All 49 regulatory filings released by Wilh. Wilhelmsen ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/wilh-wilhelmsen-asa/2026/)
+- Wilh. Wilhelmsen ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Wilh. Wilhelmsen ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/wilh-wilhelmsen-asa/)

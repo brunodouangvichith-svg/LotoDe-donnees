@@ -60,8 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Best FacePhi Biometría Alternatives & Competitors (2026) : FacePhi Biometría operates in tech services and serves businesses in Alicante, Spain. Below is a curated list of companies that buyers most often evaluate alongside FacePhi Biometría, with quick access to revenue, team size, location and links to det (https://compworth.com/company/facephi-biometria/alternatives)
+- Compare Facephi Biometria SA (FACE) vs. Competitors : Find Facephi Biometria SA Stock competitors. Compare other Stocks that are similar to FACE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/es:face/similar-stocks)
+- Facephi Biometria (ALPHI) Publicly Disclosed Competitors ... : Facephi Biometria (ALPHI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/ALPHI/competitors)
+- Facephi Investor Relations  Stock & Financials : Facephi investor relations: financial results, stock information, corporate governance and key facts for shareholders and analysts. (https://facephi.com/investors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Information  Facephi Investor Relations : Facephi financial information for investors: results, reports and key figures for shareholders and analysts. (https://facephi.com/investors/invest-on-facephi/financial-information/)
+- Facephi Investor Relations  Stock & Financials : Facephi investor relations: financial results, stock information, corporate governance and key facts for shareholders and analysts. (https://facephi.com/investors/)
+- Comptes et résultats Facephi : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Facephi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/facephi-ES0105029005-comptes.html)
+- Résultats entreprise FACEPHI BIOMETR, chiffre d'affaires (CA ... : Consultez les données financières de FACEPHI BIOMETR FACE Sibe : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/FF55-FACE/)

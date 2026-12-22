@@ -9,7 +9,7 @@
 - Pays : Netherlands
 - Effectif : 4,794
 - Devise : EUR
-- Capitalisation : 6,950,989,824
+- Capitalisation : 6,911,747,584
 - PER (12 mois) : 14.720875
 - PER (prévu) : 14.910732
 - Cours / valeur comptable : 2.1065612
@@ -65,8 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Koninklijke Vopak N.V. (VOPKY) Stock Competitors & Similar ...Koninklijke Vopak NV Rotterdam (PK) (VOPKF) Comparaison de : Koninklijke Vopak N.V. (VOPKY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Dec 13, 2026 · Koninklijke Vopak NV Rotterdam (PK) (VOPKF) comparaison des indic (https://seekingalpha.com/symbol/VOPKY/peers/comparison)
+- Koninklijke Vopak NV Rotterdam (PK) (VOPKF) Comparaison des ... : Dec 13, 2026 · Koninklijke Vopak NV Rotterdam (PK) (VOPKF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/VOPKF/concurrents)
+- Koninklijke Vopak (VPK) Publicly Disclosed Competitors ... : Koninklijke Vopak (VPK) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/VPK/competitors)
+- Koninklijke Vopak (VPK) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Koninklijke Vopak (VPK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/koninklijke-vopak-VPK/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Company Reports  Royal Vopak : Apr 11, 2026 · Explore Royal Vopak's company reports, offering insights into their financial performance and strategic initiatives. (https://www.vopak.com/investors/reports-and-presentations/company-reports?language_content_entity=en)
+- Koninklijke Vopak N.V. 2026 filings — annual reports ... : All 70 regulatory filings released by Koninklijke Vopak N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/royal-vopak-nv/2026/)
+- Comptes et résultats Vopak : chiffre d'affaires, résultat net ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Vopak : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vopak-NL0009432491-comptes.html)
+- Résultats entreprise KON.VOPAK NV, chiffre d'affaires (CA) et ... : Consultez les données financières de KON.VOPAK NV VPK Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAVPK/)

@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cabka: specialist in plastic pallets and large containers - Cabka : Since 1994, Cabka makes high quality pallets and containers from recycled plastic that makes logistic systems more sustainable and efficient. (https://cabka.com/)
+- Cabka N.V.: Financial Data Forecasts Estimates and ... : Nov 24, 2026 · Cabka N.V.: Forcasts, revenue, earnings, analysts expectations, ratios for Cabka N.V. Stock  CABKA  NL00150000S7 (https://www.marketscreener.com/quote/stock/CABKA-N-V-115395161/finances/)
+- Cabka N.V.: Industry and Sector Chart  CABKA  NL00150000S7 ... : Cabka N.V.: Industry and sector chart comparison Containers & Packaging Stock Cabka N.V.  CABKA  NL00150000S7  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/CABKA-N-V-115395161/graphics-sector/)
+- Cabka N.V. : Performances sectorielles - Conteneurs et ... : Comparaison sectorielle Cabka N.V. Conteneurs et emballages en plastique (Matériaux de base) - Performances sectorielles CABKA:AMS (https://www.zonebourse.com/cours/action/CABKA-N-V-115395161/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cabka : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Cabka : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cabka-NL00150000S7-comptes.html)
+- Cabka N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Cabka N.V. specializes in developing and manufacturing reusable transport and packaging solutions from recycled plastics. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures  (https://financialfilings.com/companies/cabka-nv/)
+- Cabka - Annual Reports - CompaniesMarketCap.com : Cabka Annual Reports from 2021 to 2025 Cabka N.V. is a maker of reusable transport packaging from recycled plastic, headquartered in the Netherlands. It is best known for its plastic pallets. It also makes large containers and ECO products for road c (https://companiesmarketcap.com/cabka/annual-reports/)
+- Cabka N.V. 2025 filings — annual reports & disclosures : All 24 regulatory filings released by Cabka N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cabka-nv/2025/)

@@ -67,8 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Bolloré : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Bolloré : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bollore-FR0000039299-comptes.html)
+- Chiffres clés - Bolloré : Cyrille Bolloré Président Chiffres clés Au 31 décembre 2025 En millions d’euros Chiffre d'affaires 2 926 Résultat opérationnel ajusté (EBITA) 286 Résultat financier 173 Part dans le résultat net des sociétés mises en équivalence non opérationnelles ( (https://www.bollore.com/fr/chiffres-cles/)
+- Résultats entreprise BOLLORE SE, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPBOL/)
+- Société BOLLORÉ SE : Chiffre d'affaires, statuts, extrait d ... : BOLLORÉ SE à ERGUE GABERIC (29500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/bollore-se-055804124)

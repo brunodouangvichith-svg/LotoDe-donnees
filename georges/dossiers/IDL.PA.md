@@ -10,7 +10,7 @@
 - Effectif : 34,831
 - Devise : EUR
 - Capitalisation : 2,507,413,760
-- PER (12 mois) : 40.114464
+- PER (12 mois) : 40.072765
 - PER (prévu) : 26.74754
 - Cours / valeur comptable : 3.681175
 - Marge nette : 1.7%
@@ -71,4 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports annuels - IDLogistics : Rapports annuels Communiqués financiers Présentation investisseurs Document d’enregistrement Rapports annuels Contrat liquidité Droit de vote Assemblée générale Assemblée générale en direct Autres informations 22 Juin 2026 (https://www.id-logistics.com/fr/document-type/rapport-annuels/)
+- Annual Reports – IDLogistics : Contact Follow ID Logistics on Linkedin Select your country Group Values key figures History Global presence Governance Solutions Contract logistics Transport Business sectors Innovations & CSR Innovation approach Innovation in practice Operational e (https://www.id-logistics.com/en/Standard+document/annual-reports/)
+- Comptes et résultats ID Logistics : chiffre d'affaires ... : May 12, 2026 · Retrouvez les comptes consolidés IFRS d'ID Logistics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/id-logistics-group-FR0010929125-comptes.html)
+- Société ID LOGISTICS GROUP : Chiffre d'affaires, statuts ... : Description : ID LOGISTICS GROUP Société Anonyme au capital de 3.274.164 € Siège social sis : 55 Chemin des Engrenauds - 13660 ORGON 439 418 922 R.C.S. TARASCON Aux termes de la réunion du conseil d'administration en date du 03/06/2026, il a été déci (https://www.pappers.fr/entreprise/id-logistics-group-439418922)

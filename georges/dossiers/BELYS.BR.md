@@ -62,8 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Noteholder information  Belysse : Discover the results, reports and the financial calender of Belysse. (https://www.belysse.com/en/investors/noteholder-information)
+- Comptes et résultats Belysse Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Belysse Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/belysse-group-BE0974314461-comptes.html)
+- Belysse Group NV 2025 filings — annual reports & disclosures : All 42 regulatory filings released by Belysse Group NV in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/belysse-group-nv/2025/)
+- Belysse Group NV Investor Relations — Annual Reports ... : Dec 31, 2025 · Belysse Group NV is a manufacturer of textile floor coverings for commercial and residential use, selling mainly in Europe and North America. Investor relations documents and filings, free to read, in your AI assistant and by API, plus (https://financialfilings.com/companies/belysse-group-nv/)

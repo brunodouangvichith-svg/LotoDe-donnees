@@ -66,4 +66,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Energy S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 27, 2026 · Energy S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 30,95 millions d ... (https://www.zonebourse.com/actualite-bourse/energy-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8dd8cfe27)
+- Résultats financiers annuels et rapports officiels - ENGIE : Découvrez les derniers résultats financiers d'ENGIE et suivez l'évolution de nos performances. Restez informé des actualités financières. (https://www.engie.com/investisseurs/publications-financieres/resultats-financiers/)
+- Energy S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 27, 2026 · Energy S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 30,95 millions d'euros, contre 38,55 millions d'euros un an pl (https://ch.zonebourse.com/actualite-bourse/energy-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8dd8cfe27)
+- Résultats financiers 2025 : rapports et présentations - ENGIE : Découvrez les résultats financiers 2025 d'ENGIE, incluant rapports, présentations et accès aux webcasts. Restez informé des performances financières. (https://www.engie.com/investisseurs/publications-financieres/resultats-financiers/resultats-2025/)

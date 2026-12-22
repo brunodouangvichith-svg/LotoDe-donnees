@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Accor — Wikipédia : Depuis 2016, Accor engage une diversification de ses actifs vers les nouveaux services hôteliers : résidences de luxe (Onefinestay), bureaux partagés (Wojo, Mamaworks), conciergerie (John Paul), restauration et évènements (Potel & Chabot, Paris Socie (https://fr.wikipedia.org/wiki/Accor)
+- Accor : analyse du groupe et chiffres clés - Xerfi : Sep 7, 2026 · Étude de marché : Accor – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/accor-etude-groupe_ent26)
+- Qui sont les concurrents de la chaine Accor ? - Voyage aux ... : Oct 9, 2026 · Découvrez les principaux concurrents de la chaîne Accor, notamment Global Hyatt, Hilton et Marriott, et leur impact sur le secteur hôtelier mondial. (https://www.voyageaupaysdesmerveilles.com/qui-sont-les-concurrents-de-la-chaine-accor/)
+- Le groupe hôtelier AccorHotels face à la concurrence mondiale ... : 4 Dans un environnement de marché marqué par l’accélération des mutations technologiques et des usages clients, le numérique est un enjeu structurant pour le tourisme (c’est le premier service distribué en ligne, en France et en Europe), tout particu (https://shs.cairn.info/revue-realites-industrielles-2015-3-page-68?lang=fr)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Financial result - Finance  Accor Group : Discover Accor's financial results: quarterly and annual reports, key performance indicators and press releases. (https://group.accor.com/en/finance/financial-results)
+- Résultats financiers - Finance  Groupe Accor : Mar 8, 2019 · Découvrez les résultats financiers de Accor : rapports trimestriels, annuels et indicateurs clés. (https://group.accor.com/fr/finance/financial-results)
+- Chiffre d'affaires du T1 2026 : Une activité solide dans un ... : Apr 23, 2026 · Lors de la publication de ses résultats annuels 2025, le 19 février 2026, Accor a annoncé mettre en œuvre un programme de 450 millions d'euros de rachat d'actions en 2026. Dans ce cadre, le Groupe a annoncé le 2 avril 2026 le lancement (https://press.accor.com/chiffre-daffaires-du-t1-2026-une-activite-solide-dans-un-contexte-contraste/)
+- Accor : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Accor : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/accor-FR0000120404-comptes.html)

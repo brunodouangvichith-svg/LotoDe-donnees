@@ -60,4 +60,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 25 Haiki - Fascicolo BILANCIO 2025 HAIKI_Relazione_completo_def : I Risultati 2025 della capogruppo Haiki+ S.p.A. Haiki+ S.p.A. ha registrato nel corso dell’esercizio 2025 ricavi per complessivi Euro 4,4 milioni (FY24: Euro 1,3 milioni), riconducibili principalmente ad attività di service infragruppo. (https://www.haikiplus.it/hubfs/Haiki++Documenti/25+Haiki+-+Fascicolo+BILANCIO+2025+HAIKI_Relazione_completo_def.pdf)
+- HAIKI+ S.P.A. (11778100963) - Bilancio, Fatturato, Visure ... : HAIKI+ S.P.A. (P.IVA 11778100963), è una realtà specializzata in tutte le altre attività professionali, scientifiche e tecniche n.c.a. con base a Milano (Milano). (https://www.reportaziende.it/haiki_srl_mi_11778100963)
+- Haiki+ S.p.a publie ses résultats pour le semestre clos le 30 ... : Sep 30, 2026 · Haiki+ S.p.a a publié ses résultats pour le semestre clos le 30 juin 2026. Sur le semestre, la société a enregistré un chiffre d’affaires de 149,58 millions d’euros, contre 123,79 ... (https://www.zonebourse.com/actualite-bourse/haiki-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ddbdb8af022)
+- HAIKI+ SpA Annual Reports & Filings  FinancialFilings : HAIKI+ SpA is an environmental services company specializing in sustainable waste management and the practical application of circular economy principles. The company offers integrated solutions for the collection, treatment, recycling, and valorizat (https://financialfilings.com/companies/haiki-spa/)

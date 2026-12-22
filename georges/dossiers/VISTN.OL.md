@@ -61,7 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors - Vistin Pharma : Vistin Pharma is strongly committed to maintaining an open dialogue with our shareholders, potential investors, analysts, investment banks and the financial markets. (https://www.vistin.com/investors)
+- Vistin Pharma ASA: Actionnaires Dirigeants et Profil Société ... : Oct 29, 2026 · Vistin Pharma ASA est une société holding basée en Norvège, qui opère par l'intermédiaire de sa filiale Vistin Pharma AS. La société est active dans l'industrie pharmaceutique. (https://www.zonebourse.com/cours/action/VISTIN-PHARMA-ASA-22400915/societe/)
+- Vistin Pharma ASA : Performances sectorielles - Pharmacies ... : 29/10 Vistin Pharma ASA décide de verser un dividende en espèces, payable le 27 novembre 2026 ou aux alentours de cette date CI ... (https://www.zonebourse.com/cours/action/VISTIN-PHARMA-ASA-22400915/secteur/)
+- Vistin Pharma ASA (OSL:VISTN) Revenue - Stock Analysis : 1 day ago · Vistin Pharma ASA had revenue of 108.39M NOK in the quarter ending September 30, 2026, a decrease of 0.41%. This brings the company's total for the last twelve months to 431.55M, down 5.20% year-over-year. In the year 2025, Vistin Pharma  (https://stockanalysis.com/quote/osl/VISTN/revenue/)
 
 ## Recherche web : résultats et perspectives
 

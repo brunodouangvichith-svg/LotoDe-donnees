@@ -63,8 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Accueil - Crosswood : Dec 15, 2026 · CROSSWOOD est une société immobilière dont l'activité se répartit entre des opérations de promotion, la gestion d'un portefeuille foncier (https://www.crosswood.fr/)
+- Crosswood SA, CROS:PAR profile - FT.com - Financial Times : Dec 7, 2026 · Crosswood SA (CROS:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CROS:PAR)
+- Crosswood : secteur d’activité, comparables et performances ... : Crosswood évolue au sein du secteur Investissements et services immobiliers. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via (https://www.abcbourse.com/marches/secteur/CROSp)
+- Crosswood SA, CROS:PAR summary - FT.com : 5 days ago · Latest Crosswood SA (CROS:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=CROS:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Saint-Gobain  Similarweb : Voir les performances de Saint-Gobain en novembre 2026, analyser l'état des actions et la situation financière de Saint-Gobain, découvrir les principaux concurrents de Saint-Gobain, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/saint-gobain.com/)
+- Cie de SaintGobain (SGO) Comparaison des Concurrents Déclarés ... : Cie de SaintGobain (SGO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/cie-de-saintgobain-SGO/concurrents)
+- Top Saint-Gobain Alternatives, Competitors - CB Insights : Saint-Gobain 's alternatives and competitors See how Saint-Gobain compares to similar products. Saint-Gobain 's top competitors include Alvest, UL Solutions, and Holcim. (https://www.cbinsights.com/company/saint-gobain/alternatives-competitors)
+- Saint-Gobain – Analyse du groupe et chiffres clés - Xerfi : Aug 31, 2026 · Toutefois, l’Asie et les pays émergents sont devenus d’importants relais de croissance depuis quelques années. Saint-Gobain est en concurrence avec plusieurs acteurs de poids et d’envergure internationale, comme Asahi Glass (Japon), Kn (https://www.xerfi.com/presentationetude/saint-gobain-etude-groupe_ent20)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats financiers - Saint-Gobain : Feb 26, 2026 · Résultats financiers. (https://www.saint-gobain.com/fr/finance/resultats-financiers)
+- Comptes et résultats Saint-Gobain : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Saint-Gobain : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/saint-gobain-FR0000125007-comptes.html)
+- Résultats entreprise SAINT-GOBAIN, chiffre d'affaires (CA) et ... : Consultez les données financières de SAINT-GOBAIN SGO Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSGO/)
+- Saint-Gobain : chiffre d’affaires et résultats 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Saint-Gobain sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. (https://www.getinvestiq.com/fr/companies/saint-gobain)

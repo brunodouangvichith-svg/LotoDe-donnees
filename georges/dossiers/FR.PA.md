@@ -10,8 +10,8 @@
 - Effectif : 86,226
 - Devise : EUR
 - Capitalisation : 2,840,951,296
-- PER (12 mois) : 13.904762
-- PER (prévu) : 6.4530034
+- PER (12 mois) : 14.243903
+- PER (prévu) : 6.150055
 - Cours / valeur comptable : 0.82842755
 - Marge nette : 1.0%
 - Marge opérationnelle : 5.9%
@@ -62,8 +62,8 @@ Ratios calculés :
 - 2026-12-22 · Investing.com · OEM sector outlook: sentiment and stock pick
 - 2026-12-08 · Just Auto · Valeo plans to triple revenue from India by 2028 – report
 - 2026-11-24 · Simply Wall St. · Valeo (ENXTPA:FR) Stock Looks Below Fair Value As Shares Fell 48%
-- 2026-10-27 · Simply Wall St. · Did Confirmed 2026 Guidance Just Shift Valeo (ENXTPA:FR) Stock Narrative?
-- 2026-10-19 · Simply Wall St. · European EV Stocks With China Supply Links Investors Should Watch
+- 2026-11-08 · Simply Wall St. · BlackBerry (TSX:BB) Lands Valeo QNX Win, Is The Stock Already Pricey?
+- 2026-11-08 · Simply Wall St. · BlackBerry (TSX:BB) Secured Multiple Smart Camera Design Wins In China
 
 ## Recherche web : secteur et parts de marché
 
@@ -71,4 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Results and presentations  Valeo : May 7, 2024 · The Valeo Group's financial information is available on this page. They include first-quarter and third-quarter sales, as well as half-yearly and annual results. (https://www.valeo.com/en/results-and-presentations/)
+- Résultats 2025  Valeo : Feb 26, 2026 · Chiffre d’affaires de 20,9 milliards d’euros, en hausse de 0,5 % à périmètre et taux de change constants Bonne dynamique commerciale avec des prises de commandes à 24,6 milliards d’euros en hausse de 38 % sur l’année (+47 % au second s (https://www.valeo.com/fr/communique-de-presse-resultats-2025/)
+- Valeo : comptes, chiffre d'affaires, résultat net et bilan : 23 hours ago · Retrouvez les comptes consolidés IFRS de Valeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valeo-FR0013176526-comptes.html)
+- Résultats entreprise VALEO, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VALEO FR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFR/)

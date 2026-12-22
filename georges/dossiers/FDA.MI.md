@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results and Revenues  Fidia Farmaceutici : Dec 31, 2025 · Discover the financial results achieved by Fidia Farmaceutici in recent years by therapeutic area, category product and geographic area. (https://www.fidiapharma.com/our-group/financial-results/)
+- Strategies and markets  FIDIA S.p.A. : The presence of the Group in 9 different Countries gives evidence that Fidia products have always been sold on the global market. Emerging countries have recently joined the traditional markets (Europe and North America), specifically China that, tha (https://www.fidia.it/en/company/strategies-and-markets/)
+- Fidia S.p.A. : Performances sectorielles - Machines industrielles : Secteur Fidia S.p.A. Actions FDA IT0005654683 Machines et équipements industriels PEA PEA/PME ... Synthèse Cotations (https://www.zonebourse.com/cours/action/FIDIA-S-P-A-90951/secteur/)
+- FIDIA FARMACEUTICI S.P.A. : Chiffre d'affaires, statuts ... : Feb 1, 2024 · FIDIA FARMACEUTICI S.P.A. à 35031 ABANO TERME () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... (https://www.pappers.fr/entreprise/fidia-farmaceutici-spa-901077552)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results and Revenues  Fidia Farmaceutici : Dec 31, 2025 · Discover the financial results achieved by Fidia Farmaceutici in recent years by therapeutic area, category product and geographic area. (https://www.fidiapharma.com/our-group/financial-results/)
+- Nos Résultats Financiers  Fidia Farmaceutici : Découvrez les résultats financiers de Fidia Farmaceutici par domaine therapeutique, catégorie de produits et zone géographique. (https://www.fidiapharma.fr/notre-groupe/resultats-financiers/)
+- Dati finanziari e Revenues  Fidia Farmaceutici : Dec 31, 2025 · Scopri revenues per area terapeutica, per categoria di prodotto e per area geografica di Fidia Farmaceutici in questi anni. (https://www.fidiapharma.it/il-nostro-gruppo/dati-finanziari/)
+- FIDIA FARMACEUTICI S.P.A. : Chiffre d'affaires, statuts ... : Feb 1, 2024 · FIDIA FARMACEUTICI S.P.A. à 35031 ABANO TERME () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... (https://www.pappers.fr/entreprise/fidia-farmaceutici-spa-901077552)

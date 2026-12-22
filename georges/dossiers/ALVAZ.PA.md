@@ -61,8 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société VAZIVA à PARIS (75015). Chiffre d'affaires, extrait ... : Jul 10, 2020 · Annonce JAL - Convocation aux assemblées Siren : 817609266. VAZIVA Sociéte anonyme au capital social de 2.681.685 euros Siège social : 31-35 rue de la Fédération, 75015 Paris 817 609 266 RCS Paris AVIS DE CONVOCATION Mesdames et Messie (https://www.societe.com/societe/vaziva-817609266.html)
+- Société VAZIVA (817609266) : Chiffre d'affaires, statuts ... : VAZIVA à PARIS (75015) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/vaziva-817609266)
+- Société VAZIVA à 75015 PARIS - SIREN 817 609 266  L’Annuaire ... : Dec 23, 2015 · La société VAZIVA a été créée le 23 décembre 2015, il y a 11 ans. Sa forme juridique est SA à conseil d'administration (s.a.i.). Son domaine d’activité est : autres activités de soutien aux entreprises n.c.a.. En 2024, elle était catég (https://annuaire-entreprises.data.gouv.fr/entreprise/vaziva-817609266)
+- Vaziva (Paris 15e) : chiffre d'affaires, santé financière, bilans : 2 days ago · Vaziva (Paris 15e) : entreprise de services, 64,7 M€ de chiffre d'affaires en 2025 (+60 %), rentable (2,21 M€ de bénéfice). Bilans 2016-2025, statuts et actes. (https://www.lescomptes.com/entreprise/vaziva-817609266)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vaziva (Paris 15e) : chiffre d'affaires, santé financière, bilans : 2 days ago · Vaziva (Paris 15e) : entreprise de services, 64,7 M€ de chiffre d'affaires en 2025 (+60 %), rentable (2,21 M€ de bénéfice). Bilans 2016-2025, statuts et actes. (https://www.lescomptes.com/entreprise/vaziva-817609266)
+- Comptes et résultats Vaziva : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vaziva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vaziva-FR0014007T10-comptes.html)
+- Société VAZIVA (817609266) : Chiffre d'affaires, statuts ... : Législation applicable – VAZIVA est une Société Anonyme à Conseil d’Administration régie par la loi française. Exercice social – Du 1 er janvier au 31 décembre . (https://www.pappers.fr/entreprise/vaziva-817609266)
+- VAZIVA : FORTE PROGRESSION DES RESULTATS ANNUELS 2025 ... : Dec 31, 2025 · Télécharger le communiqué de presse FORTE PROGRESSION DES RESULTATS ANNUELS 2025 Croissance du chiffre d’affaires : +60% Multiplication par plus de 2 du résultat d’exploitation Résultat net à 2,2 M€ (+80%) Trésorerie nette supérieure à (https://capvalue.fr/29/04/2026/vaziva-forte-progression-des-resultats-annuels-2025-perspectives-2026/)

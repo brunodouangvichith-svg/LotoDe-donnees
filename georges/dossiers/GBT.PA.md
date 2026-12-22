@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Guerbet SA (GBT) Comparaison des Concurrents Déclarés ... : Guerbet SA (GBT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/guerbet-GBT/concurrents)
+- Guerbet SA (GBT) Publicly Disclosed Competitors Comparison ... : Guerbet SA (GBT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/GBT/competitors)
+- Guerbet SA, GBT:PAR profile - FT.com - Financial Times : 23 hours ago · Guerbet SA (GBT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GBT:PAR)
+- Guerbet SA Peers & Key Competitors - GlobalData : Discover information and data insights on Guerbet SA key competitors and market peers. (https://www.globaldata.com/company-profile/guerbet-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025  Guerbet : Mar 11, 2026 · Résultats annuels 2025 Chiffre d’affaires : 786,4 M€, soit un repli de 3,5% à TCC1 et périmètre comparable2, dû essentiellement à la baisse de l’activité en France Rentabilité : la marge d’EBITDA retraité3 ressort à 12,0% (dans le haut (https://www.guerbet.com/fr/actualites/resultats-annuels-2025)
+- Résultats annuels 2025 - guerbet.com : Résultats annuels 2025 • Chiffre d’affaires : 786,4 M€, soit un repli de 3,5% à TCC1 et périmètre comparable2, dû essentiellement à la baisse de l’activité en France (https://www.guerbet.com/sites/default/files/2026-03/260311-cp-gbt-ra_final_fr.pdf)
+- Comptes et résultats Guerbet : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Guerbet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/guerbet-FR0000032526-comptes.html)
+- Résultats entreprise GUERBET, chiffre d'affaires (CA) et ... : Consultez les données financières de GUERBET GBT Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPGBT/)

@@ -71,4 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Odfjell Drilling - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Odfjell Drilling de 2023 à 2025 (https://companiesmarketcap.com/fr/odfjell-drilling/rapports-annuels/)
+- Odfjell Drilling Investor Relations — Annual Reports ... : Dec 31, 2025 · Odfjell Drilling is an international offshore drilling contractor with over 50 years of experience. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/odfjell-drilling/)
+- Résultats entreprise ODFJELL DRILL, chiffre d'affaires (CA ... : Consultez les données financières de ODFJELL DRILL OD3 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTOD3/)
+- Investors  Odfjell : Investor relations at Odfjell SE: latest results and webcasts, stock market notices, reports, share information, general meetings and bonds. (https://www.odfjell.com/investors/)

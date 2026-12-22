@@ -10,7 +10,7 @@
 - Effectif : 46
 - Devise : EUR
 - Capitalisation : 1,036,819,520
-- PER (12 mois) : 7.0914702
+- PER (12 mois) : 8.39416
 - PER (prévu) : 11.101351
 - Cours / valeur comptable : 0.8103347
 - Marge nette : 100.7%
@@ -61,8 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Key Figures - Retail Estates : Mar 31, 2022 · Key figures, Retail Estates. The financial year of Retail Estates starts on 1 April and ends on 31 March, The key figures below are consolidated figures incorporating the subsidiaries. The figures at 30 September are the half-year figu (https://www.retailestates.com/en/investors/key-figures)
+- Home  Retail Estates : Retail Estates is a public regulated real estate company ('RREC' – ‘Belgian REIT’) investing in out-of-town retail properties located outside the largest cities of Belgium and the Netherlands. Its most important goal is to assemble, manage and extend (https://www.retailestates.com/)
+- RETAIL ESTATES Cours Action RET, Cotation Bourse Euronext ... : Le cours de l'action RETAIL ESTATES RET sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-RET/)
+- Retail Estates’s Competitors, Revenue, Number of Employees ... : Retail Estates’s Profile, Revenue and Employees. Retail Estates is a Belgium-based real estate company that invests in retail properties for residential sectors. (https://www.owler.com/company/retailestates)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - Retail Estates : Jun 15, 2026 · Explore Retail Estates' annual reports for insights into their financial and operational performance. (https://www.retailestates.com/en/press-publications/annual-reports)
+- Rapports annuels - Retail Estates : Jun 15, 2026 · Investir dans Retail Estates L'action Chiffres clés Agenda de l'actionnaire Analystes et consensus Information sur la dette Lexique Actualités & Publications Actualités Communiqués de presse Communiqués de presse - Information privilég (https://www.retailestates.com/fr/press-publications/annual-reports)
+- Rapports annuels  Retail Estates : Type de publication Communiqués de presse Communiqués de presse - Information privilégiée Rapports annuels Rapports semestriels Présentations Documents officiels Prospectus Statuts (http://retailestatescom.webhosting.be/fr/press-publications/annual-reports)
+- Comptes et résultats Retail Estates : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Retail Estates : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/retail-estates-BE0003720340-comptes.html)

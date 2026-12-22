@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Azelis Group - Wikipedia : Azelis Group is a Belgium-based distributor specializing in food ingredients and specialty chemicals, headquartered in Antwerp. 12 It has been listed on Euronext since 2021 and has presence in Europe, the Middle East and Africa, Asia-Pacific, and the (https://en.wikipedia.org/wiki/Azelis_Group)
+- Top Azelis Alternatives, Competitors - CB Insights : Azelis 's alternatives and competitors See how Azelis compares to similar products. Azelis 's top competitors include WVT Industries, Cornelius, and Kronox Lab Sciences. (https://www.cbinsights.com/company/azelis/alternatives-competitors)
+- Top Azelis Competitors and Alternatives  Craft.co : Azelis's main competitors include Nexeo Plastics, allnex, Golden Falcon and IMCD US. Compare Azelis to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/azelis/competitors)
+- Regions and locations - Azelis : Azelis provides a diverse range of innovative products and value-added services to more than 65,000 customers, serving both Life Sciences and Industrial Chemicals. (https://www.azelis.com/en/regions-and-locations)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Key financials - Azelis : Key financials ... 1 Total financials of Azelis Group includes Group Holding & Other 2 Adjusted EBITDA = Operating profit or loss before amortization, depreciation and impairment of intangible assets and excluding adjustments 3 Adjusted EBITA = Opera (https://www.azelis.com/en/key-financials)
+- Comptes et résultats Azelis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Azelis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/azelis-group-BE0974400328-comptes.html)
+- Résultats entreprise AZELIS GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de AZELIS GROUP AZE Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-AZE/)
+- Azelis Group NV -Annual Report 2025 - Integrated Report 2025 : Feb 19, 2026 · Azelis Group NV (AZE · BE0974400328) Annual Report 2025, published Feb. 19, 2026. Covers: climate change (ESRS E1). "Integrated Report 2025" (https://financialfilings.com/filings/azelis-group-nv/annual-report/2026/32537084/)

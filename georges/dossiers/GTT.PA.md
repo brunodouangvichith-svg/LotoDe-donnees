@@ -10,8 +10,8 @@
 - Effectif : 732
 - Devise : EUR
 - Capitalisation : 7,567,512,064
-- PER (12 mois) : 17.130873
-- PER (prévu) : 16.658535
+- PER (12 mois) : 17.159664
+- PER (prévu) : 16.669876
 - Cours / valeur comptable : 12.335386
 - Marge nette : 55.4%
 - Marge opérationnelle : 70.1%
@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Gaztransport et Technigaz — Wikipédia : Gaztransport et Technigaz (également désignée par le sigle GTT) est une société française d'ingénierie navale dont le siège est situé à Saint-Rémy-lès-Chevreuse (Yvelines). Issue de la fusion des entreprises Technigaz et Gaztransport, GTT est en 2014 (https://fr.wikipedia.org/wiki/Gaztransport_et_Technigaz)
+- Gaztransport Et Technigaz (GTT) Comparaison des Concurrents ... : Gaztransport Et Technigaz (GTT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/gaztransport-et-technigaz-GTT/concurrents)
+- Gaztransport & Technigaz SA Peers & Key Competitors - GlobalData : Gaztransport & Technigaz SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/gaztransport-technigaz-sa/competitors/)
+- Les marques concurrente de Gaztransport et Technigaz : La marque Gaztransport et Technigaz, fondée en 1994 (France), fait partie de notre Top notoriété web Pétrole & Gaz, a 13 marques sœurs et 254 marques concurrentes. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-gaztransport-et-technigaz-40000003234-fr0011726835/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Gaztransport & Technigaz SA présente ses résultats pour l ... : Feb 20, 2025 · Gaztransport & Technigaz SA a publié ses résultats pour l'exercice clos le 31 décembre 2024. Pour l'ensemble de l'année, la société a déclaré un chiffre d'affaires de 641,39 millions d ... (https://www.zonebourse.com/cours/action/GTT-GAZTRANSPORT-15821825/actualite/Gaztransport-Technigaz-SA-presente-ses-resultats-pour-l-exercice-clos-le-31-decembre-2024-49118078/)
+- Gaztransport & Technigaz - Annual Reports : Gaztransport & Technigaz SA is a French engineering company based in Saint-Rémy-lès-Chevreuse. It is best known for the membrane tank systems used to carry liquefied natural gas on ships. (https://companiesmarketcap.com/gaztransport-technigaz/annual-reports/)
+- Gaztransport et Technigaz (GTT.PA) Annual Report : 3 days ago · Gaztransport et Technigaz (GTT.PA) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/gtt-pa/annual-report/)
+- GTT - Gaztransport et technigaz SA Financials  Morningstar : Nov 16, 2026 · Review quarterly and annual revenue, net income, and cash flow for Gaztransport et technigaz SA (GTT:XPAR) stock through the last fiscal year. (https://www.morningstar.com/stocks/xpar/gtt/financials)

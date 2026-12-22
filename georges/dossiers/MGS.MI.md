@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Magis S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Magis S.p.A. (MGS). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/MAGIS-S-P-A-148356456/finances-segments/)
+- Magis S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Magis S.p.A. Adhésif & Epoxy (Matériaux de base) - Performances sectorielles ZF6:FRA (https://www.zonebourse.com/cours/action/MAGIS-S-P-A-149782741/secteur-notations/)
+- Magis S.p.A. - Pushing the boundaries of design since 1976. : Depuis 1976, Magis transforme le design en objets du quotidien. Compléments d'ameublement italiens distribués dans le monde. Découvrez la collection. (https://www.magisdesign.com/fr/)
+- Magis S.p.A.: Financial Data Forecasts Estimates and ... : 6 hours ago · Magis S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Magis S.p.A. Stock  MGS  IT0005525347 (https://www.marketscreener.com/quote/stock/MAGIS-S-P-A-148356456/finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société MAGIS (442468211) : Chiffre d'affaires, statuts ... : Jun 13, 2002 · MAGIS à NEUILLY-SUR-SEINE (92200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/magis-442468211)
+- Magis S.p.A. -Results H1 2025 : Magis adopts Organisational Model 231 and an ESG policy based on predefined objectives towards hospitals and charitable foundations, sponsorship of local sports clubs and initiativeS. (https://www.magis.it/wp-content/uploads/2025/10/Magis-S.p.A.-Results-Presentations-H1-2025-2.pdf)
+- Relazione finanziaria annuale 2025 - gruppomagis.it : a nell'area definita di sicurezza. Inoltre, Relazione lo scorso finanziaria novembre annuale 2025, 2025 la Capogruppo Magis S.p.A. ha ottenuto un incremento del proprio merito di sostenibilità 29 grazie alla valutazione "A - High" rilasciata da CERVE (https://www.gruppomagis.it/documents/d/agsmaim/magis_relazione_annuale2025-digital)
+- Résultats entreprise YMAGIS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de YMAGIS MAGIS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPMAGIS/)

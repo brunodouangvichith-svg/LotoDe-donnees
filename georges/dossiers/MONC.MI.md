@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Moncler SPA (MONC) Comparaison des Concurrents Déclarés ... : Moncler SPA (MONC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MONC/concurrents)
+- Les marques concurrente de MONCLER : Créée en 1952 (France), MONCLER possède 12 marques sœurs et 502 marques concurrentes. La marque MONCLER est détenue par MONCLER S.P.A., société cotée à Milan. Son code de société cotée dit ISIN est IT0004965148. MONCLER appartient au secteur d’activi (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-moncler-21259739900-it0004965148/marques-concurrentes/)
+- Moncler S.p.A. : Comparaison Sectorielle (Habillement et ... : Sep 18, 2026 · Comparaison sectorielle Moncler S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles MOV: (https://www.zonebourse.com/cours/action/MONCLER-S-P-A-16421020/secteur-consensus/)
+- Moncler SPA (MONC) Peers & Similar Stocks Comparison  ADVFN : Moncler SPA (MONC) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/MONC/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 

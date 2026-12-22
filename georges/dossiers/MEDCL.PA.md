@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 1,065,394,112
 - PER (prévu) : -134.63637
-- Cours / valeur comptable : 177.36528
+- Cours / valeur comptable : 178.43375
 - Marge nette : -135.2%
 - Marge opérationnelle : -107.6%
 - Dette / capitaux propres (%) : 1329.992
@@ -64,8 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Medincell SA (MEDCL) Comparaison des Concurrents Déclarés ... : Medincell SA (MEDCL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/medincell-MEDCL/concurrents)
+- Medincell SA (MEDCL) Publicly Disclosed Competitors ... - ADVFN : Medincell SA (MEDCL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/MEDCL/competitors)
+- Medincell SA, MEDCL:PAR profile - FT.com - Financial Times : 23 hours ago · Medincell SA (MEDCL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MEDCL:PAR)
+- MedinCell S.A. : Ratios de Valorisations, Prévisions des ... : 23 hours ago · Retrouvez les estimations des analystes concernant la valorisation de MedinCell S.A.. Valeur d'entreprise, PER, PEG, FCF et bien d'autres Ratios. Toute la bourse est sur Zonebourse. (https://www.zonebourse.com/cours/action/MEDINCELL-S-A-46472820/valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports et informations réglementées - Medincell : Jul 29, 2022 · Rapports financiers, documents réglementés et informations clés pour investisseurs de Medincell. (https://www.medincell.com/fr/rapports-et-informations-reglementees/)
+- Reports & Regulated Information - Medincell : Financial reports, regulated documents and key investor information from Medincell. (https://www.medincell.com/regulated-information/)
+- Comptes et résultats Medincell : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Medincell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/medincell-FR0004065605-comptes.html)
+- Société MEDINCELL S.A. : Chiffre d'affaires, statuts, extrait ... : Description : MEDINCELL S.A. Société Anonyme au capital de 359.246,12 e uros Siège social : 3, rue des Frères Lumière, 34830 Jacou 444 606 750 RCS Montpellier Les comptes sociaux de l’exercice clos le 31 mars 202 6 , ainsi que les comptes consolidés, (https://www.pappers.fr/entreprise/medincell-sa-444606750)

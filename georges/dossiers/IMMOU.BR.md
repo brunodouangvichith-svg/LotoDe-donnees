@@ -54,8 +54,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Home - Immo Moury - Exploitant de biens immobiliers : 1 day ago · Immo Moury - Exploitant de biens immobiliers Constituée le 18 juillet 2007, Immo Moury SA a acquis le statut de Société Immobilière Réglementée publique (« SIR » publique) depuis le 7 novembre 2014. (https://investisseurs.immomoury.com/)
+- Chiffres clés - Immo Moury - Exploitant de biens immobiliers : 2 days ago · Chiffres clés (au 31 mars 2025) Surface totale du portefeuille (m²) : 34.977 Juste valeur du portefeuille immobilier (€ en milliers) : 45.592 Juste valeur des Immeubles de placements (€ en milliers) : 41.387 Juste valeur des titres d’aut (https://investisseurs.immomoury.com/chiffres-cles/)
+- Immo Moury SCA (EBR:IMMOU) Stock Price, Chart & NewsImmo Moury SCA IMMOU Stock - global.morningstar.comIMMOU  Immo Moury : 1 day ago · Get the latest Immo Moury SCA (EBR:IMMOU) stock price quote with financials, statistics, dividends, charts, historical data and more. 4 days ago · Immo Moury SCA IMMOU Stock: Get the latest price, growth trends, performance insights, and  (https://stockanalysis.com/quote/ebr/IMMOU/)
+- Immo Moury SCA IMMOU Stock - global.morningstar.com : 4 days ago · Immo Moury SCA IMMOU Stock: Get the latest price, growth trends, performance insights, and sustainability analysis to make informed investment decisions. (https://global.morningstar.com/en-ea/investments/stocks/0P0000PP3Y/quote)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports financiers - Immo Moury - Exploitant de biens ... : Mar 31, 2022 · Annexe au rapport financier semestriel du 30/09/08: Garantie Moury Annexe au rapport financier semestriel du 30/09/08: Garantie Sari Rapport annuel au 31 03 2008 (modifié le 05/08/2008) Rapport financier annuel 31 03 2023 Rapport finan (https://investisseurs.immomoury.com/rapports-financiers/)
+- Chiffres clés - Immo Moury - Exploitant de biens immobiliers : 2 days ago · Chiffres clés (au 31 mars 2025) Surface totale du portefeuille (m²) : 34.977 Juste valeur du portefeuille immobilier (€ en milliers) : 45.592 Juste valeur des Immeubles de placements (€ en milliers) : 41.387 Juste valeur des titres d’aut (https://investisseurs.immomoury.com/chiffres-cles/)
+- Immo Moury SCA Annual Report FY2026 - financialfilings.com : Jul 16, 2026 · Immo Moury SCA (IMMOU · BE0003893139) Annual Report FY2026, published July 16, 2026. "Rapport financier annuel - IMMO MOURY-RA2026-VF" (https://financialfilings.com/filings/immo-moury-sca/annual-report/2026/49352762/)
+- Immo Moury SCA publie ses résultats annuels pour l'exercice ... : Jul 16, 2026 · Immo Moury SCA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 mars 2026. Sur cette période, la société a enregistré un chiffre d'affaires de 2,55 millions d ... (https://www.zonebourse.com/actualite-bourse/immo-moury-sca-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-mars-2026-ce7f5ed3df8ef024)

@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Action Novacyt - Guide bourse complet : Tout connaître sur l'action Novacyt son pôle et secteur d'activité ainsi que ses concurrents. 
-- Acheter des actions Novacyt (EPA: ALNOV) → Comment investir ? : Grâce à ses solutions automatisées et sa présence dans plus de 150 pays, bioMérieux est un concurrent direct de Novacyt, en particulier sur le marché… 
-- Novacyt : Performances sectorielles - Appareils bio-médicaux : Comparaison sectorielle Novacyt Appareils bio-médicaux (Santé) - Performances sectorielles NYZ: 
-- Où faut-il acheter l’action Novacyt ou vendre ce titre ? : August 14, 2025 - Eurobio Scientific · Becton Dickinson · Hologic · Partenaires · Immunexpress · Athotis · Astrazeneca · Questions fréquemment posées 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - Novacyt : Find Novacyt's comprehensive financial reports. Review our annual and quarterly financial performance and key metrics. (https://novacyt.com/investors/financial-reports/)
+- Comptes et résultats Novacyt : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Novacyt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/novacyt-FR0010397232-comptes.html)
+- Financial Reports - Novacyt : Trouvez les rapports financiers complets de Novacyt. Examinez nos performances financières annuelles et trimestrielles, ainsi que nos indicateurs clés. (https://novacyt.com/fr/investors/financial-reports/)
+- Chiffre d'affaires et résultat Novacyt, comptes détaillés ... : Consultez les comptes détaillés de la société Novacyt. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/novacyt-FR0010397232,FR.html)

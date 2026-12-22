@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- COMPAGNIE DU CAMBODGE : Entre le 1er et le 7 juillet 2025, la société Compagnie du Cambodge a acquis respectivement 54 213 actions de la société Financière Moncey et 175 actions de la Société Industrielle et Financière de l'Artois, représentant 0,29 % et 0,07 % de leur capi (https://www.compagnie-du-cambodge.com/wp-content/uploads/2026/07/cie_du_cambodge_rs_2025.pdf)
+- Compare Compagnie du Cambodge SA (CBDG) vs. Competitors : Find Compagnie du Cambodge SA Stock competitors. Compare other Stocks that are similar to CBDG in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:cbdg/similar-stocks)
+- Compagnie du Cambodge : Performances sectorielles ... : Comparaison sectorielle Compagnie du Cambodge Opérateurs de logistique intégrés (Valeurs industrielles) - Performances sectorielles CBDG:EPA (https://www.zonebourse.com/cours/action/COMPAGNIE-DU-CAMBODGE-5417/secteur/)
+- RFS Cie Cambodge 2026 - COMPAGNIE DU CAMBODGE : Le chiffre d'affaires consolidé de Compagnie du Cambodge au 1er semestre 2026 s'établit à 70,0 millions d'euros contre 66,2 millions d'euros au 1er semestre 2025. Cette progression s'explique principalement par la hausse du chiffre d'affaires du Grou (https://www.compagnie-du-cambodge.com/wp-content/uploads/2026/09/RFS_Cie_Cambodge_2026_MEL.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- RA Cie Cambodge 2025 - COMPAGNIE DU CAMBODGE : 1. RAPPORT DU DIRECTOIRE 1.1. Chiffres clés 1.1.1. COMPTES CONSOLIDÉS Le chiffre d’affaires consolidé de Compagnie du Cambodge en 2025 s’établit à 137,1 millions d’euros contre 31,3 millions d’euros en 2024. (https://www.compagnie-du-cambodge.com/wp-content/uploads/2026/07/ra_cie_cambodge_2025_mel.pdf)
+- Compagnie du Cambodge : comptes, chiffre d'affaires, résultat ... : Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Compagnie du Cambodge : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cambodge-nom-FR001400SUB7-comptes.html)
+- Compagnie du Cambodge Investor Relations — Annual Reports ... : Dec 31, 2025 · Compagnie du Cambodge investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/compagnie-du-cambodge/)
+- Compagnie du Cambodge : Rapport financier annuel 2025 -PDF : Apr 29, 2026 · COMPAGNIE DU CAMBODGE RAPPORT ANNUEL 2025 2025 RAPPORT ANNUEL ASSEMBLÉE GÉNÉRALE ORDINAIRE DU 19 JUIN 2026 Société anonyme au capital de 25 497 733,80 euros Siège social : 31-32, quai de ... (https://www.zonebourse.com/actualite-bourse/compagnie-du-cambodge-rapport-financier-annuel-2025-pdf-ce7f58dadd89f522)

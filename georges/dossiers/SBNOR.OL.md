@@ -10,8 +10,8 @@
 - Effectif : 1,648
 - Devise : NOK
 - Capitalisation : 35,244,863,488
-- PER (12 mois) : 9.637784
-- PER (prévu) : 11.884049
+- PER (12 mois) : 9.605947
+- PER (prévu) : 11.938417
 - Cours / valeur comptable : 0.7163319
 - Marge nette : 54.1%
 - Marge opérationnelle : 67.1%
@@ -55,8 +55,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sparebanken Norge - Wikipedia : Sparebanken Norge (OSE: SBNOR) is a Norwegian banking and financial services group. 1 It was created on 2 May 2025 as a merger between Sparebanken Vest and Sparebanken Sør. 23 The group's headquarters are jointly in Bergen and Kristiansand. 14 As of  (https://en.wikipedia.org/wiki/Sparebanken_Norge)
+- Annual reports and presentations  Sparebanken Norge : Quarterly reports, annual reports and other financial publications from Sparebanken Norge. (https://ir.sparebankennorge.no/en/reports-and-presentations)
+- Sparebanken Norge (0G67) Publicly Disclosed Competitors ... : Sparebanken Norge (0G67) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0G67/competitors)
+- Investor Relations  Sparebanken Norge : 4 days ago · Offisiell investorinformasjon fra Sparebanken Norge, med tilgang til finansielle rapporter, markedskommunikasjon og eierinformasjon. (https://ir.sparebankennorge.no/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports and presentations  Sparebanken Norge : Quarterly reports, annual reports and other financial publications from Sparebanken Norge. (https://ir.sparebankennorge.no/en/reports-and-presentations)
+- Rapporter og presentasjoner  Sparebanken Norge : Rapporter og presentasjoner Her finner du kvartalsrapporter, årsrapporter og andre publikasjoner fra Sparebanken Norge. (https://ir.sparebankennorge.no/rapporter)
+- Sparebanken Norge - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏦 Banques 💳 Services financiers Catégories Aperçu Capitalisation boursière Revenus Bénéfices Flux de trésorerie disponible Indicateurs Employés Rapports annuels Plus (https://companiesmarketcap.com/fr/sparebanken-vest/rapports-annuels/)
+- Sparebanken Norge Investor Relations — Annual Reports ... : Dec 31, 2025 · Sparebanken Norge is an independent financial services group and savings bank. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/sparebanken-vest/)

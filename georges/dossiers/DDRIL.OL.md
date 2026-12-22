@@ -62,7 +62,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Dolphin Drilling Competitors and Alternatives  Craft.co : Dolphin Drilling's main competitors include Strand Energy, Odfjell Drilling, Serica Energy and Alta Mesa Holdings. Compare Dolphin Drilling to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/dolphin-drilling/competitors)
+- Dolphin Drilling : Comparaison Sectorielle (Pétrole / Gaz ... : 20/08 Dolphin Drilling prolonge le contrat d'une plateforme de forage en eaux profondes avec un client indien MT 20/08 Dolphin Drilling AS prolonge le contrat du Blackford Dolphin avec Oil India ... (https://www.zonebourse.com/cours/action/DOLPHIN-DRILLING-145899723/secteur-revisions/)
+- Dolphin Drilling : Performances sectorielles - Pétrole / Gaz ... : 08/07 Dolphin Drilling AS prolonge son contrat de forage avec Oil India Limited CI 08/07 Dolphin Drilling prolonge le contrat de sa plateforme semi-submersible avec Oil India Ltd. MT ... (https://www.zonebourse.com/cours/action/DOLPHIN-DRILLING-146131676/secteur/)
+- Dolphin Drilling: Sector comparison by Surperformance© Rating : Sector comparison Dolphin Drilling Other Oil & Gas Drilling (Energy) - Sector performance DDRIL: (https://www.marketscreener.com/quote/stock/DOLPHIN-DRILLING-145899723/sector-ratings/)
 
 ## Recherche web : résultats et perspectives
 

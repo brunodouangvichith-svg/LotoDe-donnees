@@ -65,4 +65,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Misitano & Stracuzzi S.p.A. 2026 filings — annual reports ... : All 14 regulatory filings released by Misitano & Stracuzzi S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/misitano-stracuzzi-spa/2026/)
+- Press Release MISITANO & STRACUZZI S.P.A.: THE BOARD OF ... : The Group currently operates through production facilities in Sicily, located in Furci Siculo, Pace del Mela and San Filippo del Mela, all in the Province of Messina. Misitano & Stracuzzi is listed on the Euronext Growth Milan market, organized and m (https://misitanoestracuzzi.com/wp-content/uploads/2026/06/MS_PR-_FY-2025-Results_26062026.pdf)
+- Misitano & Stracuzzi S.p.A. 2025 filings — annual reports ... : All 29 regulatory filings released by Misitano & Stracuzzi S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/misitano-stracuzzi-spa/2025/)
+- Misitano & Stracuzzi S.p.A. publie ses résultats pour l ... : Jun 27, 2026 · Misitano & Stracuzzi S.p.A. a communiqué ses résultats financiers pour l'exercice complet achevé le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d ... (https://www.zonebourse.com/actualite-bourse/misitano-stracuzzi-s-p-a-publie-ses-resultats-pour-l-exercice-clos-au-31-decembre-2025-ce7f5fded980f02d)

@@ -59,8 +59,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Concurrents de ADOCIA SA - Fourni-Labo : Concurrents de la société ADOCIA SA. Contactez-les directement ou demandez-leur un devis. (https://www.fourni-labo.fr/entreprise/adocia-sa-500046825/concurrents)
+- Adocia : secteur d’activité, comparables et performances ...Société ADOCIA ADOC Euronext Paris : Secteur d'activité ...A : Adocia et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum Adocia fait partie du secteur Produits pharmaceutiques et biotechnologies, qui regroupe 61 sociétés cotées suivies par ABC (https://www.abcbourse.com/marches/secteur/ADOCp)
+- Société ADOCIA ADOC Euronext Paris : Secteur d'activité ...Adocia: Shareholders Board Members Managers and Company ...In : Retrouvez les actionnaires et les dirigeants de la société ADOCIA ADOC Euronext Paris, sa capitalisation boursière et ses principales activités sur Boursorama 6 days ago · Adocia is a biotechnology company specializing in the discovery and developmen (https://www.boursorama.com/cours/societe/profil/1rPADOC/)
+- Adocia: Shareholders Board Members Managers and Company ... : 6 days ago · Adocia is a biotechnology company specializing in the discovery and development of therapeutic solutions in the field of metabolic diseases, primarily diabetes and obesity. The Company has a broad portfolio of drug candidates based on fo (https://www.marketscreener.com/quote/stock/ADOCIA-9894600/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Adocia : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'Adocia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/adocia-FR0011184241-comptes.html)
+- ADOCIA annonce ses résultats annuels 2025 et fait le point ... : ADOCIA annonce ses résultats annuels 2025 et fait le point sur ses activités et sa situation financière Article précédent ADOCIA et Vester Finance signent une convention d’avance en compte courant d’actionnaire permettant à ADOCIA d’étendre son horiz (https://www.adocia.com/fr/medias-publications/adocia-annonce-ses-resultats-annuels-2025-et-fait-le-point-sur-ses-activites-et-sa-situation-financiere/)
+- Société ADOCIA (487647737) : Chiffre d'affaires, statuts ... : ADOCIA à LYON (69003) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/adocia-487647737)
+- Résultats entreprise ADOCIA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ADOCIA ADOC Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPADOC/)

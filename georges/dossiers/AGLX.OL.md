@@ -10,7 +10,7 @@
 - Effectif : 25
 - Devise : NOK
 - Capitalisation : 1,605,907,840
-- PER (prévu) : -22.072779
+- PER (prévu) : -21.720573
 - Cours / valeur comptable : 5.4580293
 - Marge nette : -131.8%
 - Marge opérationnelle : -14.2%
@@ -61,8 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Agilyx ASA (AGYXY) Stock Competitors & Similar Stocks ... : Agilyx ASA (AGYXY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/AGYXY/peers/comparison)
+- Financials  Agilyx ASA : Find Agilyx ASA's annual and half-year results, investor presentations and financial calendar in one place, built for analysts and shareholders. (https://www.agilyx.com/financials)
+- Agilyx ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Agilyx ASA Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles AGLX: (https://www.zonebourse.com/cours/action/AGILYX-ASA-113170532/secteur-valorisation/)
+- Agilyx ASA (QX) (AGYXY) Publicly Disclosed Competitors ... : Agilyx ASA (QX) (AGYXY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/AGYXY/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Financials  Agilyx ASA : Find Agilyx ASA's annual and half-year results, investor presentations and financial calendar in one place, built for analysts and shareholders. (https://www.agilyx.com/financials)
+- Report Archive  Agilyx ASA : Browse Agilyx ASA's archive of annual reports, presentations and prospectuses, an investor resource for company history and disclosures. (https://www.agilyx.com/report-archive)
+- Agilyx ASA (OSL:AGLX) Revenue - Stock Analysis : 7 hours ago · Current and historical revenue information for Agilyx ASA (OSL:AGLX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AGLX/revenue/)
+- Agilyx ASA publie ses résultats annuels pour l'exercice clos ... : Apr 1, 2026 · Agilyx ASA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état d'un chiffre d'affaires de 0,822793 million... (https://www.zonebourse.com/actualite-bourse/agilyx-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51ddda8ff72d)

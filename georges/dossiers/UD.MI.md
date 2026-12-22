@@ -67,4 +67,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial statements and reports - Unidata Investors : Unidata S.p.A. – 2024 Consolidated Financial Statements (iXBRL format) (https://investors.unidata.it/investors/financial-statements-and-reports/?lang=en)
+- Unidata S.p.A. - Financial statements 2025 : Unidata’s operating model, based on proprietary infrastructure and in-house expertise, enables the Company to respond flexibly and swiftly to the dynamics of a rapidly evolving market, characterized by the progressive rollout of fiber optics, the dig (https://investors.unidata.it/wp-content/uploads/2026/03/Unidata-S.p.A.-Separate-Financial-Statements-2025.pdf)
+- Unidata S.p.A. publie ses résultats pour l'exercice clos le ... : Mar 31, 2026 · Unidata S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 107,01 millions ... (https://www.zonebourse.com/actualite-bourse/unidata-s-p-a-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7e50dadf80f422)
+- Unidata SpA (UD.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Unidata SpA (UD.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ud-mi/annual-report/)

@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Lerøy Seafood Group ASA (LYSFF) Stock Competitors & Similar ... : Lerøy Seafood Group ASA (LYSFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/LYSFF/peers/comparison)
+- 2025 Annual Report - leroyseafood.com : Lerøy Seafood Group works to develop the world’s most efficient and sustainable seafood value chain — one that delivers not only cost-efficient solutions, but also food safety, quality, availability, a high level of service, traceability, and competi (https://www.leroyseafood.com/globalassets/02--documents/rapporter/arsrapporter/arsrapport-2025/lsg-annual-report-2025.pdf)
+- Lerøy Seafood Group ASA : Comparaison sectorielle par ... : Comparaison sectorielle Lerøy Seafood Group ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles LYSFF: (https://www.zonebourse.com/cours/action/LEROY-SEAFOOD-GROUP-ASA-120789135/secteur-notations/)
+- Lerøy Seafood GroupLerøy Seafood Group ASA (LYSFY) Stock Price, Chart & NewsLerøy Seafood Group ASA : Performances secto : A jungle of fish and seafood Finally workwear that fits women Seafood – an important past, an important future Elin returned to Lerøy Fishing Skrei in Berlevåg 5 days ago · Get the latest Lerøy Seafood Group ASA (LYSFY) stock price quote with financi (https://www.leroyseafood.com/en/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports Lerøy Seafood Group2025 Annual Report - leroyseafood.comLeroy Seafood Group Annual Report 2025 - Lerøy Se : Type your search in the field above. Annual reports. 2025. Annual Report 2025. ESEF file. 2024. Annual Report 2024. ESEF file Lerøy Seafood Group is a global seafood company, headquartered in Bergen, that handles 350 000– 400 000 tonnes of seafood an (https://www.leroyseafood.com/en/investor/reports-and-webcast/annual-reports/)
+- 2025 Annual Report - leroyseafood.com : Lerøy Seafood Group is a global seafood company, headquartered in Bergen, that handles 350 000– 400 000 tonnes of seafood annually through the company’s value chain, equivalent to about 5 million meals every day. The Group has a vertically integrated (https://www.leroyseafood.com/globalassets/02--documents/rapporter/arsrapporter/arsrapport-2025/lsg-annual-report-2025.pdf)
+- Leroy Seafood Group Annual Report 2025 - Lerøy Seafood Group ... : Apr 30, 2026 · Leroy Seafood Group (LSG · NO0003096208) Annual Report 2025 (PDF, 2), published April 30, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), business conduct (ESRS G1). (https://financialfilings.com/filings/leroy-seafood-group/annual-report/2026/39026376/)
+- Lerøy Seafood Group ASA: Integrated annual report for 2025 : Apr 30, 2026 · Attached is the Board‑ approved integrated annual report of Lerøy Seafood Group ASA for 2025. The annual report forms part of the Group’ s integrated reporting and provides a comprehensive ... (https://www.nasdaq.com/press-release/leroy-seafood-group-asa-integrated-annual-report-2025-2026-04-30)

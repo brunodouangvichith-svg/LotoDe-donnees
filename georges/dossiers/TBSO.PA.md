@@ -57,8 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Societe de Tayninh (EPA:TBSO) Stock Price, Chart & NewsSociete de Tayninh SA (TBSO.PA) Stock Price, News, Quote ...Socié : 6 days ago · Get the latest Societe de Tayninh SA (EPA:TBSO) stock price quote with financials, statistics, dividends, charts, historical data and more. Find the latest Societe de Tayninh SA (TBSO.PA) stock quote, history, news and other vital inform (https://stockanalysis.com/quote/epa/TBSO/)
+- Societe de Tayninh SA (TBSO.PA) Stock Price, News, Quote ... : Find the latest Societe de Tayninh SA (TBSO.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/TBSO.PA/?fr=sycsrp_catchall)
+- Société De Tayninh : ACQUISITION DE 97,68% DE LA SOCIÉTÉ DE ... : Nov 6, 2025 · COMMUNIQUÉ DE PRESSE Unibail-Rodamco-Westfield (« URW ») a cédé ce jour l'intégralité de sa participation dans Société de Tayninh (la « Société »), représentant 97,68% du capital et ... (https://www.zonebourse.com/actualite-bourse/societe-de-tayninh-acquisition-de-97-68-de-la-societe-de-tayninh-suivie-d-une-offre-publique-ce7d5cd3db8af224)
+- Société de Tayninh SA publie ses résultats annuels pour l ... : Apr 30, 2026 · La Société de Tayninh SA a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/societe-de-tayninh-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bdbd188f020)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société de Tayninh SA publie ses résultats annuels pour l ... : Apr 30, 2026 · La Société de Tayninh SA a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/societe-de-tayninh-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bdbd188f020)
+- Société de Tayninh Investor Relations — Annual Reports ... : Société de Tayninh investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/societe-de-tayninh/)
+- Société de Tayninh - Annual Report 2025  FinancialFilings : Apr 30, 2026 · Société de Tayninh (FR0000063307) Annual Report 2025, published April 30, 2026. (https://financialfilings.com/filings/societe-de-tayninh/annual-report/2026/41007199/)
+- Societe de Tayninh : résultats, chiffre d'affaires et PER : Consultez les données financières de Societe de Tayninh (EPA TBSO) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/tbso-tbso/finances)

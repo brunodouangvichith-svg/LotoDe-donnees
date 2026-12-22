@@ -58,14 +58,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- 5th Planet Games A/S Business Model & Cyborg Score 3/10 (2026)  AskCyborg : Asobo Studio, Pixonic, Arkadium, Spyr Apps, and Space Ape Games are some of the 14 competitors of 5th Planet Games. 
-- 5th Planet Games (DB:2HG1) - Stock Analysis - Simply Wall St : September 15, 2026 - Engages in financing and publishing of video games worldwide. More details 
-- 5th Planet Games (OB:5PG) - Stock Analysis - Simply Wall St : April 1, 2026 - Research 5th Planet Games' (OB:5PG) fundamentals, past performance, valuation, dividends and more. 
-- 5th Planet Games: Revenue, Competitors, Alternatives : 5th Planet Games top competitors are Thirdverse, Agni Interactive and FunPlus and they have annual revenue of $696.9k and 15 employees. 
+- 5th Planet Games: Financing, Publishing World Class Entertainment : About Us 5th Planet Games is a global entertainment company dedicated to financing, publishing and bringing exceptional interactive experiences to audiences worldwide. (https://www.5thplanetgames.com/)
+- 5th Planet Games A/S, 5PG:OSL profile - FT.com - Financial Times : 4 days ago · 5th Planet Games A/S (5PG:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=5PG:OSL)
+- 5TH PLANET GAMES A/S Revenue, Earnings & Financials 2025 : 5TH PLANET GAMES A/S revenue FY 2025: DKK 3.6 m (-71.6% y/y). Financial statements, segments, risks and filings, every figure linked to its source. (https://www.clarifo.com/companies/5thplanetgames)
+- Secteur 5Th Planet Games A/S Nasdaq Stockholm : Comparaison sectorielle 5Th Planet Games A/S Logiciel d'application mobile (Technologie) - Performances sectorielles ZB_39436181:STO (https://www.zonebourse.com/cours/action/5TH-PLANET-GAMES-A-S-39436181/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- 5th Planet Games A/S ANNUAL REPORT 2024 5th Planet Games A/S - Gothersgade 11, : 5th Planet Games is an international, publicly traded company founded in 2011 and focused on financing and publishing video games entertainment. 
-- 5th Planet Games (DB:2HG1) - Earnings & Revenue Performance - Simply Wall St : 5th Planet Games has been growing earnings at an average annual rate of 35.3%, while the Entertainment industry saw earnings growing at 12.2% annually. 
-- 5thplanetgames : May 5, 2026 - 5th Planet Games A/S - Gothersgade 11, 1123 Copenhagen, Denmark - CVR No.: 3359 7142 · 5th Planet Games A/S 
-- 5Th Planet Games Income Statement - Investing.com : At the end of the last reported fiscal year, 5Th Planet Games (5PG) recorded total revenue of 3.576 million DKK. 
+- 5th Planet Games A/S ANNUAL : 5th Planet Games A/S At-A-Glance 5th Planet Games A/S is an international, publicly traded company founded in 2011 focused on the financing and publishing of video games, but with interests now extending into TV and Film production. (https://www.5thplanetgames.com/wp-content/uploads/2026/05/5th-Planet-Games-Annual-Report-2025.pdf)
+- 5th Planet Games Annual Report 2025 - 5th Planet Games : 5th Planet Games A/S Gothersgade 11 1123 Copenhagen K Denmark info@5thplanetgames.com (https://www.5thplanetgames.com/investors/documents/5th-planet-games-annual-report-2025/)
+- 5th Planet Games A/S 2026 filings — annual reports ... : All 140 regulatory filings released by 5th Planet Games A/S in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/5th-planet-games-as/2026/)
+- 5th Planet Games - Annual Reports - CompaniesMarketCap.com : 5th Planet Games Annual Reports from 2014 to 2025 (https://companiesmarketcap.com/5th-planet-games/annual-reports/)

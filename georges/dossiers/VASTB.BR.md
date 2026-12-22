@@ -59,8 +59,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vastned NV (0ET5) Comparaison des Concurrents Déclarés ... : Oct 8, 2026 · Vastned NV (0ET5) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0ET5/concurrents)
+- Vastned NV : Comparaison sectorielle par Notation ... : Comparaison sectorielle Vastned NV Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles IJX:FRA (https://www.zonebourse.com/cours/action/VASTNED-NV-443784/secteur-notations/)
+- Vastned : Comparaison sectorielle par Notation Surperformance© : Dec 31, 2025 · Comparaison sectorielle Vastned Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ZB_174898057: (https://www.zonebourse.com/cours/action/VASTNED-174898057/secteur-notations/)
+- Les marques concurrente de VASTNED : VASTNED, créée en 2001 (Pays-Bas), a 1 marque sœur et 193 marques concurrentes. VASTNED appartient à Vastned Retail (C), cotée à la bourse de Amsterdam. Le code ISIN de Vastned Retail (C) (numéro mondial de société cotée) est NL0000288918. VASTNED ap (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-vastned-21037242300-nl0000288918/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vastned  Annual reportsComptes et résultats Vastned : chiffre d'affaires, résultat ...Annual Report 2025 - vastned.beRés : Mar 22, 2024 · Creating lasting value by owning, operating and developing commercial and residential properties. Retrouvez les comptes consolidés IFRS de Vastned : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique de (https://vastned.be/en/investor-relations/documents/annual-report)
+- Comptes et résultats Vastned : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vastned : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/VASTNED-BE0003754687-comptes.html)
+- Annual Report 2025 - vastned.be : Vastned’s capital in 2025 amounts to one hundred and ninety-two million, three hundred and ninety-six thousand, four hundred and sixty-three euros and thirty-two euro cents (€192,396,463.32) and is subdivided into 19,469,032 shares. (https://vastned.be/public/files/Jaarverslagen/Annual-report-2025.pdf)
+- Résultats entreprise VASTNED, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 07/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-VASTB/)

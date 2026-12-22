@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Banimmo SA : Comparaison Sectorielle (Autre développement et ... : Aug 28, 2026 · Comparaison sectorielle Banimmo SA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BANI:EBR (https://www.zonebourse.com/cours/action/BANIMMO-SA-54432/secteur-consensus/)
+- Banimmo (BANI.BR) vs Peers: Valuation Compared : 1 day ago · Banimmo (BANI.BR) compared with similar listings in the same market and sector: closing price, market value, P/E ratio, net margin and dividend yield. (https://www.globalbankingandfinance.com/markets/bani-br/compare/)
+- Banimmo SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Banimmo SA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BANI.EBR (https://www.zonebourse.com/cours/action/BANIMMO-SA-54432/secteur-valorisation/)
+- Banimmo SA, BANI:BRU profile - FT.com - Financial Times : 23 hours ago · Banimmo SA (BANI:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BANI:BRU)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- RAPPORT FINANCIER ANNUEL 2025 - banimmo.com : 2 BANIMMO RAPPORT FINANCIER ANNUEL 2025 LettreChiffres clés Faits marquants Impact - ESG Bourse Activités Gouvernance Gestion Etats financiers (https://www.banimmo.com/sites/default/files/2026-04/banimmo_rapport_annuel_2025.pdf)
+- Résultats annuels 2025  Banimmo : Persbericht 2026 banimmo_resultats_annuels_2025.pdf Thu, 02/26/2026 - 12:00 (https://banimmo.be/index.php/investors/persbericht/resultats-annuels-2025)
+- RAPPORT FINANCIER ANNUEL 2025 - banimmo.nl : 2 BANIMMO RAPPORT FINANCIER ANNUEL 2025 LettreChiffres clés Faits marquants Impact - ESG Bourse Activités Gouvernance Gestion Etats financiers (https://banimmo.nl/sites/default/files/2026-04/banimmo_rapport_annuel_2025.pdf)
+- Comptes et résultats BAN Immobilier : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de BAN Immobilier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/banimmo-a-BE0003870871-comptes.html)

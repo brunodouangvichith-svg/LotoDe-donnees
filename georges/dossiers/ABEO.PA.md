@@ -62,14 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Abéo S.A. (ABEO.PA) : cours, analyse et score  Investlytic : November 12, 2026 - Secteur : médiane des sociétés du même secteur cotées sur la même place, relevée le 09/11/2026. Concurrents : sociétés comparables désignées par le fournisseur de données. 
-- Abéo (ENXTPA:ABEO) - Stock Analysis - Simply Wall St : June 16, 2026 - Even though Abéo SA's ( EPA:ABEO ) recent earnings release was robust, the market didn't seem to notice. Our analysis... 
-- Quels sont les impacts de l'action Abéo sur le marché ? - LE OFF Avignon : September 10, 2026 - …avec d’autres grandes marques comme Puma, Reebok, et Under Armour, garantissent à Abéo une avance technologique sur ses concurrents. 
-- Abéo — Wikipédia : November 11, 2026 - Abéo est une entreprise française du secteur des équipements sportifs et de loisirs. 
+- Abéo — Wikipédia : Abéo est une entreprise française du secteur des équipements sportifs et de loisirs. Abéo est fondée en 2002, son siège social est situé à Rioz (Haute-Saône). Les activités d'Abéo s'articulent autour de trois divisions : Sports "Sportainment" & Escal (https://fr.wikipedia.org/wiki/Abéo)
+- Abéo (ENXTPA:ABEO) - Stock Analysis - Simply Wall StLe Groupe - ABEOAbeo SA, ABEO:PAR summary - FT.com - Financial Times : The data used in our company analysis is from S&P Global Market Intelligence LLC. The following data is used in our analysis model to generate this report. Data is normalised which can introduce a delay from the source being available. *example for U (https://simplywall.st/stocks/fr/consumer-durables/epa-abeo/abeo-shares)
+- Le Groupe - ABEO : ABEO est un acteur de référence sur le marché professionnel des équipements destinés à la pratique des sports et des loisirs, estimé à 5 milliards d'euros dans le monde 1. Sur ce marché, le Groupe est un acteur global unique : son activité principale (https://www.abeo-bourse.com/le-groupe/en-bref.html)
+- Abeo SA, ABEO:PAR summary - FT.com - Financial TimesABEO Cours Action ABEO, Cotation Bourse Euronext Paris ...ABEO SA: A : Dec 9, 2026 · Latest Abeo SA (ABEO:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Le cours de l'action ABEO ABEO en temps réel sur Boursorama : historique de la cotation sur Eu (https://markets.ft.com/data/equities/tearsheet/summary?s=ABEO:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Abeo Sa : ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue et deux : June 3, 2025 - À l'issue de l'exercice 2024/25, ABEO enregistre un chiffre d'affaires consolidé stable de 248,7 M€, illustrant sa capacité de… 
-- ABEO : ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue et deux ac : June 3, 2025 - Chiffre d'affaires stable à 248,7 M€, la croissance internationale compensant le repli du marché français 
-- ABEO (EPA:ABEO)  ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue  : June 3, 2025 - ABEO publie ses résultats annuels 2024/25 : chiffre d'affaires stable à 248,7 M€, EBITDA à 27,1 M€, résultat net en hausse. 
-- ABEO - ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue et deux ac : June 3, 2025 - À l'issue de l'exercice 2024/25, ABEO enregistre un chiffre d'affaires consolidé stable de 248,7 M€, illustrant sa capacité de… 
+- recherche indisponible (No results found.)

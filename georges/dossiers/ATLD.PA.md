@@ -62,8 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Informations financières, réglementées et comptables  Atland : Apr 29, 2026 · Toutes nos publications relatives au chiffre d'affaires, résultats annuels, rapport de gestion, document d'enregistrement universel, rapport CAC, rapport financier et des Commissaires aux comptes et différentes attestations... (https://www.atland.fr/finance/informations-financieres-reglementees-comptables)
+- RESULTATS ANNUELS 2025 - atland.fr : ATLAND a réalisé en 2025 le lancement de Neolieux, une plateforme intégrée qui rassemble sous un seul nom l'ensemble des expertises de développement immobilier du Groupe (développement, résidentiel, tertiaire, intergénérationnel). En 2025, le pôle Dé (https://www.atland.fr/sites/default/files/communiques-presse/cp_atland_resultats_annuels_2025.pdf)
+- Comptes et résultats Atland : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Atland : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/atland-FR0013455482-comptes.html)
+- Résultats entreprise ATLAND, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ATLAND ATLD Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPATLD/)

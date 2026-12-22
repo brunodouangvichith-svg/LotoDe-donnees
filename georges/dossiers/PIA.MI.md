@@ -67,7 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Piaggio & C. SpA : Comparaison Sectorielle (Motos et scouters ... : Comparaison sectorielle Piaggio & C. SpA Motos et scouters (Consommation cyclique) - Performances sectorielles 0FM1:LON (https://www.zonebourse.com/cours/action/PIAGGIO-C-SPA-9677192/secteur-consensus/)
+- Piaggio & C. SpA : Comparaison Sectorielle (Motos et scouters ... : Comparaison sectorielle Piaggio & C. SpA Motos et scouters (Consommation cyclique) - Performances sectorielles PIA:BIT (https://www.zonebourse.com/cours/action/PIAGGIO-C-SPA-169480/secteur-consensus/)
+- Piaggio & C SpA (PIA) Publicly Disclosed Competitors ... - ADVFN : Piaggio & C SpA (PIA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/PIA/competitors)
+- Piaggio & C. SpA: Sector Comparison (Motorcycles & Scooters ... : Sector comparison Piaggio & C. SpA Motorcycles & Scooters (Consumer Cyclicals) - Sector performance PIA:BIT (https://www.marketscreener.com/quote/stock/PIAGGIO-C-SPA-169480/sector-consensus/)
 
 ## Recherche web : résultats et perspectives
 

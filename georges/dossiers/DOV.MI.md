@@ -65,8 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- doValue - Wikipedia : doValue S.p.A. formerly doBank S.p.A. is an Italian financial service company based in Verona, Veneto region. The company, a former bank, was known as UniCredit Credit Management Bank until 2015. (https://en.wikipedia.org/wiki/DoValue)
+- doValue investor relations  doValue : Visit our Investor Relations section, to gather information about doValue Shareholder meetings and press conferences, financial data and analyst briefings. (https://dovalue.it/en/investor-relations)
+- doValue S.p.A. (DOVXF) Stock Competitors & Similar Stocks ... : doValue S.p.A. (DOVXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/DOVXF/peers/comparison)
+- The Group - doValue : The doValue Group is the European strategic financial services operator that offers innovative products across the entire credit lifecycle. With over 25 years of experience and approximately €132 billion in gross assets under management (Gross Book V (https://dovalue.es/en/who-we-are/dovalue-group)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Results and Publications - doValue : Presentation Press Release 2022 Reports and Financial Statements of doValue S.p.A. 2022 Reports and Financial Statements of doValue S.p.A. XHTML – ESEF Version 2022 Consolidated Non-Financial Statement Consolidated Non-Financial Statement pursuant Le (https://dovalue.it/en/investor-relations/results-and-publications)
+- Financial reports and presentations - doValue : Click for full details on doValue financial reports: financial statements and reports, corporate presentations and securisation reports. (https://dovalue.it/en/investor-relations/financial-reports-and-presentations)
+- doValue S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 20, 2026 · doValue S.p.A. a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 580,37 millions d ... (https://www.zonebourse.com/actualite-bourse/dovalue-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edfda8bf420)
+- Dovalue Annual Report 2025 - Reports and financial… : Mar 31, 2026 · Dovalue (DOV · IT0005610958) Annual Report 2025, published March 31, 2026. "Reports and financial statements of doValue S.p.A. 2025" (https://financialfilings.com/filings/dovalue/annual-report/2026/49030826/)

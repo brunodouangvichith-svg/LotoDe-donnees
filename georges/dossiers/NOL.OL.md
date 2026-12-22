@@ -61,8 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Northern Ocean Ltd, NOL:OSL profile - FT.com - Financial Times : 1 day ago · Northern Ocean Ltd (NOL:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NOL:OSL)
+- Northern Ocean Ltd - Company Profile and News - Bloomberg MarketsNorthern Ocean Ltd. : Segments d'activités et Répartiti : Dec 9, 2026 · Company profile page for Northern Ocean Ltd including stock price, company news, executives, board members, and contact information Comprendre l'activité et la répartition du chiffre d'affaires de Northern Ocean Ltd. (NOL). Historique d (https://www.bloomberg.com/profile/company/NOL:NO)
+- Northern Ocean Ltd. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Northern Ocean Ltd. (NOL). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/NORTHERN-OCEAN-LTD-84439846/finances-segments/)
+- About Northern Ocean Ltd (NOL) - Investing.com : This page offers an in-depth profile of Northern Ocean Ltd, including a general overview of the company's business and key management. (https://www.investing.com/equities/northern-ocean-ltd-company-profile)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Northern Ocean Ltd. 2026 filings — annual reports ... : All 45 regulatory filings released by Northern Ocean Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/northern-ocean-ltd/2026/)
+- Résultats entreprise NORTHERN OCEAN, chiffre d'affaires (CA ... : Consultez les données financières de NORTHERN OCEAN NTNOF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kNTNOF/)
+- Northern Ocean (OSL:NOL) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Northern Ocean Ltd. (OSL:NOL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NOL/revenue/)
+- Northern Ocean Ltd. 2025 filings — annual reports ... : All 26 regulatory filings released by Northern Ocean Ltd. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/northern-ocean-ltd/2025/)

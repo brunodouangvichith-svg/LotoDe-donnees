@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Investisseurs — Laboratoires Euromedis : Information financière des Laboratoires Euromedis : chiffres clés, savoir-faire, présence internationale, rapports financiers et informations réglementées. (https://www.laboratoires-euromedis.fr/investisseurs)
+- Laboratoires Euromedis Stock (ALEMG) - Quote Euronext Paris ...Laboratoires Euromedis : chiffres clés et profil de la so : Dec 4, 2026 · Laboratoires Euromedis specializes in the design, manufacturing and distribution of medical equipment intended primarily for hospitals, clinics, retirement homes, physicians, pharmacies, and individuals. Laboratoires Euromedis est une s (https://www.marketscreener.com/quote/stock/LABORATOIRES-EUROMEDIS-5106/)
+- Laboratoires Euromedis : chiffres clés et profil de la société : Laboratoires Euromedis est une société du secteur Autres biens d'équipement, cotée sur la place de Euronext Paris. Sur l'exercice 2025, elle a réalisé un chiffre d'affaires de 41 M€ et un résultat net de -0 M€. (https://www.abcbourse.com/analyses/chiffres/ALEMGp)
+- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Laboratoires Euromedis : chiffre d'affaires, santé financière ... : Nov 30, 2026 · Laboratoires Euromedis : société financière, 40,9 M€ de chiffre d'affaires en 2025, en perte (132 k€) et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/laboratoires-euromedis-407535517)
+- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
+- Communiqués de presse — Laboratoires Euromedis : Tous les communiqués de presse des Laboratoires Euromedis, classés par année et téléchargeables au format PDF. (https://www.laboratoires-euromedis.fr/communiques-de-presse)
+- LABORATOIRES EUROMEDIS (407535517) : chiffre d'affaires ... : LABORATOIRES EUROMEDIS en bref LABORATOIRES EUROMEDIS est une société anonyme à directoire immatriculée sous le numéro SIREN 407 535 517. Créée le 22 avril 1996, elle a son siège au ZA DE LA TUILERIE à NEUILLY-SOUS-CLERMONT (60290) et exerce l’activi (https://rubi.coface.com/fr-fr/companies/laboratoires-euromedis-407535517)

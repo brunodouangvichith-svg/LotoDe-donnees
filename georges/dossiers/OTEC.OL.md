@@ -64,8 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Otello Corporation ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Otello Corporation ASA Publicité et marketing (Consommation cyclique) - Performances sectorielles OTELLo: (https://www.zonebourse.com/cours/action/OTELLO-CORPORATION-ASA-111963978/secteur-finances/)
+- Secteur Otello Corporation ASA OTC Markets : Comparaison sectorielle Otello Corporation ASA Agences de médias digitaux (Consommation cyclique) - Performances sectorielles OPESF. (https://www.zonebourse.com/cours/action/OTELLO-CORPORATION-ASA-120788937/secteur/)
+- Otello Corporation ASA (OTEC.OL) Stock Price, News, Quote ... : Find the latest Otello Corporation ASA (OTEC.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/OTEC.OL/?fr=sycsrp_catchall)
+- Otello Corporation ASA (OSL:OTEC) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Otello Corporation ASA (OSL:OTEC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OTEC/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Otello Corporation ASA 2026 filings — annual reports ... : All 113 regulatory filings released by Otello Corporation ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/otello-corporation-asa/2026/)
+- Otello Corporation ASA (OSL:OTEC) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Otello Corporation ASA (OSL:OTEC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OTEC/revenue/)
+- Investor Relations - Otello Corporation ASA : Otello Corporation ASA is listed at the Oslo Stock Exchange with the ticker OTEC. Communication with shareholders, investors and analysts, both in Norway and abroad, is a high priority. (https://www.otellocorp.com/ir)
+- Otello Corporation ASA (OSL:OTEC) Financials Overview : 1 day ago · Financials overview for Otello Corporation ASA (OSL:OTEC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/OTEC/financials/)

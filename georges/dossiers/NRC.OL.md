@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NRC Group ASA (0DSJ) Comparaison des Concurrents Déclarés ... : Nov 12, 2026 · NRC Group ASA (0DSJ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0DSJ/concurrents)
+- NRC Group ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle NRC Group ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles NRC: (https://www.zonebourse.com/cours/action/NRC-GROUP-ASA-1413096/secteur-valorisation/)
+- NRC Group ASA : Comparaison Sectorielle (Construction et ... : Comparaison sectorielle NRC Group ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles NRC: (https://www.zonebourse.com/cours/action/NRC-GROUP-ASA-1413096/secteur-consensus/)
+- Investor  NRC Group : Explore NRC Group's investor relations, a leading Nordic infrastructure company specializing in sustainable transport solutions across Norway, Sweden, and Finland. (https://www.nrcgroup.com/investor)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NRC Group ASA – Annual Integrated Report 2025 : The Board of Directors of NRC Group ASA has approved the 2025 annual accounts, and the Annual Integrated Report has been published today. The report includes EU Taxonomy disclosures and sustainability statements, prepared in accordance with the Corpo (https://www.nrcgroup.com/investor/stock-exchange-notices/nrc-group-asa-annual-integrated-report-2025)
+- NRC Group ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels NRC Group ASA de 2014 à 2025 (https://companiesmarketcap.com/fr/nrc-group-asa/rapports-annuels/)
+- NRC Group ASA (OSL:NRC) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for NRC Group ASA (OSL:NRC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NRC/revenue/)
+- NRC Group 2026 filings — annual reports & disclosures : All 91 regulatory filings released by NRC Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nrc-group/2026/)

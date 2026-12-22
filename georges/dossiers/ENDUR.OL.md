@@ -64,8 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Endúr ASA: Actionnaires Dirigeants et Profil Société  ENDUR ... : 1 day ago · Description de l'Activité: Endúr ASA Endur ASA est une société norvégienne principalement active dans le secteur de l'ingénierie et de la construction. (https://www.zonebourse.com/cours/action/END-R-ASA-55178918/societe/)
+- Endúr ASA (ENDUR.OL) Stock Price, News, Quote & History ... : Find the latest Endúr ASA (ENDUR.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ENDUR.OL/?fr=sycsrp_catchall)
+- Endúr ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Endúr ASA Maintenance et réparation de navires (Valeurs industrielles) - Performances sectorielles 4ZT0: (https://www.zonebourse.com/cours/action/END-R-ASA-109048384/secteur-notations/)
+- Endúr ASA : Endúr is a Nordic industrial group and a leading supplier for infrastructure and innovative solutions for the land-based aquaculture industry. (https://endur.no/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports – Endúr ASA : Jun 11, 2024 · Financial Statement 2017 Financial Statement 2016 Other Endur ASA Prospectus 29th April 2025 Endur ASA Prospectus 11th June 2024 Quarterly reports and presentations Third Quarter 2026 - Report (https://endur.no/investor-relations/financial-reports/)
+- Endúr ASA: Annual report 2025 – Endúr ASA - endur.no : Apr 23, 2026 · The Board of Directors of Endúr ASA has decided to propose payment of cash dividend of NOK 0.8 per share for the financial year 2025. The proposal will be considered at the annual general meeting on 20 May 2026. (https://endur.no/endur-asa-annual-report-2025/)
+- Endúr ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 jour) N/A Changement (1 an) Aperçu Capitalisation boursière Revenus Bénéfices Flux de trésorerie disponible Indicateurs Employés Rapports annuels Plus (https://companiesmarketcap.com/fr/endur-asa/rapports-annuels/)
+- Endúr 2026 filings — annual reports & disclosures : All 163 regulatory filings released by Endúr in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/endur/2026/)

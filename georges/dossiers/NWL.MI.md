@@ -10,7 +10,7 @@
 - Effectif : 12,934
 - Devise : EUR
 - Capitalisation : 1,129,660,672
-- PER (12 mois) : 4.4851484
+- PER (12 mois) : 4.280315
 - PER (prévu) : 610.7865
 - Cours / valeur comptable : 1.4440548
 - Marge nette : 4.6%
@@ -71,4 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual financial report - newprinces.it : December This document constitutes a PDF copy of the Annual Financial Report of NewPrinces S.p.A. as at 31 December 2025 and does not constitute the document in ESEF format required by the ESEF Technical Standards pursuant to Delegated Regulation (EU (https://www.newprinces.it/media-library/docs/7885d493-b357-43f5-97b9-190f2c96b1db/newprinces-financial-report-2025-v02.pdf)
+- NewPrinces S.p.A. publie ses résultats annuels pour l ... : Mar 31, 2026 · NewPrinces S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 2 959,93 ... (https://www.zonebourse.com/actualite-bourse/newprinces-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dcde88f322)
+- Newprinces SpA 2026 filings — annual reports & disclosures : Jul 3, 2026 · All 105 regulatory filings released by Newprinces SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/newlat-food/2026/)
+- Résultats entreprise NEWPRINCES, chiffre d'affaires (CA) et ... : Consultez les données financières de NEWPRINCES NWL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gNWL/)

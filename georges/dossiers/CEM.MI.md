@@ -63,8 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports  Cementir Holding N.V. : Jan 17, 2024 · 12 March 2026 Financial reports 2025 Annual Report Cementir_Annual Report 2025_ACC.pdf10.84 MB 03 April 2026 Financial reports Financial statements of non-EU subsidiaries at 31 December 2025 (https://www.cementirholding.com/en/investors/financial-reports)
+- CEM.IT  Cementir Holding N.V. Financial Statements - WSJ : Cementir Holding N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CEM.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/CEM/financials)
+- Cementir Holding N.V.: Financial Data Forecasts Estimates and ... : Nov 6, 2026 · Cementir Holding N.V.: Forcasts, revenue, earnings, analysts expectations, ratios for Cementir Holding N.V. Stock  CEM  NL0013995087 (https://www.marketscreener.com/quote/stock/CEMENTIR-HOLDING-N-V-76193/finances/)
+- Cementir Holding 2026 filings — annual reports & disclosures : All 107 regulatory filings released by Cementir Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cementir-holding/2026/)

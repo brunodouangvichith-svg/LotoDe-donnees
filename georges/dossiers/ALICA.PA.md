@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Les marques concurrente de Icape Holding SA : La marque Icape Holding SA, fondée en (France), a 330 marques concurrentes. Icape Holding SA appartient à Icape Holding SA, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR001400A3Q3. Icape Holding SA fait partie du secteur d’a (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-icape-holding-sa-40000033643-fr001400a3q3/marques-concurrentes/)
+- Icape Holding SA (ALICA) Comparaison des Concurrents Déclarés ... : Icape Holding SA (ALICA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/icape-ALICA/concurrents)
+- Icape Holding SA (ALICA) Publicly Disclosed Competitors ... : Icape Holding SA (ALICA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALICA/competitors)
+- Icape Holding : secteur d’activité, comparables et ... : Icape Holding évolue au sein du secteur Matériel et équipement technologiques. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché v (https://www.abcbourse.com/marches/secteur/ALICAp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 1 ICAPE HOLDING Société anonyme au capital de 3.235.272,80 euros : Le chiffre d’affaires du Groupe s’élève à 200,3 millions d’euros au 31 décembre 2025, en progression 
+- ICAPE HOLDING  Informations privilégiées / Information sur chiffre d’affaires annuel : February 12, 2026 - ICAPE annonce une croissance du chiffre d'affaires annuel 2025 de +11,5% à 202,7 M€, avec une croissance organique de +5,1%. 
+- RÉSULTATS ANNUELS 2024 : LE GROUPE ICAPE AMÉLIORE SA RENTABILITÉ GRACE À SA PERFORMANCE OPÉRATIONNELLE : March 27, 2025 - ICAPE HOLDING S.A. Chiffre d’affaires de 181,7 M€ et carnet de commandes à 51,9 M€ au 31 décembre 2024, actant la reprise progressive de l’activité 
+- ICAPE HOLDING  : May 5, 2026 - Croissance du chiffre d’affaires annuel consolidé au moins équivalente à celle réalisée en 2025 (+12% en 2025) Taux de marge d’EBIT 2026… 

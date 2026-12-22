@@ -65,8 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- HighCo renouvelle sa médaille Platinum HappyTrainees ! : HighCo renouvelle sa médaille Platinum HappyTrainees ! Pour la 4ème année consécutive, le Groupe est fier de recevoir le label HappyTrainees, décerné par ChooseMyCompany, qui récompense son engagement en faveur de l’accueil, de l’accompagnement et de (https://www.highco.com/)
+- High Co SA, HCO:PAR profile - FT.com : Dec 11, 2026 · High Co SA (HCO:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets-origin.ft.com/data/equities/tearsheet/profile?s=HCO:PAR)
+- High Co. (EPA:HCO) Stock Price, Chart & NewsHigh Co. SA (HCO.PA) Stock Price, News, Quote & History ...Les marques concu : Dec 11, 2026 · Get the latest High Co. SA (EPA:HCO) stock price quote with financials, statistics, dividends, charts, historical data and more. Find the latest High Co. SA (HCO.PA) stock quote, history, news and other vital information to help you wi (https://stockanalysis.com/quote/epa/HCO/)
+- High Co. SA (HCO.PA) Stock Price, News, Quote & History ... : Find the latest High Co. SA (HCO.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/HCO.PA/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Info. Fi. – HighCo : Dec 31, 2025 · Communiqués de presse des résultats RÉSULTATS SEMESTRIELS 2026 9 septembre 2026 Résultats annuels 2025 (https://www.highco.com/investisseurs/informations-financieres/)
+- Chiffre – HighCo Rapport annuel : Chiffres Bonnes performances financières en 2025 En 2025, HighCo réalise de bonnes performances financières, marquées par un retour à la croissance et par le recentrage stratégique sur l’activation promotionnelle. La marge brute publiée atteint 66,65 (https://www.highco.com/rapport-annuel/chiffres/)
+- Comptes et résultats High Co : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'High Co : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/high-co-FR0000054231-comptes.html)
+- Résultats entreprise HIGH CO, chiffre d'affaires (CA) et ... : Consultez les données financières de HIGH CO HCO Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPHCO/)

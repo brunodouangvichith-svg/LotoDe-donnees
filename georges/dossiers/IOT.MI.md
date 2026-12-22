@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 591,624,640
 - PER (12 mois) : 223.25002
-- PER (prévu) : 20.940813
+- PER (prévu) : 22.715712
 - Cours / valeur comptable : 2.1695821
 - Marge nette : -0.2%
 - Marge opérationnelle : 5.7%
@@ -65,7 +65,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SECO spa Competitors  Companies like SECO spa - RocketReach : View SECO spa's top competitors like Analog Devices, Infineon Technologies, and Maxim Integrated. (https://rocketreach.co/seco-spa-competitors_b5ded8b9f42e4efb)
+- Top SECO Competitors and Alternatives  Craft.co : SECO's main competitors include i3 Electronics, ADLINK Technology, Viomi and Pycom. Compare SECO to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/seco-italy/competitors)
+- Top SECO Alternatives, Competitors - CB Insights : SECO 's alternatives and competitors See how SECO compares to similar products. SECO 's top competitors include Barbara, Logbot, and Plantformance. (https://www.cbinsights.com/company/seco-2/alternatives-competitors)
+- SECO Competitors and Alternatives - Owler : SECO VS Kontron Kontron has been one of SECO 's top competitors. Kontron's headquarters is in Ismaning, Bavaria, and was founded in 1962. Like SECO , Kontron also competes in the Technology Hardware & Equipment field. Kontron generates 845,302% of SE (https://www.owler.com/company/seco/competitors)
 
 ## Recherche web : résultats et perspectives
 

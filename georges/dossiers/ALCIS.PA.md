@@ -71,4 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Catering International & Services : chiffre d'affaires et bilans : Dec 11, 2026 · Catering International & Services : société hôtelière, 31,7 M€ de chiffre d'affaires en 2025, rentable (1,27 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/catering-international-services-384621215)
+- Catering International Services : comptes, chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Catering International Services : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/catering-intl-sces-FR0000064446-comptes.html)
+- CATERING INTERNATIONAL & SERVICES - Societe.com : Dec 14, 1998 · CATERING INTERNATIONAL & SERVICES à MARSEILLE (13008). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 384621215 (https://www.societe.com/societe/catering-international-services-384621215.html)
+- Résultats entreprise CIS (CATERING INTL SERVICES), chiffre d ... : Consultez les données financières de CIS (CATERING INTL SERVICES) ALCIS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALCIS/)

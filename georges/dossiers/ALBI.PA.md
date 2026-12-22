@@ -35,7 +35,6 @@ Gascogne SA, together with its subsidiaries, engages in the wood and paper packa
 | EBITDA | 17 | 30 | 38 | 58 |
 | Résultat net | -10 | -1 | 10 | 23 |
 | Total actif | 651 | 648 | 532 | 467 |
-| Actif courant | 261 | n/d | n/d | n/d |
 | Passif courant | 199 | 177 | 167 | 184 |
 | Capitaux propres | 205 | 214 | 193 | 185 |
 | Dette brute | 254 | 254 | 179 | 133 |
@@ -65,7 +64,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Groupe Gascogne — Wikipédia : Groupe Gascogne Cet article est une concernant une . Vous pouvez partager vos connaissances en l’améliorant (). Une page sur une entreprise étant sujette à controverse, n’oubliez pas d’indiquer dans l’article les critères qui le rendent . (https://fr.wikipedia.org/wiki/Groupe_Gascogne)
+- Profile - Gascogne Groupe : In 1925, foresters in Landes, southwestern France, created Papeteries de Gascogne to ensure a market for their maritime pine production and promote sustainable forest management (maintenance and reforestation). As a pioneer in forest certification an (https://www.groupe-gascogne.com/en/the-gascogne-group/profil/)
+- Gascogne Group - Gascogne Groupe : Gascogne is a French group in the wood – paper – packaging sector, created in 1925 in the Landes de Gascogne forest. Our business is about ensuring the sustainable exploitation of the maritime pine, a native species of the forests in southwestern Fra (https://www.groupe-gascogne.com/en/the-gascogne-group/)
+- Gascogne: Shareholders Board Members Managers and Company ... : Dec 31, 2025 · Gascogne: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: ALBI  Euronext Paris (https://www.marketscreener.com/quote/stock/GASCOGNE-5140/company/)
 
 ## Recherche web : résultats et perspectives
 

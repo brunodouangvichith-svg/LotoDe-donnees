@@ -56,8 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de ESI  Similarweb : Voir les performances de ESI en juin 2026, analyser l'état des actions et la situation financière de ESI, découvrir les principaux concurrents de ESI, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ecoledeski.fr/)
+- ESI SpA (ESI) Comparaison des Pairs et Actions Similaires  ADVFN : Dec 8, 2026 · ESI SpA (ESI) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/ESI/comparaison-des-pairs)
+- ESI S.p.A. : Performances sectorielles - Construction d ... : Comparaison sectorielle ESI S.p.A. Construction d'infrastructures éléctriques (Valeurs industrielles) - Performances sectorielles ESIGM:BIT (https://www.zonebourse.com/cours/action/ESI-S-P-A-114160867/secteur/)
+- Esi Group : secteur d’activité, comparables et performances ...ESI S.p.A. : Comparaison Sectorielle (Construction d ...E : Esi Group et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Esi Group fait partie du secteur Logiciels et services informatiques, qui regroupe 101 sociétés cotées suivies par ABC Bourse.  (https://www.abcbourse.com/marches/secteur/ESIp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - ESI Spa : Jun 30, 2026 · ESI S.p.A. financial reports: annual and half-year financial reports, year by year. (https://www.esi-spa.com/en/report-finanziari)
+- Résultats  ESI Group : T4 - Annuel CP Résultats CP Chiffre d'affaires Présentation - CA (en anglais) Comptes consolidés Présentation - résultats (en anglais) (https://investors.esi-group.com/fr/information-financiere-historique/resultats)
+- Report Finanziari - ESI Spa : Jun 30, 2026 · Report finanziari di ESI S.p.A.: relazioni finanziarie annuali e semestrali, anno per anno. (https://www.esi-spa.com/it/report-finanziari)
+- Société ESI GROUP : Chiffre d'affaires, statuts, extrait d ... : Nov 3, 2023 · ESI GROUP à VERNOUILLET (28500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/esi-group-981431851)

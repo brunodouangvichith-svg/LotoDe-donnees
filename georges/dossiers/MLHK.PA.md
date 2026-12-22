@@ -65,8 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Overview  Heckler & KochH&K AG, MLHK:EMA profile - FT.com - Financial TimesHeckler & Koch AG : Segments d'activités et R : Overview Investor Relations of H&K AG Welcome to the Investor Relations section of H&K AG. Here you will find information on our key figures & company development, announcements and more. It is our goal that our publicly traded securities are appropr (https://www.heckler-koch.com/en/Investor+Relations/Overview)
+- Heckler & Koch AG : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Heckler & Koch AG (MLHK). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/HECKLER-KOCH-AG-23171142/finances-segments/)
+- Profil société H & K AG, activité, actionnaires et dirigeants ... : Consultez le profil de la société H & K AG. Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques boursières de la valeur. (https://www.boursier.com/actions/societe/profil/h-k-ag-DE000A11Q133,FR.html)
+- H&K AG, MLHK:EMA profile - FT.com - Financial Times : 1 day ago · H&K AG (MLHK:EMA) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MLHK:EMA)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Heckler & Koch AG : chiffre d'affaires ... : Nov 23, 2026 · Retrouvez les comptes consolidés IFRS d'Heckler & Koch AG : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hk-DE000A11Q133-comptes.html)
+- H&K AG publie ses résultats annuels pour l'exercice clos le ... : Apr 15, 2026 · H&K AG a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 392,96 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/h-k-ag-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50dcdb81f12d)
+- H&K AG: Significant growth in revenue, total operating ... : Jul 30, 2026 · Les chiffres du rapport First half 2026 H&K AG annonce une croissance significative du chiffre d'affaires, de la performance opérationnelle totale et de l'EBITDA au premier semestre 2026, avec une révision à la hausse des prévisions an (https://noblablafinance.com/fr/companies/heckler-koch/publications/2026-07-30-h-et-k-ag-significant-growth-in-revenue-total-operating-perf-008601-20260730)
+- Financial Statements & Quarterly Reports  Heckler & Koch : Financial publications of H&K AG Overview Press and Ad-Hoc Releases Financial Statements & Quarterly Reports Key Figures & Development Annual General Meeting Capital Increase 2023 (https://www.heckler-koch.com/en/Investor+Relations/Financial+Statements+-+Quarterly+Reports)

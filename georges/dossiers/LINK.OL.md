@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- LINK Mobility Group Holding ASA: Annual Report 2025 : Apr 28, 2026 · The company serves enterprise, SME and government customers. LINK offers a wide range of innovative and scalable mobile solutions, creating valuable digital convergence between businesses and customers, governments and citizens, platfo (https://www.linkmobility.com/investors/company-disclosures/671578)
+- Reports & Presentations - Investor Relations  LINK Mobility : Access LINK Mobility’s annual and quarterly reports, investor presentations, and key insights from events. Download the latest shareholder decks and legally required announcements. (https://www.linkmobility.com/investors/reports-and-presentations)
+- LINK Mobility Group Holding ASA Annual Report 2024 : LINK Mobility meets ever-changing needs from customers with new technology LINK Mobility helps businesses connect with their customers in meaningful, efficient, and secure ways, tailored to the unique needs of different industries. (https://assets.linkmobility.com/x/f02941389f/link-mobility-group-2024-annual-report_complete.pdf)
+- LINK Mobility Group Holding ASA Interim financial report ... : LINK Mobility Group Holding ASA (LINK) is a public limited company registered in Norway. The Company is one of Europe's leading CPaaS providers within mobile communication, specializing in messaging and digital services. (https://assets.linkmobility.com/x/315dee9fe0/link-1q25-report.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- LINK Mobility Group Holding ASA: Annual Report 2025 : Apr 28, 2026 · The company serves enterprise, SME and government customers. LINK offers a wide range of innovative and scalable mobile solutions, creating valuable digital convergence between businesses and customers, governments and citizens, platfo (https://www.linkmobility.com/investors/company-disclosures/671578)
+- Dashboard - Investor Relations  LINK Mobility : Explore LINK Mobility’s Investor Relations dashboard for key metrics, financial reports, and updates. LINK is a leading European CPaaS provider with 50,000 customers and 17 billion messages sent yearly. (https://www.linkmobility.com/investors)
+- LINK Mobility Group Holding ASA Annual Report 2024 : LINK Mobility meets ever-changing needs from customers with new technology LINK Mobility helps businesses connect with their customers in meaningful, efficient, and secure ways, tailored to the unique needs of different industries. (https://assets.linkmobility.com/x/f02941389f/link-mobility-group-2024-annual-report_complete.pdf)
+- LINK Mobility Group Holding 2026 filings — annual reports ... : All 140 regulatory filings released by LINK Mobility Group Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/link-mobility-group-holding/2026/)

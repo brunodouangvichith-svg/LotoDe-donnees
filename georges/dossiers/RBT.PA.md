@@ -65,8 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Robertet SA (RBT) Comparaison des Concurrents Déclarés ... : Robertet SA (RBT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/robertet-RBT/concurrents)
+- Robertet SA (RBTEF) Stock Competitors & Similar Stocks ... : Robertet SA (RBTEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/RBTEF/peers/comparison)
+- Robertet SA, RBT:PAR profile - FT.com - Financial Times : 1 day ago · Robertet SA (RBT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=RBT:PAR)
+- Informations financières - Robertet : Depuis plus de 175 ans, Robertet est à la source des ingrédients naturels pour l’industrie des arômes, de la parfumerie et des actifs beauté. Cette société doit son succès actuel à son principal architecte, Philippe Maubert, PDG pendant presque 30 an (https://www.robertet.com/informations-financieres/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Publications financières réglementées - Robertet : Jan 1, 2026 · Publications financières réglementées Calendrier financier Communiqués Présentation investisseurs Rapports Financiers Assemblée générale Statuts de Robertet SA et Règlement intérieur du Conseil d’administration Register Contact Accueil  (https://www.robertet.com/informations-financieres/publications-financieres-reglementees/)
+- 2025 RAPPORT ANNUEL - robertet.com : Nos résultats, en chiffre d'affaires comme en rentabilité, sont parfaitement en ligne avec nos objectifs Robertet 2030. (https://www.robertet.com/wp-content/uploads/2026/04/Robertet-RADC-2025-FR.pdf)
+- Comptes et résultats Robertet : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Robertet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/robertet-FR0000039091-comptes.html)
+- Société ROBERTET SA : Chiffre d'affaires, statuts, extrait d ... : ROBERTET SA à GRASSE (06130) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/robertet-sa-415750660)

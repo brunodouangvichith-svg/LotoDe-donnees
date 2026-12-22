@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 17,418,795,008
 - PER (12 mois) : 27.959183
-- PER (prévu) : 19.144138
+- PER (prévu) : 19.086428
 - Cours / valeur comptable : 2.8500102
 - Marge nette : 9.6%
 - Marge opérationnelle : 13.5%
@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kerry Group plc (KRYAY) Stock Competitors & Similar Stocks ...Top Kerry Group Competitors and Alternatives  Craft.coKerr : Kerry Group plc (KRYAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Kerry Group's main competitors include Glanbia, Nestle, DuPont, Conagra Brands, General (https://seekingalpha.com/symbol/KRYAY/peers/comparison)
+- Top Kerry Group Competitors and Alternatives  Craft.co : Kerry Group's main competitors include Glanbia, Nestle, DuPont, Conagra Brands, General Mills and Kraft Heinz. Compare Kerry Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/kerry-group/competitors)
+- Kerry Group plc Peers & Key Competitors - GlobalData : Kerry Group plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kerry-group-plc/competitors/)
+- Segmental Analysis - Kerry : Kerry Group is a leader in global food ingredients, bringing technology leadership and sustainable growth to the food and beverage industries. (https://www.kerry.com/investors/financial-highlights/segmental-analysis)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kerry Group - Annual Report 2025 : Read Kerry Group’s 2025 Annual Report covering financial performance, sustainability progress, innovation in taste and nutrition, and global growth strategy. (https://www.kerry.com/annual-report/)
+- Résultats entreprise KERRY GRP-A-, chiffre d'affaires (CA) et ... : Consultez les données financières de KERRY GRP-A- KYGA LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uKYGA.L/)
+- Kerry Group PLC (KRZI) Chiffre d'affaires - Investing.com : 5 days ago · Le chiffre d'affaires de Kerry pour les douze derniers mois est de 6,631 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Kerry Group PLC et plus. (https://fr.investing.com/pro/BATS-CHIXE:KRZI/explorer/total_rev)
+- KERRY GROUP ANNUAL REPORT : Kerry Taste & Nutrition is the global leader in the development of taste and nutrition solutions for the food, beverage and pharmaceutical markets. Its broad technology foundation, customer-centric business model, and industry-leading integrated solu (https://www.kerrygroup.com/docs/annual-report-2019/KerryGroup_AR_2019.pdf)

@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Profil & chiffres-clés  SPIE : Profil & chiffres-clés SPIE est le leader européen indépendant des services multi-techniques dans les domaines de l’énergie et des communications. Avec 55 000 collaborateurs, SPIE s’engage auprès de ses clients pour conduire les transitions énergétiq (https://www.spie.com/fr/journalistes/profil-chiffres-cles)
+- Etude de cas : SPIE France et l'analyse média - MeltwaterSpie (SPIE) Comparaison des Concurrents Déclarés Publiquement . : "J’avais un cahier des charges assez précis de la concurrence et des tendances marchés initiales que je souhaitais surveiller. J’analyse toute une série de concurrents à suivre selon les besoins de nos filiales, sur un périmètre France. La plateforme (https://www.meltwater.com/fr/customer-stories/spie-france)
+- Spie (SPIE) Comparaison des Concurrents Déclarés Publiquement ... : Spie (SPIE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/spie-SPIE/concurrents)
+- Top SPIE Competitors and Alternatives  Craft.co : SPIE's main competitors include Solutions 30, Ferrostaal, Vinci Energies, ISS, G4S, Mitie and ENGIE Energie Services France. Compare SPIE to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/spie/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025  SPIE : Mar 6, 2026 · Alors que la moitié de notre chiffre d’affaires est désormais alignée avec la taxonomie européenne, nous renforçons encore notre position d’acteur clé de la transition énergétique en Europe. (https://www.spie.com/fr/journalistes/actualites/resultats-annuels-2025)
+- Résultats annuels 2025 - spie.com : En 2025, SPIE a réalisé neuf acquisitions, représentant au total un chiffre d’affaires annualisé de 347 millions d’euros, qui vient consolider son positionnement sur des marchés stratégiques. (https://www.spie.com/sites/www.spie.com/files/2026-03/SPIE+-+Communiqué+de+presse+Résultats+FY+2025_0.pdf)
+- Comptes et résultats SPIE : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de SPIE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/spie-FR0012757854-comptes.html)
+- Résultats entreprise SPIE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SPIE SPIE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSPIE/)

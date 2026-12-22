@@ -10,7 +10,7 @@
 - Effectif : 3,724
 - Devise : EUR
 - Capitalisation : 120,355,032
-- PER (prévu) : 8.700639
+- PER (prévu) : 9.667019
 - Cours / valeur comptable : 0.26999074
 - Marge nette : -0.4%
 - Marge opérationnelle : 0.9%
@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Exel Industries (0NA0) Comparaison des Concurrents Déclarés ... : Exel Industries (0NA0) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NA0/concurrents)
+- Excel Industries - Competitors/Peers Analysis - Trendlyne : 4 days ago · Excel Industries revenue mix: sales, profit, and capital employed breakups by segment (https://trendlyne.com/fundamentals/peer-group/402/EXCELINDUS/excel-industries-ltd/)
+- Analyse Excel Industries de la part de marché pour août 2026 : Voir les performances de Excel Industries en août 2026, analyser l'état des actions et la situation financière de Excel Industries, découvrir les principaux concurrents de Excel Industries, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/excelind.co.in/)
+- Investisseurs - Groupe EXEL Industries : Investir dans EXEL Industries Investissez dans EXEL Industries, un groupe à la croissance dynamique, doté d’une expertise diversifiée, leader dans la pulvérisation agricole et tourné vers l’innovation et la durabilité. Avec une présence mondiale, un  (https://www.exel-industries.com/espace-investisseurs/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025–2026 - Exel Industries - Groupe ... : 4 days ago · Chiffre d’affaires annuel 2025–2026 Le chiffre d’affaires d’EXEL Industries recule de 13,0 % sur l’exercice et de 12,0 % à périmètre et taux de change constants, l’effet de change pesant pour 9,6 millions d’euros. (https://www.exel-industries.com/resultats-annuels-2025-2026/)
+- Publications financières - Groupe EXEL Industries : Découvrez le dernier Rapport d'activité, le DEU et les différents communiqués financiers du groupe EXEL Industries. (https://www.exel-industries.com/publications-financieres/)
+- EXEL Industries SA (via Public) / Résultats annuels 2025–2026 : 4 days ago · Chiffre d'affaires annuel 2025-2026 Le chiffre d'affaires d'EXEL Industries recule de 13,0 % sur l'exercice et de 12,0 % à périmètre et taux de change constants, l'effet de change pesant pour 9,6 millions d'euros. (https://www.publicnow.com/view/C9324081FCF80CD5633C4CC625CF008FA2187A36)
+- Exel Industries : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Exel Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/exel-industries-FR0004527638-comptes.html)

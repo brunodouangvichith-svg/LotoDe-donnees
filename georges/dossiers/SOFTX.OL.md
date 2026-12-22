@@ -54,8 +54,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SoftOx Solutions AS, SOFTX:OSL profile - FT.com : 1 day ago · SoftOx Solutions AS (SOFTX:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SOFTX:OSL)
+- Stock Market Announcements - SoftOx Solutions : Dec 7, 2026 · 29/09/2026 SoftOx Solutions AS: SoftOx attracts renowned inhaled antimicrobial expert Dr. Bruce Montgomery to lead Clinical Advisory Board ahead of Phase 2b 23/09/2026 SoftOx Solutions AS: Half Year Report 27/08/2026 SoftOx Solutions AS (https://soft-ox.com/stock-market-announcements/)
+- SoftOx Solutions : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de SoftOx Solutions (SOFTX). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/SOFTOX-SOLUTIONS-43851504/finances-segments/)
+- Company Info - SoftOx Solutions : SoftOx Solutions AS (SoftOx) is a Pharmaceutical company listed on Euronext Growth Oslo under ‘SOFTX’. SoftOx Solutions AS was founded in 2012 and is headquartered in Oslo. The SoftOx Solutions Group includes the holding company SoftOx Solutions AS,  (https://soft-ox.com/company-information/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Calendar & Reports - SoftOx Solutions : Mar 25, 2026 · The Board of Directors in SoftOx Solutions AS (the “Company”) approved the 2020 annual financial statements prepared in accordance with Norwegian Accounting Act and accounting standards and practises generally accepted in Norway. (https://soft-ox.com/financial-calendar-reports/)
+- SoftOx Year-End Report 2025 : a novel anti-infective therapy for airway infections The SoftOx Solutions Group (SoftOx) comprises the holding company SoftOx Solutions AS, company org. no. 998 516 390, and the subsidiaries Water Innovation AB and SoftOx Defense Solutions AS. SoftOx (https://soft-ox.com/wp-content/uploads/2026/06/SoftOx-Solutions-Year-End-Report-2025.pdf)
+- SoftOx Solutions AS 2026 filings — annual reports ... : Jun 18, 2026 · All 49 regulatory filings released by SoftOx Solutions AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/softox-solutions-as/2026/)
+- SoftOx Solutions AS (OSL:SOFTX) Revenue - Stock Analysis : 4 days ago · SoftOx Solutions AS had revenue of 2.23M NOK in the quarter ending September 30, 2026, a decrease of 49.94%. This brings the company's total for the last twelve months to 11.66M, down 14.23% year-over-year. In the year 2025, SoftOx Solut (https://stockanalysis.com/quote/osl/SOFTX/revenue/)

@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- STMicroelectronics — Wikipédia : STMicroelectronics (souvent appelé simplement ST) est une multinationale italo-française de droit néerlandais qui conçoit, fabrique et commercialise des puces électroniques. Elle est l'un des tout premiers acteurs mondiaux du secteur économique de la (https://fr.wikipedia.org/wiki/STMicroelectronics)
+- Top STMicroelectronics (STM) Competitors 2026  MarketBeat : 23 hours ago · Is STMicroelectronics (NYSE:STM) the best stock in the Semiconductors & Semiconductor Equipment industry? Compare STM to competitors like ADI and MCHP with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/STM/competitors-and-alternatives/)
+- Stmicroelectronics N V Competitors: Market Share & Financial ... : Nov 15, 2026 · Stmicroelectronics N V's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Stmicroelectronics N V (STM) against its publicly traded competitors: sales growth, net income, profitability, valuation an (https://csimarket.com/stocks/STM-Competitors)
+- Stmicroelectronics N V Market share relative to its ... : 5 days ago · Market share of Stmicroelectronics N v relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business (https://csimarket.com/stocks/competitionSEG2.php?code=STM)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- STMicroelectronics : comptes, chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés U.S. GAAP de STMicroelectronics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/stmicroelectronics-NL0000226223-comptes.html)
+- Résultats entreprise STMICROELECTRONICS, chiffre d'affaires ... : Consultez les données financières de STMICROELECTRONICS STMPA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSTMPA/)
+- STMicroelectronics NV : STMicroelectronics NV (https://investors.st.com/financials/annual-and-semi-annual-reports)
+- Chiffre d'affaires et résultat STMicroelectronics, comptes ... : Consultez les comptes détaillés de la société STMicroelectronics. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/stmicroelectronics-NL0000226223,FR.html)

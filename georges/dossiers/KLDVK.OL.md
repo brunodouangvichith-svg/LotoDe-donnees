@@ -67,4 +67,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kaldvik AS 2026 filings — annual reports & disclosures : All 112 regulatory filings released by Kaldvik AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ice-fish-farm/2026/)
+- Kaldvik AS (OSL:KLDVK) Revenue - Stock Analysis : Dec 14, 2026 · Current and historical revenue information for Kaldvik AS (OSL:KLDVK) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KLDVK/revenue/)
+- Kaldvik AS Investor Relations — Annual Reports & Filings ... : Kaldvik AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ice-fish-farm/)
+- Kaldvik AS (OSL:KLDVK) Financials Overview - Stock Analysis : 6 days ago · Financials overview for Kaldvik AS (OSL:KLDVK) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KLDVK/financials/)

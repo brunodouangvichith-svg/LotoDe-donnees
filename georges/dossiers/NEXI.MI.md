@@ -66,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Nexi  Similarweb : Voir les performances de Nexi en février 2024, analyser l'état des actions et la situation financière de Nexi, découvrir les principaux concurrents de Nexi, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/nexi.it/)
+- Top Nexi Group Competitors and Alternatives  Craft.co : Nexi Group's main competitors include Adyen, Ingenico, SumUp and MultiPlan. Compare Nexi Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/nexi-group/competitors)
+- Nexi SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Nexi SpA key competitors and market peers. (https://www.globaldata.com/company-profile/nexi-spa/competitors/)
+- Top Nexi Alternatives, Competitors - CB Insights : Nexi 's alternatives and competitors See how Nexi compares to similar products. Nexi 's top competitors include Viva Wallet, and Utego. (https://www.cbinsights.com/company/nexi-3/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results and Presentations  Nexi : Easily browse the complete archive of Nexi financial results presentations organized in chronological order. Learn more about Nexigroup.com. (https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-results/)
+- Report and Financial Statements  Nexi : Jun 30, 2024 · Browse the complete archive of financial statements and reports to examine the growth of the Nexi Group. Read the details on Nexigroup.com. (https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-statements/)
+- Résultats entreprise NEXI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NEXI NEXI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gNEXI/)
+- Résultats entreprise NEXI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NEXI IT0005366767 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005366767/)

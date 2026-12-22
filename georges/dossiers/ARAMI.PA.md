@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Aramis Group — Wikipédia : Aramis Group est une entreprise française commercialisant des automobiles reconditionnées dont le siège social est situé à Arcueil (Val-de-Marne), fondée en 2001 avec la marque Aramisauto, par Guillaume Paoli et Nicolas Chartier et désormais présente (https://fr.wikipedia.org/wiki/Aramis_Group)
+- Aramis Group : secteur d’activité, comparables et ...Aramis Group SA, ARAMI:PAR profile - FT.com - Financial TimesARAMIS : Aramis Group et son secteur Détaillants : comparaison avec 23 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. 23 hours ago · Aramis Group SA (ARAMI:PAR) company profile with history, revenue, mergers & ac (https://www.abcbourse.com/marches/secteur/ARAMIp)
+- Aramis Group SA, ARAMI:PAR profile - FT.com - Financial Times : 23 hours ago · Aramis Group SA (ARAMI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARAMI:PAR)
+- ARAMIS GROUP Cours Action ARAMI, Cotation Bourse ... - Boursorama : Le cours de l'action ARAMIS GROUP ARAMI en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPARAMI/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Resultats financiers et présentations - Aramis Group : Résultats annuels 2024 (clos le 30 septembre 2024) Capital Markets Day (27/11/2024) Chiffre d’affaires du 3eme trimestre 2024 (clos le 30 juin 2024) Résultats semestriels 2024 (clos le 31 mars 2024) Chiffre d’affaires du 1er trimestre 2024 (clos le 3 (https://aramis.group/fr/resultats-financiers-et-presentations/)
+- Comptes et résultats Aramis Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Aramis Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/aramis-group-FR0014003U94-comptes.html)
+- Aramis Group - Résultats annuels 2026 - Yahoo Finance : Nov 25, 2026 · COMMUNIQUÉ DE PRESSE Arcueil, le 25 novembre 2026 Résultats annuels 2026 Aramis Group accélère sa stratégie de convergence dans une année de transitionObjectifs annuels révisés atteintsRésultats au 30 septembre 2026, date de clôture de (https://fr.finance.yahoo.com/actualites/aramis-group-résultats-annuels-2026-165800097.html)
+- Aramis Group - Résultats annuels 2026 : Nov 25, 2026 · COMMUNIQUÉ DE PRESSE Arcueil, le 25 novembre 2026 Résultats annuels 2026 Aramis Group accélère sa stratégie de convergence dans une année de transition Objectifs annuels révisés atteints Résultats au 30 septembre 2026, date de clôture  (https://lesechos-comfi.lesechos.fr/press-release/aramis-group-epa-aramis-group-resultats-annuels-2026-KqNSTnQkZUi)

@@ -61,8 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nanobiotix S A Competitors: Market Share & Financial ... : Nov 30, 2026 · Nanobiotix S A's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Nanobiotix S A (NBTX) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, (https://csimarket.com/stocks/NBTX-Competitors)
+- Nanobiotix : secteur d’activité, comparables et performances ...Nanobiotix S A Market share relative to its competitors, : Nanobiotix et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum Nanobiotix fait partie du secteur Produits pharmaceutiques et biotechnologies, qui regroupe 62 sociétés cotées suivies (https://www.abcbourse.com/marches/secteur/NANOp)
+- Nanobiotix S A Market share relative to its competitors, as ... : Aug 29, 2026 · Market share of Nanobiotix S a relative to its competitors is part of the product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships such as partners and joint ventur (https://csimarket.com/stocks/competitionSEG2.php?code=NBTX)
+- Nanobiotix SA Peers & Key Competitors - GlobalData : Discover information and data insights on Nanobiotix SA key competitors and market peers. (https://www.globaldata.com/company-profile/nanobiotix-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Nanobiotix : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Nanobiotix : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nanobiotix-FR0011341205-comptes.html)
+- Société NANOBIOTIX : Chiffre d'affaires, statuts, extrait d ... : NANOBIOTIX à PARIS (75012) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/nanobiotix-447521600)
+- Chiffre d'affaires et résultat Nanobiotix, comptes détaillés ... : Consultez les comptes détaillés de la société Nanobiotix. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/nanobiotix-FR0011341205,FR.html)
+- Résultats entreprise NANOBIOTIX, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNANO/)

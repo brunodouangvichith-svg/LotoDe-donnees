@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Goodtech ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Goodtech ASA (0ELH). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/GOODTECH-ASA-5240596/finances-segments/)
+- Goodtech  Industrial Automation & System Integration : Goodtech is one of the Nordic region's leading system integrators making the industry reinvented - every day! (https://goodtech.no/)
+- Goodtech ASA : Comparaison Sectorielle (Machines et ... : 08/10 Goodtech décroche un contrat d’ingénierie, d’approvisionnement et de construction de 240 millions de couronnes norvégiennes MT 22/09 Goodtech ASA remporte un contrat de modernisation ... (https://www.zonebourse.com/cours/action/GOODTECH-ASA-111962854/secteur-consensus/)
+- Goodtech ASA Company Profile  OSLO, OSLO  Competitors ...Goodtech ASA, GOD:OSL profile - FT.com - Financial TimesWhat is : Find company research, competitor information, contact details & financial data for Goodtech ASA of OSLO, OSLO. Get the latest business insights from Dun & Bradstreet. 1 day ago · Goodtech ASA (GOD:OSL) company profile with history, revenue, mergers  (https://www.dnb.com/business-directory/company-profiles.goodtech_asa.f573d4ac3e5b67aee362ecb385a853f7.html)
 
 ## Recherche web : résultats et perspectives
 

@@ -31,7 +31,7 @@ Edison S.p.A. engages in the supply, production, and sale of electric power and 
 |---|---|---|---|---|
 | Chiffre d'affaires | 17,986 | 15,623 | 18,652 | 30,465 |
 | Marge brute | 2,372 | 2,861 | 3,015 | 1,979 |
-| Résultat opérationnel | 823 | 1,249 | 1,536 | 842 |
+| Résultat opérationnel | n/d | n/d | 1,536 | 842 |
 | EBITDA | 1,785 | 2,478 | 2,351 | 1,625 |
 | Résultat net | 240 | 403 | 515 | 151 |
 | Total actif | 12,765 | 13,260 | 13,627 | 17,336 |
@@ -50,7 +50,7 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 | Marge brute | 13.2% | 18.3% | 16.2% | 6.5% |
-| Marge opérationnelle | 4.6% | 8.0% | 8.2% | 2.8% |
+| Marge opérationnelle | n/d | n/d | 8.2% | 2.8% |
 | Marge nette | 1.3% | 2.6% | 2.8% | 0.5% |
 | ROE | 3.7% | 6.2% | 8.0% | 2.7% |
 | Croissance du CA | 15.1% | -16.2% | -38.8% | n/d |
@@ -65,8 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Edison (entreprise) — Wikipédia : Edison S.p.A. est une société italienne spécialisée dans la production et la fourniture d'électricité et de gaz naturel. Elle est contrôlée par Électricité de France (EDF). (https://fr.wikipedia.org/wiki/Edison_(entreprise))
+- Edison SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Edison SpA key competitors and market peers. (https://www.globaldata.com/company-profile/edison-spa/competitors/)
+- Top Edison International (EIX) Competitors 2026  MarketBeat : 23 hours ago · Is Edison International (NYSE:EIX) the best stock in the Electric Utilities industry? Compare EIX to competitors like DTE and PCG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/EIX/competitors-and-alternatives/)
+- Edison SpA, EDNR:MIL profile - FT.com - Financial Times : 23 hours ago · Edison SpA (EDNR:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EDNR:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual financial statements and reports - Edison : Oct 20, 2014 · Access Edison's annual financial statements and reports for comprehensive insights into the company's financial performance and activities. (https://www.edison.it/en/node/1311)
+- Annual Report 2025 - edison.it : Jun 15, 2026 · Edison Who we are Energy Sustainability Innovation Contacts Annual Report 2025 (https://www.edison.it/en/annual-report-2025)
+- Edison - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Edison de 2014 à 2025 Edison S.p.A. est un énergéticien italien basé à Milan. Il est contrôlé par EDF. Il produit de l'électricité dans des centrales hydrauliques, éoliennes, solaires et au gaz. C'est un grand importateur de gaz. Il  (https://companiesmarketcap.com/fr/edison/rapports-annuels/)
+- Financial & Statistical Reports  Edison International : Access a comprehensive annual summary presenting the financial and operating results and financial condition of Edison International and its subsidiaries in statistical and graphic formats. (https://www.edison.com/investors/financial-reports-information/financial-statistical-reports)

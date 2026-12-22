@@ -56,8 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Concurrents de boursedirect.fr - Top sites comme ... - Similarweb : boursedirect.fr, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme boursedirect.fr classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/boursedirect.fr/competitors/)
+- Bourse Direct  Cotations, actualités et analyses boursières : 5 days ago · Découvrez Bourse Direct, leader du courtage en ligne. Tradez en toute confiance avec des outils avancés et des conseils financiers personnalisés. Ouvrez votre compte aujourd'hui ! (https://www.boursedirect.fr/fr/actualites)
+- Cours des actions par marchés / indices - Bourse Direct : Suivez le cours des actions des principaux marchés et indices boursiers. (https://www.boursedirect.fr/fr/marche/actions)
+- Concurrence directe vs indirecte : guide PME avec exemples : Apr 13, 2026 · Concurrence directe et indirecte : définitions et exemples concrets Avant de construire une stratégie commerciale efficace, vous devez comprendre avec précision qui sont vos véritables concurrents. La distinction entre concurrence dire (https://www.initiative-crm.com/lexique/concurrence-directe-indirecte)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Informations financières - Site Corporate de Bourse Direct : Oct 4, 2021 · Chiffre d'affaires du 1er trimestre 2026 318.00 KB Date: 16 avril 2026 Télécharger Résultats annuels 2025 304.95 KB Date: 20 février 2026 Télécharger Chiffre d'affaires 2025 682.86 KB (https://groupe.boursedirect.fr/informations-financieres)
+- Société BOURSE DIRECT : Chiffre d'affaires, statuts, extrait ... : BOURSE DIRECT à PARIS (75001) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/bourse-direct-408790608)
+- Comptes et résultats Bourse Direct : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Bourse Direct : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bourse-direct-FR0000074254-comptes.html)
+- Actualités Rapports annuels - Bourse Direct : 6 days ago · Retrouvez toute l'actualité Rapports annuels, les dernières informations des marchés financiers, les analyses et conseils d'experts sur Bourse Direct. (https://www.boursedirect.fr/fr/actualites/categorie/rapports-annuels)

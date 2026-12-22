@@ -60,8 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Elica  Similarweb : Voir les performances de Elica en septembre 2026, analyser l'état des actions et la situation financière de Elica, découvrir les principaux concurrents de Elica, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/elica.it/)
+- Elica S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-notations/)
+- Elica S.p.A. : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-finances/)
+- Concurrents de elica.com - Top sites comme elica.com  Similarweb : elica.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme elica.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/elica.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports and Presentations - Elica S.p.A. : Oct 30, 2026 · Explore Elica S.p.A.'s financial reports and presentations for insights into the company's performance and strategic direction. (https://investors.elica.com/en/financial-reports-and-presentations/)
+- Elica S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Elica S.p.A. de 2019 à 2025 Pour certaines années, Elica S.p.A. ne publie pas de rapport annuel distinct. Dans ces cas, le rapport intégré ou le document d'enregistrement universel est affiché à la place. (https://companiesmarketcap.com/fr/elica-spa/rapports-annuels/)
+- Société ELICA FRANCE : Chiffre d'affaires, statuts, extrait d ... : Jan 1, 2014 · ELICA FRANCE à NEUILLY-SUR-SEINE (92200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/elica-france-800066417)
+- Résultats entreprise ELICA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ELICA ELC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gELC/)
