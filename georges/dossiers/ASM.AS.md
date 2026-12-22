@@ -66,10 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ASML — Wikipédia : Les principaux concurrents de ASML sont les Japonais Nikon et Canon. ASML est donc particulièrement vulnérable à l'évolution du taux de change du Yen. (https://fr.wikipedia.org/wiki/ASML)
 - ASM International NV (ASM) Comparaison des Concurrents ... : ASM International NV (ASM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/asm-international-nv-ASM/concurrents)
-- ASM International NV (ASMIY) Stock Competitors & Similar ...ASM International NV Peers & Key Competitors - GlobalDataASM : ASM International NV (ASMIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on ASM International NV's key competitors a (https://seekingalpha.com/symbol/ASMIY/peers/comparison)
-- ASM International NV Peers & Key Competitors - GlobalData : Discover information and data insights on ASM International NV's key competitors and market peers. ASM International NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/asm-international-nv/competitors/)
+- ASM International NV (ASM) Publicly Disclosed Competitors ... : ASM International NV (ASM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ASM/competitors)
+- ASM International NV (ASMIY) Stock Competitors & Similar ...ASM International N.V. : Comparaison Sectorielle de la ...AS : ASM International NV (ASMIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Oct 7, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machin (https://seekingalpha.com/symbol/ASMIY/peers/comparison)
+- ASM International N.V. : Comparaison Sectorielle de la ... : Oct 7, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machines avec semi-conducteurs (Technologie) - Performances sectorielles ASM:AMS (https://www.zonebourse.com/cours/action/ASM-INTERNATIONAL-N-V-6312/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 

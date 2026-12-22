@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Air Liquide SA (AI) Comparaison des Concurrents Déclarés ... : Air Liquide SA (AI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/air-liquide-AI/concurrents)
-- Air Liquide – Analyse du groupe et chiffres clés - XerfiLes marques concurrente de Air LiquideTop Air Liquide Competitor : VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. Le panorama des activités 1. Le pôle Gaz et services 1. Les autres activités 1. La répartition géographique des activités 1. Les implantations industrielles LES RESSOURCES H (https://www.xerfi.com/presentationetude/air-liquide-etude-groupe_ent34)
-- Les marques concurrente de Air Liquide : La marque Air Liquide, fondée en 1902 (France), a 510 marques sœurs et 4099 marques concurrentes. Air Liquide est une marque de la société AIR LIQUIDE, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-air-liquide-21152468300-fr0000120073/marques-concurrentes/)
-- Top Air Liquide Competitors and Alternatives  Craft.co : Air Liquide's main competitors include TotalEnergies, Air Products, Linde and Petrol Group. Compare Air Liquide to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/air-liquide/competitors)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Air Liquide résultats 2025 : bénéfice record, dividende +12% : February 21, 2026 - Le chiffre d'affaires du groupe s'élève à 26,94 milliards d'euros en 2025, en léger recul de 0,4 % en données publiées sous l'effet des… 
+- Action Air Liquide : est-ce le moment d’investir fin 2026 ? : November 5, 2026 - Le groupe réalise un chiffre d’affaires de 7,26 milliards d’euros, en progression de 10 % en données publiées et de 4,3 % hors effets de… 
+- L'Air Liquide : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société L'Air Liquide S.A. est de 26.94 Mrd (EUR), en diminution de -0.43%. 
+- Air Liquide : comptes, chiffre d'affaires, résultat net et bilan : November 3, 2026 - Le groupe Air Liquide a publié sur l'exercice 2025 un chiffre d'affaires de 26,94 Md€ (-0,4 % vs 2024). 

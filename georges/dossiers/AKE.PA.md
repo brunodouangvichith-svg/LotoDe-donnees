@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Arkema S.A.  Similarweb : Voir les performances de Arkema S.A. en décembre 2025, analyser l'état des actions et la situation financière de Arkema S.A., découvrir les principaux concurrents de Arkema S.A., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/arkema.com/)
-- Arkema (AKE) Comparaison des Concurrents Déclarés ... : Arkema (AKE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arkema-AKE/concurrents)
-- Arkema competitors — 15 rivals in Specialty Gases, compared ... : Who are Arkema's competitors? Arkema's closest competitors in Specialty Gases are Linde, Air Liquide and SK Specialty; wafergraph tracks 15 rivals in that segment. (https://wafergraph.com/competitors/arkema)
-- Concurrents de arkema.com - Top sites comme arkema.com ... : Les 10 sites les plus performants comme arkema.com en mai 2026 sont classés par leur affinité avec arkema.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/arkema.com/competitors/)
+- Arkema : Comparaison Sectorielle (Produits chimiques de spécialité) par Consensus des Analystes : Comparaison sectorielle Arkema Produits chimiques de spécialité (Matériaux de base) - Performances sectorielles AKE:EPA 
+- Arkema : Chimiste d'avenir  Zonebourse : February 3, 2022 - L’action s’échange à des prix tout à fait cohérent avec le secteur alors que les chiffres clefs des états financiers sont meilleurs que… 
+- Arkema strategy and specialty chemicals, shares on Euronext in a diversified sector landscape : June 29, 2026 - Arkema competes in the European and global specialty chemicals sector alongside companies such as BASF, Solvay and Clariant. 
+- Arkema - Wikipedia : 2 weeks ago - Arkema S.A. is a publicly listed, multi-national manufacturer of specialty materials, headquartered in La Défense, near Paris, France. 
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025  Arkema Global : Feb 26, 2026 · Poursuite de la dynamique avec + 16 % de croissance du chiffre d’affaires par rapport à l’an dernier dans des marchés clés attractifs, tels que les batteries, le sport, l'impression 3D, la santé et les spécialités fluorées (https://www.arkema.com/global/fr/media/newslist/news/global/investorrelations/2026/20260226-arkema-2025-full-year-results/)
-- ARKEMA : RÉSULTATS ANNUELS 2025 : La dynamique observée dans plusieurs marchés clés attractifs au cœur de la stratégie de croissance et d'innovation d'Arkema se confirme avec un chiffre d'affaires en hausse de 16 % en moyenne par rapport à l'an dernier dans les batteries, le sport, l (https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/investorrelations/fr/finance/arkema-communique-de-presse-resultats-t4-2025.pdf)
-- Comptes et résultats Arkema : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Arkema : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/arkema-FR0010313833-comptes.html)
-- Arkema - Rapports annuels - CompaniesMarketCap.com : Arkema S.A. est un groupe français de matériaux de spécialité basé à La Défense. Il fabrique des adhésifs Bostik, des polymères haute performance, des additifs et des résines pour revêtements. (https://companiesmarketcap.com/fr/arkema/rapports-annuels/)
+- ARKEMA : RÉSULTATS ANNUELS 2025 : February 26, 2026 - Chiffre d'affaires · 2 737 · 3 376 · 1 542 · 1 380 · 33 · 9 068 
+- Colombes, le 27 février 2025 ARKEMA : RÉSULTATS ANNUELS 2024 : prenantes. Le Groupe a réalisé un chiffre d’affaires d’environ 9,5 milliards d’euros en 202 4 et est présent dans près de 55 pays avec 21 150 collaborateurs. 
+- Paris La Défense, le 26 février 2026 ARKEMA : RÉSULTATS ANNUELS 2025 : en millions d'euros: Chiffre d'affaires; Adhésifs: 2 737; 3 376; 1 542; 1 380; 33; FY'25: 9 068 
+- ARKEMA : RÉSULTATS ANNUELS 2024  Zonebourse : February 27, 2025 - Le Groupe a réalisé un chiffre d’affaires d’environ 9,5 milliards d’euros en 2024 et est présent dans près de 55 pays avec 21… 

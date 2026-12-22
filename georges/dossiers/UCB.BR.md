@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- UCB (company) - Wikipedia : At this time, UCB was a company focusing on three core areas: pharmaceuticals, chemicals and films. The success of Nootropil made it possible for UCB to build a modern pharmaceutical site in Braine-l'Alleud, south of Brussels. There, UCB developed Zy (https://en.wikipedia.org/wiki/UCB_(company))
-- UCB SA (UNC) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · UCB SA (UNC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/UNC/concurrents)
-- UCB SA (UNC) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of UCB SA (UNC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/UNC/competition)
-- UCB SA Peers & Key Competitors - GlobalData : Discover information and data insights on UCB SA's key competitors and market peers. (https://www.globaldata.com/company-profile/ucb-sa/competitors/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Performance - UCB : UCB is committed to aligning with the Task Force on Climate-related Financial Disclosures (TCFD), an initiative created by the Financial Stability Board. Please find our disclosures as of December 31st, 2022 here. (https://www.ucb.com/investors/performance)
 - Résultats entreprise UCB, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de UCB UCB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-UCB/)
+- Performance - UCB : UCB is committed to aligning with the Task Force on Climate-related Financial Disclosures (TCFD), an initiative created by the Financial Stability Board. Please find our disclosures as of December 31st, 2022 here. (https://www.ucb.com/investors/performance)
 - Comptes et résultats UCB : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'UCB : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ucb-BE0003739530-comptes.html)
 - UCB SA publie ses résultats annuels pour l'exercice clos le ... : Feb 27, 2026 · UCB SA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 7,388 millions d'euros contre... (https://www.zonebourse.com/actualite-bourse/ucb-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdedb8ef22d)

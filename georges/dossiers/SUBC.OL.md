@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Subsea 7 - Wikipedia : Subsea 7 delivers offshore projects and provides services for the energy industry. Subsea7 makes offshore energy transition feasible through working on lower-carbon oil and gas and by providing services for the growth of renewables and other emerging (https://en.wikipedia.org/wiki/Subsea_7)
+- Subsea 7 SA (PK) (SUBCY) Comparaison des Concurrents Déclarés ... : Subsea 7 SA (PK) (SUBCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SUBCY/concurrents)
+- Concurrents de subsea7.com - Top sites comme subsea7.com ... : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de subsea7.com en novembre 2026 est seaway7.com. Le deuxième site le plus similaire à subsea7.com est onesubsea.slb.com, tandis que subseacraft.com complète le p (https://www.similarweb.com/fr/website/subsea7.com/competitors/)
+- Subsea 7 Competitors - Comparably : Subsea 7 competitors include Aker Solutions, Saipem, Whiting-Turner, and Technip. (https://www.comparably.com/companies/subsea-7/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report 2025 - subsea7.com : Chairman’s Statement Subsea7 delivered strong results in 2025, with Group revenue of $7.1 billion, up 4% year-on-year, and Adjusted EBITDA of $1.5 billion, up 36%. (https://www.subsea7.com/en/investors/annual-report-2025.html)
 - Subsea7 Annual Report 2025 : Subsea7 delivered strong results in 2025, with Group revenue of $7.1 billion, up 4% year-on-year, and Adjusted EBITDA of $1.5 billion, up 36%. (https://www.subsea7.com/en/investors/annual-report-2025/annual-report-pdf.html)
+- Résultats entreprise SUBSEA 7, chiffre d'affaires (CA) et ... : Consultez les données financières de SUBSEA 7 0OGK LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/2u0OGK.LQ/)
 - Subsea 7 - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/subsea-7/rapports-annuels/)
-- Subsea7 Annual Report 2025 - ne-cdn.eurolandir.com : Subsea7 delivered strong results in 2025, with Group revenue of $7.1 billion, up 4% year-on-year, and Adjusted EBITDA of $1.5 billion, up 36%. (https://ne-cdn.eurolandir.com/press-releases-attachments./4004083/subsea7-annual-report-2025.pdf)

@@ -58,22 +58,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Investing.com · OEM sector outlook: sentiment and stock pick
 - 2026-12-22 · GuruFocus.com · Stellantis Raises $228 Million as Turnaround Pressure Mounts
 - 2026-12-22 · Motley Fool · Stellantis Has a Secret Weapon in the Electric Vehicle Race
 - 2026-12-22 · Zacks · Rio Tinto Nearly Doubles Stake in McEwen Copper With $228M Deal
 - 2026-12-22 · TIKR · Washington Passes a 15-Year Ban on Chinese Cars, Joint Ventures Included. That’s a Great Shield for GM and Ford
-- 2026-12-22 · Just Auto · Stellantis pulls out of CES 2027 amid cost-cutting drive
 
 ## Recherche web : secteur et parts de marché
 
 - Who are Stellantis’ Top Competitors and Alternatives? : May 18, 2025 · Discover the top competitors of Stellantis and see how they stack up in the global auto industry in terms of innovation and electrification. (https://thebrandhopper.com/brand/who-are-stellantis-top-competitors-and-alternatives/)
+- Stellantis (STLA) Competitors & Peer Comparison  Macroaxis : 22 hours ago · Which stocks compete with Stellantis NV (STLA)? GM, Ford and Renault SA. Stellantis has a market value of $9.7 billion. (https://www.macroaxis.com/competition/STLA)
 - Stellantis N V Market share relative to its competitors, as ... : Oct 22, 2026 · Market share of Stellantis N v relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relat (https://csimarket.com/stocks/competitionSEG2.php?code=STLA)
-- Stellantis (STLA) Competitors & Peer Comparison  Macroaxis : 20 hours ago · Which stocks compete with Stellantis NV (STLA)? GM, Ford and Renault SA. Stellantis has a market value of $9.7 billion. (https://www.macroaxis.com/competition/STLA)
 - Stellantis NV (STLAP) Comparaison des Concurrents Déclarés ... : Stellantis NV (STLAP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/stellantis-nv-STLAP/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats de l’année 2025 - Stellantis : Feb 26, 2026 · AMSTERDAM – Stellantis N.V. a publié ses résultats pour l’année 2025, avec un chiffre d’affaires net de 153,5 milliards d’euros, en baisse de 2 % par rapport à 2024, en raison d’une évolution défavorable des taux de change et de la bai (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/fevrier/resultats-de-l-annee-2025)
-- Stellantis : comptes, chiffre d'affaires, résultat net et bilan : 20 hours ago · Retrouvez les comptes consolidés IFRS de Stellantis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stellantis-nv-NL00150001Q9-comptes.html)
+- Stellantis : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de Stellantis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stellantis-nv-NL00150001Q9-comptes.html)
 - Résultats financiers pour le troisième trimestre de 2026 : Oct 28, 2026 · AMSTERDAM – Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/octobre/resultats-financiers-pour-le-troisieme-trimestre-de-2026)
-- Stellantis présente ses résultats financiers pour l’année 2025 : Feb 26, 2026 · AMSTERDAM - Le 26 février 2026 - Stellantis N.V. a publié ses résultats pour l’année 2025, avec un chiffre d’affaires net de 153,5 milliards d’euros, en baisse de 2 % par rapport à 2024, en raison d’une évolution défavorable des taux d (https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-presente-ses-resultats-financiers-pour-l-annee-2025)
+- Résultats de l’année 2025 - Stellantis : Feb 26, 2026 · AMSTERDAM – Stellantis N.V. a publié ses résultats pour l’année 2025, avec un chiffre d’affaires net de 153,5 milliards d’euros, en baisse de 2 % par rapport à 2024, en raison d’une évolution défavorable des taux de change et de la bai (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/fevrier/resultats-de-l-annee-2025)
+- Stellantis publie ses résultats financiers du 3e trimestre 2026 : Oct 28, 2026 · AMSTERDAM – 28 octobre 2026 — Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-publie-ses-resultats-financiers-du-3e-trimestre-2026)

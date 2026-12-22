@@ -66,13 +66,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Adyen NV (ADYEN) Comparaison des Concurrents Déclarés ... : Adyen NV (ADYEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/adyen-nv-ADYEN/concurrents)
-- Adyen N.V.: Industry and Sector Chart  ADYEN  NL0012969182 ... : Dec 20, 2025 · Adyen N.V.: Industry and sector chart comparison Financial Technology (Fintech) & Infrastructure Stock Adyen N.V.  ADYEN  NL0012969182  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/ADYEN-N-V-44211922/graphics-sector/)
 - Concurrents de adyen.com - Top sites comme adyen.com  Similarweb : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/adyen.com/competitors/)
-- Adyen BV Peers & Key Competitors - GlobalData : Discover information and data insights on Adyen NV's key competitors and market peers. Adyen BV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/adyen-bv/competitors/)
+- Adyen N.V.: Industry and Sector Chart  ADYEN  NL0012969182 ... : Dec 20, 2025 · Adyen N.V.: Industry and sector chart comparison Financial Technology (Fintech) & Infrastructure Stock Adyen N.V.  ADYEN  NL0012969182  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/ADYEN-N-V-44211922/graphics-sector/)
+- Adyen N.V. : Comparaison Sectorielle (Technologie financière ... : Comparaison sectorielle Adyen N.V. Technologie financière (Fintech) - Autres (Technologie) - Performances sectorielles 1N8:SWX (https://www.zonebourse.com/cours/action/ADYEN-N-V-44486791/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Adyen : comptes, chiffre d'affaires, résultat net et bilan : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Adyen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/adyen-NL0012969182-comptes.html)
-- Financials - Adyen : Adyen's financial publications The Adyen way of building an ethical business (https://investors.adyen.com/financials)
-- Annual Report 2025 - Adyen : In its first year, Adyen Uplift reinforced our conviction that intelligence, when applied with discipline and control, consistently delivers stronger outcomes for our customers. This is also how we approach emerging models such as agentic commerce. (https://investors.adyen.com/financials/2025)
-- Adyen publishes 2025 Annual Report : Mar 5, 2026 · Adyen N.V. (AMS: ADYEN) today published its 2025 Annual Report, providing stakeholders insight into its business performance, strategy, and key milestones from the past year. (https://www.adyen.com/press-and-media/adyen-publishes-2025-annual-report)
+- Adyen (AMS ADYEN) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Adyen N.V. est de 2.67 Mrd (EUR), en augmentation de 32.65%. 
+- Adyen N.V.: Prévisions et Estimations des Analystes  ADYEN  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 1 002; 2022: 1 330; 2023: 1 626; 2024: 1 996; 2025: 2 364; 2026: 2 877; 2027: 3 508; 2028: 4… 
+- ADYEN : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires; 2021: 1 001 517; 2022: 1 330 166; 2023: 1 626 061; 2024: 2 014 878; 2025: 2 672 702 
+- Adyen N.V.: Agenda Calendrier Financier et Publications de Résultats  ADYEN  NL0012969182  Zonebourse : Taux de surprise - Chiffre d'affaires - Annuel - Adyen N.V. Adyen N.V.: Agenda, historique des publications de résultats et attentes des analystes… 

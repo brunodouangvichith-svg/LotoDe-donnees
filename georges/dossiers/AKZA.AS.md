@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top AkzoNobel Competitors and Alternatives  Craft.co : AkzoNobel's main competitors include DSM, Sherwin-Williams, BASF Group, LANXESS and PPG Industries. Compare AkzoNobel to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/akzo-nobel/competitors)
+- Akzo Nobel N.V. (AKZOY) Stock Competitors & Similar Stocks ...Akzo Nobel N.V. (AKZOF) Stock Competitors & Similar Stocks : Akzo Nobel N.V. (AKZOY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Akzo Nobel N.V. (AKZOF) key stats comparison: compare with other stocks by metrics: val (https://seekingalpha.com/symbol/AKZOY/peers/comparison)
+- Akzo Nobel N.V. (AKZOF) Stock Competitors & Similar Stocks ...Akzo Nobel NV (AKZA) Publicly Disclosed Competitors ... -  : Akzo Nobel N.V. (AKZOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Akzo Nobel NV (AKZA) key stats comparison - compare competitors by market cap, revenue, (https://seekingalpha.com/symbol/AKZOF/peers/comparison)
+- Akzo Nobel NV (AKZA) Publicly Disclosed Competitors ... - ADVFN : Akzo Nobel NV (AKZA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AKZA/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Financial results archive - AkzoNobel : Financial results archive  AkzoNobel 2020-2024 2019-2010 2009-2000 1999-1990 1989-1980 1979-1969 (https://www.akzonobel.com/en/investors/results-center/financial-results-archive)
-- Comptes et résultats Akzo Nobel : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Akzo Nobel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/akzo-nobel-NL0013267909-comptes.html)
-- Résultats entreprise AKZO NOBEL, chiffre d'affaires (CA) et ... : Consultez les données financières de AKZO NOBEL AKZOF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/3kAKZOF/)
-- Société AKZO NOBEL : Chiffre d'affaires, statuts, extrait d ... : AKZO NOBEL à MONTATAIRE (60160) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/akzo-nobel-784326019)
+- recherche indisponible (No results found.)

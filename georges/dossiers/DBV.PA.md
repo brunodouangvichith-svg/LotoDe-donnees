@@ -1,0 +1,75 @@
+# DBV Technologies S.A. (DBV.PA)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Healthcare
+- Industrie : Biotechnology
+- Pays : France
+- Effectif : 179
+- Devise : EUR
+- Capitalisation : 502,673,120
+- PER (prévu) : -10.711409
+- Cours / valeur comptable : 3.7906518
+- Marge nette : 0.0%
+- Marge opérationnelle : -5577.0%
+- ROE : -205.8%
+- Dette / capitaux propres (%) : 5.047
+- Liquidité générale : 3.241
+- Rendement du dividende (%) : 0.0
+- Bêta : -0.186
+- Plus haut 52 sem. : 4.4
+- Plus bas 52 sem. : 1.358
+
+## Activité (Yahoo Finance)
+
+DBV Technologies S.A., a clinical-stage biopharmaceutical company, engages in the research and development of epicutaneous immunotherapy products in France. Its product pipeline comprising Viaskin Peanut, an immunotherapy product, which has completed Phase 3 clinical trial for the treatment of peanut allergies; and Viaskin Milk which is in Phase 1/2 clinical trial for the treatment of immunoglobulin E (IgE) mediated or cow's milk protein allergy and eosinophilic esophagitis. The company's earlier stage research programs include celiac disease. In addition, the company develops Viaskin technology platform, a platform to potentially treat food allergy. It has a collaboration with Nestlé Health Science to develop MAG1C, a ready-to-use atopy patch test for the diagnosis of non-IgE mediated CMPA in infants and toddlers. DBV Technologies S.A. was incorporated in 2002 and is headquartered in Ch
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | n/d | n/d |
+| Résultat opérationnel | -147 | -117 | -76 | -97 |
+| EBITDA | -139 | -109 | -67 | -83 |
+| Résultat net | -147 | -114 | -73 | -96 |
+| Total actif | 234 | 66 | 183 | 247 |
+| Actif courant | 213 | 44 | 159 | 223 |
+| Passif courant | 58 | 31 | 37 | 30 |
+| Capitaux propres | 169 | 27 | 140 | 194 |
+| Dette brute | 8 | 8 | 7 | 4 |
+| Trésorerie | 194 | 32 | 141 | 209 |
+| Flux d'exploitation | -121 | -104 | -80 | -56 |
+| Free cash flow | -122 | -107 | -80 | -56 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge opérationnelle | n/d | n/d | n/d | n/d |
+| Marge nette | n/d | n/d | n/d | n/d |
+| ROE | -87.1% | -415.9% | -51.9% | -49.5% |
+| Croissance du CA | n/d | n/d | n/d | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-18 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Rise Friday
+- 2026-12-15 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Drop in Tuesday Trading
+- 2026-12-11 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Fall in Friday Trading, Shed Over 3% for Week
+- 2026-12-08 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Decline in Tuesday Trading
+- 2026-12-07 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Rise in Monday Trading
+
+## Recherche web : secteur et parts de marché
+
+- DBV Technologies (DBV) Comparaison des Concurrents Déclarés ... : DBV Technologies (DBV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/dbv-technologies-DBV/concurrents)
+- Concurrents de DBV TECHNOLOGIES - Fourni-Labo : Découvrez les entreprises qui peuvent aussi proposer des prestations de Laboratoires pharmaceutiques, similaires à DBV TECHNOLOGIES. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaust (https://www.fourni-labo.fr/entreprise/dbv-technologies--boulogne-billancourt-500089041/concurrents)
+- Dbv Technologies : secteur d’activité, comparables et ...DBV TECHNOLOGIES Cours Action DBV, Cotation ... - BoursoramaAct : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Le cours de l'action DBV TECHNOLOGIES DBV en temps réel sur  (https://www.abcbourse.com/marches/secteur/DBVp)
+- DBV TECHNOLOGIES Cours Action DBV, Cotation ... - Boursorama : Le cours de l'action DBV TECHNOLOGIES DBV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPDBV/)
+
+## Recherche web : résultats et perspectives
+
+- Informations financières - DBV Technologies : Mar 27, 2026 · DBV Technologies annonce un placement d’ADS pour un montant d’environ 30 millions de Dollars US dans le cadre de son programme At-The-Market (ATM) sur le Nasdaq (https://dbv-technologies.com/fr/investor-overview/informations-financieres/)
+- DBV Technologies publie ses résultats financiers annuels 2025 ... : Mar 26, 2026 · DBV Technologies publie ses résultats financiers annuels 2025 et fait le point sur ses activités. (https://dbv-technologies.com/fr/press_releases/dbv-technologies-publie-ses-resultats-financiers-annuels-2025-et-fait-le-point-sur-ses-activites/)
+- Société DBV TECHNOLOGIES : Chiffre d'affaires, statuts ... : DBV TECHNOLOGIES à CHATILLON (92320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/dbv-technologies-441772522)
+- Résultats entreprise DBV TECHNOLOGIES, chiffre d'affaires (CA ... : Consultez les données financières de DBV TECHNOLOGIES DBV Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPDBV/)

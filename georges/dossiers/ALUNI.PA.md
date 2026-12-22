@@ -1,0 +1,70 @@
+# Unify Group SA (ALUNI.PA)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Communication Services
+- Industrie : Advertising Agencies
+- Pays : France
+- Effectif : 1,194
+- Devise : EUR
+- Capitalisation : 119,388,728
+- PER (12 mois) : 5.957143
+- PER (prévu) : 3.7232144
+- Cours / valeur comptable : 0.8742139
+- Marge nette : 4.3%
+- Marge opérationnelle : 10.4%
+- ROE : 19.5%
+- Dette / capitaux propres (%) : 119.159
+- Liquidité générale : 1.137
+- Rendement du dividende (%) : 0.0
+- Bêta : 0.808
+- Plus haut 52 sem. : 2.105
+- Plus bas 52 sem. : 1.408
+
+## Activité (Yahoo Finance)
+
+Unify Group SA engages in the thematic media business in France. The company offers various content, products, and services to audiences, as well as multi-media and multi-format brands. It also provides brand marketing, such as OTC or event-based advertising services; and performance marketing, including affiliation or programmatic advertising solutions. The company serves advertisers and general public through print, web, social media, TV, podcasts, and events. The company was formerly known as Reworld Media Société Anonyme and changed its name to Unify Group SA in June 2026. Unify Group SA was incorporated in 2001 and is headquartered in Boulogne-Billancourt, France.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 529 | 535 | 549 | 506 |
+| Marge brute | 321 | 327 | 349 | 335 |
+| Résultat opérationnel | 46 | 47 | 48 | 61 |
+| EBITDA | 60 | 60 | 68 | 73 |
+| Résultat net | 17 | 23 | 24 | 43 |
+| Total actif | 644 | 639 | 664 | 652 |
+| Actif courant | 266 | 265 | 298 | 303 |
+| Passif courant | 371 | 387 | 427 | 437 |
+| Capitaux propres | 228 | 213 | 202 | 176 |
+| Dette brute | 178 | 188 | 206 | 216 |
+| Dette nette | 126 | 125 | 108 | 98 |
+| Trésorerie | 52 | 63 | 98 | 118 |
+| Goodwill | 246 | 243 | 234 | 220 |
+| Flux d'exploitation | 35 | 31 | 22 | 30 |
+| Free cash flow | 28 | 23 | 11 | 25 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 60.6% | 61.1% | 63.6% | 66.3% |
+| Marge opérationnelle | 8.7% | 8.8% | 8.8% | 12.0% |
+| Marge nette | 3.2% | 4.4% | 4.4% | 8.5% |
+| ROE | 7.4% | 10.9% | 12.0% | 24.4% |
+| Croissance du CA | -1.0% | -2.7% | 8.6% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- aucune
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (No results found.)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (No results found.)

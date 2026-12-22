@@ -1,0 +1,74 @@
+# Artmarket.com (PRC.PA)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Communication Services
+- Industrie : Internet Content & Information
+- Pays : France
+- Effectif : 50
+- Devise : EUR
+- Capitalisation : 20,287,120
+- Cours / valeur comptable : 0.6581787
+- Marge nette : -4.0%
+- Marge opérationnelle : -6.6%
+- Dette / capitaux propres (%) : 0.006
+- Liquidité générale : 0.301
+- Rendement du dividende (%) : 0.0
+- Bêta : 0.858
+- Plus haut 52 sem. : 5.42
+- Plus bas 52 sem. : 1.98
+
+## Activité (Yahoo Finance)
+
+Artmarket.com provides art market information in France. It also operates a marketplace to buy or sell artworks; and engages in auction sale of Fine Art and NFTs. The company was formerly known as Artprice.com and changed its name to Artmarket.com. Artmarket.com was incorporated in 1997 and is based in Saint-Romain-au-Mont-d'Or, France.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 8 | 8 | 8 | 8 |
+| Marge brute | 3 | 4 | 8 | 8 |
+| Résultat opérationnel | -0 | 1 | 1 | 1 |
+| EBITDA | 1 | 1 | 1 | 1 |
+| Résultat net | 0 | 1 | 1 | 1 |
+| Total actif | 37 | 37 | 43 | 41 |
+| Actif courant | 2 | 16 | 14 | 14 |
+| Passif courant | 1 | 1 | 6 | 5 |
+| Capitaux propres | 31 | 31 | 32 | 31 |
+| Dette brute | 0 | 0 | 1 | 0 |
+| Dette nette | n/d | 0 | n/d | n/d |
+| Trésorerie | 2 | 0 | 3 | 3 |
+| Goodwill | 0 | 1 | 0 | 0 |
+| Flux d'exploitation | n/d | 1 | 1 | 1 |
+| Free cash flow | n/d | 1 | 1 | 1 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 39.8% | 49.7% | 98.7% | 98.6% |
+| Marge opérationnelle | -3.6% | 6.3% | 12.7% | 6.9% |
+| Marge nette | 0.0% | 7.8% | 10.3% | 9.3% |
+| ROE | 0.0% | 2.1% | 2.7% | 2.4% |
+| Croissance du CA | 1.7% | 1.8% | 4.9% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
+- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
+- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
+- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
+- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+
+## Recherche web : résultats et perspectives
+
+- Comptes et résultats Artmarket.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Artmarket.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/artmarket-com-FR0000074783-comptes.html)
+- Résultats entreprise ARTMARKET.COM, chiffre d'affaires (CA ... : Consultez les données financières de ARTMARKET.COM PRC Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPPRC/)
+- Chiffre d'affaires et résultat ArtMarket.com (ex-Artprice.com ... : Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/artmarket-com-ex-artprice-com-FR0000074783,FR.html)
+- Résultats entreprise ARTMARKET.COM, chiffre d'affaires (CA ... : Consultez les données financières de ARTMARKET.COM FR0000074783 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPFR0000074783/)

@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- bioMérieux – Résultats annuels au 31 décembre 2025 : L'EBITDA s'est élevé à 960 millions d'euros, soit 23,6 % du chiffre d'affaires, en hausse organique de 10 % par rapport à 2024, dépassant nettement la croissance organique du chiffre d'affaires et reflétant le renforcement de l'effet de levier opérat (https://www.biomerieux.com/content/dam/biomerieux-com/investor/02---news---reports/2026/fr/communiqu--de-presse/CP-bioMerieux-Resultats-Financiers-2025.pdf)
+- bioMérieux – Résultats annuels au 31 décembre 2025 : Dec 31, 2025 · Le chiffre d’affaires consolidé s’est élevé à 4 070 millions d’euros en 2025, en hausse de 6,2 % en données comparables par rapport aux 3 980 millions d’euros de l’exercice précédent. La croissance publiée s’est établie à +2,3 % sur l’ (https://www.biomerieux.com/corp/fr/journalistes/communiques-de-presse/2025-financial-results.html)
+- Comptes et résultats bioMérieux : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de bioMérieux : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/biomerieux-FR0013280286-comptes.html)
+- bioMérieux S.A. publie ses résultats annuels pour l'exercice ... : Feb 27, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 4 069,8 millions EUR, contre 3 979,9 millions EUR l'année précédente. (https://www.zonebourse.com/actualite-bourse/biomerieux-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cdfde88f22d)

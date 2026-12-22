@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 42,000
 - Devise : USD
-- Capitalisation : 3,236,400,201,728
-- PER (12 mois) : 14.484426
-- PER (prévu) : 8.112533
-- Cours / valeur comptable : 12.168382
+- Capitalisation : 3,238,319,882,240
+- PER (12 mois) : 14.493017
+- PER (prévu) : 8.117344
+- Cours / valeur comptable : 12.1756
 - Marge nette : 62.5%
 - Marge opérationnelle : 66.1%
 - ROE : 117.4%
@@ -59,22 +59,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Yahoo Finance Video · Wall Street weighs the fallout from new AI chip restrictions
+- 2026-12-22 · Yahoo Finance · Nvidia stock sinks 4% as S&P cuts chip giant's credit rating
 - 2026-12-22 · Yahoo Finance · 2026 laid bare the race between the US and China for AI dominance
 - 2026-12-22 · Yahoo Finance Video · Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys
 - 2026-12-22 · Yahoo Finance · Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight
-- 2026-12-22 · Yahoo Finance · Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'
-- 2026-12-22 · Yahoo Finance Video · Why the Tech sell-off may be nothing more than profit-taking
 
 ## Recherche web : secteur et parts de marché
 
-- Nvidia Market share relative to its competitors, as of Q2 2026 - CSIMarket : 5 days ago - …MARKET SHARE 12 Months Ending Q2 2026 MARKET SHARE 12 Months Ending Q1 2026 MARKET SHARE MRQ Q2 2026 MARKET SHARE Q1 2026 Nvidia Corp 45.91% 41.30% 48.57 % 47.30 % Arista Networks inc 1.60% 
-- Nvidia Competitors: Market Share & Financial Comparison - CSIMarket : 2 weeks ago - Intel Corporation · Client Computing and Physical AI Group 49.03 % · Datacenter and AI 44.32 % · Intel Foundry 40.56 % Qualcomm Inc · QCT 85.49 % · QTL 12.85 % · - 
-- Rival firms look to take bites from Nvidia's market share : 1 week ago - Nvidia co-founded and led by Jensen Huang, has more than 76% of the market for AI chips, according to semiconductor analyst… 
-- NVIDIA Competitors - FourWeekMBA : 1 week ago - NVIDIA's 10-K names AMD, Intel and Huawei in GPUs and accelerators; cloud companies such as Alphabet, Amazon and Microsoft that… 
+- Nvidia — Wikipédia : À l'origine axée sur les GPU pour le jeu vidéo, Nvidia a élargi leur utilisation sur d'autres marchés, y compris l' intelligence artificielle (IA), les centres de données et les supercalculateurs. (https://fr.wikipedia.org/wiki/Nvidia)
+- NVIDIA Corporation: Industry and Sector Chart  NVDA ... : 13 hours ago · NVIDIA Corporation provides industry and sector chart comparisons for Semiconductors & Semiconductor Equipment, offering insights into stock performance on Nasdaq. (https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/graphics-sector/)
+- Analyse de NVIDIA par rapport à ses concurrents dans l ... : Aug 21, 2026 · Dans cet article, nous effectuerons une comparaison approfondie de l’industrie en évaluant NVIDIA (NASDAQ: NVDA) par rapport à ses principaux concurrents dans l’industrie des semi-conducteurs... (https://fr.benzinga.com/latest-news/analyse-de-nvidia-par-rapport-a-ses-concurrents-dans-lindustrie-des-semi-conducteurs-et-des-equipements-de-semi-conducteurs/)
+- NVIDIA Corporation (NVDA) Comparaison des Concurrents ... : NVIDIA Corporation (NVDA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/NVDA/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Nvidia Corporation : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires; 2022: 26 914 000; 2023: 26 974 000; 2024: 60 922 000; 2025: 130 497 000; 2026: 215 938 000 
-- Résultats entreprise NVIDIA, chiffre d'affaires (CA) et bilan NVIDIA NVDA NASDAQ - Boursorama : milliers eur: Chiffre d'affaires de l'année; 2022: 24 812 348; 2023: 56 228 080; 2024: 125 303 183; 2025: 182 885 164; 2026: 0 
-- Chiffre d'affaires et résultat Nvidia, comptes détaillés, bilan et compte de résultat NVDA - US67066G1040 - Boursier.com : Bilan en milliers d'euros: Chiffre d'affaires; 2025 01/26 / Bilan en milliers d'euros: 182 885 164; 2024 01/25 / Bilan en milliers d'euros: 125 303 183… 
-- Société Actions NVIDIA - NVDA US67066G1040 - Investir : 215 938 · Profil société de l’action NVIDIA Corp - NVDA - US67066G1040 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués… 
+- NVIDIA Corporation - Financial Reports : NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. (https://investor.nvidia.com/financial-info/financial-reports/)
+- Chiffre d'affaires et résultat Nvidia, comptes détaillés ... : Consultez les comptes détaillés de la société Nvidia. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/nvidia-US67066G1040,US.html)
+- Résultats entreprise NVIDIA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NVIDIA NVDA NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/NVDA/)
+- NVIDIA (NVDA) : chiffre d’affaires et résultats 2017–2026 : Nov 8, 2026 · Chiffre d’affaires, résultats et flux de trésorerie de NVIDIA sur les exercices 2017–2026 : les comptes de ses rapports annuels (10-K), tels que déposés auprès de la SEC, le régulateur boursier américain. (https://www.getinvestiq.com/fr/companies/nvda)

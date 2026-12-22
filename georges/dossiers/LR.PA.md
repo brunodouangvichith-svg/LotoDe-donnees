@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Legrand SA (LRC) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of Legrand SA (LRC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/LRC/competition)
 - Legrand SA (LR) Comparaison des Concurrents Déclarés ... : Legrand SA (LR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/legrand-LR/concurrents)
 - Legrand : analyse du groupe et chiffres clés - Xerfi : Jul 20, 2026 · Il détient des implantations industrielles ou commerciales dans près de 90 pays et compte parmi ses principaux concurrents de grands groupes internationaux tels que ABB, Siemens ou encore Schneider Electric, mais aussi des opérateurs d (https://www.xerfi.com/presentationetude/legrand-etude-groupe_ent60)
 - Top Legrand Competitors and Alternatives  Craft.co : Legrand's main competitors include AEG Power Solutions, Eaton, Schneider Electric, Siemens Global and ABB. Compare Legrand to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/legrand/competitors)
-- Legrand Competitors: Complete List & Market Landscape : The complete competitive landscape for Legrand, including ABB, nVent, Siemens, Schneider Electric, Honeywell Technologies, Vertiv, and Eaton. (https://www.distillintelligence.com/competitors/legrand)
 
 ## Recherche web : résultats et perspectives
 
 - Chiffres clés - États financiers - Legrand : Jun 10, 2026 · Découvrez en quelques chiffres clés l'évolution financière du Groupe Legrand, téléchargez les états financiers du Groupe, visualisez le chiffre d'affa... (https://www.legrand.com/fr/investisseurs-et-actionnaires/chiffres-cles-etats-financiers)
 - Legrand_Communique_Presse_Resultats_Annuels-2025 : Avec une progression cible de son chiffre d’affaires de près de +30% sur 2 ans1, Legrand démontre l’amélioration structurelle de son profil de croissance rentable, et vise de réaliser 15 milliards d’euros de ventes à horizon 2030 avec une marge opéra (https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2025/1Y/Legrand_Communique_Presse_Resultats_Annuels-2025_1770814870.pdf)
-- Comptes et résultats Legrand : chiffre d'affaires, résultat ... : 20 hours ago · Retrouvez les comptes consolidés IFRS de Legrand : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/legrand-FR0010307819-comptes.html)
+- Comptes et résultats Legrand : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Legrand : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/legrand-FR0010307819-comptes.html)
 - Résultats entreprise LEGRAND, chiffre d'affaires (CA) et ... : Consultez les données financières de LEGRAND LR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPLR/)

@@ -1,0 +1,70 @@
+# Futebol Clube do Porto - Futebol, S.A.D. (FCP.LS)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Communication Services
+- Industrie : Entertainment
+- Pays : Portugal
+- Effectif : 628
+- Devise : EUR
+- Capitalisation : 56,699,748
+- Cours / valeur comptable : -0.6147841
+- Marge nette : 24.8%
+- Marge opérationnelle : -25.9%
+- Liquidité générale : 0.462
+- Rendement du dividende (%) : 0.0
+- Bêta : 0.362
+- Plus haut 52 sem. : 3.88
+- Plus bas 52 sem. : 2.5
+
+## Activité (Yahoo Finance)
+
+Futebol Clube do Porto - Futebol, S.A.D., together with its subsidiaries, participates in professional football competitions, and the sporting events promotion and organization in Portugal. It also engages in the image rights, sponsoring, merchandising, and products licensing activities; production, editing, and marketing of multimedia material, as well as Internet, periodical, and non-periodical publications; and sport equipment management and operation business, as well as insurance broking activities. In addition, the company organizes and sells travel and tour packages; and ticket sales, as well as represents travel agencies and tourism. Further, it is involved in the concept, design, development, production, direction, promotion, marketing, acquisition, exploration rights, recording, distribution, and dissemination of works and audiovisual programs, multimedia, television, video, ci
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2026 | 2025 | 2024 | 2023 |
+|---|---|---|---|---|
+| Marge brute | 140 | 140 | 166 | 158 |
+| Résultat opérationnel | -75 | -29 | -20 | -33 |
+| EBITDA | -22 | 5 | 12 | 14 |
+| Résultat net | -26 | 39 | -21 | -48 |
+| Total actif | 523 | 509 | 407 | 356 |
+| Actif courant | 112 | 153 | 59 | 125 |
+| Passif courant | 270 | 184 | 302 | 290 |
+| Capitaux propres | -119 | -98 | -198 | -217 |
+| Dette brute | 253 | 278 | 255 | 315 |
+| Dette nette | 229 | 254 | 244 | 284 |
+| Trésorerie | 20 | 18 | 4 | 20 |
+| Goodwill | 0 | 0 | 0 | 2 |
+| Free cash flow | -110 | -138 | -26 | -70 |
+
+Ratios calculés :
+
+| | 2026 | 2025 | 2024 | 2023 |
+|---|---|---|---|---|
+| ROE | 22.0% | -40.2% | 10.7% | 22.0% |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
+- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
+- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
+- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
+- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
+
+## Recherche web : secteur et parts de marché
+
+- Futebol Clube do Porto - Futebol, SAD : Sector performance ... : Sector comparison Futebol Clube do Porto - Futebol, SAD Professional Sports Venues (Consumer Cyclicals) - Sector performance FCP:ELI (https://www.marketscreener.com/quote/stock/FUTEBOL-CLUBE-DO-PORTO-FU-5791/sector/)
+- Futebol Clube do Porto - Futebol, SAD: Sector comparison of ... : May 22, 2018 · Professional Sports Venues Stock Market Equities FCP Stock 0MSQ Stock Sector Futebol Clube do Porto - Futebol, SAD Financial comparisons (https://www.marketscreener.com/quote/stock/FUTEBOL-CLUBE-DO-PORTO-FU-5240733/sector-finances/)
+- Futebol Clube do Porto - Futebol, SAD : Comparaison ... : Comparaison sectorielle Futebol Clube do Porto - Futebol, SAD Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles FCPu: (https://www.zonebourse.com/cours/action/FUTEBOL-CLUBE-DO-PORTO-FU-111962900/secteur-finances/)
+- Fc Do Porto (FCP) Comparaison des Concurrents Déclarés ... : Fc Do Porto (FCP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fc-do-porto-FCP/concurrents)
+
+## Recherche web : résultats et perspectives
+
+- Futebol Clube do Porto - Futebol, S.A.D. (ELI:FCP) Financials ... : 1 day ago · Financials overview for Futebol Clube do Porto - Futebol, S.A.D. (ELI:FCP) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/eli/FCP/financials/)
+- Futebol Clube do Porto : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Futebol Clube do Porto : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fut-clube-porto-PTFCP0AM0008-comptes.html)
+- Futebol Clube do Porto Investor Relations — Annual Reports ... : Jun 30, 2026 · Futebol Clube do Porto investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/futebol-clube-porto/)
+- FC Porto - Notícias - Destaques do Relatório e Contas : Oct 8, 2026 · O Relatório e Contas da SAD do FC Porto referente ao exercício financeiro 2025/26 pode ser consultado nesta ligação. (https://www.fcporto.pt/pt/noticias/20261008-pt-destaques-do-relatorio-e-contas)

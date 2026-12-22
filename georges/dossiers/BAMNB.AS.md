@@ -1,0 +1,79 @@
+# Koninklijke BAM Groep nv (BAMNB.AS)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Industrials
+- Industrie : Engineering & Construction
+- Pays : Netherlands
+- Effectif : 13,500
+- Devise : EUR
+- Capitalisation : 3,734,828,544
+- PER (12 mois) : 15.802197
+- PER (prévu) : 12.238298
+- Cours / valeur comptable : 3.8072546
+- Marge nette : 3.3%
+- Marge opérationnelle : 3.6%
+- ROE : 25.3%
+- Dette / capitaux propres (%) : 42.39
+- Liquidité générale : 0.973
+- Rendement du dividende (%) : 2.19
+- Bêta : 0.649
+- Plus haut 52 sem. : 14.42
+- Plus bas 52 sem. : 8.135
+
+## Activité (Yahoo Finance)
+
+Koninklijke BAM Groep nv, together with its subsidiaries, provides products and services in the construction and property and civil engineering sectors in the Netherlands, the United Kingdom, Ireland, Germany, Belgium, and internationally. The company designs, builds, and maintains sustainable buildings, homes, and infrastructure for public and private clients. It is also involved in the development and construction of property; and operation of maintenance and service contracts. Koninklijke BAM Groep nv was founded in 1869 and is headquartered in Bunnik, the Netherlands.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 7,040 | 6,455 | 6,270 | 6,618 |
+| Marge brute | 1,935 | 1,757 | 1,703 | 1,737 |
+| Résultat opérationnel | 207 | 123 | 150 | 112 |
+| EBITDA | 412 | 218 | 319 | 305 |
+| Résultat net | 211 | 82 | 175 | 180 |
+| Total actif | 4,102 | 3,891 | 3,932 | 3,819 |
+| Actif courant | 2,727 | 2,600 | 2,576 | 2,576 |
+| Passif courant | 2,780 | 2,659 | 2,667 | 2,693 |
+| Capitaux propres | 958 | 896 | 920 | 811 |
+| Dette brute | 382 | 323 | 296 | 227 |
+| Trésorerie | 667 | 542 | 494 | 568 |
+| Goodwill | 322 | n/d | 319 | 316 |
+| Flux d'exploitation | 345 | 257 | 106 | -196 |
+| Free cash flow | 244 | 172 | 21 | -290 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 27.5% | 27.2% | 27.2% | 26.2% |
+| Marge opérationnelle | 2.9% | 1.9% | 2.4% | 1.7% |
+| Marge nette | 3.0% | 1.3% | 2.8% | 2.7% |
+| ROE | 22.0% | 9.2% | 19.0% | 22.2% |
+| Croissance du CA | 9.1% | 2.9% | -5.3% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-02 · Simply Wall St. · BAM (ENXTAM:BAMNB) Stock Still Looks Cheap Following Its Huge Three Year Run
+- 2026-11-03 · Simply Wall St. · Is Koninklijke BAM Groep (ENXTAM:BAMNB) Still A Bargain After Its 40% Stake Deal?
+- 2026-10-16 · Simply Wall St. · BAM (ENXTAM:BAMNB) Stock Looks Cheap Even After A Huge Rerating
+- 2026-08-01 · GuruFocus.com · Koninklijke Bam Groep NV (STU:BGPA) (H1 2026) Earnings Call Highlights: EBITDA Surges 36% as ...
+- 2026-05-06 · Simply Wall St. · Top European Dividend Stocks To Consider In May 2026
+
+## Recherche web : secteur et parts de marché
+
+- Royal BAM Group NV (BAMNB) Publicly Disclosed Competitors ... : Royal BAM Group NV (BAMNB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BAMNB/competitors)
+- Koninklijke Bam Groep NV (PK) (KBAGF) Publicly Disclosed ... : 1 day ago · Koninklijke Bam Groep NV (PK) (KBAGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/KBAGF/competitors)
+- Top Royal BAM Group Competitors and Alternatives  Craft.co : Royal BAM Group's main competitors include Sweco Nederland, Consolidated Contractors, Orascom Construction, Ballast Nedam and VolkerWessels. Compare Royal BAM Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/royal-bam/competitors)
+- Royal BAM Group NV (BAMNB) Comparaison des Concurrents ... : Sep 17, 2026 · Royal BAM Group NV (BAMNB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/royal-bam-group-nv-BAMNB/concurrents)
+
+## Recherche web : résultats et perspectives
+
+- Résultats entreprise KON BAM GROEP, chiffre d'affaires (CA ... : Consultez les données financières de KON BAM GROEP BAMNB Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rABAMNB/)
+- Downloads - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/downloads)
+- Koninklijke BAM Groep nv (AMS:BAMNB) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Koninklijke BAM Groep nv (AMS:BAMNB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/BAMNB/revenue/)
+- Royal BAM Group : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Royal BAM Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bam-groep-kon-NL0000337319-comptes.html)
