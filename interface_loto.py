@@ -378,7 +378,7 @@ class Gestionnaire(BaseHTTPRequestHandler):
             elif url.path == "/api/grilles":
                 self.json(comparer_grilles.comparer())
             elif url.path == "/api/simulation":
-                self.json(simulation_grilles.simuler(2026))
+                self.json(simulation_grilles.simuler())
             elif url.path == "/api/reseau":
                 if not apprentissage.MEMOIRE.exists():
                     self.json({"erreur": "Lancez d'abord : py -X utf8 apprentissage.py"}, 503)

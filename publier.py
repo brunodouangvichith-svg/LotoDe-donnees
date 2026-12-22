@@ -44,7 +44,7 @@ for x in sorted(em):
             print("ignoré", x, g, e)
 
 for nom, f in {
-    "simulation": lambda: app.simulation_grilles.simuler(2026),
+    "simulation": lambda: app.simulation_grilles.simuler(),
     "reseau": lambda: json.loads(app.apprentissage.MEMOIRE.read_text(encoding="utf-8")),
     "euromillions": app.donnees_euromillions,
     "semaine": app.semaine_propice,

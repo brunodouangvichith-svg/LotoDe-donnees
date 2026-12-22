@@ -43,11 +43,12 @@ def hasard() -> tuple[float, dict[str, float]]:
     return 25 / 49, probas
 
 
-def simuler(annee: int) -> dict:
+def simuler(annee: int | None = None) -> dict:
     with CSV.open(encoding="utf-8-sig", newline="") as f:
         # Tirages principaux seulement : le 2e tirage n'a pas de numéro Chance.
         tirages = [t for t in csv.DictReader(f, delimiter=";")
                    if t["date"] >= DEBUT_FORMULE and t["numero_chance"]]
+    annee = annee or int(max(t["date"] for t in tirages)[:4])   # par défaut : l'année du dernier tirage
     apprentissage = [t for t in tirages if t["date"] < f"{annee}-01-01"]
     essai = [t for t in tirages if t["date"][:4] == str(annee)]
     if not apprentissage or not essai:
@@ -112,5 +113,5 @@ def main(annee: int) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--annee", type=int, default=2026, help="Année jouée")
+    parser.add_argument("--annee", type=int, help="Année jouée (par défaut : celle du dernier tirage)")
     main(parser.parse_args().annee)
