@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Royal BAM Group NV (BAMNB) Publicly Disclosed Competitors ... : Royal BAM Group NV (BAMNB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BAMNB/competitors)
-- Koninklijke Bam Groep NV (PK) (KBAGF) Publicly Disclosed ... : 1 day ago · Koninklijke Bam Groep NV (PK) (KBAGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/KBAGF/competitors)
 - Top Royal BAM Group Competitors and Alternatives  Craft.co : Royal BAM Group's main competitors include Sweco Nederland, Consolidated Contractors, Orascom Construction, Ballast Nedam and VolkerWessels. Compare Royal BAM Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/royal-bam/competitors)
 - Royal BAM Group NV (BAMNB) Comparaison des Concurrents ... : Sep 17, 2026 · Royal BAM Group NV (BAMNB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/royal-bam-group-nv-BAMNB/concurrents)
+- Koninklijke Bam Groep NV (PK) (KBAGF) Publicly Disclosed ... : 1 day ago · Koninklijke Bam Groep NV (PK) (KBAGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/KBAGF/competitors)
+- Koninklijke BAM Groep nv: 4 Markets, 3 Segments, 2 Routes : Sep 2, 2026 · In that part of the market, Koninklijke BAM Groep competitor comparison with BAM Groep vs Heijmans, BAM Groep vs VolkerWessels, and BAM Groep vs Dura Vermeer is shaped less by brand and more by cost, capacity, and execution. (https://valuechainanalysis.com/blogs/company-ecosystem-competition/bam)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise KON BAM GROEP, chiffre d'affaires (CA ... : Consultez les données financières de KON BAM GROEP BAMNB Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rABAMNB/)
 - Downloads - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/downloads)
-- Koninklijke BAM Groep nv (AMS:BAMNB) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Koninklijke BAM Groep nv (AMS:BAMNB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/BAMNB/revenue/)
+- Résultats entreprise KON BAM GROEP, chiffre d'affaires (CA ... : Consultez les données financières de KON BAM GROEP BAMNB Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rABAMNB/)
 - Royal BAM Group : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Royal BAM Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bam-groep-kon-NL0000337319-comptes.html)
+- Home - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/)

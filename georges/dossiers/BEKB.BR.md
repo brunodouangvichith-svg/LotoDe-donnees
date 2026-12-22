@@ -68,13 +68,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Bekaert - Wikipedia : N.V. Bekaert S.A. (Euronext Brussels: BEKB) is a global company with headquarters in Belgium, employing 28,000 people worldwide. Its primary business is steel wire transformation and coatings. (https://en.wikipedia.org/wiki/Bekaert)
+- Bekaert Competitors: Complete List & Market Landscape : The complete competitive landscape for Bekaert, including ArcelorMittal, Sika, voestalpine, Kiswire, Nippon Steel, and Hyosung Advanced Materials. (https://www.distillintelligence.com/competitors/bekaert)
+- NV Bekaert SA (BEKAY) Stock Competitors & Similar Stocks ...NV Bekaert SA Peers & Key Competitors - GlobalDataBekaert’s  : NV Bekaert SA (BEKAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on NV Bekaert SA's key competitors and market peer (https://seekingalpha.com/symbol/BEKAY/peers/comparison)
 - NV Bekaert SA Peers & Key Competitors - GlobalData : Discover information and data insights on NV Bekaert SA's key competitors and market peers. (https://www.globaldata.com/company-profile/nv-bekaert-sa/competitors/)
-- NV Bekaert SA (BEKAY) Stock Competitors & Similar Stocks ...NV Bekaert SA (BEKSF) Stock Competitors & Similar Stocks ... : NV Bekaert SA (BEKAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. NV Bekaert SA (BEKSF) key stats comparison: compare with other stocks by metrics: valuati (https://seekingalpha.com/symbol/BEKAY/peers/comparison)
-- NV Bekaert SA (BEKSF) Stock Competitors & Similar Stocks ...Bekaert’s Competitors, Revenue, Number of Employees ... - Ow : NV Bekaert SA (BEKSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Bekaert is a Belgium-based industrial company that manufactures products such as exhaust  (https://seekingalpha.com/symbol/BEKSF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Financial results - Bekaert.com : Jan 21, 2026 · Bekaert successfully completes €250 million ESG-linked financing transaction 13 May 2026 (https://www.bekaert.com/en/about-us/news-room/financial-results)
-- Comptes et résultats Bekaert : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Bekaert : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bekaert-BE0974258874-comptes.html)
-- NV BEKAERT SA (0405.388.536) : Chiffre d'affaires & dirigeants : Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour des application (https://www.pappers.be/fr/company/nv-bekaert-sa-0405388536)
-- NV Bekaert (EBR:BEKB) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for NV Bekaert SA (EBR:BEKB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/BEKB/revenue/)
+- recherche indisponible (No results found.)

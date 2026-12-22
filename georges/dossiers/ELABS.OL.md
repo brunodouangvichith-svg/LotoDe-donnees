@@ -64,10 +64,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Elliptic Laboratories ASA: Actionnaires Dirigeants et Profil ... : Dec 3, 2026 · L'entreprise cible les marchés des smartphones, des ordinateurs portables, de l'IoT et de l'automobile. (https://www.zonebourse.com/cours/action/ELLIPTIC-LABORATORIES-ASA-113902294/societe/)
-- Elliptic Laboratories ASA (OSL:ELABS) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Elliptic Laboratories ASA (OSL:ELABS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ELABS/revenue/)
-- Action Elliptic Laboratories ASA  Cours ELABS Bourse Oslo ...Top 10 Elliptic Alternatives & Competitors in December 2026 : Jul 14, 2023 · Elliptic Laboratories ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Elliptic Laboratories ASA  ELABS ... The best Elliptic alternatives in December 202 (https://www.zonebourse.com/cours/action/ELLIPTIC-LABORATORIES-ASA-113902294/)
-- Top 10 Elliptic Alternatives & Competitors in December 2026  G2 : The best Elliptic alternatives in December 2026: DFNS, Chainalysis KYT, and Ciphertrace Platform. Compare verified reviews, pricing, and features. (https://www.g2.com/products/elliptic/competitors/alternatives)
+- Elliptic Laboratories ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Elliptic Laboratories ASA Système d'exploitation (Technologie) - Performances sectorielles ELABS: (https://www.zonebourse.com/cours/action/ELLIPTIC-LABORATORIES-ASA-113902294/secteur-valorisation/)
+- Elliptic Laboratories ASA: Prévisions et Estimations des ... : 4 days ago · Elliptic Laboratories ASA : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la valeur ... (https://www.zonebourse.com/cours/action/ELLIPTIC-LABORATORIES-ASA-113902294/finances/)
+- Elliptic Labs Asa Company Profile — SWOT, Financials & Market ... : Elliptic Labs Asa is profiled as a key player in 5+ market research reports spanning Electronics and Semiconductors. Explore the reports below to see how Elliptic Labs Asa is positioned against competitors. (https://www.marketresearchintellect.com/fr/companies/elliptic-labs-asa/)
+- Elliptic Laboratories ASA, ELABS:OSL profile - FT.com : 4 days ago · Elliptic Laboratories ASA (ELABS:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ELABS:OSL)
 
 ## Recherche web : résultats et perspectives
 

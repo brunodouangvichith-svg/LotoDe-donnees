@@ -66,11 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Caltagirone Editore - Annual Reports - CompaniesMarketCap.com : Caltagirone Editore Annual Reports from 2003 to 2025 (https://companiesmarketcap.com/caltagirone-editore/annual-reports/)
-- Caltagirone Annual Report 2025 : Apr 2, 2026 · Gruppo Caltagirone Editore Il Gruppo Caltagirone Editore prosegue le iniziative di valorizzazione delle versioni multimediali e di miglioramento delle attività internet, finalizzate ad incrementare i nuovi flussi di pubblicità e ad acqu (https://financialfilings.com/filings/caltagirone/annual-report/2026/33171969/)
+- Caltagirone Editore Investor Relations — Annual Reports ... : Dec 31, 2025 · Caltagirone Editore investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/caltagirone-edit/)
 - Financial statements and reports - Caltagirone Editore : Interim report at september 30, 2008 Half year interim report 2008 Interim report at march 31, 2008 Annual report 2008 (https://www.caltagironeeditore.com/en/investors/financial-statements-and-reports/)
 - Financial statements and reports Archivi - Caltagirone S.p.A. : Relazione del Consiglio di Amministrazione sulla Gestione del Gruppo al 31 Marzo 2000 (https://www.caltagironespa.it/investors/bilanci-e-relazioni-en/?lang=en)

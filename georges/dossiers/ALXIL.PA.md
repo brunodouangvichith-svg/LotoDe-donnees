@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Les marques concurrente de XILAM : La marque XILAM, fondée en 1995 (France), a 15 marques sœurs et 3043 marques concurrentes. XILAM est une marque de la société Xilam Animation, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0004034072. XILAM fait partie du sec (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-xilam-40000000943-fr0004034072/marques-concurrentes/)
+- Reports – Xilam animation : FY Financial Report L’admission des actions ordinaires de la société XILAM ANIMATION sur le marché Euronext Growth 17 September 2025 Half Year Financial Report First-half financial report 2025 15 October 2025 Financial presentations (https://xilam.com/en/reports/)
+- Xilam Animation : secteur d’activité, comparables et ... : Xilam Animation et son secteur Médias : comparaison avec 55 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ALXILp)
+- Marques sœurs de XILAM : La marque XILAM, fondée en 1995 (France), fait partie de notre Top notoriété web Médias diversifiés, a 15 marques sœurs et 3053 marques concurrentes. XILAM est une marque de la société Xilam Animation, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-xilam-40000000943-fr0004034072/autres-marques-xilam-animation/)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués financiers – Xilam animation : Xilam Animation conclut un contrat avec Disney pour la production d’une série d’animation Chip ‘n’ Dale, d’après les deux célèbres personnages du catalogue Disney. Cette série est destinée à sa nouvelle plateforme Disney+. (https://xilam.com/communiques-financiers/)
 - Reports – Xilam animation : FY Financial Report L’admission des actions ordinaires de la société XILAM ANIMATION sur le marché Euronext Growth 17 September 2025 Half Year Financial Report First-half financial report 2025 15 October 2025 Financial presentations (https://xilam.com/en/reports/)
+- Communiqués financiers – Xilam animation : Xilam Animation conclut un contrat avec Disney pour la production d’une série d’animation Chip ‘n’ Dale, d’après les deux célèbres personnages du catalogue Disney. Cette série est destinée à sa nouvelle plateforme Disney+. (https://xilam.com/communiques-financiers/)
 - Xilam Animation : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Xilam Animation : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/xilam-animation-FR0004034072-comptes.html)
-- Chiffre d'affaires et résultat Xilam Animation, comptes ... : Consultez les comptes détaillés de la société Xilam Animation. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/xilam-animation-FR0004034072,FR.html)
+- Résultats entreprise XILAM ANIMATION, chiffre d'affaires (CA ... : Consultez les données financières de XILAM ANIMATION ALXIL Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALXIL/)

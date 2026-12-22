@@ -63,14 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Euroapi SA (EAPI) Publicly Disclosed Competitors Comparison ... : Euroapi SA (EAPI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EAPI/competitors)
-- Euroapi SA (EAPI) Comparaison des Concurrents Déclarés ... : Euroapi SA (EAPI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/euroapi-EAPI/concurrents)
-- Top EUROAPI Competitors and Alternatives  Craft.co : EUROAPI's main competitors include GSK, Shanghai Medicilon, Hubei Guangji Pharmaceutical and Wuhan Xianlu Pharmaceutical Technology. Compare EUROAPI to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/euroapi/competitors)
-- Euroapi : secteur d’activité, comparables et performances ...EUROAPI - Investor relationsSociété EUROAPI (890974413) : C : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/EAPIp)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers - EUROAPI : Les résultats annuels 2022 ont été présentés par la direction lors d'un webcast audio en direct avec la communauté financière, le 8 mars 2023. La présentation a été suivie d'une séance de questions-réponses. (https://www.euroapi.com/fr/investisseurs/publications-et-evenements/resultats-financiers)
 - EUROAPI_CommuniquÃ© de presse_20260303 : Malgré une croissance des ventes de prostaglandines liées au traitement du glaucome et à la santé animale, le chiffre d’affaires des molécules hautement actives est en recul en raison de l’achèvement de deux projets CDMO en phase précoce et de l’inte (https://www.euroapi.com/sites/default/files/2026-03/euroapi_communique-de-presse_-resultats-annuels-2025.pdf)
 - Comptes et résultats EuroAPI : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'EuroAPI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/euroapi-FR0014008VX5-comptes.html)
-- Résultats entreprise EUROAPI, chiffre d'affaires (CA) et ... : Consultez les données financières de EUROAPI EAPI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPEAPI/)
+- Euroapi (EAPI.PA) Annual Report, Segments & Filings : Euroapi (EAPI.PA) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/eapi-pa/annual-report/)

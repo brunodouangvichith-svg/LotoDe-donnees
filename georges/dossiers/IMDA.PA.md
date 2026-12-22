@@ -66,13 +66,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - immobiliere-dassault - Chiffres Clés : Jun 30, 2026 · Accueil  Mentions légales et confidentialité  Contacts  © 2026 immobiliere-dassault Retour en haut (https://immobiliere-dassault.com/fr/investisseurs/chiffres-cles.html)
-- Société IMMOBILIERE DASSAULT SA : Chiffre d ... - Pappers : IMMOBILIERE DASSAULT SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/immobiliere-dassault-sa-783989551)
 - Secteur Immobilière Dassault SA - Zonebourse.com : Nov 13, 2026 · Comparaison sectorielle Immobilière Dassault SA Sociétés de placement immobilier diversifié (Immobilier) - Performances sectorielles IMDA:EPA (https://www.zonebourse.com/cours/action/IMMOBILIERE-DASSAULT-SA-5311/secteur/)
-- immobiliere-dassault - Accueil : Immobilière Dassault, un patrimoine de qualité, équilibré, concentré sur Paris Centre et Première Couronne. (https://immobiliere-dassault.com/fr/)
+- Immobilière Dassault – Groupe Dassault : Soutenu par un actionnariat majoritairement familial, l'Immobilière Dassault met en oeuvre une politique à caractère durable, axée sur la valorisation de son patrimpine de grande qualité et une politique sélective d'acquisitions dans le prime parisie (https://dassault.fr/filiale/immobiliere-dassault)
+- Société IMMOBILIERE DASSAULT SA : Chiffre d ... - Pappers : IMMOBILIERE DASSAULT SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/immobiliere-dassault-sa-783989551)
 
 ## Recherche web : résultats et perspectives
 
 - Immobilière Dassault : comptes, chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Immobilière Dassault : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/immob-dassault-FR0000033243-comptes.html)
-- immobiliere-dassault - Communiqués de presse : Mar 4, 2026 · 26-Mar-2019 - 19h09 Mise à disposition du Document de référence 2018 18-Mar-2019 - 17h45 Résultats annuels 2018 06-Fév-2019 - 18h45 Revenus locatifs du T4 2018 en hausse de +6,52% à 4,3 M€ 09-Jan-2019 - 17h45 Bilan semestriel du contrat (https://immobiliere-dassault.com/fr/investisseurs/communiques-de-presse.html)
 - immobiliere-dassault - Chiffres Clés : Jun 30, 2026 · Accueil  Mentions légales et confidentialité  Contacts  © 2026 immobiliere-dassault Retour en haut (https://immobiliere-dassault.com/fr/investisseurs/chiffres-cles.html)
+- immobiliere-dassault - Résultats annuels 2025 : Mar 4, 2026 · Immobilière Dassault Investisseurs Communiqués de presse 2026 Résultats annuels 2025 Détails Publié le : 04-Mar-2026 - 18h00 Résultats annuels 2025 (https://immobiliere-dassault.com/fr/investisseurs/communiques-de-presse/61-2026/521-resultats-annuels-2025.html)
 - Société IMMOBILIERE DASSAULT SA : Chiffre d'affaires, statuts ... : IMMOBILIERE DASSAULT SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/immobiliere-dassault-sa-783989551)

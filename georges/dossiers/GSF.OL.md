@@ -65,13 +65,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse Grieg Seafood ASA de la part de marché pour février 2026 : Voir les performances de Grieg Seafood ASA en février 2026, analyser l'état des actions et la situation financière de Grieg Seafood ASA, découvrir les principaux concurrents de Grieg Seafood ASA, son empreinte numérique et bien plus encore - Cliquez  (https://www.similarweb.com/fr/company/griegseafood.com/)
+- Top Grieg Seafood Competitors and Alternatives  Craft.co : Grieg Seafood's main competitors include Bakkafrost, Austevoll Seafood, Leroy Seafood Group and SalMar. Compare Grieg Seafood to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/grieg-seafood/competitors)
 - Grieg Seafood ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Grieg Seafood ASA Aquaculture (Consommation non cyclique) - Performances sectorielles GSF: (https://www.zonebourse.com/cours/action/GRIEG-SEAFOOD-ASA-1413163/secteur-valorisation/)
 - Grieg Seafood ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Grieg Seafood ASA Aquaculture (Consommation non cyclique) - Performances sectorielles GSF: (https://www.zonebourse.com/cours/action/GRIEG-SEAFOOD-ASA-1413163/secteur-finances/)
-- Top Grieg Seafood Competitors and Alternatives  Craft.co : Grieg Seafood's main competitors include Bakkafrost, Austevoll Seafood, Leroy Seafood Group and SalMar. Compare Grieg Seafood to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/grieg-seafood/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Reports & presentations - Grieg Seafood : Aug 27, 2026 · Reports & presentations Being listed on the Oslo Stock Exchange come with the requirement to report financial information half-yearly. Grieg Seafood has chosen to share its financial results on a quarterly basis. (https://investor.griegseafood.com/reports-&-presentations)
 - Results - Grieg Seafood : Get an overview of financial key performance figures for the Grieg Seafood Group and our farming regions. (https://investor.griegseafood.com/results)
-- Grieg Seafood 2026 filings — annual reports & disclosures : All 78 regulatory filings released by Grieg Seafood in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/grieg-seafood/2026/)
 - Grieg Seafood Annual Report 2025 - Grieg Seafood ASA… (ZIP) : Mar 27, 2026 · Grieg Seafood ASA is the holding company of the farming and sales operations in the Grieg Seafood Group. Total operating income for the year ended at NOK 276 million in 2025, up NOK 4 million compared to NOK 271 million in 2024. (https://financialfilings.com/filings/grieg-seafood/annual-report/2026/33054361/)
+- Grieg Seafood ASA (GRGSF) Financials - The Wall Street Journal : Nov 17, 2026 · View the latest Grieg Seafood ASA (GRGSF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/grgsf/financials/income-statement/annual)

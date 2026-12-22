@@ -73,7 +73,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financials / AGM Publications - Envipco : As the innovation leader in the Reverse Vending industry, Envipco has been revolutionising deposit return scheme technology. Working with our partners across the globe, we deliver tailor-made solutions for any size customer – from the local corner st (https://www.envipco.com/investors/financials-agm-publications)
-- Comptes et résultats Envipco : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Envipco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/envipco-NL0015000GX8-comptes.html)
-- Envipco Holding N.V. -Annual Report 2025 - financialfilings.com : Jul 11, 2026 · Envipco Holding N.V. is the parent of operating subsidiaries across Europe and North America, covering manufacturing, assembly, distribution and service activities. (https://financialfilings.com/filings/envipco-holding-nv/annual-report/2026/49298178/)
-- Investor relations - Envipco : Stay updated with our press releases, featuring Envipco’s latest updates on business developments, financial results, and technological advancements. Stay updated about the latest summary or access to the company's financial performance for the most  (https://www.envipco.com/investor-relations)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

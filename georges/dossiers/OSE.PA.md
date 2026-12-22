@@ -55,14 +55,14 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2025-12-22 · Simply Wall St. · What AbbVie (ABBV)'s Restructured OSE Immunology Partnership Means For Shareholders
+- aucune
 
 ## Recherche web : secteur et parts de marché
 
 - OSE Immunotherapeutics (OSE) Comparaison des Concurrents ... : OSE Immunotherapeutics (OSE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ose-immunotherapeutics-OSE/concurrents)
-- OSE Immunotherapeutics SA, OSE:PAR profile - FT.com : 22 hours ago · OSE Immunotherapeutics SA, formerly Orphan Synergy Europe Pharma SA, is a France-based company, engaged in clinical stage biotechnological sector. It develops immunotherapies, directly or through partnerships, for the activation and re (https://markets.ft.com/data/equities/tearsheet/profile?s=OSE:PAR)
-- Ose Immunotherapeutics : secteur d’activité, comparables et ...OSE Immunotherapeutics’s Competitors, Revenue, Number of  : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. OSE Immunotherapeutics’s Profile, Revenue and Employees. OSE (https://www.abcbourse.com/marches/secteur/OSEp)
-- OSE Immunotherapeutics’s Competitors, Revenue, Number of ... : OSE Immunotherapeutics’s Profile, Revenue and Employees. OSE Immunotherapeutics is a France-based biotechnology company that researches and develops immunotherapies for the treatment of cancer and autoimmune diseases. OSE Immunotherapeutics’s primary (https://www.owler.com/company/ose-immuno)
+- OSE Immunotherapeutics SA, OSE:PAR profile - FT.com : 23 hours ago · OSE Immunotherapeutics SA, formerly Orphan Synergy Europe Pharma SA, is a France-based company, engaged in clinical stage biotechnological sector. It develops immunotherapies, directly or through partnerships, for the activation and re (https://markets.ft.com/data/equities/tearsheet/profile?s=OSE:PAR)
+- Ose Immunotherapeutics : secteur d’activité, comparables et ...OSE IMMUNO Cours Action OSE, Cotation Bourse Euronext Par : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Le cours de l'action OSE IMMUNO OSE en temps réel sur Bourso (https://www.abcbourse.com/marches/secteur/OSEp)
+- OSE IMMUNO Cours Action OSE, Cotation Bourse Euronext Paris ... : Le cours de l'action OSE IMMUNO OSE en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPOSE/)
 
 ## Recherche web : résultats et perspectives
 

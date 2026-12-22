@@ -66,10 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Exail Technologies - Wikipedia : Exail develops unmanned systems, inertial and navigation sensors, and optical components for civil and military applications and is represented in around 80 countries. (https://en.wikipedia.org/wiki/Exail_Technologies)
 - Analyse Exail Technologies de la part de marché pour avril 2026 : Voir les performances de Exail Technologies en avril 2026, analyser l'état des actions et la situation financière de Exail Technologies, découvrir les principaux concurrents de Exail Technologies, son empreinte numérique et bien plus encore - Cliquez (https://www.similarweb.com/fr/company/exail-technologies.com/)
 - Les marques concurrente de EXAIL : La marque EXAIL, fondée en 2018 (France), a 26 marques sœurs et 675 marques concurrentes. EXAIL est une marque de la société EXAIL TECHNOLOGIES, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-exail-40000032677-fr0000062671/marques-concurrentes/)
 - Exail Technologies (EXA) Comparaison des Concurrents Déclarés ... : Exail Technologies (EXA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/exail-technologies-EXA/concurrents)
+- Exail Technologies (EXALF) Stock Competitors & Similar Stocks ...Exail Technologies (0OHC) Comparaison des Concurrents . : Exail Technologies (EXALF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Exail Technologies (0OHC) comparaison des indicateurs - comparez les concurrents par (https://seekingalpha.com/symbol/EXALF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 

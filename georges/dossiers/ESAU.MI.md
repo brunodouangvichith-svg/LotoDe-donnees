@@ -61,10 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Esautomotion S.p.A. : Comparaison Sectorielle (Machines et ... : Comparaison sectorielle Esautomotion S.p.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ESAU:BIT (https://www.zonebourse.com/cours/action/ESAUTOMOTION-S-P-A-44548970/secteur-consensus/)
-- Esautomotion S.p.A.: Sector Comparison (Other Industrial ... : Sector comparison Esautomotion S.p.A. Other Industrial Machinery & Equipment (Industrials) - Sector performance ESAU:BIT (https://www.marketscreener.com/quote/stock/ESAUTOMOTION-S-P-A-44548970/sector-consensus/)
 - Esautomotion S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Esautomotion S.p.A. (ESAU). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/ESAUTOMOTION-S-P-A-44548970/finances-segments/)
+- Esautomotion S.p.A. : Comparaison Sectorielle (Machines et ... : Comparaison sectorielle Esautomotion S.p.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ESAU:BIT (https://www.zonebourse.com/cours/action/ESAUTOMOTION-S-P-A-44548970/secteur-consensus/)
 - Compare Esautomotion SpA (ESAU) vs. Competitors - TipRanks : Find Esautomotion SpA Stock competitors. Compare other Stocks that are similar to ESAU in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:esau/similar-stocks)
+- Esautomotion S.p.A.: Sector Comparison (Other Industrial ... : Sector comparison Esautomotion S.p.A. Other Industrial Machinery & Equipment (Industrials) - Sector performance ESAU:BIT (https://www.marketscreener.com/quote/stock/ESAUTOMOTION-S-P-A-44548970/sector-consensus/)
 
 ## Recherche web : résultats et perspectives
 

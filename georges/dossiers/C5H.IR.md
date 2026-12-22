@@ -68,9 +68,12 @@ Ratios calculés :
 
 - Top Cairn Homes (CRN) Competitors 2026  MarketBeat : 1 day ago · Cairn Homes's main competitors and comparable companies include Howden Joinery Group (HWDN), Barratt Redrow (BTRW), Persimmon (PSN), The Berkeley Group (BKG), and Redrow (RDW). (https://www.marketbeat.com/stocks/LON/CRN/competitors-and-alternatives/)
 - Cairn Homes Plc (CRN) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Cairn Homes Plc (CRN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/CRN/concurrents)
-- Cairn Homes plc (CRN) Competitive Analysis & Comparison ... : Nov 20, 2025 · Competition analysis of Cairn Homes plc (CRN). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/LSE/CRN/competition)
+- Cairn Homes Plc (CRN) Publicly Disclosed Competitors ... - ADVFN : Cairn Homes Plc (CRN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/CRN/competitors)
 - Cairn Homes plc: Industry and Sector Chart  CRN ... : Dec 14, 2026 · Cairn Homes plc: Industry and sector chart comparison Homebuilding & Construction Supplies Stock Cairn Homes plc  CRN  IE00BWY4ZF18  London S.E. (https://www.marketscreener.com/quote/stock/CAIRN-HOMES-PLC-22428998/graphics-sector/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cairn Homes Investor Relations: Share Price & Reports - Cairn ... : Track the Cairn Homes plc share price with email alerts. Our Investor Relations section keeps you informed of the latest news for investors with information for shareholders, annual reports, regulatory news, and more. (https://www.cairnhomes.com/investors)
+- Cairn Homes plc  Annual Report 2023 : As one of Ireland’s leading home and community builders, Cairn has delivered over 7,500 high quality, A-rated new homes in Ireland, with more than 20,000 people now living in a Cairn built neighbourhood. (https://www.cairnhomes.com/media/1mfgnohj/2023-annual-report-financial-statements.pdf)
+- Cairn Homes Income Statement - Investing.com : Explore the detailed Cairn Homes PLC income statement, offering a comprehensive view of the company’s financial performance. Review essential metrics such as revenue, gross profit, operating... (https://www.investing.com/equities/cairn-homes-plc-income-statement)
+- Cairn Homes Plc 2026 filings — annual reports & disclosures : All 493 regulatory filings released by Cairn Homes Plc in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cairn-homes-plc/2026/)

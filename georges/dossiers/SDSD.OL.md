@@ -53,14 +53,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Classement mondial des entreprises leader par secteur : Le classement mondial des entreprises par secteur d'activité économique regroupe les listes des plus grandes firmes transnationales par chiffre d'affaires et leur capitalisation boursière. Pour un classement tous secteurs confondus, voir l'article Cl (https://fr.wikipedia.org/wiki/Classement_mondial_des_entreprises_leader_par_secteur)
 - STANDARD-ETC – Seeking outsized return potential within ... : As a company incorporated in Cyprus, Standard ETC is subject to Cypriot laws and regulations. (https://www.standard-etc.com/)
 - Reports and Presentations – STANDARD-ETC : Dec 31, 2023 · S.D. Standard ETC presentation for contemplating a private placement for its 100% owned subsidiary, Standard Supply 2019 (https://www.standard-etc.com/financial-reports-and-calendar/)
 - Secteur S.D. Standard ETC Plc - Zonebourse.com : Comparaison sectorielle S.D. Standard ETC Plc Sociétés holdings - Autres (Services Financiers) - Performances sectorielles SDSD. (https://www.zonebourse.com/cours/action/S-D-STANDARD-ETC-PLC-7660591/secteur/)
-- Action S.D. Standard ETC Plc  Cours SDSD Bourse Oslo Bors ... : La Société possède des filiales telles que Standard Invest AS, qui fournit des services de gestion de portefeuille à la Société, et Wanax AS, qui a été constituée dans le but de détenir... (https://www.zonebourse.com/cours/action/S-D-STANDARD-ETC-PLC-7660591/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and Presentations – STANDARD-ETC : Dec 31, 2023 · S.D. Standard ETC presentation for contemplating a private placement for its 100% owned subsidiary, Standard Supply 2019 (https://www.standard-etc.com/financial-reports-and-calendar/)
 - STANDARD-ETC – Seeking outsized return potential within ... : As a company incorporated in Cyprus, Standard ETC is subject to Cypriot laws and regulations. (https://www.standard-etc.com/)
 - S.D. Standard ETC 2025 filings — annual reports & disclosures : Jun 25, 2026 · All 153 regulatory filings released by S.D. Standard ETC in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/sd-standard-etc/2025/)
-- S.D. Standard ETC Annual Report 2025 (Apr 2, 2026) : Apr 2, 2026 · S.D. Standard ETC REPORT ON CORPORATE GOVERNANCE As a limited liability company incorporated in the Republic of Cyprus, S.D. Standard ETC Plc ("SDSD" or the "Company") is subject to Cypriot laws and regulations. Additionally, because of (https://financialfilings.com/filings/sd-standard-etc/annual-report/2026/33152367/)
+- S.D. Standard ETC Investor Relations — Annual Reports ... : S.D. Standard ETC investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sd-standard-etc/)

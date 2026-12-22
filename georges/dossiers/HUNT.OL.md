@@ -60,14 +60,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hunter Group ASA: Actionnaires Dirigeants et Profil Société ... : Apr 1, 2018 · Hunter Group ASA, anciennement Badger Explorer ASA, est une société d'investissement basée en Norvège, qui se concentre sur la réalisation d'investissements dans les domaines des services ... (https://www.zonebourse.com/cours/action/HUNTER-GROUP-ASA-1413104/societe/)
-- Hunter Group ASA : Performances sectorielles - Sociétés ... : Comparaison sectorielle Hunter Group ASA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles HUNTO:STO (https://www.zonebourse.com/cours/action/HUNTER-GROUP-ASA-61747285/secteur/)
-- Hunter Group ASA, HUNT:OSL profile - FT.com : 4 days ago · Hunter Group ASA (HUNT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.markitdigital.com/data/equities/tearsheet/profile?s=HUNT:OSL)
-- Hunter Group ASA (0JI3) Analyse des actions : Secteur ... : Analysez et comparez les actions Hunter Group ASA (0JI3) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0JI3/industry-analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Hunter Group ASA Q3 2026 results : Hunter Group ASA announced on 9 October 2026 that one of their counterparties continues to dispute its contractual obligation and has paid approximately USD 12.7 million less than the amount due for September 2026. (https://huntergroup.no/app/uploads/20261120-hgasa-q3-2026.pdf)
-- Hunter Group ASA 2026 filings — annual reports & disclosures : All 118 regulatory filings released by Hunter Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hunter-group-asa/2026/)
+- Hunter Group ASA 2026 filings — annual reports & disclosures : All 120 regulatory filings released by Hunter Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hunter-group-asa/2026/)
 - Hunter Group ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Hunter Group ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/hunter-group-asa/)
-- Hunter Group ASA (HUNTo) Chiffre d'affaires - Investing.com : Mar 9, 2026 · La performance de Hunter en termes de chiffre d'affaires a baissé en 2021 (333,7 millions, -64,2%) et 2024 (-94,4 millions, -5.471,0%) et a augmenté en 2020 (931,3 millions, +755,3%). (https://fr.investing.com/pro/BATE:HUNTO/explorer/total_rev)
+- Hunter Group ASA (OSL:HUNT) Revenue - Stock Analysis : 8 hours ago · Current and historical revenue information for Hunter Group ASA (OSL:HUNT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HUNT/revenue/)

@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 56,016,662,528
 - PER (12 mois) : 25.954063
-- PER (prévu) : 18.349506
+- PER (prévu) : 18.412743
 - Cours / valeur comptable : 4.8066225
 - Marge nette : 25.7%
 - Marge opérationnelle : 29.5%
@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- UCB (company) - Wikipedia : At this time, UCB was a company focusing on three core areas: pharmaceuticals, chemicals and films. The success of Nootropil made it possible for UCB to build a modern pharmaceutical site in Braine-l'Alleud, south of Brussels. There, UCB developed Zy (https://en.wikipedia.org/wiki/UCB_(company))
+- UCB SA (UNC) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · UCB SA (UNC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/UNC/concurrents)
+- UCB SA Peers & Key Competitors - GlobalData : Discover information and data insights on UCB SA's key competitors and market peers. (https://www.globaldata.com/company-profile/ucb-sa/competitors/)
+- UCB SA : Segments d'activités et Répartition géographique du ... : Comprendre l'activité et la répartition du chiffre d'affaires de UCB SA (UCBJY). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/UCB-SA-120792535/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise UCB, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de UCB UCB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-UCB/)
-- Performance - UCB : UCB is committed to aligning with the Task Force on Climate-related Financial Disclosures (TCFD), an initiative created by the Financial Stability Board. Please find our disclosures as of December 31st, 2022 here. (https://www.ucb.com/investors/performance)
 - Comptes et résultats UCB : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'UCB : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ucb-BE0003739530-comptes.html)
-- UCB SA publie ses résultats annuels pour l'exercice clos le ... : Feb 27, 2026 · UCB SA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 7,388 millions d'euros contre... (https://www.zonebourse.com/actualite-bourse/ucb-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdedb8ef22d)
+- Résultats entreprise UCB, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de UCB UCB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-UCB/)
+- Rapport financier annuel 2024 - ucb.com : Pour 2025, UCB vise une augmentation du chiffre d'affaires comprise entre € 6,5 et € 6,7 milliards, représentant une augmentation significative à périmètre comparable* par rapport à 2024, compte tenu de l'évolution du portefeuille. (https://www.ucb.com/sites/default/files/2025-02/management_report_fy24_fr_0.pdf)
+- Rapport annuel 2024 d’UCB, Bruxelles (Belgique), Sur la voie ... : Sur la voie de la croissance pour une décennie et plus : promesses tenues sur les derniers lancements • Le chiffre d'affaires 2024 s'est établi à 6,15 milliards €, soit une hausse de 17 % (+19% TCC1) (https://www.ucb.com/sites/default/files/press_files/b492b6f3af108bac.pdf)

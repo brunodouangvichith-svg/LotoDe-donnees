@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Haffner Energy : analyse, chiffres clés et valorisation : 23 hours ago · Haffner Energy : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/haffner-energy-FR0014007ND6.html)
+- Haffner Energy : secteur d’activité, comparables et ... : Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de leur secteur ou sous-secteur d'activité. (https://www.abcbourse.com/marches/secteur/ALHAFp)
+- HAFFNER ENERGY Cours Action ALHAF, Cotation ... - Boursorama : Le cours de l'action HAFFNER ENERGY ALHAF en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALHAF/)
+- RAPPORT ANNUEL - haffner-energy.com : La Société est présente sur le marché de la production de gaz et d’hydrogène renouvelables ainsi que ses dérivés, et à ce titre, suit différents indicateurs alternatifs et opérationnels de performance financiers et extra financiers. (https://www.haffner-energy.com/wp-content/uploads/haffner-energy-rapport-annuel-2024-2025-vf.pdf)
 
 ## Recherche web : résultats et perspectives
 
 - RAPPORT ANNUEL - haffner-energy.com : Ce pipeline probabilisé est déterminé en appliquant une probabilité de succès au chiffre d’affaires potentiel de chaque projet pris en compte dans le pipeline brut. (https://www.haffner-energy.com/wp-content/uploads/haffner-energy-rapport-annuel-2024-2025-vf.pdf)
-- Haffner Energy annonce ses estimations de résultats annuels ... : Les travaux d'audit devant être finalisés d'ici la publication du rapport annuel fin juillet 2026, la Société transmet à ce stade les estimations de chiffre d'affaires, d'EBE, de résultat courant et de résultat net. (https://www.haffner-energy.com/wp-content/uploads/rectificatif-cp-resultats-annuels-estimes-2025-2026-haffner-energy.pdf)
+- Haffner Energy publie ses résultats annuels de l’exercice ... : Afin de s'assurer que la Société disposerait des ressources nécessaires à la poursuite de son développement jusqu'à la montée en puissance attendue du chiffre d'affaires, et comme annoncé dès juin 2024, Haffner Energy a donc initié sur l'exercice l'a (https://www.haffner-energy.com/wp-content/uploads/cp-resultats-annuels-consolides-2024-2025-du-groupe-haffner-energy-sa-vf-fr-v2.pdf)
 - Comptes et résultats Haffner Energy : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Haffner Energy : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/haffner-energy-FR0014007ND6-comptes.html)
 - Résultats entreprise HAFFNER ENERGY, chiffre d'affaires (CA ... : Consultez les données financières de HAFFNER ENERGY ALHAF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALHAF/)

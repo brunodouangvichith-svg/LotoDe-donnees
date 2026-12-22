@@ -67,7 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Arnoldo Mondadori Editore S.p.A. (DB:MDD) Market Cap : 23 hours ago · Arnoldo Mondadori Editore S.p.A. (DB:MDD) Market Cap as of today is 448.2 M. Compare the current Market Cap against historical performance and benchmark the MDD Market Cap against competitors. (https://www.investing.com/pro/DB:MDD/explorer/marketcap)
+- Share information  Gruppo MondadoriArnoldo Mondadori Editore S.p.A. (PINX:MDEP.Y) EBITDAArnoldo Mondadori Editore S.p.A. : 6 days ago · Arnoldo Mondadori Editore S.p.A. has been listed on the Milan Stock Exchange since 1982. The stock is not present in alternative markets (such as FTSE AIM Italia, for example), but has been part of the FTSE STAR Italia index since 2016.  (https://www.mondadorigroup.com/investors-rel/shares/share-information)
+- Arnoldo Mondadori Editore S.p.A. (PINX:MDEP.Y) EBITDA : Nov 23, 2026 · We've identified the following companies as similar to Arnoldo Mondadori Editore S.p.A. because they operate in a related industry or sector. (https://www.investing.com/pro/PINX:MDEP.Y/explorer/ebitda)
+- Arnoldo Mondadori Editore S.p.A. (MDEPY) Stock Price, News ... : Find the latest Arnoldo Mondadori Editore S.p.A. (MDEPY) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MDEPY/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 

@@ -10,8 +10,8 @@
 - Effectif : 1,433
 - Devise : NOK
 - Capitalisation : 122,987,192,320
-- PER (12 mois) : 7.9715304
-- PER (prévu) : 7.619611
+- PER (12 mois) : 7.697594
+- PER (prévu) : 7.9051027
 - Cours / valeur comptable : 75.92036
 - Marge nette : 12.7%
 - Marge opérationnelle : 61.4%
@@ -70,11 +70,11 @@ Ratios calculés :
 - Vår Energi - Wikipedia : The company operates several producing fields, including Goliat, the first oil field to start production in the Barents Sea. In addition to its own-operated fields, Vår Energi AS holds interests in several non-operated fields, including Snorre, Grane (https://en.wikipedia.org/wiki/Vår_Energi)
 - Vår Energi ASA (VARRY) Stock Competitors & Similar Stocks ...Analyse Var Energi ASA de la part de marché pour avril 2026 : Vår Energi ASA (VARRY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Var Energi ASA en avril 2026, analyser l'état des actions et la (https://seekingalpha.com/symbol/VARRY/peers/comparison)
 - Analyse Var Energi ASA de la part de marché pour avril 2026 : Voir les performances de Var Energi ASA en avril 2026, analyser l'état des actions et la situation financière de Var Energi ASA, découvrir les principaux concurrents de Var Energi ASA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/varenergi.no/)
-- Vår Energi - Oil and gas : Vår Energi is one of Norway’s largest exporters of gas and play a vital role in providing reliable and sustainable access to energy. Our activities generate high value for all stakeholders, providing employment and activities in local communities and (https://varenergi.no/)
+- Var Energi ASA Profile - MarketWatchInvestor - Vår EnergiOperations - Vår EnergiVår Energi ASA : Performances sectoriell : It operates fields in the Barents Sea, Norwegian Sea, Balder/Grane area, and North Sea. The company was founded in 1965 and is headquartered in Sandnes, Norway. Var Energi ASA company facts,... We are a leading, independent oil- and gas company creat (https://www.marketwatch.com/investing/stock/var/company-profile?countrycode=no)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Vår Energi : Access Vår Energi's latest financial reports, presentations, and investor materials. Stay informed about our performance and outlook. (https://varenergi.no/en/investor/reports-presentations/)
 - Vår Energi Annual Report 2025 - mb.cision.com : With a strong future outlook, Vår Energi will continue to deliver attractive shareholder returns with a long term dividend guidance of 25 to 30% of CFFO after tax over the cycles, as we raise the bar for higher production and more value for longer. (https://mb.cision.com/Main/21086/4323990/3996017.pdf)
 - Vår Energi ASA 2026 filings — annual reports & disclosures : All 150 regulatory filings released by Vår Energi ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/var-energi-asa/2026/)
-- Vår Energi ASA : résultats, chiffre d'affaires et PER : Consultez les données financières de Vår Energi ASA (OB VAR) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/var-vaar-energi-asa/finances)
+- Vår Energi ASA publishes the Annual Report for 2025 - Vår ... : There are no changes to the basic financial statements compared with the preliminary and unaudited results for 2025 as reported by Vår Energi on 10 February 2026. (https://news.cision.com/var-energi-asa/r/var-energi-asa-publishes-the-annual-report-for-2025,c4323990)

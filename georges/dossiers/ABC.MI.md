@@ -10,7 +10,7 @@
 - Effectif : 147
 - Devise : EUR
 - Capitalisation : 49,138,940
-- PER (12 mois) : 20.285713
+- PER (12 mois) : 18.933332
 - Cours / valeur comptable : 1.2724013
 - Marge nette : 48.6%
 - Marge opérationnelle : -99.1%
@@ -62,11 +62,11 @@ Ratios calculés :
 - Secteur ABC Company S.p.A. - Zonebourse.com : Principaux concurrents ... Gestion des placements et exploitants de fonds - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ABC-COMPANY-S-P-A-11156362/secteur/)
 - Top 10 Alternatives et concurrents de ABC GROUP B.V. - G2 : L'entreprise sert des clients dans divers secteurs, notamment les services financiers, la santé, le secteur public, le commerce de détail et les communications, en combinant une expertise spécifique à l'industrie avec une capacité de livraison à gran (https://www.g2.com/fr/products/abc-group-b-v/competitors/alternatives)
 - Top 7 des concurrents de abc.com et de ses alternatives : Découvrez la liste complète des concurrents de abc.com et ses alternatives. Analysez gratuitement des sites web comme abc.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs de recher (https://fr.semrush.com/website/abc.com/competitors/)
-- ABC Company S.p.A.: Shareholders Board Members Managers and ... : Jun 16, 2025 · It focuses on two business areas: Investment Area which concentrates on promotion of financial vehicles and instruments, business combinations and direct investments, and Advisory Area that offers financial and strategic consultancy se (https://www.marketscreener.com/quote/stock/ABC-COMPANY-S-P-A-11156362/company/)
+- ABC COMPANY  IT0005466294  Company information - Euronext Live : 4 days ago · ABC Company S.p.A. is a permanent capital vehicle, listed on Euronext Growth Milan, which invests, directly and/or through the structuring of club deals, in Italian SMEs, with minority shareholdings, supporting entrepreneurs and manageme (https://live.euronext.com/en/product/equities/IT0005466294-EXGM/company-information)
 
 ## Recherche web : résultats et perspectives
 
 - ABC COMPANY S.P.A. : La presente Relazione sulla gestione illustra i risultati esposti nel Bilancio d’esercizio al 31 dicembre 2025 e nella relazione finanziaria annuale consolidata al 31 dicembre 2025 del Gruppo di imprese facente capo ad ABC Company S.p.A. – Società Be (https://abccompany.it/wp-content/uploads/2025/06/Relazione-finanziaria-annuale-2025-Gruppo-ABC-Company.pdf)
-- Société ABC GROUP : Chiffre d'affaires, statuts, extrait d ... : Jun 12, 2023 · La liste complète des actionnaires est disponible sur Pappers Pro. Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/abc-group-833450042)
 - ABC COMPANY S.P.A. SOCIETA' BENEFIT : In ragione delle quote di capitale detenuta nelle sopra citate società, ABC Company rappresenta, al 31 dicembre 2024, la capogruppo del gruppo di imprese composto dalla stessa ABC Company, dalle tre sub-holding ABC Medtech, ABC Meccanica e ABC Food ( (https://abccompany.it/wp-content/uploads/2025/06/Relazione-finanziaria-annuale-2024-gruppo-ABC-Company.pdf)
-- Abc Company S.p.a. Societa' Benefit: fatturato, P.IVA 02471620027ABC Company (BIT:ABC) Revenue - Stock AnalysisDonnées f : Nell'esercizio 2024 Abc Company S.p.a. Societa' Benefit ha registrato un fatturato di € 137.090. 21 hours ago · Current and historical revenue information for ABC Company S.p.A. (BIT:ABC) stock, including a chart and comparison to related stocks. Con (https://www.aziende.it/abc-company-s-p-a-societa-benefit)
+- ABC Company (BIT:ABC) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for ABC Company S.p.A. (BIT:ABC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/ABC/revenue/)
+- » Informations financières  ABC arbitrage : Rapport Financier Annuel 2025 – ESEF (xHTML) Le 21 avril 2026 Consulter Présentation investisseurs des résultats annuels 2025 – vers. 06/04/2026 Le 24 mars 2026 Consulter (https://www.abc-arbitrage.com/fr/informations-financieres/)

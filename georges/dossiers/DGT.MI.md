@@ -64,14 +64,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top DigiTouch Group Competitors and Alternatives  Craft.co : DigiTouch Group's main competitors include Clearlink, Tradedoubler, Digital Pi and Direct Online Marketing. Compare DigiTouch Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/digitouch-group/competitors)
-- Digitouch GO - Growth Orchestrator  Digitouch : I soci del Gruppo Digitouch confermano la ferma fiducia nel valore della Società con acquisti di azioni sul mercato. Prosegue il programma di buy back. (https://gruppodigitouch.it/)
-- Digitouch - 2025 Company Profile & Competitors - TracxnDigiTouch S.p.A.: Shareholders Board Members Managers and ...Digi : Jun 8, 2025 · Who are the top competitors of Digitouch? Digitouch's top competitors include S⁴Capital, Townsquare Media and Advantage Solutions. What does Digitouch do? Digitouch is a digital marketing company that provides cloud and digital marketin (https://tracxn.com/d/companies/digitouch/__ECFCh4rmi48yEPkjRkWgvcEBNCRkgolHbAQk-OWBh34)
-- Digitouch SpA - Company Profile and News - Bloomberg Markets : 4 days ago · Digitouch S.P.A. operates as a digital marketing agency. The Company provides online advertising, communication, and technology services to e-commerce, finance, automotive, food and... (https://www.bloomberg.com/profile/company/DGT:IM)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - DigiTouch S.p.A. publie ses résultats pour le semestre clos ... : Sep 18, 2026 · Pour ce semestre, la société a enregistré un chiffre d'affaires de 19,24 millions EUR, contre 18,72 millions EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/digitouch-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785adade88f326)
 - Digitouch 2025 filings — annual reports & disclosures : All 38 regulatory filings released by Digitouch in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/digitouch/2025/)
 - Résultats entreprise DIGITOUCH, chiffre d'affaires (CA) et ... : Consultez les données financières de DIGITOUCH DGT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDGT/)
-- digitouch, UAB Chiffre d’affaires, bénéfice. Rekvizitai.lt : Société digitouch Données financières: bénéfice, chiffre d’affaires annuel, les revenus annuels, Passifs, Actifs courants. (https://rekvizitai.vz.lt/fr/entreprise/uab_digitouch/chiffre-daffaires/)
+- Résultats entreprise DIGITOUCH, chiffre d'affaires (CA) et ... : Consultez les données financières de DIGITOUCH IT0005089476 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005089476/)

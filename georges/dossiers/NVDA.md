@@ -67,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nvidia — Wikipédia : À l'origine axée sur les GPU pour le jeu vidéo, Nvidia a élargi leur utilisation sur d'autres marchés, y compris l' intelligence artificielle (IA), les centres de données et les supercalculateurs. (https://fr.wikipedia.org/wiki/Nvidia)
-- NVIDIA Corporation: Industry and Sector Chart  NVDA ... : 13 hours ago · NVIDIA Corporation provides industry and sector chart comparisons for Semiconductors & Semiconductor Equipment, offering insights into stock performance on Nasdaq. (https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/graphics-sector/)
-- Analyse de NVIDIA par rapport à ses concurrents dans l ... : Aug 21, 2026 · Dans cet article, nous effectuerons une comparaison approfondie de l’industrie en évaluant NVIDIA (NASDAQ: NVDA) par rapport à ses principaux concurrents dans l’industrie des semi-conducteurs... (https://fr.benzinga.com/latest-news/analyse-de-nvidia-par-rapport-a-ses-concurrents-dans-lindustrie-des-semi-conducteurs-et-des-equipements-de-semi-conducteurs/)
-- NVIDIA Corporation (NVDA) Comparaison des Concurrents ... : NVIDIA Corporation (NVDA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/NVDA/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- NVIDIA Corporation - Financial Reports : NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. (https://investor.nvidia.com/financial-info/financial-reports/)
-- Chiffre d'affaires et résultat Nvidia, comptes détaillés ... : Consultez les comptes détaillés de la société Nvidia. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/nvidia-US67066G1040,US.html)
-- Résultats entreprise NVIDIA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NVIDIA NVDA NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/NVDA/)
-- NVIDIA (NVDA) : chiffre d’affaires et résultats 2017–2026 : Nov 8, 2026 · Chiffre d’affaires, résultats et flux de trésorerie de NVIDIA sur les exercices 2017–2026 : les comptes de ses rapports annuels (10-K), tels que déposés auprès de la SEC, le régulateur boursier américain. (https://www.getinvestiq.com/fr/companies/nvda)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

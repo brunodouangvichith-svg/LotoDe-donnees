@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Webstep ASA (PK) (WBSTF) Comparaison des Concurrents Déclarés ... : Webstep ASA (PK) (WBSTF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/WBSTF/concurrents)
+- Webstep ASA (0TCZ) Comparaison des Concurrents Déclarés ... : Oct 27, 2026 · Webstep ASA (0TCZ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0TCZ/concurrents)
+- Top 10 Alternatives et concurrents de Webstep AS - G2 : Basé sur les données d'évaluation de G2, Webstep AS est le plus couramment utilisé dans des industries comme Services de conseil Google, Fournisseurs de conseil UKG, Services de conseil HubSpot. (https://www.g2.com/fr/products/webstep-as/competitors/alternatives)
+- Webstep ASA : Comparaison Sectorielle (Services et conseil en ... : Comparaison sectorielle Webstep ASA Services et conseil en informatique - Autres (Technologie) - Performances sectorielles 5ZF: (https://www.zonebourse.com/cours/action/WEBSTEP-ASA-128061107/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Webstep - Investor - Reports and Presentations : Contact us Henning Hesjedal, CFO ir@webstep.com +47 916 83 601 Follow us on Facebook Follow us on LinkedIn webstep.se webstep.no webstep.com (https://investor.webstep.com/investors/reports-and-presentations/default.aspx)
 - Financial reports and presentations  Webstep ASA : May 20, 2026 · Explore Webstep ASA’s financial reports, quarterly results, annual reports and investor presentations. (https://webstep.no/investor/reports-and-presentations/)
+- Webstep - Investor - Reports and Presentations : Contact us Henning Hesjedal, CFO ir@webstep.com +47 916 83 601 Follow us on Facebook Follow us on LinkedIn webstep.se webstep.no webstep.com (https://investor.webstep.com/investors/reports-and-presentations/default.aspx)
 - Key figures and KPIs – Investor Relations  Webstep ASA : Key financial metrics for Webstep ASA, including revenue, EBIT margin, EBITDA and consultant headcount - updated each quarter for investors. (https://webstep.no/investor/kpi/)
-- Webstep ASA (OSL:WSTEP) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Webstep ASA (OSL:WSTEP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/WSTEP/revenue/)
+- Webstep Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Webstep investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/webstep/)

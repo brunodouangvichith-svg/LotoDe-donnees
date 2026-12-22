@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Pattern S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Pattern S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles PTR:BIT (https://www.zonebourse.com/cours/action/PATTERN-S-P-A-62037865/secteur-valorisation/)
+- Pattern S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Pattern S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles PTR:BIT (https://www.zonebourse.com/cours/action/PATTERN-S-P-A-62037865/secteur-notations/)
+- Analyse & Aperçu des parts de marché de Point.P  Similarweb : Voir les performances de Point.P en novembre 2026, analyser l'état des actions et la situation financière de Point.P, découvrir les principaux concurrents de Point.P, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/pointp.fr/)
+- Pattern: The 1 Global Ecommerce Accelerator : Pattern is the world’s leading ecommerce accelerator. Transform your online business with our ecommerce platform, offering AI-driven tools and expert strategies for maximizing marketplace performance. (https://www.pattern.com/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- BIT:PTRN Financials  Pattern SpA - Investing.com : Find the Pattern financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/pattern-spa-financial-summary)
+- Pattern S.p.A. - Bilans Financiers - CompaniesMarketCap.com : Bilans financiers Pattern S.p.A. de 2018 à 2025 Bilan financier 2025 Langue: Italien Voir le bilan financier (https://companiesmarketcap.com/fr/pattern-spa/bilans-financiers/)
+- Pattern S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 18, 2026 · Pattern S.p.A. a communiqué ses résultats financiers pour l'exercice complet terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/pattern-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed9d18cf721)
+- Pattern S.p.A. (PTR.MI) - Aperçu financier : Ces chiffres proviennent des rapports annuels et intermédiaires de Pattern S.p.A.. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les pé (https://companiesmarketcap.com/fr/pattern-spa/apercu/)

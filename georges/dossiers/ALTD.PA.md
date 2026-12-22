@@ -10,7 +10,7 @@
 - Effectif : 403
 - Devise : EUR
 - Capitalisation : 12,737,066
-- PER (12 mois) : 0.036078434
+- PER (12 mois) : 0.035384618
 - Cours / valeur comptable : 18.4
 - Marge nette : 937.5%
 - Marge opérationnelle : -540.8%
@@ -62,13 +62,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Tonner Drones SA (ALTD) Actions en circulation - Investing.com : Nov 3, 2026 · La section suivante rassemble les informations en termes de Actions en circulation pour Tonner Drones SA : Nous avons identifié les entreprises suivantes comme étant similaires à Tonner... (https://fr.investing.com/pro/ENXTPA:ALTD/explorer/shares_out)
-- Tonner Drones SA, ALTD:PAR profile - FT.com - Financial Times : 21 hours ago · Tonner Drones SA formerly known as Delta Drone SA is a France-based company. The Company designs, produces, and sells civilian drones for professional use, intended for applications in the event, tourism, leisure, building and public w (https://markets.ft.com/data/equities/tearsheet/profile?s=ALTD:PAR)
-- Tonner Drones (FR001400H2X4) : cours, analyse, consensus des ... : 21 hours ago · Cours de l'action Tonner Drones (FR001400H2X4), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/tonner-drones-FR001400H2X4.html)
-- About Tonner Drones SA (ALTD) - Investing.com : This page offers an in-depth profile of Tonner Drones SA, including a general overview of the company's business and key management. (https://www.investing.com/equities/delta-drone-sa-company-profile)
+- Tonner Drones SA, ALTD:PAR profile - FT.com - Financial Times : 23 hours ago · Tonner Drones SA formerly known as Delta Drone SA is a France-based company. The Company designs, produces, and sells civilian drones for professional use, intended for applications in the event, tourism, leisure, building and public w (https://markets.ft.com/data/equities/tearsheet/profile?s=ALTD:PAR)
+- Tonner Drones (EPA:ALTD) Stock Price, Chart & NewsTonner Drones (FR001400H2X4) : cours, analyse, consensus des ...Tonner : 9 hours ago · Get the latest Tonner Drones S.A. (EPA:ALTD) stock price quote with financials, statistics, dividends, charts, historical data and more. 23 hours ago · Cours de l'action Tonner Drones (FR001400H2X4), analyse boursière complète, consensu (https://stockanalysis.com/quote/epa/ALTD/)
+- Tonner Drones (FR001400H2X4) : cours, analyse, consensus des ... : 23 hours ago · Cours de l'action Tonner Drones (FR001400H2X4), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/tonner-drones-FR001400H2X4.html)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports - Tonner Drones : TONNER DRONES – Rapport financier annuel 2024 Semi annual report 2024 Rapport Semestriel 2024 (FR) Annual report 2023 RS 31.12.2023 RCA 31.12.2023 Rapport Annuel (FR) Half-year results 2023 Half Year results 2023 Half Year financial report 2023 (FR)  (https://tonnerdrones.com/financial-reports/)
+- Comptes et résultats Tonner Drones : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Tonner Drones : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tonner-drones-FR001400H2X4-comptes.html)
 - Société TONNER DRONES : Chiffre d'affaires, statuts, extrait ... : TONNER DRONES à PARIS (75001) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/tonner-drones-530740562)
-- Comptes et résultats Tonner Drones : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Tonner Drones : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tonner-drones-FR001400H2X4-comptes.html)
 - Tonner Drones publie ses résultats annuels 2024 : ril 2025, 20h00, Tonner Drones ('la Société') publie aujourd'hui ses résul • L'année 2024 a été marquée par la réorganisation et le refinancement • La majorité des pertes sont causées par des coûts ponctuels et des amortissements • Coûts opérationnel (https://tonnerdrones.com/wp-content/uploads/2025/04/FR_Tonner-Drones-publie-ses-resultats-annuels-2024.pdf)

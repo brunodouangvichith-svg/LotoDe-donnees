@@ -64,7 +64,7 @@ Ratios calculés :
 
 - Groupe Casino - Wikipedia : In addition to its Casino supermarkets and hypermarkets, which closed in 2024, the group is developing the Géant (1970), Petit Casino and Casino Shop (1993, which became Casino in 2025) brands. (https://en.wikipedia.org/wiki/Groupe_Casino)
 - Plesio (entreprise) — Wikipédia : Le groupe est coté à la Bourse de Paris depuis 1910. Entre juin 2023 et octobre 2024, en proie à une crise financière liée à son endettement, le groupe a fermé ou vendu tous ses supermarchés Casino et hypermarchés Géant de France à la concurrence 8,  (https://fr.wikipedia.org/wiki/Enseignes_du_groupe_Casino)
-- Groupe Casino — Wikipédia : Le groupe exploite les magasins Casino, Monoprix, Franprix, Vival, Naturalia et la plate-forme en ligne Cdiscount. À l’international, via sa filiale franchise ExtenC, il opère des enseignes Géant et Leader Price. Le groupe est coté à la Bourse de Par (https://fr.wikipedia.org/wiki/Casino_(société))
+- Casino Guichard : analyse, chiffres clés et valorisation : 23 hours ago · Casino Guichard : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/casino-guichard-FR001400OKR3.html)
 - Casino, Guichard-Perrachon : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Casino, Guichard-Perrachon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/casino-guichard-FR001400OKR3-comptes.html)
 
 ## Recherche web : résultats et perspectives

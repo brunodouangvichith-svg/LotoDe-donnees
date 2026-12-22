@@ -10,8 +10,8 @@
 - Effectif : 5,398
 - Devise : EUR
 - Capitalisation : 2,394,120,960
-- PER (12 mois) : 9.699187
-- PER (prévu) : 7.993032
+- PER (12 mois) : 9.859504
+- PER (prévu) : 7.8902645
 - Cours / valeur comptable : 3.8546042
 - Marge nette : 13.1%
 - Marge opérationnelle : 27.7%
@@ -64,11 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Pluxee  Similarweb : Voir les performances de Pluxee en avril 2024, analyser l'état des actions et la situation financière de Pluxee, découvrir les principaux concurrents de Pluxee, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/pluxeegroup.com/)
-- Pluxee NV (PLX) Publicly Disclosed Competitors Comparison  ADVFN : Pluxee NV (PLX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/PLX/competitors)
-- Pluxee - 2026 Company Profile, Competitors & Financials - Tracxn : Nov 19, 2026 · Explore Pluxee's in-depth company profile, including leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/pluxee/__NX5GkYXhyhX22W7XA4akhnTah3XtOuXA7ghuoHVw3sE)
 - Pluxee NV (PLX) Comparaison des Concurrents Déclarés ... : Pluxee NV (PLX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/pluxee-nv-PLX/concurrents)
+- Pluxee NV (PLX) Publicly Disclosed Competitors Comparison  ADVFN : Pluxee NV (PLX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/PLX/competitors)
+- Analyse & Aperçu des parts de marché de Pluxee  Similarweb : Voir les performances de Pluxee en avril 2024, analyser l'état des actions et la situation financière de Pluxee, découvrir les principaux concurrents de Pluxee, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/pluxeegroup.com/)
+- Pluxee - 2026 Company Profile, Competitors & Financials - Tracxn : Nov 19, 2026 · Explore Pluxee's in-depth company profile, including leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/pluxee/__NX5GkYXhyhX22W7XA4akhnTah3XtOuXA7ghuoHVw3sE)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results & Publications  Pluxee : Tout savoir sur les Résultats financiers et publications (https://www.pluxeegroup.com/fr/resultats-financiers-et-publications/)
+- Comptes et résultats Pluxee : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Pluxee : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/pluxee-NL0015001W49-comptes.html)
+- Pluxee International : chiffre d'affaires, santé financière ... : Dec 9, 2026 · Les comptes déposés pour 2021 ne sont pas cohérents : le résultat net ne se déduit pas des résultats intermédiaires (écart de 145 M€). Probablement une erreur de saisie ; cet exercice est repris tel que déposé dans l'onglet Comptes, à l (https://www.lescomptes.com/entreprise/pluxee-international-350925384)
+- Société PLUXEE N.V. : Chiffre d'affaires, statuts, extrait d ... : Dec 1, 2023 · PLUXEE N.V. à AMSTERDAM () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/pluxee-nv-982425704)

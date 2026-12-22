@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Spadel - Résultats 2025 : Dans des marchés en croissance, Spadel affiche des résultats en forte progression en 2025. Le Groupe enregistre une hausse substantielle de ses volumes vendus, de son chiffre d’affaires et de son résultat opérationnel, tandis que plusieurs de ses mar (https://www.spadel.com/sites/default/files/2026-03/Communique-de-presse_resultats-annuels-2025_Spadel.pdf)
+- Rapport annuel 2025 - spadel.com : canal Out Of Home. Dans le canal Home, Spadel a gagné des parts de marché sur les deux marchés où la catégorie des eaux embouteillées est en forte croissance, grâce à un renforcement de la puissance de ses marques, à l’expansion de la gamme Spa Touch (https://www.spadel.com/sites/default/files/2026-04/rapport-annuel-2025-spadel.pdf)
+- Spadel SA : Performances sectorielles - Boissons non ... : Comparaison sectorielle Spadel SA Boissons non alcoolisées - Autres (Consommation non cyclique) - Performances sectorielles SPA:EBR (https://www.zonebourse.com/cours/action/SPADEL-SA-6092/secteur/)
+- Valorisation des entreprises : étude du cas Spadel SA : Dans un premier temps, une analyse de marché examine le positionnement de Spadel SA et de ses concurrents, les différentes dynamiques ainsi que les facteurs clé de succès de l’industrie. (https://thesis.dial.uclouvain.be/entities/masterthesis/dff29885-0d87-4ce4-b133-198510ad8f8d)
 
 ## Recherche web : résultats et perspectives
 
 - Rapport annuel 2025 - spadel.com : Chiffre d’affaires Le chiffre d’affaires de Spadel SA s’élève à 199,7 millions d’euros fin 2025 à comparer avec 185,3 millions d’euros en 2024, soit une hausse de 7,8 %. (https://www.spadel.com/sites/default/files/2026-04/rapport-annuel-2025-spadel.pdf)
-- Résultats annuels 2025  Spadel : Mar 31, 2026 · Dans des marchés en croissance, Spadel affiche des résultats en forte progression en 2025. Le Groupe enregistre une hausse substantielle de ses volumes vendus, de son chiffre d’affaires et de son résultat opérationnel, tandis que plusi (https://www.spadel.com/fr/toutes-actualites/resultats-annuels-2025)
+- Rapport annuel 2024 - spadel.com : Cette évolution significative du chiffre d’affaires est portée par une augmentation des volumes vendus de 9,1% qui s’est reflétée sur l’ensemble des marchés où le groupe est actif et traduit le dynamisme des marques, des innovations et de la politiqu (https://www.spadel.com/sites/default/files/2025-04/Spadel_Rapport-annuel_Annual-report_Jaarverslag_2024.pdf)
 - Comptes et résultats Spadel : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Spadel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/spadel-BE0003798155-comptes.html)
-- Spadel (EBR:SPA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Spadel SA (EBR:SPA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/SPA/revenue/)
+- Spadel - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Spadel de 2010 à 2025 Rapport annuel 2023 Langue: Français Anglais nl Voir le rapport annuel (https://companiesmarketcap.com/fr/spadel-sa/rapports-annuels/)

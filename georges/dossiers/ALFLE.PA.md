@@ -73,7 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Fleury Michon : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Fleury Michon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fleury-michon-FR0000074759-comptes.html)
 - Informations Financières & Relation Investisseurs  Fleury Michon : Apr 8, 2025 · Découvrez toutes les informations financières, la relation investisseurs et la finance de Fleury Michon (https://www.fleurymichon.fr/informations-financieres-relation-investisseurs-finance)
+- Comptes et résultats Fleury Michon : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Fleury Michon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fleury-michon-FR0000074759-comptes.html)
 - Les résultats financiers de la Maison Fleury Michon  Fleury ... : Retrouvez les résultats de La Maison Fleury Michon, indicateurs financiers et extra financiers, modèle d’affaire, agenda, rapports et documents financiers (https://www.fleurymichon.fr/nos-resultats)
 - Résultats entreprise FLEURY MICHON, chiffre d'affaires (CA ... : Consultez les données financières de FLEURY MICHON ALFLE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALFLE/)

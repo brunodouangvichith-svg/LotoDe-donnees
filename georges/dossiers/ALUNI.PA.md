@@ -10,8 +10,8 @@
 - Effectif : 1,194
 - Devise : EUR
 - Capitalisation : 119,388,728
-- PER (12 mois) : 5.957143
-- PER (prévu) : 3.7232144
+- PER (12 mois) : 5.7916665
+- PER (prévu) : 3.475
 - Cours / valeur comptable : 0.8742139
 - Marge nette : 4.3%
 - Marge opérationnelle : 10.4%
@@ -67,4 +67,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Unify Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Unify Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/reworld-media-FR0010820274-comptes.html)
+- UNIFY Group  Publications financières et informations ... : Consultez les publications financières d’UNIFY Group : présentations investisseurs, rapports financiers, documents d’assemblée générale et informations réglementées. (https://unifygroup.com/investisseurs/publications)
+- Société UNIFY GROUP : Chiffre d'affaires, statuts, extrait d ... : Jul 13, 2026 · UNIFY GROUP à BOULOGNE BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/unify-group-439546011)
+- UNIFY Group  Investisseurs, action, résultats et ... : Retrouvez les informations investisseurs d’UNIFY Group : cours et caractéristiques de l’action, communiqués, publications financières, couverture analystes, agenda et Club Actionnaires. (https://unifygroup.com/investisseurs)

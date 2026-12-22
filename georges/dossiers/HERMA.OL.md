@@ -53,14 +53,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Hermana Holding Asa (OB:HERMA) Market Cap - Investing.com : 23 hours ago · Hermana Holding Asa (OB:HERMA) Market Cap as of today is 204.6 M. Compare the current Market Cap against historical performance and benchmark the HERMA Market Cap against competitors. (https://www.investing.com/pro/OB:HERMA/explorer/marketcap)
 - Hermana Holding ASA : Performances sectorielles - Sociétés ... : Comparaison sectorielle Hermana Holding ASA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles HERMA: (https://www.zonebourse.com/cours/action/HERMANA-HOLDING-ASA-171239408/secteur/)
 - HERMANA HOLDING ASA (HERMA) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à HERMANA HOLDING ASA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de... (https://fr.investing.com/pro/XOSL:HERMA/explorer/marketcap)
-- Hermana Holding Asa (OB:HERMA) Market Cap - Investing.com : 22 hours ago · Hermana Holding Asa (OB:HERMA) Market Cap as of today is 204.6 M. Compare the current Market Cap against historical performance and benchmark the HERMA Market Cap against competitors. (https://www.investing.com/pro/OB:HERMA/explorer/marketcap)
-- Home - Hermana : Hermana Holding is a listed company with a pragmatic approach to investing in equity, royalties and other opportunities that generate a competitive financial return (https://hermanaholding.com/)
+- Hermana Holding ASA Research & Ratings  HERMA  Barron's : 23 hours ago · Hermana Holding ASA research and ratings by Barron's. View HERMA revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/herma/research-ratings?countrycode=no)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Hermana : From 2026, financial reporting is half-yearly instead of quarterly. Hermana © 2024-2026. All Rights Reserved  Privacy Policy  Terms and Conditions. (https://hermanaholding.com/financial-reports/)
 - Hermana Holding 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Hermana Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hermana-holding/2026/)
-- The investment and royalty company Hermana Holding ASA ... : Feb 12, 2026 · Hermana Holding ASA (‘Hermana’) delivered strong cash flow in 2025, has a solid financial position and is evaluating further investments... (https://live.euronext.com/en/products/equities/company-news/2026-02-12-investment-and-royalty-company-hermana-holding-asa)
+- Hermana Holding ASA (OSL:HERMA) Income Statement : Aug 7, 2026 · Detailed annual and quarterly income statement for Hermana Holding ASA (OSL:HERMA). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/osl/HERMA/financials/income-statement/)
 - Hermana Holding 2025 filings — annual reports & disclosures : All 45 regulatory filings released by Hermana Holding in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/hermana-holding/2025/)

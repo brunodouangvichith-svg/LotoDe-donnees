@@ -52,13 +52,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Newtree SA, NEWT:EMB profile - FT.com - Financial Times : 4 days ago · NewTree SA is a Belgium-based company active in the food processing sector. It is engaged in the production of chocolate bars and sandwich spread made from fruit and plant natural extracts. (https://markets.ft.com/data/equities/tearsheet/profile?s=NEWT:EMB)
+- Investors - Newtree : As a company listed on the Free Market, Newtree has introduced key corporate governance principles. Thanks to the strength of our management, our dedicated Board of Directors and passionate employees, Newtree is able to progress towards its goal: eff (https://www.newtree.com/en/investors/)
 - Newtree SA, NEWT:EMB summary - FT.com - Financial Times : 1 day ago · Latest Newtree SA (NEWT:EMB) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=NEWT:EMB)
 - NEWTREE  BE0003832491  Euronext exchange Live quotes : Stock NEWTREE Common Stock BE0003832491 MLXB Euronext Access Brussels Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/BE0003832491-MLXB)
-- Investors - Newtree : As a company listed on the Free Market, Newtree has introduced key corporate governance principles. Thanks to the strength of our management, our dedicated Board of Directors and passionate employees, Newtree is able to progress towards its goal: eff (https://www.newtree.com/en/investors/)
 
 ## Recherche web : résultats et perspectives
 
+- Comptes et résultats Newtree : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Newtree : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/newtree-BE0003832491-comptes.html)
 - Rapports annuels - newTree.org : Dans les rapports annuels (en allemand), vous trouverez des informations de fond sur les projets, les résultats obtenus ainsi que l’impact de votre don. Pour toute question concernant les rapports annuels ou les comptes annuels, nous nous tenons volo (https://newtree.org/fr/rapports-annuels/)
 - Nos Comptes Annuels - Newtree : Nous avons le plaisir de partager avec vous nos comptes annuels des années précédentes. Les documents sont disponibles ici. (https://www.newtree.com/investor/comptes-annuels/)
-- Comptes et résultats Newtree : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Newtree : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/newtree-BE0003832491-comptes.html)
 - Investors - Newtree : Thanks to the strength of our management, our dedicated Board of Directors and passionate employees, Newtree is able to progress towards its goal: efficiency and brand growth. (https://www.newtree.com/en/investors/)

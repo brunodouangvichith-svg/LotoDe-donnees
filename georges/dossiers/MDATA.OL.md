@@ -8,7 +8,7 @@
 - Industrie : Real Estate - Development
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 1,552,138,240
+- Capitalisation : 1,531,521,792
 - PER (prévu) : 1.6602565
 - Cours / valeur comptable : 2.6469085
 - Marge nette : 0.0%
@@ -56,13 +56,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Magnora Data Center ASA : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Magnora Data Center ASA Logiciels - Autres (Technologie) - Performances sectorielles MDATA: (https://www.zonebourse.com/cours/action/MAGNORA-DATA-CENTER-ASA-209670711/secteur-consensus/)
-- Magnora Data Center ASA : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Magnora Data Center ASA Logiciels - Autres (Technologie) - Performances sectorielles LX5:FRA (https://www.zonebourse.com/cours/action/MAGNORA-DATA-CENTER-ASA-209670855/secteur-revisions/)
-- Magnora Data Center ASA, LX5:MUN profile - FT.com : 22 hours ago · Magnora Data Center ASA (LX5:MUN) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=LX5:MUN)
-- Profil de l'entreprise Magnora Data Center Asa (MDATA ... : Des sélections d'actions basées sur l'IA avec une performance éprouvée, pour battre le S&P 500. Cette page affiche le profil détaillé de Magnora Data Center Asa, dont un aperçu général des... (https://fr.investing.com/equities/magnora-data-center-asa-company-profile)
+- Magnora Data Center ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Magnora Data Center ASA Autres services immobiliers (Immobilier) - Performances sectorielles LX5:FRA (https://www.zonebourse.com/cours/action/MAGNORA-DATA-CENTER-ASA-209670855/secteur-valorisation/)
+- Magnora Data Center ASA (OSL:MDATA) Stock Price, Chart & News : Get the latest Magnora Data Center ASA (OSL:MDATA) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/osl/MDATA/)
+- Magnora Data Center ASA, MDATA:OSL profile - FT.com : 4 days ago · Magnora Data Center ASA (MDATA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MDATA:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - magnoraasa.com : Magnora has consistently adapted to shifts in the marketplace, and in 2025 the company expanded into data center development and operations, adding a strategic new segment and creating a source of recurring revenue. (https://magnoraasa.com/wp-content/uploads/2026/02/Magnora-ASA-Annual-Report-2025.pdf)
-- MAGNORA DATA CENTER : As no consolidated annual financial statements for Magnora Data Center ASA existed for the year ended 31 December 2025, comparative information included in these interim financial statements has been prepared on a basis consistent with the Group stru (https://magnoradc.com/wp-content/uploads/2026/08/Magnora-Data-Center-ASA-Q2-and-Half-year-2026-Report.pdf)
-- Annual Report 2025 – Magnora ASA : Magnora has consistently adapted to shifts in the marketplace, and in 2025 the company expanded into data center development and operations, adding a strategic new segment and creating a source of recurring revenue. (https://magnora.wrep.it/annual-report-2025)
-- Résultats entreprise MAGNORA DATA, chiffre d'affaires (CA) et ... : Consultez les données financières de MAGNORA DATA LX5 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTLX5/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -69,8 +69,8 @@ Ratios calculés :
 
 - Analyse & Aperçu des parts de marché de Getlink S.E.  Similarweb : Voir les performances de Getlink S.E. en septembre 2026, analyser l'état des actions et la situation financière de Getlink S.E., découvrir les principaux concurrents de Getlink S.E., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/getlinkgroup.com/)
 - Getlink SE (GET) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Getlink SE (GET) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/getlink-GET/concurrents)
+- Getlink SE (GRPTF) Stock Competitors & Similar Stocks ...Getlink : secteur d’activité, comparables et performances ...So : Getlink SE (GRPTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de ch (https://seekingalpha.com/symbol/GRPTF/peers/comparison)
 - Getlink : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/GETp)
-- Action Getlink : faut-il l'acheter ? Avis des analystes : 22 hours ago · Action Getlink : cours, consensus et objectif de cours des analystes, dividende et analyse technique. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/getlink-se-FR0010533075.html)
 
 ## Recherche web : résultats et perspectives
 

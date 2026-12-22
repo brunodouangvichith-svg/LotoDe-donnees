@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Photocure ASA (PHCUF) Stock Competitors & Similar Stocks ...Photocure ASA - Research and MarketsInvestors hub  Photocure : Photocure ASA (PHCUF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. View market research reports for Photocure ASA containing financial statements, market sh (https://seekingalpha.com/symbol/PHCUF/peers/comparison)
+- Photocure ASA - Research and Markets : View market research reports for Photocure ASA containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/photocure-asa)
+- Investors hub  Photocure : 4 days ago · Analyst coverage Photocure ASA is followed by the analysts listed below. Please note that any opinions, estimates or forecasts regarding Photocure ASA's performance made by these analysts are theirs alone and do not represent opinions, f (https://photocure.com/investors-hub)
+- Photocure ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Photocure ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/photocure-asa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Financials  Photocure : 4 days ago · Photocure strives for transparency throughout every level of our business. Here anyone interested in medical device investment, Nordic shares and investment in biotech can find information on our share prices, annual financial statements (https://photocure.com/investors-hub/investors-financials)
-- Photocure ASA: Annual Report 2024 : Apr 11, 2025 · Oslo, Norway, 11 April 2024: Photocure ASA today announces the publication of the Annual Report and integrated ESG report for 2024. The Board of Directors of Photocure ASA has approved the annual accounts for 2024. (https://photocure.com/news/photocure-asa-annual-report-2024-5030807)
-- Photocure ASA (OSL:PHO) Revenue - Stock Analysis : 8 hours ago · Current and historical revenue information for Photocure ASA (OSL:PHO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PHO/revenue/)
+- Investors hub  Photocure : 4 days ago · Analyst coverage Photocure ASA is followed by the analysts listed below. Please note that any opinions, estimates or forecasts regarding Photocure ASA's performance made by these analysts are theirs alone and do not represent opinions, f (https://photocure.com/investors-hub)
+- Photocure ASA (OSL:PHO) Revenue - Stock Analysis : 9 hours ago · Current and historical revenue information for Photocure ASA (OSL:PHO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PHO/revenue/)
 - Photocure ASA: Annual Report 2025 : Apr 27, 2026 · The Board of Directors of Photocure ASA has approved the annual accounts and remuneration report for 2025. The financial statements and annual report for the financial year 2025 are together with the ESG report and auditor's report att (https://uat.photocure.com/news/photocure-asa-annual-report-2025-5350869)

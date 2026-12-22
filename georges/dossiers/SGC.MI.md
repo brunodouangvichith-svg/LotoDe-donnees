@@ -61,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- SG Company SpA (SGC) Peers & Similar Stocks Comparison  ADVFN : SG Company SpA (SGC) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/SGC/peers-comparison)
 - SG Company S.p.A. : Performances sectorielles - Sociétés ... : Comparaison sectorielle SG Company S.p.A. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles SGC:BIT (https://www.zonebourse.com/cours/action/SG-COMPANY-S-P-A-45081146/secteur/)
+- SG Company SpA (SGC) Peers & Similar Stocks Comparison  ADVFN : SG Company SpA (SGC) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/SGC/peers-comparison)
 - SG Company S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle SG Company S.p.A. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles SGC:BIT (https://www.zonebourse.com/cours/action/SG-COMPANY-S-P-A-45081146/secteur-valorisation/)
-- SG Company SB SpA, SGC:MIL profile - FT.com : 22 hours ago · SG Company SB SpA (SGC:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SGC:MIL)
+- Analyse & Aperçu des parts de marché de Saint-Gobain  Similarweb : Voir les performances de Saint-Gobain en novembre 2026, analyser l'état des actions et la situation financière de Saint-Gobain, découvrir les principaux concurrents de Saint-Gobain, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/saint-gobain.com/)
 
 ## Recherche web : résultats et perspectives
 
-- SG Company Società Benefit S.p.A  Investor relations : In questa sezione sono presenti informazioni e documenti utili agli investitori per conoscere modello di business, posizionamento sul mercato e risultati finanziari di SG Company Società Benefit S.p.A. Desideriamo fornire in totale trasparenza ai nos (https://www.sg-company.it/investor-relations)
-- SG Company Società Benefit S.p.A  Investor relations : Jan 19, 2024 · This section contains information and documents useful for investors to learn about the business model, market positioning and financial results of SG Company Società Benefit S.p.A. (https://en.sg-company.it/investor-relations)
-- SG Company (BIT:SGC) Revenue - Stock Analysis : 5 days ago · SG Company had revenue of 34.68M EUR in the half year ending June 30, 2026, with 79.75% growth. This brings the company's total for the last twelve months to 61.74M, up 50.62% year-over-year. (https://stockanalysis.com/quote/bit/SGC/revenue/)
-- SG Company 2026 filings — annual reports & disclosures : All 62 regulatory filings released by SG Company in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sg-company/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

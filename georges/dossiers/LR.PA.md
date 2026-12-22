@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 35,474,792,448
 - PER (12 mois) : 25.299067
-- PER (prévu) : 18.945095
+- PER (prévu) : 18.702192
 - Cours / valeur comptable : 4.5124187
 - Marge nette : 13.1%
 - Marge opérationnelle : 19.1%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Legrand SA (LRC) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of Legrand SA (LRC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/LRC/competition)
+- Legrand (company) - Wikipedia : Legrand announced two acquisitions: Ensto Building Systems based in Provoo in Finland, and Ecotap based in Boxtel, the Netherlands. 69 In 2022, the company acquired UK cooling firms USystems, and French electrical power force company Voltadis. (https://en.wikipedia.org/wiki/Legrand_(company))
 - Legrand SA (LR) Comparaison des Concurrents Déclarés ... : Legrand SA (LR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/legrand-LR/concurrents)
-- Legrand : analyse du groupe et chiffres clés - Xerfi : Jul 20, 2026 · Il détient des implantations industrielles ou commerciales dans près de 90 pays et compte parmi ses principaux concurrents de grands groupes internationaux tels que ABB, Siemens ou encore Schneider Electric, mais aussi des opérateurs d (https://www.xerfi.com/presentationetude/legrand-etude-groupe_ent60)
+- Legrand SA (LRC) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of Legrand SA (LRC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/LRC/competition)
 - Top Legrand Competitors and Alternatives  Craft.co : Legrand's main competitors include AEG Power Solutions, Eaton, Schneider Electric, Siemens Global and ABB. Compare Legrand to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/legrand/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Chiffres clés - États financiers - Legrand : Jun 10, 2026 · Découvrez en quelques chiffres clés l'évolution financière du Groupe Legrand, téléchargez les états financiers du Groupe, visualisez le chiffre d'affa... (https://www.legrand.com/fr/investisseurs-et-actionnaires/chiffres-cles-etats-financiers)
 - Legrand_Communique_Presse_Resultats_Annuels-2025 : Avec une progression cible de son chiffre d’affaires de près de +30% sur 2 ans1, Legrand démontre l’amélioration structurelle de son profil de croissance rentable, et vise de réaliser 15 milliards d’euros de ventes à horizon 2030 avec une marge opéra (https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2025/1Y/Legrand_Communique_Presse_Resultats_Annuels-2025_1770814870.pdf)
-- Comptes et résultats Legrand : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Legrand : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/legrand-FR0010307819-comptes.html)
-- Résultats entreprise LEGRAND, chiffre d'affaires (CA) et ... : Consultez les données financières de LEGRAND LR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPLR/)
+- Comptes et résultats Legrand : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Legrand : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/legrand-FR0010307819-comptes.html)
+- Legrand: 2025 Full-Year Results - Nasdaq : Feb 12, 2026 · 2026: Legrand targets further sales growth of +10% to +15% ¹. -Seven acquisitions announced during the year, representing €500 million in annualized sales, all in the fast-growing energy and ... (https://www.nasdaq.com/press-release/legrand-2025-full-year-results-2026-02-12)

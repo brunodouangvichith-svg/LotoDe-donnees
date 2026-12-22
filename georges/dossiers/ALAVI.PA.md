@@ -10,7 +10,7 @@
 - Effectif : 892
 - Devise : EUR
 - Capitalisation : 69,063,016
-- PER (12 mois) : 8.317307
+- PER (12 mois) : 8.398058
 - PER (prévu) : 66.53846
 - Cours / valeur comptable : 0.7697784
 - Marge nette : 2.9%
@@ -67,10 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- AdVini - résultats semestriels 2026 : October 6, 2026 - …de pays et régions viticoles, est un socle très solide pour prendre de nouvelles parts de marché ciblées dans un environnement… 
-- Page 1 sur 573 ADVINI Société anonyme au capital de 31 534 680 euros : B. La concurrence sur le marché des vins · Bien qu’AdVini n’ait pas de concurrent établi sur le même modèle économique combinant 
-- AdVini: Shareholders Board Members Managers and Company Profile  FR0000053043  MarketScreener : AdVini specializes in producing, growing, and trading high range wines. AdVini: Company profile, business summary, shareholders, managers, financial… 
-- Les marques concurrente de ADVINI : Le code ISIN de ADVINI (numéro mondial de société cotée) est FR0000053043. Le secteur de ADVINI est Boissons - Alcoolisées. 
+- Chiffres clés - Advini : Que vous soyez actionnaire, investisseur ou analyste financier, retrouvez tous les chiffres clés du groupe AdVini. (https://www.advini.com/finance/chiffres-cles/)
+- RESULTATS S1 2026 - advini.com : La Grande Distribution française affiche une baisse d'activité en valeur (-15,0%) de même que l'EDMP1 (-10%). En revanche, les marchés du On Trade2 Europe, sur lesquels AdVini poursuit sa politique de valorisation de ses marques Maisons de Vin, sont  (https://www.advini.com/wp-content/uploads/2026/10/2026_10_05-AdVini-Communique-Resultats-S1-2026.pdf)
+- Les marques concurrente de ADVINI : La marque ADVINI, fondée en 2009 (France), a 47 marques sœurs et 2906 marques concurrentes. ADVINI appartient à ADVINI, cotée à la bourse de Paris. Le code ISIN de ADVINI (numéro mondial de société cotée) est FR0000053043. Le secteur de ADVINI est Bo (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-advini-20867278400-fr0000053043/marques-concurrentes/)
+- Advini : Fiche financière, CA et bilans  Xerfi : Jun 28, 2026 · Découvrez son positionnement dans le secteur 46.34Z (Commerce de gros de boissons) avec les études de marché Xerfi. (https://www.xerfi.com/etudes-par-entreprise/advini_896520038)
 
 ## Recherche web : résultats et perspectives
 

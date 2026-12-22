@@ -61,7 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- I2S SA, ALI2S:PAR profile - FT.com - Financial Times : 1 day ago · I2S SA (ALI2S:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALI2S:PAR)
+- I2S : secteur d’activité, comparables et performances ... : I2S et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum I2S évolue au sein du secteur Équipements électroniques et électriques. Cette page permet de comparer la performance boursière de l’a (https://www.abcbourse.com/marches/secteur/ALI2Sp)
+- I2s S A Company Profile — SWOT, Financials & Market Coverage ... : I2s S A is profiled as a key player in 2+ market research reports spanning Electronics and Semiconductors. Explore the reports below to see how I2s S A is positioned against competitors. (https://www.marketresearchintellect.com/fr/companies/i2s-s-a/)
+- i2S : résultats 2025 et évolutions par branche  Infonet : Jan 26, 2026 · Découvrez les résultats d'i2S pour 2025, incluant des performances variées entre branches, malgré un chiffre d'affaires en recul. (https://infonet.fr/actualite/levees-de-fonds/i2s-resultats-2025/)
 
 ## Recherche web : résultats et perspectives
 

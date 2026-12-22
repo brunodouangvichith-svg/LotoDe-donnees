@@ -58,11 +58,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nordic Financials ASA, NOFIN:OSL profile - FT.com : 1 day ago · Nordic Financials ASA is a Norway-based investment company. Company scope of activity revolves around focus on the renewable energy market and solar power especially. (https://markets.ft.com/data/equities/tearsheet/profile?s=NOFIN:OSL)
+- Nordic Financial  : We invest in both public and private markets, with a core focus on industrial investments and active ownership. Our lean operational model and experienced team—spanning finance, law, and technology—enable us to identify high-potential opportunities a (https://nordicfinancials.no/)
+- Nordic Financials ASA (OSL:NOFIN) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Nordic Financials ASA (OSL:NOFIN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NOFIN/revenue/)
+- Nordic Financials ASA (OSL:NOFIN) Stock Price, Chart & NewsInvestor relations - Nordic FinancialNordic Financials ASA (N : Dec 15, 2026 · Get the latest Nordic Financials ASA (OSL:NOFIN) stock price quote with financials, statistics, dividends, charts, historical data and more. Oct 31, 2026 · Nordic Financials was listed on Oslo Stock Exchange in 2011. The shares trade u (https://stockanalysis.com/quote/osl/NOFIN/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports  Nordic Financial : Nordic Financials ASA annual report 2024 Aega ASA annual report 2023 Aega ASA annual report 2022 Aega ASA annual report 2021 (https://nordicfinancials.no/reports/)
 - Nordic Financials ASA 2026 filings — annual reports ... : All 138 regulatory filings released by Nordic Financials ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aega/2026/)
-- Nordic Financials ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Nordic Financials ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/aega/)
+- Nordic Financials Annual Report 2025 - Annual report 2024… (PDF) : Apr 30, 2026 · During the first half of 2025, Nordic Financials completed two share issues and received subscriptions of nearly NOK 100 million, despite targeting and raising NOK 40 million. In addition, we paid down all debt and together with our le (https://financialfilings.com/filings/aega/annual-report/2026/39008753/)
 - NORDIC FINANCIALS ASA financials: EUR annual revenue, profit ... : Full annual financial statements for NORDIC FINANCIALS ASA from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history. (https://tools.theinvestlog.com/financials/intl/aega-asa/)

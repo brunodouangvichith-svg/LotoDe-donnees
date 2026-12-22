@@ -10,7 +10,7 @@
 - Effectif : 79
 - Devise : EUR
 - Capitalisation : 100,046,752
-- PER (12 mois) : 7.14684
+- PER (12 mois) : 7.081032
 - PER (prévu) : 4.98846
 - Cours / valeur comptable : 1.3161048
 - Marge nette : 21.2%
@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- RISING STONE Cours Action ALRIS, Cotation Bourse Euronext ... : Le cours de l'action RISING STONE ALRIS en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALRIS/)
-- Rising Stone : secteur d’activité, comparables et ...Rising Stone S.A. : Comparaison Sectorielle (Autre ...Rising Stone  : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comparaison sectorielle Rising Stone S.A. Autre développemen (https://www.abcbourse.com/marches/secteur/ALRISp)
+- Rising Stone : secteur d’activité, comparables et ...Rising Stone S.A. : Comparaison Sectorielle (Autre ...RISING STONE  : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comparaison sectorielle Rising Stone S.A. Autre développemen (https://www.abcbourse.com/marches/secteur/ALRISp)
 - Rising Stone S.A. : Comparaison Sectorielle (Autre ... : Comparaison sectorielle Rising Stone S.A. Autre développement et opérations immobilières (Immobilier) - Performances sectorielles J0O: (https://www.zonebourse.com/cours/action/RISING-STONE-S-A-204555178/secteur-consensus/)
-- Rising Stone SA, ALRIS:PAR profile - FT.com - Financial Times : 1 day ago · Rising Stone SA is a France‑based company. The Company engaged in the real estate development sector with activities focused on the design, construction, and delivery of residential... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALRIS:PAR)
+- RISING STONE Cours Action ALRIS, Cotation Bourse Euronext ... : Le cours de l'action RISING STONE ALRIS en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALRIS/)
+- Action Rising Stone : faut-il l'acheter ? Avis des analystes : 4 days ago · Action Rising Stone : cours, consensus et objectif de cours des analystes, dividende et analyse technique. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/rising-stone-FR00140164Q1.html)
 
 ## Recherche web : résultats et perspectives
 
 - Société RISING STONE : Chiffre d'affaires, statuts, extrait d ... : Feb 6, 2026 · RISING STONE à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/rising-stone-505075457)
 - Comptes et résultats Rising Stone : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Rising Stone : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/rising-stone-FR00140164Q1-comptes.html)
 - Société RISING STONE REAL ESTATE : Chiffre d'affaires ... : Jun 13, 2025 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Chargement des comptes annuels... (https://www.pappers.fr/entreprise/rising-stone-real-estate-988137527)
-- Rising Stone S.A. 2026 filings — annual reports & disclosures : All 32 regulatory filings released by Rising Stone S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/rising-stone-sa/2026/)
+- Rising Stone - Documents : Documents Receive all financial information from RISING STONE directly by email, free of charge, by signing up here. (https://www.rising-stone-finance.com/en/documents/)

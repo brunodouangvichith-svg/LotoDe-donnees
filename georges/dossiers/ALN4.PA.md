@@ -62,13 +62,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - N4 Group (ALN4) Publicly Disclosed Competitors Comparison  ADVFN : N4 Group (ALN4) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALN4/competitors)
-- N4 GROUP S.A Initial Public offering on Euronext Growth : Oct 26, 2026 · N4 Group specializes in the design and distribution of sports nutrition products and fitness equipment. Net sales break down by activity as follows: distribution of sports nutrition products (65.3%): dietary foods, nutritional suppleme (https://live.euronext.com/en/ipo-showcase/n4-group-sa)
 - N4 Group SA, ALN4:PAR profile - FT.com - Financial Times : 1 day ago · N4 Group SA is a France-based company. It is engaged in fitness, sports nutrition, health, and wellness sectors. The Company develops and markets fitness equipment, sports nutrition products,... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALN4:PAR)
-- N4 GROUP Cours Action ALN4, Cotation Bourse Euronext Paris ... : Oct 9, 2026 · Le cours de l'action N4 GROUP ALN4 en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALN4/)
+- N4 Group SA, ALN4:PAR summary - FT.com : Latest N4 Group SA (ALN4:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets-origin.ft.com/data/equities/tearsheet/summary?s=ALN4:PAR)
+- N4 Group SA, YO6:MUN summary - FT.com - Financial Times : 4 days ago · Latest N4 Group SA (YO6:MUN) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=YO6:MUN)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise N4 GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de N4 GROUP ALN4 Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALN4/)
-- Société N4 GROUP : Chiffre d'affaires, statuts, extrait d ... : N4 GROUP à VOIRON (38500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/n4-group-829883446)
-- Chiffre d'affaires et résultat N4 Group, comptes détaillés ... : Consultez les comptes détaillés de la société N4 Group. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/n4-group-FR001401BD72,FR.html)
-- N4 GROUP (829883446) : chiffre d'affaires, solvabilité : Dec 14, 2026 · Sur l’exercice 2025, N4 GROUP déclare un chiffre d’affaires de 2.79 M€, en hausse de 32,1 % sur un an, pour un total de bilan de 24.99 M€ et un résultat net de 2.99 M€. (https://rubi.coface.com/fr-fr/companies/n4-group-829883446)
+- recherche indisponible (No results found.)

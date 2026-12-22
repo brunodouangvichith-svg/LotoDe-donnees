@@ -53,7 +53,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire ... : Mar 31, 2022 · As a regional bank that is a member of the Crédit Agricole Group, Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire (a cooperative company with variable capital) is one of the 13 institutions Certificats Coopératifs d'Invest (https://www.marketscreener.com/quote/stock/CAISSE-REGIONALE-DE-CREDI-5699/company/)
+- Société CRCAM LOIRE HAUTE LOIRE CRLO Euronext Paris : Secteur ... : Banque régionale membre du groupe Crédit Agricole, la Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire (société coopérative à capital variable) fait partie des 13... (https://www.boursorama.com/cours/societe/profil/1rPCRLO/)
+- Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire ... : 6 days ago · Current and historical revenue information for Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire Société coopérative (EPA:CRLO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/CRLO/revenue/)
+- Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire ... : See the company profile for Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire Société coopérative (CRLO.PA) including business summary, industry/sector... (https://finance.yahoo.com/quote/CRLO.PA/profile/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 

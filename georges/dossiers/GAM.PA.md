@@ -65,13 +65,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Gaumont — Wikipédia : La société se diversifie dans la production de films en 1897, en raison du nombre important de produits concurrents bien que le marché soit très récent. (https://fr.wikipedia.org/wiki/Gaumont)
-- Pathé Cinémas — Wikipédia : Pathé était la plus importante société au monde de salles de cinéma et de production de films à partir du milieu des années 1900 jusqu'à la première guerre mondiale. Sa part de marché mondial durant cette période est estimé entre 30% et 50%, y compri (https://fr.wikipedia.org/wiki/Pathé_Cinémas)
 - Analyse Pathé Gaumont Cinemas de la part de marché pour ... : Voir les performances de Pathé Gaumont Cinemas en septembre 2026, analyser l'état des actions et la situation financière de Pathé Gaumont Cinemas, découvrir les principaux concurrents de Pathé Gaumont Cinemas, son empreinte numérique et bien plus enc (https://www.similarweb.com/fr/company/cinemaspathegaumont.com/)
-- Results & Publications  Gaumont : Regulated information, results, annual reports and shareholder meetings: access all of Gaumont’s financial publications. (https://www.gaumont.com/en/finance/results-publications)
+- Gaumont SA (GAM.PA) Stock Price, News, Quote & History ... : Gaumont SA, together with its subsidiaries, engages in production of all media in Central and Eastern Europe, Asia, North America, Latin America, Western Europe, and internationally. (https://finance.yahoo.com/quote/GAM.PA/?fr=sycsrp_catchall)
+- Gaumont SA, GAM:PAR profile - FT.com - Financial Times : 23 hours ago · Gaumont SA is a France-based company primarily engaged in the production and distribution of cinematographic motion pictures. The Company sells its products to cinemas and television (TV)... (https://markets.ft.com/data/equities/tearsheet/profile?s=GAM:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats et Publications  Gaumont : Information réglementée, résultats, rapports annuels et assemblées générales : consultez les publications financières de Gaumont. (https://www.gaumont.com/fr/finance)
-- Communiqué de presse - Résultats 2025 - gaumont.com : Le chiffre d'affaires de l'activité de production et de distribution de programmes audiovisuels s'élève à M€ 70,3 en 2025 contre M€ 51,1 en 2024. Huit programmes ont été livrés en 2025, contre quatre en 2024. (https://www.gaumont.com/sites/com/files/2026-03/Résultats+annuels+consolidés+au+31+décembre+2025.pdf)
-- Comptes et résultats Gaumont : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Gaumont : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gaumont-FR0000034894-comptes.html)
-- Résultats entreprise GAUMONT, chiffre d'affaires (CA) et ... : Consultez les données financières de GAUMONT GAM Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPGAM/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

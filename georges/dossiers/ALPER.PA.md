@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nos marchés - Gerard Perrier Industrie – GPI : Grâce aux expertises complémentaires de nos filiales, nous accompagnons les acteurs des industries stratégiques à chaque étape de leurs projets, en mobilisant des compétences techniques reconnues et une connaissance approfondie des environnements les (https://www.gerard-perrier.com/nos-marches/)
+- Gérard Perrier Industrie — Wikipédia : Gérard Perrier Industrie est une entreprise française du secteur de l’ automatisme et les équipements électriques dans l’industrie 1, 2 fondée par Gérard Perrier en 1967 3 à Belley (Ain) 4. (https://fr.wikipedia.org/wiki/Gérard_Perrier_Industrie)
 - Accueil - Gerard Perrier Industrie – GPI : Depuis plus de 60 ans, nous accompagnons les industriels dans la conception, la fabrication, l’installation et la maintenance de leurs équipements électriques, électroniques et systèmes automatisés. (https://www.gerard-perrier.com/)
-- Gérard Perrier Industrie (EPA:ALPER) Company Profile ... : Dec 11, 2026 · Gérard Perrier Industrie Company Description Gérard Perrier Industrie S.A. engages in design, manufacture, installation, and maintenance of electrical, electronic, automation, and instrumentation equipment in France and internationally (https://stockanalysis.com/quote/epa/ALPER/company/)
-- Gérard Perrier Industrie (EPA:PERR) Revenue - Stock Analysis : Current and historical revenue information for Gérard Perrier Industrie S.A. (EPA:PERR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/PERR/revenue/)
+- Nos marchés - Gerard Perrier Industrie – GPI : Grâce aux expertises complémentaires de nos filiales, nous accompagnons les acteurs des industries stratégiques à chaque étape de leurs projets, en mobilisant des compétences techniques reconnues et une connaissance approfondie des environnements les (https://www.gerard-perrier.com/nos-marches/)
+- Gérard Perrier Industrie : Ratios de Valorisations ... : 23 hours ago · Retrouvez les estimations des analystes concernant la valorisation de Gérard Perrier Industrie. Valeur d'entreprise, PER, PEG, FCF et bien d'autres Ratios. Toute la bourse est sur Zonebourse. (https://www.zonebourse.com/cours/action/GERARD-PERRIER-INDUSTRIE-5411/valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Rapport annuel – Actionnariat  Groupe Gérard Perrier Industrie : Retrouvez et téléchargez tous les rapports annuels de l’activité du groupe Gérard Perrier Industrie. (https://www.gerard-perrier.com/rapport-annuel/)
+- Avis financiers  Groupe Gérard Perrier Industrie : Avis financiers : Gerard Perrier - Télécharger les communiqués trimestriels de 2007 à cette annéeRetrouvez et téléchargez les communiqués financiers trimestriels du groupe Gérard Perrier Industrie. (https://www.gerard-perrier.com/avis-financiers/)
+- Société GERARD PERRIER INDUSTRIE : Chiffre d'affaires ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Modification de l'administration. (https://www.pappers.fr/entreprise/gerard-perrier-industrie-349315143)
+- Comptes et résultats Gérard Perrier : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Gérard Perrier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/perrier-gerard-FR0000061459-comptes.html)

@@ -10,7 +10,7 @@
 - Effectif : 3,241
 - Devise : NOK
 - Capitalisation : 20,418,629,632
-- PER (12 mois) : 23.667513
+- PER (12 mois) : 24.539474
 - PER (prévu) : 19.028822
 - Cours / valeur comptable : 5.110676
 - Marge nette : 7.1%
@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kitron ASA : Comparaison Sectorielle de la Valorisation ... : Sep 8, 2026 · Comparaison sectorielle Kitron ASA Réparation et entretien de matériel électronique (Technologie) - Performances sectorielles KIT: (https://www.zonebourse.com/cours/action/KITRON-ASA-1413186/secteur-valorisation/)
+- Kitron ASA (OSL:KIT) Stock Price, Chart & NewsKitron ASA : Performances sectorielles - Réparation et ...Kitron ASA, KIT: : 8 hours ago · Get the latest Kitron ASA (OSL:KIT) stock price quote with financials, statistics, dividends, charts, historical data and more. Oct 15, 2026 · Principaux concurrents ... Réparation et entretien de matériel électronique Bourse Actions 23 (https://stockanalysis.com/quote/osl/KIT/)
+- Kitron ASA : Performances sectorielles - Réparation et ... : Oct 15, 2026 · Principaux concurrents ... Réparation et entretien de matériel électronique Bourse Actions (https://www.zonebourse.com/cours/action/KITRON-ASA-1413186/secteur/)
+- Kitron ASA, KIT:OSL profile - FT.com - Financial Times : 23 hours ago · Kitron ASA also provides high-level assembly (HLA) of complex electromechanical products for its customers. The Company provides its products to such sectors as Medical Devices, Industry and... (https://markets.ft.com/data/equities/tearsheet/profile?s=KIT:OSL)
 
 ## Recherche web : résultats et perspectives
 
 - Investors - Kitron : Kitron has this year significantly upgraded its reporting on Sustainability, in line with the recommendations from the Oslo Stock Exchange. This report covers topics related to Sustainability that are of importance to Kitron and Kitron stakeholders. (https://www.kitron.com/Investors)
 - Résultats entreprise KITRON, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de KITRON KP5 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTKP5/)
 - ANNUAL REPORT 2025 - sanoekitroncomprod.blob.core.windows.net : The Board of Directors believes that the annual financial statements provide a true and fair view of the net assets, financial position and result of Kitron ASA and the Kitron Group for the year. (https://sanoekitroncomprod.blob.core.windows.net/storage-prod/public/files/Annual-Reports/Kitron+Annual-Report+2025.pdf)
-- Kitron ASA (OSL:KIT) Financials Overview - Stock Analysis : 8 hours ago · Financials overview for Kitron ASA (OSL:KIT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KIT/financials/)
+- Kitron ASA (OSL:KIT) Financials Overview - Stock Analysis : 9 hours ago · Financials overview for Kitron ASA (OSL:KIT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KIT/financials/)

@@ -10,7 +10,7 @@
 - Effectif : 3,305
 - Devise : EUR
 - Capitalisation : 456,935,392
-- PER (12 mois) : 16.902985
+- PER (12 mois) : 17.834646
 - PER (prévu) : 10.066667
 - Cours / valeur comptable : 0.7064437
 - Marge nette : 1.9%
@@ -68,9 +68,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Jacquet Metals (JCQ) Comparaison des Concurrents Déclarés ... : Jacquet Metals (JCQ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/jacquet-metals-JCQ/concurrents)
-- Jacquet Metals SA, JCQ:PAR profile - FT.com - Financial Times : 1 day ago · Jacquet Metals SA, formerly Jacquet Metal Service SA is a France-based company specialized in the distribution of special steels. The Company's main activity covers the purchase, storage and delivery of different families of products dist (https://markets.ft.com/data/equities/tearsheet/profile?s=JCQ:PAR)
 - Jacquet Metals - A major player in the distribution of ... : A major player in the distribution of special metals A major player in the distribution of special metals A major player in the distribution of special metals A major player in the distribution of special metals (https://www.jacquetmetals.com/en/)
-- Résultats entreprise JACQUET METALS, chiffre d'affaires (CA ... : secteur (niv. 2) Services industriels Indice de référence CAC Mid & Small ouverture 22,100 clôture veille 22,050 + haut 22,800 + bas 22,100 volume 11 389 capital échangé 0,05% valorisation ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPJCQ/)
+- Jacquet Metals: Shareholders Board Members Managers and ... : Nov 4, 2026 · Jacquet Metals: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: JCQ  Euronext ... (https://www.marketscreener.com/quote/stock/JACQUET-METALS-5015/company/)
+- Jacquet Metals SA (JCQ.PA) Stock Price, News, Quote & History ... : Find the latest Jacquet Metals SA (JCQ.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/JCQ.PA/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 

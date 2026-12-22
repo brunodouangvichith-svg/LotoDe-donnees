@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 24,961
 - Devise : EUR
-- Capitalisation : 1,722,390,912
-- PER (12 mois) : 10.3
+- Capitalisation : 1,713,350,528
+- PER (12 mois) : 10.449275
 - PER (prévu) : 8.256277
 - Cours / valeur comptable : 0.6374326
 - Marge nette : 3.1%
@@ -67,7 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Signify NV (LIGHT) Comparaison des Concurrents Déclarés ... : Signify NV (LIGHT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/signify-nv-LIGHT/concurrents)
+- Top Signify Competitors & Alternatives 2026 - Gartner : Check out real reviews verified by Gartner to see how Signify compares to its competitors and find the best software or service for your organization. (https://www.gartner.com/reviews/market/indoor-location-application-platforms/vendor/signify-philips/alternatives)
+- Signify NV (PK) (SFFYF) Comparaison des Concurrents Déclarés ... : Signify NV (PK) (SFFYF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SFFYF/concurrents)
+- Top Signify Competitors and Alternatives  Craft.co : Signify's main competitors include HELLA, ams OSRAM, Acuity and Enomoto. Compare Signify to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/signify/competitors)
 
 ## Recherche web : résultats et perspectives
 

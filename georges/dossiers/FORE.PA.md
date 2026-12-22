@@ -63,14 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- La Forestière Equatoriale - Page d'accueil : La Forestière Equatoriale gère un portefeuille de participations, qui est composé à ce jour d'une unique participation de 7,03 % de Société Bordelaise Africaine. (https://www.forestiere-equatoriale.com/)
-- Communiqués - La Forestière Equatoriale : Apr 30, 2025 · Communiqués Archive - La Forestière Equatoriale Mise en ligne du rapport financier semestriel 2026 (https://www.forestiere-equatoriale.com/communiques/)
-- La Forestière Équatoriale Sells 7.03% Société Bordelaise ... : 3 days ago · La Forestière Équatoriale sold its 7.03% Société Bordelaise Africaine interest. The sale to Compagnie des Glénans amounted to €84 million. The latest announcement is out from La Forestiere Equatoriale SA ( (FR:FORE)). As part of simplify (https://www.tipranks.com/news/company-announcements/la-forestiere-equatoriale-sells-7-03-societe-bordelaise-africaine-interest-for-e84-million-on-dec-18-2026)
-- La Forestière Equatoriale (EPA:FORE) Company Profile ...Forestière Equatoriale (La) : Comparaison sectorielle de la ...F : 4 days ago · Company profile for La Forestière Equatoriale SA (EPA:FORE) with a description, list of executives, contact details and other key facts. Comparaison sectorielle Forestière Equatoriale (La) Compagnies ferroviaires (Valeurs industrielles)  (https://stockanalysis.com/quote/epa/FORE/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Forestière Équatoriale : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Forestière Équatoriale : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/forestiere-equat-CI0000053161-comptes.html)
-- La Forestière Equatoriale SA publie ses résultats annuels ... : Apr 29, 2026 · La Forestière Equatoriale SA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état d'un chiffre... (https://www.zonebourse.com/actualite-bourse/la-forestiere-equatoriale-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bdfde81f727)
-- LA FORESTIÈRE ÉQUATORIALE : La Forestière Équatoriale annonce avoir mis à la disposition du public et déposé auprès de l’Autorité des Marchés Financiers son rapport financier annuel portant sur l’exercice 2025. (https://docs.publicnow.com/viewDoc?filename=39630\EXT\36444D4E26FB652EF6DDE226EEE966BE485826CB_FE8C439E1C2F1FF836DFCAA9E142EEA97209E54C.PDF)
-- Chiffre d'affaires et résultat Forestiere Equatoriale ... : Consultez les comptes détaillés de la société Forestiere Equatoriale. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/forestiere-equatoriale-CI0000053161,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Viridien  Similarweb : Voir les performances de Viridien en août 2026, analyser l'état des actions et la situation financière de Viridien, découvrir les principaux concurrents de Viridien, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/viridiengroup.com/)
+- Viridien (VIRI) Comparaison des Concurrents Déclarés ... : Viridien (VIRI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/viridien-VIRI/concurrents)
+- Viridien: an Advanced Technology, Digital and Earth Data company : Dec 4, 2015 · Viridien is an advanced technology, digital and Earth data company that pushes the boundaries of science for a more prosperous and sustainable future. (https://www.viridiengroup.com/)
+- VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris ... : 23 hours ago · Le cours de l'action VIRIDIEN VIRI en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPVIRI/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Viridien: Résultats et Présentations : Accédez à tous les rapports financiers trimestriels et résultats annuels de Viridien. (https://www.viridiengroup.com/fr/investors/results-publications)
+- Résultats entreprise VIRIDIEN, chiffre d'affaires (CA) et ... : Consultez les données financières de VIRIDIEN VIRI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVIRI/)
+- Viridien : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés U.S. GAAP de Viridien : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/viridien-FR001400PVN6-comptes.html)
+- Résultats entreprise VIRIDIEN, chiffre d'affaires (CA) et ... : Consultez les données financières de VIRIDIEN CGPVF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kCGPVF/)

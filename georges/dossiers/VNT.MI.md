@@ -62,8 +62,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Vantea SMART Competitors and Alternatives  Craft.co : Vantea SMART's main competitors include Fortem Information Technology, Jatmon Technology Services, Technology Services Group and New Business Application Systems. Compare Vantea SMART to its competitors by revenue, employee growth and other metrics a (https://craft.co/vantea-smart/competitors)
 - Vantea Smart Spa (VNT) Peers & Similar Stocks Comparison  ADVFN : Vantea Smart Spa (VNT) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/VNT/peers-comparison)
+- Top Vantea SMART Competitors and Alternatives  Craft.co : Vantea SMART's main competitors include Fortem Information Technology, Jatmon Technology Services, Technology Services Group and New Business Application Systems. Compare Vantea SMART to its competitors by revenue, employee growth and other metrics a (https://craft.co/vantea-smart/competitors)
 - Vantea SMART S.p.A., VNT:MIL profile - FT.com : 1 day ago · Vantea SMART S.p.A. (VNT:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VNT:MIL)
 - Analyse comparative pour Vantea Smart SpA. Comparez la ... : Comprenez rapidement comment les performances financières de Vantea Smart SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/BIT:VNT/compare/BIT:TXT,BIT:SYS,ENXTPA:LSS,DB:AOF,HLSE:ADMCM,DB:CLIQ)
 

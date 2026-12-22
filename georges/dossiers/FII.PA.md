@@ -10,7 +10,7 @@
 - Effectif : 9,455
 - Devise : EUR
 - Capitalisation : 3,245,891,072
-- PER (12 mois) : 37.56614
+- PER (12 mois) : 37.967915
 - PER (prévu) : 19.658224
 - Cours / valeur comptable : 2.8618646
 - Marge nette : 8.9%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- LISI S.A.: Actionnaires Dirigeants et Profil Société  FII ... : Apr 23, 2014 · Le CA par marché se répartit comme suit : - aéronautique (68,1% ; n° 2 mondial) : fixations de structure, outillages de pose, fixations moteur, etc. ; - automobile (31,9%) : fixations de moteurs,... (https://www.zonebourse.com/cours/action/LISI-S-A-5044/societe/)
-- Top LISI Group Competitors and Alternatives  Craft.co : LISI Group's main competitors include TransDigm Group, Wuerth Group, POSCO and voestalpine. Compare LISI Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/lisi/competitors)
 - LISI GROUP - Link Solutions for Industry - Fasteners and ... : Oct 22, 2026 · LISI consolidated revenue on a like-for-like basis and at constant exchange rates continues to post double-digit growth: +10.3%, accelerating in the 3rd quarter to +12.1%. (https://www.lisi-group.com/en/index.html)
-- Action LISI S.A.  Cours FII Bourse Euronext Paris - ZonebourseAnalyse LISI AEROSPACE de la part de marché pour janvier 2 : 4 days ago · La répartition géographique du CA est la suivante : France (33,8%), Allemagne (10,1%), Royaume-Uni (5%), Europe (12,7%), Amérique du Nord (28,6%), Chine (3,8%) et autres (6%). En octobre 2025, le... Voir les performances de LISI AEROSPAC (https://www.zonebourse.com/cours/action/LISI-S-A-5044/)
+- Top LISI Group Competitors and Alternatives  Craft.co : LISI Group's main competitors include TransDigm Group, Wuerth Group, POSCO and voestalpine. Compare LISI Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/lisi/competitors)
+- LISI S.A.: Actionnaires Dirigeants et Profil Société  FII ... : Apr 23, 2014 · Le CA par marché se répartit comme suit : - aéronautique (68,1% ; n° 2 mondial) : fixations de structure, outillages de pose, fixations moteur, etc. ; - automobile (31,9%) : fixations de moteurs,... (https://www.zonebourse.com/cours/action/LISI-S-A-5044/societe/)
+- Chiffres clés - LISI GROUP : Groupe LISI - Composants et fixations pour l'assemblage dans les industries de l'aéronautique, de l'automobile et du médical. (https://www.lisi-group.com/fr/chiffres-cles.html)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés - LISI GROUP : Groupe LISI - Composants et fixations pour l'assemblage dans les industries de l'aéronautique, de l'automobile et du médical. (https://www.lisi-group.com/fr/chiffres-cles.html)
 - Comptes et résultats Lisi : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Lisi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lisi-FR0000050353-comptes.html)
+- Chiffres clés - LISI GROUP : Groupe LISI - Composants et fixations pour l'assemblage dans les industries de l'aéronautique, de l'automobile et du médical. (https://www.lisi-group.com/fr/chiffres-cles.html)
 - RESULTATS ANNUELS 2025 - lisi-group.com : Groupe LISI : à taux de change et environnement macro-économique constants, le Groupe se donne pour objectif d’améliorer pour le quatrième exercice consécutif ses indicateurs financiers de référence dont le résultat opérationnel courant et dégager un (https://www.lisi-group.com/telechargement/fr/2026/presentation-resultats-analystes-2025.pdf)
 - Résultats entreprise LISI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de LISI FII Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFII/)
