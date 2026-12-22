@@ -51,14 +51,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Saga Pure ASA (0N0A) Peers & Similar Stocks Comparison  ADVFN : Saga Pure ASA (0N0A) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/0N0A/peers-comparison)
+- Saga Pure ASA Research & Ratings  SAGA  Barron's : 4 days ago · Saga Pure ASA research and ratings by Barron's. View SAGA revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/saga/research-ratings?countrycode=no)
+- Saga Pure ASA: Décryptage d'un Acteur Stratégique dans la ... : Jun 1, 2025 · Plongez dans l'analyse fondamentale de Saga Pure ASA, une société d'investissement norvégienne en pleine mutation, axée sur les secteurs porteurs de l'industrie, de l'énergie et de l'immobilier. (https://ithy.com/article/saga-pure-asa-fundamental-analysis-kde2z0el)
 - Investor relations - Saga Pure : 12.05.2026 Q1 2026 Financial Report 14.12.2026 – 22:00 Saga Pure ASA - Notice of an Extraordinary General Meeting 10.12.2026 – 07:46 Saga Pure ASA: Completion of share buyback offer 09.12.2026 – 22:30 Saga Pure ASA: Reminder – share buyback offer end (https://www.sagapure.com/investor-relations)
-- Saga Pure ASA, SAGA:OSL profile - FT.com - Financial Times : 1 day ago · Saga Pure ASA (SAGA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SAGA:OSL)
-- Saga Pure ASA: Actionnaires Dirigeants et Profil Société ... : Description de l'Activité: Saga Pure ASA Saga Pure ASA, anciennement Saga Tankers ASA, est une société d'investissement et de gestion basée en Norvège, active dans les secteurs de l'industrie ... (https://www.zonebourse.com/cours/action/SAGA-PURE-ASA-6320794/societe/)
+- Saga Pure A (SAGA.OL) Analyst Ratings & Price Targets : Nov 27, 2026 · Saga Pure A (SAGA.OL) analyst ratings: the consensus recommendation, price targets and earnings forecasts from the brokers that cover the stock. (https://www.globalbankingandfinance.com/markets/saga-ol/analysts/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Saga Pure : Dec 14, 2026 · Reports and presentations Extraordinary General Meeting January 2027 14.12.2026 Notice of an Extraordinary General Meeting in Saga Pure ASA (https://www.sagapure.com/reports)
 - Saga Pure 2026 filings — annual reports & disclosures : All 62 regulatory filings released by Saga Pure in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/saga-pure/2026/)
-- Investor relations - Saga Pure : 09.12.2026 – 07:44 Saga Pure ASA: Status share buyback offer 08.12.2026 – 08:46 Saga Pure ASA: Status share buyback offer 25.08.2027 - Half-yearly Report 21.04.2027 - Annual Report 26.05.2027 - Annual General Meeting 13.05.2027 - Quarterly Report - Q (https://www.sagapure.com/investor-relations)
-- Résultats entreprise SAGA PURE, chiffre d'affaires (CA) et ... : Consultez les données financières de SAGA PURE SAT Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTSAT/)
+- Saga Pure ASA (OSL:SAGA) Revenue by Segment & Geography : Detailed annual and quarterly revenue breakdowns for Saga Pure ASA (OSL:SAGA), including sales by segment and geography. (https://stockanalysis.com/quote/osl/SAGA/financials/metrics/)
+- Saga Pure ASA: Annual Report 2025 - Saga Pure ASA - Cision News : Apr 22, 2026 · (Oslo, 22 April 2026) Saga Pure ASA (Saga Pure, OSE:SAGA) has published its Annual Report for 2025. (https://news.cision.com/saga-pure-asa/r/saga-pure-asa--annual-report-2025,c4338125)

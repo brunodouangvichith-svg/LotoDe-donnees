@@ -10,7 +10,7 @@
 - Effectif : 84,000
 - Devise : EUR
 - Capitalisation : 255,879,806,976
-- PER (12 mois) : 9.245951
+- PER (12 mois) : 9.208669
 - PER (prévu) : 8.954385
 - Cours / valeur comptable : 1.4815559
 - Marge nette : 10.2%
@@ -59,22 +59,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Zacks · Shell (SHEL) Advances While Market Declines: Some Information for Investors
 - 2026-12-22 · MT Newswires · Sector Update: Energy Stocks Gain Late Afternoon
 - 2026-12-22 · GuruFocus.com · Shell Strikes $1.46 Billion Solar Deal With Apollo
 - 2026-12-22 · MT Newswires · Sector Update: Energy Stocks Rise Tuesday Afternoon
 - 2026-12-22 · MT Newswires · Shell to Sell Entire Silicon Ranch Stake to Apollo Funds for $1.46 Billion
-- 2026-12-22 · MT Newswires · Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion
 
 ## Recherche web : secteur et parts de marché
 
-- Top Shell (SHEL) Competitors 2026  MarketBeat : 22 hours ago · Is Shell (LON:SHEL) the best stock in the Oil, Gas & Consumable Fuels industry? Compare SHEL to competitors like BP and BP.B with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/SHEL/competitors-and-alternatives/)
-- Shell Plc Competitors: Market Share & Financial Comparison ... : 3 days ago · Shell Plc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Shell Plc (SHEL) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each p (https://csimarket.com/stocks/SHEL-Competitors)
+- Top Shell (SHEL) Competitors 2026  MarketBeat : 23 hours ago · Is Shell (LON:SHEL) the best stock in the Oil, Gas & Consumable Fuels industry? Compare SHEL to competitors like BP and BP.B with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/SHEL/competitors-and-alternatives/)
+- Shell plc (SHEL) Stock Competitors & Similar Stocks ...Shell Plc Market share relative to its competitors, as of Q4 ...S : Shell plc (SHEL) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 5 days ago · Shell Plc's Q4 2025 quarter and 12 months market share, relative to the SHEL's co (https://seekingalpha.com/symbol/SHEL/peers/comparison)
+- Shell Plc Market share relative to its competitors, as of Q4 ... : 5 days ago · Shell Plc's Q4 2025 quarter and 12 months market share, relative to the SHEL's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=SHEL)
 - Shell Plc (SHEL) Comparaison des Concurrents Déclarés ... : Shell Plc (SHEL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/SHEL/concurrents)
-- Shell plc (SHEL) Stock Competitors & Similar Stocks ...Top 25 SHELL Competitors & Alternatives in 2026 - Marketing91Shel : Shell plc (SHEL) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Nov 28, 2024 · The top SHELL competitors are ExxonMobil, Saudi Aramco, BP, Chevron, TotalEnerg (https://seekingalpha.com/symbol/SHEL/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report and Accounts 2025 - Shell Global : Jun 26, 2026 · The Annual Report and Accounts presents Shell’s financial, operational, strategic and sustainability performance for the year to December 31, 2025. (https://www.shell.com/investors/results-and-reporting/annual-report)
-- Annual Reports archive - Shell Global : Apr 1, 2026 · View and download Shell’s Annual Reports as published since 2001. (https://www.shell.com/investors/results-and-reporting/annual-report-archive.html)
-- Comptes et résultats Shell : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Shell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/shell-plc-GB00BP6MXD84-comptes.html)
-- Résultats entreprise SHELL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SHELL SHEL LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uSHEL.L/)
+- Results and reporting  Shell Global : Shell plc quarterly results, analysts' consensus estimates, annual reports and debt information. (https://www.shell.com/investors/results-and-reporting.html)
+- Comptes et résultats Shell : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Shell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/shell-plc-GB00BP6MXD84-comptes.html)
+- Shell Revenue 2025: $266.9B + Financial Statements : Shell had $266.9B revenue in FY2025 with 85,000 employees. Explore available annual figures and their cited sources. (https://corpdigest.com/company/shell/financials)

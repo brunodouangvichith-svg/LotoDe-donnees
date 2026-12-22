@@ -56,9 +56,12 @@ Ratios calculés :
 
 - Sparebanken Øst - Wikipedia : Sparebanken Øst is a Norwegian savings bank, headquartered in Drammen, Norway. The banks main market is the eastern part of Norway. The bank was established in 1843. 1 (https://en.wikipedia.org/wiki/Sparebanken_Øst)
 - Sparebanken Ost (0G45) Publicly Disclosed Competitors ... - ADVFN : 1 day ago · Sparebanken Ost (0G45) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/sparebanken-ost-0G45/competitors)
-- Sparebanken Øst : Comparaison Sectorielle (Banques - Autres ... : 14/07 Sparebanken Øst publie ses résultats pour le deuxième trimestre et le premier semestre clos le 30 juin 2026 CI 28/05 Norne Securities abaisse son objectif de cours sur Sparebanken Øst à ... (https://www.zonebourse.com/cours/action/SPAREBANKEN-OST-6491482/secteur-consensus/)
-- Investor Relations  SpareBank 1 Østlandet : Investor Relations SpareBank 1 Østlandet is the leading savings bank in Eastern Norway. We are part of the SpareBank 1 alliance, which consists of independent savings bank across the country. (https://www.sparebank1.no/en/ostlandet/about-us/investor.html)
+- Sparebanken Øst : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Sparebanken Øst Banques - Autres (Services Financiers) - Performances sectorielles SPOG: (https://www.zonebourse.com/cours/action/SPAREBANKEN-OST-6491482/secteur-consensus/)
+- Sparebanken Ost Stock Price Today  OL: SPOG Live - Investing.com : View today's Sparebanken Ost stock price and latest SPOG news and analysis. Create real-time notifications to follow any changes in the live stock price. (https://www.investing.com/equities/sparebanken-ost)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapporter - Sparebanken Øst : Her finner du års- og delårsrapporter for Sparebanken Øst. Se Finanskalender for å finne datoer for offentliggjøring av regnskapsrapportene. (https://www.oest.no/om-oss/spog/rapporter/)
+- Sparebanken Øst 2026 filings — annual reports & disclosures : All 142 regulatory filings released by Sparebanken Øst in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebanken-st/2026/)
+- Financial reports - Finansiell informasjon - Sparebanken Øst : Se oversikten over Sparebanken Øst sine finansielle informasjon her. Klikk her for å lese mer. (https://www.oest.no/om-oss/spog/financial-reports/)
+- Sparebanken Øst Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Sparebanken Øst is a savings bank providing a comprehensive range of financial products and services to retail and corporate customers, primarily in Eastern Norway. Investor relations documents and filings, free to read, in your AI ass (https://financialfilings.com/companies/sparebanken-st/)

@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Medistim ASA Competitors  Companies like Medistim ASA : View Medistim ASA's top competitors like Abbott, B. Braun Group, and Boston Scientific. (https://rocketreach.co/medistim-asa-competitors_b5c8749ef42e3501)
 - Medistim ASA (OSL:MEDI) Competitors 2026 - GuruFocus : Compare Medistim ASA (OSL:MEDI) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:MEDI/analysis)
-- Top Medistim Competitors and Alternatives  Craft.co : Medistim's main competitors include Cohera Medical, Natus Medical, Episurf Medical and NuVasive. Compare Medistim to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/medistim-asa/competitors)
-- Medistim ASA : Comparaison Sectorielle (Equipement et ... : Comparaison sectorielle Medistim ASA Equipement et technologie médicale de pointe - Autres (Santé) - Performances sectorielles MEDI: (https://www.zonebourse.com/cours/action/MEDISTIM-ASA-1413200/secteur-consensus/)
+- Medistim ASA Competitors  Companies like Medistim ASA : View Medistim ASA's top competitors like Abbott, B. Braun Group, and Boston Scientific. Siemens AG (Berlin and Munich) is a leading technology company focused on industry, infrastructure, mobility, and healthcare. The company’s purpose is to create t (https://rocketreach.co/medistim-asa-competitors_b5c8749ef42e3501)
+- Medistim ASA : Comparaison Sectorielle (Equipement et ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/MEDISTIM-ASA-17185432/secteur-consensus/)
+- Medistim ASA (XSTO:MEDIO) Market Cap - Investing.com : 23 hours ago · Medistim ASA (XSTO:MEDIO) Market Cap as of today is 6.274 B. Compare the current Market Cap against historical performance and benchmark the MEDIO Market Cap against competitors. (https://www.investing.com/pro/XSTO:MEDIO/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports & Presentations: Medistim's Investment Insights : Access Medistim's financial reports and presentations to explore our financial health, strategic growth, and investment potential. Stay updated with our progress. (https://www.medistim.com/investor-relations/financial-reports-and-presentations)
-- Investor Relations at Medistim: Financial Insights & Updates : Investor Relations Medistim ASA is listed on Oslo Børs under the ticker MEDI. (https://www.medistim.com/investor-relations)
-- Medistim - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Medistim de 2015 à 2025 Rapport annuel 2025 Langue: Anglais Voir le rapport annuel (https://companiesmarketcap.com/fr/medistim/rapports-annuels/)
-- Medistim ASA (OSL:MEDI) Revenue - Stock Analysis : 11 hours ago · Current and historical revenue information for Medistim ASA (OSL:MEDI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MEDI/revenue/)
+- Investor Relations at Medistim: Financial Insights & Updates : Stay informed on Medistim's financial performance, including reports, presentations, and shareholder news. (https://www.medistim.com/investor-relations)
+- Medistim - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) Équipement médical 🏭 Fabrication Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/medistim/rapports-annuels/)
+- Medistim - Annual Reports - CompaniesMarketCap.com : Medistim Annual Reports from 2015 to 2025 (https://companiesmarketcap.com/medistim/annual-reports/)

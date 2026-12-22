@@ -66,9 +66,12 @@ Ratios calculés :
 
 - Selvaag Bolig - Wikipedia : Selvaag Bolig ASA is a residential property developer, headquartered in Oslo, Norway. The company was established in 2008 when Selvaag Group's property development activities was separated into a new company. (https://en.wikipedia.org/wiki/Selvaag_Bolig)
 - Analyse Selvaag Bolig ASA de la part de marché pour mai 2026 : Voir les performances de Selvaag Bolig ASA en mai 2026, analyser l'état des actions et la situation financière de Selvaag Bolig ASA, découvrir les principaux concurrents de Selvaag Bolig ASA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/selvaagbolig.no/)
-- Selvaag Bolig ASA : Comparaison sectorielle par Notation ... : Aug 24, 2026 · 30/07 Selvaag Bolig ASA publie ses résultats pour le deuxième trimestre et le premier semestre clos le 30 juin 2026 CI 30/06 Handelsbanken abaisse l'objectif de cours de Selvaag Bolig à 35 ... (https://www.zonebourse.com/cours/action/SELVAAG-BOLIG-ASA-111966125/secteur-notations/)
+- Selvaag Bolig ASA : Comparaison sectorielle par Notation ... : Aug 24, 2026 · Comparaison sectorielle Selvaag Bolig ASA Développement de l'immobilier résidentiel (Immobilier) - Performances sectorielles SBOo: (https://www.zonebourse.com/cours/action/SELVAAG-BOLIG-ASA-111966125/secteur-notations/)
 - Selvaag Bolig ASA : Comparaison Sectorielle (Développement de ... : Comparaison sectorielle Selvaag Bolig ASA Développement de l'immobilier résidentiel (Immobilier) - Performances sectorielles SBO: (https://www.zonebourse.com/cours/action/SELVAAG-BOLIG-ASA-10807411/secteur-revisions/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Selvaag Bolig ASA 2026 filings — annual reports & disclosures : All 113 regulatory filings released by Selvaag Bolig ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/selvaag-bolig-asa/2026/)
+- Selvaag Bolig ASA Annual Report 2025 - financialfilings.com : Apr 9, 2026 · Despite fewer deliveries than normal, Selvaag Bolig delivered positive results, gained market share in its core areas and strengthened its project portfolio for the coming year. (https://financialfilings.com/filings/selvaag-bolig-asa/annual-report/2026/33887732/)
+- Annual report 2025 – Selvaag Bolig : Despite fewer deliveries than normal, Selvaag Bolig delivered positive results, gained market share in its core areas and strengthened its project portfolio for the coming year. (https://selvaagbolig.wrep.it/annual-report-2025)
+- Selvaag Bolig - Annual Reports - CompaniesMarketCap.com : Selvaag Bolig Annual Reports from 2011 to 2025 (https://companiesmarketcap.com/gbp/selvaag-bolig/annual-reports/)

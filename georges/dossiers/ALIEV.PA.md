@@ -59,10 +59,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ieva Group : secteur d’activité, comparables et performances ... : Ieva Group et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Ieva Group fait partie du secteur Soins personnels, drogueries et épiceries , qui regroupe 18 sociétés cotées suivies par ABC  (https://www.abcbourse.com/marches/secteur/ALIEVp)
-- Société IEVA GROUP : Chiffre d'affaires, statuts, extrait d ... : Description : IEVA GROUP Société anonyme à Conseil d'administration au capital de 246.523,20 euros Siège social : 87, rue Réaumur - 75002 Paris 881 983 589 R.C.S. Paris Aux termes des décisions du Président Directeur Général en date du 06/11/2026 il  (https://www.pappers.fr/entreprise/ieva-group-881983589)
-- IEVA Group : Point mort presque atteint  InvestingPro : Oct 16, 2026 · IEVA Group se rapproche du point mort après un premier semestre marqué par une forte amélioration de ses comptes. Le chiffre d’affaires atteint 21,8 millions d’euros, en hausse de 145,4 %. Cette progression est toutefois largement liée (https://investingpro.fr/actualites/ieva-group-point-mort-presque-atteint-euroland-corporate)
-- Investisseurs Ieva Group : résultats et publications : Informations investisseurs Ieva Group : résultats, publications, gouvernance et action. Cotée sur Euronext Growth Paris. (https://ievagroup.com/investisseurs/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

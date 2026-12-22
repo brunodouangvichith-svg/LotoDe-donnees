@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ABG Sundal Collier Holding ASA (ABGSF) Stock Competitors ...Reports and presentations - ABG SCABG Sundal Collier ASA (EM : ABG Sundal Collier Holding ASA (ABGSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Access ABGSC's quarterly and annual reports, sustainability reports, web (https://seekingalpha.com/symbol/ABGSF/peers/comparison)
-- Reports and presentations - ABG SC : Access ABGSC's quarterly and annual reports, sustainability reports, webcasts and financial fact sheet. Investor relations documents for ABG Sundal Collier, listed on Euronext Oslo Børs. (https://www.abgsc.com/reports-and-presentations/)
-- ABG Sundal Collier ASA (EM) (ABGSF) - ADVFN : ABG Sundal Collier ASA (EM) (ABGSF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ABGSF/competitors)
+- ABG Sundal Collier Holding ASA (ABGSF) Stock Competitors ...Reports and presentations - ABG SCABGSF ABG Sundal Collier A : ABG Sundal Collier Holding ASA (ABGSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Investor relations documents for ABG Sundal Collier, listed on Euronext  (https://seekingalpha.com/symbol/ABGSF/peers/comparison)
+- Reports and presentations - ABG SC : Investor relations documents for ABG Sundal Collier, listed on Euronext Oslo Børs. (https://www.abgsc.com/reports-and-presentations/)
 - ABGSF ABG Sundal Collier ASA (EM) (ABGSF) Peers Comparison : ABG Sundal Collier ASA (EM) (ABGSF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/USOTC/ABGSF/peers-comparison)
+- ABG Sundal Collier ASA (EM) (ABGSF) - ADVFN : ABG Sundal Collier ASA (EM) (ABGSF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ABGSF/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Annual Report - ABG Sundal Collier ASA 2025 - abgsc.com : The Group accounts show the total profit/loss and the total financial position of the parent company ABG Sundal Collier ASA and its controlling interests as a financial whole. (https://www.abgsc.com/wp-content/uploads/2026/04/Annual-Report-ABG-Sundal-Collier-ASA-2025.pdf)
+- Reports and presentations - ABG SC : Access ABGSC's quarterly and annual reports, sustainability reports, webcasts and financial fact sheet. Investor relations documents for ABG Sundal Collier, listed on Euronext Oslo Børs. (https://www.abgsc.com/reports-and-presentations/)
+- ABG Sundal Collier Annual Report 2025 - ABG - Annual Report ... : Mar 26, 2026 · The consolidated financial statements comprise ABG Sundial Collier Holding ASA and its subsidiaries in which it has a controlling interest. The consolidated financial statements are presented in Norwegian kroner (NOK), which is the fun (https://financialfilings.com/filings/abg-sundal-collier/annual-report/2026/33045212/)
+- ABG Sundal Collier Holding ASA (ABGA) - Investing.com : Oct 12, 2026 · Get the latest ABG Sundal Collier earnings report, revenues and EPS as well as upcoming ABGA earnings dates. (https://www.investing.com/equities/abg-sundal-collier-holding-asa-earnings)

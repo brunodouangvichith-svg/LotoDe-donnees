@@ -61,14 +61,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Arverne Group — Wikipédia : Arverne Group est une entreprise à mission française du secteur de la transition énergétique, active notamment dans la géothermie. Le groupe est fondé le 21 septembre 2023 d'une fusion inversée entre le groupe Arverne et Transaction. (https://fr.wikipedia.org/wiki/Arverne_Group)
-- Arverne Group SA, ARVEN:PAR profile - FT.com : 21 hours ago · Arverne Group SA (ARVEN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARVEN:PAR)
-- Société ARVERNE GROUP : Chiffre d'affaires, statuts, extrait ... : ARVERNE GROUP à PAU (64000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/arverne-group-895395622)
-- Arverne Group : secteur d’activité, comparables et ...Arverne Group S.A. : Comparaison Sectorielle de la ...ARVERNE Cour : Arverne Group et son secteur Électricité : comparaison avec 41 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Comparaison sectorielle Arverne Group S.A. Producteurs indépendants dénergie renouvelable (Se (https://www.abcbourse.com/marches/secteur/ARVENp)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Arverne Group : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Arverne Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/arverne-group-FR001400JWR8-comptes.html)
-- Publications financières et communiqués - Arverne : Dec 7, 2026 · Communiqués de presse financiers, présentations de résultats et document d’enregistrement universel d’Arverne, société cotée sur Euronext Paris. (https://arverne.earth/publications-financieres/)
-- Société ARVERNE GROUP : Chiffre d'affaires, statuts, extrait ... : ARVERNE GROUP à PAU (64000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/arverne-group-895395622)
-- Chiffre d'affaires et résultat Arverne Group, comptes ... : Consultez les comptes détaillés de la société Arverne Group. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/arverne-group-FR001400JWR8,FR.html)
+- recherche indisponible (No results found.)

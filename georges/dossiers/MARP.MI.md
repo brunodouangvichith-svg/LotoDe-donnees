@@ -61,11 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- MARZOCCHI POMPE_1H 2026 Results_Presentation_28 September 2026_V2 : Company Marzocchi Pompe is a leading world player in the design, production and marketing of high-performance external gear pumps and motors, which are used in sectors like: industrial (textile machines, machine tools, plastic injection machines, med (https://www.marzocchipompe.com/wp-content/uploads/2026/10/MARZOCCHI-POMPE_1H-2026-Results_Presentation_28-September-2026-1.pdf)
-- Marzocchi Pompe S.p.A. Competitors - RocketReach : View Marzocchi Pompe S.p.A.'s top competitors like Bosch Rexroth, Cleveland Gear Co Inc, and Danfoss. (https://rocketreach.co/marzocchi-pompe-spa-competitors_b45f1c2efc6aa335)
-- Top Marzocchi Pompe Competitors and Alternatives  Craft.co : Marzocchi Pompe's main competitors include Turning Point Propellers, Intermarine, Rentunder Holding and Caspian Energy Group. Compare Marzocchi Pompe to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/marzocchi-pompe-s-p-a/competitors)
+- MARZOCCHI POMPE_1H 2026 Results_Presentation_28 September 2026_V2 : It is agreed that, if you were to make an offer or invitation to purchase or subscribe shares or related financial instruments issued by Marzocchi Pompe S.p.A., the same would be carried out in compliance with the applicable regulations and with the  (https://www.marzocchipompe.com/wp-content/uploads/2026/10/MARZOCCHI-POMPE_1H-2026-Results_Presentation_28-September-2026-1.pdf)
 - Marzocchi Pompe SpA (MIL:MARP) Competitors 2026 - GuruFocus : Compare Marzocchi Pompe SpA (MIL:MARP) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/MIL:MARP/analysis)
+- Top Marzocchi Pompe Competitors and Alternatives  Craft.co : Marzocchi Pompe's main competitors include Turning Point Propellers, Intermarine, Rentunder Holding and Caspian Energy Group. Compare Marzocchi Pompe to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/marzocchi-pompe-s-p-a/competitors)
+- Compare Marzocchi Pompe S.p.A. (MARP) vs. Competitors - TipRanks : Find Marzocchi Pompe S.p.A. Stock competitors. Compare other Stocks that are similar to MARP in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:marp/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Marzocchi Pompe SpA (MARPZ) - Investing.com Canada : This page provides a brief financial summary of Marzocchi Pompe SpA as well as the most significant critical numbers from each of its financial reports. (https://ca.investing.com/equities/marzocchi-pompe-spa-financial-summary)
+- Marzocchi Pompe Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Marzocchi Pompe investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/marzocchi-pompe/)
+- Marzocchi Pompe SpA (MARPZ) - Investing.com Canada : The Income Statement (earnings report) for Marzocchi Pompe SpA. Find the company's financial performance, revenue, and more. (https://ca.investing.com/equities/marzocchi-pompe-spa-income-statement)
+- Marzocchi Pompe SpA (MARPZ) Compte de résultats : Vous trouverez sur cette page les comptes de résultats (bilan/résultat net) de Marzocchi Pompe SpA, présentant les performances financières de l'entreprise pour ses activités hors... (https://fr.investing.com/equities/marzocchi-pompe-spa-income-statement)

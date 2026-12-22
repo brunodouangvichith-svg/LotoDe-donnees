@@ -10,7 +10,7 @@
 - Effectif : 3,013
 - Devise : NOK
 - Capitalisation : 198,229,655,552
-- PER (12 mois) : 9.483071
+- PER (12 mois) : 9.625652
 - PER (prévu) : 10.054957
 - Cours / valeur comptable : 1.7327998
 - Marge nette : 16.1%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aker BP ASA: Sector comparison of financial health (Other Oil & Gas Exploration and Production ) : Sector comparison Aker BP ASA Other Oil & Gas Exploration and Production (Energy) - Sector performance AKRBP: 
-- Aker BP - Marque - Cours - Action - Bourse : La marque Aker BP, fondée en 2000 (Norvège), fait partie de notre Top notoriété web Pétrole & Gaz, a 170 marques concurrentes. Aker BP fait partie du secteur d’activité Pétrole & Gaz. 
-- Aker (AKER) : la holding cachée de Norvège ! : 3 weeks ago - Les participations sont regroupées en grands secteurs, l’énergie, l’intelligence artificielle et le numérique, les produits de… 
-- Aker BP ASA Competitors  Companies like Aker BP ASA : View Aker BP ASA's top competitors like CNOOC, Chevron, and ConocoPhillips. 
+- Aker BP - Wikipedia : The deal left Aker ASA, the industrial investment company controlled by Kjell Inge Røkke, with 40 percent of the merged company's stock, BP with 30 percent, and other public shareholders with the remaining 30 percent. (https://en.wikipedia.org/wiki/Aker_BP)
+- Aker ASA - Wikipedia : Aker ASA is a Norwegian industrial investment company with ownership interests concentrated in oil and gas, renewable energy and green technologies, industrial software, seafood and marine biotechnology sectors. The company is listed on Oslo Stock Ex (https://en.wikipedia.org/wiki/Aker_ASA)
+- Aker BP ASA (AKRBY) Stock Competitors & Similar Stocks ...Best Aker BP ASA Alternatives & Competitors (2026)12 Best Aker : Aker BP ASA (AKRBY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Similar companies Best Aker BP ASA Alternatives & Competitors (2026) Explore similar compan (https://seekingalpha.com/symbol/AKRBY/peers/comparison)
+- Best Aker BP ASA Alternatives & Competitors (2026) : Similar companies Best Aker BP ASA Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/aker-bp-asa/alternatives)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Aker BP : Oct 29, 2026 · Reports archive ... Downloads PDF – 7.17 MB Latest Aker BP Investor Presentation 06.11.2026 Download XLSX – 171 KB Aker BP databook (XLS) (https://akerbp.com/en/investor/reports-and-presentations/)
-- Annual report - akerbp.com : Aker BP had approximately 3,100 (3,000) employees and a portfolio of 190 (196) licences as of 31 December 2025, of which Aker BP was the operator for 131 (132) licences and partner in 59 (64). (https://akerbp.com/wp-content/uploads/2026/03/akerbp-annual-report-2025.pdf)
-- AKRBP - Aker BP ASA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Aker BP ASA (AKRBP:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/akrbp/financials)
-- 20 Annual 25 Report - akerasa.com : eate lasting value. As an active owner, Aker works closely with portfolio company management and boards to drive improvements across strategy, operations, capital structure, and growth, including through partnershi Aker's investments are concentrated (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)
+- Aker BP -Annual Report 2025 - financialfilings.com : Mar 27, 2026 · Aker BP (AKRBP · NO0010345853) Annual Report 2025, published March 27, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), business conduct (ESRS G1). (https://financialfilings.com/filings/aker-bp/annual-report/2026/33055448/)
+- Aker BP - Annual Reports - CompaniesMarketCap.com : Aker BP ASA is a Norwegian oil and gas company based at Fornebu, outside Oslo. It explores for, develops and produces petroleum on the Norwegian continental shelf. (https://companiesmarketcap.com/aker-bp/annual-reports/)
+- Aker BP - Rapports annuels - CompaniesMarketCap.com : Aker BP ASA est une compagnie pétrolière et gazière norvégienne basée à Fornebu, près d'Oslo. Elle explore, développe et exploite des gisements sur le plateau continental norvégien. (https://companiesmarketcap.com/fr/aker-bp/rapports-annuels/)

@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 20,586,930,176
 - PER (12 mois) : 14.6470585
-- PER (prévu) : 15.290614
+- PER (prévu) : 15.312712
 - Cours / valeur comptable : 1.7811159
 - Marge nette : 8.5%
 - Marge opérationnelle : 11.7%
@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- EDP SA (PK) (ELCPF) Comparaison des Concurrents Déclarés ... : Nov 26, 2026 · EDP SA (PK) (ELCPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/ELCPF/concurrents)
-- EDP Energias De Portugal SA (EDP) Comparaison des Concurrents ... : EDP Energias De Portugal SA (EDP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/edp-energias-de-portugal-EDP/concurrents)
-- EDP, S.A. : Comparaison sectorielle par Notation ... : Sep 29, 2026 · Comparaison sectorielle EDP, S.A. Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles EDPu: (https://www.zonebourse.com/cours/action/EDP-S-A-111961763/secteur-notations/)
-- EDP Energias De Portugal SA (EDP) Publicly Disclosed ... - ADVFN : EDP Energias De Portugal SA (EDP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EDP/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats EDP : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'EDP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/edp-PTEDP0AM0009-comptes.html)
 - Reports and presentations - edpr-investors.com : Reports and presentations Find out here how EDP Renewables is performing by accessing our reports, presentations and operating data (https://edpr-investors.com/en/investor-information/reports-and-presentations/reports-and-presentations)
-- Key data - edp.com : EDP 9M26 Key Data Find all the latest facts and figures on the EDP Group here, including the key performance indicators on its financial results and on power generation. (https://www.edp.com/en/investors/investor-information/key-data)
-- Résultats entreprise EDP S.A, chiffre d'affaires (CA) et ... : PTEDP0AM0009 EDP données temps différé Politique d'exécution Cotation sur les autres places (https://www.boursorama.com/cours/societe/chiffres-cles/1rLEDP/)
+- Key data - edp.com : Find all the latest facts and figures on the EDP Group here, including the key performance indicators on its financial results and on power generation. (https://www.edp.com/en/investors/investor-information/key-data)
+- Résultats entreprise EDP S.A, chiffre d'affaires (CA) et ... : Consultez les données financières de EDP S.A EDP Euronext Lisbonne : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rLEDP/)

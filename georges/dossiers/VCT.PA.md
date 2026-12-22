@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 2,907,590,144
 - PER (12 mois) : 10.108359
-- PER (prévu) : 9.303546
+- PER (prévu) : 9.100868
 - Cours / valeur comptable : 0.9610008
 - Marge nette : 7.2%
 - Marge opérationnelle : 11.4%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Vicat (entreprise) — Wikipédia : Elle est aujourd'hui présente dans 12 pays : en France (numéro trois du marché derrière Lafarge et Ciments Calcia / Italcementi), en Suisse (numéro deux du marché), aux États-Unis, en Turquie, en Italie, en Égypte, au Sénégal, au Mali, en Mauritanie, (https://fr.wikipedia.org/wiki/Vicat_(entreprise))
 - Les marques concurrente de VICAT : VICAT, créée en 1853 (France), a 20 marques sœurs et 794 marques concurrentes. VICAT appartient à VICAT, cotée à la bourse de Paris. Le code ISIN de VICAT (numéro mondial de société cotée) est FR0000031775. VICAT appartient au secteur d’activité Maté (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-vicat-20039142500-fr0000031775/marques-concurrentes/)
-- Groupe Vicat  Premier Cimentier Français - Béton, Ciment ... : 22 hours ago · Groupe cimentier international et multi local présent dans 12 pays, Vicat est une entreprise familiale française créée il y a 165 ans dans la lignée de Louis Vicat, inventeur du ciment artificiel en 1817. Vicat développe une offre de m (https://www.vicat.com/)
-- Vicat S.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Vicat S.A. Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles VVCTY: (https://www.zonebourse.com/cours/action/VICAT-S-A-203522745/secteur-valorisation/)
 - Vicat SA (PK) (VVCTY) Comparaison des Concurrents Déclarés ... : Nov 17, 2026 · Vicat SA (PK) (VVCTY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/VVCTY/concurrents)
+- Concurrents de VICAT - FranceEnvironnement : Concurrents potentiels de VICAT Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à VICAT. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/vicat-400033249/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025  Vicat : 1 day ago · Groupe cimentier international et multi local présent dans 12 pays, Vicat est une entreprise familiale française créée il y a 165 ans dans la lignée de Louis Vicat. (https://www.vicat.com/actualites/resultats-annuels-2025)
+- Résultats annuels 2025  Vicat : 1 day ago · Le groupe Vicat publie aujourd'hui son chiffre d’affaires du 3ème trimestre 2026. Vicat présentera son chiffre d’affaires du 3ème trimestre le vendredi 6 novembre 2026 à 15h. (https://www.vicat.com/actualites/resultats-annuels-2025)
 - Communiqués financiers Vicat : résultats et présentations : 1 day ago · Communiqués financiers du Groupe Vicat. Résultats trimestriels, semestriels et annuels, présentations analystes et webcasts. (https://www.vicat.com/investisseurs/communiques-presentations-financieres)
-- Vicat : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de Vicat : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vicat-FR0000031775-comptes.html)
-- Résultats entreprise VICAT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VICAT VCT Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVCT/)
+- Vicat : comptes, chiffre d'affaires, résultat net et bilan : 23 hours ago · Retrouvez les comptes consolidés IFRS de Vicat : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vicat-FR0000031775-comptes.html)
+- Vicat Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Vicat - Résultats du premier semestre 2026 Vicat - Q1 2026 Trading update Vicat - Chiffre d’affaires du 1er trimestre 2026 Vicat - FY 2025 Results Vicat - Résultats annuels 2025 VICAT - CHIFFRE D'AFFAIRES T3 2025 Vicat - Q3 2025 Tradin (https://financialfilings.com/companies/vicat/)

@@ -10,8 +10,8 @@
 - Effectif : 62,274
 - Devise : EUR
 - Capitalisation : 99,157,032,960
-- PER (12 mois) : 22.715908
-- PER (prévu) : 13.009411
+- PER (12 mois) : 23.244184
+- PER (prévu) : 13.030781
 - Cours / valeur comptable : 4.3799295
 - Marge nette : 5.5%
 - Marge opérationnelle : 17.7%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Enel SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Enel SpA key competitors and market peers. (https://www.globaldata.com/company-profile/enel-spa/competitors/)
-- Enel SpA : secteur d’activité, comparables et performances ... : Enel SpA et son secteur Électricité : comparaison avec 41 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ENELi)
-- Enel Spa (ENEL) Publicly Disclosed Competitors Comparison  ADVFN : Enel Spa (ENEL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ENEL/competitors)
-- Enel SpA (ENLAY) Stock Competitors & Similar Stocks ...Enel SpA : Segments d'activités et Répartition géographique ...En : Enel SpA (ENLAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comprendre l'activité et la répartition du chiffre d'affaires de Enel SpA (ENEL). Historique d (https://seekingalpha.com/symbol/ENLAY/peers/comparison)
+- Enel - Wikipedia : On 7 April 2023, Enel announced that its subsidiary Enel Perú S.A.C. – controlled through the Chilean publicly traded company Enel Américas S.A. – entered into an agreement with China Southern Power Grid International (HK) Co., Ltd. for the sale of i (https://en.wikipedia.org/wiki/Enel)
+- Enel — Wikipédia : Enel a environ 42 000 Mégawatt de capacité productive et 30 millions de clients dans le secteur de l'électricité. Enel c'est aussi le second distributeur de gaz naturel en Italie derrière ENI, avec plus de 2 millions de clients et une part de marché  (https://fr.wikipedia.org/wiki/Enel)
+- Enel SpA : secteur d’activité, comparables et performances ... : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ENELi)
+- Enel SpA (ENL) Competitive Analysis & Comparison (2026) : Oct 21, 2026 · Competition analysis of Enel SpA (ENL). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/ENL/competition)
 
 ## Recherche web : résultats et perspectives
 
 - Enel Financial Reports, Results & Key Data  Enel Group ... : Discover all updated financial data and information for Enel Group: reports, results, ratios and key indicators for investors. (https://www.enel.com/investors/financials)
-- REPORT AND FINANCIAL STATEMENTS OF ENEL SPA : In order to present the results of the Company and ana-lyze its financial structure, Enel has prepared separate reclassified schedules that differ from those envisaged under the IFRS-EU adopted by Enel SpA and presented in the separate financial stat (https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/enel-spa-financial-statements_2025.pdf)
-- Résultats entreprise ENEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENEL ENEL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENEL/)
-- Résultats entreprise ENEL S.P.A. EO 1, chiffre d'affaires (CA ... : Consultez les données financières de ENEL S.P.A. EO 1 ENL XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1zENL/)
+- Enel SpA (ENEL.MI) Financial Statements & Ratios : 23 hours ago · Enel SpA (ENEL.MI) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/enel-mi/financials/)
+- Résultats de Enel - Investing.com : Nov 10, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Enel (ENEI). (https://fr.investing.com/equities/enel-earnings)
+- Enel - Annual Reports - CompaniesMarketCap.com : Enel SpA is an Italian multinational power company based in Rome. It generates electricity, mainly from wind, solar, hydro and geothermal plants. It also runs electricity distribution grids. It sells electricity and gas to customers in Europe and the (https://companiesmarketcap.com/enel/annual-reports/)

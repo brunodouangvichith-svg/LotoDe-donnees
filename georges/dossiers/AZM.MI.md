@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Azimut Holding S.p.A. (AZIHF) Stock Competitors & Similar ...Azimut Hldg SPA (AZM) Publicly Disclosed Competitors ... -  : Azimut Holding S.p.A. (AZIHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Azimut Hldg SPA (AZM) key stats comparison - compare competitors by market cap, r (https://seekingalpha.com/symbol/AZIHF/peers/comparison)
+- Azimut Hldg SPA (AZM) Publicly Disclosed Competitors ... - ADVFN : Azimut Hldg SPA (AZM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/AZM/competitors)
+- Azimut (AZIHF) Analyse et présentation de la part de marché ... : Consultez les performances de Azimut pendant juin 2026, analysez l'état des actions Azimut et la situation financière, découvrez les principaux concurrents de Azimut, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/azimut.it/)
+- Analyse comparative pour Azimut Holding SpA. Comparez la ... : Comprenez rapidement comment les performances financières de Azimut Holding SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges,... (https://fr.investing.com/pro/WBAG:AZM/compare/BIT:UCG,BIT:ISP,BIT:BMPS,BIT:MB,BIT:1ALV,BIT:BGN)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relations - Azimut Group : The complete and interactive profile of the Azimut Group's economic, financial and operational information, for a detailed overview across different analysis environments. The most relevant and up-to-date documents on the Group's results. (https://www.azimut-group.com/investor-relations)
+- Azimut Holding SpA (AZM.MI) Annual Report : 5 days ago · Azimut Holding SpA (AZM.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/azm-mi/annual-report/)
+- AZM.IT  Azimut Holding S.p.A. Annual Income Statement - WSJAzimut Holding S.p.A. publie ses résultats annuels pour l ... : Azimut Holding S.p.A. annual income statement. View AZM.IT financial statements in full, including balance sheets and ratios. Mar 5, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 150,71 millions d'euros, contre 161,35 mil (https://www.wsj.com/market-data/quotes/IT/AZM/financials/annual/income-statement)
+- Azimut Holding S.p.A. publie ses résultats annuels pour l ... : Mar 5, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 150,71 millions d'euros, contre 161,35 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/azimut-holding-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd8dd88ff21)

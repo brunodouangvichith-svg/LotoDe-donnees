@@ -10,8 +10,8 @@
 - Effectif : 28,258
 - Devise : EUR
 - Capitalisation : 1,478,328,832
-- PER (12 mois) : 7.5000005
-- PER (prévu) : 6.8820615
+- PER (12 mois) : 7.6102943
+- PER (prévu) : 6.8080015
 - Cours / valeur comptable : 0.6758081
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.1%
@@ -67,7 +67,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- OPmobility — Wikipédia : OPmobility (anciennement connu sous le nom Plastic Omnium, jusqu'au 27 mars 20243) est un groupe industriel français, créé en 1946 par Pierre Burelle et contrôlé par la famille de ce dernier (Éliane Lemarié, Jean Burelle, Laurent Burelle, président-d (https://fr.wikipedia.org/wiki/OPmobility)
+- OPmobility — Wikipédia : Plastic Omnium est coté à la Bourse de Paris. Plastic Omnium est membre de la Plateforme automobile et de l'association européenne des équipementiers automobiles, le CLEPA. Plastic Omnium est par ailleurs membre du Conseil de l'hydrogène. (https://fr.wikipedia.org/wiki/OPmobility)
 - OPmobility (OPM) Comparaison des Concurrents Déclarés ... : OPmobility (OPM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/opmobility-OPM/concurrents)
 - Top OPmobility Competitors and Alternatives  Craft.co : OPmobility's main competitors include Accuride, Tower International, TRW and Le Belier. Compare OPmobility to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/plastic-omnium/competitors)
 - OPmobility  Une force mondiale, un impact concret : Consultez les chiffres clés, le profil industriel et l’empreinte internationale d’OPmobility au service de la mobilité durable. (https://www.opmobility.com/fr/le-groupe/chiffres-cles/)
@@ -75,6 +75,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025  OPmobility : Feb 25, 2026 · Résultats 2025 Marge opérationnelle en progression de +11,4% à 490 M€ et EBITDA en hausse de +7,7% à 1 001 M€, portés par une très bonne exécution opérationnelle (https://www.opmobility.com/fr/resultats-annuels-2025)
-- Résultats annuels 2024  OPmobility : Feb 20, 2025 · Résultats en forte progression dans un marché en décroissance Chiffre d’affaires en hausse de +2,8%, portée par toutes les régions, surperformant le marché de +4,0 points Solide croissance de la marge opérationnelle, du résultat net et (https://www.opmobility.com/fr/resultats-annuels-2024)
-- Comptes et résultats OPMobility : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'OPMobility : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/opmobility-FR0000124570-comptes.html)
-- OPmobility SE 2026 filings — annual reports & disclosures : All 83 regulatory filings released by OPmobility SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/compagnie-plastic-omnium-se/2026/)
+- OPmobility  Publications financières et vision investisseurs : Informations financières et chiffres clésAccédez aux publications financières, résultats et documents investisseurs d’OPmobility pour comprendre performance et stratégie. (https://www.opmobility.com/fr/finance/publications-financieres/)
+- Résultats annuels 2024  OPmobility : Feb 20, 2025 · Résultats en forte progression dans un marché en décroissance Chiffre d’affaires en hausse de +2,8%, portée par toutes les régions, surperformant le marché de +4,0 points (https://www.opmobility.com/fr/resultats-annuels-2024)
+- Comptes et résultats OPMobility : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'OPMobility : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/opmobility-FR0000124570-comptes.html)

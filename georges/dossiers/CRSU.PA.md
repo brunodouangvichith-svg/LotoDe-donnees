@@ -53,11 +53,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Caisse Regionale de Credit Agricole Mutuel Sud Rhone Alpes ... : 4 days ago · Caisse Regionale de Credit Agricole Mutuel Sud Rhone Alpes (CRSU) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/EURONEXT/CRSU/peers-comparison)
-- Caisse Régionale de Crédit Agricole Mutuel Sud Rhône Alpes ... : Comparaison sectorielle Caisse Régionale de Crédit Agricole Mutuel Sud Rhône Alpes Banques - Autres (Services Financiers) - Performances sectorielles ZB_205450601: (https://www.zonebourse.com/cours/action/CAISSE-REGIONALE-DE-CREDI-205450601/secteur-finances/)
-- Credit Regionale de Credit Agricole Mutuel Sud Rhone Alpes : Sep 24, 2026 · The company offers accounts and cards; loans; and savings and insurance products. It operates 84 local banking outlets and 200 branches. The company was founded in 1996 and is based in Grenoble, France. Caisse Régionale de Crédit Agric (https://disfold.com/company/credit-regionale-de-credit-agricole-mutuel-sud-rhone-alpes/)
-- Caisse Regionale De Credit Agricole Mutuel Sud Rhone Alpes : 4 days ago · About the company Caisse Regionale De Credit Agricole Mutuel Sud Rhone Alpes, formerly CRCAM Sud Rhone Alpes is a France-based regional bank, which operates as a cooperative company with variable capital. The Bank is authorized to issue  (https://markets.ft.com/data/equities/tearsheet/profile?s=CRSU:PAR)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

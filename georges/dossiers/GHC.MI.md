@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Garofalo Health Care - 2025 Company Profile, Funding ... - TracxnAccounts and Reports  Garofalo Health CareCompare Garof : Oct 16, 2025 · Explore Garofalo Health Care's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. Mar 31, 2026 · For the transmission and storage of the Regulated Information, Garofalo Health (https://tracxn.com/d/companies/garofalo-health-care/__RzG1F0wRcQyt5HNuKBQQX6pcRz2sFrAoMQILJP3Uzw8)
+- Accounts and Reports  Garofalo Health Care : Mar 31, 2026 · For the transmission and storage of the Regulated Information, Garofalo Health Care S.p.A. uses the transmission system “eMarket SDIR” and the storage device “eMarket STORAGE” which can be consulted on the website www.emarketstorage.co (https://www.garofalohealthcare.com/en/ghc/investor-relations/accounts-and-reports)
+- Compare Garofalo Health Care S.P.A. (GHC) vs. Competitors : Find Garofalo Health Care S.P.A. Stock competitors. Compare other Stocks that are similar to GHC in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:ghc/similar-stocks)
+- Garofalo Health Care S.p.A. Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Garofalo Health Care S.p.A. car elles opèrent dans une industrie ou un secteur connexe. Nous avons également... (https://fr.investing.com/pro/BATS-CHIXE:GHCM/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Accounts and Reports  Garofalo Health Care : Mar 31, 2026 · For the transmission and storage of the Regulated Information, Garofalo Health Care S.p.A. uses the transmission system “eMarket SDIR” and the storage device “eMarket STORAGE” which can be consulted on the website www.emarketstorage.co (https://www.garofalohealthcare.com/en/ghc/investor-relations/accounts-and-reports)
 - Bilanci e Relazioni  Garofalo Health Care : Mar 31, 2026 · Per la trasmissione e lo stoccaggio delle Informazioni Regolamentate, Garofalo Health Care S.p.A. si avvale del sistema di diffusione “eMarket SDIR” e del meccanismo di stoccaggio “eMarket STORAGE” disponibile all’indirizzo , gestiti d (https://www.garofalohealthcare.com/ghc/investor-relations/bilanci-e-relazioni)
 - Garofalo Health Care 2026 filings — annual reports ... : All 42 regulatory filings released by Garofalo Health Care in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/garofalo-health-care/2026/)
-- Documents and Reports  Garofalo Health Care : GVDR Gruppo Veneto Diagnostica e Riabilitazione Hesperia Hospital Hospice Sant'Antonio da Padova Istituto Raffaele Garofalo Ospedale Privato San Francesco Ospedali Privati Riuniti Poliambulatorio Dalla Rosa Prati (https://www.ghcspa.com/en/garofalohealthcare/documents-and-reports)
+- Garofalo Health Care 2025 filings — annual reports ... : All 66 regulatory filings released by Garofalo Health Care in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/garofalo-health-care/2025/)

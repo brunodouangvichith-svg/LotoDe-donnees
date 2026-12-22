@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 2,323,482,112
 - PER (12 mois) : 45.439022
-- PER (prévu) : 11.468002
+- PER (prévu) : 10.93849
 - Cours / valeur comptable : 2.3552465
 - Marge nette : 1.5%
 - Marge opérationnelle : 11.4%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Verallia — Wikipédia : Verallia est une entreprise française spécialisée dans l'emballage pour les boissons et les produits alimentaires. À l'origine filiale du groupe français Saint-Gobain, Verallia est cotée sur le compartiment A du marché réglementé d' Euronext Paris. (https://fr.wikipedia.org/wiki/Verallia)
 - Analyse & Aperçu des parts de marché de Verallia  Similarweb : Voir les performances de Verallia en novembre 2026, analyser l'état des actions et la situation financière de Verallia, découvrir les principaux concurrents de Verallia, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/verallia.com/)
-- Verallia Société Anonyme (VRLAF) Stock Competitors & Similar ...VERALLIA (VRLA) Comparaison des Concurrents Déclarés ... : Verallia Société Anonyme (VRLAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Sep 18, 2026 · VERALLIA (VRLA) comparaison des indicateurs - comparez les concurrent (https://seekingalpha.com/symbol/VRLAF/peers/comparison)
-- VERALLIA (VRLA) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · VERALLIA (VRLA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/verallia-VRLA/concurrents)
-- Verallia: Actionnaires Dirigeants et Profil Société  VRLA ... : 4 days ago · Verallia: Présentation de la société Verallia, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/VERALLIA-67015802/societe/)
+- Verallia Société Anonyme (VRLA.PA) Stock Price, News, Quote ... : Find the latest Verallia Société Anonyme (VRLA.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/VRLA.PA/?fr=sycsrp_catchall)
+- Aperçu financier de Verallia (VRLA.PA) - CompaniesMarketCap.com : Verallia Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/verallia/apercu/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025 : Croissance organique des volumes ... : L'activité contribue positivement au chiffre d'affaires, portée par la forte croissance du segment des spiritueux sur l'ensemble de l'année comme au T4. La région reste dynamique, soutenue par une demande solide, notamment au Brésil, où l'ouverture d (https://www.verallia.com/wp-content/uploads/2026/02/CP_Verallia_resultats_annuels_2025_20260224.pdf)
-- Résultats annuels 2025 : croissance organique des volumes ... : Feb 24, 2026 · FAITS MARQUANTS Retour à une croissance organique des volumes en 2025 malgré un ralentissement au T4 : le chiffre d’affaires 2025 s’établit à 3 331 M€, en recul de -3,6 % par rapport à 2024 en raison d’un effet prix négatif Profitabili (https://www.verallia.com/communique-de-presse/resultats-annuels-2025/)
 - Verallia : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Verallia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/verallia-FR0013447729-comptes.html)
-- Verallia Packaging : chiffre d'affaires, santé financière, bilans : 4 days ago · Verallia Packaging (Courbevoie) : société mère rentable (276 M€ de bénéfice en 2025). Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/verallia-packaging-811530302)
+- Chiffre d'affaires et résultat Verallia, comptes détaillés ... : Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/verallia-FR0013447729,FR.html)
+- Verallia Packaging : chiffre d'affaires, santé financière, bilans : 4 days ago · Chez Verallia Packaging, l'exploitation perd 10,1 M€ en 2025 : ses ventes (72 M€) ne couvrent pas ses charges courantes. Son bénéfice vient de son résultat financier (+287 M€), probablement surtout les dividendes de ses filiales. (https://www.lescomptes.com/entreprise/verallia-packaging-811530302)

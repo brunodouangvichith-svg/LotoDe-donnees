@@ -61,11 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Tikehau Capital Competitors and Alternatives  Craft.co : Tikehau Capital's main competitors include NewAlpha, Sycomore Asset Management, Eurazeo and Gojo. Compare Tikehau Capital to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/tikehau-capital/competitors)
-- Tikehau Capital Competitors  Companies like Tikehau Capital : View Tikehau Capital's top competitors like Bain Capital, Brookfield Asset Management, and Eurazeo. (https://rocketreach.co/tikehau-capital-competitors_b5d54bfaf42e3a26)
-- Tikehau Capital (0RP0) Comparaison des Concurrents Déclarés ... : Tikehau Capital (0RP0) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0RP0/concurrents)
-- Chiffres clés – Tikehau Capital : Chiffres clés Les actifs sous gestion du Groupe se définissent comme la somme des capitaux gérés par Tikehau (provenant de clients et de son bilan) et destinés à être investis dans les fonds développés par le Groupe. Il s’agit d’un indicateur clé dan (https://www.tikehaucapital.com/fr/shareholders/key-figures)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Chiffres clés – Tikehau Capital : Il s’agit d’un indicateur clé dans l’appréciation de la performance du Groupe, dès lors que son évolution reflète principalement la capacité de Tikehau à collecter des encours auprès de clients-investisseurs et donc l’attractivité des stratégies que  (https://www.tikehaucapital.com/fr/shareholders/key-figures)
+- Tikehau Capital : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Tikehau Capital : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tikehau-capital-FR0013230612-comptes.html)
+- Société TIKEHAU CAPITAL : Chiffre d'affaires, statuts ... : TIKEHAU CAPITAL à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/tikehau-capital-477599104)
+- Chiffre d'affaires et résultat Tikehau, comptes détaillés ... : Consultez les comptes détaillés de la société Tikehau. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/tikehau-FR0013230612,FR.html)

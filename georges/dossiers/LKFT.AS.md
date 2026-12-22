@@ -10,7 +10,7 @@
 - Effectif : 452
 - Devise : EUR
 - Capitalisation : 2,021,836,160
-- PER (12 mois) : 2.5688818
+- PER (12 mois) : 2.6416667
 - PER (prévu) : -17.580639
 - Cours / valeur comptable : 0.65924925
 - Marge nette : 85.9%
@@ -66,14 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Lakefront Biotherapeutics NV (LKFT) Comparaison des ... : Lakefront Biotherapeutics NV (LKFT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lakefront-biotherapeutic-LKFT/concurrents)
-- Lakefront Biotherapeutics NV : Comparaison Sectorielle de la ... : Comparaison sectorielle Lakefront Biotherapeutics NV Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles GXE:FRA (https://www.zonebourse.com/cours/action/LAKEFRONT-BIOTHERAPEUTICS-469707/secteur-valorisation/)
-- Lakefront Biotherapeutics Nv Competitors: Market Share ... : 3 days ago · Lakefront Biotherapeutics Nv's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Lakefront Biotherapeutics Nv (GLPG) against its publicly traded competitors: sales growth, net income, profitability, v (https://csimarket.com/stocks/GLPG-Competitors)
-- Lakefront Biotherapeutics NV (LKFT) Competitors Analysis : 5 days ago · Who are Lakefront Biotherapeutics NV's biggest competitors? Compare Lakefront Biotherapeutics NV (LKFT) vs. main competitors. (https://financhill.com/stocks/nasdaq/lkft/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Lakefront Biotherapeutics : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Lakefront Biotherapeutics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/galapagos-BE0003818359-comptes.html)
-- Lakefront Biotherapeutics NV (LKFT) Revenue 2009-2026 : 1 hour ago · Current and historical revenue information for Lakefront Biotherapeutics NV (LKFT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/lkft/revenue/)
+- Lakefront Biotherapeutics NV - Annual Report 2025 ... : Feb 23, 2026 · Lakefront Biotherapeutics NV (BE0003818359) Annual Report 2025, published Feb. 23, 2026. (https://financialfilings.com/filings/galapagos-nv/annual-report/2026/32830470/)
+- Lakefront Biotherapeutics NV (LKFT) Revenue 2009-2026 : 1 day ago · Current and historical revenue information for Lakefront Biotherapeutics NV (LKFT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/lkft/revenue/)
+- Lakefront Biotherapeutics : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Lakefront Biotherapeutics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/galapagos-BE0003818359-comptes.html)
 - Lakefront Biotherapeutics NV (LKFT) Financials Overview : 4 days ago · Financials overview for Lakefront Biotherapeutics NV (LKFT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/lkft/financials/)
-- Lakefront Biotherapeutics NV Half-Year Financial Report 2026 ... : We sat down with our CEO, Henry Gosebruch, and Board Chair, Gino Santini, to discuss the company’s first six months of 2026, the strategic significance of the Ouro transaction, the evolution of Lakefront’s pipeline and the priorities for the remainde (https://reports.lakefrontbio.com/2026/q2/en/)

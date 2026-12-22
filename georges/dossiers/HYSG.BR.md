@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Hybrid Software Group PLC : Comparaison sectorielle de la ... : Comparaison sectorielle Hybrid Software Group PLC Logiciel d'entreprise (Technologie) - Performances sectorielles GLOGb: (https://www.zonebourse.com/cours/action/HYBRID-SOFTWARE-GROUP-PLC-111961827/secteur-finances/)
+- Hybrid Software Group (HYSG.BR) Financials : 23 hours ago · Hybrid Software Group (HYSG.BR) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/hysg-br/financials/)
+- Hybrid Software Group PLC : Comparaison sectorielle par ... : Comparaison sectorielle Hybrid Software Group PLC Logiciel d'entreprise (Technologie) - Performances sectorielles HYSG:EBR (https://www.zonebourse.com/cours/action/HYBRID-SOFTWARE-GROUP-PLC-27862552/secteur-notations/)
+- Hybrid Software Group PLC (HYSG.BR) - Yahoo Finance : See the company profile for Hybrid Software Group PLC (HYSG.BR) including business summary, industry/sector information, number of employees, business summary, corporate governance, key... (https://finance.yahoo.com/quote/HYSG.BR/profile/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports: Access HYBRID Software Group's Annual and ... : Explore HYBRID Software Group's financial reports, including annual and interim statements, providing insights into the company's financial performance and strategic direction. (https://hybridsoftware.com/investors/financial-reports/)
+- HYSG.BE  Hybrid Software Group PLC Financial Statements - WSJ : Hybrid Software Group PLC balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View HYSG.BE financial statements in full. (https://www.wsj.com/market-data/quotes/BE/XBRU/HYSG/financials)
+- Hybrid Software Group (HYSG.BR) Financials : 23 hours ago · Hybrid Software Group (HYSG.BR) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/hysg-br/financials/)
+- Hybrid Software Group Investor Relations — Annual Reports ... : Dec 31, 2025 · Hybrid Software Group investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/hybrid-software-group/)

@@ -10,7 +10,7 @@
 - Effectif : 6,200
 - Devise : EUR
 - Capitalisation : 401,206,752
-- PER (prévu) : 21.372517
+- PER (prévu) : 18.876966
 - Cours / valeur comptable : 0.5972238
 - Marge nette : -4.4%
 - Marge opérationnelle : -0.0%
@@ -66,14 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe Beneteau — Wikipédia : Groupe Beneteau Demande de fusion décidée lors d'un débat d'admissibilité entre Four Winns et Groupe Beneteau. La décision du débat d'admissibilité est indiquée dans section de Wikipédia:Fusion technique. Il s'agit d'une fusion technique et non d'un  (https://fr.wikipedia.org/wiki/Groupe_Beneteau)
-- Beneteau (BEN) Comparaison des Concurrents Déclarés ... : Beneteau (BEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/beneteau-BEN/concurrents)
-- Bénéteau S.A (BTEAF) Analyse des actions : Secteur ... : Analysez et comparez les actions Bénéteau S.A (BTEAF) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/OTC/BTEAF/industry-analysis)
-- Bénéteau S.A. (BTEAF) Stock Competitors & Similar Stocks ...Société BENETEAU : Chiffre d'affaires, statuts, extrait d .. : Bénéteau S.A. (BTEAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Construction et réparations navales ; entretien et réparation de bateaux et de navires, y (https://seekingalpha.com/symbol/BTEAF/peers/comparison)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers - Groupe Beneteau : Sep 28, 2022 · Découvrez les résultats financiers du Groupe Beneteau, leader mondial de la plaisance avec 849 millions d'euros de chiffre d'affaires en 2025. Notre page présente les chiffres clés, marges opérationnelles et performance par division (B (https://presse.beneteau-group.com/resultats-financiers.html)
-- Rapports annuels Beneteau  Activité et résultats financiers : Chaque année, le Groupe Beneteau publie son rapport d'activité et son rapport financier annuel. Ces documents retracent les performances économiques du groupe, ses avancées en matière de développement durable, ses faits marquants et ses perspectives  (https://www.beneteau-group.com/rapports-annuels/)
+- Rapports annuels Beneteau  Activité et résultats financiers : Consultez et téléchargez tous les rapports annuels du Groupe Beneteau : résultats financiers, engagements RSE et faits marquants. (https://www.beneteau-group.com/rapports-annuels/)
 - Chiffres clés de Groupe Beneteau : Résultats et chiffres clés Détenu à 54% par la holding familiale BERI 21, le Groupe Beneteau est un acteur mondial de la construction nautique. Il opère 16 sites de production dans le monde et est présent dans plus de 1200 points de vente via ses rés (https://finances.beneteau-group.com/chiffres-cles)
-- Comptes et résultats Beneteau : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Beneteau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/beneteau-FR0000035164-comptes.html)
+- Comptes et résultats Beneteau : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Beneteau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/beneteau-FR0000035164-comptes.html)

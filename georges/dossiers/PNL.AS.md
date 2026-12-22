@@ -9,7 +9,7 @@
 - Pays : Netherlands
 - Effectif : 31,531
 - Devise : EUR
-- Capitalisation : 417,671,104
+- Capitalisation : 411,268,288
 - PER (12 mois) : 20.2125
 - PER (prévu) : 12.800822
 - Cours / valeur comptable : 2.6595395
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de PostNL  Similarweb : Voir les performances de PostNL en avril 2024, analyser l'état des actions et la situation financière de PostNL, découvrir les principaux concurrents de PostNL, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/postnl.nl/)
 - PostNL NV (PNL) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · PostNL NV (PNL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/postnl-nv-PNL/concurrents)
+- Analyse & Aperçu des parts de marché de PostNL  Similarweb : Voir les performances de PostNL en avril 2024, analyser l'état des actions et la situation financière de PostNL, découvrir les principaux concurrents de PostNL, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/postnl.nl/)
 - PostNL NV (PNL) Publicly Disclosed Competitors Comparison  ADVFN : PostNL NV (PNL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/PNL/competitors)
 - PostNL NV (PK) (PSTNY) Publicly Disclosed Competitors ... - ADVFN : PostNL NV (PK) (PSTNY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/PSTNY/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports: view online or download PDF version  PostNL : View PostNL annual reports online or download them in PDF. Annual reports of both PostNL and TNT can be found here. (https://www.postnl.nl/en/annual-reports/)
-- PostNL Annual Report 2025 : The ESEF package is available on https://annualreport.postnl.nl/2025/ and includes a human readable XHTML version of the Annual Report 2025. The PDF, online and printed versions of the Annual Report 2025 of PostNL are prepared for the ease of use. (https://annualreport.postnl.nl/app/uploads/2026/02/PostNL-Annual-Report-2025.pdf)
+- Annual reports: view online or download PDF version  PostNL : FAQ and Contact Quick links Track your parcel Find a postcode Send PostNL locations PostNL App iOS Android Help (https://www.postnl.nl/en/annual-reports/)
+- PostNL Annual Report 2025 : We took the time to reassess PostNL’s position with a clear and objective perspective. One of the key insights was the confirmation that PostNL is, and will remain, a highly relevant and trusted organisation, deeply embedded in society. (https://annualreport.postnl.nl/app/uploads/2026/02/PostNL-Annual-Report-2025.pdf)
 - Comptes et résultats PostNL : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de PostNL : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/postnl-NL0009739416-comptes.html)
-- Financial Results  PostNL Newsroom : Quarterly results, trading updates and annual reports 2026 (https://newsroom.postnl.nl/en-NL/pages/financial-results/)
+- PostNL (PNL.AS) Annual Report, Segments & Filings : Nov 27, 2026 · PostNL (PNL.AS) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/pnl-as/annual-report/)

@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rémy Cointreau - Wikipedia : Rémy Cointreau is a French, family-owned business group specialized in the production and distribution of alcoholic beverages. (https://en.wikipedia.org/wiki/Rémy_Cointreau)
+- Analyse & Aperçu des parts de marché de Remy Cointreau ... : Voir les performances de Remy Cointreau en novembre 2025, analyser l'état des actions et la situation financière de Remy Cointreau, découvrir les principaux concurrents de Remy Cointreau, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/remy-cointreau.com/)
+- Remy Cointreau – Analyse du groupe et chiffres clés : Sep 14, 2026 · Le groupe structure ses activités autour de trois pôles : Cognac (Rémy Martin, Louis XIII et Brillet), Liqueurs et spiritueux (Cointreau, Mount Gay, etc.) et Marques partenaires (marques non détenues en propre). En 2025/26, 61% du chif (https://www.xerfi.com/presentationetude/remy-cointreau-etude-groupe_ent15)
+- Remy Cointreau SA (RCO) Comparaison des Concurrents Déclarés ... : Remy Cointreau SA (RCO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/remy-cointreau-RCO/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats – Rémy Cointreau : Résultat consolidé 2007-2008 et Chiffre d’affaires du 1er trimestre (juin 2008) (https://www.remy-cointreau.com/fr/finance/resultats/)
-- Comptes et résultats Rémy Cointreau : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Rémy Cointreau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/remy-cointreau-FR0000130395-comptes.html)
-- Résultats annuels 2025-26  Rémy Cointreau : Résultats annuels 2025-26 Paris, le 4 juin 2026 Résultats annuels en ligne avec les objectifs Plan de Transformation RC Forward : un levier de croissance et de création de valeur (100 M€1 en 3 ans) Objectifs 2026-27 : retour à la croissance et légère (https://news.remy-cointreau.com/resultats-annuels-2025-26/)
-- Publications et évènements – Rémy Cointreau : Explorez les publications et événements financiers du groupe Rémy Cointreau. (https://www.remy-cointreau.com/fr/finance/publications/)
+- Résultats – Rémy Cointreau : Résultats S1 2026-27 & update stratégique Chiffre d’affaires T2 2026-27 Chiffre d’affaires T1 2026-27 Résultats annuels 2025-26 Chiffre d’affaires T4 2025-26 Chiffre d’affaires T3 2025-26 (https://www.remy-cointreau.com/fr/finance/resultats/)
+- Comptes et résultats Rémy Cointreau : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Rémy Cointreau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/remy-cointreau-FR0000130395-comptes.html)
+- Finance – Rémy Cointreau : Nov 25, 2026 · Rémy Cointreau n’a qu’une ambition : devenir le leader mondial des spiritueux d’exception, et s’appuie pour cela sur l’engagement et la créativité de ses collaborateurs. (https://www.remy-cointreau.com/fr/finance/)
+- Résultats annuels 2025-26  Rémy Cointreau : Rémy Cointreau a réalisé un chiffre d'affaires de 935,3 millions d'euros en 2025-26, en progression de +0,2% en organique, conforme aux objectifs. En données publiées, le chiffre d'affaires a reculé de -5,0%, intégrant un effet de change défavorable  (https://news.remy-cointreau.com/resultats-annuels-2025-26/)

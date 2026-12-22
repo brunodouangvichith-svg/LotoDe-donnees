@@ -10,7 +10,7 @@
 - Effectif : 2,807
 - Devise : EUR
 - Capitalisation : 84,517,584
-- PER (12 mois) : 5.79288
+- PER (12 mois) : 5.700637
 - PER (prévu) : 4.6493506
 - Cours / valeur comptable : 0.9191742
 - Marge nette : -3.8%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Lacroix (entreprise) — Wikipédia : Lacroix, stylisé LACROIX, est une entreprise française fondée en 1936, spécialisée dans la conception et la fabrication d’équipements électroniques et de solutions industrielles connectées. (https://fr.wikipedia.org/wiki/Lacroix_(entreprise))
+- Lacroix (entreprise) — Wikipédia : Lacroix, stylisé LACROIX, est une entreprise française fondée en 1936, spécialisée dans la conception et la fabrication d’équipements électroniques et de solutions industrielles connectées. Le groupe est fondé en 1936 par M. Lacroix. (https://fr.wikipedia.org/wiki/Lacroix_(entreprise))
 - Lacroix Group (LACR) Publicly Disclosed Competitors ... - ADVFN : Lacroix Group (LACR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/LACR/competitors)
+- LACROIX Group SA (LCRXF) Stock Competitors & Similar Stocks ...Lacroix Group SA, LACR:PAR profile - FT.com - Financial T : LACROIX Group SA (LCRXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Lacroix Group SA (LACR:PAR) company profile with history, revenue, mergers (https://seekingalpha.com/symbol/LCRXF/peers/comparison)
 - Lacroix Group SA, LACR:PAR profile - FT.com - Financial Times : 1 day ago · Lacroix Group SA (LACR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=LACR:PAR)
-- LACROIX - Products, Competitors, Financials, Employees ... : About LACROIX LACROIX specializes in industrial IoT solutions and the manufacturing of electronic equipment across various sectors. The company offers products that facilitate the transition in automotive, avionics, home and connected buildings, and  (https://www.cbinsights.com/company/lacroix/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Lacroix Group : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Lacroix Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lacroix-group-FR0000066607-comptes.html)
-- R˜port Annuel - lacroix-group.com : ETI familiale cotée en bourse, avec un chiffre d’affaires de 635,5 millions d’euros en 2024, LACROIX allie l’agilité d’innovation, la capacité d’industrialisation, un savoir-faire technologique de pointe et une vision long terme au service des enjeux (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/23/lacroix-rapport-annuel-2024.pdf)
-- PRESS RELEASE - lacroix-group.com : Sur l’ensemble de l’exercice 2024, LACROIX a enregistré un chiffre d’affaires consolidé (intégrant 4 mois du segment Signalisation et excluant City-Mobilité) de 635,6 M€, légèrement en deçà de la cible visé (« autour de 640 M€ »). Il est en retrait d (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/11/25-0210-cp-lacroix-ca-annuel-fr.pdf)
-- Résultats entreprise LACROIX, chiffre d'affaires (CA) et ... : Consultez les données financières de LACROIX LACR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPLACR/)
+- Comptes et résultats Lacroix Group : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Lacroix Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/lacroix-group-FR0000066607-comptes.html)
+- R˜port Annuel - lacroix-group.com : Avec près de 4 000 collaborateurs répartis dans 6 pays à travers le monde, l’activité a un chiffre d’affaires sur l’année 2024 qui s’élève à 511 millions d’euros en incluant les ventes intra-groupes, et représente environ 80% du chiffre d’affaires et (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/23/lacroix-rapport-annuel-2024.pdf)
+- PRESS RELEASE - lacroix-group.com : Sur l’ensemble de l’exercice 2024, LACROIX a enregistré un chiffre d’affaires consolidé (intégrant 4 mois du segment Signalisation et excluant City-Mobilité) de 635,6 M€, légèrement en deçà de la cible visé (« autour de 640 M€ »). (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/11/25-0210-cp-lacroix-ca-annuel-fr.pdf)
+- LACROIX Group Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · LACROIX Group is a technological equipment supplier that designs and manufactures electronic equipment and industrial Internet of Things (IoT) solutions. Investor relations documents and filings, free to read, in your AI assistant and  (https://financialfilings.com/companies/lacroix-group/)

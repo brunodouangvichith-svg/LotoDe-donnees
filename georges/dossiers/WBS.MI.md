@@ -56,14 +56,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Meilleures alternatives et concurrents de 10 Websolute dans ... : Les meilleures alternatives à Websolute sont KlientBoostetINFUSEetSmartSites. Trouvez des applications gratuites et payantes de premier plan similaires à Websolute ... (https://www.g2.com/fr/products/websolute/competitors/alternatives)
 - Compare Websolute SpA (WBS) vs. Competitors - TipRanks : Find Websolute SpA Stock competitors. Compare other Stocks that are similar to WBS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:wbs/similar-stocks)
-- Websolute S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Websolute S.p.A. Publicité et marketing (Consommation cyclique) - Performances sectorielles WEB:BIT (https://www.zonebourse.com/cours/action/WEBSOLUTE-S-P-A-66660752/secteur-valorisation/)
-- Websolute S.p.A. : Comparaison sectorielle de la santé ... : 11/07 Websolute : Changement dans l'actionnariat - Innovative-RFK passe sous 5 % et RedFish dépasse 10 % RE 11/07 Redfish Listing Partners Spa acquiert 12,21 % de Websolute S.p.A. auprès d ... (https://www.zonebourse.com/cours/action/WEBSOLUTE-S-P-A-66660752/secteur-finances/)
+- Meilleures alternatives et concurrents de 10 Websolute dans ... : Trouvez des applications gratuites et payantes de premier plan similaires à Websolute pour vos besoins en Services de marketing numérique. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/websolute/competitors/alternatives)
+- Websolute S.p.A. (WBS.MI) Stock Price, News, Quote & History ... : Find the latest Websolute S.p.A. (WBS.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/WBS.MI/?fr=sycsrp_catchall)
+- Websolute (BIT:WBS) Stock Price, Chart & NewsWebsolute S.p.A. : Comparaison Sectorielle de la Valorisation ...Websolute  : 6 days ago · Get the latest Websolute S.p.A. (BIT:WBS) stock price quote with financials, statistics, dividends, charts, historical data and more. Comparaison sectorielle Websolute S.p.A. Publicité et marketing (Consommation cyclique) - Performances  (https://stockanalysis.com/quote/bit/WBS/)
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci e Relazioni  Investor Relations  Websolute spa : Websolute spa - Sezione Investor Relations  Bilanci e Relazioni. 15 aprile 2026 Websolute S.p.A. – Bilancio consolidato al 31.12.2025 (https://www.websolute.com/investor-relations/bilanci-e-relazioni-periodiche)
-- WEBSOLUTE S.P.A. (833000441) : Chiffre d'affaires, statuts ... : Jul 28, 2023 · WEBSOLUTE S.P.A. à PESARO PU () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/websolute-spa-833000441)
-- Highlights Finanziari  Investor Relations  Websolute spa : Sep 30, 2026 · Websolute spa - Sezione Investor Relations  Highlights Finanziari. (https://www.websolute.com/investor-relations)
-- WEBSOLUTE S.P.A. (PESARO PU) Chiffre d'affaires, résultat ... : WEBSOLUTE S.P.A., demeurant au STRADA DELLA CAMPANARA 15, 99127 PESARO PU, immatriculée au répertoire des entreprises et établissements de l'INSEE sous le numéro 833000441 00018, agissant en sa qualité de Société étrangère non immatriculée au registr (https://www.societe.com/societe/websolute-s-p-a-833000441.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

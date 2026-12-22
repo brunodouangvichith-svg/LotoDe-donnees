@@ -62,8 +62,8 @@ Ratios calculés :
 
 - Ebusco Holding NV (EBUS) Publicly Disclosed Competitors ... : 4 days ago · Ebusco Holding NV (EBUS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/EBUS/competitors)
 - Ebusco Holding N.V. : Comparaison Sectorielle de la ... : Comparaison sectorielle Ebusco Holding N.V. Bus et autocars (Valeurs industrielles) - Performances sectorielles 8J30: (https://www.zonebourse.com/cours/action/EBUSCO-HOLDING-N-V-177631390/secteur-valorisation/)
-- Share Information - Ebusco InvestorsEbusco (NL0015002AG2) : cours, analyse, consensus des ...Financial reports and Prese : 5 hours ago · Ebusco Share Ebusco is a company incorporated in the Netherlands and is publicly listed on Euronext Amsterdam since 22/10/2021, where its shares are traded under the symbol EBUS. The ISIN code is NL0015002AG2. Please visit page of the E (https://investors.ebusco.com/share-information/)
-- Ebusco (NL0015002AG2) : cours, analyse, consensus des ... : 4 days ago · Cours de l'action Ebusco (NL0015002AG2), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/ebusco-holding-NL0015002AG2.html)
+- Share Information - Ebusco InvestorsEbusco (NL0015002AG2) : cours, analyse, consensus des ...Ebusco reports H1-2026 resu : 6 hours ago · Ebusco is a company incorporated in the Netherlands and is publicly listed on Euronext Amsterdam since 22/10/2021, where its shares are traded under the symbol EBUS. 4 days ago · Cette page centralise les principales données de marché e (https://investors.ebusco.com/share-information/)
+- Ebusco (NL0015002AG2) : cours, analyse, consensus des ... : 4 days ago · Cette page centralise les principales données de marché et financières de Ebusco : le cours de Bourse, la variation, la valorisation, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/actions/ebusco-holding-NL0015002AG2.html)
 
 ## Recherche web : résultats et perspectives
 

@@ -10,7 +10,7 @@
 - Effectif : 94,847
 - Devise : EUR
 - Capitalisation : 171,879,350,272
-- PER (12 mois) : 9.145012
+- PER (12 mois) : 9.155634
 - PER (prévu) : 7.5435343
 - Cours / valeur comptable : 1.4726732
 - Marge nette : 10.5%
@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les principaux concurrents de TotalEnergies en 2026 - Hello Watt : Oct 2, 2026 · TotalEnergies est le 3ᵉ plus gros fournisseur d’énergie en France et le fournisseur alternatif le plus important. Voyons qui sont les concurrents de ce fournisseur. (https://www.hellowatt.fr/fournisseurs/totalenergies/concurrents)
-- Concurrents TotalEnergies : prix, notes et comparatif (2026) : Sep 12, 2022 · TotalEnergies est le premier fournisseur alternatif d'énergie en France avec 4,2 millions de clients particuliers et professionnels en électricité et/ou gaz en février 2026, juste derrière EDF et Engie en parts de marché. Cette page co (https://www.fournisseurs-electricite.com/fournisseurs/totalenergies/concurrents)
-- TotalEnergies : analyse du groupe et chiffres clés - Xerfi : Sep 7, 2026 · Présentation et chiffres clés Le groupe Total a changé de dénomination en 2021 pour devenir TotalEnergies, une appellation en adéquation avec sa volonté de se positionner comme un opérateur multi-énergies. (https://www.xerfi.com/presentationetude/totalenergies-etude-groupe_ent24)
-- Top TotalEnergies (TTE) Competitors 2026  MarketBeat : 1 day ago · Is TotalEnergies (NYSE:TTE) the best stock in the Oil, Gas & Consumable Fuels industry? Compare TTE to competitors like CNQ and COP with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/TTE/competitors-and-alternatives/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats  TotalEnergies.com : Résultats du troisième trimestre 2026, jeudi 29 octobre 2026 (https://totalenergies.com/fr/investisseurs/resultats)
-- Annual financial reports  TotalEnergies.com : Annual reports including annual financial reports On this page, TotalEnergies SE gives you access to its annual reports, and notably the Universal Registration Document (ex Registration Document) including the Annual Financial Report. (https://totalenergies.com/investors/publications-and-regulated-information/regulated-information/annual-financial-reports)
-- Comptes et résultats TotalEnergies : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de TotalEnergies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/totalenergies-FR0000120271-comptes.html)
-- Résultats entreprise TOTALENERGIES, chiffre d'affaires (CA ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTTE/)
+- Résultats  TotalEnergies.com : Résultats Résultats 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 ... Retrouvez nos principaux indicateurs (https://totalenergies.com/fr/investisseurs/resultats)
+- Résultats de TotalEnergies SE - Investing.com : Oct 28, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de TotalEnergies SE (TTEF). (https://fr.investing.com/equities/total-earnings)
+- Comptes et résultats TotalEnergies : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de TotalEnergies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/totalenergies-FR0000120271-comptes.html)
+- TotalEnergies - Rapports annuels - CompaniesMarketCap.com : TotalEnergies SE est un groupe énergétique français basé à Courbevoie, près de Paris. Il est surtout connu pour sa production de pétrole et de gaz et ses stations-service. Il est aussi présent dans le raffinage, la chimie, le GNL et l'électricité, no (https://companiesmarketcap.com/fr/totalenergies/rapports-annuels/)

@@ -10,7 +10,7 @@
 - Effectif : 1,000
 - Devise : EUR
 - Capitalisation : 70,195,864
-- PER (12 mois) : 7.0987654
+- PER (12 mois) : 6.969697
 - PER (prévu) : 8.984375
 - Cours / valeur comptable : 0.6995985
 - Marge nette : 2.0%
@@ -64,14 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe LDLC — Wikipédia : Le Groupe LDLC est un groupe français de commerce en ligne, créé en 1996 par Laurent de La Clergerie. La société est cotée en bourse sur Euronext Growth 3. (https://fr.wikipedia.org/wiki/Groupe_LDLC)
-- Groupe LDLC SA, ALLDL:PAR profile - FT.com - Financial Times : 21 hours ago · Groupe LDLC SA (ALLDL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALLDL:PAR)
-- Présentation - Groupe LDLC : Créé en 1996, le Groupe LDLC est aujourd’hui leader du e-commerce informatique et high-tech en France. Avec ses 8 sites marchands, il conjugue des activités dans le domaine de l’informatique, du high-tech, de la puériculture ou encore de l’éducation. (https://www.groupe-ldlc.com/presentation-du-groupe/)
-- Accueil - Groupe LDLC : Groupe LDLC - Leader du e-commerce informatique et high-tech en France. (https://www.groupe-ldlc.com/)
+- Accueil - Groupe LDLC : RELATION CLIENT : 19,70 / 20* pour LDLC - Toujours la passion et l’envie de bien faire ! (https://www.groupe-ldlc.com/)
+- Résultats Archives - Groupe LDLC : RÉSULTATS ANNUELS 2025-2026 – CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE +3,7% – TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE – EXCÉDENT BRUT D’EXPLOITATION DE 24,2 M€ (EN HAUSSE DE +22,7 M€) – RÉSULTAT NE (https://www.groupe-ldlc.com/publications-financieres/resultats/)
+- Groupe LDLC: Actionnaires Dirigeants et Profil Société ... : 23 hours ago · Groupe LDLC est spécialisé dans la distribution en ligne de matériel informatique et multimédia destiné au grand public et aux professionnels. Les produits concernent notamment des PC, des ... (https://www.zonebourse.com/cours/action/GROUPE-LDLC-5107/societe/)
+- Groupe LDLC : chiffres clés et profil de la société : Aujourd'hui acteur majeur du e-commerce sur le marché de l'informatique et du high-tech pour les particuliers comme les professionnels, Groupe LDLC exerce ses activités au travers de 15 sites, dont 8 marchands. Le groupe développe également un réseau (https://www.abcbourse.com/analyses/chiffres/ALLDLp)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats Archives - Groupe LDLC : RÉSULTATS ANNUELS 2025-2026 – CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE +3,7% – TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE – EXCÉDENT BRUT D’EXPLOITATION DE 24,2 M€ (EN HAUSSE DE +22,7 M€) – RÉSULTAT NE (https://www.groupe-ldlc.com/publications-financieres/resultats/)
-- RÉSULTATS ANNUELS 2025-2026 - Groupe LDLC : RÉSULTATS ANNUELS 2025-2026 CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE +3,7% TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE EXCÉDENT BRUT D’EXPLOITATION DE 24,2 M€ (EN HAUSSE DE +22,7 M€) RÉSULTAT NET POSITI (https://www.groupe-ldlc.com/wp-content/uploads/2026/06/GROUPE-LDLC-110626-RA-25-26-FR.pdf)
-- Comptes et résultats Groupe LDLC : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Groupe LDLC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/groupe-ldlc-FR0000075442-comptes.html)
-- GROUPE LDLC : CHIFFRE D'AFFAIRES 2025-2026 À 554,1 MEUR EN ... : Apr 30, 2026 · Chiffre d'affaires annuel 2025-2026 Le chiffre d'affaires consolidé s'élève à 554,1 M€ sur l'exercice 2025-2026, en hausse de +3,7% en données publiées (+3,3% à périmètre constant). (https://www.boursorama.com/bourse/actualites/groupe-ldlc-chiffre-d-affaires-2025-2026-a-554-1-meur-en-croissance-de-3-7-7cca1cdc2fa1f3b12cacc860d260b188)
+- Résultats Archives - Groupe LDLC : POURSUITE D’UNE DYNAMIQUE POSITIVE AU 3ÈME TRIMESTRE 2025-2026 : CHIFFRE D’AFFAIRES EN HAUSSE DE +7,6%, À 164,5 M€ – ACTIVITÉ BTOC EN CROISSANCE DE +8,7% ET REPRISE CONFIRMÉE DE L’ACTIVITÉ BTOB (+3,7%) – RETOUR MARQUÉ À LA CROISSANCE DE L’ACTIVITÉ AR (https://www.groupe-ldlc.com/publications-financieres/resultats/)
+- RÉSULTATS ANNUELS 2025-2026 - Groupe LDLC : L’exercice en cours sera très probablement marqué par un recul significatif du chiffre d'affaires, principalement lié au décalage de la sortie de nouveaux produits porteurs vers fin 2027, ainsi qu’à un environnement tarifaire toujours susceptible de  (https://www.groupe-ldlc.com/wp-content/uploads/2026/06/GROUPE-LDLC-110626-RA-25-26-FR.pdf)
+- Comptes et résultats Groupe LDLC : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Groupe LDLC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/groupe-ldlc-FR0000075442-comptes.html)
+- Groupe LDLC SA (via Public) / RÉSULTATS ANNUELS 2025-2026 ... : Jun 11, 2026 · RÉSULTATS ANNUELS 2025-2026 – CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE 3,7% – TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE – ... (https://ebs.publicnow.com/view/BB41269BA58DFF0E1063BD41107C56EB442681AE)

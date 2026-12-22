@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Europris ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Europris ASA (2RG). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/EUROPRIS-ASA-22619531/finances-segments/)
-- Europris ASA Compare against Competitors - Investing.com : Compare Europris ASA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/XSTO:EPRNOK/compare)
-- Europris ASA: Actionnaires Dirigeants et Profil Société  EPR ... : 22 hours ago · Europris ASA est un détaillant discount basé en Norvège. La société propose à ses clients une large gamme de produits de marque et de marque de distributeur dans 15 catégories de produits ... (https://www.zonebourse.com/cours/action/EUROPRIS-ASA-22512661/societe/)
 - EUROPRIS ASA UNSP / ADR (ERPSY) Stock Competitors & Similar ... : EUROPRIS ASA UNSP / ADR (ERPSY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ERPSY/peers/comparison)
+- Europris ASA Compare against Competitors - Investing.com : Compare Europris ASA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/XSTO:EPRNOK/compare)
+- Europris ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Europris ASA Magasins à prix réduits avec épiceries (Consommation cyclique) - Performances sectorielles 0RAI:LON (https://www.zonebourse.com/cours/action/EUROPRIS-ASA-23476440/secteur-valorisation/)
+- Europris ASA (OSL:EPR) Company Profile & DescriptionEuropris ASA (EPR.OL) Company Profile & Facts - Yahoo FinanceEuropri : 8 hours ago · Company profile for Europris ASA (OSL:EPR) with a description, list of executives, contact details and other key facts. See the company profile for Europris ASA (EPR.OL) including business summary, industry/sector information, number of (https://stockanalysis.com/quote/osl/EPR/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Europris - Financials - Annual reports : 2023 Europris ASA annual report 2023 of 2023, PDF file, (opens in new window) ESEF file of 2023, ZIP archive, (opens in new window) (https://investor.europris.no/financials/annual-reports/default.aspx)
+- Europris Annual Report 2025 (ESEF) - financialfilings.com : Mar 19, 2026 · In 2025, the Europris chain recorded a total sales increase of 7.6 percent, surpassing both the shopping centre index at 3.9 percent (Norsk Retail Hub) and the variety retail index at 6.7 percent (SSB). For Europris, the growth was pri (https://financialfilings.com/filings/europris/annual-report-esef/2026/32982809/)
+- Europris -Annual Report 2025 - financialfilings.com : Mar 19, 2026 · Europris (EPR · NO0010735343) Annual Report 2025, published March 19, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), business conduct (ESRS G1). (https://financialfilings.com/filings/europris/annual-report/2026/32982811/)
+- Europris ASA: Annual report 2025 : Mar 19, 2026 · Europris ASA's annual report 2025 is published. The report is attached to this stock exchange announcement and published on https://investor.europris.no . (https://investor.europris.no/news/news-details/2026/Europris-ASA-Annual-report-2025/default.aspx)

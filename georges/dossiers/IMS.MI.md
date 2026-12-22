@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- IMMSI — Wikipédia : IMMSI S.p.A. (Borsa Italiana : IMS archive), est une société holding italienne créée en 2000 à la suite de la scission d'une branche du groupe Sirti S.p.A. (it). Le groupe IMMSI comprend plus de cinquante sociétés qui opèrent dans des domaines très d (https://fr.wikipedia.org/wiki/IMMSI)
-- Group structure - Immsi : Dec 31, 2025 · Immsi S.p.A. is the holding company of a Group of over 40 companies which operates in real estate sector, industrial sector and naval sector. The Group aims to enhance its investments, current and future, through the revival of busines (https://www.immsi.it/en/group/group-structure)
+- IMMSI — Wikipédia : Les domaines d'intervention sont multiples avec notamment l'industrie et ses marques de motos : Piaggio, Aprilia, Derbi, Laverda, Gilera, Moto Guzzi ainsi que les chantiers navals avec Rodriquez Cantieri Navali. (https://fr.wikipedia.org/wiki/IMMSI)
+- Compare IMMSI SPA (IMY) vs. Competitors - TipRanks : Find IMMSI SPA Stock competitors. Compare other Stocks that are similar to IMY in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:imy/similar-stocks)
 - Financial reports - Immsi : Mar 31, 2026 · Immsi S.p.A. is the holding company of a Group of over 40 companies which operates in real estate sector, industrial sector and naval sector. The Group aims to enhance its investments, current and future, through the revival of busines (https://www.immsi.it/en/investors/financial-reports)
-- Immsi Spa (IMS) Peers & Similar Stocks Comparison  ADVFN : Immsi Spa (IMS) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/IMS/peers-comparison)
+- Group structure - Immsi : Dec 31, 2025 · Immsi S.p.A. is the holding company of a Group of over 40 companies which operates in real estate sector, industrial sector and naval sector. The Group aims to enhance its investments, current and future, through the revival of busines (https://www.immsi.it/en/group/group-structure)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - Immsi : Mar 31, 2026 · Immsi S.p.A. is the holding company of a Group of over 40 companies which operates in real estate sector, industrial sector and naval sector. The Group aims to enhance its investments, current and future, through the revival of busines (https://www.immsi.it/en/investors/financial-reports)
-- Bilanci e relazioni  Immsi : Mar 31, 2026 · Immsi S.p.A. è la holding di un Gruppo cui fanno capo oltre 40 società operative nei settori immobiliare, industriale e navale. Il Gruppo mira alla valorizzazione dei propri investimenti, attuali e futuri, anche attraverso il rilancio  (https://www.immsi.it/it/investors/financial-reports)
-- Immsi 2026 filings — annual reports & disclosures : All 61 regulatory filings released by Immsi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/immsi/2026/)
-- Résultats entreprise IMMSI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IMMSI IMS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gIMS/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

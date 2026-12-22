@@ -54,14 +54,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Sogn Sparebank: Sector Comparison (Other Banks ) by Analyst ... : Sector comparison Sogn Sparebank Other Banks (Financials) - Sector performance SOGN: (https://www.marketscreener.com/quote/stock/SOGN-SPAREBANK-56798250/sector-consensus/)
-- Sogn Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Sogn Sparebank Banques - Autres (Services Financiers) - Performances sectorielles SOGN: (https://www.zonebourse.com/cours/action/SOGN-SPAREBANK-56798250/secteur-valorisation/)
-- Sogn Sparebank : Comparaison Sectorielle (Banques - Autres ... : 15/05 Sogn Sparebank publie un produit net d'intérêts de 43,9 millions de NOK au premier trimestre RE 15/05 Sogn Sparebank publie ses résultats pour le premier trimestre clos le 31 mars 2026 CI ... (https://www.zonebourse.com/cours/action/SOGN-SPAREBANK-56798250/secteur-consensus/)
-- Top Sogn Sparebank Alternatives, Competitors - CB Insights : Sogn Sparebank 's alternatives and competitors See how Sogn Sparebank compares to similar products. Sogn Sparebank 's top competitors include Sunndal Sparebank, Romerike Sparebank, and Sparebanken More. (https://www.cbinsights.com/company/sogn-sparebank/alternatives-competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investorinformasjon og rapportar  Sogn Sparebank : Nov 13, 2026 · Finn årsrapportar, kvartalsrapportar og finansiell informasjon om Sogn Sparebank. Alt samla for investorar og interesserte. (https://www.sognbank.no/ombanken/Investorinformasjon)
-- Rapportar  Sogn Sparebank : Finn årsrapportar, kvartalsrapportar og annan finansiell informasjon frå Sogn Sparebank samla på ein stad. (https://www.sognbank.no/Ombanken/Rapportar)
-- Sogn Sparebank 2026 filings — annual reports & disclosures : All 58 regulatory filings released by Sogn Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sogn-sparebank/2026/)
-- Sogn Sparebank Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Sogn Sparebank is a regional savings bank offering a range of financial products and services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/sogn-sparebank/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

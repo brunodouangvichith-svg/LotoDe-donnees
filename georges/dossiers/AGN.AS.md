@@ -10,7 +10,7 @@
 - Effectif : 12,100
 - Devise : EUR
 - Capitalisation : 11,513,012,224
-- PER (12 mois) : 13.39661
+- PER (12 mois) : 13.173332
 - PER (prévu) : 8.071896
 - Cours / valeur comptable : 1.3164556
 - Marge nette : 8.6%
@@ -60,14 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Aegon (AEG) Competitors 2026  MarketBeat : 1 day ago · Is Aegon (NYSE:AEG) the best stock in the Insurance industry? Compare AEG to competitors like PFG and DB with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/AEG/competitors-and-alternatives/)
-- Aegon Ltd Market share relative to its competitors, as of Q4 ... : Aegon Ltd 's Q4 2023 quarter and 12 months market share, relative to the AEG's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=AEG)
-- Aegon Ltd (A1EG34) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Aegon Ltd (A1EG34) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/bovespa/A1EG34/concurrents)
-- Aegon Ltd. (AEG) Stock Competitors & Similar Stocks ...Aegon - 2026 Company Profile, Funding & Competitors - TracxnAegon : Aegon Ltd. (AEG) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Nov 21, 2026 · Aegon is a public company based in The Hague (Netherlands), founded in 1844. It (https://seekingalpha.com/symbol/AEG/peers/comparison)
+- Aegon - Wikipedia : Aegon Ltd. is a Dutch public company for life insurance, pensions and asset management. It is headquartered in the Netherlands, and has 15,000 employees in 2026. 1 (https://en.wikipedia.org/wiki/Aegon)
+- Top Aegon (AEG) Competitors 2026  MarketBeat : 23 hours ago · Aegon's main competitors and comparable companies include Principal Financial Group (PFG), Deutsche Bank (DB), Equitable (EQH), MetLife (MET), and Prudential Financial (PRU). (https://www.marketbeat.com/stocks/NYSE/AEG/competitors-and-alternatives/)
+- Aegon Ltd. (AEG) Stock Competitors & Similar Stocks ...Aegon Ltd (AEG) Competitors 2025 - GuruFocusAegon Ltd (A1EG34) Co : Aegon Ltd. (AEG) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Aegon Ltd (AEG) to competitors with price, technicals, performance, and fundamentals c (https://seekingalpha.com/symbol/AEG/peers/comparison)
+- Aegon Ltd (AEG) Competitors 2025 - GuruFocus : Compare Aegon Ltd (AEG) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/AEG/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- Financial results  Aegon Group Corporate Website  Aegon : Aug 20, 2026 · Aegon reports on key performance metrics and results under the IFRS accounting framework on a half-yearly basis. This enables us to update investors and stakeholders on our performance with respect to our strategic and financial ambiti (https://www.aegon.com/investors/results)
 - Aegon : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Aegon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aegon-BMG0112X1056-comptes.html)
-- Résultats entreprise AEGON, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de AEGON AEGOF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kAEGOF/)
-- Aegon (AEG) Financials Overview - Stock Analysis : 6 hours ago · Financials overview for Aegon (AEG) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/aeg/financials/)
+- Aegon (AEG) Financials Overview - Stock Analysis : 7 hours ago · Financials overview for Aegon (AEG) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/aeg/financials/)
+- AS:AEGN Financials  Aegon Ltd - Investing.com : Find the Aegon financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Aegon... (https://www.investing.com/equities/aegon-financial-summary)
+- Aegon (AEG) Financials 2026 - Income Statement and Balance ... : Apr 2, 2026 · This table shows Aegon's income and expenses over time, based on annual financial data. All values are USD millions unless otherwise specified. (https://www.marketbeat.com/stocks/NYSE/AEG/financials/)

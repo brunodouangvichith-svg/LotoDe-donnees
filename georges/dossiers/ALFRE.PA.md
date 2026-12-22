@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Trouvez les meilleurs Freelances et PME avec Freelance.com : Nous mettons à votre disposition des rapports personnalisables pour vous permettre de piloter facilement votre marché : évolution de la facturation et des budgets, répartition des prestataires… (https://www.freelance.com/)
+- Top 1 des concurrents de freelance.sa et de ses alternatives : Mar 12, 2024 · Découvrez la liste complète des concurrents de freelance.sa et ses alternatives. Analysez gratuitement des sites web comme freelance.sa en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements d (https://fr.semrush.com/website/freelance.sa/competitors/)
+- Taille et analyse de la part du marché des plateformes ... : Les tailles de marché publiées pour les plateformes de travail indépendant varient car la frontière entre les revenus des places de marché, les services gérés et les outils adjacents de gestion de la main-d'œuvre contingente n'est pas définie de la m (https://www.mordorintelligence.com/fr/industry-reports/freelance-platforms-market)
+- 47 Plateformes freelance pour trouver des missions en 2026 : Oct 25, 2024 · Vous êtes Freelance et vous cherchez quelle est la meilleure plateforme freelance selon votre profil ? Vous êtes au bon endroit. Nous vous proposons ici une liste détaillée des plateformes Freelance en France, classées par catégorie d’ (https://independant.io/plateforme-freelance/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et rapports annuels  Freelance.com : Comptes et rapports annuels 2026 (https://investors.freelance.com/comptes-et-rapports-annuels/)
-- Freelance.com  Espace Investisseurs : Sur le 3ème trimestre, le chiffre d’affaires du groupe s’élève à 260,8 M€, en croissance de +5% par rapport au 3ème trimestre 2025 (+5% de croissance organique). (https://investors.freelance.com/)
-- Comptes et résultats Freelance.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Freelance.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/freelance-com-FR0004187367-comptes.html)
+- Freelance.com  Espace Investisseurs : Le chiffre d’affaires cumulé à fin septembre 2026 s’élève à 812,5 M€, en croissance de +4% par rapport à fin septembre 2025 (+5% de croissance organique). En hausse de +6% sur le périmètre international à 222,0 M€ (+6% de croissance organique). (https://investors.freelance.com/)
+- Comptes et résultats Freelance.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Freelance.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/freelance-com-FR0004187367-comptes.html)
 - Freelance.com 2026 filings — annual reports & disclosures : All 37 regulatory filings released by Freelance.com in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/freelancecom/2026/)

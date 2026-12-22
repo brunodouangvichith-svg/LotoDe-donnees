@@ -60,11 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- FRENDY ENERGY SPA Company Profile  MILANO, MILANO, Italy ... : Find company research, competitor information, contact details & financial data for FRENDY ENERGY SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.frendy_energy_spa.992ca591c45865a20baaffa4881b2194.html)
-- FRENDY ENERGY SPA : Find company research, competitor information, contact details & financial data for FRENDY ENERGY SPA of CASSOLNOVO, PAVIA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.frendy_energy_spa.f774226b80153bc4ab4ecd80f3f85b5c.html)
-- Secteur Frendy Energy S.p.A. - Zonebourse.com : 09/04 Frendy Energy S.p.A. publie ses résultats annuels pour l'exercice clos le 31 décembre 2025 CI ... (https://www.zonebourse.com/cours/action/FRENDY-ENERGY-S-P-A-10871236/secteur/)
-- FRENDY ENERGY  IT0004819857  Euronext exchange Live quotesFrendy Energy (BIT:FRE) Revenue - Stock AnalysisFrendy Energy  : 1 day ago · Stock FRENDY ENERGY Common Stock IT0004819857 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news 4 days ago · Frendy Energy had revenue of 884.00K EUR in the half year ending June 30, 2026, a decre (https://live.euronext.com/en/product/equities/IT0004819857-EXGM)
+- Frendy Energy (BIT:FRE) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Frendy Energy S.p.A. (BIT:FRE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/FRE/revenue/)
+- Frendy Energy Stock Price Today  BIT: FDE Live - Investing.com : Dec 29, 2025 · Frendy Energy S.p.A. engages in the production of electricity through mini-hydroelectric plants in Italy. The company was founded in 2006 and is based in Milan, Italy. (https://www.investing.com/equities/frendy-energy)
+- Frendy Energy Stock Price History - Investing.com : This page provides a complete view of FDE stock history, allowing you to study Frendy Energy historical data across specific time frames. (https://www.investing.com/equities/frendy-energy-historical-data)
+- Frendy Energy (BIT:FRE) Stock Price, Chart & News : Dec 4, 2026 · Get the latest Frendy Energy S.p.A. (BIT:FRE) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/bit/FRE/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FRE.IT  Frendy Energy S.p.A. Annual Balance Sheet - WSJ : Frendy Energy S.p.A. annual balance sheet for FRE.IT company financials. (https://www.wsj.com/market-data/quotes/IT/FRE/financials/annual/balance-sheet)
+- FRE.IT  Frendy Energy S.p.A. Financial Statements - WSJ : Frendy Energy S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View FRE.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/FRE/financials)
+- Frendy Energy 2026 filings — annual reports & disclosures : All 15 regulatory filings released by Frendy Energy in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/frendy-energy/2026/)
+- Frendy Energy Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Frendy Energy S.p.A. is an energy producer specializing in the generation of electricity from hydraulic power. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the re (https://financialfilings.com/companies/frendy-energy/)

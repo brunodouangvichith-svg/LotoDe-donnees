@@ -64,10 +64,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investors - Semapa : Follow all the information about the shareholder structure of the Group to Semapa stock quotations and financial data, including reports and indicators. (https://www.semapa.pt/en/investors/)
-- Semapa Sociedade de Investimento e Gestao SGPS SA (SEM ... : Highlights Semapa Sociedade de Investimento e Gestao SGPS SA (Semapa) is a holding company. It manufactures and supplies paper and paper pulp products such as bleached eucalyptus pulp and uncoated wood free paper. The company also offers cement, conc (https://www.researchandmarkets.com/reports/3059175/semapa-sociedade-de-investimento-e-gestao-sgps)
-- SEMAPA Sociedade de Investimento e Gestao SGPS SA : 22 hours ago · About the company Semapa Sociedade de Investimento e Gestao SGPS SA is a Portugal-based holding company engaged in three business segments: Paper and Pulp; Cement and Derivatives, and Environment. (https://markets.ft.com/data/equities/tearsheet/profile?s=SEM:LIS)
-- Semapa - Sociedade de Investimento e Gestão, SGPS, S.A. Stock : May 28, 2025 · Semapa - Sociedade de Investimento e Gestão, SGPS, S.A. is a diversified group organized around 2 sectors of activity: - production of paper and pulp (93.1% of net sales); - others (6.9%): primarily environmental services, the manufact (https://www.marketscreener.com/quote/stock/SEMAPA-SOCIEDADE-DE-INVES-5835/)
+- Semapa - Wikipedia, la enciclopedia libre : Semapa - Sociedade de Investimento e Gestão (en español: Semapa - Sociedad de Inversión y Gestión) es un holding de empresas conglomerado portugués con intereses en los sectores del cemento, la pasta de celulosa y papel, y la gestión de recursos ambi (https://es.wikipedia.org/wiki/Semapa)
+- Semapa - Wikipedia : Semapa - Sociedade de Investimento e Gestão (English: Semapa - Investment and Management Company) is a Portuguese conglomerate holding company with interests in the cement, pulp and paper and environmental services sectors. (https://en.wikipedia.org/wiki/Semapa)
+- SEMAPA Sociedade de Investimento e Gestao SGPS SA : 23 hours ago · Semapa Sociedade de Investimento e Gestao SGPS SA is a Portugal-based holding company engaged in three business segments: Paper and Pulp; Cement and Derivatives, and Environment. (https://markets.ft.com/data/equities/tearsheet/profile?s=SEM:LIS)
+- Investors - Semapa : From the fundamental elements that constitute the shareholder structure of the Group to Semapa stock quotations and financial data, including reports and indicators, stay informed. Follow all the information about Semapa Group right here. (https://www.semapa.pt/en/investors/)
 
 ## Recherche web : résultats et perspectives
 

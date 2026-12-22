@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Itera ASA Research & Ratings - Barron's : 1 day ago · Itera ASA research and ratings by Barron's. View ITERA revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/itera/research-ratings?countrycode=no)
-- Itera ASA, IRI:HAM profile - FT.com : 1 day ago · Itera ASA (IRI:HAM) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets-origin.ft.com/data/equities/tearsheet/profile?s=IRI:HAM)
-- ITERA ASA (ITERA.OL) Fundamental Analysis & Valuation : 5 days ago · ITERA.OL Fundamental Metrics, Financial Ratios and Statistics Review the company fundamentals behind the ratings, including valuation, growth, financial health, profitability, margins, cash flow, dividends, ownership, earnings surprises, (https://www.chartmill.com/stock/quote/ITERA.OL/fundamental-analysis)
-- Itera ASA (0MQA) Publicly Disclosed Competitors Comparison ... : Itera ASA (0MQA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0MQA/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual report 2024 - itera.com : In 2024, we made significant strides towards positioning ourselves for future growth, navigating a softer market environment that demanded agility and innovation. Itera’s annual report for 2024 covers our financial and sustainability statements, as w (https://www.itera.com/annual-report-2024)
-- Itera ASA (OSL:ITERA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Itera ASA (OSL:ITERA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ITERA/revenue/)
-- Itera ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Itera ASA de 2015 à 2025 (https://companiesmarketcap.com/fr/itera-asa/rapports-annuels/)
-- Itera ASA - Annual Reports - CompaniesMarketCap.com : Itera ASA Annual Reports from 2015 to 2025 (https://companiesmarketcap.com/itera-asa/annual-reports/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

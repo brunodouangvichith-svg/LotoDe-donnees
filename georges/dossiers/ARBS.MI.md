@@ -60,11 +60,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Top Arterra Bioscience Competitors and Alternatives  Craft.co : Arterra Bioscience's main competitors include Verus Healthcare, Antibodies, Biolan and Cambridge Bioscience. Compare Arterra Bioscience to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/arterra-bioscience/competitors)
+- Compare Arterra Bioscience SpA (ARBS) vs. Competitors - TipRanks : Find Arterra Bioscience SpA Stock competitors. Compare other Stocks that are similar to ARBS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:arbs/similar-stocks)
+- Markets - Arterra Bioscience : Thanks to its in vitro intestine platform, Arterra aims to enter this rapidly expanding market by proposing sustainable and effective solutions starting from our know-how both on plant cultures and on co-products of the agricultural supply chain. (https://arterrabio.it/en/markets/)
+- Secteur Arterra Bioscience S.p.A. - Zonebourse.com : Sep 21, 2026 · Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ARTERRA-BIOSCIENCE-S-P-A-73538207/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial documents - Arterra Bioscience : Jun 30, 2020 · Condensed interim financial statements as of June 30, 2024RE_ARTERRA Bioscience bilancio intermedio 30.06.2024 fascicolo 30092024 (https://arterrabio.it/en/investor-relations/financial-documents/)
-- Investor relations - Arterra Bioscience : The Investor Relations section of Arterra is aligned to provide investors and analysts with information on the Group, as well as communicating strategic and operational developments in a timely and transparent manner, with the aim of consolidating th (https://arterrabio.it/en/investor-relations/)
-- Arterra Bioscience SpA (ARBS.MI) Annual Report : 3 days ago · Arterra Bioscience SpA (ARBS.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/arbs-mi/annual-report/)
-- Résultats entreprise ARTERRA BIOSC, chiffre d'affaires (CA ... : Consultez les données financières de ARTERRA BIOSC ARBS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gARBS/)
+- recherche indisponible (No results found.)

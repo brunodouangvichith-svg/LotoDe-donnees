@@ -10,7 +10,7 @@
 - Effectif : 3,959
 - Devise : EUR
 - Capitalisation : 2,469,088,768
-- PER (12 mois) : 9.227414
+- PER (12 mois) : 9.503743
 - Cours / valeur comptable : 0.2673953
 - Marge nette : 25.7%
 - Marge opérationnelle : 32.6%
@@ -54,11 +54,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Nos derniers résultats financiers - Crédit Agricole d'Ile-de ... : Jun 30, 2025 · Retrouvez tous les trimestres les résultats financiers consolidés de la Caisse Régionale du Crédit Agricole d'Ile-de-France. (https://ca-paris.com/finance/resultats-financiers/)
-- Caisse Regionale de Credit Agricole Mutuel de Paris et d'Ile ... : Apr 17, 2026 · Le Crédit Agricole de Paris et d'Ile-de-France, grand groupe tel que défini à l'article L.230-2 du code du Commerce, établit la présente déclaration relative à la durabilité sur base ... (https://www.zonebourse.com/actualite-bourse/caisse-regionale-de-credit-agricole-mutuel-de-paris-et-d-ile-de-france-17-04-2026-rapport-financ-ce7e50d2de8ff025)
-- Crédit Agricole Paris et Île-de-France : comptes, chiffre d ... : Retrouvez les comptes consolidés IFRS de Crédit Agricole Paris et Île-de-France : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/crcam-paris-et-idf-FR0000045528-comptes.html)
-- Caisse Régionale de Crédit Agricole Mutuel de Paris et d'Ile ... : 4 days ago · Current and historical revenue information for Caisse Régionale de Crédit Agricole Mutuel de Paris et d'Ile-de-France (EPA:CAF) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/CAF/revenue/)
+- recherche indisponible (No results found.)

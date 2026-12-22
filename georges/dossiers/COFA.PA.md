@@ -10,7 +10,7 @@
 - Effectif : 5,190
 - Devise : EUR
 - Capitalisation : 2,486,274,816
-- PER (12 mois) : 12.503758
+- PER (12 mois) : 12.318518
 - PER (prévu) : 11.3845625
 - Cours / valeur comptable : 1.1612316
 - Marge nette : 11.1%
@@ -63,8 +63,11 @@ Ratios calculés :
 - Coface SA (COFA) Comparaison des Concurrents Déclarés ... : Coface SA (COFA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/coface-COFA/concurrents)
 - Top Coface Competitors & Lookalikes : Discover Coface's top competitors in 2026: Allianz Trade, Crédit Agricole Assurances, Groupama. Get real-time competitive intelligence and market analysis. Updated hourly with semantic AI. (https://markets.apistemic.com/companies/coface-3yzwn)
 - Top Coface Competitors and Alternatives  Craft.co : Coface's main competitors include Atradius, Allianz Trade France, AXA, Societe Generale, APRIL and Groupe BPCE. Compare Coface to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/coface/competitors)
-- Coface - 2026 Company Profile & Competitors - Tracxn : Sep 26, 2026 · Coface is an acquired company based in Slovenia, founded in 2004. It operates as a Provider of credit insurance services. The company has 63 active competitors, including 1 funded and 9 that have exited. Its top competitor s include co (https://tracxn.com/d/companies/coface/__JynnIscjQYbuTnuDqAI1NjddoUGZL4ExJfcVUn35xlM)
+- Coface - 2026 Company Profile & Competitors - Tracxn : Sep 26, 2026 · Coface's top competitors include Korea Trade Insurance Corporation, Euler Hermes and Allianz Trade. Among them, Euler Hermes secured the most recent funding round in March, 2019. (https://tracxn.com/d/companies/coface/__JynnIscjQYbuTnuDqAI1NjddoUGZL4ExJfcVUn35xlM)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
+- Résultats et - Coface : Jul 30, 2021 · Découvrez les résultats financiers et les rapports d'activité du Groupe Coface, qui offrent une transparence et une vue d'ensemble de nos performances. (https://www.coface.com/fr/investors/financial-results-and-reports)
+- Rapports annuels  DEU, Rapport d’activité ... - Coface : Consultez l'historique des documents de référence, les rapports d'activité, les rapports solvabilité, et les rapports sur la Responsabilité Sociale d'Entreprise du groupe Coface. (https://www.coface.com/fr/investisseurs/informations-reglementees/rapports-annuels)
+- Relations Investisseurs Coface : informations financières ... : Restez informé grâce au calendrier financier de Coface. Dates importantes, communication des résultats, Publication de rapports et événements à destination des investisseurs et actionnaires. (https://www.coface.com/fr/investisseurs)
+- Résultats 2025 : bénéfice net de 222,0 M€  Coface : Coface enregistre des résultats solides avec un bénéfice net 2025 de 222,0 M€, une solvabilité à 197% et un taux de distribution de 84% pour une proposition de dividende à 1,25 € par action (https://www.coface.com/fr/actualites-economie-conseils-d-experts/coface-enregistre-des-resultats-2025-solides-avec-un-benefice-net-de-222-0-m)

@@ -10,8 +10,8 @@
 - Effectif : 155
 - Devise : NOK
 - Capitalisation : 3,484,847,360
-- PER (12 mois) : 11.880409
-- PER (prévu) : 13.170519
+- PER (12 mois) : 11.889764
+- PER (prévu) : 13.228209
 - Cours / valeur comptable : 0.78343475
 - Marge nette : 49.4%
 - Marge opérationnelle : 58.6%
@@ -55,14 +55,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Rogaland Sparebank Alternatives, Competitors - CB Insights : Explore Rogaland Sparebank's alternatives and competitors. Lansforsakringar is a company that provides banking and insurance services within the financial sector. The company offers personal and corporate banking solutions and insurance plans for hom (https://www.cbinsights.com/company/sandnes-sparebank/alternatives-competitors)
 - Rogaland Sparebank Boligkreditt AS (0FWN) Comparaison des ... : Rogaland Sparebank Boligkreditt AS (0FWN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0FWN/concurrents)
-- Rogaland Sparebank : Rogaland Sparebank is a well-established local savings bank in the county of Rogaland in South-West Norway. The bank benefits from being a member of the Eika Alliance, including the ability to offer a broad range of financial services, economies of s (https://scoperatings-web-backend.scoperatings.com/api/document/73bc0ee8-7e6a-4814-a339-02d85f22c414)
-- Rogaland Sparebank Research & Ratings  ROGS  Barron's : Rogaland Sparebank research and ratings by Barron's. View ROGS revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/rogs/research-ratings?countrycode=no)
+- Rogaland Sparebank (OSL:ROGS) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Rogaland Sparebank (OSL:ROGS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ROGS/revenue/)
+- Top Rogaland Sparebank Alternatives, Competitors - CB Insights : Rogaland Sparebank 's top competitors include Flekkefjord Sparebank, Nordax, and MelhusBanken. Flekkefjord Sparebank operates as a savings bank that offers financial services. The bank provides savings accounts, loans, insurance products, and daily b (https://www.cbinsights.com/company/sandnes-sparebank/alternatives-competitors)
+- Rogaland Sparebank (ROGS.OL) Stock Price, News, Quote ... : Rogaland Sparebank, an independent savings bank, provides various banking and investment products to retail and corporate customers in Norway. The company operates through three segments:... (https://finance.yahoo.com/quote/ROGS.OL/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
 - Rogaland Sparebank 2026 filings — annual reports ... : All 159 regulatory filings released by Rogaland Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sandnes-sparebank/2026/)
-- ROGALAND SPAREBANK Financial Summary  Norway  Key Ratios ... : ROGALAND SPAREBANK (Norway) financial summary: P/E ratio, market cap, revenue, margins, ROE and key metrics. Quarterly data from ESEF regulatory filings. (https://atlantisdatasolutions.com/europe/rogaland-sparebank/summary)
-- Rogaland Sparebank (ROGS) Chiffre d'affaires - Investing.com : Mar 16, 2025 · Le chiffre d'affaires de Rogaland Sparebank pour les douze derniers mois est de 950,4 millions. Consulter tendances, graphiques du Chiffre d'affaires de Rogaland Sparebank et plus. (https://fr.investing.com/pro/XOSL:ROGS/explorer/total_rev)
-- Rogaland Sparebank (ROGS.OL) - Revenus (Chiffre d'Affaires) : Revenus pour Rogaland Sparebank (ROGS.OL) Revenus en 2026 (TTM): 90.43 Millions d'euros Selon les derniers rapports financiers de Rogaland Sparebank, les revenus actuels de l'entreprise (TTM ) sont de 96.55 Millions d'euros. En 2024, l'entreprise a r (https://companiesmarketcap.com/fr/rogaland-sparebank/revenu/)
+- Rogaland Sparebank (OB:ROGS) - Earnings & Revenue Performance ... : Discover the latest data for Rogaland Sparebank financials. From earnings and revenue to ROE, net margins, growth rates and more. Subscribe for free today! (https://simplywall.st/stocks/no/banks/ob-rogs/rogaland-sparebank-shares/past)
+- Rogaland Sparebank (ROGS) Chiffre d'affaires - Investing.com : La performance de Rogaland Sparebank en termes de chiffre d'affaires a baissé en 2020 (579,9 millions, -3,8%) et 2022 (638,1 millions, -0,7%) et a augmenté en 2019 (602,9 millions, +7,5%),... (https://fr.investing.com/pro/OB:ROGS/explorer/total_rev)
+- Rogaland Sparebank (OSL:ROGS) Financials Overview : 1 day ago · Financials overview for Rogaland Sparebank (OSL:ROGS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/ROGS/financials/)

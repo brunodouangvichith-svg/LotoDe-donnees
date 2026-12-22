@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Doxee S.p.A. Alternatives & Competitors - G2 : While Doxee S.p.A. is a leading solution in Customer Communications Management Software, it's frequently compared with similar tools that offer different strengths. Customer Communications Management Software is used by teams seeking secure, sophisti (https://www.g2.com/products/doxee-s-p-a/competitors/alternatives)
-- Meilleures alternatives et concurrents de 10 Doxee S.p.A ... - G2 : Recherchez des solutions alternatives à Doxee S.p.A. sur G2, avec de vrais avis d'utilisateurs sur des outils concurrents. D'autres facteurs importants à prendre en compte lors de la recherche d'alternatives à Doxee S.p.A. comprennent fiabilitéetfaci (https://www.g2.com/fr/products/doxee-s-p-a/competitors/alternatives)
-- Top Doxee Competitors and Alternatives  Craft.co : Doxee's main competitors include Undabot, 21TORR, Hint and BRMi. Compare Doxee to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/doxee-inc/competitors)
-- Investor Relations  Doxee : Financial reports, governance and key information for Doxee investors. (https://doxee.com/investors/investor-relations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Doxee : Access official Doxee financial reports with insights and analysis on company performance and results. (https://doxee.com/investors/investor-relations/financial-reports/)
-- DOXEE Group - Consolidated Annual Report at December 31, 2025 : The Doxee Platform® product is also an efficient choice from a financial perspective, due to its value proposition able to improve operating efficacy, enhance the relationship with the final customer and reduce risk, through consolidation of the appl (https://doxee.com/wp-content/uploads/2026/06/DOXEE_GROUP_Consolidated_Annual_Report_31_12_2025_with_Auditors_Report_1.pdf)
-- Doxee 2026 filings — annual reports & disclosures : All 41 regulatory filings released by Doxee in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/doxee/2026/)
 - Résultats entreprise DOXEE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de DOXEE DOX MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDOX/)
+- Doxee Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Doxee investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/doxee/)
+- Doxee Spa (DOX) Revenue - Investing.com UK : We've identified the following companies as similar to Doxee Spa because they operate in a related industry or sector. We also considered size, growth, and various financial metrics to narrow... (https://uk.investing.com/pro/BIT:DOX/explorer/total_rev)

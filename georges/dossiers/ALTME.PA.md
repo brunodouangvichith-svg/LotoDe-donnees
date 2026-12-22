@@ -52,11 +52,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- TME Pharma N.V. : secteur d’activité, comparables et ... : TME Pharma N.V. et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum TME Pharma N.V. fait partie du secteur Produits pharmaceutiques et biotechnologies, qui regroupe 63 sociétés cotées suivi (https://www.abcbourse.com/marches/secteur/ALTMEp)
-- TME PHARMA Cours Action ALTME, Cotation Bourse ... - Boursorama : Le cours de l'action TME PHARMA ALTME en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALTME/)
-- TME Pharma N.V. : Comparaison sectorielle par Notation ... : Comparaison sectorielle TME Pharma N.V. Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles ALTME:EPA (https://www.zonebourse.com/cours/action/TME-PHARMA-N-V-31472058/secteur-notations/)
-- Analyse comparative pour TME Pharma NV. Comparez la ... : Comprenez rapidement comment les performances financières de TME Pharma NV se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la performance du cours de l'action, la rotation des stocks et p (https://fr.investing.com/pro/ENXTPA:ALTME/compare/DB:NVV1,ENXTPA:TNG,NYSEAM:CVR,ENXTPA:ALVIO,ENXTBR:CYAD,ENXTPA:ABVX)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- TME PHARMA PUBLIE SES RESULTATS FINANCIERS ANNUELS ET SON ... : Cette prolongation de la trésorerie lui permet de rester disponible jusqu'au deuxième trimestre 2027, compte tenu du niveau d'activité actuel. Comme les années précédentes, TME Pharma n'a généré aucun chiffre d'affaires. (https://www.tmepharma.com/downloads/pressrel/2026-04-30_TME_Pharma_publishes_its_annual_financial_results_and_annual_report_2025_FR.pdf)
+- Comptes et résultats TME Pharma : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de TME Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tme-pharma-NL0015000YE1-comptes.html)
+- TME Pharma Annual Report 2024 : Management of TME Pharma N.V. (in the following also referred to as the “Company”) and its controlled subsidiaries (the “Group”) hereby presents its consolidated and company financial statements for the financial year ended on 31 December 2024. (https://www.tmepharma.com/downloads/investor/2024_TME_Pharma_NV_Annual_Report.pdf)
+- TME Pharma N.V. 2026 filings — annual reports & disclosures : All 36 regulatory filings released by TME Pharma N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tme-pharma-nv/2026/)

@@ -61,14 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nextensa, the reliable investor and property developer : We are Nextensa, a pioneering property investor and developer. With our innovative projects on sustainable markets, we generate added value and constant returns for all the stakeholders. We anticipate trends so as to create inspiring and sustainable  (https://www.nextensa.eu/en/)
 - Nextensa SA (0NUT) Comparaison des Concurrents Déclarés ... : Sep 21, 2026 · Nextensa SA (0NUT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NUT/concurrents)
+- Nextensa SA (0NUT) Publicly Disclosed Competitors ... - ADVFN : Nextensa SA (0NUT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0NUT/competitors)
 - Nextensa SA : Comparaison Sectorielle (Autres sociétés de ... : Comparaison sectorielle Nextensa SA Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles NEXTA:EBR (https://www.zonebourse.com/cours/action/NEXTENSA-SA-5965/secteur-consensus/)
-- Nextensa’s group structureNextensa NV/SA (EBR:NEXTA) Revenue - Stock AnalysisNextensa NV/SA (EBR:NEXTA) Stock Price, Cha : Find out about the structure and main shareholders of the Nextensa group. 11 hours ago · Nextensa NV/SA had revenue of 29.62M EUR in the half year ending June 30, 2026, a decrease of 54.50%. This brings the company's total for the last twelve months  (https://www.nextensa.eu/en/about-nextensa/group-structure)
+- Nextensa, the reliable investor and property developer : As a developer, Nextensa is primarily active in shaping large urban developments. At Tour & Taxis (development of over 350,000 m²) in Brussels, Nextensa is building a mixed real estate portfolio consisting of a revaluation of iconic buildings and new (https://www.nextensa.eu/en/)
 
 ## Recherche web : résultats et perspectives
 
-- Nextensa’s financial and sustainability reports  Nextensa : Want to invest? Consult Nextensa’s detailed financial and sustainability reports. (https://www.nextensa.eu/en/investing-in-nextensa/publications)
+- Nextensa’s financial and sustainability reports  Nextensa : Consult Nextensa’s detailed financial and sustainability reports. (https://www.nextensa.eu/en/investing-in-nextensa/publications)
 - Nextensa: results presentations : Feb 12, 2026 · Before investing, consult the presentations of Nextensa’s results. (https://www.nextensa.eu/en/investing-in-nextensa/presentations)
 - Comptes et résultats Nextensa : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Nextensa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nextensa-BE0003770840-comptes.html)
 - Chiffre d'affaires et résultat Nextensa, comptes détaillés ... : Nov 20, 2026 · Consultez les comptes détaillés de la société Nextensa. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/nextensa-BE0003770840,BE.html)

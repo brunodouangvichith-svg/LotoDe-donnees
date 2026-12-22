@@ -64,8 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Robertet SA (RBT) Comparaison des Concurrents Déclarés ... : Robertet SA (RBT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/robertet-RBT/concurrents)
+- Robertet : secteur d’activité, comparables et performances ...Informations financières - RobertetRapport en bref - Rober : Robertet et son secteur Produits chimiques : comparaison avec 12 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Le Groupe Robertet réalise en 2025 une performance de haut niveau grâce à chacune de ses di (https://www.abcbourse.com/marches/secteur/RBTp)
+- Informations financières - Robertet : Le Groupe Robertet réalise en 2025 une performance de haut niveau grâce à chacune de ses divisions et chacune de ses régions, en particulier dans les nouveaux marchés comme l’Asie, l’Amérique Latine et le Moyen-Orient. (https://www.robertet.com/informations-financieres/)
+- Robertet : chiffres clés et profil de la société : Son positionnement se distingue par une forte spécialisation dans les ingrédients naturels, un modèle intégré et un actionnariat familial indépendant. Ses concurrents directs sont notamment Givaudan, IFF, dsm-firmenich, Symrise et Mane. (https://www.abcbourse.com/analyses/chiffres/RBTp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Publications financières réglementées - Robertet : Jan 1, 2026 · Robertet Groupe : Forte croissance organique et amélioration de la rentabilité 2025 09/04/2026 à 18:00 (https://www.robertet.com/informations-financieres/publications-financieres-reglementees/)
+- 2025 RAPPORT ANNUEL - robertet.com : LE MOT DU PRÉSIDENT Au regard d'un contexte économique mondial instable, l'année 2025 a été d'autant plus remarquable. Nos résultats, en chiffre d'affaires comme en rentabilité, sont parfaitement en ligne avec nos objectifs Robertet 2030. (https://www.robertet.com/wp-content/uploads/2026/04/Robertet-RADC-2025-FR.pdf)
+- Comptes et résultats Robertet : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Robertet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/robertet-FR0000039091-comptes.html)
+- Société ROBERTET SA : Chiffre d'affaires, statuts, extrait d ... : La liste des points ajoutés à l’ordre du jour et le texte des projets de résolution seront publiés sur le site internet de la Société (www.robertet.com), conformément à l’article R. 22-10-23 du Code de Commerce. (https://www.pappers.fr/entreprise/robertet-sa-415750660)

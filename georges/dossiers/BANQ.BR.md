@@ -10,7 +10,7 @@
 - Effectif : 632
 - Devise : EUR
 - Capitalisation : 18,570,828
-- PER (prévu) : -1.6393442
+- PER (prévu) : -1.4018561
 - Cours / valeur comptable : 0.21017234
 - Marge nette : -69.8%
 - Marge opérationnelle : -63.4%
@@ -63,14 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Banqup Group SA : Comparaison sectorielle de la santé ... : Aug 24, 2026 · Comparaison sectorielle Banqup Group SA Logiciels - Autres (Technologie) - Performances sectorielles UPGb: (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112942438/secteur-finances/)
-- Banqup Group SA: Actionnaires Dirigeants et Profil Société ... : Jul 22, 2020 · Depuis 2001, Banqup Group SA accompagne les entreprises dans la rationalisation de leurs transactions commerciales. Aujourd'hui, le groupe constitue une plateforme numérique axée sur la ... (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112637613/societe/)
+- Banqup Group SA, BANQ:BRU profile - FT.com - Financial Times : 23 hours ago · Banqup Group SA, formerly Unifiedpost Group SA, is a Belgium-based company. The Company is predominantly engaged in providing cloud software solutions for digitizing and optimizing administrative and financial processes for companies,  (https://markets.ft.com/data/equities/tearsheet/profile?s=BANQ:BRU)
+- Banqup Group SA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banqup Group SA Logiciels - Autres (Technologie) - Performances sectorielles 60Z: (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-113170590/secteur-notations/)
+- Banqup Group SA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banqup Group SA Logiciels - Autres (Technologie) - Performances sectorielles BANQ:EBR (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112637613/secteur-notations/)
 - Analyse BNP Paribas Entreprises de la part de marché pour ... : Voir les performances de BNP Paribas Entreprises en novembre 2026, analyser l'état des actions et la situation financière de BNP Paribas Entreprises, découvrir les principaux concurrents de BNP Paribas Entreprises, son empreinte numérique et bien plu (https://www.similarweb.com/fr/company/banqueentreprise.bnpparibas/)
-- Données financières Banqup Group SA (BANQ.BR) : Consultez les données financières de Banqup Group SA (BANQ.BR) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/banq-banqup-group/finances)
 
 ## Recherche web : résultats et perspectives
 
-- Banqup Group SA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Banqup Group SA de 2020 à 2025-h1 (https://companiesmarketcap.com/fr/banqup-group-sa/rapports-annuels/)
+- Banqup Group SA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💳 Services financiers Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/banqup-group-sa/rapports-annuels/)
 - Comptes et résultats Banqup : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Banqup : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/unifiedpost-group-BE0974371032-comptes.html)
 - Bilans de Banqup Group 2008–2023 – BCE 0886.277.617 : Oct 29, 2026 · Comptes annuels de Banqup Group (BCE 0886.277.617) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 21,7 M€ en 2023. (https://be.welipro.com/c/upm-50509016/comptes)
-- Banqup Group : bilans, chiffre d'affaires, TVA 0886.277.617 : Nov 27, 2026 · Banqup Group, consultant en gestion à La Hulpe. N° d'entreprise 0886.277.617, assujetti à la TVA. Chiffre d'affaires 21,7 M€ en 2023. (https://be.welipro.com/c/upm-50509016)
+- BANQ.BE  Banqup Group S.A. Financial Statements - WSJ : Banqup Group S.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BANQ.BE financial statements in full. (https://www.wsj.com/market-data/quotes/BE/XBRU/BANQ/financials)

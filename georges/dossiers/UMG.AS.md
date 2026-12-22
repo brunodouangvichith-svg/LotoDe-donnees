@@ -10,7 +10,7 @@
 - Devise : EUR
 - Capitalisation : 32,547,612,672
 - PER (12 mois) : 100.55556
-- PER (prévu) : 16.476265
+- PER (prévu) : 16.42513
 - Cours / valeur comptable : 9.05
 - Marge nette : 2.5%
 - Marge opérationnelle : 16.1%
@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Universal Music Group NV (UMG) Comparaison des Concurrents ... : Universal Music Group NV (UMG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/universal-music-group-nv-UMG/concurrents)
+- Universal Music Group N.V. (UMGNF) Stock Competitors ...Universal Music Group NV (ENXTAM:UMG) Market CapUniversal Music  : Universal Music Group N.V. (UMGNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... 6 days ago · We've identified the following companies as similar to Universal Musi (https://seekingalpha.com/symbol/UMGNF/peers/comparison)
+- Universal Music Group NV (ENXTAM:UMG) Market Cap : 6 days ago · We've identified the following companies as similar to Universal Music Group NV because they operate in a related industry or sector. We also considered size, growth, and various... (https://www.investing.com/pro/ENXTAM:UMG/explorer/marketcap)
+- Universal Music Group N.V. (UMG) Stock Price Today - WSJUniversal Music Group NV (PK) (UMGNF) Comparaison des ...About U : View the latest Universal Music Group N.V. (UMG) stock price, news, historical charts, analyst ratings and financial information from WSJ. Universal Music Group NV (PK) (UMGNF) comparaison des indicateurs - comparez les concurrents par capitalisation (https://www.wsj.com/market-data/quotes/NL/UMG)
 
 ## Recherche web : résultats et perspectives
 
 - Reports  Universal Music Group : Universal Music Group is the world’s leading music company. (https://investors.universalmusic.com/reports/)
-- Universal Music Group (UMG) : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Universal Music Group (UMG) : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/umg-NL0015000IY2-comptes.html)
-- Universal Music Group : Mar 5, 2026 · Universal Music Group N.V. (“UMG” or “the Company”) today announced its financial results for the fourth quarter and full year ended December 31, 2025. “2025 was another standout year for UMG; creatively, commercially, and strategically (https://www.universalmusic.com/universal-music-group-n-v-reports-financial-results-for-the-fourth-quarter-and-full-year-ended-december-31-2025)
-- Universal Music Group : Mar 6, 2025 · Revenue of €3,439 million increased 7.2% year-over-year, or 7.9% in constant currency, driven by growth across all segments. Excluding items impacting comparability detailed below, revenue grew 6.1% in constant currency. Recorded Music  (https://www.universalmusic.com/universal-music-group-n-v-reports-financial-results-for-the-fourth-quarter-and-full-year-ended-december-31-2024)
+- AS:UMG Financials  Universal Music Group NV - Investing.com : Find the Universal Music financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including... (https://www.investing.com/equities/universal-music-nv-financial-summary)
+- Universal Music Group (UMG) : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Universal Music Group (UMG) : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/umg-NL0015000IY2-comptes.html)
+- Universal Music Group N.V. Investor Relations — Annual ... : Dec 31, 2025 · Universal Music Group N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/universal-music-group-nv/)

@@ -54,14 +54,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Banca Sistema S.p.A ... : Voir les performances de Banca Sistema S.p.A en octobre 2026, analyser l'état des actions et la situation financière de Banca Sistema S.p.A, découvrir les principaux concurrents de Banca Sistema S.p.A, son empreinte numérique et bien plus encore - Cl (https://www.similarweb.com/fr/company/bancasistema.it/)
-- Banca Sistema S.p.A. : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Banca Sistema S.p.A. Banques commerciales (Services Financiers) - Performances sectorielles B2S:FRA (https://www.zonebourse.com/cours/action/BANCA-SISTEMA-S-P-A-45013480/secteur-consensus/)
-- Banca Sistema S.p.a. (Italy) - Bank Profile - TheBanks.euBanca Sistema - 2026 Company Profile & Competitors - TracxnBanc : Learn about Banca Sistema S.p.a. (Italy), specializing in universal banking. Explore its financial positions, market share, deposit guarantee, bank identifiers ... Mar 3, 2026 · Banca Sistema - About the company Banca Sistema is an acquired company b (https://thebanks.eu/banks/15676)
-- Banca Sistema - 2026 Company Profile & Competitors - Tracxn : Mar 3, 2026 · Banca Sistema - About the company Banca Sistema is an acquired company based in Milan (Italy), founded in 2011. It operates as a Commercial bank. The company has 102 active competitors, including 1 funded and 23 that have exited. Its to (https://tracxn.com/d/companies/bancasistema/__Sqk5txj-KdKVmx2wXvC_OlmVNsJ7p1SjVpa8pXQ24t8)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - RESULTS AND PRESENTATIONS - Results  Banca Sistema : May 14, 2026 · 2012 Banca Sistema (https://www.bancasistema.it/results)
 - RISULTATI E PRESENTAZIONI - risultati  Banca Sistema : May 14, 2026 · 2011 Banca Sistema (https://www.bancasistema.it/risultati)
 - Banca Sistema S.p.A. - Annual Reports - CompaniesMarketCap.com : Banca Sistema S.p.A. Annual Reports from 2011 to 2025 (https://companiesmarketcap.com/banca-sistema-spa/annual-reports/)
-- Banca Sistema 2026 filings — annual reports & disclosures : All 125 regulatory filings released by Banca Sistema in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/banca-sistema/2026/)
+- Banca Sistema -Annual Report 2025 (IT, Sep 11, 2026) : Sep 11, 2026 · In data 16 gennaio 2026 CF+ S.p.A. ("Banca CF+" o l"Offerente") ha reso noto e pubblicato il documento di offerta e il prospetto informativo relativo all'offerta pubblica di acquisto e di scambio volontaria totalitaria sulle azioni ord (https://financialfilings.com/filings/banca-sistema/annual-report/2026/59784447/)
