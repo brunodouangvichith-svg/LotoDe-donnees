@@ -10,7 +10,7 @@
 - Effectif : 531
 - Devise : EUR
 - Capitalisation : 91,000,000
-- PER (12 mois) : 16.455696
+- PER (12 mois) : 17.473118
 - Cours / valeur comptable : 0.5248859
 - Marge nette : 5.4%
 - Marge opérationnelle : 8.4%
@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Téléverbier (EPA:TVRB) Stock Price, Chart & NewsCompare Televerbier (TVRB) vs. Competitors - TipRanksDonnées Financières : 5 days ago · Get the latest Téléverbier SA (EPA:TVRB) stock price quote with financials, statistics, dividends, charts, historical data and more. Find Televerbier Stock competitors. Compare other Stocks that are similar to TVRB in performance, differ (https://stockanalysis.com/quote/epa/TVRB/)
 - Téléverbier – Rapport d'activité 2024 – 2025 : Téléverbier place la formation au cœur de sa stratégie de développement des compétences et de performance collective. Depuis 2022, des formations en leadership et conduite d’équipes sont proposées aux cadres. (https://rapportannuel.televerbier.ch/)
-- Ventes de smartphones dans le monde : Quels sont les part de ... : May 18, 2026 · Dans ce rapport, nous analysons les parts de marché des principaux fabricants de smartphones en 2025. Les fabricants étudiés incluent Apple, Samsung, Xiaomi, Vivo et OPPO. Pour établir les classements des vendeurs de smartphones, nous  (https://www.eco-conscient.com/art-714-quels-sont-les-parts-de-marche-des-fabricants-de-smartphone-apple-rim-htc-samsung-nokia.html)
+- Accueil - Portail des marchés publics : 1 day ago · Elle permet aux entreprises de consulter et répondre aux consultations émanant des services de l'Etat en administration centrale et en services déconcentrés, des établissements publics de l'Etat et des organismes, des autorités publiques  (https://www.marches-publics.gouv.fr/)
 - Données Financières EPA: TLVB  Récapitulatif financier ... : Consultez la situation financière de l'action Téléverbier SA ainsi que le résumé des Données Financières de TLVB dans le marché financier. (https://fr.investing.com/equities/televerbier-sa-financial-summary)
-- Résultats entreprise TELEVERBIER, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTVRB/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Televerbier : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Televerbier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/televerbier-CH0008175645-comptes.html)
 - Téléverbier – Rapport d'activité 2024 – 2025 : Téléverbier place la formation au cœur de sa stratégie de développement des compétences et de performance collective. Depuis 2022, des formations en leadership et conduite d’équipes sont proposées aux cadres. (https://rapportannuel.televerbier.ch/)
-- Finances – Téléverbier – Rapport d'activité 2024 – 2025 : Téléverbier – Rapport d'activité 2024 – 2025 - 2024-2025 Quelques mots sur la saison actuelle (2023-2024) Nous avons ouvert notre domaine skiable entre le lac des Vaux et les Ruinettes dès le 10 novembre 2023, grâce aux chutes de neige précoces. Aprè (https://rapportannuel.televerbier.ch/finances/)
-- Téléverbier affiche une croissance de 20,6% de son chiffre d ... : Feb 26, 2026 · Téléverbier affiche une croissance de 20,6% de son chiffre d'affaires sur l'exercice 2024-2025 Le groupe suisse de remontées mécaniques a présenté jeudi ses résultats consolidés pour l'exercice clos au 31 octobre 2025, marqués par une  (https://www.ideal-investisseur.fr/actions-b/tlverbier-affiche-une-croissance-de-206-de-son-chiffre-daffaires-sur-lexercice-20242025/14653.html)
+- Rapport annuel Téléverbier OK 2008 : Résultats et perspectives au beau fixe En poursuivant sa politique d’investissement, notamment dans les infrastructures de restauration et de transport, Téléverbier maintient son cap et ses objectifs. La société confirme son ambition de rendre la mon (https://rapportannuel.televerbier.ch/wp-content/uploads/2024/03/Televerbier-RA2023-20240301-WEB.pdf)
+- Résultats entreprise TELEVERBIER, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTVRB/)

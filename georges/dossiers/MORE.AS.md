@@ -61,10 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- All subsidiary companies of the Morefield Group N.V. group ... : Find the group structure chart of Morefield Group N.V., with the list of companies belonging to the same group as Morefield Group N.V., as well as the executives of each private and listed company. (https://www.marketscreener.com/quote/stock/MOREFIELD-GROUP-N-V-53979748/company-group/)
 - Morefield Group NV : Sep 3, 2026 · Informatie over de (buitengewone) aandeelhoudersvergaderingen van Morefield Group NV, inclusief agenda, besluitvorming en notulen voor aandeelhouders. (https://www.morefieldgroup.nl/)
 - Company Morefield Group N.V. - MarketScreener.com : Feb 7, 2011 · Morefield Group N.V.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Amsterdam: MORE ... (https://www.marketscreener.com/quote/stock/MOREFIELD-GROUP-N-V-53979748/company/)
-- All subsidiary companies of the Morefield Group N.V. group ... : Find the group structure chart of Morefield Group N.V., with the list of companies belonging to the same group as Morefield Group N.V., as well as the executives of each private and listed company. (https://www.marketscreener.com/quote/stock/MOREFIELD-GROUP-N-V-53979748/company-group/)
-- Morefield Group NV, MORE:AEX profile - FT.com : 4 days ago · Morefield Group NV (MORE:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MORE:AEX)
+- Financiële agenda – Morefield Group NV : Jun 15, 2026 · Financiële agenda Volg alle belangrijke ontwikkelingen binnen Morefield Group en blijf op de hoogte van strategische keuzes, nieuwe initiatieven, groeiambities en marktveranderingen. (https://www.morefieldgroup.nl/financiele-agenda/)
 
 ## Recherche web : résultats et perspectives
 

@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 25
 - Devise : EUR
-- Capitalisation : 42,744,488
-- PER (12 mois) : 22.166668
+- Capitalisation : 42,772,564
+- PER (12 mois) : 20.46154
 - Cours / valeur comptable : 5.6000004
 - Marge nette : 17.8%
 - Marge opérationnelle : 13.5%
@@ -61,11 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ABL Texcell Diagnostics recense 59 partenaires B2B dans 51 ... : Dec 14, 2026 · ABL Texcell Diagnostics indique avoir constitué, au 9 décembre 2026, un réseau commercial B2B couvrant 59 partenaires dans 51 pays et territoires, répartis… (https://www.abcbourse.com/marches/abl-texcell-diagnostics-recense-59-partenaires-b2b-dans-51-pays-au-9-decembre-20_707603)
-- ABL Texcell Diagnostics SA conclut des accords de ... : Dec 14, 2026 · ABL Texcell Diagnostics SA a mis en avant la portée internationale du réseau commercial interentreprises qu’elle a constitué au fil des années afin de soutenir, entre autres, ses gammes ... (https://www.zonebourse.com/actualite-bourse/abl-texcell-diagnostics-sa-conclut-des-accords-de-distribution-avec-59-partenaires-interentreprises-ce7959dad98afe2c)
-- ABL Texcell Diagnostics : près de 60 partenaires B2B sur plus ... : Dec 14, 2026 · Conseils et cours de l'action ABL Texcell Diagnostics (ex-ABL Diagnostics) - ABLD - FR001400AHX6. Retrouvez nos infos exclusives, l'historique de cotation. (https://www.boursier.com/actions/actualites/news/abl-texcell-diagnostics-pres-de-60-partenaires-b2b-sur-plus-de-50-pays-et-territoires-1000249.html)
-- ABL Texcell Diagnostics : Comparaison sectorielle par ... : Comparaison sectorielle ABL Texcell Diagnostics Equipement, fournitures et distribution médicale - Autres (Santé) - Performances sectorielles ABLD:EPA (https://www.zonebourse.com/cours/action/ABL-TEXCELL-DIAGNOSTICS-5677/secteur-notations/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Société ABL TEXCELL DIAGNOSTICS : Chiffre d'affaires, statuts ... : ABL TEXCELL DIAGNOSTICS à WOIPPY (57140) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/abl-texcell-diagnostics-552064933)
+- Société ABL TEXCELL DIAGNOSTICS à WOIPPY (57140). Chiffre d ... : Nov 27, 2026 · ABL TEXCELL DIAGNOSTICS à WOIPPY (57140). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 552064933 (https://www.societe.com/societe/abl-texcell-diagnostics-552064933.html)
+- Résultats entreprise ABL TEXCEL DIAG, chiffre d'affaires (CA ... : Consultez les données financières de ABL TEXCEL DIAG ABLD Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPABLD/)
+- ABL Texcell Diagnostics relève son objectif de chiffre d'affaires : Oct 1, 2026 · Comparée au chiffre d'affaires 2025, ABL Texcell Diagnostics anticipe désormais une croissance annuelle de chiffre d'affaires comprise entre 94,2% et 101,4% (+76,5% précédemment). (https://bourse.fortuneo.fr/actualites/abl-texcell-diagnostics-releve-son-objectif-de-chiffre-d-affaires-6803174)

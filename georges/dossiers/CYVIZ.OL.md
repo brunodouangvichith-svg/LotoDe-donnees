@@ -61,14 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Cyviz Alternatives, Competitors - CB Insights : Cyviz 's alternatives and competitors See how Cyviz compares to similar products. Cyviz 's top competitors include alphacom, Orbital, and Userful. (https://www.cbinsights.com/company/cyviz/alternatives-competitors)
 - Reports Presentations - Cyviz : May 8, 2026 · With our high-end visualization and unified communication systems, Cyviz control rooms can be used for national intelligence, space programs and other special operations. (https://www.cyviz.com/investor-relations/reports-presentations/)
-- Cyviz AS, CYVIZ:OSL summary - FT.com - Financial Times : Dec 3, 2026 · Latest Cyviz AS (CYVIZ:OSL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=CYVIZ:OSL)
 - Cyviz : Performances sectorielles - Conseil en technologie et ... : Comparaison sectorielle Cyviz Conseil en technologie et services d'externalisation (Technologie) - Performances sectorielles CYVIZ: (https://www.zonebourse.com/cours/action/CYVIZ-116740218/secteur/)
+- Top Cyviz Alternatives, Competitors - CB Insights : Cyviz 's alternatives and competitors See how Cyviz compares to similar products. Cyviz 's top competitors include alphacom, Orbital, and Userful. (https://www.cbinsights.com/company/cyviz/alternatives-competitors)
+- Meilleures alternatives et concurrents de 10 Cyviz en ... - G2 : Les meilleures alternatives à Cyviz en Décembre 2026 : NinjaOneetTeamVieweretZoho Desk. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/cyviz-cyviz/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 
-- Reports Presentations - Cyviz : May 8, 2026 · With our high-end visualization and unified communication systems, Cyviz control rooms can be used for national intelligence, space programs and other special operations. (https://www.cyviz.com/investor-relations/reports-presentations/)
 - ANNUAL REPORT 2025 - cyviz.com : The technology and platform provider serves global enterprises and governments with the highest requirements for usability, security, and quality. The cross-platform experience Cyviz delivers to manage and control systems and resources across the ent (https://www.cyviz.com/wp-content/uploads/2026/05/Cyviz-Annual-Report-2025.pdf)
+- Reports Presentations - Cyviz : May 8, 2026 · With our high-end visualization and unified communication systems, Cyviz control rooms can be used for national intelligence, space programs and other special operations. (https://www.cyviz.com/investor-relations/reports-presentations/)
 - Cyviz AS 2026 filings — annual reports & disclosures : All 83 regulatory filings released by Cyviz AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cyviz-as/2026/)
-- Cyviz AS (OSL:CYVIZ) Revenue - Stock Analysis : 10 hours ago · Current and historical revenue information for Cyviz AS (OSL:CYVIZ) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/CYVIZ/revenue/)
+- Cyviz AS (OSL:CYVIZ) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for Cyviz AS (OSL:CYVIZ) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/CYVIZ/revenue/)

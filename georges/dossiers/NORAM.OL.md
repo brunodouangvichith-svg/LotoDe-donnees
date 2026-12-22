@@ -61,8 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Les marques concurrente de Noram Drilling AS : La marque Noram Drilling AS, fondée en (Norvège), a 254 marques concurrentes. Noram Drilling AS est une marque de la société Noram Drilling AS, cotée à la bourse de Francfort. Le code ISIN de Noram Drilling AS (numéro mondial de société cotée) est NO (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-noram-drilling-as-40000036183-no0010360019/marques-concurrentes/)
+- Action NorAm Drilling  Cours NORAM Bourse Oslo Bors - ZonebourseNorAm Drilling: Sector Comparison (Other Oil & Gas Drill : Nov 25, 2026 · NorAm Drilling: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action NorAm Drilling  NORAM  NO0010360019  Oslo Bors May. 27 NorAm Drilling AS Reports Earnings Resu (https://www.zonebourse.com/cours/action/NORAM-DRILLING-144912234/)
+- NorAm Drilling: Sector Comparison (Other Oil & Gas Drilling ... : May. 27 NorAm Drilling AS Reports Earnings Results for the First Quarter Ended March 31, 2026 CI ... (https://www.marketscreener.com/quote/stock/NORAM-DRILLING-144912234/sector-consensus/)
+- Noram Drilling AS, NORAM:OSL profile - FT.com : 1 day ago · Noram Drilling AS (NORAM:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NORAM:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ANNUAL REPORT 2025 NORAM DRILLING AS : NorAm Drilling AS owns 100% of NorAm Drilling Company, a Texas corporation (collectively referred to as “NorAm” or the “Company” herein). NorAm owns and operates a quality rig portfolio of “super spec” advanced high-end AC driven rigs tailored for th (https://noramdrilling.com/wp-content/uploads/2026/05/NorAm-Annual-Report-2025.pdf)
+- Investor Relations – NorAm Drilling : May 15, 2026 · NorAm Drilling AS – Monthly rig update and key information for September 2026 September 14, 2026 Read More » (https://noramdrilling.com/index.php/investor-relations/)
+- NorAm Drilling AS 2026 filings — annual reports & disclosures : All 86 regulatory filings released by NorAm Drilling AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/noram-drilling-as/2026/)
+- NorAm Drilling AS (OSL:NORAM) Revenue - Stock Analysis : 1 day ago · NorAm Drilling AS had revenue of $31.55M USD in the quarter ending September 30, 2026, with 31.87% growth. This brings the company's total for the last twelve months to $113.61M, up 12.20% year-over-year. In the year 2025, NorAm Drilling  (https://stockanalysis.com/quote/osl/NORAM/revenue/)

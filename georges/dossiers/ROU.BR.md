@@ -66,11 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Roularta Media Group Nv (0HC8) Comparaison des Concurrents ... : Roularta Media Group Nv (0HC8) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HC8/concurrents)
+- Roularta Media Group Nv (0HC8) Publicly Disclosed ... - ADVFN : Roularta Media Group Nv (0HC8) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0HC8/competitors)
+- Roularta Media Group N.V. (0HC8) Analyse des actions ... : Analysez et comparez les actions Roularta Media Group N.V. (0HC8) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0HC8/industry-analysis)
+- homepage - Roularta : Discover how Roularta Media Group performed in 2025. In the annual report “2025: A year of media with impact”, you’ll find everything about the growth, strategy, and future of one of the largest publishers in the Netherlands and Belgium. (https://www.roularta.com/en/)
 
 ## Recherche web : résultats et perspectives
 
-- financial and regulated information - Roularta : Discover the financial performance and results of Roularta Media Group in our IFRS annual reports, featuring clear and detailed information about our activities, strategy and outcomes. (https://www.roularta.com/en/on-the-stock-market/financial-and-regulated-information/)
-- informations financières et réglementées - Roularta : Découvrez les performances et les résultats financiers de Roularta Media Group dans nos rapports annuels IFRS, avec des informations claires et détaillées sur nos activités, notre stratégie et nos résultats. Dans les rapports statutaires annuels, vou (https://www.roularta.com/fr/sur-la-bourse/informations-financieres-et-reglementees/)
-- ROULARTA MEDIA GROUP NV : Chiffre d'affaires, statuts ...ROULARTA MEDIA GROUP : Chiffre d'affaires, statuts ... - Papper : ROULARTA MEDIA GROUP NV à 8800 ROESELARE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... Jul 30, 2023 · ROULARTA MEDIA GROUP à ROESELARE () : Bilans, statuts, chiffre d'aff (https://www.pappers.fr/entreprise/roularta-media-group-nv-920223823)
-- ROULARTA MEDIA GROUP : Chiffre d'affaires, statuts ... - Pappers : Jul 30, 2023 · ROULARTA MEDIA GROUP à ROESELARE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/roularta-media-group-493174270)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -66,10 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Information by sector - Gefran spa : In addition to cookies that are strictly necessary for the operation of this website, Gefran uses cookies and other tracking tools to personalize content. 
-- Gefran S.p.A.: Connections & Networks - List of connected companies : February 14, 2025 - Gefran Siei Asia Pte Ltd. Electronic Equipment/Instruments · Find companies connected with Gefran S.p.A. through insiders. 
-- Gefran: Revenue, Competitors, Alternatives : Gefran top competitors are QUERCY REFRIGERATION, MK Energies and LIFTOP - Manutention ergonomique and they have annual revenue of $352.3M and 525 employees. 
-- Gefran S.p.A.: Shareholders Board Members Managers and Company Profile  IT0003203947  MarketScreener : The Company's activity is divided into three production areas: Sensors, Automation Components and Drives. GEFRAN S.P.A. 
+- Chiffres par secteur - Gefran s.p.a. : Gefran - Beyond Technology Contacts Giovanna Franceschetti Chargé (e) de relations investisseurs Contacts Téléphone +39 030 9888 1 (https://www.gefran.fr/indicateurs-financiers/chiffres-par-secteur/)
+- Gefran S.p.A. : Comparaison Sectorielle (Composants ... : Comparaison sectorielle Gefran S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles GF7:FRA (https://www.zonebourse.com/cours/action/GEFRAN-S-P-A-45013422/secteur-consensus/)
+- Top Gefran Alternatives, Competitors - CB Insights : Gefran 's alternatives and competitors See how Gefran compares to similar products. Gefran 's top competitors include Zerynth, Eurotherm, and Zensor. (https://www.cbinsights.com/company/gefran/alternatives-competitors)
+- Information by sector - Gefran spa : Dec 31, 2024 · Gefran - Beyond Technology Subscribe to the Mail Alert, to receive Gefran's latest financial news. Sign up (https://www.gefran.com/key-financials/information-by-sector/)
 
 ## Recherche web : résultats et perspectives
 

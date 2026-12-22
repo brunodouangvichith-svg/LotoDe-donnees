@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Iniziative Bresciane : Iniziative Bresciane S.p.a. opera dal 1996 nella produzione di energia elettrica da fonti rinnovabili. Specializzata in impianti idroelettrici di medie e piccole dimensioni, la società progetta, costruisce e gestisce impianti in varie province italia (https://www.iniziativebrescianespa.it/)
+- Secteur Iniziative Bresciane S.p.A. - Zonebourse.com : 23/10 Iniziative Bresciane : Anna Zampedrini, nouvelle responsable des relations avec les investisseurs AN ... (https://www.zonebourse.com/cours/action/INIZIATIVE-BRESCIANE-S-P--16917576/secteur/)
+- INIZIATIVE BRESCIANE INBRE SPA Company Profile  BRENO ...Iniziative Bresciane S.p.A.: Target Price Consensus and ...IB.I : Find company research, competitor information, contact details & financial data for INIZIATIVE BRESCIANE INBRE SPA of BRENO, BRESCIA. Get the latest business insights from Dun & Bradstreet. Nov 27, 2026 · Iniziative Bresciane S.p.A. analysts consensu (https://www.dnb.com/business-directory/company-profiles.iniziative_bresciane_inbre_spa.74851479c111c7c823a19de31494001e.html)
+- Iniziative Bresciane S.p.A.: Target Price Consensus and ... : Nov 27, 2026 · Iniziative Bresciane S.p.A. analysts consensus, targets, ratings and recommendations  Borsa Italiana: IB  Borsa Italiana (https://www.marketscreener.com/quote/stock/INIZIATIVE-BRESCIANE-S-P--16917576/consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Iniziative Bresciane 2026 filings — annual reports ... : All 22 regulatory filings released by Iniziative Bresciane in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/iniziative-bresciane/2026/)
-- Iniziative Bresciane 2025 filings — annual reports ... : All 43 regulatory filings released by Iniziative Bresciane in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/iniziative-bresciane/2025/)
 - Iniziative Bresciane S.p.a. : Gli Azionisti di Iniziative Bresciane - INBRE - S.p.A. (la “Società”) sono convocati in Assemblea, in sede ordinaria e straordinaria, presso la sede della Società a Breno (BS), in Piazza Vittoria n.19, il giorno 29 aprile 2025, alle ore 15.00, in pri (https://www.iniziativebrescianespa.it/file/2bd05bc1e40e1296ea45cfdbdeed42f1117f3190a7d10d9e36596f50f12b5bba)
-- Iniziative Bresciane : Iniziative Bresciane S.p.a. opera dal 1996 nella produzione di energia elettrica da fonti rinnovabili. Specializzata in impianti idroelettrici di medie e piccole dimensioni, la società progetta, costruisce e gestisce impianti in varie province italia (https://www.iniziativebrescianespa.it/)
+- Iniziative Bresciane 2025 filings — annual reports ... : All 43 regulatory filings released by Iniziative Bresciane in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/iniziative-bresciane/2025/)
+- Documenti Societari Iniziative Bresciane - Borsa Italiana : Sep 22, 2026 · Bilanci - Semestrali - Trimestrali - Statuti Iniziative Bresciane Sei in: Home page › Azioni › Listino A-Z › Iniziative Bresciane (https://www.borsaitaliana.it/borsa/azioni/elenco-completo-documenti-societari.html?isin=IT0005037905)

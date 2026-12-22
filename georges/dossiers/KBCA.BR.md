@@ -9,7 +9,7 @@
 - Pays : Belgium
 - Devise : EUR
 - Capitalisation : 6,592,213,504
-- PER (12 mois) : 16.589148
+- PER (12 mois) : 16.68616
 - PER (prévu) : 18.329763
 - Cours / valeur comptable : 1.8386459
 - Marge nette : 0.0%
@@ -53,14 +53,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- KBC Ancora SA: Objectif de Cours et Consensus des Analystes ... : 1 day ago · KBC Ancora SA: Evolution du consensus et de l'objectif de cours des analystes Action KBC Ancora SA  KBCA  BE0003867844  Euronext Bruxelles (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-53036/consensus/)
-- KBC Ancora SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle KBC Ancora SA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles KB9: (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-50915800/secteur-valorisation/)
-- KBC Ancora : Aug 8, 2021 · KBC Ancora est, aux côtés de Cera, un actionnaire clé de KBC Groupe qui investit de cette manière dans la création de valeur durable à long terme. Découvrez notre mission, structure et stratégie. (https://www.kbcancora.be/fr/)
-- KBC Ancora : KBC Ancora, together with Cera, is a core shareholder of KBC Group, investing in sustainable long-term value. Discover our mission, structure, and strategy. (https://www.kbcancora.be/en/)
+- KBC Ancora (EBR:KBCA) Stock Price, Chart & News : 1 day ago · Get the latest KBC Ancora SA (EBR:KBCA) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/ebr/KBCA/)
+- KBC Ancora SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle KBC Ancora SA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles KBCA:EBR (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-53036/secteur-valorisation/)
+- KBC Groupe ou KBC Ancora : quelle action préférer - Testachats : May 8, 2026 · Nous préférons donc KBC Ancora et changeons de conseil pour son action. Nous conseillons à présent d’acheter. Mais si vous possédez des actions KBC Groupe, vous pouvez les conserver. Gardez cependant à l’esprit que le secteur reste asse (https://www.test-achats.be/invest/investir/actions/articles/2026/05/kbc-groupe-ancora-comparaison)
+- KBC Ancora SA Stock (KBCA) - Quote Euronext Bruxelles ... : Dec 11, 2026 · KBC Ancora SA is a listed company which holds 18.6% of the shares in KBC Groupe and which together with Cera, MRBB and the Other Permanent Shareholders is responsible for the shareholder stability and further development of KBC Groupe. (https://www.marketscreener.com/quote/stock/KBC-ANCORA-SA-53036/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - KBC Ancora : Annual Report KBC Ancora 2025/2026 (pdf) Annual Report KBC Ancora 2025/2026 (xHTML) ... (https://www.kbcancora.be/en/financiele-informatie/jaarverslagen)
-- Financial results - KBC AncoraComptes et résultats KBC Ancora : chiffre d'affaires ...Bilans de KBC ANCORA 2008–2025 – B : KBC Ancora’s operating expenses break down into costs relating exclusively to KBC Ancora, such as costs incurred in connection with financial services, costs in relation to stock market listing, costs in connection with management activities and cost (https://www.kbcancora.be/en/financiele-informatie/financiele-resultaten)
+- Financial results - KBC AncoraComptes et résultats KBC Ancora : chiffre d'affaires ...KBC Ancora Annual Report FY2026 -  : KBC Ancora’s operating expenses break down into costs relating exclusively to KBC Ancora, such as costs incurred in connection with financial services, costs in relation to stock market listing, costs in connection with management activities and cost (https://www.kbcancora.be/en/financiele-informatie/financiele-resultaten)
 - Comptes et résultats KBC Ancora : chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS de KBC Ancora : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/kbc-ancora-BE0003867844-comptes.html)
-- Bilans de KBC ANCORA 2008–2025 – BCE 0464.965.639 : Comptes annuels de KBC ANCORA (BCE 0464.965.639) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 6 778 € en 2025. (https://be.welipro.com/c/kbc-ancora-85534002/comptes)
+- KBC Ancora Annual Report FY2026 - Rapport financier annuel (FR) : Sep 29, 2026 · KBC Ancora SA (KBCA · BE0003867844) Annual Report FY2026 (FR), published Sept. 29, 2026. "Rapport financier annuel" (https://financialfilings.com/filings/kbc-ancora-sa/annual-report/2026/64339555/)

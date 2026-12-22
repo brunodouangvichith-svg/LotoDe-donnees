@@ -10,7 +10,7 @@
 - Effectif : 6,775
 - Devise : EUR
 - Capitalisation : 1,316,266,624
-- PER (12 mois) : 16.271029
+- PER (12 mois) : 16.455578
 - PER (prévu) : 10.202838
 - Cours / valeur comptable : 2.8635812
 - Marge nette : 2.0%
@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SeSa SpA - 2026 Company Profile & Team - Tracxn : Oct 15, 2026 · Explore SeSa SpA's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/sesa-spa/__AR-ajf4OkVWpswWp4tC5DgGHnPQPDvkwe-i43-X0K4k)
+- SeSa S.p.A.: Innovative Technological and Digital Solutions : SeSa is the reference operator in Italy in technological and digital innovation, supporting the partners and client companies in their global and international challenges. (https://www.sesa.it/en/)
+- Compare Sesa S.p.A. (SES) vs. Competitors - TipRanks : Find Sesa S.p.A. Stock competitors. Compare other Stocks that are similar to SES in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:ses/similar-stocks)
+- Sesa SPA (SES) Peers & Similar Stocks Comparison  ADVFN : Sesa SPA (SES) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/SES/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements and Reports - SeSa S.p.A. : Jul 31, 2026 · On this page you can read and download all SeSa Financial Statements and Reports from 2011 to the present day. (https://www.sesa.it/en/investors/financial-statements-and-reports/)
+- Sesa -Annual Report FY2026 - financialfilings.com : Jul 30, 2026 · Sesa (SES · IT0004729759) Annual Report FY2026, published July 30, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), consumers (ESRS S4). (https://financialfilings.com/filings/sesa/annual-report/2026/49774928/)
 - SeSa S.p.A. publie ses résultats annuels pour l'exercice clos ... : Jul 16, 2026 · SeSa S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 30 avril 2026. Sur la période, la société a enregistré un chiffre d'affaires de 3 565,3 millions d ... (https://www.zonebourse.com/actualite-bourse/sesa-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-30-avril-2026-ce7f5ed3df89f425)
-- Société SESA SYSTEMS : Chiffre d'affaires, statuts, extrait d ... : Oct 1, 2002 · SESA SYSTEMS à CRIQUEBEUF-SUR-SEINE (27340) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/sesa-systems-443592456)
 - Sesa Annual Report FY2026 (IT) - financialfilings.com : Jul 29, 2026 · Sesa (SES · IT0004729759) Annual Report FY2026 (IT), published July 29, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), consumers (ESRS S4), business conduct (ESRS G1). (https://financialfilings.com/filings/sesa/annual-report/2026/49737441/)

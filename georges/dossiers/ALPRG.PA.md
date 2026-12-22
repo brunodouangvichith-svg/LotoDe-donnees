@@ -63,10 +63,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Prologue (entreprise) — Wikipédia : Activité Prologue est spécialisée dans l'édition et l'intégration de solutions destinées à la gestion métiers des entreprises, Prologue propose l'exploitation de systèmes d'information et de télécommunications (41 %) l'édition de solutions de dématér (https://fr.wikipedia.org/wiki/Prologue_(entreprise))
-- Prologue SA, ALPRG:PAR profile - FT.com - Financial Times : 21 hours ago · Prologue SA (ALPRG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALPRG:PAR)
-- Prologue S.A. (ALPRG.PA) Stock Price, News, Quote & History ... : Find the latest Prologue S.A. (ALPRG.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALPRG.PA/?fr=sycsrp_catchall)
-- Groupe Prologue : Groupe Prologue. Smart & Tech. Prologue est un groupe technologique positionné sur les marchés à forte valeur des services informatiques, du logiciel, de la formation.Présent en France, en Espagne, en Amérique Latine et aux Etats-Unis, Prologue réali (https://prologue.fr/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

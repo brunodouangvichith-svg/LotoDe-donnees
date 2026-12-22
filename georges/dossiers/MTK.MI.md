@@ -66,8 +66,8 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Metriks - Products, Competitors, Financials, Employees ... : Metriks is a company that utilizes data and artificial intelligence within the technology sector. They provide services that include a platform for data management, business intelligence, and strategic planning, which assist in decision-making and op (https://www.cbinsights.com/company/metriks)
-- Metriks Ai SpA Sb (BIT:MTK) Market Cap - Investing.com : Nov 25, 2026 · Metriks Ai SpA Sb (BIT:MTK) Market Cap as of today is 36.101 M. Compare the current Market Cap against historical performance and benchmark the MTK Market Cap against competitors. (https://www.investing.com/pro/BIT:MTK/explorer/marketcap)
 - Metriks AI SpA Societa Benefit (FRA:YF3) Competitors 2025 : Compare Metriks AI SpA Societa Benefit (FRA:YF3) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:YF3/analysis)
+- Metriks Ai SpA Sb (BIT:MTK) Market Cap - Investing.com : Nov 25, 2026 · Metriks Ai SpA Sb (BIT:MTK) Market Cap as of today is 36.101 M. Compare the current Market Cap against historical performance and benchmark the MTK Market Cap against competitors. (https://www.investing.com/pro/BIT:MTK/explorer/marketcap)
 - METRIKS AI S.P.A. SOCIETÀ BENEFIT - MarketScreener.com : Dec 9, 2026 · Business description: Metriks AI S.p.A. Società Benefit Metriks Ai SpA Sb is an Italy-based company active in the tech sector. It operates as an AI Data Company that develops B2B solutions based on data and powered by artificial intelli (https://www.marketscreener.com/quote/stock/METRIKS-AI-S-P-A-SOCIETA--189507315/company/)
 
 ## Recherche web : résultats et perspectives

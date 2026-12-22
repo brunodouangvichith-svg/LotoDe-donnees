@@ -10,8 +10,8 @@
 - Effectif : 8,777
 - Devise : EUR
 - Capitalisation : 326,381,632
-- PER (12 mois) : 12.834008
-- PER (prévu) : 9.593299
+- PER (12 mois) : 12.192308
+- PER (prévu) : 9.936993
 - Cours / valeur comptable : 0.97851586
 - Marge nette : 2.7%
 - Marge opérationnelle : 7.9%
@@ -63,14 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- LNA Sante SA (0OR2) Comparaison des Concurrents Déclarés ... : LNA Sante SA (0OR2) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OR2/concurrents)
-- Best LNA Santé Alternatives & Competitors (2026)  CompWorth : Similar companies Best LNA Santé Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/lna-sante/alternatives)
-- LNA Santé : Comparaison Sectorielle (Prestataires et services ... : Prestataires et services de santé - Autres Bourse Actions Action LNA Secteur LNA Santé Consensus sectoriel (https://www.zonebourse.com/cours/action/LNA-SANTE-17246/secteur-consensus/)
-- LNA Santé investisseurs : chiffres clés et agenda financier : Nov 5, 2026 · Chiffres clés, agenda financier, dernières publications et regard de Damien Billard : l'espace investisseurs de LNA Santé, cotée sur Euronext Paris. (https://www.lna-sante.com/finance/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats LNA Santé : communiqués, rapports et URD : Résultats annuels et semestriels, chiffre d'affaires trimestriel, communiqués, document d'enregistrement universel : les publications de LNA Santé. (https://www.lna-sante.com/finance/informations-financieres/)
-- LNA Santé investisseurs : chiffres clés et agenda financier : Nov 5, 2026 · Chiffres clés, agenda financier, dernières publications et regard de Damien Billard : l'espace investisseurs de LNA Santé, cotée sur Euronext Paris. (https://www.lna-sante.com/finance/)
-- Comptes et résultats LNA Santé : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de LNA Santé : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lna-sante-FR0004170017-comptes.html)
-- Société LNA SANTÉ : Chiffre d'affaires, statuts, extrait d ... : LNA SANTÉ à VERTOU (44120) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/lna-sante-388359531)
+- recherche indisponible (No results found.)

@@ -67,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Navamedic ASA : Comparaison Sectorielle (Pharmacies - Autres ... : NAVAMEDIC ASA Ajouter à une liste Rapport PDF Consensus sectoriel Navamedic ASA Actions NAVA NO0010205966 Produits pharmaceutiques PEA PEA/PME (https://www.zonebourse.com/cours/action/NAVAMEDIC-ASA-1413207/secteur-consensus/)
-- Navamedic ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Navamedic ASA Pharmacies - Autres (Santé) - Performances sectorielles NAVAO:STO (https://www.zonebourse.com/cours/action/NAVAMEDIC-ASA-39432540/secteur-valorisation/)
+- Navamedic ASA : Performances sectorielles - Pharmacies - Autres : Comparaison sectorielle Navamedic ASA Pharmacies - Autres (Santé) - Performances sectorielles NAVA: (https://www.zonebourse.com/cours/action/NAVAMEDIC-ASA-1413207/secteur/)
+- Navamedic ASA Peers & Key Competitors - GlobalData : Navamedic ASA - Company Profile Powered by All the sales intelligence you need on Navamedic ASA in one solution. (https://www.globaldata.com/company-profile/navamedic-asa/competitors/)
 - Navamedic ASA: Revenue, Competitors, Alternatives - Growjo : Navamedic ASA top competitors are Imaging Endpoints, Southern Scripts and Alfasigma USA and they have annual revenue of $10.7M and 53 employees. (https://growjo.com/company/Navamedic_ASA)
-- Navamedic - : Navamedic introduces a groundbreaking advancement in Parkinson’s care, enhancing precision and personalization in treatment. Our latest innovation aims to improve patient outcomes by addressing individual needs through simplified dosing. (https://navamedic.com/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual report 2025 - navamedic.com : The operational and financial risks faced by Navamedic are largely comparable to those of other pharmaceutical companies, but with a few notable differences. Unlike many peers, Navamedic has limited exposure to product development risk and only indir (https://navamedic.com/wp-content/uploads/2026/03/Navamedic-ASA-Annual-Report-2025.pdf)
-- Navamedic Annual Report 2025 - financialfilings.com : Mar 25, 2026 · Navamedic (NAVA · NO0010205966) Annual Report 2025, published March 25, 2026. "Annual Report 2025 - Attachment: Navamedic ASA Annual Report 2025" (https://financialfilings.com/filings/navamedic/annual-report/2026/33039851/)
 - Navamedic ASA (OSL:NAVA) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Navamedic ASA (OSL:NAVA) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NAVA/financials/)
 - Navamedic ASA: Financial Data Forecasts Estimates and ... : Oct 29, 2026 · Navamedic ASA: Forcasts, revenue, earnings, analysts expectations, ratios for Navamedic ASA Stock  NAVA  NO0010205966 (https://www.marketscreener.com/quote/stock/NAVAMEDIC-ASA-1413207/finances/)
+- Navamedic Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Navamedic is a Nordic pharmaceutical company that supplies prescription drugs, hospital products and consumer health products to hospitals and pharmacies. Investor relations documents and filings, free to read, in your AI assistant and (https://financialfilings.com/companies/navamedic/)

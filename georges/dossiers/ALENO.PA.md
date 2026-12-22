@@ -64,8 +64,8 @@ Ratios calculés :
 
 - Concurrents de ENOGIA - FranceEnvironnement : Concurrents potentiels de ENOGIA Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ENOGIA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/enogia-400030580/concurrents)
 - Enogia SAS (ALENO) PER - Investing.com : Sep 6, 2026 · Le per de Enogia SAS pour les douze derniers mois est de 230,7x. Consulter tendances, graphiques du PER de Enogia SAS et plus. (https://fr.investing.com/pro/ENXTPA:ALENO/explorer/pe_ltm)
+- Enogia SAS (XPAR:ALENO) Market Cap - Investing.com : Dec 4, 2026 · Enogia SAS (XPAR:ALENO) Market Cap as of today is 37.455 M. Compare the current Market Cap against historical performance and benchmark the ALENO Market Cap against competitors. (https://www.investing.com/pro/XPAR:ALENO/explorer/marketcap)
 - Société ENOGIA (514692045) : Chiffre d'affaires, statuts ... : ENOGIA à MARSEILLE (13015) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/enogia-514692045)
-- en/company - ENOGIA : ENOGIA conçoit des turbines pour transformer la chaleur en électricité (ORC) et s’appuie sur sa technologie unique pour développer des compresseurs d’air pour pile à combustible (PAC) hydrogène. (https://enogia.com/en/company/)
 
 ## Recherche web : résultats et perspectives
 

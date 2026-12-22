@@ -68,8 +68,8 @@ Ratios calculés :
 
 - Forvia — Wikipédia : Forvia (anciennement Faurecia jusqu'en 2022) est un groupe français d'ingénierie et de production d' équipements automobiles. L’entreprise développe, fabrique et commercialise des équipements destinés aux constructeurs automobiles : sièges, systèmes  (https://fr.wikipedia.org/wiki/Forvia)
 - Top Forvia Competitors and Alternatives  Craft.co : Forvia's main competitors include Magna International, Adient, Marelli, Tenneco, Valeo and Lear Corporation. Compare Forvia to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/forvia/competitors)
+- FORVIA Competitors: Complete List & Market Landscape : The complete competitive landscape for FORVIA, including Continental, Aptiv, Denso, Lear, Magna, Marelli, Valeo, Adient, ZF, and Bosch. (https://www.distillintelligence.com/competitors/forvia)
 - Top Forvia Alternatives, Competitors - CB Insights : Forvia 's alternatives and competitors See how Forvia compares to similar products. Forvia 's top competitors include Noble Gas Systems, FICOSA, and Yutaka Giken. (https://www.cbinsights.com/company/faurecia/alternatives-competitors)
-- Forvia SE (FRVIA) Comparaison des Concurrents Déclarés ... : Forvia SE (FRVIA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/forvia-FRVIA/concurrents)
 
 ## Recherche web : résultats et perspectives
 

@@ -65,9 +65,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Borgestad (company) - Wikipedia : Borgestad ASA (OSE: BOR) is a Norwegian shipping, industry and real estate company. 1 The corporation has two primary divisions: Borgestad Properties and Borgestad Industries. (https://en.wikipedia.org/wiki/Borgestad_(company))
-- Borgestad ASA, BOR:OSL profile - FT.com - Financial Times : Dec 10, 2026 · Borgestad ASA (BOR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BOR:OSL)
-- Borgestad ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Borgestad ASA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BOR: (https://www.zonebourse.com/cours/action/BORGESTAD-ASA-1413100/secteur-notations/)
 - About  Borgestad ASA : About Who we are At Borgestad ASA, we are proud of our long-standing history, which dates back to 1904. Founded by former Norwegian Prime Minister Gunnar Knudsen, Borgestad is an investment company built on a strong legacy of innovation and growth ac (https://borgestad.no/about/)
+- Borgestad ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Borgestad ASA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BOR: (https://www.zonebourse.com/cours/action/BORGESTAD-ASA-1413100/secteur-notations/)
+- Borgestad ASA, BOR:OSL profile - FT.com - Financial Times : Dec 10, 2026 · Borgestad ASA (BOR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BOR:OSL)
 
 ## Recherche web : résultats et perspectives
 

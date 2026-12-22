@@ -68,9 +68,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - GVS S.p.A Competitors  Companies like GVS S.p.A - RocketReach : View GVS S.p.A's top competitors like 3M, Beckman Coulter Life Sciences, and Donaldson. (https://rocketreach.co/gvs-spa-competitors_b4467852faeacf7d)
-- GVS - 2026 Company Profile, Team, Funding, Competitors ...GVS S.p.A. : Comparaison Sectorielle de la Valorisation ...Gvs : Mar 9, 2026 · GVS is a public company based in Bologna (Italy), founded in 1979. It operates as a Manufacturer and supplier of filters to OEMs. GVS has raised an undisclosed amount in funding. The company has 213 active competitors, including 2 funde (https://tracxn.com/d/companies/gvs/__oLbrwd9fqOCZv_mvMf9NXCFd4Ihnx9bxzQ2VDilT_R4)
+- GVS - 2026 Company Profile, Team, Funding, Competitors ...GVS S.p.A. : Comparaison Sectorielle de la Valorisation ...GVS : Mar 9, 2026 · GVS is a public company based in Bologna (Italy), founded in 1979. It operates as a Manufacturer and supplier of filters to OEMs. GVS has raised an undisclosed amount in funding. The company has 213 active competitors, including 2 funde (https://tracxn.com/d/companies/gvs/__oLbrwd9fqOCZv_mvMf9NXCFd4Ihnx9bxzQ2VDilT_R4)
 - GVS S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle GVS S.p.A. Fournitures médicales (Santé) - Performances sectorielles GVS:BIT (https://www.zonebourse.com/cours/action/GVS-S-P-A-108665627/secteur-valorisation/)
-- Gvs Spa in the Laboratory Filtration Market : Explore gvs spa in Laboratory Filtration market size, share, growth trends, key drivers, challenges, opportunities, regional analysis, and forecasts through 2029. (https://www.marketsandmarkets.com/Market-Reports/company/laboratory-filtration-market/gvs_spa)
+- GVS’s Competitors, Revenue, Number of Employees, Funding ... : GVS’s Profile, Revenue and Employees. GVS is a manufacturer of micro filtration devices and components in several business areas. GVS’s primary competitors include Oxyphen , Sterlitech, SABEU and 11 more. (https://www.owler.com/company/gvs)
 
 ## Recherche web : résultats et perspectives
 

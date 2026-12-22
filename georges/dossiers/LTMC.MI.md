@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 6,727,153,664
 - PER (12 mois) : 30.926315
-- PER (prévu) : 13.2380495
+- PER (prévu) : 13.276995
 - Cours / valeur comptable : 37.666668
 - Marge nette : 10.0%
 - Marge opérationnelle : 22.2%
@@ -68,8 +68,8 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Lottomatica Group S.p.A. : Comparaison Sectorielle (Casinos ... : Comparaison sectorielle Lottomatica Group S.p.A. Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles LOTMY: (https://www.zonebourse.com/cours/action/LOTTOMATICA-GROUP-S-P-A-177565459/secteur-consensus/)
-- Lottomatica Group S.p.A. (LTMGF) Stock Competitors & Similar ...Lottomatica Group SpA (LTMC) Publicly Disclosed ... - AD : Lottomatica Group S.p.A. (LTMGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Lottomatica Group SpA (LTMC) key stats comparison - compare competitors by market ca (https://seekingalpha.com/symbol/LTMGF/peers/comparison)
-- Lottomatica Group SpA (LTMC) Publicly Disclosed ... - ADVFN : Lottomatica Group SpA (LTMC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/LTMC/competitors)
+- Lottomatica Group S.p.A. (LTMGF) Stock Competitors & Similar ...Lottomatica Group SpA (PK) (LTMGF) Publicly Disclosed .. : Lottomatica Group S.p.A. (LTMGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... 4 days ago · Lottomatica Group SpA (PK) (LTMGF) key stats comparison - compare compe (https://seekingalpha.com/symbol/LTMGF/peers/comparison)
+- Lottomatica Group SpA (PK) (LTMGF) Publicly Disclosed ... - ADVFN : 4 days ago · Lottomatica Group SpA (PK) (LTMGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/LTMGF/competitors)
 - Shareholding  Lottomatica Group : Nov 12, 2026 · Contacts +39 06 89 86 51 +39 06 89 86 559 info@lottomatica.com Follow us on (https://lottomaticagroup.com/en-us/home/investors/azionariato)
 
 ## Recherche web : résultats et perspectives

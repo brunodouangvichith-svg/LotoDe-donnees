@@ -10,7 +10,7 @@
 - Effectif : 3,804
 - Devise : EUR
 - Capitalisation : 1,153,152,000
-- PER (12 mois) : 7.0072994
+- PER (12 mois) : 6.906475
 - Cours / valeur comptable : 0.46267292
 - Marge nette : 6.8%
 - Marge opérationnelle : 11.3%
@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Caltagirone SpA : Performances sectorielles - Fabrication de ... : Comparaison sectorielle Caltagirone SpA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles CALT:BIT (https://www.zonebourse.com/cours/action/CALTAGIRONE-SPA-76198/secteur/)
-- Caltagirone SpA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Caltagirone SpA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles CALT:BIT (https://www.zonebourse.com/cours/action/CALTAGIRONE-SPA-76198/secteur-finances/)
-- Caltagirone SpA (BIT:CALT) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Caltagirone SpA (BIT:CALT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CALT/revenue/)
-- Caltagirone SpA: Business Segments and Geographical Breakdown ... : Understand how activity and revenue gets distributed for Caltagirone SpA (QCG). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/CALTAGIRONE-SPA-50912800/finances-segments/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Caltagirone SpA publie ses résultats annuels pour l'exercice ... : Apr 2, 2026 · Caltagirone SpA a publié ses résultats pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 2 328,42 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/caltagirone-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9df81f620)
-- Résultats entreprise CALTAGIRONE, chiffre d'affaires (CA) et ... : Consultez les données financières de CALTAGIRONE IT0003127930 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0003127930/)
-- Caltagirone SpA publie ses résultats annuels pour l'exercice ... : Apr 2, 2026 · Caltagirone SpA a publié ses résultats pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 2 328,42 millions d'euros, contre 2 094,19 millions d'euros un an plus tôt. (https://ch.zonebourse.com/actualite-bourse/caltagirone-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9df81f620)
-- Résultats entreprise CALTAGIRONE ORD, chiffre d'affaires (CA ... : May 26, 2018 · Consultez les données financières de CALTAGIRONE ORD CALT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCALT/)
+- recherche indisponible (No results found.)

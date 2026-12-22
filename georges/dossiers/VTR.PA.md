@@ -56,10 +56,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Vitura SA, VTR:PAR profile - FT.com - Financial Times : 22 hours ago · Vitura SA (VTR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VTR:PAR)
+- Vitura (VTR) Publicly Disclosed Competitors Comparison  ADVFN : Vitura (VTR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VTR/competitors)
+- Mapping concurrentiel, méthode complète et exemples concrets ...VITURA \\ Chiffres clésVitura SA, VTR:PAR profile - FT.c : Aussi appelé carte perceptuelle, le mapping concurrentiel a pour but d’effectuer des recherches pour identifier vos concurrents (directs et indirects), connaître leurs forces et faiblesses, et les comparer aux vôtres. Vos concurrents directs commerci (https://asana.com/fr/resources/competitive-analysis-example)
+- Vitura SA, VTR:PAR profile - FT.com - Financial Times : 23 hours ago · Vitura SA (VTR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VTR:PAR)
 - VITURA \ Workplaces for people. By people. : Dec 31, 2025 · We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will  (https://vitura.fr/en/)
-- Analyse comparative des parts de marche comment comparer ... : May 15, 2026 · L’analyse comparative des parts de marché est un aspect crucial pour comprendre le paysage concurrentiel et évaluer les performances d’une entreprise au sein de son secteur. En comparant votre part de marché avec celle de vos concurren (https://fastercapital.com/fr/contenu/Analyse-comparative-des-parts-de-marche---comment-comparer-votre-part-de-marche-avec-celle-de-vos-concurrents-et-des-leaders-du-secteur.html)
-- Vitura SA (VTR.PA) Stock Price, News, Quote & History - Yahoo ... : Find the latest Vitura SA (VTR.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/VTR.PA/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 

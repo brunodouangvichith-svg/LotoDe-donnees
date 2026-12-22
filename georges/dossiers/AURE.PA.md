@@ -62,14 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- AUREA : Comparaison sectorielle de la santé financière ... : Dec 31, 2025 · Comparaison sectorielle AUREA Services et équipements environnementaux - Autres (Valeurs industrielles) - Performances sectorielles AURE:EPA (https://www.zonebourse.com/cours/action/AUREA-5408/secteur-finances/)
-- Aurea SA, AURE:PAR profile - FT.com - Financial Times : 21 hours ago · Aurea SA (AURE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AURE:PAR)
-- AUREA : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle AUREA Services et équipements environnementaux - Autres (Valeurs industrielles) - Performances sectorielles AURE:EPA (https://www.zonebourse.com/cours/action/AUREA-5408/secteur-notations/)
-- AUREA, European group dedicated to the circular economy  Auréa : The group AUREA, a pure player in the circular economy is the European leader in the recycling of black motor oils, manufacturing remould tyres from used tyres and recycling rigid PVC. (https://www.aurea-france.com/en/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Auréa : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Auréa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aurea-FR0000039232-comptes.html)
-- Aurea 2025 filings — annual reports & disclosures : All 37 regulatory filings released by Aurea in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aurea/2025/)
 - Société AUREA (562122226) : Chiffre d'affaires, statuts ... : Description : AUREA Société anonyme au capital social de 11.264.261 euros Siège social : 3 avenue Bertie Albrecht 75008 Paris RCS de Paris : 562 122 226 Les comptes annuels et les comptes consolidés de l’exercice clos le 31 décembre 202 5 de la socié (https://www.pappers.fr/entreprise/aurea-562122226)
-- COMPTES ANNUELS - Pappers : AUREA Rapport du commissaire aux comptes sur les comptes annuels Exercice clos le 31 décembre 2025 Forvis Mazars SA Société anonyme d'expertise comptable et de commissariat aux comptes à directoire et conseil de surveillance Capital de 8 320 000 euro (https://www.pappers.fr/entreprise/aurea-491765228/comptes/AUREA+-+Comptes+sociaux+2025+20-08-2026.pdf)
+- Aurea 2025 filings — annual reports & disclosures : All 37 regulatory filings released by Aurea in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aurea/2025/)
+- Aurea SA publie ses résultats annuels pour l'exercice clos le ... : Apr 30, 2026 · Aurea SA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 222,72 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/aurea-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adcd188f222)

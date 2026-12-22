@@ -10,7 +10,7 @@
 - Effectif : 393
 - Devise : EUR
 - Capitalisation : 2,994,321,664
-- PER (12 mois) : 25.624062
+- PER (12 mois) : 25.244446
 - PER (prévu) : 23.782276
 - Cours / valeur comptable : 4.2157354
 - Marge nette : 13.7%
@@ -68,12 +68,12 @@ Ratios calculés :
 
 - Interparfums — Wikipédia : Interparfums, Inc. est une entreprise américaine, située à New York (États-Unis), qui fabrique et qui distribue des parfums. Elle est dirigée par Jean Madar. Elle possède Interparfums SA (France) à hauteur de 72,36 %. Interparfums Inc. gère plus part (https://fr.wikipedia.org/wiki/Interparfums)
 - Top Interparfums (IPAR) Competitors 2026  MarketBeat : 1 day ago · Is Interparfums (NASDAQ:IPAR) the best stock in the Personal Care Products industry? Compare IPAR to competitors like CELH and COTY with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/IPAR/competitors-and-alternatives/)
-- Interparfums, Inc. (IPAR) Stock Competitors & Similar Stocks ...Les marques concurrente de INTERPARFUMSInterparfums Inc  : Interparfums, Inc. (IPAR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. et 14886 marques concurrentes. La marque INTERPARFUMS est détenue par INTERPARFUMS, s (https://seekingalpha.com/symbol/IPAR/peers/comparison)
+- Interparfums Inc Market share relative to its competitors, as ... : Aug 21, 2026 · Market share of Interparfums Inc relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business rel (https://csimarket.com/stocks/competitionSEG2.php?code=IPAR)
 - Les marques concurrente de INTERPARFUMS : et 14886 marques concurrentes. La marque INTERPARFUMS est détenue par INTERPARFUMS, société cotée à Paris. Le code ISIN de INTERPARFUMS (numéro mondial de société cotée) est FR0004024222. INTERPARFUMS fait partie du secteur d’activité Biens de consom (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-interparfums-40000000132-fr0004024222/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Publications financières - Interparfums Finance : Jul 23, 2026 · Consultez nos publications financières pour tout savoir sur les performances de l'entreprise Interparfums finances (https://www.interparfums-finance.fr/informations-financieres/publications-rapports/publications-financieres/)
-- Comptes et résultats Interparfums : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Interparfums : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/interparfums-FR0004024222-comptes.html)
+- Comptes et résultats Interparfums : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'Interparfums : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/interparfums-FR0004024222-comptes.html)
 - Interparfums Finance : Consulter le dernier rapport annuel Interparfums, ses résultats chiffres clés et perspectives. (https://www.interparfums-finance.fr/)
 - Rapport annuel 2024 - media.interparfums-finance.fr : Le chiffre d’affaires (retail) progresse ainsi de 5 % en 2024. S’agissant des ventes sur Internet, dans un marché qui progresse de 6 %, Interparfums réalise une performance très positive avec une croissance de 24 % par rapport à l’an passé. 18 % des  (https://media.interparfums-finance.fr/pdf/rapports-annuels/Interparfums-RA2024.pdf)

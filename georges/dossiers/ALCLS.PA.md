@@ -19,7 +19,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 2.935
 - Plus haut 52 sem. : 4.445
-- Plus bas 52 sem. : 0.7165
+- Plus bas 52 sem. : 0.718
 
 ## Activité (Yahoo Finance)
 
@@ -63,11 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Cellectis S A Competitors: Market Share & Financial ... : 5 days ago · Cellectis S A's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Cellectis S A (CLLS) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plu (https://csimarket.com/stocks/CLLS-Competitors)
+- Analyse & Aperçu des parts de marché de Cellectis  Similarweb : Voir les performances de Cellectis en novembre 2026, analyser l'état des actions et la situation financière de Cellectis, découvrir les principaux concurrents de Cellectis, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/cellectis.com/)
+- Cellectis S A Market share relative to its competitors, as of ... : Jul 28, 2026 · Market share of Cellectis S a relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relati (https://csimarket.com/stocks/competitionSEG2.php?code=CLLS)
+- Cellectis S.A. (CLLS) Stock Competitors & Similar Stocks ...Top Cellectis (CLLS) Competitors 2026  MarketBeatCellectis S : Cellectis S.A. (CLLS) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Is Cellectis (NASDAQ:CLLS) the best stock in the Biotechnology industry? Comp (https://seekingalpha.com/symbol/CLLS/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements  Cellectis : Cellectis is a clinical-stage biopharmaceutical company developing the Next-Generation CAR T-Cells to Cure Cancer. (https://www.cellectis.com/en/investors/financial-statements/)
-- Rapports financiers  Cellectis : Rapports financiers Tous Rapports annuels Rapports intermédiaires Tous 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 (https://www.cellectis.com/fr/investisseurs/rapports-financiers/)
-- Comptes et résultats Cellectis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés U.S. GAAP de Cellectis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cellectis-FR0010425595-comptes.html)
-- Société CELLECTIS : Chiffre d'affaires, statuts, extrait d ... : CELLECTIS à PARIS (75013) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/cellectis-428859052)
+- recherche indisponible (No results found.)

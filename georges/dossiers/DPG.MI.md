@@ -57,11 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Homepage-EN - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the Oil & Gas, Chemical, Petrochemical and Energy sectors. Thanks to our skills gained in the execution of complex projects all over the world, we have acqui (https://www.dipietrogroup.it/en/homepage-03-english/)
 - Who we are - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the energy, chemical, petrochemical and oil & gas sectors. With a strong commitment to innovation, quality and sustainability, we have a proven track record  (https://www.dipietrogroup.it/en/who-we-are/)
+- Homepage-EN - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the Oil & Gas, Chemical, Petrochemical and Energy sectors. Thanks to our skills gained in the execution of complex projects all over the world, we have acqui (https://www.dipietrogroup.it/en/homepage-03-english/)
 - DIPIETRO GROUP SRL : Find company research, competitor information, contact details & financial data for DIPIETRO GROUP SRL of MELILLI, SIRACUSA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.dipietro_group_srl.e730926d93e36dd0e7d0a427bc14b271.html)
-- Dipietro Group S.r.l. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Dipietro Group S.r.l. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles DPG:BIT (https://www.zonebourse.com/cours/action/DIPIETRO-GROUP-S-R-L-213577083/secteur-finances/)
+- Dipietro Group S.r.l.: Shareholders Board Members Managers ... : Dipietro Group SpA is an Italy-based company. The Company is a system integrator in various sectors, including the oil and gas, chemical, petrochemical, and energy sectors. In particular, the Company specializes in the design, construction, and insta (https://www.marketscreener.com/quote/stock/DIPIETRO-GROUP-S-R-L-213577083/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FINANCIAL HIGHLIGHTS – Dipietro Group : Dec 31, 2025 · Dipietro Group S.p.A. P. IVA: 01112700891 II Traversa V.le Garrone, 6, Città Giardino Mellili (SR) - 96010 (https://www.dipietrogroup.it/en/investor-relations-2/financial-highlights/)
+- Résultats entreprise DIPIETRO GROUP-RG, chiffre d'affaires ... : Consultez les données financières de DIPIETRO GROUP-RG DPG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDPG/)
+- Dipietro Group S.p.A. 2026 filings — annual reports ... : All 3 regulatory filings released by Dipietro Group S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/dipietro-group-spa/2026/)
+- Résultats entreprise DIPIETRO GROUP-RG, chiffre d'affaires ... : Consultez les données financières de DIPIETRO GROUP-RG IT0005716813 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005716813/)

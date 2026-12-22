@@ -11,7 +11,7 @@
 - Devise : NOK
 - Capitalisation : 130,808,922,112
 - PER (12 mois) : 10.100151
-- PER (prévu) : 9.081581
+- PER (prévu) : 9.160511
 - Cours / valeur comptable : 1.2306554
 - Marge nette : 6.3%
 - Marge opérationnelle : 21.7%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Norsk Hydro - Wikipedia : Norsk Hydro ASA (often referred to as just Hydro) is a Norwegian aluminium and renewable energy company, headquartered in Oslo. It is one of the largest aluminium companies worldwide. 3 (https://en.wikipedia.org/wiki/Norsk_Hydro)
-- Norsk Hydro ASA (NHYDY) Stock Competitors & Similar Stocks ...Norsk Hydro ASA (NHYDY) Competitors 2026 - GuruFocusNorsk  : Norsk Hydro ASA (NHYDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Norsk Hydro ASA (NHYDY) to competitors with price, technicals, performance, and (https://seekingalpha.com/symbol/NHYDY/peers/comparison)
 - Norsk Hydro ASA (NHYDY) Competitors 2026 - GuruFocus : Compare Norsk Hydro ASA (NHYDY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/NHYDY/analysis)
+- Norsk Hydro ASA (NHYDY) Stock Competitors & Similar Stocks ...Norsk Hydro ASA : Comparaison sectorielle par Notation ... : Norsk Hydro ASA (NHYDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Norsk Hydro ASA Aluminium- Autres (Matériaux de base) - Perform (https://seekingalpha.com/symbol/NHYDY/peers/comparison)
 - Norsk Hydro ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Norsk Hydro ASA Aluminium- Autres (Matériaux de base) - Performances sectorielles NOH1: (https://www.zonebourse.com/cours/action/NORSK-HYDRO-ASA-50910696/secteur-notations/)
+- Norsk Hydro ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Norsk Hydro ASA Aluminium- Autres (Matériaux de base) - Performances sectorielles NHYKF: (https://www.zonebourse.com/cours/action/NORSK-HYDRO-ASA-120789325/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Hydro : Hydro's annual reports are available online here. (https://www.hydro.com/en/global/investors/reports-and-presentations/annual-reports/)
 - Annual Report 2025  Hydro : Jun 30, 2026 · Integrated Annual Report 2025: Increasing resilience to reach 2030 ambitions 2025 was another year marked by geopolitical instability. Hydro’s geographic diversification and integrated value chain strengthens the resilience in navigati (https://www.hydro.com/en/global/investors/reports-and-presentations/annual-reports/annual-report-2025/)
-- Norsk Hydro ASA (OSL:NHY) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for Norsk Hydro ASA (OSL:NHY) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NHY/revenue/)
 - Résultats entreprise NORSK HYDRO, chiffre d'affaires (CA) et ... : Consultez les données financières de NORSK HYDRO NHYKF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kNHYKF/)
+- Norsk Hydro ASA (OSL:NHY) Revenue - Stock Analysis : 8 hours ago · Current and historical revenue information for Norsk Hydro ASA (OSL:NHY) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NHY/revenue/)

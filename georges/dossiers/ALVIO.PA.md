@@ -60,10 +60,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Valerio Therapeutics — Wikipédia : Valerio Therapeutics (anciennement Onxeo), créée en 1997, est une société spécialisée dans l'achat ou le développement de candidats médicaments 1. Elle est cotée à la bourse de Paris. (https://fr.wikipedia.org/wiki/Valerio_Therapeutics)
+- Société VALERIO THERAPEUTICS : Chiffre d'affaires, statuts ... : VALERIO THERAPEUTICS à VILLEJUIF (94800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/valerio-therapeutics-410910095)
 - VALERIO THERAPEUTICS Cours Action ALVIO, Cotation Bourse ... : Le cours de l'action VALERIO THERAPEUTICS ALVIO en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations ... (https://www.boursorama.com/cours/1rPALVIO/)
 - Société VALERIO THERAPEUTICS (410910095) à VILLEJUIF (94800). : VALERIO THERAPEUTICS à VILLEJUIF (94800). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 410910095 (https://www.societe.com/societe/valerio-therapeutics-410910095.html)
-- Société VALERIO THERAPEUTICS : Chiffre d'affaires, statuts ... : VALERIO THERAPEUTICS à VILLEJUIF (94800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/valerio-therapeutics-410910095)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Valerio Therapeutics publie ses résultats annuels 2025, son ... : Apr 28, 2026 · Valerio Therapeutics publie ses résultats annuels 2025, son rapport financier annuel et confirme la transformation stratégique de son modèle opérationnel Chiffre d’affaires : 2,6 millions d’euros au titre de l’exercice 2025 (vs 1,8 mil (https://valeriotx.com/fr/valerio-therapeutics-publie-ses-resultats-annuels-2025-son-rapport-financier-annuel-et-confirme-la-transformation-strategique-de-son-modele-operationnel/)
+- COMMUNIQUE DE PRESSE 28 AVRIL 2026 Valerio Therapeutics ... : Valerio Therapeutics publie ses résultats annuels 2025, son rapport financier annuel et confirme la transformation stratégique de son modèle opérationnel • Chiffre d'affaires : 2,6 millions d'euros au titre de l'exercice 2025 (vs 1,8 million d'euros  (https://valeriotx.com/wp-content/uploads/2026/04/Mise-a-disposition-du-rapport-financier-annuel-2025.pdf)
+- Société VALERIO THERAPEUTICS : Chiffre d'affaires, statuts ... : Description : VALERIO THERAPEUTICS Société anonyme à conseil d’administration au capital social de 5 676 686,34 euros Siège social : Immeuble The Hive, ZAC Campus Grand Parc - 125 rue Edouard Vaillant , 94800 Villejuif 410 910 095 R.C.S. Créteil AVIS (https://www.pappers.fr/entreprise/valerio-therapeutics-410910095)
+- Société VALERIO THERAPEUTICS à VILLEJUIF (94800). Chiffre d ... : VALERIO THERAPEUTICS à VILLEJUIF (94800). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 410910095 (https://www.societe.com/societe/valerio-therapeutics-410910095.html)

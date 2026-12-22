@@ -63,14 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Prosafe SE (PRSEF) Stock Competitors & Similar Stocks ...Prosafe SE : Comparaison Sectorielle de la Valorisation ...Pros : Prosafe SE (PRSEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Prosafe SE Services et équipements liés au pétrole - Autres (Energie (https://seekingalpha.com/symbol/PRSEF/peers/comparison)
-- Prosafe SE : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Prosafe SE Services et équipements liés au pétrole - Autres (Energie) - Performances sectorielles PRSo: (https://www.zonebourse.com/cours/action/PROSAFE-SE-111965197/secteur-valorisation/)
-- Prosafe SE : Comparaison sectorielle par Notation ... : Comparaison sectorielle Prosafe SE Services et équipements liés au pétrole - Autres (Energie) - Performances sectorielles PRSo: (https://www.zonebourse.com/cours/action/PROSAFE-SE-111965197/secteur-notations/)
-- ProSafe Inc : Our Mission ProSafe Inc. offers a progressive approach that meets the demands of our clients’ diverse needs while providing effective and comprehensive reviews and design solutions relating to safety concerns and legislation. (http://www.prosafeinc.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Prosafe Annual Report 2025 : Board of Directors report Prosafe SE, the “Company” or the “Parent Company”, is a leading owner and operator of semi-submersible accommodation vessels. The Company and its subsidiaries are referred to as the “Group” or “Prosafe”. At year-end 2025, Pr (https://www.prosafe.com/wp-content/uploads/2026/09/prosafe-annual-report-2025-2.pdf)
-- Prosafe SE: 2025 Annual report : Apr 30, 2026 · 30 April 2026 – Prosafe SE today published the Annual report, Transparency act statement and Remuneration report for 2025. The Annual report includes the 2025 annual accounts, corporate governance report and sustainability report. (https://www.prosafe.com/prosafe-se-2025-annual-report/)
-- Prosafe SE - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Prosafe SE de 2010 à 2025 (https://companiesmarketcap.com/fr/prosafe-se/rapports-annuels/)
-- Prosafe SE 2026 filings — annual reports & disclosures : All 78 regulatory filings released by Prosafe SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/prosafe-se/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

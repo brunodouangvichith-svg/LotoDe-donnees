@@ -57,11 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Homepage Gimv, Building leading companies - EN  Gimv : Gimv, a trusted European investment company, helps mid-market businesses create sustainable value through growth capital and expertise across diverse sectors. (https://www.gimv.com/en)
+- Investors - EN  Gimv : 23 hours ago · Investor relations at Gimv: financial results, annual reports, share information and key dates. Everything shareholders and potential investors need to know. (https://www.gimv.com/en/investors)
+- Gimv NV: Objectif de Cours et Consensus des Analystes  GIMB ... : 1 day ago · Gimv NV: Evolution du consensus et de l'objectif de cours des analystes Action Gimv NV  GIMB  BE0003699130  Euronext Bruxelles (https://www.zonebourse.com/cours/action/GIMV-NV-5996/consensus/)
+- Gimv NV, GIMB:BRU profile - FT.com - Financial Times : 23 hours ago · Gimv NV (GIMB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GIMB:BRU)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - EN  Gimv : 22 hours ago · Investor relations at Gimv: financial results, annual reports, share information and key dates. Everything shareholders and potential investors need to know. (https://www.gimv.com/en/investors)
+- Investors - EN  Gimv : 23 hours ago · Investor relations at Gimv: financial results, annual reports, share information and key dates. Everything shareholders and potential investors need to know. (https://www.gimv.com/en/investors)
 - Comptes et résultats GIMV : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de GIMV : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gimv-BE0003699130-comptes.html)
 - Gimv NV 2026 filings — annual reports & disclosures : All 29 regulatory filings released by Gimv NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gimv-nv/2026/)
-- Résultats entreprise GIMV, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GIMV GIMB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-GIMB/)
+- Gimv NV (EBR:GIMB) Revenue - Stock Analysis : 6 hours ago · Gimv NV had revenue of 107.37M EUR in the half year ending June 30, 2026, a decrease of 27.49%. In the year 2025, Gimv NV had annual revenue of 333.60M, down 32.00%. That makes Gimv NV the 12,506th largest company in the world by revenu (https://stockanalysis.com/quote/ebr/GIMB/revenue/)

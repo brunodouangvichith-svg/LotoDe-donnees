@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Electricite et Eaux de Madagascar (EEM) - ADVFN : Nov 2, 2026 · Electricite et Eaux de Madagascar (EEM) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/EEM/peers-comparison)
+- Electricite et Eaux de Madagascar (EEM) Comparaison des Pairs ... : Electricite et Eaux de Madagascar (EEM) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/EURONEXT/electricite-et-eaux-de-m-EEM/comparaison-des-pairs)
+- Electricité et Eaux de Madagascar Société Anonyme (EEM ... : View the list of industry peers and competitors for Electricité et Eaux de Madagascar Société Anonyme (EEM). (https://fiscal.ai/company/ENXTPA-EEM/industry/)
+- ELECTRICITE ET EAUX DE MADAGASCAR RAPPORT FINANCIER ANNUEL : ELECTRICITE ET EAUX DE MADAGASCAR Société anonyme au capital de 14.345.747,50 euros Siège social : 40, rue du Louvre 75001 Paris 602 036 782 RCS Paris (https://www.actusnews.com/en/download/electricite-et-eaux-de-madagascar/2025/06/17/92308-rapport_annuel_2024.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- EEM - Electricité et Eaux de Madagascar - Rapports financiers : Apr 30, 2025 · Rapports financiers Recevez gratuitement par email toute l'information financière de la société ELECTRICITE ET EAUX DE MADAGASCAR en vous inscrivant ici. (https://www.eem-group.com/espace-investisseurs/rapports-financiers/?ID=EEM&annee=2025)
 - Société EEM ELECTRICITE ET EAUX DE MADAGASCAR : Chiffre d ... : EEM ELECTRICITE ET EAUX DE MADAGASCAR à PARIS (75001) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/eem-electricite-et-eaux-de-madagascar-602036782)
+- EEM - Electricité et Eaux de Madagascar - Rapports financiers : Apr 30, 2025 · Rapports financiers Recevez gratuitement par email toute l'information financière de la société ELECTRICITE ET EAUX DE MADAGASCAR en vous inscrivant ici. (https://www.eem-group.com/espace-investisseurs/rapports-financiers/?ID=EEM&annee=2025)
 - ELECTRICITE ET EAUX DE MADAGASCAR RAPPORT FINANCIER ANNUEL : ELECTRICITE ET EAUX DE MADAGASCAR Société anonyme au capital de 14.345.747,50 euros Siège social : 40, rue du Louvre 75001 Paris 602 036 782 RCS Paris (https://www.actusnews.com/en/download/electricite-et-eaux-de-madagascar/2025/06/17/92308-rapport_annuel_2024.pdf)
 - ELECTRICITE ET EAUX DE MADAGASCAR - Societe.com : ELECTRICITE ET EAUX DE MADAGASCAR à PARIS (75001). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 602036782 (https://www.societe.com/societe/electricite-et-eaux-de-madagascar-602036782.html)

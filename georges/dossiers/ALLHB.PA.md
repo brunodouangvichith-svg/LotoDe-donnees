@@ -65,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les Hotels Baverez SA, ALLHB:PAR summary - FT.comLes Hotels Baverez : secteur d’activité, comparables et ...Les Hotels B : 1 day ago · Latest Les Hotels Baverez SA (ALLHB:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Les Hotels Baverez et son secteur d’activité en bourse Cours Graphique News Analy (https://markets.ft.com/data/equities/tearsheet/summary?s=ALLHB:PAR)
-- Les Hotels Baverez : secteur d’activité, comparables et ... : Les Hotels Baverez et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Les Hotels Baverez fait partie du secteur Voyages et loisirs, qui regroupe 18 sociétés cotées suivies par ABC Bourse.  (https://www.abcbourse.com/marches/secteur/ALLHBp)
-- Les Hotels Baverez : chiffre d'affaires, santé financière, bilans : Dec 12, 2026 · Les Hotels Baverez (Paris 1er) : société hôtelière, 42,9 M€ de chiffre d'affaires en 2024, rentable (4,27 M€ de bénéfice). Bilans 2015-2024, statuts et actes. (https://www.lescomptes.com/entreprise/les-hotels-baverez-572158558)
-- ALLHB  Les Hotels Baverez S.A. Stock Overview (France ... : 5 days ago · Complete Les Hotels Baverez S.A. stock information by Barron's. View real-time ALLHB stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/allhb?countrycode=fr)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Les Hôtels Baverez : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Les Hôtels Baverez : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/les-hotels-baverez-FR0007080254-comptes.html)
 - Les Hotels Baverez : chiffre d'affaires, santé financière, bilans : Dec 12, 2026 · Les Hotels Baverez (Paris 1er) : société hôtelière, 42,9 M€ de chiffre d'affaires en 2024, rentable (4,27 M€ de bénéfice). Bilans 2015-2024, statuts et actes. (https://www.lescomptes.com/entreprise/les-hotels-baverez-572158558)
 - Les Hôtels Baverez  Hôtels de Luxe Paris  Chiffres Clés : Retrouvez sur cette page tous les chiffres clés financiers de notre groupe hôtelier. (https://leshotelsbaverez-sa.com/fr/page/les-hotels-baverez-hotels-de-luxe-paris-chiffres-cles.25844.html)
-- Chiffre d'affaires et résultat Les Hôtels Baverez, comptes ... : Consultez les comptes détaillés de la société Les Hôtels Baverez. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/les-hotels-baverez-FR0007080254,FR.html)
+- Les Hôtels Baverez  Hôtels de Luxe Paris  Téléchargements : Vous pouvez télécharger toutes les informations financières et réglementaires du groupe Baverez. (https://leshotelsbaverez-sa.com/fr/page/les-hotels-baverez-hotels-de-luxe-paris-telechargements.25847.html)

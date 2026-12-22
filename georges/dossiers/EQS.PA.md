@@ -10,7 +10,7 @@
 - Effectif : 1,500
 - Devise : EUR
 - Capitalisation : 445,642,336
-- PER (12 mois) : 11.447877
+- PER (12 mois) : 11.627451
 - PER (prévu) : 9.109062
 - Cours / valeur comptable : 1.7829225
 - Marge nette : 16.7%
@@ -62,10 +62,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Equasens — Wikipédia : Equasens (anciennement Pharmagest Interactive) est une entreprise spécialisée dans le développement et la commercialisation de solutions informatiques pour les professionnels de santé et leurs patients. (https://fr.wikipedia.org/wiki/Equasens)
-- Bienvenue sur l’espace finance - Equasens - Acteur ... : AGENDA ANALYSES FINANCIERES ASSEMBLEE GENERALE AUTRES PUBLICATIONS A TELECHARGER COMMUNIQUE DE PRESSE CONTACT FINANCIER DROIT DE VOTE GOUVERNANCE D’ENTREPRISE INFORMATION REGLEMENTEE ACTION EQUASENS DURABILITE EQUASENSCoté sur Euronext Paris™ – Compa (https://equasens.com/investisseurs/)
 - Equasens - Acteur structurant de solutions pour les ... : Equasens est un acteur structurant du monde de la Santé en Europe grâce à ses solutions logicielles dédiées à l’ensemble des professionnels de santé, à la ville comme à l’hôpital. (https://equasens.com/)
+- Bienvenue sur l’espace finance - Equasens - Acteur ... : AGENDA ANALYSES FINANCIERES ASSEMBLEE GENERALE AUTRES PUBLICATIONS A TELECHARGER COMMUNIQUE DE PRESSE CONTACT FINANCIER DROIT DE VOTE GOUVERNANCE D’ENTREPRISE INFORMATION REGLEMENTEE ACTION EQUASENS DURABILITE EQUASENSCoté sur Euronext Paris™ – Compa (https://equasens.com/investisseurs/)
 - Les marques concurrente de Equasens : Equasens, créée en 1996 (France), appartient à notre Top notoriété web Prestataires et services de santé, a 38 marques sœurs et 225 marques concurrentes. La marque Equasens est détenue par EQUASENS, société cotée à Paris. Le code ISIN de EQUASENS (nu (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-equasens-40000030181-fr0012882389/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025 Equasens publie de solides ... : Résultats annuels 2025 Equasens publie de solides performances pour l'ensemble de ses indicateurs financiers • Chiffre d'affaires 2025 de 236,5 M€ (+9,1%) : solide performance du portefeuille de solutions innovantes au service des professionnels et d (https://equasens.com/wp-content/uploads/2026/03/CP_EQUASENS_20260330_Resultats-annuels-2025_FR.pdf)
+- Résultats Annuels 2025 - Equasens - Acteur structurant de ... : Résultats Annuels 2025 Données personnelles Mentions légales Politique de confidentialité (https://equasens.com/communique/resultats-annuels-2025/)
+- Equasens : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Equasens : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/equasens-FR0012882389-comptes.html)
+- Résultats entreprise EQUASENS, chiffre d'affaires (CA) et ... : Consultez les données financières de EQUASENS EQS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPEQS/)

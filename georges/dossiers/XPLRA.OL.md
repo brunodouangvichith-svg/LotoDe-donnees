@@ -69,8 +69,8 @@ Ratios calculés :
 
 - Top XPLORA Alternatives, Competitors - CB Insights : XPLORA 's alternatives and competitors See how XPLORA compares to similar products. XPLORA 's top competitors include Pinwheel, SoyMomo, and Cosmo Technologies. (https://www.cbinsights.com/company/xplora/alternatives-competitors)
 - Xplora Technologies : Comparaison Sectorielle (Téléphones et ... : Comparaison sectorielle Xplora Technologies Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles 86P: (https://www.zonebourse.com/cours/action/XPLORA-TECHNOLOGIES-118328526/secteur-consensus/)
-- Xplora Technologies : Comparaison sectorielle par Notation ... : Comparaison sectorielle Xplora Technologies Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles 86P:FRA (https://www.zonebourse.com/cours/action/XPLORA-TECHNOLOGIES-122370094/secteur-notations/)
 - Xplora Technologies: Sector comparison by Surperformance© Rating : Sector comparison Xplora Technologies Other Phones & Handheld Devices (Technology) - Sector performance 86P: (https://www.marketscreener.com/quote/stock/XPLORA-TECHNOLOGIES-116155898/sector-ratings/)
+- Xplora Technologies : Comparaison sectorielle par Notation ... : Comparaison sectorielle Xplora Technologies Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles 86P:FRA (https://www.zonebourse.com/cours/action/XPLORA-TECHNOLOGIES-122370094/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 

@@ -12,7 +12,7 @@
 - Capitalisation : 648,950,400
 - PER (12 mois) : 17.5625
 - PER (prévu) : 6.3863635
-- Cours / valeur comptable : 1.0453869
+- Cours / valeur comptable : 1.0330882
 - Marge nette : 2.4%
 - Marge opérationnelle : 5.4%
 - ROE : 6.0%
@@ -69,12 +69,12 @@ Ratios calculés :
 
 - Action Scana ASA  Cours SCANA Bourse Oslo Bors - ZonebourseScana ASA : Performances sectorielles - Fraisage & fonte de . : 6 days ago · SCANA ASA est une société basée en Norvège, qui est la société mère d'un groupe maritime norvégien. La société se concentre sur la fourniture de produits et de services au secteur ... Comparaison sectorielle Scana ASA Fraisage & fonte de (https://www.zonebourse.com/cours/action/SCANA-ASA-1413270/)
 - Scana ASA : Performances sectorielles - Fraisage & fonte de ... : Comparaison sectorielle Scana ASA Fraisage & fonte de fer, acier (Matériaux de base) - Performances sectorielles SCANA: (https://www.zonebourse.com/cours/action/SCANA-ASA-1413270/secteur/)
-- Scana ASA Company Profile  PARADIS, VESTLAND  Competitors ...Industrial History – Solutions for Tomorrow - ScanaProfil d : Find company research, competitor information, contact details & financial data for Scana ASA of PARADIS, VESTLAND. Get the latest business insights from Dun & Bradstreet. Industrial History – Solutions for Tomorrow Scana delivered resilient profitab (https://www.dnb.com/business-directory/company-profiles.scana_asa.1149f2f5aa5e0821dfba7286d5ebc898.html)
-- Industrial History – Solutions for Tomorrow - Scana : Industrial History – Solutions for Tomorrow Scana delivered resilient profitability in the third quarter, despite lower activity levels. The results reflect continued cost discipline and solid operational performance. (https://scana.no/)
+- Scana ASA Company Profile  PARADIS, VESTLAND  Competitors ...Scana ASA, SCANA:OSL profile - FT.com - Financial TimesInve : Find company research, competitor information, contact details & financial data for Scana ASA of PARADIS, VESTLAND. Get the latest business insights from Dun & Bradstreet. 1 day ago · Scana ASA (SCANA:OSL) company profile with history, revenue, merge (https://www.dnb.com/business-directory/company-profiles.scana_asa.1149f2f5aa5e0821dfba7286d5ebc898.html)
+- Scana ASA, SCANA:OSL profile - FT.com - Financial Times : 1 day ago · Scana ASA (SCANA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SCANA:OSL)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Scana : News & Media Contact Anette Netteland Dybvik (on parental leave) Head of Communication & Sustainability anette.dybvik@scana.no (https://scana.no/investors/annual-reports/)
 - Scana ASA - Annual report 2025 : Apr 23, 2026 · April 23, 2026 Scana ASA – Annual report 2025 The Board of Directors in Scana ASA has approved the 2025 annual report. The annual report is attached, including the annual report in European Single Electronic Format (ESEF). (https://scana.no/news/scana-asa-annual-report-2025/)
 - Scana ASA (OSL:SCANA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Scana ASA (OSL:SCANA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SCANA/revenue/)
-- Scana ASA Chiffre d'affaires - Investing.com : Dec 4, 2026 · Le chiffre d'affaires de Scana pour les douze derniers mois est de 1,603 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Scana ASA et plus. (https://fr.investing.com/pro/XOSL:SCANA/explorer/total_rev)
+- Scana ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Scana ASA de 2016 à 2025 (https://companiesmarketcap.com/fr/scana-asa/rapports-annuels/)

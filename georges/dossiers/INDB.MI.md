@@ -65,8 +65,8 @@ Ratios calculés :
 
 - Analyse & Aperçu des parts de marché de Indel B S.p.A ... : Voir les performances de Indel B S.p.A en juillet 2026, analyser l'état des actions et la situation financière de Indel B S.p.A, découvrir les principaux concurrents de Indel B S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/indelb.com/)
 - Indel B S.p.A. : Comparaison Sectorielle (Chauffage ... : Comparaison sectorielle Indel B S.p.A. Chauffage, Ventilation et systèmes d'air conditionné (Valeurs industrielles) - Performances sectorielles INDB:BIT (https://www.zonebourse.com/cours/action/INDEL-B-S-P-A-34973381/secteur-consensus/)
-- Indel B S.p.A. : Performances sectorielles - Chauffage ... : Comparaison sectorielle Indel B S.p.A. Chauffage, Ventilation et systèmes d'air conditionné (Valeurs industrielles) - Performances sectorielles INDB:BIT (https://www.zonebourse.com/cours/action/INDEL-B-S-P-A-34973381/secteur/)
-- Investor Relations - IndelB Group : Investor Relations Investor Relations Our IR policy Communicating financial information is a strategic function for Indel B, a fundamental tool to constantly share, debate and exchange views with financial operators and the business community - inclu (https://www.indelbgroup.com/en/investor-relations)
+- Indel B S.p.A. : Performances sectorielles - Chauffage ... : Comparaison sectorielle Indel B S.p.A. Chauffage, Ventilation et systèmes d'air conditionné (Valeurs industrielles) - Performances sectorielles 2I6: (https://www.zonebourse.com/cours/action/INDEL-B-S-P-A-50919978/secteur/)
+- Indel B SpA, INDB:MIL profile - FT.com - Financial Times : 4 days ago · Indel B SpA (INDB:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=INDB:MIL)
 
 ## Recherche web : résultats et perspectives
 

@@ -65,7 +65,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Next Geosolutions Europe SpA, NXT:MIL profile - FT.com : 22 hours ago · Next Geosolutions Europe SpA (NXT:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NXT:MIL)
+- Next Geosolutions Europe SpA, NXT:MIL profile - FT.com : 23 hours ago · Next Geosolutions Europe SpA (NXT:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NXT:MIL)
 - Next Geosolutions Europe SpA (BIT:NXT) Company Profile ...Financial Statements and Periodic Reports  NextGeoNext Geosolu : 1 day ago · Company profile for Next Geosolutions Europe SpA (BIT:NXT) with a description, list of executives, contact details and other key facts. Jun 30, 2026 · Next Geosolutions annual and consolidated financial statements and half-year financial  (https://stockanalysis.com/quote/bit/NXT/company/)
 - Financial Statements and Periodic Reports  NextGeo : Jun 30, 2026 · Next Geosolutions annual and consolidated financial statements and half-year financial reports from 2021 onwards, available to download in PDF. (https://www.nextgeo.eu/en/investor/financial-statements-and-periodic-reports/)
 - Next Geosolutions Europe SpA (BIT:NXT) Revenue - Stock Analysis : 4 days ago · Next Geosolutions Europe SpA had revenue of 202.48M EUR in the half year ending June 30, 2026, with 101.46% growth. In the year 2025, Next Geosolutions Europe SpA had annual revenue of 264.42M with 32.60% growth. That makes Next Geosolut (https://stockanalysis.com/quote/bit/NXT/revenue/)

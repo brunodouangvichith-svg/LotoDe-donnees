@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Cembre S.p.A. : Comparaison Sectorielle (Composants ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-consensus/)
-- Cembre S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-valorisation/)
-- Top Cembre Competitors and Alternatives  Craft.co : Cembre's main competitors include Zoppas Industries, Iscar Metals, Aircraft & Commercial Enterprises and LS Cable & System USA. Compare Cembre to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/cembre/competitors)
-- Cembre SpA Competitors  Companies like Cembre SpA - RocketReach : View Cembre SpA's top competitors like 3M, Amphenol, and Draka Elevator. (https://rocketreach.co/cembre-spa-competitors_b7084eb4c4ca1b1f)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise CEMBRE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de CEMBRE CMB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCMB/)
-- Société CEMBRE SARL : Chiffre d'affaires, statuts, extrait d ... : Description : Avis de modification Dénomination sociale : CEMBRE SARL Forme : SARL Siège social : 22, avenue Ferdinand de Lesseps - 91420 MORANGIS Capital social : 1 071 000 euros Numéro SIREN : 348 716 754 Conformément aux statuts de la société, aux (https://www.pappers.fr/entreprise/cembre-sarl-348716754)
-- Cembre (BIT CMB) : résultats, chiffre d'affaires et PER : Consultez les données financières de Cembre (BIT CMB, IT0001128047) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/cmb-cembre/finances)
-- Cembre S.p.A. - Rapports annuels - CompaniesMarketCap.com : Cembre S.p.A. est un fabricant italien de connecteurs électriques et d'outils de pose basé à Brescia. Il est surtout connu pour ses cosses, ses connecteurs et ses presse-étoupes. Il fabrique aussi des outils à batterie, du matériel d'entretien de voi (https://companiesmarketcap.com/fr/cembre-spa/rapports-annuels/)
+- recherche indisponible (No results found.)

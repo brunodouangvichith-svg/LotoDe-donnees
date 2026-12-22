@@ -63,10 +63,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Redelfi SpA (RDF) Peers & Similar Stocks Comparison  ADVFN : Redelfi SpA (RDF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/RDF/peers-comparison)
-- Redelfi S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z: (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-203230104/secteur-notations/)
 - Redelfi S.p.A. : Comparaison Sectorielle (Services de ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z:FRA (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-139374437/secteur-consensus/)
+- Redelfi S.p.A. : Performances sectorielles - Services de ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles RDF:BIT (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-139195283/secteur/)
 - Redelfi SpA (RDF) Comparaison des Pairs et Actions Similaires ... : Redelfi SpA (RDF) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/RDF/comparaison-des-pairs)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements & Reports  Redelfi : Access Redelfi's financial statements and reports, including annual and consolidated financial statements and financial documents. (https://redelfi.com/en/financial-statements-reports/)
+- Bilanci  Redelfi : Jun 30, 2026 · Consulta i Bilanci e le Relazioni Finanziarie di Redelfi: bilanci d'esercizio, bilanci consolidati, e documenti finanziari. (https://redelfi.com/bilanci-relazioni-finanziari/)
+- Redelfi 2026 filings — annual reports & disclosures : All 64 regulatory filings released by Redelfi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/redelfi/2026/)
+- Résultats entreprise REDELFI, chiffre d'affaires (CA) et ... : Consultez les données financières de REDELFI RDF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRDF/)

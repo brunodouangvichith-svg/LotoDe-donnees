@@ -64,9 +64,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Segments d'Activités SMCP SA - Zonebourse.com : Comprendre l'activité et la répartition du chiffre d'affaires de SMCP SA (SMCP). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/SMCP-SA-38166115/finances-segments/)
-- SMCP SA : Comparaison Sectorielle (Détaillants de vêtements ... : Comparaison sectorielle SMCP SA Détaillants de vêtements et accessoires - Autres (Consommation cyclique) - Performances sectorielles SFC:FRA (https://www.zonebourse.com/cours/action/SMCP-SA-38209848/secteur-consensus/)
-- Résultats S1 2026 - SMCP : Jul 28, 2026 · EBIT ajusté de 53 M€, en progression de 25% en valeur absolue, soutenu notamment par le niveau de marge brute de gestion (76% du chiffre d’affaires). La rentabilité de SMCP de 8,9% du chiffre d’affaires (+1,8 pp vs S1 2025) s’inscrit d (https://www.smcp.com/fr/smcp-communique-resultat-s1-2026/)
 - SMCP SA (SMCP) Peers & Similar Stocks Comparison  ADVFN : SMCP SA (SMCP) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/SMCP/peers-comparison)
+- SMCP SA : Comparaison Sectorielle (Détaillants de vêtements ... : Comparaison sectorielle SMCP SA Détaillants de vêtements et accessoires - Autres (Consommation cyclique) - Performances sectorielles SFC:FRA (https://www.zonebourse.com/cours/action/SMCP-SA-38209848/secteur-consensus/)
+- Finance - SMCP : Dans un environnement complexe marqué par des incertitudes politiques, en France notamment, la croissance à périmètre comparable en retail et les partenaires en wholesale ont soutenu cette performance, compensant l’impact de notre plan d’optimisation (https://www.smcp.com/fr/finance/)
 
 ## Recherche web : résultats et perspectives
 

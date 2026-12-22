@@ -56,8 +56,8 @@ Ratios calculés :
 
 - Analyse Banca IFIS de la part de marché pour octobre 2026 : Voir les performances de Banca IFIS en octobre 2026, analyser l'état des actions et la situation financière de Banca IFIS, découvrir les principaux concurrents de Banca IFIS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/bancaifis.it/)
 - Top Banca Ifis Alternatives, Competitors - CB Insights : Banca Ifis 's alternatives and competitors See how Banca Ifis compares to similar products. Banca Ifis 's top competitors include Nuova CariChieti, and Credito Emiliano Holding. (https://www.cbinsights.com/company/banca-ifis/alternatives-competitors)
-- Investor Relations  Banca Ifis : Dec 7, 2026 · Banca Ifis pays special attention to Institutional Investor Relations, sharing financial highlights and providing constantly updated disclosures. (https://www.bancaifis.it/en/investor-relations/)
 - Banca IFIS S.p.A. : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Banca IFIS S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles IF:BIT (https://www.zonebourse.com/cours/action/BANCA-IFIS-S-P-A-94199/secteur-consensus/)
+- Banca IFIS S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Banca IFIS S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles IF:BIT (https://www.zonebourse.com/cours/action/BANCA-IFIS-S-P-A-94199/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 

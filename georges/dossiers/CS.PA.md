@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 97,752,350,720
 - PER (12 mois) : 12.948787
-- PER (prévu) : 10.708729
+- PER (prévu) : 10.697426
 - Cours / valeur comptable : 2.1746414
 - Marge nette : 10.4%
 - Marge opérationnelle : 11.3%
@@ -60,14 +60,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Axa : analyse du groupe et chiffres clés - Xerfi : Jun 22, 2026 · Axa – Analyse du groupe et chiffres clés L'organisation du groupe et les caractéristiques de ses principales divisions L'analyse du marché mondial et sa segmentation Les forces et faiblesses du groupe par rapport à ses principaux concu (https://www.xerfi.com/presentationetude/axa-etude-groupe_ent58)
-- Axa (CS) Comparaison des Concurrents Déclarés Publiquement ... : Axa (CS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/axa-CS/concurrents)
-- AXA SA (AXA) Competitive Analysis & Comparison (2026) : Oct 21, 2026 · Competition analysis of AXA SA (AXA). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/AXA/competition)
-- Marché Axa Sa : Tendances et opportunités 2032  WiseGuyReports : Le marché mondial d'AXA SA se caractérise par un paysage complexe de concurrents s'efforçant de s'assurer une plus grande part du secteur diversifié des services financiers et d'assurance. (https://www.wiseguyreports.com/fr/reports/axa-sa-market)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - resultats  AXA : Investisseurs Résultats Retrouvez dans cette page l’ensemble de l’information financière du Groupe AXA : les indicateurs d’activité trimestriels à 3 et 9 mois ainsi que les résultats semestriels et annuels. (https://www.axa.com/fr/investisseurs/resultats)
 - Rapports annuels et semestriels - AXA : Investisseurs Rapports annuels et semestriels Retouvez ici les dernières publications financières du groupe AXA. (https://www.axa.com/fr/investisseurs/rapports-annuels-et-semestriels)
-- Comptes et résultats AXA : chiffre d'affaires, résultat net ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'AXA : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/axa-FR0000120628-comptes.html)
-- Chiffres Clés AXA : Retrouvez sur cette page toutes les informations et chiffres clés sur le groupe AXA. (https://www.axa.fr/particuliers/qui-sommes-nous/chiffres-cles.html)
+- Comptes et résultats AXA : chiffre d'affaires, résultat net ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'AXA : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/axa-FR0000120628-comptes.html)
+- Résultats entreprise AXA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de AXA CS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPCS/)

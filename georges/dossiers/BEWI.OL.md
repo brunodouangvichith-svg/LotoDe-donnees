@@ -63,14 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- BEWI ASA : Comparaison Sectorielle (Conteneurs et emballages ... : Comparaison sectorielle BEWI ASA Conteneurs et emballages hors papier - Autres (Matériaux de base) - Performances sectorielles BEWI: (https://www.zonebourse.com/cours/action/BEWI-ASA-111482993/secteur-consensus/)
-- BEWI ASA Annual report 2025 : The BEWI group (“BEWI” or “the group”) comprises BEWI ASA (“the parent company”) and all subsidiaries and associated companies. The parent company, BEWI ASA, is a Norwegian public limited liability company. (https://bewi.com/wp-content/uploads/2026/03/BEWI-Annual-report-2025.pdf)
 - BEWI ASA : Performances sectorielles - Conteneurs et ... : Comparaison sectorielle BEWI ASA Conteneurs et emballages hors papier - Autres (Matériaux de base) - Performances sectorielles BEWI: (https://www.zonebourse.com/cours/action/BEWI-ASA-111482993/secteur/)
-- Bewi ASA, BEWI:OSL profile - FT.com - Financial Times : 22 hours ago · Bewi ASA (BEWI:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BEWI:OSL)
+- Bewi ASA, BEWI:OSL profile - FT.com - Financial Times : 1 day ago · Bewi ASA (BEWI:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BEWI:OSL)
+- BEWI ASA Annual report 2025 : The BEWI group (“BEWI” or “the group”) comprises BEWI ASA (“the parent company”) and all subsidiaries and associated companies. The parent company, BEWI ASA, is a Norwegian public limited liability company. (https://bewi.com/wp-content/uploads/2026/03/BEWI-Annual-report-2025.pdf)
+- BEWI ASA : Comparaison Sectorielle (Conteneurs et emballages ... : Comparaison sectorielle BEWI ASA Conteneurs et emballages hors papier - Autres (Matériaux de base) - Performances sectorielles BEWI: (https://www.zonebourse.com/cours/action/BEWI-ASA-111482993/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - BEWI ASA Annual report 2025 : The BEWI group (“BEWI” or “the group”) comprises BEWI ASA (“the parent company”) and all subsidiaries and associated companies. The parent company, BEWI ASA, is a Norwegian public limited liability company. (https://bewi.com/wp-content/uploads/2026/03/BEWI-Annual-report-2025.pdf)
 - BEWi ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels BEWi ASA de 2016 à 2025 (https://companiesmarketcap.com/fr/bewi-asa/rapports-annuels/)
-- BEWI ASA (OSL:BEWI) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for BEWI ASA (OSL:BEWI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BEWI/revenue/)
+- BEWi ASA 2026 filings — annual reports & disclosures : All 55 regulatory filings released by BEWi ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bewi/2026/)
 - BEWi ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · BEWi ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/bewi/)

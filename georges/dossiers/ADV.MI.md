@@ -69,7 +69,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Société ADVENTURE à SOUSTONS (40140). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionna : Chiffre d'affaires 182500,00 NC - · Résultats net 113200,00 NC - · Marge brute 146500,00 NC - · Résultats d'exploitation 145200,00 NC - 
-- Société ADVENTURE GROUP à SAINTE-FOY-LES-LYON (69110). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, : ADVENTURE GROUP à SAINTE-FOY-LES-LYON (484016324). RCS, K-BIS, RNE, SIREN, SIRET, bilans, statuts, chiffre d'affaires, valeur… 
-- Société ADVENTURE à COIGNIERES (78310). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, action : Performance de l'entreprise: Résultats net -191200,00 68000,00 -381 % 
-- Société ADVENTURE à LIMOGES (87000). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnai : Chiffre d'affaires NC NC - · Résultats net 149200,00 113300,00 32 % · Marge brute NC NC - · Résultats d'exploitation NC NC - · Ebitda NC NC - 
+- 03-Financial Report  Adventure : Jun 30, 2024 · Financial Reports Financial Reports Financial Reports 2026 Relazione Finanziaria Consolidata al 30 giugno 2026 2025 Relazione Finanziaria Consolidata al 30 giugno 2025 Relazione di Revisione RIA GT Fascicolo di Bilancio 2024 Relazione  (https://adventurespa.it/03-financial-report/)
+- Société ADVENTURE : Chiffre d'affaires, statuts, extrait d ... : Jan 6, 2024 · ADVENTURE à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/adventure-983255324)
+- Investor Relations  Adventure : Investor Relations Clarity, Continuity, Transparency Adventure S.p.A’s Investor Relations activity continuously provides the financial community with useful elements for a correct assessment of the Company’s results and prospects. (https://adventurespa.it/investor-relations-2/)
+- Adventure SpA 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Adventure SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/adventure-spa/2026/)

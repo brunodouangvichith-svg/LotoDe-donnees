@@ -9,8 +9,9 @@
 - Pays : Belgium
 - Effectif : 19,116
 - Devise : EUR
+- Capitalisation : 15,911,762,944
 - PER (12 mois) : 7.8240743
-- PER (prévu) : 8.944744
+- PER (prévu) : 8.936472
 - Cours / valeur comptable : 1.5564561
 - Marge nette : 17.7%
 - Marge opérationnelle : 8.8%
@@ -56,10 +57,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ageas SA/NV (AGESY) Stock Competitors & Similar Stocks ...ageas SA/NV (FO4N) Competitive Analysis & Comparison (2026)Age : ageas SA/NV (AGESY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Oct 21, 2026 · Competition analysis of ageas SA/NV (FO4N). Compares it with key competitors (https://seekingalpha.com/symbol/AGESY/peers/comparison)
-- ageas SA/NV (FO4N) Competitive Analysis & Comparison (2026) : Oct 21, 2026 · Competition analysis of ageas SA/NV (FO4N). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/FO4N/competition)
 - Ageas NV (PK) (AGESF) Comparaison des Concurrents Déclarés ... : Ageas NV (PK) (AGESF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AGESF/concurrents)
-- Analyse & Aperçu des parts de marché de Ageas  Similarweb : Voir les performances de Ageas en avril 2026, analyser l'état des actions et la situation financière de Ageas, découvrir les principaux concurrents de Ageas, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ageas.com/)
+- ageas SA/NV (AGESY) Stock Competitors & Similar Stocks ...ageas SA/NV: Target Price Consensus and Analysts ...Ageas (AGE : ageas SA/NV (AGESY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 6 hours ago · ageas SA/NV analysts consensus, targets, ratings and recommendations  Euronex (https://seekingalpha.com/symbol/AGESY/peers/comparison)
+- ageas SA/NV: Target Price Consensus and Analysts ... : 6 hours ago · ageas SA/NV analysts consensus, targets, ratings and recommendations  Euronext Bruxelles: AGS  Euronext Bruxelles (https://www.marketscreener.com/quote/stock/AGEAS-SA-NV-5975/consensus/)
+- Ageas (AGESY) Stock Price, News & Analysis - MarketBeatAgeas SA/ NV (AGESY) Competitors 2025 - GuruFocusAgeas SA/NV, AGE : 1 day ago · Should You Buy or Sell Ageas Stock? Get The Latest AGESY Stock Analysis, Price Target, Dividend Info, and Headlines at MarketBeat. Compare Ageas SA/ NV (AGESY) to competitors with price, technicals, performance, and fundamentals compariso (https://www.marketbeat.com/stocks/OTCMKTS/AGESY/)
 
 ## Recherche web : résultats et perspectives
 

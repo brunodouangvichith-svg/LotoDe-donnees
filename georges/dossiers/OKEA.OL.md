@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- OKEA : We’re OKEA – a leading operator of mid- and late-life assets on the Norwegian continental shelf. We extend field life, explore for new resources, and unlock value from existing infrastructure. (https://okea.no/)
+- OKEA ASA : Comparaison Sectorielle (Pétrole - exploration ... : Secteur: Energie Energie - combustible fossile Pétrole et gaz Pétrole et gaz - exploration / production Pétrole - exploration / production - maritime (https://www.zonebourse.com/cours/action/OKEA-ASA-60037632/secteur-consensus/)
+- OKEA ASA : Comparaison Sectorielle (Pétrole - exploration ... : Comparaison sectorielle OKEA ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles 3SX.FRA (https://www.zonebourse.com/cours/action/OKEA-ASA-60454013/secteur-consensus/)
+- Investor - OKEA : 21.12.2026 OKEA ASA – Minutes of extraordinary general meeting 03.12.2026 OKEA ASA increases ownership in the Brage hub 03.12.2026 OKEA ASA – Production from Bestla ahead of schedule (https://okea.no/investor/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - OKEA : Reports and presentations Latest news OKEA ASA – Minutes of extraordinary general meeting Q3 2026 (https://okea.no/investor/reports-and-presentations/)
-- OKEA ASA – Publication of annual reports for 2025 - OKEA : Mar 27, 2026 · Trondheim, 27 March 2026 - OKEA ASA (OSE ticker: "OKEA") hereby publishes the following reports for 2025: Integrated report and annual statement of reserves and resources. (https://okea.no/2026/03/okea-asa-publication-of-annual-reports-for-2025/)
-- OKEA ASA 2026 filings — annual reports & disclosures : All 106 regulatory filings released by OKEA ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/okea-asa/2026/)
-- OKEA ASA (OSL:OKEA) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for OKEA ASA (OSL:OKEA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OKEA/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

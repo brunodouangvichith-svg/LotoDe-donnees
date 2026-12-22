@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor - salmonevolution.no : Salmon Evolution is extending the ocean’s potential by transferring the best conditions offered by the sea to farm fish on land through our chosen hybrid flow-through technology. This provides a truly sustainable production process with controlled an (https://salmonevolution.no/investor/)
+- Salmon Evolution ASA (OSL:SALME) Competitors 2025 - GuruFocus : Compare Salmon Evolution ASA (OSL:SALME) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:SALME/analysis)
+- Salmon Evolution : Salmon Evolution is a first mover in utilising the hybrid flow-through system to farm salmon on land. This secures a truly sustainable production process with controlled and optimal growth conditions while limiting operational and biological risk. (https://salmonevolution.no/)
+- Salmon Evolution ASA : Comparaison Sectorielle (Aquaculture ... : 09/10 Pareto Securities abaisse son objectif de cours sur Salmon Evolution à 4,20 couronnes norvégiennes (5,20), réitère sa recommandation d’achat FW 01/10 Affärsvärlden émet une ... (https://www.zonebourse.com/cours/action/SALMON-EVOLUTION-ASA-128691346/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports - salmonevolution.no : May 6, 2026 · Browse Salmon Evolution investor reports including financials, annual and quarterly updates, performance data and shareholder resources (https://salmonevolution.no/investor/reports/)
 - ANNUAL REPORT 2025 - salmonevolution.no : Our Strategy for Sustainable Growth Our strategy prioritizes delivering premium-quality salmon, expanding responsibly, and leveraging innovation to set new industry standards. Salmon Evolution has invested heavily in building a robust organization, i (https://salmonevolution.no/wp-content/uploads/2026/05/SALME-Annual-Report-2025.pdf)
 - Salmon Evolution ASA 2026 filings — annual reports ... : All 82 regulatory filings released by Salmon Evolution ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/salmon-evolution-asa/2026/)
-- SALMON EVOLUTION ASA Financial Summary  Norway  Key Ratios ... : SALMON EVOLUTION ASA (Norway) financial summary: P/E ratio, market cap, revenue, margins, ROE and key metrics. Quarterly data from ESEF regulatory filings. (https://atlantisdatasolutions.com/europe/salmon-evolution-asa/summary)
+- Salmon Evolution ASA (OSL:SALME) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Salmon Evolution ASA (OSL:SALME) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SALME/revenue/)

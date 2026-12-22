@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ecosuntek SPA (ECK) Peers & Similar Stocks Comparison  ADVFN : Sep 26, 2026 · Ecosuntek SPA (ECK) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/ECK/peers-comparison)
+- Ecosuntek - 2025 Company Profile, Team & Competitors - Tracxn : Ecosuntek is a public company based in Gualdo Tadino (Italy), founded in 2008. It operates as a Solar PV installer for commercial buildings and industries. The company has 108 active competitors, including 3 funded and 17 that have exited. Its top co (https://tracxn.com/d/companies/ecosuntek/__rJyw2NT02n3DK9RCdEcBVXsTnJRP6jbYTSOWAIO3JpI)
+- Ecosuntek S.p.A. : Performances sectorielles - Services aux ... : Comparaison sectorielle Ecosuntek S.p.A. Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles ECK:BIT (https://www.zonebourse.com/cours/action/ECOSUNTEK-S-P-A-192028143/secteur/)
+- ECOSUNTEK  IT0005654766  Euronext exchange Live quotes : Stock ECOSUNTEK Common Stock IT0005654766 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005654766-EXGM)
 
 ## Recherche web : résultats et perspectives
 
 - Ecosuntek S.p.A. publie ses résultats annuels pour l'exercice ... : May 29, 2026 · Ecosuntek S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 1 221,71 ... (https://www.zonebourse.com/actualite-bourse/ecosuntek-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5cd2d18bf62c)
 - Ecosuntek 2026 filings — annual reports & disclosures : All 61 regulatory filings released by Ecosuntek in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ecosuntek/2026/)
 - Résultats entreprise ECOSUNTEK, chiffre d'affaires (CA) et ... : Consultez les données financières de ECOSUNTEK ECK MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gECK/)
-- Résultats entreprise ECOSUNTEK, chiffre d'affaires (CA) et ... : Consultez les données financières de ECOSUNTEK IT0005654766 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005654766/)
+- Ecosuntek S.p.A. Reports Earnings Results for the Full Year ... : May 29, 2026 · Ecosuntek S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 1,221.71 million compared to EUR 746.01 million a year ago. (https://www.marketscreener.com/news/ecosuntek-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7f5cd2d18bf62c)

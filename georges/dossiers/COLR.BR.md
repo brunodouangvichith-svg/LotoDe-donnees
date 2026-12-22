@@ -10,9 +10,9 @@
 - Effectif : 30,000
 - Devise : EUR
 - Capitalisation : 4,368,395,264
-- PER (12 mois) : 13.121429
-- PER (prévu) : 12.882775
-- Cours / valeur comptable : 1.3439661
+- PER (12 mois) : 11.813506
+- PER (prévu) : 13.29209
+- Cours / valeur comptable : 1.3272164
 - Marge nette : 3.3%
 - Marge opérationnelle : 4.7%
 - ROE : 11.7%
@@ -77,4 +77,4 @@ Ratios calculés :
 - Annual reports - Colruyt Group : Jul 31, 2025 · Colruyt Group's annual reports of the last ten financial years. (https://www.colruytgroup.com/en/investor-relations/annual-reports)
 - Comptes et résultats Colruyt : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Colruyt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/colruyt-BE0974256852-comptes.html)
 - Colruyt Group N.V. publie ses résultats annuels pour l ... : Jun 18, 2025 · Colruyt Group N.V. a publié ses résultats financiers pour l'exercice annuel clos le 31 mars 2025. Sur l'ensemble de l'année, le groupe a enregistré un chiffre d'affaires de 10 963,4 millions d ... (https://www.zonebourse.com/cours/action/COLRUYT-GROUP-NV-5976/actualite/Colruyt-Group-N-V-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-mars-2025-50268827/)
-- Colruyt Group N.V. publie ses résultats annuels pour l ... : Jun 17, 2026 · Colruyt Group N.V. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 mars 2026. Sur la période, la société a enregistré un chiffre d'affaires de 10 568 millions ... (https://www.zonebourse.com/actualite-bourse/colruyt-group-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-mars-2026-ce7f5edadc8df224)
+- COMPTES ANNUELS EN EUROS - corporate.colruytgroup.com : Les comptes annuels ent / n'ont* pas été vérifiés ou corrigés par un expert-comptable externe, par un réviseur d'entreprises qui n'est pas le commissaire, par un comptable agréé ou par un comptable-fiscaliste agréé. (https://corporate.colruytgroup.com/corp/static/assets/shareholders/Comptes_annuels.pdf)

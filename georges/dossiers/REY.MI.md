@@ -10,7 +10,7 @@
 - Effectif : 16,429
 - Devise : EUR
 - Capitalisation : 5,154,976,256
-- PER (12 mois) : 18.970587
+- PER (12 mois) : 18.428572
 - PER (prévu) : 16.669722
 - Cours / valeur comptable : 3.4270396
 - Marge nette : 12.5%
@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reply (company) - Wikipedia : Reply S.p.A. is an Italian information technology consulting, system integration and digital services company headquartered in Turin. 3 It describes itself as a network of highly specialised companies that support large industrial groups in developin (https://en.wikipedia.org/wiki/Reply_(company))
+- Reply Spa (REJA) Comparaison des Concurrents Déclarés ... : Reply Spa (REJA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/REJA/concurrents)
+- Reply S.p.A. : Comparaison Sectorielle (Conseil en ... : Comparaison sectorielle Reply S.p.A. Conseil en technologie et services d'externalisation (Technologie) - Performances sectorielles REJA: (https://www.zonebourse.com/cours/action/REPLY-S-P-A-68970730/secteur-consensus/)
+- Investors - Reply : Mar 31, 2023 · Investors Made up of a network of highly-specialised companies in different areas of expertise, Reply's defining characteristics are its knowledge, flexible structure, and commitment to technological innovation, which enable it to anti (https://www.reply.com/en/investors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports  Reply : Mar 31, 2023 · Discover all of Reply's financial reports directly from the official website. (https://www.reply.com/en/investors/financial-reports)
+- Investors - Reply : Mar 31, 2023 · Investors Made up of a network of highly-specialised companies in different areas of expertise, Reply's defining characteristics are its knowledge, flexible structure, and commitment to technological innovation, which enable it to anti (https://www.reply.com/en/investors)
+- Reply S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Reply S.p.A. a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 2.449,99 ... (https://www.zonebourse.com/actualite-bourse/reply-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dfd98ffe2c)
+- Reply France (Paris 9e) : chiffre d'affaires, santé ... : Reply France (Paris 9e) : société de conseil en perte (20,7 M€ en 2025) et sans dette financière. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/reply-france-802136671)

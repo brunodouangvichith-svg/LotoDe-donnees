@@ -9,7 +9,7 @@
 - Pays : Italy
 - Effectif : 4,100
 - Devise : EUR
-- Capitalisation : 15,617,412,096
+- Capitalisation : 15,584,762,880
 - PER (12 mois) : 11.909605
 - PER (prévu) : 12.932515
 - Cours / valeur comptable : 3.205596
@@ -57,11 +57,11 @@ Ratios calculés :
 - Banca Mediolanum S.p.A. : Comparaison Sectorielle (Banques ... : Sep 21, 2026 · Comparaison sectorielle Banca Mediolanum S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles ME1: (https://www.zonebourse.com/cours/action/BANCA-MEDIOLANUM-S-P-A-187464951/secteur-consensus/)
 - Banca Mediolanum S.p.A. : Comparaison Sectorielle (Banques ... : 14/09 Fitch maintient la note de Banca Mediolanum en raison de sa position sur le marché et de son profil de risque MT ... (https://www.zonebourse.com/cours/action/BANCA-MEDIOLANUM-S-P-A-120796148/secteur-consensus/)
 - Banca Mediolanum SpA (BMED) Publicly Disclosed Competitors ... : Banca Mediolanum SpA (BMED) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/BMED/competitors)
-- Banca Mediolanum S.p.A. (BNCDY) Stock Competitors & Similar ... : Banca Mediolanum S.p.A. (BNCDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BNCDY/peers/comparison)
+- Banca Mediolanum SPA (PK) (BNMDF) Publicly Disclosed ... - ADVFN : Banca Mediolanum SPA (PK) (BNMDF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/BNMDF/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations - Banca Mediolanum : The company Mediolanum S.p.A. underwent a merger by acquisition into Banca Mediolanum S.p.A., previously a subsidiary. On the same date, Mediolanum S.p.a. shares are exchanged with Banca Mediolanum S.p.a. shares on a 1:1 basis. (https://www.bancamediolanum.it/corporate/investors?lang=en)
 - Résultats entreprise BCA MEDIOLANUM, chiffre d'affaires (CA ... : Consultez les données financières de BCA MEDIOLANUM BMED MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gBMED/)
 - Banca Mediolanum SpA (BMED.MI) Annual Report : 4 days ago · Banca Mediolanum SpA (BMED.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/bmed-mi/annual-report/)
-- Banca Mediolanum S.p.A. (BMED.MI) : chiffres clés et ... : Banca Mediolanum S.p.A. (BMED.MI) : chiffre d'affaires, bénéfice net, marge et BPA année par année de 2010 à 2025. CA 2025 : 5,89 Md$. (https://investlytic.co/societe-bmed-mi)
+- Banca Mediolanum Investor Relations — Annual Reports ... : Dec 31, 2025 · Banca Mediolanum is a financial services group specializing in integrated banking, asset management, and insurance solutions. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figu (https://financialfilings.com/companies/banca-mediolanum/)

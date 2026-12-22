@@ -9,7 +9,7 @@
 - Pays : Italy
 - Effectif : 298
 - Devise : EUR
-- Capitalisation : 23,576,446
+- Capitalisation : 22,508,662
 - PER (12 mois) : 13.875001
 - PER (prévu) : 6.201117
 - Cours / valeur comptable : 1.7817014
@@ -63,14 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Siav Spa (SIAV) Comparaison des Pairs et Actions Similaires ... : Sep 23, 2026 · Siav Spa (SIAV) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/SIAV/comparaison-des-pairs)
-- Profil de l'entreprise Siav SpA (SIAV) - Investing.com : Cette page affiche le profil détaillé de Siav SpA, dont un aperçu général des activités de l'entreprise ainsi que des détails sur SIAV filiales. (https://fr.investing.com/equities/siav-company-profile)
-- Siav SpA, SIAV:MIL profile - FT.com - Financial Times : 4 days ago · Siav SpA (SIAV:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SIAV:MIL)
-- Siav S.p.A.: Financial Data Forecasts Estimates and ... : Nov 24, 2026 · Siav S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Siav S.p.A. Stock  SIAV  IT0005504128 (https://www.marketscreener.com/quote/stock/SIAV-S-P-A-142003997/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Siav S.p.A. Benefit corporation  Consolidated Financial ... : INTRODUCTION The consolidated financial statements as at 31 December 2025 of the Siav Group (hereinafter referred to as the ‘Siav Group’ or simply the ‘Group’), of which Siav S.p.A. (hereinafter 'Siav’ or the ‘Parent Company’ or the ‘Company’), have  (https://www.siav.com/wp-content/uploads/2026/04/Bilancio-Consolidato-SIAV-2025_EN.pdf)
-- Siav S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 11, 2026 · Siav S.p.A. a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 35,71 millions d ... (https://www.zonebourse.com/actualite-bourse/siav-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9d08ef622)
-- Siav 2026 filings — annual reports & disclosures : All 70 regulatory filings released by Siav in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/siav/2026/)
-- Siav S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 11, 2026 · Siav S.p.A. a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 35,71 millions d'euros, contre 33,31 millions d'euros un an plus  (https://ch.zonebourse.com/actualite-bourse/siav-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9d08ef622)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

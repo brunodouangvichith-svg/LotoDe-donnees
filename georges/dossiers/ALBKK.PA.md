@@ -64,8 +64,8 @@ Ratios calculés :
 
 - Company overview - Baikowski® : Dec 1, 2018 · Mikael Frenkian, CEO “Since 1904, Baikowski® has been occupying a unique place within the specialty chemicals industry characterized by the company’s capacity for innovation and agility. Its positioning within growing niche markets such (https://www.baikowski.com/en/company-overview/)
 - Groupe Baikowski - Rapport Annuel 2024 vDEF (004) : Des concurrents du Groupe disposant de ressources financières importantes, ou de nouveaux entrants sur le marché, pourraient également mettre au point de nouvelles technologies et procédés industriels plus performants et/ou moins coûteux que ceux dév (https://www.baikowski.com/wp-content/uploads/2025/05/4-Groupe-Baikowski-Rapport-Annuel-2024.pdf)
-- Baikowski (EPA:ALBKK) Statistics & Valuation MetricsALBKK Stock Price (XPAR) & Analyst Rating  MorningstarBaikowski SA,  : Jun 26, 2026 · Detailed statistics for Baikowski SA (EPA:ALBKK) stock, including valuation metrics, financial numbers, share information and more. See Baikowski SA (ALBKK) stock price (XPAR), Morningstar's analyst take & fair value estimate, plus div (https://stockanalysis.com/quote/epa/ALBKK/statistics/)
 - ALBKK Stock Price (XPAR) & Analyst Rating  MorningstarBaikowski SA, ALBKK:PAR profile - FT.com - Financial TimesBaikowsk : See Baikowski SA (ALBKK) stock price (XPAR), Morningstar's analyst take & fair value estimate, plus dividends, financials and news to help you invest smarter. Baikowski SA (ALBKK:PAR) company profile with history, revenue, mergers & acquisitions, pee (https://www.morningstar.com/stocks/xpar/albkk/quote)
+- Baikowski SA, ALBKK:PAR profile - FT.com - Financial Times : Baikowski SA (ALBKK:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBKK:PAR)
 
 ## Recherche web : résultats et perspectives
 

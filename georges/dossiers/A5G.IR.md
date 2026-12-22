@@ -54,14 +54,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- AIB Group Competitors and Alternatives (2026)  BankingNewsAI : 1 week ago - AIB competitors by business: Bank of Ireland and PTSB at home, Revolut and bunq in everyday banking, Davy in wealth, Bank of… 
-- What is Competitive Landscape of AIB Group Company? – Pestel-analysis.com : September 20, 2025 - The primary direct competitors for AIB Group in the Irish market include Bank of Ireland Group and Permanent TSB Group. 
-- AIB Group (AIBG) Competitors and Alternatives 2024 $AIBG : December 29, 2024 - …Money UK (VMUK), Bank of Georgia Group (BGEO), TBC Bank Group (TBCG), Bank of Cyprus Holdings Public (BOCH), Metro Bank… 
-- AIB Group Plc Peers & Key Competitors - GlobalData : Permanent TSB Group Holdings plc · AIB Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. 
+- Top AIB Group (AIBG) Competitors 2026  MarketBeat : 23 hours ago · Is AIB Group (LON:AIBG) the best stock in the Banks industry? Compare AIBG to competitors like BGEO and TBCG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/AIBG/competitors-and-alternatives/)
+- AIB Group Plc (AIBG) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · AIB Group Plc (AIBG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/AIBG/concurrents)
+- AIB Group Competitors and Alternatives (2026)  BankingNewsAI : 6 days ago · What does AIB say about its competition? AIB's 2025 Annual Financial Report (published March 4, 2026), Chief Executive's Review: "In a highly competitive mortgage market, the Group retains an overall market share of 30% and is the primar (https://www.bankingnewsai.com/banks/aib/competitors)
+- AIB Group PLC (PK) (AIBGY) Comparaison des Concurrents ... : AIB Group PLC (PK) (AIBGY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AIBGY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results Centre, Financial Statements  AIB Investor ... : Lastest and archived financial results announcements from AIB. (https://aib.ie/investorrelations/financial-information/results-centre)
 - AIB Group plc AFR Report 2025 : AIB Group plc Annual Financial Report For the year ended 31 December 2025 AIB Group plc is the holding company for Allied Irish Banks, p.l.c. (AIB). AIB is a financial services group operating predominantly in Ireland and the United Kingdom. (https://aib.ie/content/dam/frontdoor/investorrelations/docs/resultscentre/annualreport/2025/aib-group-plc-afr-report-2025.pdf)
+- Financial Results Centre, Financial Statements  AIB Investor ... : Lastest and archived financial results announcements from AIB. (https://aib.ie/investorrelations/financial-information/results-centre)
 - Résultats entreprise AIB GRP, chiffre d'affaires (CA) et ... : Consultez les données financières de AIB GRP AIBG LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uAIBG.L/)
-- AIB Group Plc Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · AIB Group Plc is a financial services group providing a comprehensive range of services to personal, business, and corporate customers. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 yea (https://financialfilings.com/companies/aib-group-plc/)
+- AIB Group plc publie ses résultats annuels pour l'exercice ... : Mar 4, 2026 · AIB Group plc a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, le groupe a enregistré un résultat net de 2 141 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/aib-group-plc-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cd3dc80f322)

@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NEPI Rockcastle NV (NRP) Comparaison des Concurrents Déclarés ... : NEPI Rockcastle NV (NRP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nepi-rockcastle-nv-NRP/concurrents)
+- NEPI Rockcastle N.V. : Comparaison Sectorielle (Autre ... : Comparaison sectorielle NEPI Rockcastle N.V. Autre développement et opérations immobilières (Immobilier) - Performances sectorielles NRP:AMS (https://www.zonebourse.com/cours/action/NEPI-ROCKCASTLE-N-V-36846974/secteur-consensus/)
+- Top NEPI Rockcastle Alternatives, Competitors - CB Insights : Explore NEPI Rockcastle's alternatives and competitors. TriGranit is a real estate developer engaged in mixed-use projects and community transformation. The company provides services that include the development of office spaces, retail spaces, and r (https://www.cbinsights.com/company/nepi-rockcastle-1/alternatives-competitors)
+- NEPI Rockcastle : NEPI Rockcastle maintains a strong focus on transparency, governance, and responsible capital allocation. Our reporting framework is designed to provide clear and timely insight into performance, financial position, and strategic priorities. (https://nepirockcastle.com/)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 - nepirockcastle.com : This document is the PDF/printed version of the 2025 Annual Report of NEPI Rockcastle N.V. and has been prepared for ease of use. The 2025 Annual Report was made publicly available pursuant to section 5:25c of the Dutch Financial Supervision Act (Wet (https://nepirockcastle.com/wp-content/uploads/2026/03/NEPI_Rockcastle_Annual_Report_2025.pdf)
+- Annual Report 2024 – NEPI Rockcastle : Mar 19, 2025 · The Board of directors Social Story Office Contact Details NEPI ROCKCASTLE N.V. Registered address: WTC Zuidas Tower 10 5th Floor Strawinskylaan 563 1077 XX Amsterdam, The Netherlands; Registration number: 87488329 Share code: NRP (https://nepirockcastle.com/reports/annual-report-2024/)
 - NEPI Rockcastle : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de NEPI Rockcastle : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nepi-rockcastle-NL0015000RT3-comptes.html)
 - NEPI Rockcastle N.V. Annual Report 2025 (Mar 18, 2026) : Mar 18, 2026 · PHOTO BENANDA ASSOCIATES ARKA NR NEPI Rockcastle N.V. Annual Report 2025 Company profile NEPI Rockcastle is the premier owner and operator of shopping centres in Central and Eastern Europe (CEE), with a presence in eight countries and  (https://financialfilings.com/filings/nepi-rockcastle-nv/annual-report/2026/32977586/)
 - NEPI Rockcastle N.V. Annual Report 2025 (Feb 24, 2026, 2) : Feb 24, 2026 · NEPI Rockcastle N.V. (NRP · NL0015000RT3) Annual Report 2025 (2), published Feb. 24, 2026. "Reviewed condensed consolidated financial results for the year ended 31 December 2025" (https://financialfilings.com/filings/nepi-rockcastle-nv/annual-report/2026/69178437/)

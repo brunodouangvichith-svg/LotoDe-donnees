@@ -10,7 +10,7 @@
 - Effectif : 6,803
 - Devise : EUR
 - Capitalisation : 415,994,784
-- PER (12 mois) : 25.263157
+- PER (12 mois) : 24.827587
 - PER (prévu) : 13.928655
 - Cours / valeur comptable : 1.4142604
 - Marge nette : 3.0%
@@ -65,12 +65,12 @@ Ratios calculés :
 
 - GPI Competitors & Alternatives (2026) - ZoomInfo : GPI competitors & alternatives GPI Spa is a prominent player in the healthcare IT sector, providing specialized software solutions for clinical management, regional health services, and administrative automation. (https://www.zoominfo.com/competitors/gpi-spa/1304764714)
 - Les marques concurrente de GPI SpA : La marque GPI SpA, fondée en 2000 (Italie), a 772 marques concurrentes. GPI SpA appartient à GPI SpA, cotée à la bourse de Milan. Le code ISIN de GPI SpA (numéro mondial de société cotée) est IT0005221517. GPI SpA appartient au secteur d’activité Con (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-gpi-spa-40000010245-it0005221517/marques-concurrentes/)
-- Statements and Reports - GPI : GPI - Statements and Reports We have deep roots, developed through 35 years of history. Competence, experience and passion guide our present and push us towards the future. (https://www.gpigroup.com/en/investors/reports/)
 - Top GPI Group Competitors and Alternatives  Craft.co : GPI Group's main competitors include Qvera, Concentric Methods, Medarcus and InstyMeds. Compare GPI Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/gpi-group/competitors)
+- GPI S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle GPI S.p.A. Logiciel d'entreprise (Technologie) - Performances sectorielles GPIm: (https://www.zonebourse.com/cours/action/GPI-S-P-A-111967359/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Statements and Reports - GPI : GPI - Statements and Reports We have deep roots, developed through 35 years of history. Competence, experience and passion guide our present and push us towards the future. (https://www.gpigroup.com/en/investors/reports/)
-- Investors  GPI : Oct 7, 2026 · Shareholding as of October 7, 2026 The share capital of Gpi subscribed and paid up is € 13,890,324.40 and is divided into 28,906,881 shares without nominal value, of which 18,925,051 with increased voting rights. The Ordinary Shares of  (https://www.gpigroup.com/en/investors/)
-- GPI S.p.A. (GPI.MI) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 7,834 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de GPI S.p.A.. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaîtr (https://companiesmarketcap.com/fr/gpi-spa/apercu/)
 - Résultats entreprise GPI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GPI GPI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGPI/)
+- Investors  GPI : Oct 7, 2026 · Shareholding as of October 7, 2026 The share capital of Gpi subscribed and paid up is € 13,890,324.40 and is divided into 28,906,881 shares without nominal value, of which 18,925,051 with increased voting rights. The Ordinary Shares of  (https://www.gpigroup.com/en/investors/)
+- GPI S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 30, 2026 · GPI S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré des ventes s'élevant à 530,25 millions d ... (https://www.zonebourse.com/actualite-bourse/gpi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51deda8df724)

@@ -61,10 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investor Relations – Pyrum Innovations AG : Sep 30, 2021 · Investor Relations Pyrum combines a patented recycling technology with a scalable business model and growing industrial demand for circular raw materials. Strategic partnerships, new plant projects, and the expansion of our own capacit (https://www.pyrum.net/en/investor-relations/)
-- Pyrum Innovations AG : Comparaison Sectorielle (Gestion des ... : Comparaison sectorielle Pyrum Innovations AG Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles PYRIF: (https://www.zonebourse.com/cours/action/PYRUM-INNOVATIONS-AG-201433016/secteur-revisions/)
+- PYR  Pyrum Innovations AG Stock Overview (Germany: Xetra ... : Dec 15, 2026 · Complete Pyrum Innovations AG stock information by Barron's. View real-time PYR stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/pyr?countrycode=xe)
 - Pyrum Innovations AG, PYRUM:OSL profile - FT.com : 5 days ago · Pyrum Innovations AG (Pyrum), formerly Pyrum Innovations ESC GmbH, is a Germany-based recycling company. The Company develops, builds, and operates recycling systems using the thermolysis process to extract the raw materials from old tir (https://markets.ft.com/data/equities/tearsheet/profile?s=PYRUM:OSL)
-- Pyrum Innovations - Products, Competitors, Financials ... : Sep 23, 2020 · Pyrum Innovations AG is a company in the recycling and plant engineering sector, specializing in the development and operation of recycling facilities. Use the CB Insights Platform to explore Pyrum Innovations's full profile. (https://www.cbinsights.com/company/pyrum-innovations)
+- Pyrum Innovations AG (FRA:PYR) Stock Price, Chart & NewsPYR.DE Stock Forecast, Price Targets & Analyst RatingsPYR Stock  : 7 hours ago · Get the latest Pyrum Innovations AG (FRA:PYR) stock price quote with financials, statistics, dividends, charts, historical data and more. 4 days ago · Explore PYRUM INNOVATIONS AG (PYR.DE) stock forecast, consensus price target, upside  (https://stockanalysis.com/quote/fra/PYR/)
+- PYR Stock Price (XETR) & Analyst Rating  MorningstarPYRUM INNOVATIONS AKTIEN News  A2G8ZX NachrichtenPyrum Innovations A : 5 days ago · See Pyrum Innovations AG (PYR) stock price (XETR), Morningstar's analyst take & fair value estimate, plus dividends, financials and news to help you invest smarter. 23 hours ago · Weitere Kennzahlen, Fundamentaldaten und Unternehmensinfo (https://www.morningstar.com/stocks/xetr/pyr/quote)
 
 ## Recherche web : résultats et perspectives
 

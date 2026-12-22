@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Les marques concurrente de Otovo ASA : Le code ISIN de Otovo ASA (numéro mondial de société cotée) est NO0010809783. Otovo ASA fait partie du secteur d’activité Semi-conducteurs. Otovo ASA est une marque de Otovo ASA (89K) Marques concurrentes NO0010809783 Dépôt international : Secteur d' (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-otovo-asa-40000036194-no0010809783/marques-concurrentes/)
+- Otovo ASA, OTOVO:OSL profile - FT.com - Financial Times : 1 day ago · Otovo ASA (OTOVO:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OTOVO:OSL)
+- Top Otovo Alternatives, Competitors - CB Insights : Otovo 's alternatives and competitors See how Otovo compares to similar products. Otovo 's top competitors include Samara, Fauna Eco, and Lean Energy Co., Ltd.. (https://www.cbinsights.com/company/otovo/alternatives-competitors)
+- Otovo ASA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Otovo ASA (OTOVD). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/OTOVO-ASA-202622551/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- Otovo - 2025 Annual Report WIP : Otovo ASA is a Norwegian listed company. Our business model has historically been a marketplace model (NSACE code 46180) where we connect homeowners with local installation partners in 13 countries in Europe; Norway, Sweden, France, Spain, Poland, It (https://investor.otovo.com/api/v1/website-media/files/01a1d6b6-0bb0-7883-ac05-f27225aecca2/Otovo+-+2025+Annual+Report+Final.pdf)
 - Otovo ASA 2026 filings — annual reports & disclosures : All 120 regulatory filings released by Otovo ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/otovo-asa/2026/)
-- Otovo ASA (OTOVO.OL) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 186 employés. Ces chiffres proviennent des rapports annuels et intermédiaires d'Otovo ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître co (https://companiesmarketcap.com/fr/otovo-asa/apercu/)
+- Otovo ASA (OSL:OTOVO) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Otovo ASA (OSL:OTOVO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OTOVO/revenue/)
 - Otovo ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Otovo ASA de 2020 à 2025 (https://companiesmarketcap.com/fr/otovo-asa/rapports-annuels/)
+- Otovo ASA: Financial Data Forecasts Estimates and ... : Nov 20, 2026 · Otovo ASA: Forcasts, revenue, earnings, analysts expectations, ratios for Otovo ASA Stock  OTOVO  NO0013721613 (https://www.marketscreener.com/quote/stock/OTOVO-ASA-119139310/finances/)

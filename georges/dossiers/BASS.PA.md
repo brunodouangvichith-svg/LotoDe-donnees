@@ -66,10 +66,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Bassac SA (BASS) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · Bassac SA (BASS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/bassac-BASS/concurrents)
-- Bassac SA (0NEL) Publicly Disclosed Competitors Comparison ... : Bassac SA (0NEL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0NEL/competitors)
+- Bassac SA (BASS) Publicly Disclosed Competitors Comparison ... : 23 hours ago · Bassac SA (BASS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/BASS/competitors)
 - Bassac : Comparaison sectorielle par Notation Surperformance© : Sep 15, 2026 · Comparaison sectorielle Bassac Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BASS:EPA (https://www.zonebourse.com/cours/action/BASSAC-36551/secteur-notations/)
 - BASSAC — Aperçu : Bassac, holding industrielle de participations cotée sur Euronext Paris depuis 2006. (https://bassac.fr/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

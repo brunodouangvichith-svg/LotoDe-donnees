@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Måsøval AS (MAS.OL) Stock Price, News, Quote & History ... : Find the latest Måsøval AS (MAS.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MAS.OL/?fr=sycsrp_catchall)
 - Måsøval: Shareholders Board Members Managers and Company ... : Måsøval: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Oslo Bors: MAS  Oslo Bors (https://www.marketscreener.com/quote/stock/M-SOVAL-123820676/company/)
-- Måsøval Stock (MAS) - Quote Oslo Bors- MarketScreenerInvestor relations – MåsøvalMåsøval AS (OSL:MAS) Market Cap & Net W : Måsøval (MAS:): Stock quote, stock chart, quotes, analysis, advice, financials and news for Stock Måsøval  Oslo Bors: MAS  Oslo Bors Together with our investors, we are shaping a sustainable future for aquaculture – creating lasting value for generat (https://www.marketscreener.com/quote/stock/M-SOVAL-123820676/)
+- Måsøval AS (MAS.OL) Stock Price, News, Quote & History ... : Find the latest Måsøval AS (MAS.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MAS.OL/?fr=sycsrp_catchall)
+- Måsøval AS (OSL:MAS) Market Cap & Net Worth - Stock Analysis : 4 days ago · Måsøval AS has a market cap or net worth of 4.74 billion as of December 18, 2026. It is the 14,337th most valuable company in the world and the 75th biggest in Norway. Its market cap has increased by 64.68% in one year. (https://stockanalysis.com/quote/osl/MAS/market-cap/)
 - Investor relations – Måsøval : Together with our investors, we are shaping a sustainable future for aquaculture – creating lasting value for generations to come. Explore our Investor Relations pages for share information, access to reports, and key insights about Måsøval’s sustain (https://www.masoval.no/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Måsøval AS – Annual report 31.12.2025 – Måsøval : Apr 16, 2026 · Måsøval is a fully integrated producer of Atlantic salmon with more than 50 years of operational experience. Based on the island of Frøya in Central Norway, the company controls the entire value chain -from smolt production to sea-base (https://www.masoval.no/announcements/masoval-as-annual-report-31-12-2025/)
+- Reports and presentations – Måsøval : © 2026 Måsøval AS. Alle rettigheter reservert. Utviklet av VinnVinn Reklame  Personvernerklæring (https://www.masoval.no/investor-relations/reports-and-presentations/)
+- Måsøval AS (OSL:MAS) Revenue - Stock Analysis : 15 hours ago · Current and historical revenue information for Måsøval AS (OSL:MAS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MAS/revenue/)
+- Måsøval AS (OSL:MAS) Financials Overview - Stock Analysis : 15 hours ago · Financials overview for Måsøval AS (OSL:MAS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/MAS/financials/)

@@ -10,7 +10,7 @@
 - Effectif : 3,658
 - Devise : EUR
 - Capitalisation : 321,285,472
-- PER (12 mois) : 8.865385
+- PER (12 mois) : 9.22
 - PER (prévu) : 7.361395
 - Cours / valeur comptable : 0.87376803
 - Marge nette : 4.5%
@@ -70,11 +70,11 @@ Ratios calculés :
 - Top Deceuninck Competitors and Alternatives  Craft.co : Deceuninck's main competitors include Sustonable, Marshalls, Serious Energy and Lapitec. Compare Deceuninck to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/deceuninck/competitors)
 - Les marques concurrente de dp deceuninck : La marque dp deceuninck, fondée en 1992 (Belgique), a 52 marques sœurs et 2958 marques concurrentes. dp deceuninck appartient à DECEUNINCK NV, cotée à la bourse de Bruxelles. Le code ISIN de DECEUNINCK NV (numéro mondial de société cotée) est BE00037 (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-dp-deceuninck-10059136100-be0003789063/marques-concurrentes/)
 - Deceuninck NV (0MEL) Comparaison des Concurrents Déclarés ... : Deceuninck NV (0MEL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0MEL/concurrents)
-- Deceuninck NV : Comparaison Sectorielle (Fournitures et ... : Comparaison sectorielle Deceuninck NV Fournitures et équipements de construction - Autres (Consommation cyclique) - Performances sectorielles 1Z4: (https://www.zonebourse.com/cours/action/DECEUNINCK-NV-50913650/secteur-consensus/)
+- Top 15 Deceuninck Competitors and Alternatives in 2025 : Furthermore, Deceuninck's extensive experience in the market allows them to effectively address customer needs and industry trends, giving them a notable edge over competitors. Additionally, Deceuninck maintains robust supply chain management and ope (https://www.consainsights.com/company-profile/deceuninck/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial results & reports - Deceuninck : Deceuninck half year report H1 2023 Download NL Download EN View all Half-Year Reports (https://www.deceuninck.com/investors/financial-results-reports/)
 - Comptes et résultats Deceuninck : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Deceuninck : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/deceuninck-BE0003789063-comptes.html)
 - Deceuninck (Roye) : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Deceuninck (Roye) : entreprise industrielle, 72,3 M€ de chiffre d'affaires en 2025, rentable (1,34 M€ de bénéfice). Bilans 2014-2025, statuts et actes. (https://www.lescomptes.com/entreprise/deceuninck-sa-471500017)
-- Société DECEUNINCK : Chiffre d'affaires, statuts, extrait d ... : DECEUNINCK à ROYE (80700) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/deceuninck-471500017)
+- Deceuninck NV publie ses résultats annuels pour l'exercice ... : Feb 25, 2026 · Deceuninck NV a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 772,7 millions ... (https://www.zonebourse.com/actualite-bourse/deceuninck-nv-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd2d88bf521)

@@ -66,14 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Groupe TF1 — Wikipédia : Le Groupe TF1 est un groupe de médias français créé le 16 avril 1987 lors de la privatisation de la chaîne de télévision TF1 lancée le 6 janvier 1975. Son principal actionnaire est le groupe industriel français Bouygues. (https://fr.wikipedia.org/wiki/Groupe_TF1)
 - Analyse & Aperçu des parts de marché de Groupe TF1  Similarweb : Voir les performances de Groupe TF1 en mai 2024, analyser l'état des actions et la situation financière de Groupe TF1, découvrir les principaux concurrents de Groupe TF1, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-tf1.fr/)
 - Television Francaise TF1 (TFI) Comparaison des Concurrents ... : Television Francaise TF1 (TFI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/television-francaise-tf1-TFI/concurrents)
 - Concurrents de tf1.fr - Top sites comme tf1.fr  Similarweb : m6.fr se classe au quatrième rang des sites les plus similaires à tf1.fr et canalplus.com occupe la cinquième place en novembre 2026. Les cinq autres concurrents du top 10 sont tf1info.fr, youtube.com, primevideo.com, netflix.com et bfmtv.com. (https://www.similarweb.com/fr/website/tf1.fr/competitors/)
-- TF1 : analyse, chiffres clés et valorisation : 22 hours ago · TF1 : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900.html)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats & Publications  Investisseurs - Groupe TF1 : Jul 24, 2026 · Le groupe TF1 met à votre disposition une information financière de qualité et la plus complète possible. Vous trouverez dans cette rubrique nos documents liés à nos résultats financiers : nos communiqués, présentations et rapports fin (https://groupe-tf1.fr/fr/investisseurs/resultat-et-publication)
-- Rapport financiers  Groupe TF1 : actualités, communiqués ... : Groupe TF1 - Communiqués, actualité financière, résultats, rapports, documents de référence, informations réglementées, chiffres clés, capital, assemblée ... (https://groupe-tf1.fr/fr/investisseurs/resultats-et-publications/rapports-annuels)
-- Comptes et résultats TF1 : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de TF1 : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900-comptes.html)
-- CP TF1 Résultats FY 2025 - Groupe Bouygues : Résultats annuels Le chiffre d’affaires consolidé du groupe TF1 s’élève à 2 297 millions d’euros en 2025, en retrait de 2,5% sur un an, et quasi-stable à périmètre et change constants (-0,8%). (https://www.bouygues.com/app/uploads/2026/02/cp-tf1-resultats-fy25.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

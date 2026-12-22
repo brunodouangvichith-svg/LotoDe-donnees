@@ -10,7 +10,7 @@
 - Devise : EUR
 - Capitalisation : 386,111,808
 - PER (12 mois) : 7.862166
-- PER (prévu) : 9.809049
+- PER (prévu) : 9.843595
 - Cours / valeur comptable : 0.7996567
 - Marge nette : 83.7%
 - Marge opérationnelle : 81.7%
@@ -63,13 +63,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Ascencio SA : Comparaison Sectorielle (Autres sociétés de ... : Comparaison sectorielle Ascencio SA Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ASCE:EBR (https://www.zonebourse.com/cours/action/ASCENCIO-SA-43102/secteur-consensus/)
-- Chiffres clés - Ascencio : Le portefeuille d’Ascencio est composé d’immobilier commercial en périphérie des zones urbaines, en Belgique, en France et en Espagne, caractérisé par (https://www.ascencio.be/chiffres-cles)
 - Accueil  Ascencio : Ascencio se caractérise de par son portefeuille hybride, composé principalement de supermarchés et de retail parks. Les zones commerciales de périphérie ont notamment pour atouts d’offrir un parking aisé et central, d’être facilement accessibles, de  (https://www.ascencio.be/)
 - Ascencio SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Ascencio SA Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ZYY: (https://www.zonebourse.com/cours/action/ASCENCIO-SA-50915637/secteur-valorisation/)
+- Chiffres clés - Ascencio : Le portefeuille d’Ascencio est composé d’immobilier commercial en périphérie des zones urbaines, en Belgique, en France et en Espagne, caractérisé par (https://www.ascencio.be/chiffres-cles)
 
 ## Recherche web : résultats et perspectives
 
-- Rapport annuel - Ascencio : Rapports annuels Ascencio Rapport annuel 2024/2025 ESEF Téléchargez le PDF (https://www.ascencio.be/rapport-annuel)
 - Comptes et résultats Ascencio : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ascencio : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ascencio-BE0003856730-comptes.html)
+- Rapport annuel - Ascencio : Rapports annuels Ascencio Rapport annuel 2024/2025 ESEF Téléchargez le PDF (https://www.ascencio.be/rapport-annuel)
 - Société ASCENCIO : Chiffre d'affaires, statuts, extrait d ... : Jan 28, 2025 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/ascencio-940257819)
 - Résultats entreprise ASCENCIO, chiffre d'affaires (CA) et ... : Chiffres-clés ASCENCIO Euronext Bruxelles 55,6000 (c) EUR 0,00% Ouverture théorique 55,7000 EUR (0,18%) (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-ASCE/)

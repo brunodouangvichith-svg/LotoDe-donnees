@@ -67,10 +67,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Pirelli Competitors and Alternatives  Craft.co : Pirelli's main competitors include Goodyear, Yokohama Rubber, Apollo Tyres and Michelin. Compare Pirelli to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/pirelli/competitors)
 - Pirelli & C. SpA Peers & Key Competitors - GlobalData : Pirelli & C. SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/pirelli-c-spa/competitors/)
+- Top Pirelli Competitors and Alternatives  Craft.co : Pirelli's main competitors include Goodyear, Yokohama Rubber, Apollo Tyres and Michelin. Compare Pirelli to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/pirelli/competitors)
 - Analyse Pirelli & C. S.p.A. de la part de marché pour août 2024 : Consultez les performances de Pirelli & C. S.p.A. pendant août 2024, analysez l'état des actions Pirelli & C. S.p.A. et la situation financière, découvrez les principaux concurrents de Pirelli & C. S.p.A., les présences numériques et plus encore - Cl (https://www.similarweb.com/fr/company/pirelli.in.th/)
-- Pirelli & C. S.p.A. : Comparaison Sectorielle (Fabricants de ... : Comparaison sectorielle Pirelli & C. S.p.A. Fabricants de pneumatiques et chambres à air (Consommation cyclique) - Performances sectorielles ZB_120976731:STO (https://www.zonebourse.com/cours/action/PIRELLI-C-S-P-A-120976731/secteur-consensus/)
+- Pirelli & C. S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Pirelli & C. S.p.A. Fabricants de pneumatiques et chambres à air (Consommation cyclique) - Performances sectorielles 2PI: (https://www.zonebourse.com/cours/action/PIRELLI-C-S-P-A-37980123/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 

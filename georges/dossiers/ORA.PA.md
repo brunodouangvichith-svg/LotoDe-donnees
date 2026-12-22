@@ -10,8 +10,8 @@
 - Effectif : 121,242
 - Devise : EUR
 - Capitalisation : 45,166,964,736
-- PER (12 mois) : 4.154878
-- PER (prévu) : 15.190156
+- PER (12 mois) : 4.1958127
+- PER (prévu) : 15.385379
 - Cours / valeur comptable : 1.4226657
 - Marge nette : 10.0%
 - Marge opérationnelle : 14.3%
@@ -70,11 +70,8 @@ Ratios calculés :
 - Orange (entreprise) — Wikipédia : Orange est une entreprise française de télécommunications présente dans vingt-six pays. Orange est à l'origine une entreprise de télécommunications britannique devenue en 1999 la filiale de Mannesmann. En 2000, elle est rachetée par France Télécom, e (https://fr.wikipedia.org/wiki/Orange_(entreprise))
 - Orange : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Orange – Analyse du groupe et chiffres clés L'organisation du groupe et les caractéristiques de ses principales divisions L'analyse du marché mondial et sa segmentation Les forces et faiblesses du groupe par rapport à ses principaux co (https://www.xerfi.com/presentationetude/orange-etude-groupe_ent30)
 - Orange Competitors: Market Share & Financial Comparison ... : Nov 30, 2026 · Orange's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Orange (ORAN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each peer' (https://csimarket.com/stocks/ORAN-Competitors)
-- Top Orange Competitors and Alternatives  Craft.co : Orange's main competitors include Verizon, Verizon Wireless, Vodafone, Telefonica, Deutsche Telekom and BT Group. Compare Orange to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/orange/competitors)
+- 5 forces de Porter Orange 2026 : analyse concurrentielle : Sep 10, 2026 · 5 forces de Porter Orange : rivalité, entrants, substituts, pouvoir clients et fournisseurs. Décryptage Brandyze, gratuit. (https://brandyze.fr/outil/5-forces-porter/orange)
 
 ## Recherche web : résultats et perspectives
 
-- Information financière et extra-financière  Orange : Sep 30, 2026 · Consultez l'Information Financière Orange : téléchargez rapports annuels, résultats trimestriels, performance ESG et publications réglementaires. (https://www.orange.com/fr/finance/information-financiere-et-extra-financiere)
-- Comptes et résultats Orange : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Orange : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/orange-FR0000133308-comptes.html)
-- Résultats annuels 2025  Orange : Feb 18, 2026 · Accédez aux Résultats Annuels Orange 2025 : performances financières, réalisations stratégiques et perspectives. Rejoignez investisseurs et analystes. (https://www.orange.com/fr/evenements/resultats-annuels-2025)
-- Résultats entreprise ORANGE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ORANGE ORA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPORA/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

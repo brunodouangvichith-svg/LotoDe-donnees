@@ -11,8 +11,8 @@
 - Devise : NOK
 - Capitalisation : 529,403,680
 - PER (12 mois) : 15.759076
-- PER (prévu) : 14.910226
-- Cours / valeur comptable : 0.33286047
+- PER (prévu) : 16.666666
+- Cours / valeur comptable : 0.3183848
 - Marge nette : 38.3%
 - Marge opérationnelle : 48.3%
 - ROE : 7.2%
@@ -58,9 +58,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Melhus Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles MELGo: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-111962866/secteur-valorisation/)
-- Melhus Sparebank : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles K15: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-151626387/secteur-consensus/)
 - Melhus Sparebank: Sectoral Comparison (Other Banks ) by ... : Sector comparison Melhus Sparebank Other Banks (Financials) - Sector performance MELG: (https://www.marketscreener.com/quote/stock/MELHUS-SPAREBANK-9984081/sector-revisions/)
-- Melhus Sparebank: Sector comparison by Surperformance© Rating : Sector comparison Melhus Sparebank Other Banks (Financials) - Sector performance K15: (https://www.marketscreener.com/quote/stock/MELHUS-SPAREBANK-151626387/sector-ratings/)
+- Melhus Sparebank : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles K15: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-151626387/secteur-consensus/)
+- Melhus Sparebank (MELG) - List of Industry Peers and ... : See the industry peers and competitors for Melhus Sparebank (MELG). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/OB-MELG/industry/)
 
 ## Recherche web : résultats et perspectives
 

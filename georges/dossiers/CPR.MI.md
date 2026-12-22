@@ -10,8 +10,8 @@
 - Effectif : 4,935
 - Devise : EUR
 - Capitalisation : 8,412,326,912
-- PER (12 mois) : 43.8375
-- PER (prévu) : 19.81412
+- PER (12 mois) : 46.76
+- PER (prévu) : 19.844954
 - Cours / valeur comptable : 2.107572
 - Marge nette : 8.9%
 - Marge opérationnelle : 18.1%
@@ -68,10 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Campari Group - Wikipedia : Davide Campari-Milano N.V., trading as Campari Group, is an Italian company active since 1860 in the branded beverage industry. It produces spirits, wines, and non-alcoholic apéritifs. (https://en.wikipedia.org/wiki/Campari_Group)
-- Davide Campari Milano NV, CPR:MIL profile - FT.com : 22 hours ago · Davide Campari Milano NV, incorporated in the Netherlands, is a company active in the branded spirits industry. It owns an extensive and varied product portfolio of over 50 brands, including Aperol, Appleton Estate, Campari, Grand Marn (https://markets.ft.com/data/equities/tearsheet/profile?s=CPR:MIL)
+- Davide Campari-Milano N.V. (DVCMY) Stock Competitors ...Davide Campari Milano NV  ReutersInvestors  Campari GroupDavide  : Davide Campari-Milano N.V. (DVCMY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Oct 8, 2026 · The latest international Davide Campari Milano NV news and views fro (https://seekingalpha.com/symbol/DVCMY/peers/comparison)
 - Davide Campari Milano NV  Reuters : Oct 8, 2026 · The latest international Davide Campari Milano NV news and views from Reuters - one of the world's largest news agencies (https://www.reuters.com/company/davide-campari-milano-nv/)
 - Davide Campari-Milano NV - Company Profile and SWOT Analysis : Davide Campari-Milano NV (Campari) is a manufacturer, distributor, and marketer of alcoholic and non-alcoholic beverages. The company's product portfolio includes aperitifs, whisky, tequila, champagne, cognac, vodka, rum, sparkling wines, gin, liqueu (https://www.researchandmarkets.com/reports/5610661/davide-campari-milano-nv-company-profile-and)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - Campari Group : Jun 30, 2026 · Common draft terms of merger between Davide Campari-Milano SpA and Sorfinn Ltd Relazione illustrativa degli Amministratori di Davide Campari-Milano Spa sulla fusione fra Davide Campari-Milano Spa e Sorfinn Ltd (available in Italian onl (https://www.camparigroup.com/en/page/investors/financial-reports)
+- Annual report at 31 December 2023 - Campari Group : Dec 31, 2023 · Davide Campari-Milano N.V. Official seat: Amsterdam, The Netherlands – Dutch Companies’ Register No. 78502934 Corporate address: Via F. Sacchetti, 20 – 20099 Sesto San Giovanni (Milan) – Italy Share capital composed of ordinary shares  (https://www.camparigroup.com/en/documents-annual-report-2023)
+- Davide Campari-Milano N.V. publie ses résultats annuels pour ... : Mar 4, 2026 · Davide Campari-Milano N.V. a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 3 ... (https://www.zonebourse.com/actualite-bourse/davide-campari-milano-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fdad088f42d)
+- Davide Campari Milano (CPR.MI) Annual Report : 1 day ago · Davide Campari Milano (CPR.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/cpr-mi/annual-report/)
