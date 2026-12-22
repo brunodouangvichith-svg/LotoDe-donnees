@@ -1,0 +1,34 @@
+name: Georges, tri quotidien du panier
+
+# Jours de semaine avant l'ouverture d'Euronext (6 h 30 UTC), et lancement manuel possible.
+on:
+  schedule:
+    - cron: "30 6 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georges
+
+jobs:
+  tri:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r georges/requirements.txt
+      - name: Tri du panier
+        run: python -X utf8 georges/scan_ci.py
+      - name: Enregistrer le résultat
+        run: |
+          git add georges/data
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Tri du panier Georges du $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
