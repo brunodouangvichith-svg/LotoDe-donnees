@@ -1,0 +1,1003 @@
+{
+ "dernier_tirage": "2026-12-18",
+ "historique": [
+  {
+   "annee": 2005,
+   "tirages": 52,
+   "choix": "Fréquences hautes",
+   "succes_agent": 4,
+   "succes": {
+    "Fréquences hautes": 4,
+    "Fréquences basses": 2,
+    "Récentes (2 ans)": 4,
+    "Retard": 7,
+    "Témoin au hasard": 4,
+    "Poids appris": 4,
+    "Réseau de neurones": 4
+   }
+  },
+  {
+   "annee": 2006,
+   "tirages": 52,
+   "choix": "Retard",
+   "succes_agent": 2,
+   "succes": {
+    "Fréquences hautes": 7,
+    "Fréquences basses": 5,
+    "Récentes (2 ans)": 7,
+    "Retard": 2,
+    "Témoin au hasard": 4,
+    "Poids appris": 4,
+    "Réseau de neurones": 4
+   }
+  },
+  {
+   "annee": 2007,
+   "tirages": 52,
+   "choix": "Fréquences hautes",
+   "succes_agent": 3,
+   "succes": {
+    "Fréquences hautes": 3,
+    "Fréquences basses": 5,
+    "Récentes (2 ans)": 3,
+    "Retard": 2,
+    "Témoin au hasard": 4,
+    "Poids appris": 2,
+    "Réseau de neurones": 3
+   }
+  },
+  {
+   "annee": 2008,
+   "tirages": 52,
+   "choix": "Fréquences hautes",
+   "succes_agent": 7,
+   "succes": {
+    "Fréquences hautes": 7,
+    "Fréquences basses": 4,
+    "Récentes (2 ans)": 7,
+    "Retard": 5,
+    "Témoin au hasard": 5,
+    "Poids appris": 1,
+    "Réseau de neurones": 4
+   }
+  },
+  {
+   "annee": 2009,
+   "tirages": 52,
+   "choix": "Fréquences hautes",
+   "succes_agent": 0,
+   "succes": {
+    "Fréquences hautes": 0,
+    "Fréquences basses": 6,
+    "Récentes (2 ans)": 4,
+    "Retard": 6,
+    "Témoin au hasard": 3,
+    "Poids appris": 5,
+    "Réseau de neurones": 1
+   }
+  },
+  {
+   "annee": 2010,
+   "tirages": 53,
+   "choix": "Récentes (2 ans)",
+   "succes_agent": 2,
+   "succes": {
+    "Fréquences hautes": 3,
+    "Fréquences basses": 7,
+    "Récentes (2 ans)": 2,
+    "Retard": 4,
+    "Témoin au hasard": 8,
+    "Poids appris": 6,
+    "Réseau de neurones": 3
+   }
+  },
+  {
+   "annee": 2011,
+   "tirages": 86,
+   "choix": "Fréquences basses",
+   "succes_agent": 6,
+   "succes": {
+    "Fréquences hautes": 7,
+    "Fréquences basses": 6,
+    "Récentes (2 ans)": 4,
+    "Retard": 7,
+    "Témoin au hasard": 7,
+    "Poids appris": 6,
+    "Réseau de neurones": 8
+   }
+  },
+  {
+   "annee": 2012,
+   "tirages": 104,
+   "choix": "Fréquences basses",
+   "succes_agent": 12,
+   "succes": {
+    "Fréquences hautes": 8,
+    "Fréquences basses": 12,
+    "Récentes (2 ans)": 6,
+    "Retard": 7,
+    "Témoin au hasard": 4,
+    "Poids appris": 8,
+    "Réseau de neurones": 7
+   }
+  },
+  {
+   "annee": 2013,
+   "tirages": 105,
+   "choix": "Fréquences basses",
+   "succes_agent": 3,
+   "succes": {
+    "Fréquences hautes": 9,
+    "Fréquences basses": 3,
+    "Récentes (2 ans)": 11,
+    "Retard": 6,
+    "Témoin au hasard": 10,
+    "Poids appris": 9,
+    "Réseau de neurones": 7
+   }
+  },
+  {
+   "annee": 2014,
+   "tirages": 104,
+   "choix": "Fréquences basses",
+   "succes_agent": 9,
+   "succes": {
+    "Fréquences hautes": 8,
+    "Fréquences basses": 9,
+    "Récentes (2 ans)": 4,
+    "Retard": 4,
+    "Témoin au hasard": 12,
+    "Poids appris": 8,
+    "Réseau de neurones": 8
+   }
+  },
+  {
+   "annee": 2015,
+   "tirages": 104,
+   "choix": "Témoin au hasard",
+   "succes_agent": 7,
+   "succes": {
+    "Fréquences hautes": 6,
+    "Fréquences basses": 10,
+    "Récentes (2 ans)": 3,
+    "Retard": 6,
+    "Témoin au hasard": 7,
+    "Poids appris": 7,
+    "Réseau de neurones": 8
+   }
+  },
+  {
+   "annee": 2016,
+   "tirages": 105,
+   "choix": "Fréquences basses",
+   "succes_agent": 5,
+   "succes": {
+    "Fréquences hautes": 5,
+    "Fréquences basses": 5,
+    "Récentes (2 ans)": 2,
+    "Retard": 1,
+    "Témoin au hasard": 7,
+    "Poids appris": 7,
+    "Réseau de neurones": 5
+   }
+  },
+  {
+   "annee": 2017,
+   "tirages": 104,
+   "choix": "Témoin au hasard",
+   "succes_agent": 8,
+   "succes": {
+    "Fréquences hautes": 11,
+    "Fréquences basses": 4,
+    "Récentes (2 ans)": 10,
+    "Retard": 7,
+    "Témoin au hasard": 8,
+    "Poids appris": 12,
+    "Réseau de neurones": 12
+   }
+  },
+  {
+   "annee": 2018,
+   "tirages": 104,
+   "choix": "Témoin au hasard",
+   "succes_agent": 4,
+   "succes": {
+    "Fréquences hautes": 7,
+    "Fréquences basses": 5,
+    "Récentes (2 ans)": 4,
+    "Retard": 6,
+    "Témoin au hasard": 4,
+    "Poids appris": 6,
+    "Réseau de neurones": 12
+   }
+  },
+  {
+   "annee": 2019,
+   "tirages": 105,
+   "choix": "Témoin au hasard",
+   "succes_agent": 7,
+   "succes": {
+    "Fréquences hautes": 6,
+    "Fréquences basses": 13,
+    "Récentes (2 ans)": 6,
+    "Retard": 12,
+    "Témoin au hasard": 7,
+    "Poids appris": 4,
+    "Réseau de neurones": 7
+   }
+  },
+  {
+   "annee": 2020,
+   "tirages": 104,
+   "choix": "Fréquences basses",
+   "succes_agent": 9,
+   "succes": {
+    "Fréquences hautes": 7,
+    "Fréquences basses": 9,
+    "Récentes (2 ans)": 6,
+    "Retard": 4,
+    "Témoin au hasard": 9,
+    "Poids appris": 7,
+    "Réseau de neurones": 11
+   }
+  },
+  {
+   "annee": 2021,
+   "tirages": 105,
+   "choix": "Fréquences basses",
+   "succes_agent": 7,
+   "succes": {
+    "Fréquences hautes": 8,
+    "Fréquences basses": 7,
+    "Récentes (2 ans)": 6,
+    "Retard": 9,
+    "Témoin au hasard": 8,
+    "Poids appris": 7,
+    "Réseau de neurones": 5
+   }
+  },
+  {
+   "annee": 2022,
+   "tirages": 104,
+   "choix": "Fréquences basses",
+   "succes_agent": 4,
+   "succes": {
+    "Fréquences hautes": 14,
+    "Fréquences basses": 4,
+    "Récentes (2 ans)": 10,
+    "Retard": 6,
+    "Témoin au hasard": 10,
+    "Poids appris": 7,
+    "Réseau de neurones": 6
+   }
+  },
+  {
+   "annee": 2023,
+   "tirages": 104,
+   "choix": "Témoin au hasard",
+   "succes_agent": 10,
+   "succes": {
+    "Fréquences hautes": 11,
+    "Fréquences basses": 8,
+    "Récentes (2 ans)": 4,
+    "Retard": 7,
+    "Témoin au hasard": 10,
+    "Poids appris": 10,
+    "Réseau de neurones": 9
+   }
+  },
+  {
+   "annee": 2024,
+   "tirages": 105,
+   "choix": "Témoin au hasard",
+   "succes_agent": 7,
+   "succes": {
+    "Fréquences hautes": 9,
+    "Fréquences basses": 13,
+    "Récentes (2 ans)": 9,
+    "Retard": 5,
+    "Témoin au hasard": 7,
+    "Poids appris": 6,
+    "Réseau de neurones": 9
+   }
+  },
+  {
+   "annee": 2025,
+   "tirages": 104,
+   "choix": "Témoin au hasard",
+   "succes_agent": 11,
+   "succes": {
+    "Fréquences hautes": 8,
+    "Fréquences basses": 9,
+    "Récentes (2 ans)": 6,
+    "Retard": 15,
+    "Témoin au hasard": 11,
+    "Poids appris": 14,
+    "Réseau de neurones": 11
+   }
+  },
+  {
+   "annee": 2026,
+   "tirages": 101,
+   "choix": "Témoin au hasard",
+   "succes_agent": 8,
+   "succes": {
+    "Fréquences hautes": 8,
+    "Fréquences basses": 9,
+    "Récentes (2 ans)": 6,
+    "Retard": 9,
+    "Témoin au hasard": 8,
+    "Poids appris": 8,
+    "Réseau de neurones": 12
+   }
+  }
+ ],
+ "poids": {
+  "Fréquences hautes": 0.18978125055093226,
+  "Fréquences basses": 0.2690888224490027,
+  "Récentes (2 ans)": 0.010997835456988842,
+  "Retard": 0.03711968132401619,
+  "Témoin au hasard": 0.30086678433275627,
+  "Poids appris": 0.07059688865162339,
+  "Réseau de neurones": 0.1215487372346804
+ },
+ "poids_appris": {
+  "par_annee": {
+   "2004": {
+    "fréquence totale": 0.0,
+    "100 derniers tirages": 0.0,
+    "20 derniers tirages": 0.0,
+    "retard": 0.0
+   },
+   "2005": {
+    "fréquence totale": -0.0022,
+    "100 derniers tirages": -0.0022,
+    "20 derniers tirages": -0.0116,
+    "retard": -0.0051
+   },
+   "2006": {
+    "fréquence totale": 0.0184,
+    "100 derniers tirages": 0.0184,
+    "20 derniers tirages": -0.0057,
+    "retard": -0.002
+   },
+   "2007": {
+    "fréquence totale": 0.0233,
+    "100 derniers tirages": 0.0267,
+    "20 derniers tirages": -0.0722,
+    "retard": 0.0438
+   },
+   "2008": {
+    "fréquence totale": -0.0431,
+    "100 derniers tirages": -0.0057,
+    "20 derniers tirages": -0.0633,
+    "retard": 0.0099
+   },
+   "2009": {
+    "fréquence totale": 0.0313,
+    "100 derniers tirages": 0.0647,
+    "20 derniers tirages": -0.0139,
+    "retard": -0.0603
+   },
+   "2010": {
+    "fréquence totale": -0.0254,
+    "100 derniers tirages": 0.0363,
+    "20 derniers tirages": -0.0523,
+    "retard": -0.082
+   },
+   "2011": {
+    "fréquence totale": -0.0684,
+    "100 derniers tirages": 0.0436,
+    "20 derniers tirages": -0.0585,
+    "retard": -0.0713
+   },
+   "2012": {
+    "fréquence totale": 0.0038,
+    "100 derniers tirages": -0.0155,
+    "20 derniers tirages": -0.076,
+    "retard": -0.0694
+   },
+   "2013": {
+    "fréquence totale": -0.0018,
+    "100 derniers tirages": 0.0095,
+    "20 derniers tirages": -0.0053,
+    "retard": -0.032
+   },
+   "2014": {
+    "fréquence totale": 0.0224,
+    "100 derniers tirages": 0.0156,
+    "20 derniers tirages": -0.0107,
+    "retard": -0.0342
+   },
+   "2015": {
+    "fréquence totale": -0.0272,
+    "100 derniers tirages": 0.0015,
+    "20 derniers tirages": -0.0181,
+    "retard": -0.052
+   },
+   "2016": {
+    "fréquence totale": -0.0016,
+    "100 derniers tirages": -0.0087,
+    "20 derniers tirages": 0.0162,
+    "retard": -0.0404
+   },
+   "2017": {
+    "fréquence totale": 0.0179,
+    "100 derniers tirages": -0.033,
+    "20 derniers tirages": -0.0292,
+    "retard": -0.026
+   },
+   "2018": {
+    "fréquence totale": 0.0617,
+    "100 derniers tirages": -0.062,
+    "20 derniers tirages": -0.0353,
+    "retard": 0.0029
+   },
+   "2019": {
+    "fréquence totale": 0.0841,
+    "100 derniers tirages": -0.0238,
+    "20 derniers tirages": -0.0052,
+    "retard": 0.0395
+   },
+   "2020": {
+    "fréquence totale": -0.0286,
+    "100 derniers tirages": -0.005,
+    "20 derniers tirages": 0.0291,
+    "retard": 0.0452
+   },
+   "2021": {
+    "fréquence totale": 0.0299,
+    "100 derniers tirages": -0.0157,
+    "20 derniers tirages": 0.0474,
+    "retard": 0.0124
+   },
+   "2022": {
+    "fréquence totale": 0.006,
+    "100 derniers tirages": -0.0126,
+    "20 derniers tirages": 0.0308,
+    "retard": -0.0349
+   },
+   "2023": {
+    "fréquence totale": 0.0505,
+    "100 derniers tirages": 0.0256,
+    "20 derniers tirages": -0.0028,
+    "retard": -0.0105
+   },
+   "2024": {
+    "fréquence totale": 0.0176,
+    "100 derniers tirages": 0.0292,
+    "20 derniers tirages": -0.0155,
+    "retard": 0.0258
+   },
+   "2025": {
+    "fréquence totale": -0.0002,
+    "100 derniers tirages": 0.0205,
+    "20 derniers tirages": -0.0271,
+    "retard": 0.0341
+   },
+   "2026": {
+    "fréquence totale": -0.0045,
+    "100 derniers tirages": 0.0458,
+    "20 derniers tirages": 0.0236,
+    "retard": 0.057
+   },
+   "2027": {
+    "fréquence totale": 0.0289,
+    "100 derniers tirages": 0.0306,
+    "20 derniers tirages": 0.0123,
+    "retard": 0.0027
+   }
+  },
+  "par_tirage": {
+   "tirages": 1753,
+   "bons_par_tirage": 0.49743297204791787,
+   "hasard": 0.5,
+   "ecarts_types": -0.16718876201735045
+  }
+ },
+ "reseau": {
+  "par_tirage": {
+   "tirages": 1753,
+   "bons_par_tirage": 0.4894466628636623,
+   "hasard": 0.5,
+   "ecarts_types": -0.687331577182444
+  },
+  "grille": {
+   "boules": [
+    10,
+    17,
+    23,
+    42,
+    44
+   ],
+   "etoiles": [
+    2,
+    6
+   ],
+   "poids": {}
+  },
+  "graines": [
+   {
+    "tirages": 1753,
+    "bons_par_tirage": 0.4894466628636623,
+    "hasard": 0.5,
+    "ecarts_types": -0.687331577182444
+   },
+   {
+    "tirages": 1753,
+    "bons_par_tirage": 0.47461494580718766,
+    "hasard": 0.5,
+    "ecarts_types": -1.6533110910604731
+   },
+   {
+    "tirages": 1753,
+    "bons_par_tirage": 0.482030804335425,
+    "hasard": 0.5,
+    "ecarts_types": -1.1703213341214567
+   },
+   {
+    "tirages": 1753,
+    "bons_par_tirage": 0.48887621220764405,
+    "hasard": 0.5,
+    "ecarts_types": -0.724484635408521
+   },
+   {
+    "tirages": 1753,
+    "bons_par_tirage": 0.4803194523673702,
+    "hasard": 0.5,
+    "ecarts_types": -1.2817805087996916
+   }
+  ],
+  "structure": {
+   "indices": [
+    "fréquence totale",
+    "100 derniers tirages",
+    "20 derniers tirages",
+    "retard"
+   ],
+   "entrees": [
+    [
+     0.013,
+     -0.019,
+     0.062,
+     0.008,
+     -0.045,
+     0.039,
+     0.121,
+     0.079
+    ],
+    [
+     -0.068,
+     -0.119,
+     -0.063,
+     0.004,
+     -0.237,
+     -0.025,
+     -0.119,
+     -0.058
+    ],
+    [
+     -0.05,
+     -0.035,
+     0.037,
+     0.099,
+     -0.004,
+     0.136,
+     -0.075,
+     0.021
+    ],
+    [
+     0.088,
+     0.016,
+     -0.072,
+     -0.088,
+     -0.052,
+     0.02,
+     -0.092,
+     -0.006
+    ]
+   ],
+   "sorties": [
+    -0.01,
+    0.042,
+    -0.005,
+    0.016,
+    -0.088,
+    -0.027,
+    0.041,
+    0.118
+   ],
+   "estimations": [
+    9.82,
+    9.88,
+    9.94,
+    10.01,
+    10.11,
+    9.88,
+    10.07,
+    9.97,
+    9.81,
+    10.28,
+    9.92,
+    10.03,
+    10.06,
+    10.14,
+    9.98,
+    10.0,
+    10.26,
+    9.83,
+    10.21,
+    9.97,
+    10.05,
+    9.61,
+    10.25,
+    10.04,
+    10.09,
+    10.1,
+    10.05,
+    9.93,
+    10.13,
+    9.96,
+    9.93,
+    9.76,
+    9.73,
+    10.03,
+    10.12,
+    9.83,
+    10.17,
+    10.02,
+    9.98,
+    9.74,
+    9.85,
+    10.28,
+    9.78,
+    10.31,
+    10.12,
+    9.82,
+    9.97,
+    10.0,
+    9.98,
+    10.15
+   ]
+  }
+ },
+ "bilan": {
+  "tirages": 1961,
+  "succes": 135,
+  "taux": 0.06884242733299337,
+  "hasard": 0.0770797541958504,
+  "ecarts_types": -1.3676433219674444
+ },
+ "projection": {
+  "annee": 2027,
+  "strategie": "Témoin au hasard",
+  "boules": [
+   1,
+   6,
+   7,
+   30,
+   42
+  ],
+  "etoiles": [
+   6,
+   7
+  ],
+  "probabilite_succes": 0.0770797541958504
+ },
+ "frequences": {
+  "boules": [
+   {
+    "numero": 1,
+    "apparitions": 187,
+    "pourcentage": 1.8625498007968126
+   },
+   {
+    "numero": 2,
+    "apparitions": 187,
+    "pourcentage": 1.8625498007968126
+   },
+   {
+    "numero": 3,
+    "apparitions": 196,
+    "pourcentage": 1.952191235059761
+   },
+   {
+    "numero": 4,
+    "apparitions": 201,
+    "pourcentage": 2.00199203187251
+   },
+   {
+    "numero": 5,
+    "apparitions": 205,
+    "pourcentage": 2.041832669322709
+   },
+   {
+    "numero": 6,
+    "apparitions": 193,
+    "pourcentage": 1.9223107569721116
+   },
+   {
+    "numero": 7,
+    "apparitions": 207,
+    "pourcentage": 2.0617529880478087
+   },
+   {
+    "numero": 8,
+    "apparitions": 194,
+    "pourcentage": 1.9322709163346614
+   },
+   {
+    "numero": 9,
+    "apparitions": 187,
+    "pourcentage": 1.8625498007968126
+   },
+   {
+    "numero": 10,
+    "apparitions": 221,
+    "pourcentage": 2.201195219123506
+   },
+   {
+    "numero": 11,
+    "apparitions": 196,
+    "pourcentage": 1.952191235059761
+   },
+   {
+    "numero": 12,
+    "apparitions": 202,
+    "pourcentage": 2.0119521912350598
+   },
+   {
+    "numero": 13,
+    "apparitions": 206,
+    "pourcentage": 2.051792828685259
+   },
+   {
+    "numero": 14,
+    "apparitions": 208,
+    "pourcentage": 2.0717131474103585
+   },
+   {
+    "numero": 15,
+    "apparitions": 206,
+    "pourcentage": 2.051792828685259
+   },
+   {
+    "numero": 16,
+    "apparitions": 200,
+    "pourcentage": 1.9920318725099602
+   },
+   {
+    "numero": 17,
+    "apparitions": 221,
+    "pourcentage": 2.201195219123506
+   },
+   {
+    "numero": 18,
+    "apparitions": 179,
+    "pourcentage": 1.7828685258964143
+   },
+   {
+    "numero": 19,
+    "apparitions": 221,
+    "pourcentage": 2.201195219123506
+   },
+   {
+    "numero": 20,
+    "apparitions": 204,
+    "pourcentage": 2.0318725099601593
+   },
+   {
+    "numero": 21,
+    "apparitions": 216,
+    "pourcentage": 2.151394422310757
+   },
+   {
+    "numero": 22,
+    "apparitions": 160,
+    "pourcentage": 1.593625498007968
+   },
+   {
+    "numero": 23,
+    "apparitions": 226,
+    "pourcentage": 2.250996015936255
+   },
+   {
+    "numero": 24,
+    "apparitions": 205,
+    "pourcentage": 2.041832669322709
+   },
+   {
+    "numero": 25,
+    "apparitions": 211,
+    "pourcentage": 2.101593625498008
+   },
+   {
+    "numero": 26,
+    "apparitions": 208,
+    "pourcentage": 2.0717131474103585
+   },
+   {
+    "numero": 27,
+    "apparitions": 207,
+    "pourcentage": 2.0617529880478087
+   },
+   {
+    "numero": 28,
+    "apparitions": 192,
+    "pourcentage": 1.9123505976095618
+   },
+   {
+    "numero": 29,
+    "apparitions": 219,
+    "pourcentage": 2.181274900398406
+   },
+   {
+    "numero": 30,
+    "apparitions": 200,
+    "pourcentage": 1.9920318725099602
+   },
+   {
+    "numero": 31,
+    "apparitions": 190,
+    "pourcentage": 1.8924302788844622
+   },
+   {
+    "numero": 32,
+    "apparitions": 183,
+    "pourcentage": 1.8227091633466135
+   },
+   {
+    "numero": 33,
+    "apparitions": 175,
+    "pourcentage": 1.7430278884462151
+   },
+   {
+    "numero": 34,
+    "apparitions": 201,
+    "pourcentage": 2.00199203187251
+   },
+   {
+    "numero": 35,
+    "apparitions": 212,
+    "pourcentage": 2.1115537848605577
+   },
+   {
+    "numero": 36,
+    "apparitions": 189,
+    "pourcentage": 1.8824701195219125
+   },
+   {
+    "numero": 37,
+    "apparitions": 219,
+    "pourcentage": 2.181274900398406
+   },
+   {
+    "numero": 38,
+    "apparitions": 205,
+    "pourcentage": 2.041832669322709
+   },
+   {
+    "numero": 39,
+    "apparitions": 200,
+    "pourcentage": 1.9920318725099602
+   },
+   {
+    "numero": 40,
+    "apparitions": 180,
+    "pourcentage": 1.792828685258964
+   },
+   {
+    "numero": 41,
+    "apparitions": 184,
+    "pourcentage": 1.8326693227091633
+   },
+   {
+    "numero": 42,
+    "apparitions": 226,
+    "pourcentage": 2.250996015936255
+   },
+   {
+    "numero": 43,
+    "apparitions": 182,
+    "pourcentage": 1.8127490039840637
+   },
+   {
+    "numero": 44,
+    "apparitions": 231,
+    "pourcentage": 2.300796812749004
+   },
+   {
+    "numero": 45,
+    "apparitions": 211,
+    "pourcentage": 2.101593625498008
+   },
+   {
+    "numero": 46,
+    "apparitions": 178,
+    "pourcentage": 1.7729083665338645
+   },
+   {
+    "numero": 47,
+    "apparitions": 190,
+    "pourcentage": 1.8924302788844622
+   },
+   {
+    "numero": 48,
+    "apparitions": 201,
+    "pourcentage": 2.00199203187251
+   },
+   {
+    "numero": 49,
+    "apparitions": 203,
+    "pourcentage": 2.0219123505976095
+   },
+   {
+    "numero": 50,
+    "apparitions": 215,
+    "pourcentage": 2.141434262948207
+   }
+  ],
+  "etoiles": [
+   {
+    "numero": 1,
+    "apparitions": 160,
+    "pourcentage": 7.49063670411985
+   },
+   {
+    "numero": 2,
+    "apparitions": 208,
+    "pourcentage": 9.737827715355806
+   },
+   {
+    "numero": 3,
+    "apparitions": 199,
+    "pourcentage": 9.316479400749063
+   },
+   {
+    "numero": 4,
+    "apparitions": 160,
+    "pourcentage": 7.49063670411985
+   },
+   {
+    "numero": 5,
+    "apparitions": 168,
+    "pourcentage": 7.865168539325842
+   },
+   {
+    "numero": 6,
+    "apparitions": 191,
+    "pourcentage": 8.941947565543071
+   },
+   {
+    "numero": 7,
+    "apparitions": 168,
+    "pourcentage": 7.865168539325842
+   },
+   {
+    "numero": 8,
+    "apparitions": 180,
+    "pourcentage": 8.426966292134832
+   },
+   {
+    "numero": 9,
+    "apparitions": 178,
+    "pourcentage": 8.333333333333334
+   },
+   {
+    "numero": 10,
+    "apparitions": 169,
+    "pourcentage": 7.911985018726591
+   },
+   {
+    "numero": 11,
+    "apparitions": 170,
+    "pourcentage": 7.9588014981273405
+   },
+   {
+    "numero": 12,
+    "apparitions": 185,
+    "pourcentage": 8.661048689138577
+   }
+  ]
+ }
+}

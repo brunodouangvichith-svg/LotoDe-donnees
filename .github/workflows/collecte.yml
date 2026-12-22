@@ -1,0 +1,44 @@
+name: Collecte des tirages
+
+# Après les tirages du soir (heure UTC), avec un rattrapage le lendemain matin.
+on:
+  schedule:
+    - cron: "17 22 * * 1-6"
+    - cron: "43 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collecte
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas numpy
+      - name: Loto
+        run: python -X utf8 collecte_loto.py
+      - name: Euromillions
+        run: python -X utf8 collecte_euromillions.py
+      - name: Apprentissage
+        run: |
+          python -X utf8 apprentissage.py
+          python -X utf8 analyse_euromillions.py
+      - name: Enregistrer les nouveaux tirages
+        run: |
+          git add historique_site
+          if git diff --cached --quiet && [ -f public/version.json ]; then echo "Aucun nouveau tirage."; exit 0; fi
+          git add resultats_loto/apprentissage.json resultats_euromillions/apprentissage.json
+          python -X utf8 publier.py
+          git add public
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Nouveaux tirages du $(date -u +%Y-%m-%d)"
+          git push

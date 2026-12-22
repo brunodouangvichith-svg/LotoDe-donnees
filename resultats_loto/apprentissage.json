@@ -1,0 +1,807 @@
+{
+ "dernier_tirage": "2026-12-21",
+ "historique": [
+  {
+   "annee": 2009,
+   "tirages": 159,
+   "choix": "Fréquences hautes",
+   "succes_agent": 26,
+   "succes": {
+    "Fréquences hautes": 26,
+    "Fréquences basses": 30,
+    "Équilibrée": 27,
+    "Récentes (2 ans)": 26,
+    "Retard": 28,
+    "Témoin au hasard": 24,
+    "Poids appris": 19,
+    "Réseau de neurones": 29
+   }
+  },
+  {
+   "annee": 2010,
+   "tirages": 159,
+   "choix": "Fréquences basses",
+   "succes_agent": 26,
+   "succes": {
+    "Fréquences hautes": 18,
+    "Fréquences basses": 26,
+    "Équilibrée": 24,
+    "Récentes (2 ans)": 18,
+    "Retard": 22,
+    "Témoin au hasard": 31,
+    "Poids appris": 24,
+    "Réseau de neurones": 24
+   }
+  },
+  {
+   "annee": 2011,
+   "tirages": 159,
+   "choix": "Fréquences basses",
+   "succes_agent": 20,
+   "succes": {
+    "Fréquences hautes": 30,
+    "Fréquences basses": 20,
+    "Équilibrée": 23,
+    "Récentes (2 ans)": 32,
+    "Retard": 22,
+    "Témoin au hasard": 26,
+    "Poids appris": 19,
+    "Réseau de neurones": 22
+   }
+  },
+  {
+   "annee": 2012,
+   "tirages": 161,
+   "choix": "Témoin au hasard",
+   "succes_agent": 21,
+   "succes": {
+    "Fréquences hautes": 31,
+    "Fréquences basses": 19,
+    "Équilibrée": 32,
+    "Récentes (2 ans)": 30,
+    "Retard": 33,
+    "Témoin au hasard": 21,
+    "Poids appris": 29,
+    "Réseau de neurones": 27
+   }
+  },
+  {
+   "annee": 2013,
+   "tirages": 159,
+   "choix": "Récentes (2 ans)",
+   "succes_agent": 27,
+   "succes": {
+    "Fréquences hautes": 31,
+    "Fréquences basses": 18,
+    "Équilibrée": 23,
+    "Récentes (2 ans)": 27,
+    "Retard": 30,
+    "Témoin au hasard": 32,
+    "Poids appris": 28,
+    "Réseau de neurones": 22
+   }
+  },
+  {
+   "annee": 2014,
+   "tirages": 159,
+   "choix": "Fréquences hautes",
+   "succes_agent": 31,
+   "succes": {
+    "Fréquences hautes": 31,
+    "Fréquences basses": 29,
+    "Équilibrée": 25,
+    "Récentes (2 ans)": 31,
+    "Retard": 29,
+    "Témoin au hasard": 40,
+    "Poids appris": 38,
+    "Réseau de neurones": 33
+   }
+  },
+  {
+   "annee": 2015,
+   "tirages": 159,
+   "choix": "Témoin au hasard",
+   "succes_agent": 32,
+   "succes": {
+    "Fréquences hautes": 31,
+    "Fréquences basses": 30,
+    "Équilibrée": 21,
+    "Récentes (2 ans)": 22,
+    "Retard": 24,
+    "Témoin au hasard": 32,
+    "Poids appris": 35,
+    "Réseau de neurones": 31
+   }
+  },
+  {
+   "annee": 2016,
+   "tirages": 159,
+   "choix": "Témoin au hasard",
+   "succes_agent": 30,
+   "succes": {
+    "Fréquences hautes": 24,
+    "Fréquences basses": 36,
+    "Équilibrée": 30,
+    "Récentes (2 ans)": 34,
+    "Retard": 28,
+    "Témoin au hasard": 30,
+    "Poids appris": 35,
+    "Réseau de neurones": 32
+   }
+  },
+  {
+   "annee": 2017,
+   "tirages": 159,
+   "choix": "Témoin au hasard",
+   "succes_agent": 23,
+   "succes": {
+    "Fréquences hautes": 30,
+    "Fréquences basses": 25,
+    "Équilibrée": 35,
+    "Récentes (2 ans)": 31,
+    "Retard": 20,
+    "Témoin au hasard": 23,
+    "Poids appris": 29,
+    "Réseau de neurones": 32
+   }
+  },
+  {
+   "annee": 2018,
+   "tirages": 161,
+   "choix": "Témoin au hasard",
+   "succes_agent": 29,
+   "succes": {
+    "Fréquences hautes": 25,
+    "Fréquences basses": 24,
+    "Équilibrée": 32,
+    "Récentes (2 ans)": 28,
+    "Retard": 26,
+    "Témoin au hasard": 29,
+    "Poids appris": 25,
+    "Réseau de neurones": 24
+   }
+  },
+  {
+   "annee": 2019,
+   "tirages": 160,
+   "choix": "Témoin au hasard",
+   "succes_agent": 28,
+   "succes": {
+    "Fréquences hautes": 18,
+    "Fréquences basses": 30,
+    "Équilibrée": 26,
+    "Récentes (2 ans)": 22,
+    "Retard": 28,
+    "Témoin au hasard": 28,
+    "Poids appris": 25,
+    "Réseau de neurones": 20
+   }
+  },
+  {
+   "annee": 2020,
+   "tirages": 162,
+   "choix": "Témoin au hasard",
+   "succes_agent": 23,
+   "succes": {
+    "Fréquences hautes": 25,
+    "Fréquences basses": 31,
+    "Équilibrée": 30,
+    "Récentes (2 ans)": 20,
+    "Retard": 24,
+    "Témoin au hasard": 23,
+    "Poids appris": 24,
+    "Réseau de neurones": 32
+   }
+  },
+  {
+   "annee": 2021,
+   "tirages": 161,
+   "choix": "Témoin au hasard",
+   "succes_agent": 33,
+   "succes": {
+    "Fréquences hautes": 24,
+    "Fréquences basses": 32,
+    "Équilibrée": 26,
+    "Récentes (2 ans)": 22,
+    "Retard": 30,
+    "Témoin au hasard": 33,
+    "Poids appris": 20,
+    "Réseau de neurones": 29
+   }
+  },
+  {
+   "annee": 2022,
+   "tirages": 163,
+   "choix": "Témoin au hasard",
+   "succes_agent": 24,
+   "succes": {
+    "Fréquences hautes": 32,
+    "Fréquences basses": 30,
+    "Équilibrée": 20,
+    "Récentes (2 ans)": 19,
+    "Retard": 26,
+    "Témoin au hasard": 24,
+    "Poids appris": 25,
+    "Réseau de neurones": 30
+   }
+  },
+  {
+   "annee": 2023,
+   "tirages": 162,
+   "choix": "Témoin au hasard",
+   "succes_agent": 33,
+   "succes": {
+    "Fréquences hautes": 23,
+    "Fréquences basses": 24,
+    "Équilibrée": 28,
+    "Récentes (2 ans)": 31,
+    "Retard": 25,
+    "Témoin au hasard": 33,
+    "Poids appris": 24,
+    "Réseau de neurones": 22
+   }
+  },
+  {
+   "annee": 2024,
+   "tirages": 164,
+   "choix": "Témoin au hasard",
+   "succes_agent": 21,
+   "succes": {
+    "Fréquences hautes": 25,
+    "Fréquences basses": 37,
+    "Équilibrée": 24,
+    "Récentes (2 ans)": 25,
+    "Retard": 27,
+    "Témoin au hasard": 21,
+    "Poids appris": 35,
+    "Réseau de neurones": 35
+   }
+  },
+  {
+   "annee": 2025,
+   "tirages": 163,
+   "choix": "Témoin au hasard",
+   "succes_agent": 30,
+   "succes": {
+    "Fréquences hautes": 28,
+    "Fréquences basses": 26,
+    "Équilibrée": 36,
+    "Récentes (2 ans)": 32,
+    "Retard": 31,
+    "Témoin au hasard": 30,
+    "Poids appris": 27,
+    "Réseau de neurones": 25
+   }
+  },
+  {
+   "annee": 2026,
+   "tirages": 157,
+   "choix": "Témoin au hasard",
+   "succes_agent": 27,
+   "succes": {
+    "Fréquences hautes": 29,
+    "Fréquences basses": 22,
+    "Équilibrée": 22,
+    "Récentes (2 ans)": 28,
+    "Retard": 26,
+    "Témoin au hasard": 27,
+    "Poids appris": 31,
+    "Réseau de neurones": 23
+   }
+  }
+ ],
+ "poids": {
+  "Fréquences hautes": 0.06867750156143934,
+  "Fréquences basses": 0.11007462179520189,
+  "Équilibrée": 0.08128644725088244,
+  "Récentes (2 ans)": 0.057326634190803735,
+  "Retard": 0.05973392572873291,
+  "Témoin au hasard": 0.3522627964946501,
+  "Poids appris": 0.1367229242382151,
+  "Réseau de neurones": 0.1339151487400745
+ },
+ "poids_appris": {
+  "par_annee": {
+   "1976": {
+    "fréquence totale": 0.0,
+    "100 derniers tirages": 0.0,
+    "20 derniers tirages": 0.0,
+    "retard": 0.0
+   },
+   "1977": {
+    "fréquence totale": -0.0117,
+    "100 derniers tirages": -0.0117,
+    "20 derniers tirages": 0.0084,
+    "retard": 0.0174
+   },
+   "1978": {
+    "fréquence totale": -0.0076,
+    "100 derniers tirages": -0.0076,
+    "20 derniers tirages": 0.0083,
+    "retard": 0.0126
+   },
+   "1979": {
+    "fréquence totale": 0.0018,
+    "100 derniers tirages": 0.0002,
+    "20 derniers tirages": 0.0392,
+    "retard": 0.0406
+   },
+   "1980": {
+    "fréquence totale": -0.0051,
+    "100 derniers tirages": -0.0117,
+    "20 derniers tirages": 0.0176,
+    "retard": 0.0287
+   },
+   "1981": {
+    "fréquence totale": 0.0191,
+    "100 derniers tirages": 0.0067,
+    "20 derniers tirages": -0.0016,
+    "retard": 0.0006
+   },
+   "1982": {
+    "fréquence totale": 0.0314,
+    "100 derniers tirages": 0.0247,
+    "20 derniers tirages": 0.0122,
+    "retard": -0.0097
+   },
+   "1983": {
+    "fréquence totale": 0.0235,
+    "100 derniers tirages": 0.0459,
+    "20 derniers tirages": 0.0648,
+    "retard": -0.0188
+   },
+   "1984": {
+    "fréquence totale": -0.0021,
+    "100 derniers tirages": -0.0005,
+    "20 derniers tirages": 0.0323,
+    "retard": 0.0003
+   },
+   "1985": {
+    "fréquence totale": 0.0057,
+    "100 derniers tirages": -0.0332,
+    "20 derniers tirages": -0.0365,
+    "retard": 0.0016
+   },
+   "1986": {
+    "fréquence totale": 0.0024,
+    "100 derniers tirages": 0.0139,
+    "20 derniers tirages": 0.0233,
+    "retard": 0.0258
+   },
+   "1987": {
+    "fréquence totale": -0.0612,
+    "100 derniers tirages": -0.0684,
+    "20 derniers tirages": -0.0249,
+    "retard": 0.0509
+   },
+   "1988": {
+    "fréquence totale": -0.0642,
+    "100 derniers tirages": -0.0552,
+    "20 derniers tirages": -0.0195,
+    "retard": 0.0584
+   },
+   "1989": {
+    "fréquence totale": -0.0195,
+    "100 derniers tirages": -0.021,
+    "20 derniers tirages": -0.0143,
+    "retard": 0.1094
+   },
+   "1990": {
+    "fréquence totale": 0.0319,
+    "100 derniers tirages": 0.004,
+    "20 derniers tirages": -0.0136,
+    "retard": 0.0598
+   },
+   "1991": {
+    "fréquence totale": 0.0386,
+    "100 derniers tirages": 0.0057,
+    "20 derniers tirages": -0.0074,
+    "retard": 0.0332
+   },
+   "1992": {
+    "fréquence totale": 0.0739,
+    "100 derniers tirages": -0.0031,
+    "20 derniers tirages": -0.0427,
+    "retard": 0.0319
+   },
+   "1993": {
+    "fréquence totale": -0.0799,
+    "100 derniers tirages": 0.0905,
+    "20 derniers tirages": 0.0018,
+    "retard": -0.0193
+   },
+   "1994": {
+    "fréquence totale": -0.0141,
+    "100 derniers tirages": 0.0433,
+    "20 derniers tirages": 0.0165,
+    "retard": -0.0229
+   },
+   "1995": {
+    "fréquence totale": -0.0026,
+    "100 derniers tirages": 0.0495,
+    "20 derniers tirages": -0.0116,
+    "retard": -0.0514
+   },
+   "1996": {
+    "fréquence totale": -0.004,
+    "100 derniers tirages": 0.0404,
+    "20 derniers tirages": -0.0276,
+    "retard": -0.0171
+   },
+   "1997": {
+    "fréquence totale": -0.0095,
+    "100 derniers tirages": -0.0147,
+    "20 derniers tirages": 0.006,
+    "retard": 0.0038
+   },
+   "1998": {
+    "fréquence totale": -0.0103,
+    "100 derniers tirages": 0.0329,
+    "20 derniers tirages": -0.0255,
+    "retard": 0.0166
+   },
+   "1999": {
+    "fréquence totale": -0.0128,
+    "100 derniers tirages": -0.017,
+    "20 derniers tirages": 0.0407,
+    "retard": 0.0002
+   },
+   "2000": {
+    "fréquence totale": -0.0053,
+    "100 derniers tirages": -0.0244,
+    "20 derniers tirages": 0.0476,
+    "retard": -0.0065
+   },
+   "2001": {
+    "fréquence totale": -0.0466,
+    "100 derniers tirages": -0.0045,
+    "20 derniers tirages": 0.0086,
+    "retard": 0.0434
+   },
+   "2002": {
+    "fréquence totale": 0.0355,
+    "100 derniers tirages": 0.0469,
+    "20 derniers tirages": 0.0471,
+    "retard": 0.0299
+   },
+   "2003": {
+    "fréquence totale": 0.0636,
+    "100 derniers tirages": -0.0185,
+    "20 derniers tirages": 0.038,
+    "retard": -0.0283
+   },
+   "2004": {
+    "fréquence totale": 0.0207,
+    "100 derniers tirages": 0.0168,
+    "20 derniers tirages": 0.0683,
+    "retard": 0.0178
+   },
+   "2005": {
+    "fréquence totale": -0.019,
+    "100 derniers tirages": -0.0405,
+    "20 derniers tirages": 0.0243,
+    "retard": 0.0299
+   },
+   "2006": {
+    "fréquence totale": -0.0221,
+    "100 derniers tirages": -0.0453,
+    "20 derniers tirages": 0.036,
+    "retard": 0.012
+   },
+   "2007": {
+    "fréquence totale": -0.0379,
+    "100 derniers tirages": -0.0524,
+    "20 derniers tirages": 0.0175,
+    "retard": 0.0256
+   },
+   "2008": {
+    "fréquence totale": -0.0601,
+    "100 derniers tirages": -0.0192,
+    "20 derniers tirages": 0.0417,
+    "retard": -0.038
+   },
+   "2009": {
+    "fréquence totale": -0.0331,
+    "100 derniers tirages": -0.0733,
+    "20 derniers tirages": -0.0252,
+    "retard": 0.0108
+   },
+   "2010": {
+    "fréquence totale": 0.0099,
+    "100 derniers tirages": 0.0,
+    "20 derniers tirages": 0.0136,
+    "retard": -0.0179
+   },
+   "2011": {
+    "fréquence totale": -0.0477,
+    "100 derniers tirages": 0.0231,
+    "20 derniers tirages": 0.0483,
+    "retard": -0.0096
+   },
+   "2012": {
+    "fréquence totale": -0.032,
+    "100 derniers tirages": -0.0033,
+    "20 derniers tirages": 0.0079,
+    "retard": 0.02
+   },
+   "2013": {
+    "fréquence totale": -0.0026,
+    "100 derniers tirages": -0.0244,
+    "20 derniers tirages": 0.0227,
+    "retard": -0.0001
+   },
+   "2014": {
+    "fréquence totale": 0.0105,
+    "100 derniers tirages": -0.0673,
+    "20 derniers tirages": 0.0175,
+    "retard": -0.0238
+   },
+   "2015": {
+    "fréquence totale": -0.002,
+    "100 derniers tirages": -0.0267,
+    "20 derniers tirages": 0.0207,
+    "retard": -0.0391
+   },
+   "2016": {
+    "fréquence totale": 0.0096,
+    "100 derniers tirages": -0.0321,
+    "20 derniers tirages": -0.0505,
+    "retard": 0.0395
+   },
+   "2017": {
+    "fréquence totale": 0.0062,
+    "100 derniers tirages": 0.0029,
+    "20 derniers tirages": -0.0201,
+    "retard": 0.0757
+   },
+   "2018": {
+    "fréquence totale": -0.0253,
+    "100 derniers tirages": 0.0136,
+    "20 derniers tirages": 0.028,
+    "retard": -0.0026
+   },
+   "2019": {
+    "fréquence totale": 0.0346,
+    "100 derniers tirages": -0.0555,
+    "20 derniers tirages": 0.0493,
+    "retard": 0.0337
+   },
+   "2020": {
+    "fréquence totale": -0.0073,
+    "100 derniers tirages": -0.0237,
+    "20 derniers tirages": 0.1238,
+    "retard": -0.0252
+   },
+   "2021": {
+    "fréquence totale": -0.0168,
+    "100 derniers tirages": -0.0219,
+    "20 derniers tirages": 0.0162,
+    "retard": 0.0519
+   },
+   "2022": {
+    "fréquence totale": 0.0122,
+    "100 derniers tirages": -0.0811,
+    "20 derniers tirages": -0.016,
+    "retard": 0.0581
+   },
+   "2023": {
+    "fréquence totale": 0.0508,
+    "100 derniers tirages": -0.024,
+    "20 derniers tirages": 0.0252,
+    "retard": 0.0367
+   },
+   "2024": {
+    "fréquence totale": -0.0146,
+    "100 derniers tirages": 0.018,
+    "20 derniers tirages": 0.0209,
+    "retard": 0.0254
+   },
+   "2025": {
+    "fréquence totale": 0.0259,
+    "100 derniers tirages": 0.0544,
+    "20 derniers tirages": -0.0406,
+    "retard": -0.0023
+   },
+   "2026": {
+    "fréquence totale": 0.0001,
+    "100 derniers tirages": -0.0613,
+    "20 derniers tirages": 0.0041,
+    "retard": -0.0234
+   },
+   "2027": {
+    "fréquence totale": 0.029,
+    "100 derniers tirages": -0.0761,
+    "20 derniers tirages": -0.0503,
+    "retard": -0.0096
+   }
+  },
+  "par_tirage": {
+   "tirages": 2886,
+   "bons_par_tirage": 0.5121275121275122,
+   "hasard": 0.5102040816326531,
+   "ecarts_types": 0.15944785401783187
+  }
+ },
+ "reseau": {
+  "par_tirage": {
+   "tirages": 2886,
+   "bons_par_tirage": 0.5304920304920305,
+   "hasard": 0.5102040816326531,
+   "ecarts_types": 1.681823136680705
+  },
+  "grille": {
+   "boules": [
+    6,
+    7,
+    19,
+    33,
+    36
+   ],
+   "chance": 7,
+   "poids": {}
+  },
+  "graines": [
+   {
+    "tirages": 2886,
+    "bons_par_tirage": 0.5304920304920305,
+    "hasard": 0.5102040816326531,
+    "ecarts_types": 1.681823136680705
+   },
+   {
+    "tirages": 2886,
+    "bons_par_tirage": 0.5131670131670132,
+    "hasard": 0.5102040816326531,
+    "ecarts_types": 0.24562003982893565
+   },
+   {
+    "tirages": 2886,
+    "bons_par_tirage": 0.5117810117810118,
+    "hasard": 0.5102040816326531,
+    "ecarts_types": 0.13072379208079116
+   },
+   {
+    "tirages": 2886,
+    "bons_par_tirage": 0.5131670131670132,
+    "hasard": 0.5102040816326531,
+    "ecarts_types": 0.24562003982893565
+   },
+   {
+    "tirages": 2886,
+    "bons_par_tirage": 0.5263340263340264,
+    "hasard": 0.5102040816326531,
+    "ecarts_types": 1.337134393436281
+   }
+  ],
+  "structure": {
+   "indices": [
+    "fréquence totale",
+    "100 derniers tirages",
+    "20 derniers tirages",
+    "retard"
+   ],
+   "entrees": [
+    [
+     0.019,
+     -0.031,
+     0.059,
+     -0.002,
+     -0.022,
+     0.041,
+     0.106,
+     0.036
+    ],
+    [
+     -0.053,
+     -0.12,
+     -0.065,
+     -0.013,
+     -0.215,
+     -0.026,
+     -0.12,
+     -0.083
+    ],
+    [
+     -0.047,
+     -0.017,
+     0.033,
+     0.096,
+     -0.018,
+     0.125,
+     -0.065,
+     0.05
+    ],
+    [
+     0.081,
+     0.025,
+     -0.064,
+     -0.074,
+     -0.047,
+     0.025,
+     -0.084,
+     0.014
+    ]
+   ],
+   "sorties": [
+    -0.002,
+    0.059,
+    -0.004,
+    0.025,
+    -0.02,
+    0.004,
+    0.006,
+    0.096
+   ],
+   "estimations": [
+    10.26,
+    10.19,
+    10.07,
+    10.1,
+    10.26,
+    10.33,
+    10.34,
+    10.28,
+    10.28,
+    10.24,
+    10.12,
+    10.3,
+    10.21,
+    10.12,
+    10.2,
+    10.16,
+    10.13,
+    10.12,
+    10.4,
+    10.13,
+    10.26,
+    10.2,
+    10.3,
+    10.32,
+    10.29,
+    10.32,
+    10.26,
+    10.16,
+    10.1,
+    10.22,
+    10.27,
+    9.88,
+    10.32,
+    10.29,
+    10.16,
+    10.4,
+    10.15,
+    10.16,
+    10.16,
+    10.2,
+    10.29,
+    10.06,
+    10.24,
+    10.22,
+    10.08,
+    10.1,
+    10.13,
+    10.14,
+    10.13
+   ]
+  }
+ },
+ "bilan": {
+  "tirages": 2886,
+  "succes": 484,
+  "taux": 0.1677061677061677,
+  "hasard": 0.1670774415223999,
+  "ecarts_types": 0.09054166784632141
+ },
+ "projection": {
+  "annee": 2027,
+  "strategie": "Témoin au hasard",
+  "boules": [
+   1,
+   6,
+   7,
+   30,
+   42
+  ],
+  "chance": 6,
+  "probabilite_succes": 0.1670774415223999
+ }
+}
