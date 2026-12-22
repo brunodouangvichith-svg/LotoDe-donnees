@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 223,000
 - Devise : USD
-- Capitalisation : 3,403,127,980,032
-- PER (12 mois) : 23.917538
-- PER (prévu) : 18.914627
-- Cours / valeur comptable : 7.2336664
+- Capitalisation : 3,407,954,837,504
+- PER (12 mois) : 23.951462
+- PER (prévu) : 18.941456
+- Cours / valeur comptable : 7.2439265
 - Marge nette : 41.2%
 - Marge opérationnelle : 47.1%
 - ROE : 34.2%
@@ -60,21 +60,21 @@ Ratios calculés :
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · Yahoo Finance · Big Tech's AI spending kept growing this year: Chart
+- 2026-12-22 · 24/7 Wall St. · The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.
+- 2026-12-22 · TipRanks · Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait
 - 2026-12-22 · GuruFocus.com · Citi Reveals What Could Drive AI Stocks Higher in 2027
 - 2026-12-22 · Yahoo Finance · 2026 laid bare the race between the US and China for AI dominance
-- 2026-12-22 · Trefis · What Would CoreWeave's CEO Say About The Slide?
-- 2026-12-22 · Trefis · Should Google's $200 Billion AI Bill Make You Sell?
 
 ## Recherche web : secteur et parts de marché
 
-- Microsoft Corporation Comparisons to its Competitors and Market Share - CSIMarket : September 8, 2026 - MSFT's Stock Performance relative to its Competitors Publicly Traded Peers of Microsoft Corporation Confluent Inc Share Performance +3.13% This Quarter Confluent Inc Profile is on a mission… 
-- Microsoft Competitive Strategy : October 16, 2026 - Who are Microsoft's competitors?: Microsoft's main competitors covered here are Google, Amazon, Apple, Oracle and Salesforce. 
-- Microsoft: Business Model, SWOT Analysis, and Competitors 2026 - PitchGrade : October 3, 2025 - Total Addressable Market: Microsoft operates in the Software - Infrastructure segment of the broader Technology sector, which… 
-- Microsoft Competitors: Who Competes with Microsoft and Where : June 23, 2026 - Microsoft itself has identified IBM as a competitor in its annual filings, particularly around hybrid cloud and enterprise software. 
+- Microsoft Competitors 2026: Top Rivals, Market Share And ... : May 18, 2026 · Microsoft competitors in 2026 include Amazon AWS, Google Cloud, Oracle, Apple, and NVIDIA. This report compares market share, revenue growth, cloud dominance, AI expansion, and competitive positioning across major technology sectors. (https://www.companieshistory.com/microsoft-competitors/)
+- Microsoft (4338) Analyse et présentation de la part de marché ... : Analyse Microsoft de la part de marché pour novembre 2026 Microsoft Corporation is an American multinational corporation and technology conglomerate headquartered in Redmond, Washington. (https://www.similarweb.com/fr/company/microsoft365.com/)
+- Who Are Microsoft's (MSFT) Main Competitors? - InvestopediaMicrosoft Market share relative to its competitors, as of Q1  : Jan 9, 2026 · Microsoft's Competitors Microsoft Corporation’s (MSFT) primary competitors include some of the most prominent technology companies in the industry. 5 days ago · Market share of Microsoft Corporation relative to its competitors is part o (https://www.investopedia.com/ask/answers/120314/who-are-microsofts-msft-main-competitors.asp)
+- Microsoft Market share relative to its competitors, as of Q1 ... : 5 days ago · Market share of Microsoft Corporation relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business  (https://csimarket.com/stocks/competitionSEG2.php?code=MSFT)
 
 ## Recherche web : résultats et perspectives
 
-- Microsoft 2025 Annual Report : The following Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”) is intended to help the reader understand the results of operations and financial condition of Microsoft Corporation. (https://www.microsoft.com/investor/reports/ar25/index.html)
+- Microsoft 2025 Annual Report : Microsoft has an immense opportunity and responsibility—not just in building these futures, but in helping shape the world’s future. And I’m confident that together, we can continue to think in decades and execute in quarters on this journey to empow (https://www.microsoft.com/investor/reports/ar25/index.html)
 - Chiffre d'affaires et résultat Microsoft, comptes détaillés ... : Consultez les comptes détaillés de la société Microsoft. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/microsoft-US5949181045,US.html)
 - Résultats entreprise MICROSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de MICROSOFT MSFT NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/MSFT/)
-- Bénéfices et chiffre d’affaires de Microsoft : résultats du ... : Nov 26, 2026 · Résultats de Microsoft pour le Q1 FY2027 : chiffre d’affaires de 92,3 Md$ (+19 %), bénéfice net de 36,6 Md$. Comment Microsoft gagne de l’argent, chiffre d’affaires par segment, chaque trimestre et chaque exercice fiscal depuis 2017. (https://atlasbig.fr/entreprises/microsoft/chiffre-affaires)
+- Microsoft en chiffres : chiffre d’affaires, cours de l’action ... : Nov 26, 2026 · Statistiques Microsoft : 331,8 Md$ de chiffre d’affaires au cours de l’exercice 2026, ≈ 223 000 employés, capitalisation boursière et historique du cours de l’action. PDG : Satya Nadella. (https://atlasbig.fr/entreprises/microsoft)

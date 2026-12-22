@@ -1,0 +1,70 @@
+# COFACE SA (COFA.PA)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Financial Services
+- Industrie : Insurance - Reinsurance
+- Pays : France
+- Effectif : 5,190
+- Devise : EUR
+- Capitalisation : 2,486,274,816
+- PER (12 mois) : 12.503758
+- PER (prévu) : 11.3845625
+- Cours / valeur comptable : 1.1612316
+- Marge nette : 11.1%
+- Marge opérationnelle : 18.1%
+- ROE : 9.4%
+- Dette / capitaux propres (%) : 216.536
+- Liquidité générale : 1.02
+- Rendement du dividende (%) : 7.86
+- Bêta : 0.463
+- Plus haut 52 sem. : 17.62
+- Plus bas 52 sem. : 14.19
+
+## Activité (Yahoo Finance)
+
+COFACE SA, through its subsidiaries, provides trade credit insurance products and services for small and medium enterprises, mid-market companies, international corporations, international companies, financial institutions, and clients of distribution partners. It offers insurance products, including TradeLiner; EasyLiner, a range of contracts for small and medium enterprises; GlobaLiner, that offers multinationals services, and management and oversight tools; CofaNet, a central internet portal that enables policyholders to manage their contracts; Coface Dashboard, a tool providing client risk analyses and reports; CofaMove, a mobile app that includes the key features of CofaNet; CofaServe, an API offer; and AlyX, a credit risk management software, as well as Single Risk medium-term insurance for commercial and political risks. The company also provides business information, debt collect
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | 1,559 | 1,516 |
+| Résultat net | 222 | 261 | 240 | 240 |
+| Total actif | 8,090 | 8,084 | 7,898 | 7,586 |
+| Capitaux propres | 2,213 | 2,194 | 2,051 | 2,019 |
+| Dette brute | 2,343 | 2,391 | 2,555 | 2,404 |
+| Dette nette | 1,773 | 1,813 | 1,992 | 1,775 |
+| Trésorerie | 501 | 508 | 496 | 554 |
+| Goodwill | 174 | 159 | 158 | 158 |
+| Flux d'exploitation | 248 | 353 | 294 | 456 |
+| Free cash flow | 212 | 327 | 269 | 423 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge nette | n/d | n/d | 15.4% | 15.9% |
+| ROE | 10.0% | 11.9% | 11.7% | 11.9% |
+| Croissance du CA | n/d | n/d | 2.9% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-11 · Simply Wall St. · Is COFACE (ENXTPA:COFA) Trading Below Fair Value On Equity Returns?
+- 2026-11-03 · Simply Wall St. · Coface (ENXTPA:COFA) Q3 Results Reveal Profit Pressure Beneath Steady Revenue
+- 2026-10-25 · Simply Wall St. · French Sovereign Risk Puts AXA Stock And French Banks In Focus
+- 2026-09-26 · Simply Wall St. · 3 Insurance Stocks to Watch as Trade Credit Demand Shifts
+- 2026-09-26 · Simply Wall St. · Coface (ENXTPA:COFA) Stock Looks Cheap As Its 137% Five Year Gain Continues
+
+## Recherche web : secteur et parts de marché
+
+- Coface SA (COFA) Comparaison des Concurrents Déclarés ... : Coface SA (COFA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/coface-COFA/concurrents)
+- Top Coface Competitors & Lookalikes : Discover Coface's top competitors in 2026: Allianz Trade, Crédit Agricole Assurances, Groupama. Get real-time competitive intelligence and market analysis. Updated hourly with semantic AI. (https://markets.apistemic.com/companies/coface-3yzwn)
+- Top Coface Competitors and Alternatives  Craft.co : Coface's main competitors include Atradius, Allianz Trade France, AXA, Societe Generale, APRIL and Groupe BPCE. Compare Coface to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/coface/competitors)
+- Coface - 2026 Company Profile & Competitors - Tracxn : Sep 26, 2026 · Coface is an acquired company based in Slovenia, founded in 2004. It operates as a Provider of credit insurance services. The company has 63 active competitors, including 1 funded and 9 that have exited. Its top competitor s include co (https://tracxn.com/d/companies/coface/__JynnIscjQYbuTnuDqAI1NjddoUGZL4ExJfcVUn35xlM)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

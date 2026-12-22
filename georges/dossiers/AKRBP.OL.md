@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aker BP - Wikipedia : The deal left Aker ASA, the industrial investment company controlled by Kjell Inge Røkke, with 40 percent of the merged company's stock, BP with 30 percent, and other public shareholders with the remaining 30 percent. (https://en.wikipedia.org/wiki/Aker_BP)
-- Best Aker BP ASA Alternatives & Competitors (2026) : Similar companies Best Aker BP ASA Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/aker-bp-asa/alternatives)
-- Aker BP ASA (AKRBY) Stock Competitors & Similar Stocks ...Aker BP ASA Peers & Key Competitors - GlobalData12 Best Aker B : Aker BP ASA (AKRBY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Aker BP ASA's key competitors and market peers. L (https://seekingalpha.com/symbol/AKRBY/peers/comparison)
-- Aker BP ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Aker BP ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/aker-bp-asa/competitors/)
+- Aker BP ASA: Sector comparison of financial health (Other Oil & Gas Exploration and Production ) : Sector comparison Aker BP ASA Other Oil & Gas Exploration and Production (Energy) - Sector performance AKRBP: 
+- Aker BP - Marque - Cours - Action - Bourse : La marque Aker BP, fondée en 2000 (Norvège), fait partie de notre Top notoriété web Pétrole & Gaz, a 170 marques concurrentes. Aker BP fait partie du secteur d’activité Pétrole & Gaz. 
+- Aker (AKER) : la holding cachée de Norvège ! : 3 weeks ago - Les participations sont regroupées en grands secteurs, l’énergie, l’intelligence artificielle et le numérique, les produits de… 
+- Aker BP ASA Competitors  Companies like Aker BP ASA : View Aker BP ASA's top competitors like CNOOC, Chevron, and ConocoPhillips. 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports and presentations - Aker BP : Oct 29, 2026 · Reports archive ... Downloads PDF – 7.17 MB Latest Aker BP Investor Presentation 06.11.2026 Download XLSX – 171 KB Aker BP databook (XLS) (https://akerbp.com/en/investor/reports-and-presentations/)
+- Annual report - akerbp.com : Aker BP had approximately 3,100 (3,000) employees and a portfolio of 190 (196) licences as of 31 December 2025, of which Aker BP was the operator for 131 (132) licences and partner in 59 (64). (https://akerbp.com/wp-content/uploads/2026/03/akerbp-annual-report-2025.pdf)
+- AKRBP - Aker BP ASA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Aker BP ASA (AKRBP:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/akrbp/financials)
+- 20 Annual 25 Report - akerasa.com : eate lasting value. As an active owner, Aker works closely with portfolio company management and boards to drive improvements across strategy, operations, capital structure, and growth, including through partnershi Aker's investments are concentrated (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)

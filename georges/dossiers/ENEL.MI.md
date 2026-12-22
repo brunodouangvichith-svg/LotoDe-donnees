@@ -68,10 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Enel SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Enel SpA key competitors and market peers. (https://www.globaldata.com/company-profile/enel-spa/competitors/)
-- Enel SpA : secteur d’activité, comparables et performances ... : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ENELi)
+- Enel SpA : secteur d’activité, comparables et performances ... : Enel SpA et son secteur Électricité : comparaison avec 41 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ENELi)
 - Enel Spa (ENEL) Publicly Disclosed Competitors Comparison  ADVFN : Enel Spa (ENEL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ENEL/competitors)
 - Enel SpA (ENLAY) Stock Competitors & Similar Stocks ...Enel SpA : Segments d'activités et Répartition géographique ...En : Enel SpA (ENLAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comprendre l'activité et la répartition du chiffre d'affaires de Enel SpA (ENEL). Historique d (https://seekingalpha.com/symbol/ENLAY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Enel Financial Reports, Results & Key Data  Enel Group ... : Discover all updated financial data and information for Enel Group: reports, results, ratios and key indicators for investors. (https://www.enel.com/investors/financials)
+- REPORT AND FINANCIAL STATEMENTS OF ENEL SPA : In order to present the results of the Company and ana-lyze its financial structure, Enel has prepared separate reclassified schedules that differ from those envisaged under the IFRS-EU adopted by Enel SpA and presented in the separate financial stat (https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/enel-spa-financial-statements_2025.pdf)
+- Résultats entreprise ENEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENEL ENEL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENEL/)
+- Résultats entreprise ENEL S.P.A. EO 1, chiffre d'affaires (CA ... : Consultez les données financières de ENEL S.P.A. EO 1 ENL XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1zENL/)
