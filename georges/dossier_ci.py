@@ -1,13 +1,14 @@
 """Un dossier Markdown par valeur du panier : fiche, états financiers, ratios, actualités et recherche web. Sans IA : rien n'est interprété ni inventé.
 Écrit georges/dossiers/<TICKER>.md. Usage : python dossier_ci.py [TICKER ...]  (sans argument : tout le panier).
 Informatif, pas un conseil financier. Sources : Yahoo Finance (yfinance), DuckDuckGo."""
-import os, re, sys, time
+import json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 import pandas as pd, yfinance as yf
 from ddgs import DDGS
 from panier import VEILLE
 
-SORTIE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dossiers")
+ICI = os.path.dirname(os.path.abspath(__file__))
+SORTIE = os.path.join(ICI, "dossiers")
 LIGNES = {"Total Revenue": "Chiffre d'affaires", "Gross Profit": "Marge brute", "Operating Income": "Résultat opérationnel", "EBITDA": "EBITDA",
           "Net Income": "Résultat net", "Total Assets": "Total actif", "Current Assets": "Actif courant", "Current Liabilities": "Passif courant",
           "Stockholders Equity": "Capitaux propres", "Total Debt": "Dette brute", "Net Debt": "Dette nette", "Cash And Cash Equivalents": "Trésorerie",
@@ -92,9 +93,33 @@ def un(ticker):
             time.sleep(3 * (essai + 1))
     return ticker, None, err
 
+def sur(t):
+    return re.sub(r"[^A-Za-z0-9._-]", "_", t.replace("^", ""))  # nom de fichier sûr
+
+def indexe():
+    """README.md reconstruit à partir des fichiers présents : les tranches se partagent le dossier, aucune ne connaît les autres."""
+    L = ["| Valeur | Société | Secteur |", "|---|---|---|"]
+    for f in sorted(os.listdir(SORTIE)):
+        if f.endswith(".md") and f != "README.md":
+            txt = open(os.path.join(SORTIE, f), encoding="utf-8").read()
+            m, sect = re.match(r"# (.+) \((.+)\)", txt.splitlines()[0]), re.search(r"^- Secteur : (.+)$", txt, re.M)
+            if m:
+                L.append(f"| [{m.group(2)}]({f}) | {nettoie(m.group(1), 80)} | {sect.group(1) if sect else ''} |")
+    open(os.path.join(SORTIE, "README.md"), "w", encoding="utf-8").write(
+        f"# Dossiers Georges : {time.strftime('%Y-%m-%d')}\n\n*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. {len(L) - 2} valeurs.*\n\n" + "\n".join(L) + "\n")
+
 if __name__ == "__main__":
-    tickers = sys.argv[1:] or VEILLE
     os.makedirs(SORTIE, exist_ok=True)
+    args = sys.argv[1:]
+    if args == ["--index"]:
+        indexe(); sys.exit()
+    part = None
+    if args[:1] == ["--shard"]:  # --shard i/n : la i-ième tranche des n de la liste triée
+        part, args = tuple(map(int, args[1].split("/"))), args[2:]
+    try: euronext = json.load(open(os.path.join(ICI, "euronext.json")))["tickers"]
+    except (FileNotFoundError, ValueError): euronext = []
+    tous = sorted(set(VEILLE) | set(euronext))
+    tickers = args or (tous[part[0]::part[1]] if part else tous)
     with ThreadPoolExecutor(2) as ex:  # 2 fils : assez pour Yahoo sans se faire bloquer
         res = list(ex.map(un, tickers))
     echecs = [(t, e) for t, d, e in res if d is None]
@@ -102,11 +127,7 @@ if __name__ == "__main__":
         sys.exit(f"{len(echecs)} échecs sur {len(res)} : abandon sans rien écrire")
     for t, d, e in res:
         if d:
-            open(os.path.join(SORTIE, t.replace("^", "") + ".md"), "w").write(d[2])
-    if not sys.argv[1:]:  # l'index n'est reconstruit que sur une passe complète
-        idx = [f"# Dossiers du panier : {time.strftime('%Y-%m-%d')}", "", "*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA.*", "",
-               "| Valeur | Société | Secteur |", "|---|---|---|"]
-        idx += [f"| [{t}]({t.replace('^', '')}.md) | {d[0]} | {d[1]} |" for t, d, e in res if d]
-        idx += ["", f"Sans données : {', '.join(t for t, e in echecs) or 'aucune'}"]
-        open(os.path.join(SORTIE, "README.md"), "w").write("\n".join(idx) + "\n")
+            open(os.path.join(SORTIE, sur(t) + ".md"), "w", encoding="utf-8").write(d[2])
+    if not args and not part:
+        indexe()
     print(f"{len(res) - len(echecs)} dossiers écrits, {len(echecs)} échecs : {echecs}")
