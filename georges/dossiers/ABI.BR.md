@@ -65,14 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- AB InBev - Wikipedia : Anheuser-Busch InBev SA/NV, known as AB InBev, 34 is a Belgian 567 multinational drink and brewing company based in Leuven, Belgium. 8910 It is the largest brewer in the world, 11 and in 2023, was ranked 72nd in the Forbes Global 2000. 12 AB InBev wa (https://en.wikipedia.org/wiki/AB_InBev)
 - Anheuser Busch Inbev Sa Competitors: Market Share & Financial ... : 3 days ago · Anheuser Busch Inbev Sa's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Anheuser Busch Inbev Sa (BUD) against its publicly traded competitors: sales growth, net income, profitability, valuation an (https://csimarket.com/stocks/BUD-Competitors)
 - Anheuser-Busch InBev SA/NV (BUD) Competitors - MarketBeat : 21 hours ago · Anheuser-Busch InBev SA/NV (NYSE:BUD) and Ambev (NYSE:ABEV) are both large-cap consumer staples companies, but which is the superior investment? We will compare the two companies based on the strength of their valuation, profitability, (https://www.marketbeat.com/stocks/NYSE/BUD/competitors-and-alternatives/)
 - Anheuser Busch Inbev SA NV (PK) (BUDFF) Comparaison des ... : Anheuser Busch Inbev SA NV (PK) (BUDFF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BUDFF/concurrents)
-- Anheuser-Busch InBev (BUD) Market Cap & Net Worth : 1 day ago · Current and historical market capitalization for Anheuser-Busch InBev SA/NV (BUD) stock, including annual, quarterly and daily history with a chart and statistics. (https://stockanalysis.com/stocks/bud/market-cap/)
 
 ## Recherche web : résultats et perspectives
 
-- Anheuser-Busch InBev SA/NV -Annual Report 2025 - Annual ... : Feb 12, 2026 · Difficult macroeconomic conditions in AB InBev's key markets have adversely affected the demand for AB InBev's products in the past and may in the future have a material adverse effect on the demand for AB InBev's products, which in tu (https://financialfilings.com/filings/anheuser-busch-inbev-sanv/annual-report/2026/19425286/)
-- Agenda Anheuser-Busch InBev SA/NV - Zonebourse.com : 21 hours ago · Anheuser-Busch InBev SA/NV: Agenda, historique des publications de résultats et attentes des analystes pour la société Anheuser-Busch InBev SA/NV  Euronext Bruxelles (https://www.zonebourse.com/cours/action/ANHEUSER-BUSCH-INBEV-SA-N-31571356/agenda/)
-- Anheuser-Busch InBev SA/NV Annual Report 2025 (20-F) : Mar 3, 2026 · Anheuser-Busch InBev SA/NV (ABI · BE0974293251) Annual Report 2025 (20-F), published March 3, 2026. (https://financialfilings.com/filings/anheuser-busch-inbev-sanv/annual-report/2026/32896256/)
-- Anheuser-Busch InBev SA/NV (BUD) Financials - MarketBeat : 1 day ago · This table shows Anheuser-Busch InBev SA/NV's income and expenses over time, based on annual financial data. All values are USD millions unless otherwise specified. (https://www.marketbeat.com/stocks/NYSE/BUD/financials/)
+- AB InBev (FY2025): $59.32B Revenue & Results : 1 week ago - AB InBev FY2025 revenue reached $59.32B with $6.84B profit attributable to equity holders and $14.88B operating cash flow, per Form 20-F. 
+- Anheuser Busch Inbev Income Statement - Investing.com : For the full year, Anheuser Busch Inbev (ABI) reported operating income of 15,685.00 million USD. 
+- Anheuser Busch InBev / : 2024 Annual Report AB InBev Group / 2024 Rapport Annuel Groupe AB InBev / 2024 Jaarverslag AB I : February 24, 2025 - The AB InBev Board of Directors has proposed a full year dividend of 1.00 EUR per share, a 22% increase versus FY23, with the ambition to… 
+- Anheuser-Busch InBev SA/NV Estimates – BMV:ANB – TradingView : See how Anheuser-Busch InBev SA/NV performed against analyst expectations and compare actual results with revenue, earnings, cash flow, and valuation… 

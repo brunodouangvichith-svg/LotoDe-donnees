@@ -1,0 +1,72 @@
+# Norsk Titanium AS (NTI.OL)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Industrials
+- Industrie : Aerospace & Defense
+- Pays : Norway
+- Effectif : 125
+- Devise : NOK
+- Capitalisation : 1,522,785,920
+- PER (12 mois) : 6.1578946
+- PER (prévu) : -12.491271
+- Cours / valeur comptable : 5.6778502
+- Marge nette : 0.0%
+- Marge opérationnelle : -666.9%
+- ROE : -140.6%
+- Dette / capitaux propres (%) : 26.759
+- Liquidité générale : 5.783
+- Rendement du dividende (%) : 0.0
+- Bêta : -0.599
+- Plus haut 52 sem. : 1.608
+- Plus bas 52 sem. : 0.751
+
+## Activité (Yahoo Finance)
+
+Norsk Titanium AS, together with its subsidiaries, engages in 3D printing of metal alloys for commercial aerospace, defense, and industrial manufacturers in Europe and the United States. The company offers aerospace-grade, 3D-printed, structural titanium parts through its Rapid Plasma Deposition technology. It also provides value-added parts. The company was founded in 2007 and is headquartered in Hønefoss, Norway.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3 | 4 | 2 | 1 |
+| Marge brute | -5 | -3 | -3 | -3 |
+| Résultat opérationnel | -31 | -26 | -25 | -21 |
+| EBITDA | -54 | -19 | -25 | -7 |
+| Résultat net | -56 | -21 | -27 | -9 |
+| Total actif | 37 | 39 | 17 | 27 |
+| Actif courant | 31 | 33 | 9 | 17 |
+| Passif courant | 6 | 6 | 16 | 7 |
+| Capitaux propres | 23 | 31 | -1 | 17 |
+| Dette brute | 6 | 2 | 11 | 2 |
+| Dette nette | n/d | n/d | 8 | n/d |
+| Trésorerie | 19 | 23 | 1 | 7 |
+| Flux d'exploitation | -30 | -27 | -22 | -20 |
+| Free cash flow | -31 | -28 | -22 | -20 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | -148.8% | -61.1% | -130.5% | -261.9% |
+| Marge opérationnelle | -898.2% | -591.0% | -1144.9% | -2109.5% |
+| Marge nette | -1616.8% | -468.1% | -1210.9% | -934.5% |
+| ROE | -243.6% | -68.1% | 2605.2% | -53.8% |
+| Croissance du CA | -22.8% | 103.3% | 119.6% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-19 · Press-Republican, Plattsburgh, N.Y. · Norsk Titanium receives purchase order from defense contractor
+
+## Recherche web : secteur et parts de marché
+
+- Top Norsk Titanium Alternatives, Competitors - CB Insights : Norsk Titanium 's top competitors include Zenith Tecnica, AM 4 AM, and Alloy Additive. Zenith Tecnica specializes in metal additive manufacturing with a focus on titanium 3D printing within the aerospace, medical, marine, and high-performance industr (https://www.cbinsights.com/company/norsk-titanium/alternatives-competitors)
+- Norsk Titanium AS (QX) (NORSF) Comparaison des Concurrents ... : Sep 21, 2026 · Norsk Titanium AS (QX) (NORSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NORSF/concurrents)
+- Norsk Titanium Competitors  Companies like Norsk Titanium : View Norsk Titanium's top competitors like 3D Systems Corporation, Additive Industries, and Additive Minds Academy. (https://rocketreach.co/norsk-titanium-competitors_b5d9f7aff42e5f64)
+- Les marques concurrente de Norsk Titanium AS : La marque Norsk Titanium AS, fondée en (Norvège), a 2168 marques concurrentes. Norsk Titanium AS appartient à Norsk Titanium AS, cotée à la bourse de Francfort. Son code de société cotée dit ISIN est NO0010969108. Norsk Titanium AS appartient au sect (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-norsk-titanium-as-40000036135-no0010969108/marques-concurrentes/)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

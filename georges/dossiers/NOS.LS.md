@@ -20,7 +20,7 @@
 - Liquidité générale : 0.661
 - Rendement du dividende (%) : 7.46
 - Bêta : 0.27
-- Plus haut 52 sem. : 6.485
+- Plus haut 52 sem. : 6.47
 - Plus bas 52 sem. : 3.955
 
 ## Activité (Yahoo Finance)
@@ -69,7 +69,7 @@ Ratios calculés :
 - Classement mondial des entreprises leader par secteur : Le classement mondial des entreprises par secteur d'activité économique regroupe les listes des plus grandes firmes transnationales par chiffre d'affaires et leur capitalisation boursière. (https://fr.wikipedia.org/wiki/Classement_mondial_des_entreprises_leader_par_secteur)
 - Nos SGPS SA. (NOS) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Nos SGPS SA. (NOS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nos-sgps-NOS/concurrents)
 - Nos SGPS SA. (NOS) Publicly Disclosed Competitors ... - ADVFN : Nos SGPS SA. (NOS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NOS/competitors)
-- NOS, S.G.P.S., S.A. - Fitch Ratings : Oct 30, 2026 · NOS, S.G.P.S., S.A. benefits from strong market positions and network-sharing, supporting robust profitability and manageable leverage. (https://www.fitchratings.com/research/corporate-finance/nos-sgps-sa-30-10-2026)
+- Our Investors  NOS institutional : Discover the latest investor information at NOS. Stay informed on our performance, strategy, and financial results. (https://www.nos.pt/en/institutional/investors)
 
 ## Recherche web : résultats et perspectives
 

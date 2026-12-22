@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 5,237
 - Devise : EUR
-- Capitalisation : 5,872,611,840
-- PER (12 mois) : 25.568123
+- Capitalisation : 5,871,405,568
+- PER (12 mois) : 25.243654
 - PER (prévu) : 15.048788
 - Cours / valeur comptable : 2.7662354
 - Marge nette : 4.6%
@@ -68,13 +68,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - IMCD NV (IMCD) Comparaison des Concurrents Déclarés ... : IMCD NV (IMCD) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/imcd-nv-IMCD/concurrents)
-- IMCD N.V. (IMCDY) Stock Competitors & Similar Stocks ...IMCD N.V. (INX) Competitive Analysis & Comparison (2026)IMCD NV  : IMCD N.V. (IMCDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Oct 20, 2026 · Executive Summary A comprehensive competitive analysis of IMCD N.V. (INX) in t (https://seekingalpha.com/symbol/IMCDY/peers/comparison)
-- IMCD N.V. (INX) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Executive Summary A comprehensive competitive analysis of IMCD N.V. (INX) in the Sector-Specialist Distribution (Industrial Services & Distribution) within the Germany stock market, comparing it against Brenntag SE, Azelis Group NV, DK (https://koalagains.com/stocks/XETRA/INX/competition)
-- IMCD NV (IMCD) Peers & Similar Stocks Comparison  ADVFN : IMCD NV (IMCD) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/IMCD/peers-comparison)
+- IMCD N.V. (IMCDY) Stock Competitors & Similar Stocks ...IMCD NV (IMCD) Publicly Disclosed Competitors Comparison  ADVFNT : IMCD N.V. (IMCDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. IMCD NV (IMCD) key stats comparison - compare competitors by market cap, revenue, net income, (https://seekingalpha.com/symbol/IMCDY/peers/comparison)
+- IMCD NV (IMCD) Publicly Disclosed Competitors Comparison  ADVFN : IMCD NV (IMCD) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/IMCD/competitors)
+- Top IMCD Competitors and Alternatives  Craft.co : IMCD's main competitors include Univar Solutions, Kemin Industries, Nexeo Plastics and The Chefs' Warehouse. Compare IMCD to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/imcd/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - Investors  IMCD : Below you can find IMCD’s financial publications and presentations. Our annual reports, half-year reporting, quarterly trading updates and analyst presentations are available as PDF downloads. (https://www.imcdgroup.com/investors/reports-and-presentations)
-- Comptes et résultats IMCD : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'IMCD : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/imcd-NL0010801007-comptes.html)
-- IMCD releases 2025 Annual Report  IMCD : Mar 4, 2026 · IMCD N.V. releases its 2025 Annual Report. The report offers the Company’s stakeholders a comprehensive view of IMCD’s performance in 2025. (https://www.imcdgroup.com/media-centre/press-releases/imcd-releases-2025-annual-report-MCDIHIL3HWDZC27KHQHKSZTXIWGM)
-- Résultats entreprise IMCD, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IMCD IMCD Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAIMCD/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

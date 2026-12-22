@@ -9,7 +9,7 @@
 - Pays : France
 - Effectif : 87,000
 - Devise : EUR
-- Capitalisation : 10,852,773,888
+- Capitalisation : 10,946,599,936
 - PER (12 mois) : 10.173042
 - PER (prévu) : 9.458359
 - Cours / valeur comptable : 1.4238732
@@ -69,12 +69,12 @@ Ratios calculés :
 
 - Eiffage — Wikipédia : Eiffage est un groupe de construction et de concessions français, fondé en 1993 par la fusion de Fougerolle et de SAE 5. Le groupe exerce aujourd'hui dans de nombreux domaines des travaux publics : construction, infrastructures, concessions et énergi (https://fr.wikipedia.org/wiki/Eiffage)
 - Les marques concurrente de EIFFAGE : EIFFAGE, créée en 1844 (France), a 57 marques sœurs et 1081 marques concurrentes. EIFFAGE est une marque de la société Eiffage, cotée à la bourse de Paris. Le code ISIN de Eiffage (numéro mondial de société cotée) est FR0000130452. EIFFAGE fait parti (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-eiffage-20330042300-fr0000130452/marques-concurrentes/)
-- Eiffage : analyse du groupe et chiffres clés - XerfiConcurrents de EIFFAGE CONSTRUCTION - FranceEnvironnementChiffres cl : See full list on xerfi.com VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. Les activités du groupe 1. La présence à l'international 1. Infrastructures 1. Énergie Systèmes 1. Construction 1. Concessions LES RESSOURCES HUMA (https://www.xerfi.com/presentationetude/eiffage-etude-groupe_ent41)
-- Concurrents de EIFFAGE CONSTRUCTION - FranceEnvironnement : Concurrents de la société EIFFAGE CONSTRUCTION. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/eiffage-construction-400029970/concurrents)
+- Eiffage : analyse du groupe et chiffres clés - XerfiChiffres clés  Groupe EiffageConcurrents de EIFFAGE CONSTRUCTION - F : See full list on xerfi.com VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. Les activités du groupe 1. La présence à l'international 1. Infrastructures 1. Énergie Systèmes 1. Construction 1. Concessions LES RESSOURCES HUMA (https://www.xerfi.com/presentationetude/eiffage-etude-groupe_ent41)
+- Chiffres clés  Groupe Eiffage : Dec 31, 2025 · Eiffage leader européen du BTP et des concessions contribue activement au développement durable des villes et des territoires. (https://www.eiffage.com/finance/chiffres-cles)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats  Groupe Eiffage : May 12, 2026 · Eiffage leader européen du BTP et des concessions contribue activement au développement durable des villes et des territoires. (https://www.eiffage.com/finance/resultats)
-- Résultats annuels 2025 - eiffage.com : Chiffre d’affaires en augmentation dans les Travaux et dans les Concessions Activité en croissance chez Eiffage Énergie Systèmes et du même ordre qu’en 2025 dans la branche Infrastructures et chez Eiffage Construction (https://www.eiffage.com/files/live/sites/eiffagev2/files/Finance/Résultats/2026/Eiffage-2025-Résultats.pdf)
+- Résultats annuels 2025 - eiffage.com : Chiffre d’affaires en augmentation dans les Travaux et dans les Concessions Activité en croissance chez Eiffage Énergie Systèmes et du même ordre qu’en 2025 dans la branche Infrastructures et chez Eiffage Construction (https://www.eiffage.com/files/live/sites/eiffagev2/files/Finance/Résultats/2026/Eiffage-2025-Resultats+annuels.pdf)
 - Comptes et résultats Eiffage : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Eiffage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/eiffage-FR0000130452-comptes.html)
 - Publications - Eiffage : Eiffage signe une nouvelle année de croissance dynamique à + 7,3 % de chiffre d’affaires dont 3,7 % en croissance organique. Le carnet de commandes à fin 2024 est en hausse de 11 % par rapport au niveau record de fin 2023. (https://www.eiffage.ch/fr/actualites-et-publications/publications)

@@ -10,8 +10,8 @@
 - Effectif : 11,182
 - Devise : NOK
 - Capitalisation : 447,270,223,872
-- PER (12 mois) : 11.531729
-- PER (prévu) : 10.982779
+- PER (12 mois) : 11.659292
+- PER (prévu) : 10.98897
 - Cours / valeur comptable : 1.7381458
 - Marge nette : 47.2%
 - Marge opérationnelle : 59.5%
@@ -62,7 +62,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - DNB : Quarterly Report DNB Finans 1Q26 Corporate Governance 2025 DNB Boligkreditt Annual Report 2025 Årsrapport 2025 Årsrapport 2025 (ESEF) Risiko- og kapitalstyring - pilar 3-rapport 2025 Redegjørelse for eierstyring og selskapsledelse 2025 DNB Livsforsik (https://ir.dnb.no/press-and-reports/financial-reports)
-- Analysis and reports - DNB : Here is a list of analyzes and reports prepared by our economists and industry specialists. You will also find an overview of financial reports for DNB Group. (https://www.dnb.no/en/business/analysis-reports.html)
-- Group financial reports and presentations - DNB : From this page you may download our past quarterly and annual reports for DNB group. Reports for subsidiaries as well as reports in Norwegian can be found here. (https://ir.dnb.no/press-and-reports/financial-reports-and-presentations?page=1)
-- DNB - DNB Bank ASA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for DNB Bank ASA (DNB:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/dnb/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Melexis Competitors and Alternatives  Craft.co : Melexis's main competitors include Photonis, Analog Devices, Elmos Semiconductor, Honeywell International and Allegro Microsystems. Compare Melexis to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/melexis/competitors)
+- Les marques concurrente de MELEXIS : La marque MELEXIS, fondée en 1996 (Belgique), a 8 marques sœurs et 392 marques concurrentes. MELEXIS appartient à Melexis, cotée à la bourse de Bruxelles. Le code ISIN de Melexis (numéro mondial de société cotée) est BE0165385973. MELEXIS fait partie (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-melexis-21342290200-be0165385973/marques-concurrentes/)
+- Melexis NV Peers & Key Competitors - GlobalData : Discover information and data insights on Melexis NV key competitors and market peers. (https://www.globaldata.com/company-profile/melexis-nv/competitors/)
+- Melexis Nv in the Nfc Market:Company Profile & Analysis : Melexis NV designs, develops, tests, and markets advanced integrated semiconductor devices primarily for the automotive industry in Europe, the Middle East, Africa, the Asia Pacific, and North and Latin America. (https://www.marketsandmarkets.com/Market-Reports/company/near-field-communication-nfc-market/melexis_nv)
 
 ## Recherche web : résultats et perspectives
 

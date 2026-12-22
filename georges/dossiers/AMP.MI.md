@@ -68,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Amplifon S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Equipement, fournitures et distribution médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/AMPLIFON-S-P-A-111964726/secteur-notations/)
+- Les marques concurrente de a amplifon : La marque a amplifon, fondée en 2008 (Italie), a 21 marques sœurs et 3057 marques concurrentes. a amplifon appartient à AMPLIFON S.P.A., cotée à la bourse de Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-a-amplifon-20727439200-it0004056880/marques-concurrentes/)
 - Amplifon Competitors - Comparably : Amplifon Competitors Amplifon competitors include Miracle-Ear, Sonova Holding, Coltene Holding and SuperVista. Amplifon ranks 2nd in CEO Score on Comparably vs its competitors. (https://www.comparably.com/companies/amplifon/competitors)
 - Amplifon SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Amplifon SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/amplifon-spa/competitors/)
-- Les marques concurrente de a amplifon : La marque a amplifon, fondée en 2008 (Italie), a 21 marques sœurs et 3057 marques concurrentes. a amplifon appartient à AMPLIFON S.P.A., cotée à la bourse de Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-a-amplifon-20727439200-it0004056880/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - ANNUAL REPORT 2025 - corporate.amplifon.com : DEAR STAKEHOLDER, 2025 was a year of evolution for Amplifon in a hearing care market that faced a complex phase a. (https://corporate.amplifon.com/content/dam/amplifon/archive/en/investors/financial-reports/2026/Annual-Report-eng-25-03-2026.pdf)
-- Résultats entreprise AMPLIFON, chiffre d'affaires (CA) et ... : Consultez les données financières de AMPLIFON AMP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gAMP/)
 - Société AMPLIFON SPA : Chiffre d'affaires, statuts, extrait d ... : Jan 31, 2026 · Cette entreprise s'est opposée à l'utilisation de ses données à des fins de prospection. AMPLIFON SPA à ITALIE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, S (https://www.pappers.fr/entreprise/amplifon-spa-420747289)
+- Résultats entreprise AMPLIFON, chiffre d'affaires (CA) et ... : Consultez les données financières de AMPLIFON AMP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gAMP/)
 - Amplifon S.p.A Financial Statements 2018-2026  AMFPF : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for Amplifon S.p.A (AMFPF). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/AMFPF/amplifon-spa/financial-statements)

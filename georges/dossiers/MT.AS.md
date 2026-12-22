@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ArcelorMittal (MT) Comparaison des Concurrents Déclarés ... : ArcelorMittal (MT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arcelormittal-MT/concurrents)
+- Concurrents de ARCELORMITTAL - FranceEnvironnement : Concurrents potentiels de ARCELORMITTAL Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ARCELORMITTAL. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exh (https://www.franceenvironnement.com/entreprise/arcelormittal-400038611/concurrents)
+- Arcelormittal Market share relative to its competitors, as of ... : Oct 30, 2026 · Market share of Arcelormittal relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relati (https://csimarket.com/stocks/competitionSEG2.php?code=MT)
+- Arcelormittal Competitors: Market Share & Financial ... : 3 days ago · Arcelormittal's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/MT-Competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats ArcelorMittal : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP d'ArcelorMittal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/arcelormittal-sa-LU1598757687-comptes.html)
+- Comptes et résultats ArcelorMittal : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés U.S. GAAP d'ArcelorMittal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/arcelormittal-sa-LU1598757687-comptes.html)
 - Reports and presentations  Investors  ArcelorMittal : ArcelorMittal Water strategy update 2026 Download:ArcelorMittal Water strategy update 2026 01 December 2026 (https://corporate.arcelormittal.com/investors/reports-and-presentations)
 - Résultats entreprise ARCELORMITTAL, chiffre d'affaires (CA ... : Consultez les données financières de ARCELORMITTAL MT Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAMT/)
-- ArcelorMittal S.A. (MT) Chiffre d'affaires - Investing.com : 4 days ago · ArcelorMittal a déclaré un chiffre d’affaires de 53,189 B pour les douze derniers mois se terminant le septembre 30, 2026 dans son compte de résultat. Les tableaux ci-dessous résument les... (https://fr.investing.com/pro/BRSE:MT/explorer/total_rev)
+- Arcelormittal Ommis : chiffre d'affaires, santé financière ... : Dec 5, 2026 · Analyse financière et comptes expliqués d'Arcelormittal Ommis Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2025, et ce qui a chan (https://www.lescomptes.com/entreprise/arcelormittal-ommis-911043636)

@@ -10,8 +10,8 @@
 - Effectif : 196,647
 - Devise : EUR
 - Capitalisation : 180,306,591,744
-- PER (12 mois) : 16.719746
-- PER (prévu) : 15.762169
+- PER (12 mois) : 16.750227
+- PER (prévu) : 15.737053
 - Cours / valeur comptable : 2.6611924
 - Marge nette : 13.7%
 - Marge opérationnelle : 21.8%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- LVMH Moët Hennessy - Louis Vuitton, Société Européenne (MC.PA) Stock Research Report  Flash : October 5, 2026 - Business Segment: Selective Retailing; Representative Maisons: Sephora, DFS Group, Le Bon Marché, La Samaritaine… 
-- LVMH Moët Hennessy - Louis Vuitton, Société Européenne (MC.PA) Market Cap — Ranked 72  $211.4B  MarketCapRanked : LVMH Moët Hennessy - Louis Vuitton, Société Européenne (MC.PA) is a France-based company in the Luxury Goods industry, part of the Consumer Cyclical sector. 
-- LVMH: Actionnaires Dirigeants et Profil Société  MC  FR0000121014  Zonebourse : LVMH Moët Hennessy Louis Vuitton SE est le leader mondial des produits de luxe. 
-- LVMH: Actionnaires Dirigeants et Profil Société  MC  FR0000121014  Zonebourse : February 26, 2021 - Le CA par famille de produits se répartit comme suit : - articles de mode et de maroquinerie (46,7%) : marques Louis Vuitton… 
+- LVMH - Wikipedia : In addition to Louis Vuitton and Moët Hennessy, LVMH's portfolio includes Christian Dior SE, Givenchy, Fendi, Celine, Kenzo, Tiffany & Co., Bulgari, Loewe, TAG Heuer, Sephora and Loro Piana. (https://en.wikipedia.org/wiki/LVMH)
+- LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF ...Lvmh Moet Hennessy Louis Vuitton SE (MC) Comparaison de : LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Lvmh Moet Hennessy Louis Vuitton SE (MC) comparaison d (https://seekingalpha.com/symbol/LVMHF/peers/comparison)
+- Lvmh Moet Hennessy Louis Vuitton SE (MC) Comparaison des ... : Lvmh Moet Hennessy Louis Vuitton SE (MC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lvmh-moet-hennessy-louis-MC/concurrents)
+- Chiffres clés - LVMH : Leader mondial du luxe, LVMH fédère plus de 75 Maisons d’exception, réalisant 80,8 milliards d’euros de ventes en 2025 avec un réseau mondial de plus de 6 280 boutiques. (https://www.lvmh.com/fr/actionnaires/chiffres-cles)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - LVMH : Apr 1, 2026 · LVMH, the world’s leading luxury products group, gathers 75 prestigious brands, with 84.7 billion euros revenue in 2024 and a retail network of over 6,3... (https://www.lvmh.com/en/investors)
+- Investors - LVMH : LVMH, the world’s leading luxury products group, gathers 75 prestigious brands, with 84.7 billion euros revenue in 2024 and a retail network of over 6,3... (https://www.lvmh.com/en/investors)
 - Chiffres clés - LVMH : Leader mondial du luxe, LVMH fédère plus de 75 Maisons d’exception, réalisant 80,8 milliards d’euros de ventes en 2025 avec un réseau mondial de plus de 6 280 boutiques. (https://www.lvmh.com/fr/actionnaires/chiffres-cles)
 - LVMH – DEU 2025 : Le groupe LVMH a été créé en 1987 par la fusion de Moët Hennessy et Louis Vuitton. C’est en 1989 que Monsieur Arnault en devient l’actionnaire principal et le Président-directeur général avec l’ambition de faire de LVMH le leader mondial du luxe. (https://urd.lvmh.com/fr/2025)
 - LVMH Moet Hennessy Louis Vuitton : chiffre d'affaires et bilans : Nov 24, 2026 · LVMH Moet Hennessy Louis Vuitton (Paris) : société mère rentable (8,98 Md€ de bénéfice en 2025) et peu endettée. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/lvmh-moet-hennessy-louis-vuitton-775670417)

@@ -68,9 +68,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Top 10 Alternatives et concurrents de Teleperformance : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. (https://www.g2.com/fr/products/teleperformance/competitors/alternatives)
-- Teleperformance SE Peers & Key Competitors - GlobalData : Discover information and data insights on Teleperformance SE's key competitors and market peers. (https://www.globaldata.com/company-profile/teleperformance-se/competitors/)
+- 10 Top Teleperformance Alternatives & Competitors in 2026 : May 19, 2026 · Evaluating Teleperformance alternatives in 2026? Get verified pricing, sentiment scores, analyst recognition, and honest limitations for the strongest options. (https://www.1840andco.com/blog/teleperformance-alternatives)
 - Teleperformance SE (TEP) Comparaison des Concurrents Déclarés ... : Teleperformance SE (TEP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/teleperformance-TEP/concurrents)
-- Concurrents de teleperformance.se - Top sites comme ... : Les 10 sites les plus performants comme teleperformance.se en novembre 2023 sont classés par leur affinité avec teleperformance.se en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/teleperformance.se/competitors/)
+- Teleperformance SE (RCF) Competitive Analysis & Comparison ... : Oct 20, 2026 · Competition analysis of Teleperformance SE (RCF). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/RCF/competition)
 
 ## Recherche web : résultats et perspectives
 

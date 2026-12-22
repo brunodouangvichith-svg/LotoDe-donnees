@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 240,071,737,344
 - PER (12 mois) : 38.213074
-- PER (prévu) : 29.360142
+- PER (prévu) : 29.280544
 - Cours / valeur comptable : 7.08195
 - Marge nette : 13.9%
 - Marge opérationnelle : 20.3%
@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- La compétition publicitaire entre L'Oréal et ses concurrents - Finance&Gestion : April 17, 2024 - Si L’Oréal dépense autant, c’est que Unilever, Procter & Gamble, Estée Lauder, Shiseido, Beiersdorf, etc., en font autant ou presque. 
-- Analyse des acteurs principaux rivalisant avec L'Oréal dans l'industrie des cosmétiques - Addict Beauté - Les news sexy : Panorama clair des acteurs principaux qui défient L’Oréal dans l’industrie des cosmétiques. 
-- Luxe : L’Oréal pulvérise la concurrence - L'Essentiel de l'Éco : October 23, 2026 - Avec près de trois points d’avance, L’Oréal a vendu davantage que son marché n’a grandi : le groupe a pris des parts à ses concurrents du… 
-- Quels sont les concurrents de l'Oréal dans l'univers des soins Clinique ? : June 7, 2026 - Parmi les concurrents les plus significatifs figurent Procter & Gamble, Unilever, Johnson & Johnson, Beiersdorf et Estée Lauder. 
+- L'Oreal (LRLCF) Analyse et présentation de la part de marché ... : Vous pouvez consulter ci-dessous les performances des actions L'Oreal au cours des 12 derniers mois jusqu'à novembre 2026. Comprendre la part de marché et la portée potentielle du marché de L'Oreal. Analyser les métriques d'engagement L'Oreal. (https://www.similarweb.com/fr/company/loreal.com/)
+- Top 12 L’Oréal Competitors & Alternatives 2026 - Latterly.org : When comparing alternatives to L’Oréal, it helps to use consistent criteria that reflect what makes beauty brands succeed. The factors below cover product results, reach, and the experience around the purchase. (https://www.latterly.org/loreal-competitors/)
+- Analyse des acteurs principaux rivalisant avec L'Oréal dans l ... : Mar 13, 2026 · Analyse des principaux concurrents de L'Oréal dans l'industrie des cosmétiques et leur stratégie pour dominer le marché mondial. (https://addictbeaute.fr/analyse-des-acteurs-principaux-rivalisant-avec-loreal-dans-lindustrie-des-cosmetiques/)
+- L'Oréal et le marché de la beauté : analyse 2025  Infonet : Aug 21, 2025 · Découvrez comment L'Oréal navigue dans un marché volatil en 2025 face aux défis des concurrents. L'Oréal fléchit à Paris, cédant 1,48 % à 400,70 euros en séance, alors que les publications d'Estée Lauder et de Coty ont ravivé les doute (https://infonet.fr/actualite/analyses-financieres/loreal-analyse-marche-beaute-2025/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025  L'Oréal Finance : Feb 12, 2026 · Chiffre d'affaires : 44,05 milliards d’euros, + 4,0 % à données comparables 1 et + 1,3 % à données publiées. Nouvelle année de surperformance dans un marché de la beauté qui s’améliore. (https://www.loreal-finance.com/fr/communique-de-presse/resultats-annuels-2025)
 - Résultats Annuels 2025 - L'Oréal : En Amérique latine, le chiffre d’affaires progresse de + 8,3 % à données comparables et de - 0,7 % à données publiées. Cette forte croissance est réalisée malgré le ralentissement des conditions de marché, démontrant la résilience de L’Oréal. (https://www.loreal.com/fr/press-release/finance/resultats-annuels-2025/)
 - Rapport annuel 2025 de L'Oréal  L'Oréal Finance : Découvrez le rapport annuel 2025 de L'Oréal et explorez la stratégie, les performances et le modèle de création de valeur du Groupe. Découvrez comment L'Oréal continue de façonner l'avenir de la beauté à travers le monde. (https://www.loreal-finance.com/fr/rapport-annuel-2025)
-- L'Oréal : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de L'Oréal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/l-oreal-FR0000120321-comptes.html)
+- L'Oréal : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de L'Oréal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/l-oreal-FR0000120321-comptes.html)

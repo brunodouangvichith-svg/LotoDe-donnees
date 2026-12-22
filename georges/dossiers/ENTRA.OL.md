@@ -1,0 +1,69 @@
+# Entra ASA (ENTRA.OL)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Real Estate
+- Industrie : Real Estate Services
+- Pays : Norway
+- Effectif : 182
+- Devise : NOK
+- Capitalisation : 18,989,051,904
+- PER (prévu) : 16.9638
+- Cours / valeur comptable : 0.818768
+- Marge nette : -26.9%
+- Marge opérationnelle : 87.6%
+- ROE : -2.8%
+- Dette / capitaux propres (%) : 122.844
+- Liquidité générale : 0.323
+- Rendement du dividende (%) : 2.1
+- Bêta : 1.167
+- Plus haut 52 sem. : 118.8
+- Plus bas 52 sem. : 89.9
+
+## Activité (Yahoo Finance)
+
+Entra ASA develops real estate properties in Oslo, Bergen, Drammen, Sandvika, and Stavanger. It owns and operates office and commercial property, as well as residential property. The company was founded in 2000 and is headquartered in Oslo, Norway.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 3,021 | 2,890 | 2,850 | 2,940 |
+| Résultat opérationnel | 2,801 | 2,682 | 2,663 | 2,713 |
+| EBITDA | 2,937 | 718 | -5,339 | 84 |
+| Résultat net | 1,152 | 13 | -5,449 | -634 |
+| Total actif | 65,269 | 64,451 | 73,336 | 82,162 |
+| Actif courant | 1,697 | 1,617 | 1,672 | 1,279 |
+| Passif courant | 4,238 | 8,571 | 1,809 | 3,199 |
+| Dette brute | 31,162 | 31,616 | 39,395 | 40,783 |
+| Dette nette | 30,720 | 31,168 | 38,980 | 40,330 |
+| Trésorerie | 225 | 228 | 134 | 184 |
+| Goodwill | n/d | n/d | n/d | 0 |
+| Flux d'exploitation | 1,327 | 1,353 | 1,378 | 1,509 |
+| Free cash flow | 1,327 | 1,353 | 1,378 | 1,509 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-05 · Simply Wall St. · Is Entra (OB:ENTRA) Priced Below Fair Value On Sales?
+- 2026-11-20 · Simply Wall St. · Entra (OB:ENTRA) Stock May Be Undervalued Given Its Rental Income Base
+- 2026-10-16 · Simply Wall St. · Entra (OB:ENTRA) Q3 Results Spotlight Financing Strain Behind Calm Stock
+- 2026-09-25 · Simply Wall St. · Entra (OB:ENTRA) Has A Fresh Update, But What Is The Market Missing?
+- 2026-07-10 · GuruFocus.com · Entra ASA (FRA:2EN) Q2 2026 Earnings Call Highlights: Navigating Challenges with Strategic ...
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+
+## Recherche web : résultats et perspectives
+
+- Entra ASA Annual report 2025 : Entra delivered an improvement in financial performance in 2025, supported by higher net rental income adjusted for divestments, positive value changes and positive effects of the extensive financing measures executed over the past years. (https://www.entra.no/investor-relations/reports-and-presentations/2025/Entra+ASA+Annual+Report+2025.pdf)
+- Reports and presentations - Entra : Select from the options below to receive news and other financial information by email. Vi tilbyr miljøledende og fleksible kontorbygg med sentral beliggenhet og høy kvalitet i de største byene i Norge. (https://www.entra.no/investor-relations/reports-and-presentations)
+- Entra ASA (OSL:ENTRA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Entra ASA (OSL:ENTRA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ENTRA/revenue/)
+- Entra 2026 filings — annual reports & disclosures : All 229 regulatory filings released by Entra in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/entra/2026/)

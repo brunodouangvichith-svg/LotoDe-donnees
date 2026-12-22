@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 15,998,583,808
 - PER (12 mois) : 32.493053
-- PER (prévu) : 19.657187
+- PER (prévu) : 19.608665
 - Cours / valeur comptable : 4.4873886
 - Marge nette : 7.2%
 - Marge opérationnelle : 14.1%
@@ -69,9 +69,12 @@ Ratios calculés :
 
 - Les marques concurrente de Eurofins Scientific : Créée en 1987 (France), Eurofins Scientific possède 90 marques sœurs et 2409 marques concurrentes. Eurofins Scientific appartient à EUROFINS SCIENTIFIC SE, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-eurofins-scientific-40000030444-fr0014000mr3/marques-concurrentes/)
 - Top Eurofins Competitors and Alternatives  Craft.co : Eurofins's main competitors include Assembly Biosciences, Vanda Pharmaceuticals, ChemPartner and Altogen Biosystems. Compare Eurofins to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/eurofins/competitors)
-- Eurofins Scientific SE (ERF) Comparaison des Concurrents ... : Eurofins Scientific SE (ERF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/eurofins-scientific-ERF/concurrents)
-- Eurofins Scientific SE Peers & Key Competitors - GlobalData : Discover information and data insights on Eurofins Scientific SE's key competitors and market peers. (https://www.globaldata.com/company-profile/eurofins-scientific-se/competitors/)
+- Eurofins Scientific SE (ERFSF) Stock Competitors & Similar ...Eurofins Scientific Competitors - ComparablyEurofins Scien : Eurofins Scientific SE (ERFSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Eurofins Scientific competitors include SGS, STERIS, Element Fleet Management, B (https://seekingalpha.com/symbol/ERFSF/peers/comparison)
+- Eurofins Scientific Competitors - Comparably : Eurofins Scientific competitors include SGS, STERIS, Element Fleet Management, Bureau Veritas North America and Intertek. Eurofins Scientific ranks 1st in Diversity Score on Comparably vs its competitors. (https://www.comparably.com/companies/eurofins-scientific/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Eurofins  Reports : Apr 22, 2026 · Latest Annual Report Read Eurofins' full year report for 2025 or see below for other financial reports, presentations and documents. (https://www.eurofins.com/en/investors/reports-and-presentations/)
+- Eurofins Scientific : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Eurofins Scientific : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurofins-scient-FR0014000MR3-comptes.html)
+- Eurofins 2025 Full Year Results Press Release : Eurofins will hold a conference call with analysts and investors today at 15:00 CET to discuss the results and the performance of Eurofins, as well as its outlook, and will be followed by a questions and answers (Q&A) session. (https://cdnmedia.eurofins.com/corporate-eurofins/media/04ufkxud/eurofins-2025-full-year-results-press-release.pdf)
+- Résultats entreprise EUROFINS SCIENTIFIC, chiffre d'affaires ... : Consultez les données financières de EUROFINS SCIENTIFIC ERF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPERF/)
