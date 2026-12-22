@@ -63,13 +63,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Campine nv (0J0V) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Campine nv (0J0V) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J0V/concurrents)
-- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 10 hours ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
+- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
 - Campine NV (CAMB.BR) Stock Price, News, Quote & History ... : Campine NV provides raw material solutions in Belgium and internationally. The company operates in two segments, Specialty Chemicals and Circular Metals. (https://finance.yahoo.com/quote/CAMB.BR/?fr=sycsrp_catchall)
 - Campine nv : Comparaison sectorielle de la santé financière ... : Mar 20, 2026 · Comparaison sectorielle Campine nv Produits chimiques de spécialité (Matériaux de base) - Performances sectorielles SQ0: (https://www.zonebourse.com/cours/action/CAMPINE-NV-205880750/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Campine : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Campine : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/campine-BE0003825420-comptes.html)
+- Comptes et résultats Campine : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Campine : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/campine-BE0003825420-comptes.html)
 - Campine nv 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Campine nv in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/campine-nv/2026/)
-- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 10 hours ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
+- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
 - Résultats entreprise CAMPINE, chiffre d'affaires (CA) et ... : Consultez les données financières de CAMPINE CAMB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-CAMB/)

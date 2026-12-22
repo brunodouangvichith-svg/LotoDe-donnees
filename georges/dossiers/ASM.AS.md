@@ -73,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats ASM International : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'ASM International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/asm-international-NL0000334118-comptes.html)
+- Results center  ASM : Review our results center on this page, containing all the relevant information for ASM's investors. (https://www.asm.com/investors/results-center)
+- Chiffre d'affaires et résultat ASM INTERNATIONAL NV, comptes ... : Consultez les comptes détaillés de la société ASM INTERNATIONAL NV. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/asm-international-nv-NL0000334118,NL.html)
+- Investors - ASM : ASM is a leading provider of semiconductor wafer processing equipment to the world's largest chipmakers. Review all of our information for investors here. (https://www.asm.com/investors)

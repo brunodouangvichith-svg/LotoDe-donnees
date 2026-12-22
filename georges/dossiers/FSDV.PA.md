@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FSDV – industriel de l’immobilier : FSDV est un industriel de l’immobilier coté sur Euronext Paris. Entreprise familiale indépendante, le groupe déploie un modèle intégré unique et innovant au service des entreprises, des utilisateurs et des territoires. (https://fsdv.fr/)
+- FSDV  FR0000031973  Euronext exchange Live quotes : 4 days ago · Communiqué - Cession d'actions dans le but d'ouvrir le capital de la société à des investisseurs ... (https://live.euronext.com/en/product/equities/FR0000031973-XPAR)
+- FSDV Cours Action FSDV, Cotation Bourse Euronext Paris ... : Le cours de l'action FSDV FSDV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPFSDV/)
+- FSDV - 2026 Company Profile & Competitors - Tracxn : Sep 27, 2026 · FSDV - About the company FSDV is a public company based in Paris (France), founded in 2006. It operates as a Manufacturer of concrete building components and operator of workspace facilities. The company has 34820 active competitors, i (https://tracxn.com/d/companies/fsdv/__0sJ0E329Bi1i49l0iFXfg5dXLgGUh8EkXJj6Xa_qoWY)
 
 ## Recherche web : résultats et perspectives
 
 - Publications financières - FSDV : Retrouvez l’ensemble des publications financières du groupe FSDV - communiqués, rapports financiers, résultats annuels et semestriels, assemblées générales et documents destinés aux investisseurs. (https://fsdv.fr/publications-financieres/)
 - RAPPORT FINANCIER ANNUEL - fsdv.fr : Les comptes semestriels et annuels de l’ensemble des sociétés du groupe composé de FSDV et de ses deux filiales, sont établis en vue d’obtenir une homogénéité de traitement des informations. (https://fsdv.fr/wp-content/uploads/2026/04/FSDV_Rapport_Financier_Annuel_31_mars_2025.pdf)
-- Comptes et résultats FSDV : chiffre d'affaires, résultat net ... : 22 hours ago · Les comptes 2025 de FSDV marquent un retour à la profitabilité après un exercice déficitaire. Le chiffre d'affaires progresse de 2,9 %, à 59 M€ contre 58 M€ sur l'exercice précédent. Retour à un résultat net part du Groupe positif de 2 (https://www.ideal-investisseur.fr/actions/fayenc-sarreguemi-FR0000031973-comptes.html)
+- Comptes et résultats FSDV : chiffre d'affaires, résultat net ... : 23 hours ago · Les comptes 2025 de FSDV marquent un retour à la profitabilité après un exercice déficitaire. Le chiffre d'affaires progresse de 2,9 %, à 59 M€ contre 58 M€ sur l'exercice précédent. Retour à un résultat net part du Groupe positif de 2 (https://www.ideal-investisseur.fr/actions/fayenc-sarreguemi-FR0000031973-comptes.html)
 - Société FSDV (562047605) : Chiffre d'affaires, statuts ... : FSDV à CHAMBELLAY (49220) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/fsdv-562047605)

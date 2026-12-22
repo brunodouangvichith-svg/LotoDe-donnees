@@ -62,7 +62,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- VIRTUALWARE 2007, S.A. & subsidiaries : The consolidated semestral accounts attached were obtained from the accounting records of VIRTUALWARE 2007, S.A. and the Investee companies, which are detailed in Note 1, and are presented in accordance with the applicable regulatory framework for fi (https://virtualwareco.com/downloads/ir/reports/25/1stHalf_2025_Results.pdf)
-- Virtualware 2007 S.A. (ALVIR) Annual Reports & Filings : Virtualware 2007 S.A. annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/virtualware-2007-sa/)
-- Investor Relations - Virtualware : Virtualware investor information: financial reports, results, analyst coverage, shareholder meetings and key news for investors. (https://virtualwareco.com/investors/)
-- Virtualware 2007 SA (ALVIR) Chiffre d'affaires - Investing.com : Consulter tendances, graphiques du Chiffre d'affaires de Virtualware 2007 SA et plus. (https://fr.investing.com/pro/XPAR:MLVIR/explorer/total_rev)
+- recherche indisponible (No results found.)

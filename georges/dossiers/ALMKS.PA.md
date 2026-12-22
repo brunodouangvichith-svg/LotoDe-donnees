@@ -61,10 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Making Science de la part de marché pour août 2026 : Voir les performances de Making Science en août 2026, analyser l'état des actions et la situation financière de Making Science, découvrir les principaux concurrents de Making Science, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/makingscience.com/)
-- Investors - Making Science : Jun 30, 2026 · Making Science is a global digital acceleration company powered by Artificial Intelligence, with over 800 employees and a presence and technological development in 19 markets. (https://www.makingscience.com/investors/)
-- Making Science Group SA, MAKS:MCE summary - FT.comHome - Making ScienceMaking Science Group SA, MAKS:MCE profile - FT.co : 21 hours ago · Latest Making Science Group SA (MAKS:MCE) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Making Science is a marketing and technology consultancy that helps companies (https://markets.ft.com/data/equities/tearsheet/summary?s=MAKS:MCE)
-- Home - Making Science : Making Science is a marketing and technology consultancy that helps companies accelerate their digital capabilities with Artificial Intelligence. We have more than 800 employees with a direct presence and technological development in 18 markets, and  (https://www.makingscience.com/)
+- Making Science au T1 2025 : Le chiffre d’affaires bondit de 33%, l’EBITDA atteint un niveau record Par Investing.com : July 11, 2025 - La société a réalisé son EBITDA trimestriel le plus élevé de son histoire, continuant à surpasser ses concurrents du secteur en termes de… 
+- Making Science Group, S.A. : Sector performance - Other Advertising & Marketing : Sector comparison Making Science Group, S.A. Other Advertising & Marketing (Consumer Cyclicals) - Sector performance MS7:FRA 
+- Making Science au Global Markets Forum : un plan de croissance axé sur l’IA Par Investing.com : October 7, 2026 - …plus importante du marché mondial de la publicité et de la transformation numérique, qu’elle évalue à environ 1.000 milliards d’euros. 
+- EthiFinance - MAKING SCIENCE GROUP SA : June 30, 2025 - Making Science Group S.A. es una compañía que ofrece servicios de consultoría en las áreas de marketing digital, analítica de datos, e‐commerce y cloud. 
 
 ## Recherche web : résultats et perspectives
 

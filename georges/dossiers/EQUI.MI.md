@@ -64,4 +64,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- IR EQUITA - Latest financial results - EQUITA : Sep 30, 2026 · Publication of the latest financial results of the EQUITA Group and results' archive (https://www.equita.eu/en/investor-relations/financial-results-presentations-and-calendar.html)
+- EQUITA GROUP : During the year, EQUITA achieved its highest-ever ranking in Italy for M&A advisory by combining values and volumes, resulting the leading independent Italian advisor in official league tables. (https://www.equita.eu/static/upload/equ/0005/equita-group-annual-report-2025_vf.pdf)
+- Equita Group 2026 filings — annual reports & disclosures : All 196 regulatory filings released by Equita Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/equita-group/2026/)
+- Résultats entreprise EQUITA GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de EQUITA GROUP EQUI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gEQUI/)

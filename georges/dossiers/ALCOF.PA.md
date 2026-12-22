@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Société COFIDUR SA : Chiffre d'affaires, statuts, extrait d ... : Prise de participation dans toute société, la gestion de portefeuilles, de titres, prestations de services à caractère commercial, administratif, technique, financier, juridique. Domiciliez votre entreprise dès 14,90 € HT/mois. Chargement des dirigea (https://www.pappers.fr/entreprise/cofidur-sa-682038385)
-- Groupe Cofidur : Forts de notre expertise reconnue et de notre engagement envers l’excellence, nous accompagnons nos clients dans des secteurs variés. En alliant innovation et performance, nous façonnons l’électronique de demain. (https://www.cofidur-groupe.com/)
-- Investisseurs - Groupe Cofidur : Nov 30, 2026 · Sur le marché boursier depuis 1996, nous veillons depuis plus de 25 ans à informer le marché de l’évolution des activités de COFIDUR EMS. Les titres COFIDUR sont éligibles au dispositif PEA-PME (https://www.cofidur-groupe.com/investisseurs/)
-- Cofidur : secteur d’activité, comparables et performances ...Cofidur SA, ALCOF:PAR profile - FT.com - Financial TimesLes : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. About the company Cofidur SA is a France-based company speci (https://www.abcbourse.com/marches/secteur/ALCOFp)
+- Action Cofidur - Guide bourse complet : …le même secteur d'activté sont : Actia group, Adeunis, Agfa-gevaert, Alpha mos, Arcure, Ask, Balyo, Cedip infrared systems, Cogelec, Cst… 
+- Cofidur - Marque - Cours - Action - Bourse : Créée en 1968 (France), Cofidur possède 1 marque sœur et 330 marques concurrentes. Cofidur fait partie du secteur d’activité Matériel Hardware. 
+- Cofidur défend l’électronique française : October 17, 2025 - Seico fournit tous les domaines clés de Cofidur tels que l’électronique industrielle, la défense, la sécurité, l’énergie… 
+- Cofidur : portrait, gouvernance et stratégie  Panorama ETI : October 20, 2026 - Secteur Électronique, robotique & équipements 
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Cofidur : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Cofidur : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cofidur-FR0013257409-comptes.html)
+- Comptes et résultats Cofidur : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Cofidur : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cofidur-FR0013257409-comptes.html)
 - Cofidur SA 2026 filings — annual reports & disclosures : All 22 regulatory filings released by Cofidur SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cofidur-sa/2026/)
 - Chiffre d'affaires et résultat Cofidur, comptes détaillés ... : Consultez les comptes détaillés de la société Cofidur. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/cofidur-FR0013257409,FR.html)
 - Cofidur S.A. publie ses résultats annuels pour l'exercice ... : Apr 10, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 83,59 millions d'euros, contre 79,5 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/cofidur-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50dede89f126)

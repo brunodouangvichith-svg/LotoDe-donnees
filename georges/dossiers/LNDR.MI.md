@@ -68,4 +68,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - LandiRenzo Group : Discover Annual reports section on LandiRenzo Groups. Find all PDF files from the year 2004 up to the most recent. (https://landirenzogroup.com/en/investors/reports-results/annual-reports/)
+- Reports & Results - LandiRenzo Group : Discover Reports & Results section on LandiRenzo Groups. Find all PDF files from the year 2020 up to the most recent. (https://landirenzogroup.com/en/investors/reports-results/)
+- Landi Renzo 2025 filings — annual reports & disclosures : All 36 regulatory filings released by Landi Renzo in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/landi-renzo/2025/)
+- Landi Renzo S.p.A. publie ses résultats pour l’exercice clos ... : Oct 5, 2026 · Sur l’ensemble de l’exercice, le chiffre d’affaires s’est établi à 251,32 millions d’EUR, contre 272,44 millions d’EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/landi-renzo-s-p-a-publie-ses-resultats-pour-la-exercice-clos-le-31-decembre-2025-ce785dd8d08bfe2d)

@@ -70,7 +70,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Ventura Offshore Holding Ltd.: Publication of the 2025 Annual ... : Ventura Offshore Holding Ltd. is a deep-water drilling contractor providing offshore drilling services to the oil and gas industry since 1998 in Brazil and worldwide. (https://ventura-offshore.com/mfn_news/ventura-offshore-holding-ltd-publication-of-the-2025-annual-report/)
-- Ventura Offshore Holding 2026 filings — annual reports ... : All 55 regulatory filings released by Ventura Offshore Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ventura-offshore-holding/2026/)
-- Ventura Offshore Holding Investor Relations — Annual Reports ... : Dec 31, 2025 · Ventura Offshore Holding investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ventura-offshore-holding/)
-- Ventura Offshore Holding (OSL:VTURA) Revenue - Stock Analysis : 22 hours ago · Current and historical revenue information for Ventura Offshore Holding Ltd. (OSL:VTURA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VTURA/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

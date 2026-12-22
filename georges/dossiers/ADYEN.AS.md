@@ -65,14 +65,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Adyen NV (ADYEN) Comparaison des Concurrents Déclarés ... : Adyen NV (ADYEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/adyen-nv-ADYEN/concurrents)
-- Concurrents de adyen.com - Top sites comme adyen.com  Similarweb : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/adyen.com/competitors/)
-- Adyen N.V.: Industry and Sector Chart  ADYEN  NL0012969182 ... : Dec 20, 2025 · Adyen N.V.: Industry and sector chart comparison Financial Technology (Fintech) & Infrastructure Stock Adyen N.V.  ADYEN  NL0012969182  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/ADYEN-N-V-44211922/graphics-sector/)
-- Adyen N.V. : Comparaison Sectorielle (Technologie financière ... : Comparaison sectorielle Adyen N.V. Technologie financière (Fintech) - Autres (Technologie) - Performances sectorielles 1N8:SWX (https://www.zonebourse.com/cours/action/ADYEN-N-V-44486791/secteur-consensus/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Adyen (AMS ADYEN) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Adyen N.V. est de 2.67 Mrd (EUR), en augmentation de 32.65%. 
-- Adyen N.V.: Prévisions et Estimations des Analystes  ADYEN  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 1 002; 2022: 1 330; 2023: 1 626; 2024: 1 996; 2025: 2 364; 2026: 2 877; 2027: 3 508; 2028: 4… 
-- ADYEN : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires; 2021: 1 001 517; 2022: 1 330 166; 2023: 1 626 061; 2024: 2 014 878; 2025: 2 672 702 
-- Adyen N.V.: Agenda Calendrier Financier et Publications de Résultats  ADYEN  NL0012969182  Zonebourse : Taux de surprise - Chiffre d'affaires - Annuel - Adyen N.V. Adyen N.V.: Agenda, historique des publications de résultats et attentes des analystes… 
+- recherche indisponible (No results found.)

@@ -70,4 +70,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor relations, information for investors  FAE Group : Nov 16, 2022 · The following table presents the shareholder structure, according to the results of the shareholders’ register, in addition to other information available to FAE Technology S.p.A. – Benefit Company. (https://fae.technology/investor-relations)
+- Fae Technology 2025 filings — annual reports & disclosures : All 116 regulatory filings released by Fae Technology in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fae-technology/2025/)
+- Fae Technology Investor Relations — Annual Reports & Filings ... : Fae Technology investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/fae-technology/)
+- Résultats entreprise FAE TECHNOLOG, chiffre d'affaires (CA ... : Consultez les données financières de FAE TECHNOLOG FAE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gFAE/)

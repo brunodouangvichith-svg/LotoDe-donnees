@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eurazeo - Wikipedia : Eurazeo Growth was formed from the merger of Idinvest Growth and Eurazeo Croissance. 42 For example, this division contributed to a €142 million fundraising round for Dexory, a company specializing in autonomous solutions and real-time logistics inte (https://en.wikipedia.org/wiki/Eurazeo)
+- Eurazeo — Wikipédia : Eurazeo est une société d'investissement française créée en avril 2001, née de la fusion entre Azeo et Eurafrance. En 2026, l'entreprise gère 40 milliards d'euros d'actifs sous gestion 5 dans un portefeuille de plus de 650 entreprises du segment des  (https://fr.wikipedia.org/wiki/Eurazeo)
+- Secteurs à haut potentiel en Europe  Eurazeo : Eurazeo accompagne les entreprises à fort potentiel dans cinq secteurs clés : transition environnementale, services financiers, tech, santé et souveraineté. (https://www.eurazeo.com/fr/secteurs-a-haut-potentiel)
+- Concurrents de EURAZEO SA - FranceEnvironnement : Concurrents de la société EURAZEO SA. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/eurazeo-sa-400035521/concurrents)
 
 ## Recherche web : résultats et perspectives
 

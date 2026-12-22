@@ -60,7 +60,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Meilleures alternatives et concurrents de 10 Neurosoft dans ... : Basé sur les données d'évaluation de G2, Neurosoft est le plus couramment utilisé dans des industries comme Fournisseurs de services de sécurité gérés (MSSP), Fournisseurs de services informatiques gérés, Fournisseurs de conseil en cloud. (https://www.g2.com/fr/products/neurosoft/competitors/alternatives)
+- Analyse & Aperçu des parts de marché de Neurosoft  Similarweb : Voir les performances de Neurosoft en avril 2026, analyser l'état des actions et la situation financière de Neurosoft, découvrir les principaux concurrents de Neurosoft, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/neurosoft.gr/)
+- Neurosoft Software Production S.A. Company Profile 2025: A ... : Jan 25, 2025 · Detailed SWOT Analysis of the company including key strengths and weaknesses of Neurosoft Software Production S.A., on which it can build its business along with potential opportunities and threats in the near to medium term future are (https://www.marketresearch.com/OG-Analysis-v3922/Neurosoft-Software-Production-Company-Profile-39550456/)
+- Top Neurosoft Competitors and Alternatives  Craft.co : Neurosoft's main competitors include Logo Yazilim, JIDE Software, Infostar Business Solutions and Bitbox. Compare Neurosoft to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/neurosoft-s-a/competitors)
 
 ## Recherche web : résultats et perspectives
 

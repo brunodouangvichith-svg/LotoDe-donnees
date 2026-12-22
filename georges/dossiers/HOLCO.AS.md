@@ -62,7 +62,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Holland Colours - Research and Markets : View market research reports for Holland Colours containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/holland-colours)
+- Top Holland Colours Competitors and Alternatives  Craft.co : Holland Colours's main competitors include Gujarat Fluorochemicals, Gujarat State Fertilizers & Chemicals, Resonac and PETRONAS Chemicals Group. Compare Holland Colours to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/holland-colours/competitors)
+- Top Holland Colours Alternatives, Competitors - CB Insights : Holland Colours 's top competitors include GNT Group, Platinum Industries, and DCL. GNT Group is involved in the production of plant-based colors for the food and beverage industry. The company's offerings include natural color solutions derived from (https://www.cbinsights.com/company/holland-colours/alternatives-competitors)
+- ANNUAL REPORT 2025/2026 - hollandcolours.com : Holland Colours’ product innovation strategy focuses on two priorities: customer-specific product development in close collaboration with key partners, and the development of new products and technologies that align with long-term market trends. (https://www.hollandcolours.com/hubfs/Holland+Colours+Annual+Report+2025-2026.pdf)
 
 ## Recherche web : résultats et perspectives
 

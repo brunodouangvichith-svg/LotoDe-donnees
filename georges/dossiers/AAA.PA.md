@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Accueil  Alan Allman Associates : Avec un chiffre d’affaires de 330 M€ en 2025, Alan Allman Associates se positionne dans des secteurs porteurs tels que l’énergie, le secteur public, le high-tech, la santé ou encore le luxe. (https://alan-allman.com/)
-- ASSOCIATES - alan-allman.com : Alan Allman Associates entend capitaliser sur la puissance de son organisation commerciale en développant les opportunités de cross-selling et en renforçant la valorisation de ses expertises en matière de transformation digitale. (https://alan-allman.com/wp-content/uploads/2025/09/RS-2025-AAA-WEB-COMPRESSE.pdf)
-- ALAN ALLMAN ASSOCIATES : Calendrier Financier AAA 2027 : 4 hours ago · A propos d'Alan Allman Associates Créé en 2009 et développé par croissance interne et par acquisitions, Alan Allman Associates est un groupe international de conseil réunissant une quinzaine de cabinets experts en stratégie, en transfor (https://markets.chroniclejournal.com/chroniclejournal/article/actus-2026-12-22-alan-allman-associates-calendrier-financier-aaa-2027)
-- Alan Allman Associates (EPA:AAA) Stock Price, Chart & NewsSociété ALAN ALLMAN ASSOCIATES AAA Euronext Paris : Secteur d  : 1 day ago · Get the latest Alan Allman Associates (EPA:AAA) stock price quote with financials, statistics, dividends, charts, historical data and more. Alan Allman Associates est un écosystème de marques fortes, spécialisé notamment dans la transform (https://stockanalysis.com/quote/epa/AAA/)
+- Alan Allman Associates: Revenue, Competitors, Alternatives : Alan Allman Associates top competitors are Alan Allman Associates, OneSide and ADDEXPERT and they have annual revenue of $284.6M and 924 employees. 
+- Alan Allman Associates: Industry and Sector Chart  AAA  FR0000062465  MarketScreener : Alan Allman Associates: Industry and sector chart comparison Professional & Commercial Services Stock Alan Allman Associates  AAA  FR0000062465… 
+- Top Alan Allman Associates Competitors and Alternatives  Craft.co : Alan Allman Associates's competitors and similar companies include Softrams, AnChain.ai, Information and Communication Technology and FuzzLand. 
+- Homepage  Alan Allman Associates : 2 weeks ago - …Alan Allman Associates is positioned in high-growth sectors including energy, the public sector, high tech, healthcare, and luxury goods. 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Alan-allman : Pionnier de la stratégie, de la data et de l’intégration de l’intelligence artificielle Avec un chiffre d’affaires de 330 M€ en 2025, Alan Allman Associates se positionne dans des secteurs porteurs tels… 
+- ALAN ALLMAN ASSOCIATES - Alan Allman Associates annonce ses résultats 2025 - 31/03/2026 - 18H30 - Actusnews Wire : March 31, 2026 - …le Groupe enregistre un chiffre d'affaires consolidé de 330,4 M€, en retrait de -5,9 % à taux de change constant et à… 
+- Alan Allman Associates : Alan Allman Associates annonce ses résultats 2024  Zonebourse : March 31, 2025 - …du 28 mars 2025, avec un chiffre d'affaires de 374,3 M€ en progression de +3,3% par rapport au chiffre d'affaires de… 
+- VERNEUIL PARTICIPATIONS (EPA:VRNL)  Alan Allman Associates : Bilan 2025 et Perspectives : March 31, 2026 - Alan Allman Associates publie ses résultats annuels 2025 avec un chiffre d'affaires de 330,4 M€, en retrait de -5,9%. 

@@ -72,4 +72,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports  Smartoptics : Oct 29, 2026 · Watch Smartoptics Group Q3 2026 Financial Presentation Webcast (https://smartoptics.com/investor-relations/financial-reports/)
+- Smartoptics Group ASA: Annual report 2025 published : Apr 10, 2026 · Oslo, Norway – 10 April 2026 – Smartoptics Group ASA (SMOP) has today published its Annual Report for 2025. Smartoptics delivered strong growth and improved profitability in 2025, with revenue of USD 75.3 million (USD 55.5 million), co (https://smartoptics.com/cision-post/smartoptics-group-asa-annual-report-2025-published/)
+- Smartoptics Group AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Smartoptics Group AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/smartoptics-group-as/)
+- Smartoptics Group AS Annual Report 2025 - Smartoptics Group ... : Apr 10, 2026 · 2025 was a transformative year for Smartoptics. We delivered strong growth, improved profitability, and important strategic milestones, confirming the strength of our business model and our position in a rapidly evolving optical networ (https://financialfilings.com/filings/smartoptics-group-as/annual-report/2026/33966683/)

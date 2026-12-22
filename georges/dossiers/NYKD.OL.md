@@ -61,10 +61,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Best Nykode Therapeutics Alternatives & Competitors (2026) : Below is a curated list of companies that buyers most often evaluate alongside Nykode Therapeutics, with quick access to revenue, team size, location and links to detailed comparison pages. (https://compworth.com/company/nykode-therapeutics/alternatives)
-- Top Nykode Therapeutics Alternatives, Competitors - CB Insights : Explore Nykode Therapeutics's alternatives and competitors. (https://www.cbinsights.com/company/vaccibdoy/alternatives-competitors)
-- Financial reports - for investors  Nykode : Nykode Therapeutics is a leading clinical-stage biopharmaceutical company. See our financial reports. (https://nykode.com/investors/financial-reports/)
-- Nykode Therapeutics AS (NYKD.OL) Stock Price, News, Quote ... : Nykode Therapeutics AS, a clinical-stage biopharmaceutical company, discovers and develops novel immunotherapies for the treatment of cancer and autoimmune diseases. (https://finance.yahoo.com/quote/NYKD.OL/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

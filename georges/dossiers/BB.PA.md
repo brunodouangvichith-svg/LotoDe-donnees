@@ -71,7 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- BIC : RÉSULTATS DE L’EXERCICE 2025 : February 24, 2026 - Chiffre d’affaires de 2 090 m€ sur l’année, soit -0,9 % à taux de change constants (-4,7 % à base comparable0F^1), dans un environnement… 
-- 1 Clichy, France – le 24 février 2026 RÉSULTATS DE L’EXERCICE 2025 Une année : February 24, 2026 - Chiffre d’affaires de 2 090 m€ sur l’année, soit -0,9 % à taux de change constants (-4,7 % à base comparable0F1), dans un environnement particulièrement difficile aux Etats-Unis. 
-- Société BIC (EPA BB) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Société BIC SA est de 2.09 Mrd (EUR), en diminution de -4.85%. 
-- Société BIC: Prévisions et Estimations des Analystes  BB  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 1 832; 2022: 2 234; 2023: 2 263; 2024: 2 197; 2025: 2 090; 2026: 2 055; 2027: 2 106; 2028: 2… 
+- Comptes et résultats BIC : chiffre d'affaires, résultat net ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de BIC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bic-FR0000120966-comptes.html)
+- Présentations  BIC Investors : RÉSULTATS S1 2026 (en anglais) Consulter 29 avr. 2026 CHIFFRE D'AFFAIRES T1 2026 (en anglais) Consulter 25 févr. 2026 RÉSULTATS EXERCICE 2025 (en anglais) (https://investors.bic.com/fr-fr/publications/presentations)
+- Société BIC (931440754) : Chiffre d'affaires, statuts ... : Jul 16, 2024 · BIC à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/bic-931440754)
+- Société SOCIETE BIC à CLICHY (92110). Chiffre d'affaires ... : Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. Bilan, annexes, rapport de gestions, rapport du CAC… Procès verbal de décision d'assemblée générale actant  (https://www.societe.com/societe/societe-bic-552008443.html)

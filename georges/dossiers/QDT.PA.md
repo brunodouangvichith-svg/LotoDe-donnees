@@ -70,7 +70,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - Quadient : Find below all documentation related to the Group’s financial publications and access the available resources by clicking on the corresponding links. At Quadient, we help companies build powerful connections with their customers. Because connections  (https://invest.quadient.com/en/financial-results)
-- Résultats financiers  Quadient Relations Investisseurs : Retrouvez l’ensemble des résultats du Groupe, par année, période et par type de document. (https://backendinv.quadient.com/fr/resultats-financiers)
-- Comptes et résultats Quadient : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Quadient : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/quadient-FR0000120560-comptes.html)
-- Société QUADIENT S.A. : Chiffre d'affaires, statuts, extrait ... : QUADIENT S.A. à BAGNEUX (92220) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/quadient-sa-402103907)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

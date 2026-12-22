@@ -59,10 +59,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- OUTLET GROUP HOLDING ASA (OUTLT.OL) - Yahoo Finance : Outlet Group Holding ASA operates as a retailer of sports equipment and apparel, as well as toys and creative supplies, in Norway and Poland. The company operates in two segments: Sport... (https://finance.yahoo.com/quote/OUTLT.OL/?fr=sycsrp_catchall)
-- Share information — Outlet Group Corporation : Dec 3, 2026 · Store network During October, the Group opened five new Kids Outlet stores. At month-end, the Group operated a total of 150 stores, comprising 122 Sport Outlet and 28 Kids Outlet stores. Shopping days There were 27 shopping days in Norw (https://outletgroup.com/share-information)
-- Outlet Group Holding ASA Initial Public offering on Euronext ... : Sep 24, 2026 · Outlet Group is a Norway-based value retailer offering sports equipment, apparel, footwear, toys and creative supplies through its Sport Outlet and Kids Outlet concepts. (https://live.euronext.com/en/ipo-showcase/outlet-group-holding-asa)
-- Outlet Group Holding ASA (OSL:OUTLT) Stock Price, Chart & News : 4 days ago · Outlet Group Holding ASA operates as a retailer of sports equipment and apparel, as well as toys and creative supplies, in Norway and Poland. The company operates in two segments: Sport Outlet and Kids Outlet. (https://stockanalysis.com/quote/osl/OUTLT/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -59,14 +59,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Olympique Lyonnais Groupe SA Fundamental Company Report ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, Olympique Lyonnais Groupe SA annual and quarterly forecasts made by stock market experts. (https://www.researchandmarkets.com/reports/3259917/olympique-lyonnais-groupe-sa-fundamental-company)
-- Olympique Lyonnais Groupe () (OQLGF) Comparaison des ... : Nov 8, 2026 · La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités... (https://fr.advfn.com/bourses/USOTC/OQLGF/concurrents)
-- Company profile - OL Groupe : 1 day ago · Organised around Olympique Lyonnais, a men’s soccer club founded in 1950, the OL group has become a prominent player in the sports and major events sector within the Lyon metropolitan area. (https://finance.ol.fr/en/company/company-profile.html)
-- Olympique Lyonnais Groupe Stock - MarketScreener.com : Nov 19, 2026 · Organized around Olympique Lyonnais, the football club founded in 1950, Olympique Lyonnais Groupe (formerly Eagle Football Group) has become a leader in the entertainment and media sector in France. (https://www.marketscreener.com/quote/stock/OLYMPIQUE-LYONNAIS-GROUPE-42519/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Olympique Lyonnais Groupe – OL Groupe : chiffre d'affaires et ... : Dec 4, 2026 · Ses dettes fiscales et sociales ont augmenté de 26 % en un an (16,4 M€, soit 149 jours de chiffre d'affaires contre 109), alors que son activité a reculé de 8,2 %. (https://www.lescomptes.com/entreprise/olympique-lyonnais-groupe-421577495)
 - Olympique Lyonnais : chiffre d'affaires, santé financière, bilans : 3 days ago · En bref 156 M€ de chiffre d'affaires (−2,2 %) et une perte de 209 M€ : une entreprise de sport ou de loisirs, lourdement endettée. (https://www.lescomptes.com/entreprise/olympique-lyonnais-385071881)
 - OL GROUPE : RÉSULTATS ANNUELS DE L'EXERCICE 2025/2026 : Oct 21, 2026 · L'exercice 2025/2026 d'OL Groupe a été marqué par des évolutions significatives sur le plan de la gouvernance et de l'actionnariat, la mise en œuvre d'une nouvelle stratégie, l ... (https://www.boursorama.com/bourse/actualites/ol-groupe-resultats-annuels-de-l-exercice-2025-2026-5784c9333ab5e58546fab07e1ffc6609)
-- Accueil - OL Groupe : 22 hours ago · Bienvenue sur le site finance de l’Olympique Lyonnais, à l’attention des actionnaires, investisseurs et analystes de la société OL Groupe. (https://finance.ol.fr/)
+- Accueil - OL Groupe : 23 hours ago · Bienvenue sur le site finance de l’Olympique Lyonnais, à l’attention des actionnaires, investisseurs et analystes de la société OL Groupe. (https://finance.ol.fr/)

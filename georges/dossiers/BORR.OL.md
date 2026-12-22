@@ -68,8 +68,8 @@ Ratios calculés :
 - Borr Drilling — Wikipédia : Spécialisée dans les plates-formes de forage offshore, elle est côté à la bourse d'Oslo le 30 août 2017 et entre à la bourse de New-York le 31 juillet 2019 1. Elle dispose, en date du 30 juin 2026, de 29 plates-formes autoélévatrices modernes toutes  (https://fr.wikipedia.org/wiki/Borr_Drilling)
 - Top Borr Drilling (BORR) Competitors 2026  MarketBeat $BORR : 1 day ago · Borr Drilling's main competitors and comparable companies include Nabors Industries (NBR), Noble (NE), NOV (NOV), Transocean (RIG), and Seadrill (SDRL). Companies are selected based on similarities in market, industry, and size. These com (https://www.marketbeat.com/stocks/NYSE/BORR/competitors-and-alternatives/)
 - Borr Drilling Limited Market share relative to its ... : Nov 20, 2026 · Borr Drilling Limited's Q4 2025 quarter and 12 months market share, relative to the BORR's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=BORR)
-- Borr Drilling Limited, BORR:NYQ profile - FT.com : 22 hours ago · Borr Drilling Limited is a Bermuda-based international drilling contractor. The Company provides services focused on the shallow-water segment to the offshore oil and gas industry worldwide. (https://markets.ft.com/data/equities/tearsheet/profile?s=BORR:NYQ)
+- Borr Drilling Limited, BORR:NYQ profile - FT.com : 23 hours ago · Borr Drilling Limited is a Bermuda-based international drilling contractor. The Company provides services focused on the shallow-water segment to the offshore oil and gas industry worldwide. (https://markets.ft.com/data/equities/tearsheet/profile?s=BORR:NYQ)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

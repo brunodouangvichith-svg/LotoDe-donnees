@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Ferretti Group de la part de marché pour avril 2026 : Consultez les performances de Ferretti Group pendant avril 2026, analysez l'état des actions Ferretti Group et la situation financière, découvrez les principaux concurrents de Ferretti Group, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/ferrettigroup.com/)
-- Top Ferretti Group Competitors and Alternatives  Craft.co : Ferretti Group's main competitors include Diesse Arredamenti, Meyer Turku, Beneteau and Huntington Ingalls Industries. Compare Ferretti Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ferretti-group/competitors)
-- Top Ferretti Group Alternatives, Competitors - CB Insights : Ferretti Group 's alternatives and competitors See how Ferretti Group compares to similar products. Ferretti Group 's top competitors include Princess Yachts, Cantieri di Baia, and Custom Line. (https://www.cbinsights.com/company/ferretti-group/alternatives-competitors)
-- Reports and Presentations - Ferretti Group : Oct 7, 2026 · Access Ferretti Group’s financial reports and corporate presentations. Download official documents to explore performance, strategy, and investor insights. (https://www.ferrettigroup.com/en-us/Investor-relations/Reports-and-presentations)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and Presentations - Ferretti Group : Oct 7, 2026 · Access Ferretti Group’s financial reports and corporate presentations. Download official documents to explore performance, strategy, and investor insights. (https://www.ferrettigroup.com/en-us/Investor-relations/Reports-and-presentations)
-- FERRETTI S.P.A (992291641) : Chiffre d'affaires, statuts ... : Jul 1, 2025 · FERRETTI S.P.A à CATTOLICA (RN) (47841) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/ferretti-spa-992291641)
-- Société GROUPE FERRETTI : Chiffre d'affaires, statuts ... : Apr 21, 2021 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/groupe-ferretti-899372254)
-- Ferretti S.p.A. approves the consolidated - Ferretti Group : Oct 27, 2026 · Ferretti Group returns to growth in Q3: order intake up 6.6% and revenue up 13.6%, driven by strong European boat show momentum. (https://www.ferrettigroup.com/en-us/News-and-events/Detail/t/Ferretti-SpA-approves-the-consolidated/y/2026/n/2636)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

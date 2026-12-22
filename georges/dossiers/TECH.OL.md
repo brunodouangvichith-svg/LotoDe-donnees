@@ -71,7 +71,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Techstep ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Techstep ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/techstep/)
-- Techstep ASA 2026 filings — annual reports & disclosures : All 90 regulatory filings released by Techstep ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/techstep/2026/)
-- Financial calendar - Techstep : Feb 13, 2026 · Techstep investor information; financial calendar. (https://www.techstep.io/investor/financial-calendar)
-- Techstep ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 👨💻 Logiciels informatique 👩💻 Tech Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/techstep-asa/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

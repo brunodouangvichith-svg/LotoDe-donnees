@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Air Liquide : analyse du groupe et chiffres clés : May 18, 2026 - …PLC (fruit de la fusion entre Linde Group et Praxair intervenue en 2019) et de l’Américain Air Products, mais aussi régionale, à l’instar des Japonais Nippon Sanso Holdings et Air Water. 
+- Comparatif boursier 2025 : Air Liquide et ses rivaux internationaux : January 19, 2025 - …de répondre efficacement aux besoins variés des secteurs de la santé, l'alimentation, l'énergie et l'électronique. 
+- Faut-il acheter l'action Air Liquide ? Mon avis ! • Finance Héros : May 21, 2025 - Le principal concurrent d’Air Liquide est Linde. Air Product est, quant à lui, l’un des outsiders du marché. 
+- Faut-il acheter l'action Air Liquide en décembre 2026 Mon Avis ? : June 5, 2026 - La société a une part de marché mondiale d’environ 20 %. 
 
 ## Recherche web : résultats et perspectives
 
-- Air Liquide résultats 2025 : bénéfice record, dividende +12% : February 21, 2026 - Le chiffre d'affaires du groupe s'élève à 26,94 milliards d'euros en 2025, en léger recul de 0,4 % en données publiées sous l'effet des… 
-- Action Air Liquide : est-ce le moment d’investir fin 2026 ? : November 5, 2026 - Le groupe réalise un chiffre d’affaires de 7,26 milliards d’euros, en progression de 10 % en données publiées et de 4,3 % hors effets de… 
-- L'Air Liquide : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société L'Air Liquide S.A. est de 26.94 Mrd (EUR), en diminution de -0.43%. 
-- Air Liquide : comptes, chiffre d'affaires, résultat net et bilan : November 3, 2026 - Le groupe Air Liquide a publié sur l'exercice 2025 un chiffre d'affaires de 26,94 Md€ (-0,4 % vs 2024). 
+- Résultats annuels 2025 - Air Liquide : 2025 : Fort d'une performance record et confiant dans sa dynamique de transformation, Air Liquide confirme ses perspectives de croissance. Air Liquide a publié ses Résultats annuels 2025. Le Directeur Général du Groupe, François Jackow, commente la p (https://www.airliquide.com/fr/resultats-annuels-2025)
+- Comptes et résultats Air Liquide : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'Air Liquide : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/air-liquide-FR0000120073-comptes.html)
+- Air Liquide_FY 2025 - FR - CP + Rapport d'activité : Air Liquide devient ainsi le leader sur le marché dynamique sud-coréen. L’entreprise va doubler ses effectifs et réaliser environ 900 millions d’euros de chiffre d’affaires global. L’opération sera relative sur le résultat net un an après l’intégrati (https://www.airliquide.com/sites/airliquide.com/files/2026-02/2025-fort-dune-performance-record-et-confiant-dans-sa-dynamique-de-transformation-air-liquide_6997fd0cb0f19.pdf)
+- Annual Results - Air Liquide USA : Air Liquide has presented its 2025 Annual Results. François Jackow, CEO of Air Liquide, outlines the performance and key facts of the year. (https://usa.airliquide.com/about-us/resources/annual-results)

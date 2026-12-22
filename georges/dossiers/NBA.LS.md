@@ -68,4 +68,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Novabase : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Novabase : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/novabase-sgps-PTNBA0AM0006-comptes.html)
+- NOVABASE SGPS SA, NBA:LIS profile - FT.com : 1 day ago · NOVABASE SGPS SA (NBA:LIS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NBA:LIS)
+- Novabase S.G.P.S. (FRA:NVQ) Revenue - Stock Analysis : Nov 18, 2026 · Current and historical revenue information for Novabase S.G.P.S., S.A. (FRA:NVQ) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/fra/NVQ/revenue/)
+- Novabase S.G.P.S., S.A. publie ses résultats pour le premier ... : Jul 30, 2026 · Novabase S.G.P.S., S.A. a communiqué ses résultats financiers pour le semestre clos le 30 juin 2026. (https://www.zonebourse.com/actualite-bourse/novabase-s-g-p-s-s-a-publie-ses-resultats-pour-le-premier-semestre-clos-le-30-juin-2026-ce7f50d8dd80fe2d)

@@ -63,8 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Mincon Group Plc (MCON) Publicly Disclosed Competitors ... : Mincon Group Plc (MCON) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/MCON/competitors)
+- Mincon Group PLC, MCON:LSE profile - FT.com : 23 hours ago · Mincon Group PLC (MCON:LSE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MCON:LSE)
+- Mincon Group plc : Performances sectorielles - Machines et ... : Comparaison sectorielle Mincon Group plc Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles MCON:LON (https://www.zonebourse.com/cours/action/MINCON-GROUP-PLC-15026241/secteur/)
+- Mincon Group Plc Company Profile — SWOT, Financials & Market ... : Un profil de renseignement de niveau analyste prêt à télécharger Mincon Group Plc — finances, crédit et risque, dirigeants, stratégie, SWOT et analyse comparative concurrentielle, tirés de notre base de données de plus de 10 millions de données d'ent (https://www.marketresearchintellect.com/fr/companies/mincon-group-plc)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ANNUAL REPORT 2025 - corporate.mincon.com : Mincon Group Plc (“Mincon” “the Company” or “the Group”) is an Irish engineering group whose shares trade on the AIM market of the London Stock Exchange and the Euronext Growth Market. (https://corporate.mincon.com/wp-content/uploads/2026/03/Mincon-Annual-Report-2025.pdf)
+- Mincon Group Chiffre d'affaires 2011-2025  MIO Historique : De EUR 41,15M en FY2011 à EUR 148,72M en FY2025, le niveau de chiffre d'affaires de Mincon Group a progressé de +9,61% par an en rythme composé. C'est un taux annuel composé, pas la moyenne des variations annuelles : cette moyenne surestime la croiss (https://marketgenius.app/stocks/quotes/MIO:XESM/statistics/revenue?lang=fr)
+- Mincon Group Plc 2025 filings — annual reports & disclosures : All 10 regulatory filings released by Mincon Group Plc in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mincon-group-plc/2025/)
+- MCON - Mincon Group PLC Financials  Morningstar : 6 days ago · Review quarterly and annual revenue, net income, and cash flow for Mincon Group PLC (MCON:XLON) stock through the last fiscal year. (https://www.morningstar.com/stocks/xlon/mcon/financials)

@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Impresa - Wikipedia : Impresa Sociedade Gestora de Participações Sociais SA (Euronext Lisbon: IPR ) is a Portuguese media conglomerate, headquartered in Paço de Arcos, in Oeiras municipality. It is the owner of SIC TV channel, and Expresso newspaper, among other leading m (https://en.wikipedia.org/wiki/Impresa)
-- Grupo IMPRESA  Investors : A IMPRESA contribui diariamente para uma sociedade livre, esclarecida e realizada. (https://www.impresa.pt/en/investors)
-- Impresa, SGPS, S.A.: Shareholders Board Members Managers and ... : Apr 16, 2026 · Impresa, SGPS, S.A.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Lisbonne: IPR ... (https://www.marketscreener.com/quote/stock/IMPRESA-SGPS-S-A-5826/company/)
-- Impresa Sociedade Gestora de Participacoes Sociais SA : 22 hours ago · About the company Impresa Sociedade Gestora de Participacoes Sociais SA (Impresa SGPS SA) is a Portugal-based holding company involved in the media industry, with interests covering television broadcasting and newspaper publishing, amo (https://markets.ft.com/data/equities/tearsheet/profile?s=IPR:LIS)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Grupo IMPRESA  Investors : IMPRESA - SGPS, S.A. informs about Ballot paper by post for the Annual General Meeting of May 26th … A IMPRESA contribui diariamente para uma sociedade livre, esclarecida e realizada. (https://www.impresa.pt/en/investors)
+- Grupo IMPRESA  Accounts : A IMPRESA contribui diariamente para uma sociedade livre, esclarecida e realizada. (https://www.impresa.pt/en/investor-relations/relatorios-e-contas)
+- IMPRESA - Sociedade Gestora de Participações Sociais, S.A. : This document is an unofficial and unaudited PDF version of the Annual Report 2024 of IMPRESA - SGPS, S.A.. This version does not contain ESEF information as specified in the Regulatory Technical Standards on ESEF (Delegated Regulation (EU) 2019/815) (https://sdistribution.impresa.pt/data/content/binaries/149/e2a/4010f45d-4401-4619-a7de-13789689966e/Relatorio-e-Contas-Impresa-2024_ENG.pdf)
+- Impresa - Sociedade Gestora de Participações Sociais, S.A ... : Apr 30, 2025 · Impresa - Sociedade Gestora de Participações Sociais, S.A. reported earnings results for the full year ended December 31, 2024. For the full year, the company reported sales was EUR 9.49 million compared to EUR 9.86 million a year ago. (https://www.marketscreener.com/quote/stock/IMPRESA-SGPS-S-A-5826/news/Impresa-Sociedade-Gestora-de-Participacoes-Sociais-S-A-Reports-Earnings-Results-for-the-Full-Y-49792344/)

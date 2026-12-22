@@ -65,7 +65,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Materialise NV (MTLS) Stock Competitors & Similar Stocks ...Materialise NV (MTLS) Competitors: Peer Stocks ComparedTop M : Materialise NV (MTLS) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Materialise NV (MTLS) competitors: 12 similar companies, including Immersion, (https://seekingalpha.com/symbol/MTLS/peers/comparison)
+- Materialise NV (MTLS) Competitors: Peer Stocks Compared : 1 day ago · Materialise NV (MTLS) competitors: 12 similar companies, including Immersion, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/MTLS/competitors/)
+- Top Materialise (MTLS) Competitors 2026  MarketBeat : 1 day ago · Is Materialise (NASDAQ:MTLS) the best stock in the Healthcare Equipment & Supplies industry? Compare MTLS to competitors like BBNX and CNMD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/MTLS/competitors-and-alternatives/)
+- Materialise NV (MTLS) Competitive Analysis & Comparison ... : Oct 29, 2025 · Competition analysis of Materialise NV (MTLS). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NASDAQ/MTLS/competition)
 
 ## Recherche web : résultats et perspectives
 

@@ -69,7 +69,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- FINE FOODS & PHARMACEUTICALS N.T.M. S.p.A. : The 2024 revenue of the Parent Company Fine Foods & Pharmaceuticals N.T.M. S.p.A. were €218 million, compared to €220.4 million in the previous year, with a slight decrease of -1.1%. (https://finefoods.it/wp-content/uploads/2025/03/Annual-Financial-Report-as-of-31.12.2024-with-opinion.pdf)
-- Fine Foods & Pharmaceuticals Ntm 2026 filings — annual ... : All 113 regulatory filings released by Fine Foods & Pharmaceuticals Ntm in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/fine-foods-pharmaceuticals-ntm/2026/)
-- Fine Foods & Pharmaceuticals Ntm Annual Report 2025 : Apr 14, 2026 · The 2025 revenue of the Parent Company Fine Foods & Pharmaceuticals N.T.M. S.p.A. were €221.3 million, compared to €218 million in the previous year, with an increase of 1.5%. (https://financialfilings.com/filings/fine-foods-pharmaceuticals-ntm/annual-report/2026/34476504/)
-- Fine Foods & Pharmaceuticals N.T.M. S.p.A. Reports Earnings ... : Mar 12, 2026 · Fine Foods & Pharmaceuticals N.T.M. S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 252.06 million compared to EUR 243.75 million a year ago. (https://in.marketscreener.com/news/fine-foods-pharmaceuticals-n-t-m-s-p-a-reports-earnings-results-for-the-full-year-ended-december-ce7e5edada8bf123)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

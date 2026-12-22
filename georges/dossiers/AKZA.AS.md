@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Financial results archive - AkzoNobel : Financial results archive  AkzoNobel 2020-2024 2019-2010 2009-2000 1999-1990 1989-1980 1979-1969 (https://www.akzonobel.com/en/investors/results-center/financial-results-archive)
+- Comptes et résultats Akzo Nobel : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS d'Akzo Nobel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/akzo-nobel-NL0013267909-comptes.html)
+- Résultats entreprise AKZO NOBEL, chiffre d'affaires (CA) et ... : Consultez les données financières de AKZO NOBEL AKZA Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAAKZA/)
+- Résultats entreprise AKZO NOBEL, chiffre d'affaires (CA) et ... : Consultez les données financières de AKZO NOBEL AKZOF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/3kAKZOF/)

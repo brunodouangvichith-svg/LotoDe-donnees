@@ -58,7 +58,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Sparebanken Møre : Annual reports and quarterly reports from Sparebanken Møre og Møre Boligkreditt. (https://www.sbm.no/en/about-us/in-english/reports-and-presentations/)
-- Sparebanken Møre - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports trimestriels Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/sparebanken-more/rapports-annuels/)
-- Sparebanken Møre - Annual Reports - CompaniesMarketCap.com : Sparebanken Møre Annual Reports from 2010 to 2025 (https://companiesmarketcap.com/sparebanken-more/annual-reports/)
-- Sparebanken Møre Investor Relations — Annual Reports ... : Sparebanken Møre investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sparebanken-mre/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

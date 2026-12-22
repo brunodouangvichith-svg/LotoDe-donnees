@@ -55,10 +55,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Market shares  Gruppo Unipol : Market shares Competitive Positioning – Unipol Group stands as a key player in the Italian insurance market and a top-ten group in Europe. (https://www.unipol.com/en/investors/financial-data/market-shares)
-- Unipol Assicurazioni SpA (UNIAXA) Comparaison des Concurrents ... : Unipol Assicurazioni SpA (UNIAXA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/UNIAXA/concurrents)
-- Secteur Unipol Assicurazioni S.p.A. - Zonebourse.com : Oct 9, 2026 · Comparaison sectorielle Unipol Assicurazioni S.p.A. Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles UNI:BIT (https://www.zonebourse.com/cours/action/UNIPOL-ASSICURAZIONI-S-P--10344390/secteur/)
-- Unipol Assicurazioni S.p.A. : Comparaison Sectorielle ... : Comparaison sectorielle Unipol Assicurazioni S.p.A. Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles UIPN:ETR (https://www.zonebourse.com/cours/action/UNIPOL-ASSICURAZIONI-S-P--194892826/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

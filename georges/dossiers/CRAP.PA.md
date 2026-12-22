@@ -57,8 +57,8 @@ Ratios calculés :
 - Caisse Régionale de Crédit Agricole Mutuel Alpes Provence ... : Feb 16, 2015 · The Caisse Régionale de Crédit Agricole Mutuel Alpes Provence (a cooperative company with variable capital) is a regional bank and member of the national Crédit Agricole Group. (https://www.marketscreener.com/quote/stock/CAISSE-REGIONALE-DE-CREDI-5735/company/)
 - Caisse Régionale de Crédit Agricole Mutuel Alpes Provence ... : 1 day ago · Current and historical revenue information for Caisse Régionale de Crédit Agricole Mutuel Alpes Provence Société coopérative (EPA:CRAP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/CRAP/revenue/)
 - Caisse Régionale de Crédit Agricole Mutuel Alpes Provence ... : Feb 17, 2015 · Banque régionale membre du groupe Crédit Agricole, la Caisse Régionale de Crédit Agricole Mutuel Alpes Provence (société coopérative à capital variable) fait partie des 13... (https://www.zonebourse.com/cours/action/CAISSE-REGIONALE-DE-CREDI-5735/societe/)
-- Caisse Régionale de Crédit Agricole Mutuel Alpes Provence ...Caisse Regionale de Credit Agricole Mutuel Alpes ProvenceCA : 9 hours ago · Company profile for Caisse Régionale de Crédit Agricole Mutuel Alpes Provence Société coopérative (EPA:CRAP) with a description, list of executives, contact details and other key facts. Jul 8, 1993 · Company profile page for Caisse Regi (https://stockanalysis.com/quote/epa/CRAP/company/)
+- Caisse Régionale de Crédit Agricole Mutuel Alpes Provence ...Caisse Regionale de Credit Agricole Mutuel Alpes ProvenceCA : 11 hours ago · Company profile for Caisse Régionale de Crédit Agricole Mutuel Alpes Provence Société coopérative (EPA:CRAP) with a description, list of executives, contact details and other key facts. Jul 8, 1993 · Company profile page for Caisse Reg (https://stockanalysis.com/quote/epa/CRAP/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

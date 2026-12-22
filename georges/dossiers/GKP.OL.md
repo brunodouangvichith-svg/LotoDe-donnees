@@ -65,7 +65,7 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Gulf Keystone Petroleum - Wikipedia : Gulf Keystone Petroleum Limited is an independent oil and gas exploration and production company that operates in the Kurdistan region of Iraq. It is also the operator of the Shaikan oil field broken anchor. (https://en.wikipedia.org/wiki/Gulf_Keystone_Petroleum)
-- Gulf Keystone Petroleum (GKP) Competitors - MarketBeat : 22 hours ago · Gulf Keystone Petroleum's main competitors and comparable companies include Energean (ENOG), Serica Energy (SQZ), Kosmos Energy (KOS), Rockhopper Exploration (RKH), and Diversified Energy (DEC). Companies are selected based on similari (https://www.marketbeat.com/stocks/LON/GKP/competitors-and-alternatives/)
+- Gulf Keystone Petroleum (GKP) Competitors - MarketBeat : 23 hours ago · Gulf Keystone Petroleum's main competitors and comparable companies include Energean (ENOG), Serica Energy (SQZ), Kosmos Energy (KOS), Rockhopper Exploration (RKH), and Diversified Energy (DEC). Companies are selected based on similari (https://www.marketbeat.com/stocks/LON/GKP/competitors-and-alternatives/)
 - Gulf Keystone Petroleum Limited (GUKYF) Stock Competitors ... : Gulf Keystone Petroleum Limited (GUKYF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/GUKYF/peers/comparison)
 - Gulf Keystone Petroleum Limited : Comparaison sectorielle par ... : Sep 15, 2026 · Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GULF-KEYSTONE-PETROLEUM-L-215749007/secteur-notations/)
 

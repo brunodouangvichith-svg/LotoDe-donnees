@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- CMB.TECH — Wikipédia : Le 1er décembre 2004, les actions d’Euronav ont été admises à la cote sur Euronext Bruxelles. À cette occasion, les actionnaires de la Compagnie maritime belge (CMB) ont reçu des actions de la nouvelle entité cotée. (https://fr.wikipedia.org/wiki/CMB.TECH)
+- CMB.TECH NV (CMBT) Stock Competitors & Similar Stocks ...CMB TECH NV (CMBT) Publicly Disclosed Competitors ... - ADVFNCm : CMB.TECH NV (CMBT) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. CMB TECH NV (CMBT) key stats comparison - compare competitors by market cap, revenue, net in (https://seekingalpha.com/symbol/CMBT/peers/comparison)
+- CMB TECH NV (CMBT) Publicly Disclosed Competitors ... - ADVFN : CMB TECH NV (CMBT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/NYSE/CMBT/competitors)
+- Cmb.Tech NV (CMBT) Competitive Analysis & Comparison (2026) : Apr 14, 2026 · Competition analysis of Cmb.Tech NV (CMBT). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NYSE/CMBT/competition)
 
 ## Recherche web : résultats et perspectives
 

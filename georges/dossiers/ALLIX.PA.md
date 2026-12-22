@@ -62,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Top WALLIX Competitors & Alternatives 2026  Gartner Peer ... : Learn more about the top WALLIX competitors & alternatives. Read the latest reviews and find the best Privileged Access Management software. (https://www.gartner.com/reviews/market/privileged-access-management/vendor/wallix/alternatives)
+- Wallix Group SA, ALLIX:PAR summary - FT.comSociété WALLIX GROUP : Chiffre d'affaires, statuts, extrait d ...Wallix (FR00 : 23 hours ago · Latest Wallix Group SA (ALLIX:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Les acquisitions pourront être effectuées en vue : d’assurer l’animation du marché s (https://markets.ft.com/data/funds/tearsheet/summary?s=ALLIX)
+- Société WALLIX GROUP : Chiffre d'affaires, statuts, extrait d ... : Les acquisitions pourront être effectuées en vue : d’assurer l’animation du marché secondaire ou la liquidité de l’action WALLIX GROUP par l’intermédiaire d’un prestataire de service d’investissement au travers d’un contrat de liquidité conforme à la (https://www.pappers.fr/entreprise/wallix-group-428753149)
+- Wallix (FR0010131409) : cours, analyse, consensus des ... : 23 hours ago · Cours de l'action Wallix (FR0010131409), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/wallix-FR0010131409.html)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Wallix : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Wallix : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/wallix-FR0010131409-comptes.html)
+- Société WALLIX GROUP : Chiffre d'affaires, statuts, extrait d ... : WALLIX GROUP à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/wallix-group-428753149)
+- Résultats entreprise WALLIX GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de WALLIX GROUP ALLIX Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALLIX/)
+- Wallix Group publie rapport annuel 2025 - Boursorama : Apr 21, 2026 · * Chiffre d’affaires consolidé progresse à 40,6 M€ en 2025, hausse de 19,2% ; part des revenus récurrents monte à 70,7% contre 67,7% en 2024. (https://www.boursorama.com/bourse/actualites/wallix-group-publie-rapport-annuel-2025-ba6173803ae44bd59b5ddbf6c39c21c3)

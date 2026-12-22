@@ -57,7 +57,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eurotech SpA (ETH) Publicly Disclosed Competitors ... - ADVFN : Eurotech SpA (ETH) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ETH/competitors)
+- Eurotech Spa competitors and similar companies  Seedtable : Eurotech Spa: the 50 companies most like it. Closest matches to Eurotech Spa, ranked on shared categories and backers, then on how comparable the company is in stage, size and location. Find more like this (https://seedtable.com/companies/eurotech-spa/competitors)
+- Eurotech S.p.A. : Comparaison Sectorielle (Ordinateurs ... : Comparaison sectorielle Eurotech S.p.A. Ordinateurs portables et de bureaux (Technologie) - Performances sectorielles E5T: (https://www.zonebourse.com/cours/action/EUROTECH-S-P-A-131149924/secteur-consensus/)
+- Concurrents de EUROTECH - FranceEnvironnement : Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à EUROTECH. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/eurotech-400035137/concurrents)
 
 ## Recherche web : résultats et perspectives
 

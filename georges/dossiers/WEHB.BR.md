@@ -61,10 +61,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Wereldhave Belgium ... : Voir les performances de Wereldhave Belgium en octobre 2026, analyser l'état des actions et la situation financière de Wereldhave Belgium, découvrir les principaux concurrents de Wereldhave Belgium, son empreinte numérique et bien plus encore - Cliqu (https://www.similarweb.com/fr/company/wereldhavebelgium.com/)
-- Wereldhave NV (WHA) Publicly Disclosed Competitors ... - ADVFN : Wereldhave NV (WHA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/WHA/competitors)
-- Wereldhave NV SWOT Analysis 2026: Strengths, Risks and Rivals : Wereldhave NV's main products and services are retail property investments, retail fund management and property services, with an emphasis on providing value-added services to its clients. The company serves markets in the UK, France, Belgium, the Ne (https://www.platformexecutive.com/swot_analysis/wereldhave-nv/)
-- Wereldhave Belgium NV/SA: Objectif de Cours et Consensus des ... : 1 day ago · Wereldhave Belgium NV/SA: Evolution du consensus et de l'objectif de cours des analystes Action Wereldhave Belgium NV/SA  WEHB  BE0003724383  Euronext Bruxelles (https://www.zonebourse.com/cours/action/WERELDHAVE-BELGIUM-NV-SA-5981/consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

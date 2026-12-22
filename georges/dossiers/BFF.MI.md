@@ -56,7 +56,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- BFF Bank S.p.A., 2BF:FRA profile - FT.com - Financial Times : 22 hours ago · BFF Bank SpA is an Italy-based independent specialty finance company, specialized in the management and non-recourse factoring of trade receivables due from the public administrations,... (https://markets.ft.com/data/equities/tearsheet/profile?s=2BF:FRA)
+- BFF Bank S.p.A., 2BF:FRA profile - FT.com - Financial Times : 23 hours ago · BFF Bank SpA is an Italy-based independent specialty finance company, specialized in the management and non-recourse factoring of trade receivables due from the public administrations,... (https://markets.ft.com/data/equities/tearsheet/profile?s=2BF:FRA)
 - BFF Bank S.p.A. : Comparaison Sectorielle de la Valorisation ... : Oct 2, 2026 · Comparaison sectorielle BFF Bank S.p.A. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles 2BF: (https://www.zonebourse.com/cours/action/BFF-BANK-S-P-A-124757026/secteur-valorisation/)
 - BFF Bank S.p.A. : Comparaison Sectorielle (Services ... : Comparaison sectorielle BFF Bank S.p.A. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles BFF:BIT (https://www.zonebourse.com/cours/action/BFF-BANK-S-P-A-34541483/secteur-consensus/)
 - BFF Bank - 2026 Company Profile, Funding & Competitors - Tracxn : Mar 17, 2026 · Explore BFF Bank's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/bffbank/__AY8-JZIuPssaRN4ID-9qj1fOh33Kwo3T3dkL1V8PzUs)

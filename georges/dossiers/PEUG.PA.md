@@ -56,8 +56,8 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Société PEUGEOT INVEST : Chiffre d'affaires, statuts, extrait ... : Analyses financières et de rentabilité en vue de la prise de participation dans tous types de sociétés ; prises de participation dans toutes sociétés ou entreprises financières, commerciales, industrielles, mobilières ou immobilières ; activité de ca (https://www.pappers.fr/entreprise/peugeot-invest-562075390)
+- Peugeot Invest SA (PEUG) Capitalisation - Investing.com : Nov 18, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Peugeot Invest SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/ENXTPA:PEUG/explorer/marketcap)
 - Peugeot Invest (0HV8) Comparaison des Concurrents Déclarés ... : Oct 12, 2026 · Peugeot Invest (0HV8) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HV8/concurrents)
-- PEUGEOT INVEST Cours Action PEUG, Cotation ... - BoursoramaPeugeot InvestPeugeot Invest Société anonyme (PEUG.PA) - Mark : Le cours de l'action PEUGEOT INVEST PEUG en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières S'appuyant sur son expérience industrielle, elle a dévelop (https://www.boursorama.com/cours/1rPPEUG/)
 - Peugeot Invest : S'appuyant sur son expérience industrielle, elle a développé une activité d’investissement dans des actifs diversifiés, composés de participations directes minoritaires, de véhicules de capital-investissement, de co-investissements et d’immobilier. (https://peugeot-invest.com/)
 
 ## Recherche web : résultats et perspectives

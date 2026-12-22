@@ -54,10 +54,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Accentis - Marque - Cours - Action - Bourse : Le code ISIN de Accentis (numéro mondial de société cotée) est BE0003696102. Accentis fait partie du secteur d’activité Immobilier. 
-- Accentis : analyse de la valeur et perspectives de la micro-cap immobilière  Les Investisseurs Heureux : …industriel belge · Accentis est présentée par 87ef068a490e comme une micro-cap value spécialisée dans l'immobilier (semi-)industriel, principalement implantée en Belgique et en Allemagne. 
-- Accentis - Marque - Cours - Action - Bourse : Le code ISIN de Accentis (numéro mondial de société cotée) est BE0003696102. Accentis fait partie du secteur d’activité Immobilier. 
-- Action Accentis nv  Cours ACCB Bourse Euronext Bruxelles - Zonebourse : Développement et opérations immobilières · Accentis nv: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et… 
+- Accentis: Real Estate Asset Management : Aug 24, 2026 · Accentis nv is een vastgoedmaatschappij die zich specialiseert in logistieke, industriële en semi-industriële gebouwen met bijbehorende kantoorruimte, gelegen in België. (https://accentis.com/)
+- Action Accentis nv  Cours ACCB Bourse Euronext Bruxelles ... : Dec 31, 2025 · Accentis nv est spécialisé dans la détention et la gestion d'actifs immobiliers industriels et semi-industriels, situés principalement en Belgique et en Allemagne. (https://www.zonebourse.com/cours/action/ACCENTIS-NV-6104/)
+- Accentis NV, ACCB:BRU profile - FT.com - Financial Times : 23 hours ago · Accentis NV is a Belgium-based company engaged in the real estate sector. The Company invests in industrial properties, namely logistics and industrial buildings with associated office space,... (https://markets.ft.com/data/equities/tearsheet/profile?s=ACCB:BRU)
+- Compare Accentis (0NV3) vs. Competitors - TipRanks : Find Accentis Share competitors. Compare other Shares that are similar to 0NV3 in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/gb:0nv3/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 

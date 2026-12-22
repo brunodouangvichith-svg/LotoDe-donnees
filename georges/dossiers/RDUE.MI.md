@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ErreDue S.p.A. Competitors  Companies like ErreDue S.p.A. : View ErreDue S.p.A.'s top competitors like Air Liquide, Air Products, and Chart Industries, Inc.. (https://rocketreach.co/erredue-spa-competitors_b548b243f9e983e7)
+- Erredue SpA, RDUE:MIL profile - FT.com - Financial Times : 4 days ago · Use our equities screener to discover other potential opportunities. Erredue SpA is an Italy-based Company engaged in manufacturing equipment that generates/produces gases (particularly... (https://markets.ft.com/data/equities/tearsheet/profile?s=RDUE:MIL)
+- ErreDue - 2026 Company Profile & Team - Tracxn : Jun 6, 2026 · Explore ErreDue's in-depth company profile, including funding details, key investors, leadership, and competitors. (https://tracxn.com/d/companies/erredue/__IO0Yd_REUeg0Oz96VuQNPwHZPRwqDK3tYxqm7d97aYs)
+- Investor Relation - ErreDue Gas : May 20, 2025 · "Welcome to the Investor Relations section of ErreDue. This area is organized to efficiently and transparently meet the information needs of the entire financial community." Search for our dealers in the area and find the one closest t (https://www.erreduegas.it/en/investor-relation/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements and periodic reports - ErreDue Gas : Jun 30, 2025 · Financial statements and periodic reports ErreDue Balance Sheet Performance 2026 2025 2025 2024 2024 2023 2023 2023 2022 2022 2021 2021 2021 2020 2020 (https://www.erreduegas.it/en/financial-statements-and-periodic-reports/)
-- Erredue 2026 filings — annual reports & disclosures : All 26 regulatory filings released by Erredue in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/erredue/2026/)
-- Résultats entreprise ERREDUE, chiffre d'affaires (CA) et ... : Consultez les données financières de ERREDUE RDUE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRDUE/)
-- ErreDue (BIT:RDUE) Revenue - Stock Analysis : 6 days ago · Current and historical revenue information for ErreDue S.p.A. (BIT:RDUE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/RDUE/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

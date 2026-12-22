@@ -60,7 +60,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Best FLOWsparks Alternatives & Competitors for 2027 : Aug 6, 2026 · Best FLOWsparks Alternatives & Competitors for 2027: compare features, pricing, and key differences to find the right software for your needs and budget. (https://research.com/software/alternatives/best-flowsparks-alternatives)
+- Flowsparks NV (EBR:FLSP) Revenue - Stock Analysis : Dec 11, 2026 · Current and historical revenue information for Flowsparks NV (EBR:FLSP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/FLSP/revenue/)
+- Flowsparks NV, FLSP:EMB profile - FT.com - Financial Times : 5 days ago · Use our equities screener to discover other potential opportunities. Flowsparks NV, formerly known as U & I Learning NV is a Belgium-based company that develops online educational applications.... (https://markets.ft.com/data/equities/tearsheet/profile?s=FLSP:EMB)
+- FLOWSPARKS  BE0003847648  Euronext exchange Live quotes : 5 days ago · Stock FLOWSPARKS Common Stock BE0003847648 MLXB Euronext Access Brussels Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/BE0003847648-MLXB)
 
 ## Recherche web : résultats et perspectives
 

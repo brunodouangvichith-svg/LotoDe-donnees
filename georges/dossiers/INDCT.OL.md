@@ -68,7 +68,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Induct AS (INDCT) Chiffre d'affaires - Investing.com : Dec 6, 2024 · La performance de Induct en termes de chiffre d'affaires a baissé en 2019 (13,785 millions, -6,8%) et 2020 (11,602 millions, -15,8%) et a augmenté en 2021 (14,306 millions, +23,3%), 2022... (https://fr.investing.com/pro/OB:INDCT/explorer/total_rev)
-- Induct AS (OSL:INDCT) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Induct AS (OSL:INDCT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/INDCT/revenue/)
-- Société INDUCT (453830275) : Chiffre d'affaires, statuts ... : Sep 20, 2024 · INDUCT à CROISSY-SUR-SEINE (78290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/induct-453830275)
-- Résultats de Induct - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Induct (INDCT). (https://fr.investing.com/equities/induct-as-earnings)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

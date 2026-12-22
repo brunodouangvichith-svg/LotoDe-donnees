@@ -61,7 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Altri Sgps SA (ALTR) Comparaison des Concurrents Déclarés ... : Altri Sgps SA (ALTR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/altri-sgps-ALTR/concurrents)
+- Altri Sgps SA (ALTR) Publicly Disclosed Competitors ... - ADVFN : Altri Sgps SA (ALTR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALTR/competitors)
+- Altri Sgps SA (ALTR) Peers & Similar Stocks Comparison  ADVFN : Altri Sgps SA (ALTR) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALTR/peers-comparison)
+- Altri (PTALT0AE0002) : cours, analyse, consensus des ... : Dec 14, 2026 · Cette page centralise les principales données de marché et financières de Altri : le cours de Bourse, la variation, la valorisation, le dividende, le calendrier financier, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/actions/altri-sgps-PTALT0AE0002.html)
 
 ## Recherche web : résultats et perspectives
 

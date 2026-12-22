@@ -69,4 +69,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cofle S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 10, 2026 · Cofle S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/cofle-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cd9da8af223)
+- Cofle 2025 filings — annual reports & disclosures : All 21 regulatory filings released by Cofle in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cofle/2025/)
+- Société COFLE FRANCE : Chiffre d'affaires, statuts, extrait d ... : Sep 1, 2022 · Les déclarations de comptes de COFLE FRANCE nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à 350 000 € en 2022. (https://www.pappers.fr/entreprise/cofle-france-918293937)
+- Cofle SpA (CFL.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Cofle SpA (CFL.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/cfl-mi/annual-report/)

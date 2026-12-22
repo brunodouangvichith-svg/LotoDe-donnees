@@ -62,7 +62,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- MASI AGRICOLA (MASI) Comparaison des Concurrents Déclarés ... : MASI AGRICOLA (MASI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MASI/concurrents)
+- Secteur Masi Agricola S.p.A. - Zonebourse.com : Comparaison sectorielle Masi Agricola S.p.A. Etablissements vinicoles (Consommation non cyclique) - Performances sectorielles MASI:BIT (https://www.zonebourse.com/cours/action/MASI-AGRICOLA-S-P-A-22753057/secteur/)
+- Investor relations  Masi : To access the Masi website, you must be of legal drinking age in your place of residence. If there is no legal drinking age, you must be at least 21 years old. A private part of the web dedicated to our shareholders and designed to let them experienc (https://www.masi.it/en/investor-relations/)
+- Masi Agricola S.p.A. : Performances sectorielles ... : Comparaison sectorielle Masi Agricola S.p.A. Etablissements vinicoles (Consommation non cyclique) - Performances sectorielles 0CY:FRA (https://www.zonebourse.com/cours/action/MASI-AGRICOLA-S-P-A-118964858/secteur/)
 
 ## Recherche web : résultats et perspectives
 

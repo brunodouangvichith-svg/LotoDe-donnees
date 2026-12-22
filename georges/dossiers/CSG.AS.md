@@ -63,11 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- CSG Investor Relations  Reports and Results : Nov 4, 2026 · Discover CSG’s financial performance and strategic direction. In this section, you can view the development of financial results of the Group and its two divisions - CSG Defence Systems and CSG Ammo+. (https://investors.csg.com/reports)
-- Comptes et résultats CSG : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de CSG : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/csg-NL0015073TS8-comptes.html)
-- CSG (AMS CSG) : résultats, chiffre d'affaires et PER : Consultez les données financières de CSG (AMS CSG, NL0015073TS8) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/csg-csg-n-v/finances)
-- CSG N.V. 2026 filings — annual reports & disclosures : All 57 regulatory filings released by CSG N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/csg-nv/2026/)
+- recherche indisponible (No results found.)

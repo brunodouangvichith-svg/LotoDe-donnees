@@ -50,10 +50,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nidaros Sparebank: Sectoral Comparison (Commercial Banks) by ... : Sector comparison Nidaros Sparebank Commercial Banks (Financials) - Sector performance NISB: (https://www.marketscreener.com/quote/stock/NIDAROS-SPAREBANK-60037378/sector-revisions/)
-- Nidaros Sparebank Competitors & Alternatives - aVenture Research : Nov 29, 2026 · Direct competitors, competing offerings, public comparables, and related organizations for Nidaros Sparebank. (https://aventure.vc/companies/nidaros-sparebank-trondheim-no/competitors)
-- Nidaros Sparebank : Performances sectorielles - Banques ... : Comparaison sectorielle Nidaros Sparebank Banques commerciales (Services Financiers) - Performances sectorielles NISB: (https://www.zonebourse.com/cours/action/NIDAROS-SPAREBANK-60037378/secteur/)
-- Nidaros Sparebank : Comparaison sectorielle par Notation ... : Comparaison sectorielle Nidaros Sparebank Banques commerciales (Services Financiers) - Performances sectorielles NISB: (https://www.zonebourse.com/cours/action/NIDAROS-SPAREBANK-60037378/secteur-notations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

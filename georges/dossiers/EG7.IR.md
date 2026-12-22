@@ -58,14 +58,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- FBD Holdings Plc Peers & Key Competitors - GlobalData : Discover information and data insights on FBD Holdings Plc's key competitors and market peers. (https://www.globaldata.com/company-profile/fbd-holdings-plc/competitors/)
-- FBD Group - FBD Investor Relations - FBD Holdings PLC : Mar 6, 2026 · View and download information about dividends or other shareholder services and keep up to date with the latest news on FBD Group's financial reports and share price. (https://www.fbdgroup.com/investor-relations)
-- FBD Holdings plc : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle FBD Holdings plc Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles EG7: (https://www.zonebourse.com/cours/action/FBD-HOLDINGS-PLC-1412373/secteur-valorisation/)
-- FBD Holdings plc : Comparaison Sectorielle (Assurance et ... : Comparaison sectorielle FBD Holdings plc Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles EG7: (https://www.zonebourse.com/cours/action/FBD-HOLDINGS-PLC-50912772/secteur-consensus/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - FBD Group - Results Centre - FBD Holdings PLC : Apr 8, 2026 · Below you will find an archive of reports and presentations published by FBD Holdings plc. (https://www.fbdgroup.com/investor-relations/results-centre)
 - FBD Group - FBD Investor Relations - FBD Holdings PLC : Mar 6, 2026 · View and download information about dividends or other shareholder services and keep up to date with the latest news on FBD Group's financial reports and share price. (https://www.fbdgroup.com/investor-relations)
 - Société FBD HOLDING : Chiffre d'affaires, statuts, extrait d ... : Feb 19, 2026 · FBD HOLDING à NEUILLY-SUR-SEINE (92200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/fbd-holding-511309866)
-- FBD Holdings (ISE:EG7) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for FBD Holdings plc (ISE:EG7) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ise/EG7/revenue/)
+- FBD Holdings (ISE:EG7) Revenue - Stock Analysis : 14 hours ago · Current and historical revenue information for FBD Holdings plc (ISE:EG7) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ise/EG7/revenue/)

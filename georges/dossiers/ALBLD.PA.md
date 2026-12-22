@@ -62,10 +62,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investisseurs : informations financières  Bilendi : Alors que le marché semble sur sa faim concernant la croissance organique récente, une accélération de la dynamique, probablement dès 2027, est une perspective convaincante grâce aux investissements du groupe dans sa plateforme technologique et son e (https://www.bilendi.fr/static/investor)
-- Bilendi: Actionnaires Dirigeants et Profil Société  ALBLD ... : 21 hours ago · Bilendi a été créé en 1999 par Marc Bidou, son actuel PDG, en se positionnant au coeur de la data, pour deux segments de marchés : Technologies & Services for Market Research (marché des... (https://www.zonebourse.com/cours/action/BILENDI-16746487/societe/)
-- Les marques concurrente de BILENDI : BILENDI, créée en 1999 (France), a 1 marque sœur et 843 marques concurrentes. La marque BILENDI est détenue par Bilendi, société cotée à Paris. Son code de société cotée dit ISIN est FR0004174233. BILENDI fait partie du secteur d’activité Médias dive (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-bilendi-21350886600-fr0004174233/marques-concurrentes/)
-- Bilendi : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALBLDp)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

@@ -61,10 +61,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Société GENOWAY (422123125) : Chiffre d'affaires, statuts ... : Études techniques et recherches scientifiques; tests sur animaux à des fins de recherche scientifique ; services d'ingénierie génétique, plus particulièrement dans le domaine de la modification génétique d’animaux ; services scientifiques, à savoir a (https://www.pappers.fr/entreprise/genoway-422123125)
-- Investisseurs - genOway : genOway SA (ALGEN) : Informations sur l'action, analyses, calendrier financier, communiqués financiers, rapports annuels, etc. (https://www.genoway.com/investisseurs)
-- Concurrents de GENOWAY - FranceBiotechnologies : Concurrents potentiels de GENOWAY Découvrez les entreprises qui peuvent aussi proposer des prestations de Biologie moléculaire, similaires à GENOWAY. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle  (https://www.francebiotechnologies.fr/entreprise/genoway-lyon/concurrents)
-- La CRO genOway accélère à l’international  ActuLabo : 1 day ago · La CRO de Lyon (69), qui recentre son activité sur les modèles précliniques génétiquement modifiés disponibles sur catalogue, vise une hausse de ses ventes de plus de 20 % au premier semestre 2027, hors coentreprise chinoise. genOway vien (https://actulabo.com/strategies/breves/la-cro-genoway-accelere-a-linternational)
+- GenOway proche d'un accord avec une société US  Investir : June 8, 2011 - Les principaux concurrents de GenOway sont les sociétés américaines Artemis et Xenogen . 
+- genOway Société anonyme au capital de 650 123,55 euros : En outre, le succès commercial de genOway dépendra · notamment de sa capacité à développer des produits et technologies qui ne contrefassent pas de brevets de · concurrents. 
+- Profil société Genoway, activité, actionnaires et dirigeants de l'entreprise ALGEN - FR0004053510 - Boursier.com : genOway a conclu de nombreux contrats commerciaux avec les leaders de l'industrie pharmaceutique (BMS, Janssen, Novartis, Pfizer, etc.), et avec les centres de recherche académiques les… 
+- GenOway - 2026 Company Profile, Team, Funding & Competitors - Tracxn : November 21, 2026 - Top competitors of GenOway include Biocytogen, Antheia and Synthego. 
 
 ## Recherche web : résultats et perspectives
 

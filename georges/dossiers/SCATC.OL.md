@@ -73,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials – Scatec Group : Scatec reports both Consolidated and Proportionate Financials. Scatec’s opinion is that Proportionate figures more accurately reflect the earnings generated across the group. (https://www.scatec.com/en/investors/financials/)
+- Scatec publishes annual integrated report 2025 – Scatec Group : Mar 27, 2026 · Oslo, 27 March 2026: The Board of Directors of Scatec ASA has approved the annual accounts for 2025, and the 2025 Annual Integrated Report has been published today. (https://www.scatec.com/en/scatec-publishes-annual-integrated-report-2025/)
+- Scatec ASA (OSL:SCATC) Revenue - Stock Analysis : 9 hours ago · Current and historical revenue information for Scatec ASA (OSL:SCATC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SCATC/revenue/)
+- Scatec ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Scatec ASA de 2013 à 2025 (https://companiesmarketcap.com/fr/scatec-asa/rapports-annuels/)

@@ -67,7 +67,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Investor relations  Giunti Psychometrics : 4 days ago · Welcome to the Investor Relations section of Giunti Psychometrics Holding S.p.A. This section is designed to provide the entire financial community with timely, transparent, and efficient access to relevant corporate and financial inform (https://corporate.giuntipsy.com/en-en/investor-relations/)
-- Giunti Psychometrics Holding S.p.A. — 2026 filings : Oct 13, 2026 · All 6 regulatory filings released by Giunti Psychometrics Holding S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/giunti-psychometrics-holding-spa/2026/)
-- GPSY.IT  Giunti Psychometrics Holding S.p.A. Annual Income ... : Giunti Psychometrics Holding S.p.A. annual income statement. View GPSY.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/GPSY/financials/annual/income-statement)
-- THE BOARD OF DIRECTORS OF GIUNTI PSYCHOMETRICS: : On 6 August 2026, Giunti Psychometrics exercised its option to acquire an additional 38.5% interest in the share capital of Academia Digital de Psicología y Aprendizaje S.p.A. (“ADIPA”), thereby increasing its interest from 12.5% to 51% and acquiring (https://corporate.giuntipsy.com/en-en/wp-content/uploads/2026/09/PR_Giunti_PSY_1H-2026-results-ENG.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

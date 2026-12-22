@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results and Presentations  Italgas : Nov 9, 2026 · View Italgas' financial statements, quarterly results, and presentations from 2016, available to investors, analysts, and stakeholders. (https://www.italgas.it/en/investors/reports-and-presentations/)
+- Italgas figures - Italgas.it : Jun 19, 2026 · Find out all the economic and equity numbers of Italgas: revenues, margins and operating and net profits, invested capital, equity and debt. (https://www.italgas.it/en/investors/report-presentations/italgas-figures/)
+- Résultats entreprise ITALGAS, chiffre d'affaires (CA) et ... : Consultez les données financières de ITALGAS IG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gIG/)
+- Italgas S.p.A. (I10) Chiffre d'affaires - Investing.com : Jan 21, 2026 · La performance de Italgas en termes de chiffre d'affaires a baissé en 2024 (2,497 milliards, -4,2%) et a augmenté en 2020 (2,097 milliards, +13,0%), 2021 (2,135 milliards, +1,8%), 2022... (https://fr.investing.com/pro/DB:I10/explorer/total_rev)
