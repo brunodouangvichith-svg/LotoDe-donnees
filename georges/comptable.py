@@ -35,11 +35,12 @@ def comptable(src):
     R = {"Marge opérationnelle": lambda i: div(v("Résultat opérationnel", i), v("Chiffre d'affaires", i)),
          "Marge nette": lambda i: div(v("Résultat net", i), v("Chiffre d'affaires", i)),
          "ROE": lambda i: div(v("Résultat net", i), v("Capitaux propres", i)),
-         "Autonomie financière (capitaux propres / actif)": lambda i: div(v("Capitaux propres", i), v("Total actif", i)),
-         "Conversion (flux d'exploitation / résultat net)": lambda i: div(v("Flux d'exploitation", i), v("Résultat net", i)),
-         "Free cash flow / résultat net": lambda i: div(v("Free cash flow", i), v("Résultat net", i))}
+         }
     if not banque:
-        R.update({"Liquidité générale": lambda i: div(v("Actif courant", i), v("Passif courant", i)),
+        R.update({"Autonomie financière (capitaux propres / actif)": lambda i: div(v("Capitaux propres", i), v("Total actif", i)),
+                  "Conversion (flux d'exploitation / résultat net)": lambda i: div(v("Flux d'exploitation", i), v("Résultat net", i)),
+                  "Free cash flow / résultat net": lambda i: div(v("Free cash flow", i), v("Résultat net", i)),
+                  "Liquidité générale": lambda i: div(v("Actif courant", i), v("Passif courant", i)),
                   "Dette nette / EBITDA": lambda i: div(dnette(i), v("EBITDA", i)),
                   "Goodwill / capitaux propres": lambda i: div(v("Goodwill", i), v("Capitaux propres", i))})
     fmt = lambda nom, x: "n/d" if x is None else f"{x:.1%}" if nom in ("Marge opérationnelle", "Marge nette", "ROE", "Autonomie financière (capitaux propres / actif)", "Goodwill / capitaux propres") else f"{x:.2f}"
@@ -55,8 +56,8 @@ def comptable(src):
     if len(rn) > 1 and rn[0] is not None and rn[1] and rn[1] > 0 and rn[0] / rn[1] - 1 < -0.15: A.append(f"résultat net en baisse de {abs(rn[0] / rn[1] - 1):.0%} sur un an")
     d0, d1 = dnette(0), dnette(1)
     if not banque and d0 is not None and d1 and d1 > 0 and d0 / d1 - 1 > 0.5: A.append(f"dette nette en hausse de {d0 / d1 - 1:.0%} sur un an")
-    if (v("Free cash flow", 0) or 0) < 0: A.append("free cash flow négatif au dernier exercice")
-    cv = ratios["Conversion (flux d'exploitation / résultat net)"]
+    if not banque and (v("Free cash flow", 0) or 0) < 0: A.append("free cash flow négatif au dernier exercice")
+    cv = ratios.get("Conversion (flux d'exploitation / résultat net)", [])
     if len(cv) >= 2 and all(x is not None and x < 0.8 and (v("Résultat net", i) or 0) > 0 for i, x in enumerate(cv[:2])): A.append("flux d'exploitation inférieur à 80 % du résultat net deux exercices de suite")
     if not banque:
         if (ratios["Liquidité générale"][0] or 9) < 1: A.append(f"liquidité générale sous 1 ({ratios['Liquidité générale'][0]:.2f})")
@@ -66,7 +67,7 @@ def comptable(src):
     solidite = "non évaluable (données insuffisantes)" if cles < 2 else "solide" if len(A) <= 1 else "à surveiller" if len(A) <= 3 else "fragile"
     chiffres = [f"| (millions) | {' | '.join(annees)} |", "|---|" + "---|" * n] + [f"| {k} | {' | '.join('n/d' if x is None else f'{x:,.0f}' for x in xs)} |" for k, xs in d.items()]
     rat = [f"| Ratio | {' | '.join(annees)} |", "|---|" + "---|" * n] + [f"| {k} | {' | '.join(fmt(k, x) for x in xs)} |" for k, xs in ratios.items()]
-    note_banque = "\n\nLiquidité, endettement et goodwill ne sont pas évalués : ils n'ont pas le même sens pour un établissement financier." if banque else ""
+    note_banque = "\n\nAutonomie financière, trésorerie, liquidité, endettement et goodwill ne sont pas évalués : ils n'ont pas le même sens pour un établissement financier." if banque else ""
     al = "\n".join(f"- {a}" for a in A) if A else "- aucune alerte sur les règles appliquées"
     pour_modele = f"SOLIDITÉ COMPTABLE : {solidite}\n\nCHIFFRES :\n" + "\n".join(chiffres) + "\n\nRATIOS CALCULÉS :\n" + "\n".join(rat) + f"\n\nALERTES :\n{al}"
     md = "## Ratios (calculés par programme, sans IA)\n\n" + "\n".join(rat) + note_banque + f"\n\n## Alertes comptables\n\n{al}\n\nRègles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest."
@@ -84,6 +85,6 @@ def reperes(src):
         if xs and xs[0] is not None:
             var = f" ({xs[0] / xs[1] - 1:+.1%} sur un an)".replace(".", ",") if len(xs) > 1 and xs[1] else ""
             L.append(f"{label} {annees[0]} : {xs[0]:,.0f}".replace(",", " ") + f" millions{var}.")
-    for nom, label in (("Chiffre d'affaires", "Chiffre d'affaires"), ("Résultat net", "Résultat net"), ("EBITDA", "EBITDA"), ("Dette nette", "Dette nette"), ("Free cash flow", "Free cash flow")):
-        serie(nom, label)
+    for nom in ("Chiffre d'affaires", "Résultat net") + (() if secteur == "Financial Services" else ("EBITDA", "Dette nette", "Free cash flow")):
+        serie(nom, nom)
     return L
