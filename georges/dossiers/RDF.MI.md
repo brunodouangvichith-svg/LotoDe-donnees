@@ -1,0 +1,72 @@
+# Redelfi S.p.A. (RDF.MI)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Utilities
+- Industrie : Utilities - Renewable
+- Pays : Italy
+- Devise : EUR
+- Capitalisation : 119,699,168
+- PER (12 mois) : 15.81818
+- PER (prévu) : 11.227979
+- Cours / valeur comptable : 5.9555044
+- Marge nette : 470.3%
+- Marge opérationnelle : 932.0%
+- ROE : 17.8%
+- Dette / capitaux propres (%) : 62.095
+- Liquidité générale : 3.964
+- Rendement du dividende (%) : 0.0
+- Bêta : 0.6
+- Plus haut 52 sem. : 13.54
+- Plus bas 52 sem. : 9.42
+
+## Activité (Yahoo Finance)
+
+Redelfi S.p.A., together with its subsidiaries, operates as an ESG management company in Italy, the United States, and Switzerland. The company engages in the development of battery energy storage systems and data centers. It is also involved in the technology consultancy; electricity production and energy consultancy; sub-holding equity investments; reforestation; software development; energy storage and sales system; and property business. The company was founded in 2008 and is headquartered in Genoa, Italy.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1 | 3 | 3 | 3 |
+| Marge brute | n/d | 12 | 7 | 3 |
+| Résultat opérationnel | n/d | 8 | 5 | 1 |
+| EBITDA | n/d | 10 | 5 | 2 |
+| Résultat net | n/d | 3 | 2 | 0 |
+| Total actif | n/d | 75 | 25 | 13 |
+| Actif courant | n/d | 46 | 13 | 5 |
+| Passif courant | n/d | 22 | 5 | 2 |
+| Capitaux propres | n/d | 18 | 11 | 9 |
+| Dette brute | n/d | 29 | 8 | 2 |
+| Dette nette | n/d | 23 | 5 | 0 |
+| Trésorerie | n/d | 6 | 3 | 1 |
+| Goodwill | n/d | 2 | 2 | 1 |
+| Flux d'exploitation | n/d | 2 | 1 | -1 |
+| Free cash flow | n/d | -13 | -2 | -2 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | n/d | 384.8% | 239.4% | 91.9% |
+| Marge opérationnelle | n/d | 252.3% | 161.5% | 41.5% |
+| Marge nette | n/d | 93.1% | 78.3% | 8.6% |
+| ROE | n/d | 15.8% | 20.1% | 3.0% |
+| Croissance du CA | -54.1% | 8.8% | -6.0% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- aucune
+
+## Recherche web : secteur et parts de marché
+
+- Redelfi SpA (RDF) Peers & Similar Stocks Comparison  ADVFN : Redelfi SpA (RDF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/RDF/peers-comparison)
+- Redelfi S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z: (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-203230104/secteur-notations/)
+- Redelfi S.p.A. : Comparaison Sectorielle (Services de ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z:FRA (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-139374437/secteur-consensus/)
+- Redelfi SpA (RDF) Comparaison des Pairs et Actions Similaires ... : Redelfi SpA (RDF) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/RDF/comparaison-des-pairs)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

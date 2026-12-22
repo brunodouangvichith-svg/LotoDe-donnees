@@ -55,11 +55,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Banco BPM - Wikipedia : Banco BPM S.p.A. is an Italian bank that commenced operations on 1 January 2017, by the merger (approved by the board of directors on 24 May 2016) of Banco Popolare and Banca Popolare di Milano (BPM). (https://en.wikipedia.org/wiki/Banco_BPM)
+- Banco BPM SPA (PK) (BNNCY) Comparaison des Concurrents ... : Banco BPM SPA (PK) (BNNCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BNNCY/concurrents)
+- Banco BPM S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banco BPM S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BPM: (https://www.zonebourse.com/cours/action/BANCO-BPM-S-P-A-37387226/secteur-notations/)
+- Investor Relations - Banco BPM Group : Nov 30, 2026 · Visit the Banco BPM Group's official website and find out more about investor relations. (https://gruppo.bancobpm.it/en/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
 - Balance Sheets and Reports - Investor relations - Banco BPM : Jun 30, 2026 · Visit the Banco BPM Group's official website and find out more about financial statements and reports. (https://gruppo.bancobpm.it/en/investor-relations/balance-sheets-and-reports/)
-- Investor Relations - Banco BPM Group : Nov 30, 2026 · Dedicated to relations with the financial community, in particular analysts and institutional investors, Investor Relations is the area where it is possible to consult and obtain current and past information on the Banco BPM Group. (https://gruppo.bancobpm.it/en/investor-relations/)
-- Résultats entreprise BANCO BPM, chiffre d'affaires (CA) et ... : Consultez les données financières de BANCO BPM BNCZF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kBNCZF/)
-- Présentation des résultats du groupe - Groupe BPCE : Nov 3, 2026 · Vous pouvez retrouver sur cette page les résultats financiers annuels, semestriels et trimestriels du Groupe BPCE depuis l'année 2010. (https://www.groupebpce.com/investisseurs/resultats-et-publications/presentation-des-resultats/)
+- Financial Data - Investor relations Banco BPM Group : Visit the Banco BPM Group's official website and find out more about financial data. (https://gruppo.bancobpm.it/en/investor-relations/financial-data/)
+- Résultats entreprise BANCO BPM, chiffre d'affaires (CA) et ... : Consultez les données financières de BANCO BPM BPM XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1zBPM/)
+- Banco BPM - Rapports annuels - CompaniesMarketCap.com : Banco BPM S.p.A. est une banque italienne basée à Milan et à Vérone. Elle sert particuliers, entreprises et clients privés via un réseau d'agences concentré dans le nord de l'Italie. Elle propose aussi la banque d'investissement via Banca Akros, l'as (https://companiesmarketcap.com/fr/banco-bpm/rapports-annuels/)

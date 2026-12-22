@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Competitive position and Outlook - VINCI : Concessions Outlook Activity in VINCI Concessions’ business lines is expected to continue growing in 2026, thanks to unabated demand for mobility worldwide. VINCI Airports In the airport sector, traffic should continue growing slightly overall, track (https://www.vinci.com/en/finance/investors/financial-information/competitive-position-and-outlook)
+- Positionnement sectoriel et perspectives - VINCI : Positionnement sectoriel VINCI Construction Réseaux de spécialité Soletanche Freyssinet, leader mondial du génie civil spécialisé avec des activités dans plus de 100 pays dans le monde, est présent sur un marché très fragmenté. Parmi ses concurrents  (https://www.vinci.com/finances/investisseurs/information-financiere/positionnement-sectoriel-et-perspectives)
+- Vinci SA Peers & Key Competitors - GlobalData : Discover information and data insights on Vinci SA key competitors and market peers. (https://www.globaldata.com/company-profile/vinci-sa/competitors/)
+- Top Vinci Competitors and Alternatives  Craft.co : Vinci's main competitors include Astaris, Eiffage, Budimex and Power Construction Corporation of China. Compare Vinci to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/vinci/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats et chiffres clés - VINCI : Dec 2, 2024 · Historique des résultats Découvrez ici l'historique des résultats annuels, semestriels et les informations trimestrielles du groupe VINCI. (https://www.vinci.com/finances/resultats-et-chiffres-cles)
-- Vinci : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Vinci : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vinci-FR0000125486-comptes.html)
-- Résultats entreprise VINCI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VINCI DG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPDG/)
-- Vinci (DG) : chiffre d’affaires et résultats 2021–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Vinci sur les exercices 2021–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. (https://www.getinvestiq.com/fr/companies/vinci)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

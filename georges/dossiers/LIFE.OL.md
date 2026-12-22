@@ -1,0 +1,76 @@
+# Lifecare ASA (LIFE.OL)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Healthcare
+- Industrie : Medical Devices
+- Pays : Norway
+- Effectif : 22
+- Devise : NOK
+- Capitalisation : 129,108,280
+- PER (prévu) : -1.7647059
+- Cours / valeur comptable : 2.6086957
+- Marge nette : 0.0%
+- Marge opérationnelle : -811.2%
+- ROE : -301.0%
+- Dette / capitaux propres (%) : 17.475
+- Liquidité générale : 3.821
+- Rendement du dividende (%) : 0.0
+- Bêta : -0.642
+- Plus haut 52 sem. : 4.43
+- Plus bas 52 sem. : 0.27
+
+## Activité (Yahoo Finance)
+
+Lifecare ASA, together with its subsidiaries, operates as a medical sensor company that develops technology for sensing and monitoring of various body analytes in Norway and United Kingdom. The company develops Sencell, a 3D printed nano-sensor for monitoring glucose levels in patients with diabetes and for veterinary applications; as well as medical devices that remove subdermal implants. Lifecare ASA was founded in 2006 and is headquartered in Bergen, Norway.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 2 | 4 | 7 |
+| Résultat opérationnel | -130 | -85 | -35 | -17 |
+| EBITDA | -110 | -68 | -32 | -15 |
+| Résultat net | -120 | -72 | -35 | -17 |
+| Total actif | 95 | 113 | 86 | 75 |
+| Actif courant | 22 | 75 | 64 | 55 |
+| Passif courant | 84 | 29 | 11 | 10 |
+| Capitaux propres | -27 | 74 | 66 | 56 |
+| Dette brute | 97 | 11 | 6 | 8 |
+| Dette nette | 47 | n/d | n/d | n/d |
+| Trésorerie | 5 | 61 | 48 | 48 |
+| Goodwill | 7 | 7 | 7 | 7 |
+| Flux d'exploitation | -110 | -66 | -37 | -18 |
+| Free cash flow | -117 | -78 | -39 | -24 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge opérationnelle | -116035.7% | -3420.0% | -829.4% | -249.4% |
+| Marge nette | -106708.0% | -2894.6% | -827.3% | -253.8% |
+| ROE | 438.8% | -96.8% | -53.1% | -30.5% |
+| Croissance du CA | -95.5% | -41.8% | -37.1% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-06-25 · Simply Wall St. · Lifecare (OB:LIFE) Stock Draws Fresh Price Target Split After Analyst Model Revisions
+- 2026-06-10 · Simply Wall St. · How The Lifecare (OB:LIFE) Story Is Shifting As NOK30 Targets Meet Execution Risks
+- 2026-05-26 · Simply Wall St. · How The Lifecare (OB:LIFE) Investment Story Is Resetting After The Latest Valuation Cut
+- 2026-03-22 · Simply Wall St. · How Lifecare (OB:LIFE) Narrative Is Shifting As Valuation Holds And Assumptions Reset
+
+## Recherche web : secteur et parts de marché
+
+- Lifecare ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Lifecare ASA Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles LIFE O:STO (https://www.zonebourse.com/cours/action/LIFECARE-ASA-177440765/secteur-valorisation/)
+- Lifecare ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Lifecare ASA (LIFE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LIFECARE-ASA-44644729/finances-segments/)
+- Analyse & Aperçu des parts de marché de Lifecare  Similarweb : Voir les performances de Lifecare en avril 2024, analyser l'état des actions et la situation financière de Lifecare, découvrir les principaux concurrents de Lifecare, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lifecare.com.au/)
+- Lifecare: Reports and Presentations : Reports & presentations LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
+
+## Recherche web : résultats et perspectives
+
+- Lifecare: Reports and Presentations : Reports & presentations LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
+- Lifecare ASA Annual Report 2025 – Lifecare : Mar 24, 2026 · Lifecare ASA has today released its 2025 Annual Report, providing insights into Lifecare’s business strategy, key milestones, and next steps toward obtaining CE certification for its glucose sensor for use in the human market. (https://lifecare.no/mfn_news/lifecare-asa-annual-report-2025/)
+- Lifecare ASA (LFC0) Chiffre d'affaires - Investing.com : Nov 19, 2026 · Le chiffre d'affaires de Lifecare pour les douze derniers mois est de 692,493 mille. Consulter tendances, graphiques du Chiffre d'affaires de Lifecare ASA et plus. (https://fr.investing.com/pro/DB:LFC0/explorer/total_rev)
+- Lifecare ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Lifecare ASA is a clinical-stage medical sensor company specializing in the development of nanotechnology for medical applications. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years o (https://financialfilings.com/companies/lifecare/)
