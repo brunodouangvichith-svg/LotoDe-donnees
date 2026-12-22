@@ -84,7 +84,12 @@ def dossier(ticker):
     L += ["", "## Recherche web : résultats et perspectives", ""] + web(f"{nom} résultats annuels chiffre d'affaires perspectives")
     return nom, info.get("sector") or "", "\n".join(L) + "\n"
 
-def un(ticker):
+BUDGET = float(os.environ.get("BUDGET_MIN", 32)) * 60  # secondes : au-delà, les valeurs restantes sont sautées (leur dossier de la semaine précédente reste en place)
+SAUTE = "temps épuisé"
+
+def un(ticker, fin=None):
+    if fin and time.time() > fin:
+        return ticker, None, SAUTE
     for essai in range(3):  # Yahoo renvoie parfois une erreur passagère
         try:
             return ticker, dossier(ticker), None
@@ -121,13 +126,16 @@ if __name__ == "__main__":
     tous = sorted(set(VEILLE) | set(euronext))
     tickers = args or (tous[part[0]::part[1]] if part else tous)
     with ThreadPoolExecutor(2) as ex:  # 2 fils : assez pour Yahoo sans se faire bloquer
-        res = list(ex.map(un, tickers))
-    echecs = [(t, e) for t, d, e in res if d is None]
-    if len(echecs) > len(res) / 2:  # panne ou blocage : on ne touche à aucun dossier existant
-        sys.exit(f"{len(echecs)} échecs sur {len(res)} : abandon sans rien écrire")
+        fin = time.time() + BUDGET
+        res = list(ex.map(lambda t: un(t, fin), tickers))
+    sautes = [t for t, d, e in res if e == SAUTE]
+    echecs = [(t, e) for t, d, e in res if d is None and e != SAUTE]
+    faits = len(res) - len(sautes)
+    if faits and len(echecs) > faits / 2:  # panne ou blocage : on ne touche à aucun dossier existant
+        sys.exit(f"{len(echecs)} échecs sur {faits} : abandon sans rien écrire")
     for t, d, e in res:
         if d:
             open(os.path.join(SORTIE, sur(t) + ".md"), "w", encoding="utf-8").write(d[2])
     if not args and not part:
         indexe()
-    print(f"{len(res) - len(echecs)} dossiers écrits, {len(echecs)} échecs : {echecs}")
+    print(f"{faits - len(echecs)} dossiers écrits, {len(echecs)} échecs : {echecs}, {len(sautes)} sautés faute de temps : {sautes}")
