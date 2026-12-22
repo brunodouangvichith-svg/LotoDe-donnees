@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Heineken Holding NV (QX) (HKHHY) Comparaison des Concurrents ... : Heineken Holding NV (QX) (HKHHY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/HKHHY/concurrents)
+- Who are Heineken’s Competitors in Food & Beverage Industry? : Dec 10, 2025 · Discover Heineken's top 10 rivals. See how giants like AB InBev and Carlsberg are challenging the Dutch brewer's global dominance. (https://thebrandhopper.com/brand/who-are-heinekens-competitors-in-food-beverage-industry/)
+- Heineken NV Peers & Key Competitors - GlobalData : Discover information and data insights on Heineken NV's key competitors and market peers. Heineken NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/heineken-nv/competitors/)
+- Top Heineken Competitors and Alternatives  Craft.co : Heineken's main competitors include AB InBev, Molson Coors, Diageo, Hopworks Urban Brewery, Societe Commerciale de Brasserie, Greene King and Constellation Brands. Compare Heineken to its competitors by revenue, employee growth and other metrics at C (https://craft.co/heineken/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- HEINEKEN HOLDING N.V. REPORTS 2025 FULL YEAR RESULTS  Heineken Holding N.V. : Heineken^® volume grew 2.7%, global brands volume grew 1.9%. Net revenue grew 1.6%, net revenue per hectolitre up 3.8%. 
-- HEINEKEN HOLDING N.V. REPORTS 2025 FULL YEAR RESULTS : February 11, 2026 - Heineken® volume grew 2.7%, global brands volume grew 1.9%. Net revenue grew 1.6%, net revenue per hectolitre up 3.8%. 
-- Heineken Holding N.V. reports 2024 full year results  Heineken Holding N.V. : Revenue €35,955 million · Net revenue (beia) 5.0% organic growth, per hectolitre 3.5% · Beer volume 1.6% organic growth; Heineken^® volume up 8.8% 
-- HEINEKEN HOLDING N.V. REPORTS 2025 FULL YEAR RESULTS – Company Announcement - FT.com : February 11, 2026 - Heineken^® volume grew 2.7%, global brands volume grew 1.9%. Net revenue grew 1.6%, net revenue per hectolitre up 3.8%. 
+- Our 2025 Annual Report the HEINEKEN Company : Feb 11, 2026 · 2023 combined financial and sustainability annual report of the HEINEKEN company where we summarize our progress against our strategy in 2023. (https://www.theheinekencompany.com/our-company/2025-results)
+- Heineken : comptes, chiffre d'affaires, résultat net et bilan : 23 hours ago · Retrouvez les comptes consolidés IFRS d'Heineken : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/heineken-NL0000009165-comptes.html)
+- Heineken Holding N.V. 2025 Full Year Results : Against this backdrop, HEINEKEN delivered strong financial results in many of its important growth markets. Vietnam, Myanmar, China, South Africa, and Ethiopia all recorded excellent growth, supported by disciplined execution and sustained investment (https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-02/heineken-holding-nv-2025-full-year-results.pdf)
+- Comptes et résultats Heineken Holding : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Heineken Holding : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/heineken-holding-NL0000008977-comptes.html)

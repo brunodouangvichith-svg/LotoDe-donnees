@@ -61,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Best Observe Medical ASA Alternatives & Competitors (2026) : Observe Medical ASA operates in digital health and serves businesses in Oslo, Norway. Below is a curated list of companies that buyers most often evaluate alongside Observe Medical ASA, with quick access to revenue, team size, location and links to d (https://compworth.com/company/observe-medical-asa/alternatives)
-- Secteur Observe Medical ASA Nasdaq Stockholm : Comparaison sectorielle Observe Medical ASA Equipement, fournitures et distribution médicale - Autres (Santé) - Performances sectorielles OBSRVO:STO (https://www.zonebourse.com/cours/action/OBSERVE-MEDICAL-ASA-75581715/secteur/)
-- Investor relations - Observe Medical ASA (OBSRV) : 5 days ago · Investor relations for Observe Medical ASA (Euronext Expand Oslo: OBSRV): reports, presentations, financial calendar, share data and IR contacts. (https://observemedical.com/investors)
+- Best Observe Medical ASA Alternatives & Competitors (2026) : Below is a curated list of companies that buyers most often evaluate alongside Observe Medical ASA, with quick access to revenue, team size, location and links to detailed comparison pages. (https://compworth.com/company/observe-medical-asa/alternatives)
+- Secteur Observe Medical ASA Nasdaq Stockholm : Comparaison sectorielle Observe Medical ASA Equipement, fournitures et distribution médicale - Autres (Santé) - Performances sectorielles OBSRVO.STO (https://www.zonebourse.com/cours/action/OBSERVE-MEDICAL-ASA-75581715/secteur/)
 - Closed-System Urine Output Monitoring  Observe Medical : Observe Medical develops CE-marked closed-system urine meters for hourly diuresis monitoring in intensive care. Explore the UnoMeter range. (https://observemedical.com/)
+- Investor relations - Observe Medical ASA (OBSRV) : 5 days ago · Investor relations for Observe Medical ASA (Euronext Expand Oslo: OBSRV): reports, presentations, financial calendar, share data and IR contacts. (https://observemedical.com/investors)
 
 ## Recherche web : résultats et perspectives
 
-- Investor relations - Observe Medical ASA (OBSRV) : 5 days ago · Investor relations for Observe Medical ASA (Euronext Expand Oslo: OBSRV): reports, presentations, financial calendar, share data and IR contacts. (https://observemedical.com/investors)
-- Observe Medical ASA (OSL:OBSRV) Revenue - Stock Analysis : 4 days ago · Observe Medical ASA had revenue of 14.65M NOK in the half year ending June 30, 2026, with 22.31% growth. This brings the company's total for the last twelve months to 22.14M, up 32.12% year-over-year. In the year 2025, Observe Medical AS (https://stockanalysis.com/quote/osl/OBSRV/revenue/)
-- Le chiffre d'affaires annuel d'Observe Medical atteint 18,8 ... : Feb 27, 2026 · Observe Medical ASA est une société de technologie médicale basée en Norvège qui développe, commercialise et vend des produits de technologie médicale pour le marché mondial. (https://www.zonebourse.com/actualite-bourse/le-chiffre-d-affaires-annuel-d-observe-medical-atteint-18-8-millions-de-nok-ce7e5cded080f424)
-- Observe Medical 2026 filings — annual reports & disclosures : All 57 regulatory filings released by Observe Medical in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/observe-medical/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

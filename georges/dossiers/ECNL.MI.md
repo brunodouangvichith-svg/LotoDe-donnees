@@ -63,14 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Aquafil S.p.A ... : Voir les performances de Aquafil S.p.A en novembre 2026, analyser l'état des actions et la situation financière de Aquafil S.p.A, découvrir les principaux concurrents de Aquafil S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/aquafil.com/)
-- Aquafil S.p.A. (ECNLF) Stock Competitors & Similar Stocks ...Aquafil S.p.A. : Comparaison Sectorielle de la Valorisation : Aquafil S.p.A. (ECNLF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Aquafil S.p.A. Tissus synthétiques (Consommation cyclique) - Per (https://seekingalpha.com/symbol/ECNLF/peers/comparison)
-- Aquafil S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Aquafil S.p.A. Tissus synthétiques (Consommation cyclique) - Performances sectorielles ECNLF: (https://www.zonebourse.com/cours/action/AQUAFIL-S-P-A-145141909/secteur-valorisation/)
-- Aquafil SpA (ECNLF) Competitors 2025 - GuruFocus : Compare Aquafil SpA (ECNLF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/ECNLF/analysis)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports  Aquafil Investor Relations : Welcome in Aquafil Investor Relations sections: here you can find all the details about Financial Reports (https://www.aquafil.com/investor-relations/financial-reports/)
 - Results and Presentations  Aquafil Investor Relations : Welcome in Aquafil Investor Relations sections: here you can find all the details about Results and Presentations (https://www.aquafil.com/investor-relations/results-and-presentations/)
+- Financial Reports  Aquafil Investor Relations : Welcome in Aquafil Investor Relations sections: here you can find all the details about Financial Reports (https://www.aquafil.com/investor-relations/financial-reports/)
 - Résultats entreprise AQUAFIL, chiffre d'affaires (CA) et ... : Consultez les données financières de AQUAFIL ECNL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gECNL/)
 - Aquafil 2026 filings — annual reports & disclosures : All 75 regulatory filings released by Aquafil in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aquafil/2026/)

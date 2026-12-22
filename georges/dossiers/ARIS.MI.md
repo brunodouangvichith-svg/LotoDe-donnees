@@ -68,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Ariston Holding NV (ARIS) Publicly Disclosed Competitors ... : Ariston Holding NV (ARIS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ARIS/competitors)
+- Ariston Holding N.V. (ARSTY) Stock Competitors & Similar ... : Ariston Holding N.V. (ARSTY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ARSTY/peers/comparison)
 - Analyse & Aperçu des parts de marché de Ariston Group ... : Voir les performances de Ariston Group en janvier 2026, analyser l'état des actions et la situation financière de Ariston Group, découvrir les principaux concurrents de Ariston Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/aristongroup.com/)
-- Ariston Holding NV (PK) (ARSTY) Publicly Disclosed ... - ADVFN : Ariston Holding NV (PK) (ARSTY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/ARSTY/competitors)
-- Ariston Holding NV (ARIS) Peers & Similar Stocks Comparison ... : Ariston Holding NV (ARIS) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/ARIS/peers-comparison)
+- Ariston Holding NV (ARIS) Peers & Similar Stocks Comparison ... : The main peers of Ariston Holding NV (ARIS) are Carel Industries S.p.A., NIBE Industrier AB (publ), LU-VE S.p.A., Systemair AB (publ) and A. O. Smith Corporation. (https://www.advfn.com/stock-market/BIT/ARIS/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Annual and Interim Reports - Ariston Group : Mar 3, 2026 · Access Ariston Group's annual and interim reports for detailed insights into our financial health and business performance. Explore now. (https://www.aristongroup.com/en/investors/investor-relations/annual-interim-reports)
 - Investors Relations  Ariston Group : Investor Relations: Find key investor information, financial reports, and Ariston Group's latest updates for our stakeholders. Visit now. (https://www.aristongroup.com/en/investors/investor-relations)
 - Ariston Holding - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏭 Fabrication Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/ariston-holding/rapports-annuels/)
-- Ariston Holding N.V. Investor Relations — Annual Reports ... : Dec 31, 2025 · Ariston Holding N.V. is a global company specializing in thermal comfort solutions. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/ariston-holding/)
+- Ariston Holding N.V. Investor Relations — Annual Reports ... : Dec 31, 2025 · Ariston Holding N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ariston-holding/)

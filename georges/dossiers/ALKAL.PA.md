@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Kalray - Wikipedia : Kalray is a French fabless semiconductor company headquartered in Montbonnot, France. Kalray was founded in 2008 as a spin-off of CEA French lab, with investors such as Renault–Nissan–Mitsubishi Alliance, Safran, NXP Semiconductors, CEA and Bpifrance (https://en.wikipedia.org/wiki/Kalray)
+- Kalray — Wikipédia : La société développe des processeurs, logiciels et cartes d'acquisition spécialisés dans le traitement de grandes quantités d'informations dans le domaine de l'acquisition vidéo et du traitement des images vidéo. (https://fr.wikipedia.org/wiki/Kalray)
+- Meilleures alternatives et concurrents de 10 Kalray en ... - G2 : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment Kalray se compare à la concurrence et trouver le meilleur produit p (https://www.g2.com/fr/products/kalray/competitors/alternatives)
+- KALRAY Cours Action ALKAL, Cotation Bourse Euronext Paris ... : Le cours de l'action KALRAY ALKAL en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALKAL/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Kalray : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Kalray : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kalray-FR0010722819-comptes.html)
 - Communiqués Financiers - Kalray : Communiqués de presse Recevez gratuitement par email toute l'information financière de Kalray en vous inscrivant ici. (https://www.kalrayinc.com/fr/information-investisseurs/communiques-financiers/)
-- Financial documents - Kalray : Rapport sur le gouvernement d'entreprise (French version only) 30/04/2026 18:00 PDF (595Ko) Rapport du commissaire aux comptes sur les comptes annuels (French version only) 30/04/2026 18:00 PDF (4.01Mo) Rapport du commissaire aux comptes sur les comp (https://www.kalrayinc.com/investors-information/financial-documents/)
-- Kalray 2026 filings — annual reports & disclosures : All 44 regulatory filings released by Kalray in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kalray/2026/)
+- Financial documents - Kalray : Financial documents Subscribe to all Kalray financial information by registering here. Please note that some documents are only available in French. We invite you to visit the French version of the site if you have not found the document you were loo (https://www.kalrayinc.com/investors-information/financial-documents/)
+- Kalray confirme ses perspectives financières 2026 - Boursier.com : Sep 24, 2026 · (Boursier.com) — La société grenobloise Kalray réalise, au 1er semestre 2026, un chiffre d'affaires consolidé de 8,5 millions d'euros contre 5,36 ME au 1er semestre 2025 à périmètre... (https://www.boursier.com/actions/actualites/news/kalray-confirme-ses-perspectives-financieres-2026-994528.html)

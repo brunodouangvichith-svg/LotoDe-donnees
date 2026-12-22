@@ -62,14 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Dexelance SpA (DEX) Peers & Similar Stocks Comparison  ADVFN : Dexelance SpA (DEX) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/DEX/peers-comparison)
 - Homepage  Dexelance : Nov 11, 2026 · Dexelance is an industrial group, one of Italy’s leading companies in the design, lighting and high-quality furniture sectors. (https://www.dexelance.com/en/)
-- Dexelance S.p.A. Research & Ratings  DEX  Barron's : Dexelance S.p.A. research and ratings by Barron's. View DEX revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/dex/research-ratings?countrycode=it)
-- Société DEXELANCE FRANCE : Chiffre d'affaires, statuts ... : Jul 28, 2016 · DEXELANCE FRANCE à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/dexelance-france-821935418)
-- DEX  Dexelance S.p.A. Stock Overview (Italy: Milan)  Barron's : Complete Dexelance S.p.A. stock information by Barron's. View real-time DEX stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/dex?countrycode=it)
+- Dexelance SpA Compare against Competitors - Investing.com : Compare Dexelance SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:DEX/compare)
+- Dexelance S.p.A. Research & Ratings  DEX  Barron's : Dexelance engages in the development and promotion of Italian designs in the furniture and furnishings sector. It operates through four strategic business areas: Furniture, Lighting, Luxury... (https://www.barrons.com/market-data/stocks/dex/research-ratings?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- DEXELANCE S.p.A. : Dec 31, 2025 · The Dexelance Group ended 2025 with a full revenue of EUR 372.7 million, representing 15% growth compared with the previous year, driven by the acquisition of Mohd, a ‘Made in Italy’ brand of excellence that operates globally through a (https://dexelance.com/wp-content/uploads/Annual-Financial-Report-as-at-31-December-2025.pdf)
-- Dexelance S.p.A. 2026 filings — annual reports & disclosures : All 98 regulatory filings released by Dexelance S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/dexelance/2026/)
-- Société DEXELANCE FRANCE : Chiffre d'affaires, statuts ... : Jul 28, 2016 · DEXELANCE FRANCE à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/dexelance-france-821935418)
-- Résultats entreprise DEXELANCE, chiffre d'affaires (CA) et ... : Consultez les données financières de DEXELANCE DEX MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDEX/)
+- recherche indisponible (No results found.)

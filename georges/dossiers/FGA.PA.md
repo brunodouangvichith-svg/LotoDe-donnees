@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Figeac Aero - Wikipedia : Figeac Aero is a company specializing in the subcontracting of aeronautical equipment. 2 By 2023, it is the leading European subcontractor in the sector. 3 (https://en.wikipedia.org/wiki/Figeac_Aero)
-- Figeac Aero — Wikipédia : Figeac Aero est une entreprise spécialisée dans la sous-traitance d'équipements aéronautiques 2 siégeant à Figeac dans le département du Lot en France. (https://fr.wikipedia.org/wiki/Figeac_Aero)
+- Figeac Aero - Wikipedia : 1994: Figeac Aero acquires MTI, a specialist of sheet metal work, mechanical welding, and large part machining. The group also becomes the first aerospace sub-contractor to use speed machining. (https://en.wikipedia.org/wiki/Figeac_Aero)
 - Figeac Aero – Le partenaire des grands industriels de l ... : Figeac Aero, le partenaire des grands industriels de l’aéronautique : l’excellence industrielle pour les pièces élémentaires et les sous-ensembles. (https://www.figeac-aero.com/fr)
-- Société FIGEAC AERO : Chiffre d'affaires, statuts, extrait d ... : FIGEAC AERO à FIGEAC (46100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/figeac-aero-349357343)
+- Société FIGEAC AERO : Chiffre d'affaires, statuts, extrait d ... : Description : FIGEAC AERO Société anonyme au capital de 4.967.165,28 euros Siège social : ZI de l'Aiguille - 46100 FIGEAC 349 357 343 RCS CAHORS Suivant délibérations du Conseil d'Administration du 20 décembre 2023, est pris acte de la démission de s (https://www.pappers.fr/entreprise/figeac-aero-349357343)
+- Les marques concurrente de Figeac Aero : La marque Figeac Aero, fondée en 1989 (France), fait partie de notre Top 50 Croissance Web Aérospatial et Défense, a 3 marques sœurs et 2173 marques concurrentes. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-figeac-aero-40000006390-fr0011665280/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Documents and Publications - Figeac Aero : Sep 12, 2026 · Figeac Aero documents and publications: annual and half-yearly reports, slide presentations, prospectus and other publications. (https://www.figeac-aero.com/en/categorie/investor-relations/documents-and-publications)
-- Documents et Publications - Figeac Aero : Nov 18, 2026 · Documents et publications de Figeac Aero : rapports annuels et semestriels, diaporamas de présentation, prospectus et autres publications. (https://www.figeac-aero.com/fr/categorie/espace-investisseurs/documents-et-publications)
+- Résultats annuels 2024/25  Figeac Aero : Jun 10, 2025 · Fr Résultats annuels 2024/25 Résultats annuels 2024/25 Date Mardi 10 juin 2025 - 12:00 Mois de l'évenement (https://www.figeac-aero.com/fr/resultats-annuels-202425)
 - Société FIGEAC AERO : Chiffre d'affaires, statuts, extrait d ... : FIGEAC AERO à FIGEAC (46100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/figeac-aero-349357343)
-- Société FIGEAC AERO à FIGEAC (46100). Chiffre d'affaires ... : FIGEAC AERO à FIGEAC (46100). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 349357343 (https://www.societe.com/societe/figeac-aero-349357343.html)
+- Société FIGEAC AERO à FIGEAC (46100). Chiffre d'affaires ... : Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. Bilan, annexes, rapport de gestions, rapport du CAC… Changement relatif à l'objet social - CHANGEMENT D'UN  (https://www.societe.com/societe/figeac-aero-349357343.html)

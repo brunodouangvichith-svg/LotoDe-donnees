@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- CIR S.p.A. - Compagnie Industriali Riunite Stock (CIR ... : Mar 14, 1994 · CIR SpA - Compagnie Industriali Riunite, formerly known as Cofide Gruppo de Benedetti SpA, is an Italy-based holding company mainly active in the healthcare and in the automotive part manufacturing industries. It operates through its s (https://www.marketscreener.com/quote/stock/CIR-S-P-A-COMPAGNIE-INDUS-69564/)
+- CIR S.p.A. - Compagnie Industriali Riunite : Comparaison ... : Comparaison sectorielle CIR S.p.A. - Compagnie Industriali Riunite Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles CIR:BIT (https://ch.zonebourse.com/cours/action/CIR-S-P-A-COMPAGNIE-INDUS-69564/secteur-notations/)
+- CIR Group - Products, Competitors, Financials, Employees ... : CIR Group, also known as Compagnie Industriali Riunite, operates in the healthcare and automotive components sectors. Use the CB Insights Platform to explore CIR Group's full profile. (https://www.cbinsights.com/company/cir-group)
+- Financial reports – CIR : This page includes the annual financial reports, half-year financial reports and quarterly financial updates published by CIR from 2012 and the KOS annual reports from 2017. (https://www.cirgroup.it/en/financial-reports/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports – CIR : This page includes the annual financial reports, half-year financial reports and quarterly financial updates published by CIR from 2012 and the KOS annual reports from 2017. (https://www.cirgroup.it/en/financial-reports/)
+- CIR: results for 2024 : Mar 14, 2025 · In 2024, CIR achieved a strong improvement in the results of all the businesses comprising the group and completed extraordinary asset realization transactions that created significant value. (https://www.cirgroup.it/en/press-releases/cir-results-for-2024/)
+- CIR S.p.A. - Compagnie Industriali Riunite: Financial Data ... : 10 hours ago · CIR S.p.A. - Compagnie Industriali Riunite: Forcasts, revenue, earnings, analysts expectations, ratios for CIR S.p.A. - Compagnie Industriali Riunite Stock  CIR  IT0000070786 (https://www.marketscreener.com/quote/stock/CIR-S-P-A-COMPAGNIE-INDUS-69564/finances/)
+- CIR S.p.A. - Compagnie Industriali Riunite, CIR:MIL profile ... : 23 hours ago · CIR S.p.A. - Compagnie Industriali Riunite (CIR:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CIR:MIL)

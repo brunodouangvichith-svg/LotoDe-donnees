@@ -57,14 +57,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- SCOR SE - Wikipedia : SCOR SE is a French 2 tier 1 reinsurance company providing Property and Casualty (P&C) and Life reinsurance. It is one of the leading reinsurers in the world. Created in 1970 with the backing of the French government, its original name was Société Co (https://en.wikipedia.org/wiki/SCOR_SE)
-- Les marques concurrente de SCOR : La marque SCOR, fondée en 1970 (France), a 32 marques sœurs et 330 marques concurrentes. SCOR appartient à SCOR SE, cotée à la bourse de Paris. Le code ISIN de SCOR SE (numéro mondial de société cotée) est FR0010411983. Le secteur de SCOR est Assuran (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-scor-20263277600-fr0010411983/marques-concurrentes/)
-- SCOR's Market share relative to its competitors, as of Q3 2026 : Apr 7, 2026 · Comscore Inc 's Q3 2026 quarter and 12 months market share, relative to the SCOR's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=SCOR)
-- Scor SE (SDRC) Comparaison des Concurrents Déclarés ... : Scor SE (SDRC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/SDRC/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Informations financières - SCOR : Retrouvez l’ensemble des documents consacrés aux résultats financiers de SCOR, l'agenda et les contacts (https://www.scor.com/fr/informations-financieres)
-- Financial Information - SCOR : All documents related to SCOR’s financial results, the agenda and contacts (https://www.scor.com/en/financial-information)
+- Financial Information - SCOR : Key financial facts and figures. SCOR and its subsidiaries are assessed by four independent ratings agencies. (https://www.scor.com/en/financial-information)
 - Comptes et résultats SCOR : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de SCOR : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/scor-se-FR0010411983-comptes.html)
-- Société SCOR SE (562033357) : Chiffre d'affaires, statuts ... : Description : SCOR SE Société Européenne au capital de 1 413 049 879,73 euros Siège social : 5, avenue Kléber, 75016 Paris , France 562 033 357 R.C.S. Paris Comptes annuels et consolidés définitifs et affectation du résultat de l’exercice 2025 Les co (https://www.pappers.fr/entreprise/scor-se-562033357)
+- Résultats entreprise SCOR, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SCOR SCR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSCR/)

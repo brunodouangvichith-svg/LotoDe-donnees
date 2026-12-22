@@ -63,10 +63,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- SIT S.p.A Analysis & Market Share Overview  Similarweb : News & Signals from SIT S.p.A With Similarweb Sales signals alerts, you’ll receive daily updates of recognized buying signals whenever new opportunities or threats arise in your target audience. (https://www.similarweb.com/company/sitspa.it/)
-- Sit S.p.A (SIT) Publicly Disclosed Competitors Comparison  ADVFN : 22 hours ago · Sit S.p.A (SIT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/SIT/competitors)
-- SIT SpA, SIT:MIL profile - FT.com - Financial Times : 1 day ago · SIT SpA (SIT:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SIT:MIL)
-- SIT S.p.A.: Shareholders Board Members Managers and Company ... : Dec 31, 2007 · Business description: SIT S.p.A. SIT SpA is an Italy-based company engaged in the industrial machinery and equipment industry. The Company focuses on the development, production and market of security, control systems of mostly domesti (https://www.marketscreener.com/quote/stock/SIT-S-P-A-37186625/company/)
+- SIT S.p.A Analysis & Market Share Overview  Similarweb : See SIT S.p.As performance during November 2026, analyze SIT S.p.A stock status and financial standing, discover SIT S.p.As main competitors, digital footprints and more - Click here (https://www.similarweb.com/company/sitspa.it/)
+- Sit S.p.A (SIT) Publicly Disclosed Competitors Comparison  ADVFN : 23 hours ago · Sit S.p.A (SIT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/SIT/competitors)
+- SIT SpA, SIT:MIL profile - FT.com - Financial Times : 1 day ago · SIT SpA is an Italy-based company engaged in the industrial machinery and equipment industry. The Company focuses on the development, production and market of security, control systems of... (https://markets.ft.com/data/equities/tearsheet/profile?s=SIT:MIL)
+- SIT S.p.A.: Shareholders Board Members Managers and Company ... : Dec 31, 2007 · SIT SpA is an Italy-based company engaged in the industrial machinery and equipment industry. The Company focuses on the development, production and market of security, control systems of mostly domestic gas appliances, such as boilers (https://www.marketscreener.com/quote/stock/SIT-S-P-A-37186625/company/)
 
 ## Recherche web : résultats et perspectives
 

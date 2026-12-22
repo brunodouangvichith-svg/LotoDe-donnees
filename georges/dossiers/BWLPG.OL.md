@@ -61,7 +61,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top BW LPG (BWLP) Competitors 2026  MarketBeat : 22 hours ago · Is BW LPG (NYSE:BWLP) the best stock in the Oil, Gas & Consumable Fuels industry? Compare BWLP to competitors like TRMD and ECO with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/BWLP/competitors-and-alternatives/)
+- Top BW LPG (BWLP) Competitors 2026  MarketBeat : 23 hours ago · Is BW LPG (NYSE:BWLP) the best stock in the Oil, Gas & Consumable Fuels industry? Compare BWLP to competitors like TRMD and ECO with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/BWLP/competitors-and-alternatives/)
 - BW LPG Limited (BWLP) Stock Competitors & Similar Stocks ...Top BW LPG Competitors and Alternatives  Craft.coBW LPG Limi : BW LPG Limited (BWLP) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. BW LPG's main competitors include Ocean Yield, Jinhui Shipping, Saga Tankers and Frontlin (https://seekingalpha.com/symbol/BWLP/peers/comparison)
 - Top BW LPG Competitors and Alternatives  Craft.co : BW LPG's main competitors include Ocean Yield, Jinhui Shipping, Saga Tankers and Frontline. Compare BW LPG to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/bw-lpg/competitors)
 - BW LPG Limited : Comparaison Sectorielle (Pétroliers) par ... : Comparaison sectorielle BW LPG Limited Pétroliers (Energie) - Performances sectorielles 1PE: (https://www.zonebourse.com/cours/action/BW-LPG-LIMITED-50918784/secteur-consensus/)

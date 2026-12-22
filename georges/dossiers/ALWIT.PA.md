@@ -62,10 +62,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Witbe  Video service testing and monitoring on real devices : Witbe tests and monitors video services like a viewer, on real devices with no player-side instrumentation. Automate with AI and see every KPI with video proof. (http://www.witbe.net/)
-- Witbe SA, ALWIT:PAR profile - FT.com - Financial Times : Nov 27, 2026 · Witbe SA (ALWIT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALWIT:PAR)
-- Accueil - Witbe : Implanté au niveau international, le groupe compte désormais plus de 300 clients, dans 50 pays différents. Opérateurs télécom, diffuseurs et fournisseurs de contenu, tous font confiance aux robots Witbe pour vérifier la qualité d'expérience de leurs  (https://www.alwit.net/)
-- WITBE Company Profile  NANTERRE, ILE DE FRANCE  Competitors ... : Find company research, competitor information, contact details & financial data for WITBE of NANTERRE, ILE DE FRANCE. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.witbe.d9ffa008ead26f2054b5e4bd02ebd451.html)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

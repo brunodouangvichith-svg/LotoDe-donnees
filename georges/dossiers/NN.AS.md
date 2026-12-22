@@ -57,14 +57,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- NN Group - Wikipedia : NN Group N.V. is the parent company of NN Investment Partners and Nationale-Nederlanden (Dutch pronunciation: nɑ (t)ɕoːˌnaːlə ˈneːdərlɑndə (n)). Nationale-Nederlanden is one of the largest insurance and asset management companies in the Netherlands. (https://en.wikipedia.org/wiki/NN_Group)
+- NN Group - Wikipedia : In 2013, a new company, NN Group, was formed, which became the parent of the European and Japan insurance and asset management activities of ING Group, for example including Nationale-Nederlanden and NN Investment Partners. (https://en.wikipedia.org/wiki/NN_Group)
 - Analyse & Aperçu des parts de marché de NN Group N.V ... : Voir les performances de NN Group N.V. en mars 2024, analyser l'état des actions et la situation financière de NN Group N.V., découvrir les principaux concurrents de NN Group N.V., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/nn-group.com/)
+- NN Group NV (NN) Publicly Disclosed Competitors Comparison ... : NN Group NV (NN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NN/competitors)
 - NN Group NV (NN) Comparaison des Concurrents Déclarés ... : NN Group NV (NN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nn-group-nv-NN/concurrents)
-- NN Group NV (PK) (NNGPF) Comparaison des Concurrents Déclarés ... : NN Group NV (PK) (NNGPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NNGPF/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- NN Group - Financial Results 2026 : Financial Results 2026 NN Group provides access to all financial reports and relating documents. View NN Group’s results at a glance, and all documents, per year. (https://www.nn-group.com/investors/financial-results)
-- Comptes et résultats NN Group : chiffre d'affaires, résultat ... : Nov 27, 2026 · Retrouvez les comptes consolidés IFRS de NN Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nn-group-NL0010773842-comptes.html)
-- Résultats entreprise NN GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de NN GROUP NNGPF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kNNGPF/)
-- Société NN GROUP : Chiffre d'affaires, statuts, extrait d ... : Jul 28, 2025 · NN GROUP à CREIL (60100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/nn-group-883887192)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Solstad Maritime ASA : Performances sectorielles - Fret et ... : Principaux concurrents ... Fret et logistique maritime - Autres Bourse Actions Action SOMA (https://www.zonebourse.com/cours/action/SOLSTAD-MARITIME-ASA-189712782/secteur/)
+- Solstad Maritime ASA : Comparaison Sectorielle de la ... : Principaux concurrents ... Fret et logistique maritime - Autres Bourse Actions Action SOMA (https://www.zonebourse.com/cours/action/SOLSTAD-MARITIME-ASA-189507311/secteur-valorisation/)
+- Solstad Maritime ASA, SOMA:OSL profile - FT.com : 23 hours ago · Solstad Maritime ASA, formerly Solstad Maritime Holding AS, is a Norway- based engaged in ocean transport of goods by sea. The Company's core business is to provide services to offshore activities in the petroleum and renewable energy  (https://markets.ft.com/data/equities/tearsheet/profile?s=SOMA:OSL)
+- Solstad Offshore ASA (0G2Z) Comparaison des Concurrents ... : Oct 8, 2026 · La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités... (https://fr.advfn.com/bourses/LSE/0G2Z/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Financials - Solstad : For details on the ownership of nominee-registered shares as of January 31st 2026, please contact Investor Relations at investor.relations@solstadmaritime.com . In case of external requests, covering a full shareholder overview including beneficial o (https://www.solstad.com/solstad-maritime/maritime-financials/)
-- Solstad Maritime in Brief 04 : Solstad Maritime in Brief Solstad Maritime ASA (“Solstad Maritime”, “SOMA” or “the Company”) is a leading provider of specialized offshore tonnage to the global energy markets, including oil and gas and renewables. (https://www.solstad.com/wp-content/uploads/2026/03/SOMA_Annual-report_2025-1.pdf)
+- Solstad Maritime in Brief 04 : Solstad Maritime ASA (“Solstad Maritime”, “SOMA” or “the Company”) is a leading provider of specialized offshore tonnage to the global energy markets, including oil and gas and renewables. (https://www.solstad.com/wp-content/uploads/2026/03/SOMA_Annual-report_2025-1.pdf)
+- Solstad Maritime ASA Annual Report 2025 - financialfilings.com : Mar 26, 2026 · Solstad Maritime ASA ("Solstad Maritime", "SOMA" or "the Company") is a leading provider of specialized offshore tonnage to the global energy markets, including oil and gas and renewables. (https://financialfilings.com/filings/solstad-maritime-asa/annual-report/2026/33049488/)
+- Solstad Maritime ASA (SOMA) Annual Reports & Filings : Solstad Maritime ASA annual reports, interim results, earnings releases and regulatory filings. (https://financialfilings.com/companies/solstad-maritime-asa/)
 - Solstad Maritime ASA (OSL:SOMA) Financials Overview : 1 day ago · Financials overview for Solstad Maritime ASA (OSL:SOMA) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/SOMA/financials/)
-- Solstad Maritime ASA Annual Report 2025 - financialfilings.com : Mar 26, 2026 · Solstad Maritime ASA (SOMA · NO0013135368) Annual Report 2025, published March 26, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2). "2025 Publication…" (https://financialfilings.com/filings/solstad-maritime-asa/annual-report/2026/33049488/)

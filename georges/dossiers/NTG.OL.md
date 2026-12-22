@@ -61,11 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Home  Nordic Technology Group : We are an industrial group that introduces ground-breaking and disruptive technology solutions in mega trend growth markets in a more efficient way. This enables international growth for Norwegian tech companies in a competitive market. Our main focu (https://www.nordictechnologygroup.no/)
-- Group Structure  Nordic Technology Group : We are an industrial group that introduces ground-breaking and disruptive technology solutions in mega trend growth markets in a more efficient way. This enables international growth for Norwegian tech companies in a competitive market. Our main focu (https://www.nordictechnologygroup.no/about/groupstructure)
-- Nordic Technology Group AS (OSL:NTG) Company Profile ... : 1 day ago · Company profile for Nordic Technology Group AS (OSL:NTG) with a description, list of executives, contact details and other key facts. (https://stockanalysis.com/quote/osl/NTG/company/)
-- Nordic Technology Group AS Company Profile  OSLO, OSLO ... : Find company research, competitor information, contact details & financial data for Nordic Technology Group AS of OSLO, OSLO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.nordic_technology_group_as.688cc7bd53893394be21e98ecbe5bcdc.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relations  Nordic Technology Group : We are an industrial group that introduces ground-breaking and disruptive technology solutions in mega trend growth markets in a more efficient way. This enables international growth for Norwegian tech companies in a competitive market. (https://www.nordictechnologygroup.no/about/investorrelations)
+- Nordic Technology Group AS Annual Report 2025 (May 29, 2026) : May 29, 2026 · While the timing of revenue realization in emerging technology segments can be inherently variable, NTG sees a strong underlying demand for its solutions, particularly within infrastructure, energy transition and industrial application (https://financialfilings.com/filings/nordic-technology-group-as/annual-report/2026/47882797/)
+- OL:NTG Financials  Nordic Technology Group AS - Investing.com : Find the Nordic Technology AS financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports,... (https://www.investing.com/equities/nordic-technology-as-financial-summary)
+- NTG.NO  Nordic Technology Group A/S Annual Income Statement ... : Nordic Technology Group A/S annual income statement. View NTG.NO financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NO/XOSL/NTG/financials/annual/income-statement)

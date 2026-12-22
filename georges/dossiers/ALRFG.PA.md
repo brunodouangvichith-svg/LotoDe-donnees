@@ -57,14 +57,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Racing Force SpA, ALRFG:PAR profile - FT.com : Dec 11, 2026 · Racing Force SpA (ALRFG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALRFG:PAR)
-- Racing Force SpA - Excellent : Excellent Le groupe Racing Force publiait ce matin ses résultats semestriels. Ces résultats sont excellents avec un CA qui atterrit assez nettement au-dessus de nos attentes à 33,6M€ (contre 28,1M€ estimé) en croissance de 35% et un EBITDA de 9,3M€ s (https://www.racingforce.com/wp-content/uploads/2025/05/analysts_coverage-187.pdf)
-- Racing Force S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Racing Force S.p.A. Articles de sport et de plein air (Consommation cyclique) - Performances sectorielles ALRFG:EPA (https://www.zonebourse.com/cours/action/RACING-FORCE-S-P-A-144378248/secteur-valorisation/)
-- RFG  Racing Force S.p.A. Stock Overview (Italy: Milan ... : Complete Racing Force S.p.A. stock information by Barron's. View real-time RFG stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/rfg?countrycode=it)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Racing Force : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Racing Force : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/racing-force-IT0005466963-comptes.html)
-- Racing Force S.P.A. publie ses résultats annuels pour l ... : Mar 25, 2026 · Racing Force S.P.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 73,11 ... (https://www.zonebourse.com/actualite-bourse/racing-force-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d9d981f22d)
-- Résultats entreprise RACING FORCE, chiffre d'affaires (CA) et ... : Consultez les données financières de RACING FORCE RFG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRFG/)
-- RACING FORCE S.P.A. (02264760105) - Bilancio, Fatturato ... : RACING FORCE S.P.A. (Ronco Scrivia, GE) - Fatturato € 45,67 Mln nel 2025 (Utile € 2,40 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/racing_force_spa_ge_02264760105)
+- recherche indisponible (No results found.)

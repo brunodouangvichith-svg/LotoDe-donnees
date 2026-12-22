@@ -7,17 +7,19 @@
 - Secteur : Basic Materials
 - Industrie : Lumber & Wood Production
 - Pays : France
+- Effectif : 241
 - Devise : EUR
 - Capitalisation : 63,237,484
 - PER (12 mois) : 10.609137
 - PER (prévu) : 8.855932
-- Cours / valeur comptable : 0.7589788
-- Marge nette : 5.9%
-- Marge opérationnelle : 8.3%
-- ROE : 8.1%
-- Dette / capitaux propres (%) : 43.297
-- Liquidité générale : 2.245
+- Cours / valeur comptable : 0.84587985
+- Marge nette : 5.6%
+- Marge opérationnelle : 7.7%
+- ROE : 7.8%
+- Dette / capitaux propres (%) : 35.187
+- Liquidité générale : 1.668
 - Rendement du dividende (%) : 1.54
+- Bêta : 0.825
 - Plus haut 52 sem. : 26.0
 - Plus bas 52 sem. : 19.4
 
@@ -61,14 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Moulinvest - Imaginons ensemble un avenir durable : Imaginons ensemble un avenir durable Acteur industriel de premier plan de la filière bois française, Moulinvest propose à ses partenaires une gamme étendue de produits et de prestations à forte valeur ajoutée. (https://www.moulinvest.com/)
-- Our Companies - Moulinvest : The Moulinvest Group, a key figure in the French wood industry, is renowned for its expertise and innovative solutions in wood processing. Our companies, located in Haute-Loire and the Rhône-Alpes region, are dedicated to enhancing local forest resou (https://www.moulinvest.com/en/our-companies/)
-- Compare Moulinvest SA (ALMOU) vs. Competitors - TipRanks : Find Moulinvest SA Stock competitors. Compare other Stocks that are similar to ALMOU in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:almou/similar-stocks)
-- Moulinvest : secteur d’activité, comparables et performances ...Moulinvest SA, ALMOU:PAR profile - FT.com - Financial Ti : Moulinvest et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Moulinvest évolue au sein du secteur Matériaux industriels. Cette page permet de comparer la performance boursière de l’action (https://www.abcbourse.com/marches/secteur/ALMOUp)
+- Moulinvest - Imaginons ensemble un avenir durable : Acteur industriel de premier plan de la filière bois française, Moulinvest propose à ses partenaires une large gamme de produits et de services à forte valeur ajoutée. (https://www.moulinvest.com/)
+- Our Companies - Moulinvest : The Moulinvest Group is committed to providing innovative and sustainable wood solutions while enhancing local natural resources. Explore our complete range of products and services by visiting our websites. Discover how we can meet your needs for qu (https://www.moulinvest.com/en/our-companies/)
+- Compare Moulinvest SA (7W5) vs. Competitors - TipRanks : 6 days ago · Find Moulinvest SA Stock competitors. Compare other Stocks that are similar to 7W5 in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:7w5/similar-stocks)
+- Société MOULINVEST : Chiffre d'affaires, statuts, extrait d ... : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que MOULINVEST applique soit différente. (https://www.pappers.fr/entreprise/moulinvest-433122637)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Moulinvest : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Moulinvest : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/moulinvest-FR0011033083-comptes.html)
-- Résultats annuels 2023-2024 - moulinvest.com : Proposition de versement d'un dividende de 0.17 € par action MOULINVEST, Groupe industriel familial spécialisé dans l'éco-construction, le bois énergie et l'imprégnation du bois annonce la publication de ses résultats annuels consolidés (période du 1 (https://www.moulinvest.com/wp-content/uploads/2024/12/CP-Resultats-annuels-consolides-MOULINVEST-2024.pdf)
+- RAPPORT Annuel - moulinvest.com : Le chiffre d’affaires consolidé du Groupe s’établit à 95,2 millions d’euros au titre de l’exercice 2024/2025, contre 91,4 millions d’euros sur l’exercice précédent, en progression de 4,2 %. (https://www.moulinvest.com/wp-content/uploads/2025/12/Rapport-annuel-consolide_Moulinvest-2025.pdf)
+- Comptes et résultats Moulinvest : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Moulinvest : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/moulinvest-FR0011033083-comptes.html)
+- Résultats annuels 2023-2024 - moulinvest.com : MOULINVEST, Groupe industriel familial spécialisé dans l'éco-construction, le bois énergie et l'imprégnation du bois annonce la publication de ses résultats annuels consolidés (période du 1er septembre 2023 au 31 août 2024). (https://www.moulinvest.com/wp-content/uploads/2024/12/CP-Resultats-annuels-consolides-MOULINVEST-2024.pdf)
 - Société MOULINVEST : Chiffre d'affaires, statuts, extrait d ... : MOULINVEST à DUNIERES (43220) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/moulinvest-433122637)
-- MOULINVEST : résultats annuels 2025-2026, chiffre d'affaires ... : Dec 8, 2026 · MOULINVEST a annoncé le 8 décembre 2026 ses résultats annuels 2025-2026, pour la période du 1er septembre 2025 au 31 août 2026. Le chiffre d'affaires consolidé atteint 99,8 millions d'euros et le résultat net part du groupe ressort à 5, (https://www.infinance.fr/actualites/actualites-moulinvest/actualite-moulinvest-resultats-annuels-2025-2026-chiffre-d-affaires-a-99-8-me-et-dividende-de-0-45-e-33544.htm)

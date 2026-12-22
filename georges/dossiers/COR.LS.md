@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Corticeira Amorim - Wikipedia : Corticeira Amorim, SGPS, S.A. (Amorim Cork) is a Portuguese subholding company belonging to the Amorim Group. It claims to have been the world leader in the cork industry for over 130 years, with operations in hundreds of countries all over the world (https://en.wikipedia.org/wiki/Corticeira_Amorim)
-- Corticeira Amorim, Líder Mundial Setor Cortiça : Nov 24, 2026 · A Corticeira Amorim é o maior grupo de transformação de cortiça do mundo, contribuindo como nenhum outro player para o negócio, para o mercado, para a economia, para a inovação e para a sustentabilidade de toda a fileira. (https://www.amorim.com/)
+- Corticeira Amorim - Wikipedia : Corticeira Amorim is responsible for the management of 70 companies engaged in the manufacture, research, development, promotion and sale of products and new solutions for the cork industry. (https://en.wikipedia.org/wiki/Corticeira_Amorim)
 - Investors: transparency and rigour  Corticeira Amorim : Nov 2, 2026 · Transparency, rigour and integrity: access to the latest results, the market performance of the Corticeira Amorim share and the Investor Kit. (https://www.amorim.com/en/investors/overview/)
+- Corticeira Amorim, Líder Mundial Setor Cortiça : Nov 24, 2026 · A Corticeira Amorim é o maior grupo de transformação de cortiça do mundo, contribuindo como nenhum outro player para o negócio, para o mercado, para a economia, para a inovação e para a sustentabilidade de toda a fileira. (https://www.amorim.com/)
 - CORTICEIRA AMORIM  PTCOR0AE0006  Company information : 1 day ago · Tracing its roots back to the 19th century, Corticeira Amorim, SGPS, S.A. has become the world’s largest cork and cork-derived company in the world, generating more than EUR 861 million in sales to more than 100 countries through a networ (https://live.euronext.com/en/product/equities/PTCOR0AE0006-XLIS/company-information)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Consolidated annual reports  Corticeira Amorim : Apr 28, 2023 · Corticeira Amorim’s Consolidated Annual Report, year by year since 2003, with a filter by year and access to the most recent financial year. (https://www.amorim.com/en/investors/financial-information/annual-report/)
+- Investors: transparency and rigour  Corticeira Amorim : Nov 2, 2026 · Transparency, rigour and integrity: access to the latest results, the market performance of the Corticeira Amorim share and the Investor Kit. (https://www.amorim.com/en/investors/overview/)
+- CORTICEIRA AMORIM  PTCOR0AE0006  Company information : 1 day ago · Tracing its roots back to the 19th century, Corticeira Amorim, SGPS, S.A. has become the world’s largest cork and cork-derived company in the world, generating more than EUR 861 million in sales to more than 100 countries through a networ (https://live.euronext.com/en/product/equities/PTCOR0AE0006-XLIS/company-information)
+- Corticeira Amorim, S.G.P.S. (ELI:COR) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Corticeira Amorim, S.G.P.S., S.A. (ELI:COR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/eli/COR/revenue/)

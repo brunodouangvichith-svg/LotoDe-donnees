@@ -59,14 +59,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Action Biophytis - Guide bourse complet : …le même secteur d'activté sont : Abivax, Adocia, Advicenne, Asit biotech, Biom'up, Bioquanta, Bok holdings ltd, Bone therapeutics, Cellectis… 
-- Biophytis : secteur d’activité, comparables et performances boursières  ABC Bourse : Biophytis évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Biophytis et son secteur d’activité en bourse : comparaison avec les sociétés du secteur Biens… 
-- Action Biophytis (ALBPS) : cours, BIO101, avis et comment l'acheter : November 3, 2026 - Positionnement muscle et GLP-1, un marché en forte croissance · Continuité d’exploitation : capitaux propres négatifs, comptes 2025 non… 
-- Biophytis S.A.: Graphique Boursier Sectoriel  ALBPS  FR001400OLP5  Zonebourse : BEONE MEDICINES AG Action BeOne Medicines AG; Capi.: 47,97 Md · Biophytis S.A.: Graphique de comparaison sectorielle Recherche biotechnologique et… 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - RAPPORT FINANCIER ANNUEL 2025 - biophytis.com : L'activité de Biophytis repose principalement sur le développement clinique de BIO101, dont les perspectives de création de valeur sont étroitement liées aux résultats des études cliniques, aux décisions des autorités réglementaires et à la capacité  (https://www.biophytis.com/wp-content/uploads/2026/07/31-12-2025_Biophytis-Rapport_Financier.pdf)
-- Société BIOPHYTIS : Chiffre d'affaires, statuts, extrait d ...Comptes et résultats Biophytis : chiffre d'affaires, résul : Description : BIOPHYTIS SA au capital de 2.762.207,30 € Siège social : 14 avenue de l’Opéra 75001 Paris RCS Paris 492 002 225 Par décisions du Directeur général du 24/09/2025, il a été décidé d'augmenter le capital social pour le porter de 2.762.207, (https://www.pappers.fr/entreprise/biophytis-492002225)
+- Société BIOPHYTIS : Chiffre d'affaires, statuts, extrait d ...Comptes et résultats Biophytis : chiffre d'affaires, résul : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que BIOPHYTIS applique soit différente. Retrouvez les comptes consolidés IFRS de Biophytis : chiffre d'affaires, résultat net, marge, capitaux pro (https://www.pappers.fr/entreprise/biophytis-492002225)
 - Comptes et résultats Biophytis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Biophytis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/biophytis-FR001400OLP5-comptes.html)
 - Résultats financiers provisoires de Biophytis 2025 : Biophytis présente ses résultats financiers provisoires 2025, non audités, et partage ses perspectives stratégiques pour la suite de son développement. (https://www.biophytis.com/biophytis-communique-ses-resultats-financiers-provisoires-et-partage-ses-perspectives-strategique/)

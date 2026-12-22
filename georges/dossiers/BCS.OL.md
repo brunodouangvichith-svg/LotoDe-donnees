@@ -64,11 +64,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Bergen Carbon Solutions Alternatives, Competitors : Explore Bergen Carbon Solutions's alternatives and competitors. (https://www.cbinsights.com/company/bergen-carbon-solutions/alternatives-competitors)
+- Bergen Carbon Solutions AS (OSL:BCS) Market Cap & Net Worth : 6 days ago · Current and historical market capitalization for Bergen Carbon Solutions AS (OSL:BCS) stock, including annual, quarterly and daily history with a chart and statistics. (https://stockanalysis.com/quote/osl/BCS/market-cap/)
+- Bergen Carbon Solutions AS, BCS:OSL summary - FT.comBergen Carbon Solutions : Comparaison Sectorielle (Chimie de ...Berg : 23 hours ago · Latest Bergen Carbon Solutions AS (BCS:OSL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Comparaison sectorielle Bergen Carbon Solutions Chimie de base - Autres (Ma (https://markets.ft.com/data/equities/tearsheet/summary?s=BCS)
+- Bergen Carbon Solutions : Comparaison Sectorielle (Chimie de ... : Comparaison sectorielle Bergen Carbon Solutions Chimie de base - Autres (Matériaux de base) - Performances sectorielles 7X7: (https://www.zonebourse.com/cours/action/BERGEN-CARBON-SOLUTIONS-122045452/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2025 - Bergen Carbon Solutions : NEWS ANNUAL REPORT 2025 ANNUAL REPORT 2025 As we close 2025, Bergen Carbon Solutions exits the year in a stronger and more robust position than we entered it, with substantial technological progress and improved financial discipline. (https://bergencarbonsolutions.com/articles/annual-report-2025)
-- Presentation and financial report for Q3 2026  Bergen Carbon ... : Presentation and financial report for Q3 2026 (Bergen, 05. November 2026): Bergen Carbon Solutions AS (BCS, OSE:BCS) Bergen Carbon Solutions AS (BCS), the carbon capture and utilization (CCU) company, today provides an operational update and financia (https://bergencarbonsolutions.com/articles/presentation-and-financial-report-for-q3-2026)
-- Bergen Carbon Solutions AS (OSL:BCS) Revenue - Stock Analysis : 21 hours ago · Bergen Carbon Solutions AS had revenue of 113.00K NOK in the quarter ending September 30, 2026. This brings the company's total for the last twelve months to 113.00K. That makes Bergen Carbon Solutions AS the 47,331st largest company i (https://stockanalysis.com/quote/osl/BCS/revenue/)
-- Bergen Carbon Solutions AS (OSL:BCS) Financials Overview : 1 day ago · Financials overview for Bergen Carbon Solutions AS (OSL:BCS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BCS/financials/)
+- recherche indisponible (No results found.)

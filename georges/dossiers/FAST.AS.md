@@ -69,7 +69,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Rapports financiers  Fastned : Accédez à nos derniers résultats financiers, les communiqués de presse, les webcasts et tout autre contenu pertinent. (https://www.fastnedcharging.com/fr/pour-les-entreprises/relations-investisseurs/rapports-financiers)
-- Comptes et résultats Fastned : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Fastned : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fastned-NL0013654809-comptes.html)
-- Fastned B.V. 2026 filings — annual reports & disclosures : All 26 regulatory filings released by Fastned B.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fastned-bv/2026/)
-- Fastned France : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Fastned France (Paris 11e) : société de production d'électricité, 18,6 M€ de chiffre d'affaires en 2025, en perte (7,23 M€). Bilans 2019-2025, statuts et actes. (https://www.lescomptes.com/entreprise/fastned-france-853300010)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

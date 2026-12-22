@@ -50,14 +50,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aasen Sparebank - 2026 Company Profile & Team - Tracxn : Nov 19, 2026 · Aasen Sparebank is a public company based in Asen (Norway), founded in 1862. It operates as a Commercial bank. The company has 55 active competitors, including 1 funded and 18 that have exited. Its top competitor s include companies li (https://tracxn.com/d/companies/aasen-sparebank/__T0wtc_UnlG3rGyIsCbtTXVpqr9GqSxGHqsYbV5zSSjU)
-- Aasen Sparebank : Comparaison Sectorielle (Banques ... : 06/11 Aasen Sparebank publie ses résultats pour le troisième trimestre et les neuf premiers mois clos le 30 septembre 2025 CI 06/11 Aasen Sparebank : Revenu net d'intérêts et de commissions à ... (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur-consensus/)
+- Aasen Sparebank - 2026 Company Profile & Team - Tracxn : Nov 19, 2026 · Explore Aasen Sparebank's in-depth company profile, including leadership and competitors. (https://tracxn.com/d/companies/aasen-sparebank/__T0wtc_UnlG3rGyIsCbtTXVpqr9GqSxGHqsYbV5zSSjU)
+- Aasen Sparebank : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Aasen Sparebank Banques commerciales (Services Financiers) - Performances sectorielles AASB: (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur-consensus/)
 - Aasen Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Aasen Sparebank Banques commerciales (Services Financiers) - Performances sectorielles AASB: (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur-valorisation/)
-- Aasen Sparebank: Sector Comparison (Commercial Banks) by ... : Nov. 06 Aasen Sparebank Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2025 CI ... (https://www.marketscreener.com/quote/stock/AASEN-SPAREBANK-39436384/sector-consensus/)
+- Aasen Sparebank: Sector Comparison (Commercial Banks) by ... : Sector comparison Aasen Sparebank Commercial Banks (Financials) - Sector performance AASB: (https://www.marketscreener.com/quote/stock/AASEN-SPAREBANK-39436384/sector-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Aasen Sparebank (AASB.OL) Analyst Ratings, Estimates & Forecasts - Yahoo Finance : Revenue 53.92M Earnings 20.79M · See Aasen Sparebank (AASB.OL) stock analyst estimates, including earnings and revenue, EPS, upgrades and… 
-- Aasen Sparebank (OB:AASB) Stock Forecast & Analyst Predictions - Simply Wall St : Aasenrebank is forecast to grow earnings and revenue by 34.6% and 11.1% per annum respectively. EPS is expected to grow by 32.5% per annum. 
-- Aasen Sparebank, AASB:OSL profile - FT.com : Aasen Sparebank had relatively flat revenues (432.28m to 441.39m), though the company grew net income 3.73% from 78.98m to 81.93m. 
-- AASEN SPAREBANK : Financial Data Forecasts Estimates and Expectations  AASB  NO0010672181  MarketScreener : AASEN SPAREBANK : Forcasts, revenue, earnings, analysts expectations, ratios for AASEN SPAREBANK Stock  AASB  NO0010672181 
+- Aasen Sparebank 2026 filings — annual reports & disclosures : All 139 regulatory filings released by Aasen Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aasen-sparebank/2026/)
+- Aasen Sparebank (AASB.OL) Annual Report, Segments & Filings : Nov 26, 2026 · Aasen Sparebank (AASB.OL) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/aasb-ol/annual-report/)
+- Aasen Sparebank publie ses résultats financiers pour l ... : Mar 5, 2026 · Aasen Sparebank a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/aasen-sparebank-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd8db8bf624)
+- Aasen Sparebank (AASB) Chiffre d'affaires - Investing.com : Feb 9, 2025 · En termes de chiffre d'affaires, Aasen Sparebank a affiché une médiane de 116 millions pour les exercices financiers se terminant de décembre 2019 to 2023. Le maximum en termes de chiffre... (https://fr.investing.com/pro/OB:AASB/explorer/total_rev)

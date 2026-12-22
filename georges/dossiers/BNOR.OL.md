@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- BlueNord ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de BlueNord ASA (NORo). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/BLUENORD-ASA-111965110/finances-segments/)
-- BlueNord ASA: Sector comparison by Surperformance© Rating : Sector comparison BlueNord ASA Other Oil & Gas Exploration and Production (Energy) - Sector performance NORO:STO (https://www.marketscreener.com/quote/stock/BLUENORD-ASA-61747344/sector-ratings/)
-- Frontpage - BlueNord : Europe’s energy, our Expertise. BlueNord is an Oslo Stock Exchange-listed oil and gas company (ticker BNOR), focused on producing and developing resources in the Danish North Sea. (https://www.bluenord.com/)
-- BlueNord ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de BlueNord ASA (NOR). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/BLUENORD-ASA-1413217/finances-segments/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- BlueNord ASA : BlueNord ASA ('BlueNord', 'the Company' or 'the Group') is a public limited liability company registered in Norway, with headquarters in Oslo (Nedre Vollgate 3, 0158 Oslo). (https://www.bluenord.com/content/uploads/2026/07/BlueNord_Q2_2026_Report.pdf)
-- BlueNord ASA : BlueNord puts emphasis on its employees performing company activities in line with the principles of business integrity and with respect for people and the environment. (https://www.bluenord.com/content/uploads/2026/05/BlueNord-Q2-2025-Report.pdf)
-- BlueNord ASA 2026 filings — annual reports & disclosures : All 187 regulatory filings released by BlueNord ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/norwegian-energy-company-asa/2026/)
-- BlueNord ASA: Financial Data Forecasts Estimates and ... : Nov 24, 2026 · BlueNord ASA: Forcasts, revenue, earnings, analysts expectations, ratios for BlueNord ASA Stock  NOR  NO0010379266 (https://www.marketscreener.com/quote/stock/BLUENORD-ASA-1413217/finances/)
+- BlueNord: Publication of Annual Report for 2024 - BlueNord : Apr 10, 2025 · Oslo, 10 April 2025: BlueNord ASA (“BlueNord” or the “Company”) has today published the Annual Report for 2024. In addition, the Company’s 2024 Annual Report in European Single Electronic Format (ESEF) is attached. The reports will be  (https://www.bluenord.com/stock-exchange-news/bluenord-publication-of-annual-report-for-2024/)
+- BlueNord ASA : At BlueNord we work actively to reduce our carbon footprint while contributing to energy security. BlueNord is currently assessing further emissions reduction initiatives for its currently producing assets and for future activities. (https://www.bluenord.com/content/uploads/2026/10/BlueNord-Q3-2026-Report.pdf)
+- Bluenord ASA (BNOR) Chiffre d'affaires - Investing.com : La performance de Bluenord en termes de chiffre d'affaires a baissé en 2023 (8,077 milliards, -14,7%) et a augmenté en 2019 (2,923 milliards, +16.802,6%), 2020 (4,854 milliards, +66,0%), 2021... (https://fr.investing.com/pro/OB:BNOR/explorer/total_rev)
+- BlueNord ASA (BNOR.OL) - Aperçu financier : BlueNord ASA Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/bluenord/apercu/)

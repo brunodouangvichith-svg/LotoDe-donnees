@@ -54,11 +54,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Banca Generali S.p.A. : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles BGNMF: (https://www.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-169125626/secteur-consensus/)
 - Banca Generali S.p.A. : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles 0DQZ:LON (https://www.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-9677308/secteur-consensus/)
-- Banca Generali S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles B7A: (https://www.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-131086256/secteur-notations/)
-- Banca Generali S.p.A. : Comparaison Sectorielle de la ... : Aug 10, 2026 · Secteur: Services Financiers Services bancaires et d'investissements Services bancaires et d'investissements Banques Banques privées Région: Monde Europe Amérique du Nord Afrique Asie Océanie Moyen-Orient Amérique du Sud Amérique centr (https://ch.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-111964873/secteur-valorisation/)
-- Analyse comparative pour Banca Generali SpA. Comparez la ... : Comprenez rapidement comment les performances financières de Banca Generali SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la performance du cours de l'action, la rotation des stocks (https://fr.investing.com/pro/WBAG:BGN/compare/BIT:BMED,BIT:PRO,ENXTAM:VLK,BIT:1DBK,DB:QB7,DB:BFV)
+- Banca Generali S.p.A. : Comparaison Sectorielle de la ... : Aug 10, 2026 · Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles BGNm: (https://ch.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-111964873/secteur-valorisation/)
+- Analyse comparative pour Banca Generali SpA. Comparez la ... : Comprenez rapidement comment les performances financières de Banca Generali SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges,... (https://fr.investing.com/pro/WBAG:BGN/compare/BIT:BMED,BIT:PRO,ENXTAM:VLK,BIT:1DBK,DB:QB7,DB:BFV)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

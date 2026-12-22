@@ -62,14 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investor Relations - SWI Group : Access SWI Group Investor Relations for financial reports, presentations, governance updates and shareholder information to stay informed on our performance. (https://swi.com/investor-relations/)
-- Secteur SWI Capital Holding Ltd. - Zonebourse.com : Comparaison sectorielle SWI Capital Holding Ltd. Gestion des placements (Services Financiers) - Performances sectorielles SWICH:AMS (https://www.zonebourse.com/cours/action/SWI-CAPITAL-HOLDING-LTD-204232431/secteur/)
-- Swi Capital Holding Ltd PER - Investing.com : Feb 20, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Swi Capital Holding Ltd car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissance et de divers pa (https://fr.investing.com/pro/ENXTAM:SWI/explorer/pe_ltm)
-- Swi Capital Holding Ltd - Company Profile and News : Aug 27, 2024 · SWI Capital Holding Ltd. is a global investment holding company. The Company, through its subsidiaries, invests and operates in a number of sectors, including data centers, credit, financial, and ... (https://www.bloomberg.com/profile/company/SWICH:NA)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- SWI Capital : Dear Shareholders, The financial year 2025 was a pivotal year for our Group — our first complete year of operations following the consolidation under the same holding entity in 2024, and the one during which the foundations of a truly institutional p (https://docs.swi.com/SWI-Capital-Holding-LTD-Annual-Report-FS-2025.pdf)
-- SWI Capital Holding Ltd. presents its results for 2025, a ... : SWI Capital Holding Ltd. presents its results for 2025, a pivotal year marked by acceleration of AI and digital infrastructure strategy and integration of investment manager Stoneweg SINGAPORE - SWI Capital Holding Ltd. (SWICH or the Company) announc (https://docs.swi.com/Press-release-Annual-Report-1.pdf)
+- SWI Capital : The Company’s share capital at incorporation amounted to € 20 thousands and the capital was increased in September and December 2024, when the Controlling shareholder and founder contributed in kind assets for a total value of € 345.516 thousands in  (https://docs.swi.com/SWI-Capital-Holding-LTD-Annual-Report-FS-2025.pdf)
 - SWI Capital Holding Ltd 2026 filings — annual reports ... : Sep 30, 2026 · All 67 regulatory filings released by SWI Capital Holding Ltd in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/swi-capital-holding-ltd/2026/)
 - SWI Capital Holding Ltd Investor Relations — Annual Reports ... : Jun 30, 2026 · SWI Capital Holding Ltd investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/swi-capital-holding-ltd/)
+- SWI Capital Holding Ltd. presents its results for 2025, a ... : SWI Capital Holding Ltd. presents its results for 2025, a pivotal year marked by acceleration of AI and digital infrastructure strategy and integration of investment manager Stoneweg (https://docs.swi.com/Press-release-Annual-Report-1.pdf)

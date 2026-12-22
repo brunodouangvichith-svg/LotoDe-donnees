@@ -63,11 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eukedos SpA (EUK) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Eukedos SpA (EUK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/EUK/concurrents)
+- Eukedos SpA (EUK) Comparaison des Pairs et Actions Similaires ... : Eukedos SpA (EUK) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/EUK/comparaison-des-pairs)
+- Eukedos SpA (EUK) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Eukedos SpA (EUK)? The main peers of Eukedos SpA (EUK) are Kooth plc, Park Dental Partners, Inc., Cosmos Health Inc., Viromed Medical AG and Nova Leap... (https://uk.advfn.com/stock-market/BIT/EUK/peers-comparison)
+- EuKedos SpA (EUK) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à EuKedos SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/BIT:EUK/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci - Eukedos : 07/04/2026 Eukedos Spa - Relazione di revisione bilancio consolidato 31.12.2025 363kb 07/04/2026 Eukedos Spa - Attestazione SostenibilitaÌ Consolidata 2025 346kb 07/04/2026 EUKEDOS Relazione Collegio Sindacale 2025 182kb 3 Bilancio Individuale_EUKEDO (https://www.eukedos.it/investor-relations/bilanci/)
-- EUKEDOS_Relazione Finanziaria Annuale 2025 : Eukedos S.p.A. (“Società” o “Capogruppo” o “Eukedos S.p.A.”) è una società per azioni, di diritto italiano, costituita in Italia presso l’Ufficio del Registro delle imprese di Reggio Emilia, avente, alla data della presente relazione, capitale social (https://www.eukedos.it/wp-content/uploads/2026/04/EUKEDOS_Relazione-Finanziaria-Annuale-2025.pdf)
-- Résultats entreprise EUKEDOS, chiffre d'affaires (CA) et ... : Consultez les données financières de EUKEDOS EUK MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gEUK/)
-- Eukedos 2025 filings — annual reports & disclosures : All 28 regulatory filings released by Eukedos in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eukedos/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -58,11 +58,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ensurge Micropower ASA : Performances sectorielles - Semi ... : Performances sectorielles Dividendes sectoriels Comparaisons Financières Secteur: Technologie Matériel informatique Semi-conducteurs et produits liés Semi-conducteurs Semi-conducteurs - Autres (https://www.zonebourse.com/cours/action/ENSURGE-MICROPOWER-ASA-120795844/secteur/)
+- Ensurge Micropower ASA : Performances sectorielles - Semi ... : Comparaison sectorielle Ensurge Micropower ASA Semi-conducteurs - Autres (Technologie) - Performances sectorielles ENMPY: (https://www.zonebourse.com/cours/action/ENSURGE-MICROPOWER-ASA-120795844/secteur/)
 - Ensurge Micropower ASA (0JI9) Comparaison des Concurrents ... : Ensurge Micropower ASA (0JI9) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0JI9/concurrents)
 - Ensurge Micropower ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Ensurge Micropower ASA Semi-conducteurs - Autres (Technologie) - Performances sectorielles B7X:FRA (https://www.zonebourse.com/cours/action/ENSURGE-MICROPOWER-ASA-38481013/secteur-finances/)
-- Ensurge Micropower ASA (0JI9) Peers & Similar Stocks ... - ADVFN : 1 day ago · Ensurge Micropower ASA (0JI9) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/london/ensurge-micropower-asa-0JI9/peers-comparison)
+- Ensurge Micropower ASA (0JI9) Analyse des actions : Secteur ... : Analysez et comparez les actions Ensurge Micropower ASA (0JI9) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0JI9/industry-analysis)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ensurge Micropower ASA 2025 Annual Report : April 9, 2026 - “Ensurge Micropower ASA (“Ensurge ASA”, “Ensurge” · Company’s subsidiary, Ensurge Micropower, Inc. 
+- 2024 Annual Report and Financial Statements Ensurge Micropower ASA : Micropower ASA. ... Oslo, Norway. The company’s shares were admitted ... States on OTCQX International. Ensurge’s ADR was 
+- Ensurge Micropower (OB:ENSU) - Earnings & Revenue Performance - Simply Wall St : Ensurge Micropower has been growing earnings at an average annual rate of 29.2%, while the Tech industry saw earnings growing at 15.4% annually. 
+- OL:ENSU Financials  Ensurge Micropower ASA - Investing.com : Ensurge Micropower ASA's trailing twelve months (TTM) return on investment (ROI) is -665.656%. 

@@ -58,22 +58,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-11-04 · Investing.com · Global renewable energy stocks rally after Democratic sweep in U.S. midterms
 - 2026-10-07 · Investing.com · Morgan Stanley sees selective value in French utilities after bond spread rise
 - 2026-09-03 · GuruFocus.com · Voltalia SA (FRA:VLA) (H1 2026) Earnings Call Highlights: EBITDA Surges 35% but Net Loss ...
 - 2026-06-12 · Simply Wall St. · Voltalia Targets Data Center Growth With New Brazil Grid Connection
 - 2026-05-18 · Simply Wall St. · A Look At Voltalia’s (ENXTPA:VLTSA) Valuation After Prolonged Share Price Weakness And Conflicting Fair Value Estimates
+- 2026-04-11 · Simply Wall St. · Rio Tinto Expands African Renewables As Shares Trade Above Target Price
 
 ## Recherche web : secteur et parts de marché
 
 - Voltalia (VLTSA) Comparaison des Concurrents Déclarés ... : Voltalia (VLTSA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/voltalia-VLTSA/concurrents)
 - Voltalia SA (PK) (VLTAF) Comparaison des Concurrents Déclarés ... : Voltalia SA (PK) (VLTAF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/VLTAF/concurrents)
-- Concurrents de VOLTALIA - FranceEnvironnement : Concurrents de la société VOLTALIA. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/voltalia-400035118/concurrents)
-- Voltalia SA (VLTAF) Stock Competitors & Similar Stocks ... : Voltalia SA (VLTAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VLTAF/peers/comparison)
+- Concurrents de VOLTALIA - FranceEnvironnement : TechnipFMC conçoit, fabrique et installe des systèmes et équipements complexes pour l'industrie énergétique offshore et onshore, couvrant les segments Subsea, Surface Technologies et Offshore/Onshore. Concurrents de la société VOLTALIA. Contactez-les (https://www.franceenvironnement.com/entreprise/voltalia-400035118/concurrents)
+- Voltalia SA, VLTSA:PAR profile - FT.com - Financial Times : 23 hours ago · Voltalia SA is a France-based holding company engaged in the renewable utilities sector. It designs, develops and operates electric power stations in numerous countries, such as France, French... (https://markets.ft.com/data/equities/tearsheet/profile?s=VLTSA:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Voltalia : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de Voltalia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/voltalia-FR0011995588-comptes.html)
-- Société VOLTALIA : Chiffre d'affaires, statuts, extrait d ... : Description : VOLTALIA SA au capital de 748516681,2 € Siège social : 84 bd de sebastopol 75003 Paris 485 182 448 RCS de Paris Par décision du conseil d'administration du 20 mai 2026, il a été pris acte de la démission de Mme Laurence MULLIEZ de ses f (https://www.pappers.fr/entreprise/voltalia-485182448)
-- Résultats entreprise VOLTALIA, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVLTSA/)
-- Résultats entreprise VOLTALIA, chiffre d'affaires (CA) et ... : Consultez les données financières de VOLTALIA FR0011995588 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPFR0011995588/)
+- Voltalia : comptes, chiffre d'affaires, résultat net et bilan : 23 hours ago · Retrouvez les comptes consolidés IFRS de Voltalia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/voltalia-FR0011995588-comptes.html)
+- Résultats entreprise VOLTALIA, chiffre d'affaires (CA) et ... : Consultez les données financières de VOLTALIA VLTSA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVLTSA/)
+- Résultats entreprise VOLTALIA, chiffre d'affaires (CA) et ... : Consultez les données financières de VOLTALIA FR0011995588 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPFR0011995588/)
+- Voltalia SA publie ses résultats annuels pour l'exercice clos ... : Mar 12, 2026 · Voltalia SA a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/voltalia-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd2d88ff527)

@@ -61,13 +61,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Assystem (ASY) Comparaison des Concurrents Déclarés ... : Assystem (ASY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/assystem-ASY/concurrents)
-- Assystem (0OA7) Comparaison des Concurrents Déclarés ... : Assystem (0OA7) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OA7/concurrents)
+- Assystem (0OA7) Comparaison des Concurrents Déclarés ... : Quelles sociétés sont les principaux concurrents de Assystem (0OA7) ? Les principaux concurrents de Assystem (0OA7) sont Accenture plc, International Business Machines Corporation et... (https://fr.advfn.com/bourses/LSE/0OA7/concurrents)
 - Concurrents de ASSYSTEM FRANCE - FranceEnvironnement : Concurrents de la société ASSYSTEM FRANCE. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/assystem-france-400030705/concurrents)
-- Assystem SA, ASY:PAR profile - FT.com - Financial Times : 21 hours ago · Assystem SA (ASY:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ASY:PAR)
+- Assystem SA, ASY:PAR profile - FT.com - Financial Times : 23 hours ago · Assystem SA is a France-based company that is principally engaged in engineering and innovation consultancy. The Company offers solutions within a number of sectors, such as Aerospace,... (https://markets.ft.com/data/equities/tearsheet/profile?s=ASY:PAR)
 
 ## Recherche web : résultats et perspectives
 
 - Financial releases - Assystem : Feb 10, 2026 · Explore Assystem's financial releases for the latest updates on company performance, reports, and investor information. (https://www.assystem.com/en/investors/financial-releases/)
 - Communiqués financiers - Assystem : Mar 10, 2026 · Restez informé des performances financières d'Assystem avec nos communiqués sur les résultats et chiffres d'affaires. (https://www.assystem.com/fr/investisseurs/communiques-financiers/)
 - Comptes et résultats Assystem : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Assystem : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/assystem-FR0000074148-comptes.html)
-- Résultats entreprise ASSYSTEM, chiffre d'affaires (CA) et ... : Consultez les données financières de ASSYSTEM ASY Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPASY/)
+- Résultats entreprise ASSYSTEM, chiffre d'affaires (CA) et ... : Consultez les données financières de ASSYSTEM ASY Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPASY/)

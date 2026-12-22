@@ -60,11 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- GDASA annual report 2025 - gentian.com : Gentian Diagnostics is headquartered in Moss, Norway, and serves the global human and veterinary diagnostics markets through sales and representative offices in Sweden, the USA, and China. (https://www.gentian.com/hubfs/GDASA+annual+report+2025.pdf)
+- Compare Gentian Diagnostics ASA (6FK) vs. Competitors - TipRanks : Find Gentian Diagnostics ASA Stock competitors. Compare other Stocks that are similar to 6FK in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:6fk/similar-stocks)
+- Gentian Diagnostics : Comparaison Sectorielle de la ... : Comparaison sectorielle Gentian Diagnostics Diagnostique et substances d'essai (Santé) - Performances sectorielles GENT: (https://www.zonebourse.com/cours/action/GENTIAN-DIAGNOSTICS-39436654/secteur-valorisation/)
+- Gentian Diagnostics ASA, GENT:OSL profile - FT.com : 1 day ago · The Company is based in Moss, Norway, serving the global human and veterinary diagnostics markets through sales and representative offices in Sweden, USA and China. (https://markets.ft.com/data/equities/tearsheet/profile?s=GENT:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- GDASA annual report 2025 - gentian.com : Gentian Diagnostics ASA is a medical diagnostics company listed on Euronext Oslo Børs, engaged in research and development (R&D), production, marketing, and distribution of immunoassays. (https://www.gentian.com/hubfs/GDASA+annual+report+2025.pdf)
-- Investor Relation - Reports and Presentations - gentian.com : Feb 9, 2024 · Gentian Diagnostics ASA - Reports and presentations Historical Look at our historical archive to find financial reports and data from 2016-2022. (https://www.gentian.com/investor-relation/reports-presentation)
+- GDASA annual report 2025 - gentian.com : Between 2020 and 2025, Gentian achieved compounded annual sales growth of 23%, significantly outpacing underlying organic market growth and confirming the strength of our strategy. (https://www.gentian.com/hubfs/GDASA+annual+report+2025.pdf)
 - Gentian Diagnostics ASA 2026 filings — annual reports ... : All 69 regulatory filings released by Gentian Diagnostics ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gentian-diagnostics-asa/2026/)
 - Gentian Diagnostics ASA 2025 filings — annual reports ... : All 64 regulatory filings released by Gentian Diagnostics ASA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/gentian-diagnostics-asa/2025/)
+- Gentian Diagnostics ASA publie ses résultats annuels pour l ... : Feb 11, 2026 · Sur l'année complète, la société a enregistré un chiffre d'affaires de 176,5 millions de NOK contre 152,07 millions de NOK un an plus tôt. (https://www.zonebourse.com/actualite-bourse/gentian-diagnostics-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ad2d980f425)

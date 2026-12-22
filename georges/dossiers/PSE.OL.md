@@ -61,11 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Pétrolia — Wikipédia : Pétrolia mène ses activités en Gaspésie et sur l' île d'Anticosti. Pétrolia et ses partenaires sont principalement actifs en Gaspésie et sur Anticosti. En Gaspésie, les propriétés Bourque archive, Haldimand archive font actuellement l'objet de divers (https://fr.wikipedia.org/wiki/Pétrolia)
+- Petrolia SE : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Petrolia SE (PSE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/finances-segments/)
+- Petrolia Energy Competitors: Market Share & Financial ... : 3 days ago · Petrolia Energy's Position in Industry Market Structure Market-capitalization share and concentration across all 116 companies in Petrolia Energy's industry classification, broader than the peer set above. Market cap in millions of $. (https://csimarket.com/stocks/BBLS-Competitors)
+- Petrolia SE : Performances sectorielles - Services et ... : Services et équipements liés au pétrole - Autres Bourse Actions Action PSE Secteur Petrolia SE (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- PETROLIA SE ANNUAL REPORT 25 : the business and the financial position of Petrolia SE and the undertakings included in the consolidated accounts taken as a whole together with a description of the principal risks and uncertainties that they are facing. (https://petrolia.eu/wp-content/uploads/2026/04/PSE-2025.pdf)
-- Petrolia SE 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Petrolia SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/petrolia-as/2026/)
-- Petrolia SE Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Petrolia SE is an energy company with two business segments: exploration & production (E&P) and OilService. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the repor (https://financialfilings.com/companies/petrolia-as/)
-- Petrolia SE publie ses résultats annuels pour l'exercice clos ... : Feb 26, 2026 · Petrolia SE a publié ses résultats financiers pour l'exercice complet clos au 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 60,35 millions USD, contre 53 ... (https://www.zonebourse.com/actualite-bourse/petrolia-se-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cdfde8bf725)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

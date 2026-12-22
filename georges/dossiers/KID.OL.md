@@ -68,12 +68,9 @@ Ratios calculés :
 
 - Kid ASA : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle Kid ASA Détaillants de textile d'ameublement (Consommation cyclique) - Performances sectorielles KIDo: (https://www.zonebourse.com/cours/action/KID-ASA-111967153/secteur-notations/)
 - Kid ASA : Comparaison Sectorielle (Détaillants de textile d ... : Comparaison sectorielle Kid ASA Détaillants de textile d'ameublement (Consommation cyclique) - Performances sectorielles 0RCW:LON (https://www.zonebourse.com/cours/action/KID-ASA-36717994/secteur-consensus/)
-- Kid ASA - Third Quarter 2026 Results  Kid ASA Investor Relations : Nov 5, 2026 · Kid ASA - Third Quarter 2026 Results Lier, 5 November 2026: Kid Group, a leading home and interior retailer in the Nordics, announces its financial results for the third quarter of 2026. HIGHLIGHTS FOR THE QUARTER INCLUDE: - Group reven (https://investor.kid.no/press-and-financial-messages/685690-kid-asa-third-quarter-2026-results/)
-- Kid ASA (KID.OL) Stock Price, News, Quote & History - Yahoo ... : Find the latest Kid ASA (KID.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/KID.OL/?fr=sycsrp_catchall)
+- Analyse & Aperçu des parts de marché de King Jouet  Similarweb : Voir les performances de King Jouet en novembre 2026, analyser l'état des actions et la situation financière de King Jouet, découvrir les principaux concurrents de King Jouet, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/king-jouet.com/)
+- Kid ASA (KID.OL) Stock Price, News, Quote & History - Yahoo ... : Kid ASA, together with its subsidiaries, operates as a home textile retailer in Norway, Sweden, Finland, and Estonia. (https://finance.yahoo.com/quote/KID.OL/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations  Kid ASA Investor Relations : Nov 5, 2026 · Quarterly and annual reports, results presentations and webcasts from Kid ASA. (https://investor.kid.no/reports-and-presentations/)
-- Home  Kid ASA Investor Relations : Nov 5, 2026 · Investor relations for Kid ASA: share information, regulatory announcements, financial reports and the financial calendar. (https://investor.kid.no/)
-- Kid ASA 2026 filings — annual reports & disclosures : All 53 regulatory filings released by Kid ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kid-asa/2026/)
-- Kid ASA (KID) Chiffre d'affaires - Investing.com : Dec 31, 2021 · Le chiffre d'affaires de Kid pour les douze derniers mois est de 4,07 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Kid ASA et plus. (https://fr.investing.com/pro/OB:KID/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

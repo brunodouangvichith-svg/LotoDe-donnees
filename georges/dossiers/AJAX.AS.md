@@ -65,14 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de AFC AJAX : Le code ISIN de AJAX (numéro mondial de société cotée) est NL0000018034. Le secteur de AFC AJAX est Voyages et loisirs. 
-- AFC Ajax NV: Shareholders Board Members Managers and Company Profile  NL0000018034  MarketScreener : AFC Ajax NV: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext… 
-- AFC Ajax (ENXTAM:AJAX) - Stock Analysis - Simply Wall St : April 10, 2026 - Return vs Industry: AJAX exceeded the Dutch Entertainment industry which returned -19.6% over the past year. 
-- Profil de l'entreprise AFC Ajax NV : AFC Ajax NV operates a football club in the Netherlands. It also operates a stadium and a youth academy. 
+- AFC Ajax NV (AJAX) Comparaison des Concurrents Déclarés ... : Sep 27, 2026 · AFC Ajax NV (AJAX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/afc-ajax-nv-AJAX/concurrents)
+- AFC Ajax NV (AFCJF) Competitors 2026 - GuruFocus : Compare AFC Ajax NV (AFCJF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/AFCJF/analysis)
+- AFC Ajax NV : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle AFC Ajax NV Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles AJAX:AMS (https://www.zonebourse.com/cours/action/AFC-AJAX-NV-6296/secteur-finances/)
+- AFC Ajax NV : Comparaison Sectorielle (Sites sportifs ... : Comparaison sectorielle AFC Ajax NV Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles AJXA: (https://www.zonebourse.com/cours/action/AFC-AJAX-NV-111964620/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Ajax : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Ajax : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ajax-NL0000018034-comptes.html)
-- Résultats entreprise AFC AJAX, chiffre d'affaires (CA) et ... : NL0000018034 AJAX données temps différé Politique d'exécution Cotation sur les autres places (https://www.boursorama.com/cours/societe/chiffres-cles/1rAAJAX/)
-- Jaarverslag 2025/2026 - Ajax.nl : Dec 31, 2019 · Halfjaarcijfers AFC Ajax NV per 31-12-2024 Halfjaarcijfers AFC Ajax NV per 31-12-2025 Jaarverslag AFC Ajax NV 2020/2021 Jaarverslag AFC Ajax NV 2019/2020 Jaarverslag AFC Ajax NV 2018/2019 Jaarverslag AFC Ajax NV 2017/2018 Jaarverslag A (https://www.ajax.nl/club/jaarverslag/)
-- AFC Ajax N.V. 2026 filings — annual reports & disclosures : All 9 regulatory filings released by AFC Ajax N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/afc-ajax-nv/2026/)
+- Données financières AFC Ajax NV (AJAX.AS) : Le chiffre d'affaires 2025 de la société AFC Ajax NV est de 178.13 M (EUR), en augmentation de 20.68%. 
+- AS:AJAX Financials  AFC Ajax NV - Investing.com : Earnings: Revenue / Forecast · 81.37M / -- · EPS Revisions · Ajax reported sales of The Ajax EPS (TTM) is 0.11. 
+- Annual Figures of AFC Ajax NV 2023/2024 : AFC Ajax reported a loss of € 9.8 million for the 2023/2024 financial year compared to a profit of € 39.0 million in the previous year. 
+- AFC Ajax (OTCPK:AFCJ.F) - Earnings & Revenue Performance - Simply Wall St : AFC Ajax's earnings have been declining at an average annual rate of -25.7%, while the Entertainment industry saw earnings growing at 23.3% annually. 
