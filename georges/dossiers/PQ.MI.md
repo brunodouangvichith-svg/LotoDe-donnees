@@ -69,4 +69,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Press Releases and Financial Notices 2025 - piquadro.com : Piquadro SpA per la trasmissione delle Regulated Information ha scelto di avvalersi del del sistema di diffusione eMarket SDIR gestito da Teleborsa S.r.l., con sede in Piazza di Priscilla 4, Roma. (https://www.piquadro.com/blogs/investor-relations/press-releases-and-financial-notices-2025)
+- Résultats entreprise PIQUADRO, chiffre d'affaires (CA) et ... : Consultez les données financières de PIQUADRO PQ MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPQ/)
+- Piquadro S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 15, 2026 · Piquadro S.p.A. (BIT:PQ) annonce un programme de rachat de 1 000 000 d’actions, pour 2,5 millions d’euros. Piquadro S.p.A. a communiqué ses résultats financiers pour l'ensemble de... (https://www.zonebourse.com/actualite-bourse/piquadro-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-mars-2026-ce7f5cd2dc8cf225)
+- Piquadro - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports de durabilité (https://companiesmarketcap.com/fr/piquadro/rapports-annuels/)

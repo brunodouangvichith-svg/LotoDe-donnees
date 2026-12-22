@@ -67,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Relx Plc Competitors: Market Share & Financial Comparison ... : 3 days ago · Relx Plc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Relx Plc (RELX) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each pee (https://csimarket.com/stocks/RELX-Competitors)
-- RELX PLC (RELX) Stock Competitors & Similar Stocks Comparison ...Top Relx (REL) Competitors 2026  MarketBeatRELX PLC (RE : RELX PLC (RELX) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Is Relx (LON:REL) the best stock in the Professional Services industry? Compare REL (https://seekingalpha.com/symbol/RELX/peers/comparison)
-- Top Relx (REL) Competitors 2026  MarketBeat : 1 day ago · Is Relx (LON:REL) the best stock in the Professional Services industry? Compare REL to competitors like PPHC and J with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/REL/competitors-and-alternatives/)
-- RELX PLC (RELX) Competitors 2026 - GuruFocus : Compare RELX PLC (RELX) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/RELX/analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Reports – RELX - Information-based analytics and ... : Hard copies of the Annual Report, Form 20-F and, in respect of the financial year 2021 onwards, the Netherlands Annual Report, are available free of charge on request from the Company’s registered office, 1-3 Strand, London WC2N 5JR or from company.s (https://www.relx.com/investors/annual-reports/2024)
+- Key financial data – RELX - Information-based analytics and ... : RELX uses adjusted and underlying figures as additional performance measures. Adjusted figures primarily exclude the amortisation of acquired intangible assets and other items related to acquisitions and disposals, and the associated deferred tax mov (https://www.relx.com/investors/key-financial-data)
+- Comptes et résultats RELX : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS de RELX : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/relx-GB00B2B0DG97-comptes.html)
+- Résultats entreprise RELX, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de RELX REL LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uREL.L/)

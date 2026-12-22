@@ -59,8 +59,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Les marques concurrente de JACQUES BOGART : JACQUES BOGART, créée en 1979 (Pays-Bas), a 113 marques sœurs et 16199 marques concurrentes. JACQUES BOGART appartient à Jacques Bogart, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-jacques-bogart-10053474000-fr0012872141/marques-concurrentes/)
+- Concurrents de PARFUMS JACQUES BOGART - FranceBeauté : Concurrents de la société PARFUMS JACQUES BOGART. Contactez-les directement ou demandez-leur un devis. (https://www.francebeaute.fr/entreprise/parfums-jacques-bogart--paris-200669775/concurrents)
+- BOGART Cours Action JBOG, Cotation Bourse Euronext Paris ... : Le cours de l'action BOGART JBOG en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPJBOG/)
+- Bogart S.a. – Jacques Bogart (Paris) : chiffre d'affaires et ... : Analyse financière et comptes expliqués de Bogart S.a. Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2024, et ce qui a changé depuis 2020. (https://www.lescomptes.com/entreprise/bogart-sa-304396047)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Jacques Bogart : chiffre d'affaires ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Jacques Bogart : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/jacques-bogart-FR0012872141-comptes.html)
+- Groupe Bogart - FINANCIAL REPORTS : Le Groupe Bogart est une maison indépendante familiale qui détient aujourd'hui 9 marques de parfums et cosmétiques en propre et sous licence. (https://www.groupe-bogart.com/en/investors/financial-reports.html)
+- Groupe Bogart - RAPPORTS FINANCIERS : Le Groupe Bogart est une maison indépendante familiale qui détient aujourd'hui 9 marques de parfums et cosmétiques en propre et sous licence. (https://www.groupe-bogart.com/investisseurs/rapports-financiers.html)
+- Bogart S.a. – Jacques Bogart (Paris) : chiffre d'affaires et ... : Société mère d'un groupe : comptes consolidés 2024, 289 M€ de chiffre d'affaires (−1,2 %), perte nette de 370 k€, dont une perte de 441 k€ pour le groupe, dettes financières de 212 M€ (2,6 fois ses fonds propres) pour 43,2 M€ de trésorerie. (https://www.lescomptes.com/entreprise/bogart-sa-304396047)

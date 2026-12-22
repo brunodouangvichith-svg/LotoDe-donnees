@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Axactor ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Axactor ASA Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles ACR: (https://www.zonebourse.com/cours/action/AXACTOR-ASA-50061091/secteur-valorisation/)
+- Share and debt information - Axactor Group : Share and debt information Axactor is a public limited company, incorporated in accordance with Norwegian law. The Axactor share is listed on the Oslo Stock Exchange. The ticker code is ACR. (https://www.axactor.com/investor-relations/share-and-debt-information)
+- Axactor ASA : Comparaison Sectorielle (Services financiers ... : Comparaison sectorielle Axactor ASA Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles AXAO:STO (https://www.zonebourse.com/cours/action/AXACTOR-ASA-50061096/secteur-consensus/)
+- Investor relations - Axactor Group : Oct 29, 2026 · Axactor acquires and collects on own portfolios of non-performing loans and also provides debt collection and accounts receivable management for third parties. The debt collection market is estimated at about 1,000 billion euros across (https://www.axactor.com/investor-relations)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Axactor Group : Reports and presentations Axactor's financial reports - interim reports, half-yearly reports, annual reports and investor presentations. (https://www.axactor.com/investor-relations/reports-and-presentations)
-- Axactor ASA: Annual report 2025 : Apr 10, 2026 · Annual Report Axactor ASA's Annual report for 2025, including the Sustainability statement and Remuneration report, is published today, 10 April 2026.  Ax (https://www.axactor.com/news/axactor-asa-annual-report-2025)
+- Reports and presentations - Axactor Group : Axactor's financial reports - interim reports, half-yearly reports, annual reports and investor presentations. (https://www.axactor.com/investor-relations/reports-and-presentations)
+- Axactor ASA: Annual report 2025 : Apr 10, 2026 · Axactor ASA's Annual report for 2025, including the Sustainability statement and Remuneration report, is published today, 10 April 2026.  Axactor Annual report 2025 (PDF) (https://www.axactor.com/news/axactor-asa-annual-report-2025)
 - Axactor SE 2026 filings — annual reports & disclosures : All 107 regulatory filings released by Axactor SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/axactor-se/2026/)
-- Axactor ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Axactor ASA de 2015 à 2025 (https://companiesmarketcap.com/fr/axactor-asa/rapports-annuels/)
+- Axactor ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💳 Services financiers Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/axactor-asa/rapports-annuels/)

@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Competitive position and Outlook - VINCI : Concessions Outlook Activity in VINCI Concessions’ business lines is expected to continue growing in 2026, thanks to unabated demand for mobility worldwide. VINCI Airports In the airport sector, traffic should continue growing slightly overall, track (https://www.vinci.com/en/finance/investors/financial-information/competitive-position-and-outlook)
-- Positionnement sectoriel et perspectives - VINCI : Positionnement sectoriel VINCI Construction Réseaux de spécialité Soletanche Freyssinet, leader mondial du génie civil spécialisé avec des activités dans plus de 100 pays dans le monde, est présent sur un marché très fragmenté. Parmi ses concurrents  (https://www.vinci.com/finances/investisseurs/information-financiere/positionnement-sectoriel-et-perspectives)
-- Vinci SA Peers & Key Competitors - GlobalData : Discover information and data insights on Vinci SA key competitors and market peers. (https://www.globaldata.com/company-profile/vinci-sa/competitors/)
+- Competitive position and Outlook - VINCI : With revenue of €8.6 billion, VINCI Energies is a major player in the French market, where it competes mainly with Spie, Equans (Bouygues) and Eiffage Énergie Systèmes. (https://www.vinci.com/en/finance/investors/financial-information/competitive-position-and-outlook)
+- Positionnement sectoriel et perspectives - VINCI : VINCI Airports est le premier opérateur aéroportuaire privé et le plus diversifié géographiquement avec plus de 70 plateformes exploitées dans le monde en 2025. Les principaux groupes aéroportuaires européens cotés du secteur sont Aena, Groupe ADP et (https://www.vinci.com/finances/investisseurs/information-financiere/positionnement-sectoriel-et-perspectives)
+- Vinci SA Peers & Key Competitors - GlobalData : Discover information and data insights on Vinci SA's key competitors and market peers. (https://www.globaldata.com/company-profile/vinci-sa/competitors/)
 - Top Vinci Competitors and Alternatives  Craft.co : Vinci's main competitors include Astaris, Eiffage, Budimex and Power Construction Corporation of China. Compare Vinci to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/vinci/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats et chiffres clés - VINCI : Dec 2, 2024 · Historique des résultats Découvrez ici l'historique des résultats annuels, semestriels et les informations trimestrielles du groupe VINCI. (https://www.vinci.com/finances/resultats-et-chiffres-cles)
+- Vinci : comptes, chiffre d'affaires, résultat net et bilan : 23 hours ago · Retrouvez les comptes consolidés IFRS de Vinci : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vinci-FR0000125486-comptes.html)
+- Résultats entreprise VINCI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VINCI DG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPDG/)
+- Vinci SA publie ses résultats annuels pour l'exercice clos le ... : Feb 6, 2026 · Vinci SA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, le groupe a enregistré un chiffre d'affaires de 75 371 millions d'euros, contre... (https://www.zonebourse.com/actualite-bourse/vinci-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5aded881f522)

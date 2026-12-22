@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Viohalco Competitors and Alternatives  Craft.co : Viohalco's main competitors include Rye Electric, Thorpe, Abelv Engenharia and Links Middle East. Compare Viohalco to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/viohalco/competitors)
-- Viohalco SA (ATH:VIO) Competitors 2025 - GuruFocus : Compare Viohalco SA (ATH:VIO) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/ATH:VIO/analysis)
-- Viohalco S.A. : Comparaison Sectorielle (Métaux non ferreux ... : Oct 7, 2026 · Secteur: Matériaux de base Ressources minérales Métallurgie / Extraction Exploitations minières et métallurgie Métaux non ferreux - Autres (https://www.zonebourse.com/cours/action/VIOHALCO-S-A-14884962/secteur-consensus/)
-- Viohalco : Overview Viohalco S.A. is a holding company of leading metal processing companies in Europe. Based in Belgium is listed on Euronext Brussels (November 2013) and the Euronext Athens (February 2014). Viohalco companies generate a consolidated annual re (https://www.viohalco.com/)
+- VIOHALCO SA/NV 30 Avenue Marnix, 1000 Bruxelles, Belgique : Les secteurs sur lesquels le Groupe est actif sont très compétitifs. les filiales de la Société. En conséquence, ces concurrents pourraient mieux faire face · qu’elles, à une pression à… 
+- Société VIOHALCO VIO Euronext Bruxelles : Secteur d'activité, Actionnaire, PDG et Capitalisation - Boursorama : BE0974271034 VIO: secteur (niv. 2) Produits miniers et minéraux · ouverture 14,0400 · clôture veille 14,0400 · + haut 14,0800 · + bas 13,8000 
+- Viohalco S.A.: Actionnaires Dirigeants et Profil Société  VIO  BE0974271034  Zonebourse : June 19, 2026 - Viohalco S.A. est une société holding qui figure parmi les principales entreprises de transformation des métaux et qui fabrique de… 
+- Viohalco (ENXTBR:VIO) - Stock Analysis - Simply Wall St : October 30, 2025 - Research Viohalco's (ENXTBR:VIO) fundamentals, past performance, valuation, dividends and more. 
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Viohalco : 100 years history en gr Viohalco Segments Markets Investors Sustainability Technology Media Contact (https://www.viohalco.com/676/en/Annual-reports/)
-- Rapport annuel 2025 - viohalco.com : dernières années. Le chiffre d’affaires a progressé, soutenu par des volumes de vente plus élevés et une meilleure tarification, tandis que la rentabilité a été encore renforcée par de solides performances opérationnelles, en particulier dans les seg (https://www.viohalco.com/Files/Documents/annual-report-2025-fr.pdf)
+- Annual reports - Viohalco : Annual reports Consolidated Annual Report 2025 ... Copyright © 2026 Viohalco. All rights reserved (https://www.viohalco.com/676/en/Annual-reports/)
+- Rapport annuel 2025 - viohalco.com : Le chiffre d’affaires a atteint 7,2 milliards d’euros, en hausse de 9% par rapport à l’année précédente (2024 : 6,6 milliards d’euros), principalement grâce à l’augmentation des volumes de vente et des prix. (https://www.viohalco.com/Files/Documents/annual-report-2025-fr.pdf)
 - Comptes et résultats Viohalco : chiffre d'affaires, résultat ... : Nov 20, 2026 · Retrouvez les comptes consolidés IFRS de Viohalco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/viohalco-BE0974271034-comptes.html)
-- Résultats entreprise VIOHALCO, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-VIO/)
+- Résultats entreprise VIOHALCO, chiffre d'affaires (CA) et ... : Consultez les données financières de VIOHALCO VIO Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-VIO/)

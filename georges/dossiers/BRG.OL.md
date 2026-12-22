@@ -67,14 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Borregaard - Wikipedia : Borregaard is a Norwegian company established in 1889 in the southeastern town of Sarpsborg in Østfold county. Its main products were traditionally pulp and paper. (https://en.wikipedia.org/wiki/Borregaard)
-- Borregaard - The Sustainable Biorefinery : Borregaard operates one of the world's most advanced and sustainable biorefineries. By using natural, renewable raw materials, we produce advanced and environmentally friendly biochemicals that can replace oil-based products. (https://www.borregaard.com/)
+- Borregaard ASA (BRGAY) Stock Competitors & Similar Stocks ... : Borregaard ASA (BRGAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BRGAY/peers/comparison)
 - Annual reports - Borregaard : Mar 23, 2021 · Annual reports 26/03/2026 Annual Report 2025 26/03/2026 borregaard-2025-12-31-1-en 20/03/2025 Annual Report 2024 20/03/2025 borregaardasa-2024-12-31-en 20/03/2024 ... (https://www.borregaard.com/investors/reports-presentations/annual-reports/)
-- Borregaard ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Borregaard ASA Industrie de chimie biotechnologique (Matériaux de base) - Performances sectorielles 0QB7:LON (https://www.zonebourse.com/cours/action/BORREGAARD-ASA-11979261/secteur-valorisation/)
+- Borregaard ASA : Borregaard is the leading producer of lignin-based biopolymers, with an estimated 35-40%4 of the volume in the global market. Here, the company offers over 600 unique products for applications within agrochemicals, battery production, industrial bind (https://info.borregaard.com/hubfs/Media/InvestorFiles/scope_ratings_borregaard_asa_rating_report_2023_mar.pdf?hsLang=en)
+- Borregaard ASA : Comparaison Sectorielle (Industrie de chimie ... : Comparaison sectorielle Borregaard ASA Industrie de chimie biotechnologique (Matériaux de base) - Performances sectorielles BO4:FRA (https://www.zonebourse.com/cours/action/BORREGAARD-ASA-11782434/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Borregaard (BST:BO4) Stock Forecast & Analyst Predictions - Simply Wall St : Borregaard ASA announced earnings guidance for the second quarter and the full year 2025. 
-- Annual reports - Borregaard : See all reports & presentations · © Borregaard AS - Privacy Policy - Cookie Policy 
-- Revenue - Borregaard ASA (OSE:BRG) - Alpha Spread : The average annual Revenue growth rates for Borregaard ASA have been 2% over the past three years , 7% over the past five years , and 6% over the past… 
-- Action Borregaard (BRG) → analyse boursière, avis, ratios et dividendes  Les Investisseurs Heureux : March 18, 2026 - Le chiffre d’affaires annuel a continué de progresser (+6,8% en 2024), et la marge d’EBITDA a atteint un niveau impressionnant de 25%, attestant d’une discipline… 
+- Annual reports - Borregaard : Mar 23, 2021 · Borregaard Annual Report 2021 23/03/2021 Annual Report 2020 26/03/2020 Annual Report 2019 21/03/2019 Annual Report 2018 22/03/2018 Annual Report 2017 29/03/2017 Annual Report 2016 23/03/2016 Annual report 2015 25/03/2015 Annual Report  (https://www.borregaard.com/investors/reports-presentations/annual-reports/)
+- ANNUAL REPORT - info.borregaard.com : Borregaard's business model is closely linked to the integrated nature of its biorefinery concept, which utilises the three key components of wood – fibres, lignins and sugars – to produce a diversified portfolio of products. (https://info.borregaard.com/hubfs/Media/InvestorFiles/GeneralMeeting2025/Annual+Report+2024.pdf?hsLang=en)
+- Borregaard 2026 filings — annual reports & disclosures : All 91 regulatory filings released by Borregaard in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/borregaard/2026/)
+- Résultats entreprise BORREGAARD, chiffre d'affaires (CA) et ... : Consultez les données financières de BORREGAARD 0QB7 LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/2u0QB7.LQ/)

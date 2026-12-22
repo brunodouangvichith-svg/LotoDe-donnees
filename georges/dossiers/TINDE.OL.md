@@ -53,8 +53,8 @@ Ratios calculés :
 
 - Tinde Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Tinde Sparebank Banques commerciales (Services Financiers) - Performances sectorielles TINDE: (https://www.zonebourse.com/cours/action/TINDE-SPAREBANK-106582452/secteur-valorisation/)
 - Tinde Sparebank : Performances sectorielles - Banques ... : Comparaison sectorielle Tinde Sparebank Banques commerciales (Services Financiers) - Performances sectorielles TINDE: (https://www.zonebourse.com/cours/action/TINDE-SPAREBANK-106582452/secteur/)
-- Tinde Sparebank (OSL:TINDE) Stock Price, Chart & NewsTinde Sparebank Capitalisation - Investing.comTinde Sparebank (TIND : 1 day ago · Get the latest Tinde Sparebank (OSL:TINDE) stock price quote with financials, statistics, dividends, charts, historical data and more. Le Capitalisation actuel de Tinde Sparebank est de 620,8 M. Comparez le Capitalisation actuel à la perf (https://stockanalysis.com/quote/osl/TINDE/)
-- Tinde Sparebank Capitalisation - Investing.com : Le Capitalisation actuel de Tinde Sparebank est de 620,8 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de TINDE à ses concurrents. (https://fr.investing.com/pro/OB:TINDE/explorer/marketcap)
+- Tinde Sparebank (OSL:TINDE) Stock Price, Chart & NewsTinde Sparebank Capitalisation - Investing.comTinde Sparebank (OSL: : 1 day ago · Tinde Sparebank operates as a savings bank that provides various financial products and services to retail and corporate customers in Norway. It offers savings and pension accounts, credit cards, and mobile and online banking services. No (https://stockanalysis.com/quote/osl/TINDE/)
+- Tinde Sparebank Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Tinde Sparebank car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:TINDE/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 

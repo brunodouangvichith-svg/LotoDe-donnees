@@ -60,9 +60,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Polight ASA, PLT:OSL profile - FT.com - Financial Times : 4 days ago · Polight ASA (PLT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PLT:OSL)
-- poLight - 2025 Company Profile, Team, Funding, Competitors ...Polight ASA (PLT.OL)  Stock Price & Latest News  ReutersIn : Dec 27, 2025 · poLight is a series C company based in Horten (Norway), founded in 2005. It operates as a Developer of focus actuators for optical lenses. poLight has raised $58.2M in funding. The company has 19 active competitors, including 7 funded  (https://tracxn.com/d/companies/polight/__X5jx3WNyX7x-7aFizwzXJAhb1FMeEzq0naksgF7vSHo)
-- Investors - poLight : About poLight® poLight ASA was founded in 2005 and is a publicly-traded company (OSE: PLT) that offers a patented, proprietary tunable optics technology, starting with its first product TLens®, which replicates “the human eye” experience in autofocus (https://www.polight.com/investors/)
-- poLight ASA (OSL:PLT) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for poLight ASA (OSL:PLT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PLT/revenue/)
+- poLight ASA (OSL:PLT) Company Profile & DescriptionpoLight ASA (OSL:PLT) Stock Price, Chart & NewsPLT.OL -  Stock Price  : 1 day ago · It serves smartphones and wearables, industrial, augmented reality, healthcare, and webcams markets. poLight ASA was founded in 2005 and is headquartered in Tønsberg, Norway. 4 days ago · poLight ASA develops optical lens for consumer dev (https://stockanalysis.com/quote/osl/PLT/company/)
+- poLight ASA (OSL:PLT) Stock Price, Chart & NewsPLT.OL -  Stock Price & Latest News  ReutersPLT  poLight ASA Profile  Mar : 4 days ago · poLight ASA develops optical lens for consumer devices and professional applications in Europe, Asia, and the United States. The company’s lens replicates the lens of the human eye enabling the implementation of autofocus functions for v (https://stockanalysis.com/quote/osl/PLT/)
+- Reports & Presentations - poLight : Oct 29, 2026 · 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 (https://www.polight.com/investors/reports-presentations/)
 
 ## Recherche web : résultats et perspectives
 

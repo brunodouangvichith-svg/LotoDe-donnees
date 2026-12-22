@@ -61,11 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Concurrents de GOLD BY GOLD - FranceEnvironnement : Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à GOLD BY GOLD. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/gold-by-gold--paris-400164720/concurrents)
 - Gold by Gold SA, ALGLD:PAR profile - FT.com - Financial Times : 6 days ago · Gold by Gold SA (ALGLD:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALGLD:PAR)
-- Concurrents de GOLD BY GOLD - FranceEnvironnement : Concurrents de la société GOLD BY GOLD. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/gold-by-gold--paris-400164720/concurrents)
 - GOLD BY GOLD Cours Action ALGLD, Cotation Bourse Euronext ... : Le cours de l'action GOLD BY GOLD ALGLD en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALGLD/)
-- Qui sommes-nous — GoldbyGoldGold by Gold: Actionnaires Dirigeants et Profil Société ...Gold by Gold : Comparaison sector : Accueil › Qui sommes-nous ? LE GROUPE Identité Fondé en 1992 et coté à Paris sur Euronext Growth ® (FR0011208693 – ALGLD), Gold by Gold est un groupe français intégré et indépendant. Fort d’un savoir-faire reconnu, il incarne depuis sa création une a (https://www.goldbygold.com/qui-sommes-nous/)
+- Qui sommes-nous — GoldbyGoldGold by GoldGold by Gold: Actionnaires Dirigeants et Profil Société ...Gold by Gold : Compar : Fondé en 1992 et coté à Paris sur Euronext Growth ® (FR0011208693 – ALGLD), Gold by Gold est un groupe français intégré et indépendant. Fort d’un savoir-faire reconnu, il incarne depuis sa création une approche rigoureuse, engagée et rentable de la f (https://www.goldbygold.com/qui-sommes-nous/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Gold by Gold : chiffre d'affaires ... : Dec 10, 2026 · Retrouvez les comptes consolidés IFRS de Gold by Gold : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/gold-by-gold-FR0011208693-comptes.html)
+- Société GOLD BY GOLD : Chiffre d'affaires, statuts, extrait d ... : GOLD BY GOLD à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/gold-by-gold-384229753)
+- SA GOLD BY GOLD : Les conventions générales comptables ont été appliquées dans le respect du principe de prudence, conformément aux hypothèses de base : continuité de l'exploitation, permanence des méthodes comptables d'un exercice à l'autre, indépendance des exercice (https://goldbygold.com/download/a9ee554ba6f19c3760d2203577ca6eb0)
+- Résultats entreprise GOLD BY GOLD, chiffre d'affaires (CA) et ... : Consultez les données financières de GOLD BY GOLD ALGLD Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALGLD/)

@@ -68,9 +68,9 @@ Ratios calculés :
 
 - Borgosesia SpA (MIL:BO) Competitors 2026 - GuruFocus : Compare Borgosesia SpA (MIL:BO) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/IT0024/analysis)
 - BORGOSESIA SPA Company Profile  MILANO, MILANO, Italy ... : Find company research, competitor information, contact details & financial data for BORGOSESIA SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.borgosesia_spa.fbafc683b114c305844ac512ca48996e.html)
+- Borgosesia SpA Fundamental Company Report Including Financial ... : The report also enables direct comparison to be made between Borgosesia SpA and its competitors. This provides our Clients with a clear understanding of Borgosesia SpA position in the Clothing, Textiles and Accessories Industry. (https://marketpublishers.com/report/consumers_goods/textile/borgosesia_spa_swot_analysis_bac.html)
 - Investor Relations - Borgosesia Spa : Borgosesia in the Stock Exchange Share Price Patti Parasociali Conversione obbligatoria azioni di risparmio in azioni ordinarie Voto maggiorato Offerta di scambio azioni KRONOS Offerta in Opzione Scissione parziale e proporzionale del patrimonio di C (https://borgosesiaspa.it/en/investor-relations-en/)
-- Borgosesia SpA (BO) Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Borgosesia pour les douze derniers mois est de 18,851 millions. Consulter tendances, graphiques du Chiffre d'affaires de Borgosesia SpA et plus. (https://fr.investing.com/pro/BIT:BO/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Koninklijke KPN N.V. : Performances sectorielles - Autres ... : Comparaison sectorielle Koninklijke KPN N.V. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles KKPNY:NYSE (https://www.zonebourse.com/cours/action/KONINKLIJKE-KPN-N-V-13292/secteur/)
 - Koninklijke KPN NV (KPN) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Koninklijke KPN NV (KPN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/koninklijke-kpn-nv-KPN/concurrents)
+- Koninklijke KPN N.V. : Performances sectorielles - Autres ... : Comparaison sectorielle Koninklijke KPN N.V. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles KKPNY:NYSE (https://www.zonebourse.com/cours/action/KONINKLIJKE-KPN-N-V-13292/secteur/)
 - Koninklijke KPN N.V. : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Koninklijke KPN N.V. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles KPN:ETR (https://www.zonebourse.com/cours/action/KONINKLIJKE-KPN-N-V-445349/secteur-consensus/)
 - Koninklijke KPN NV (KPN) Publicly Disclosed Competitors ... : Koninklijke KPN NV (KPN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/KPN/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- KPN - Results & Reports - Presentations : Nov 26, 2024 · For Investor Relations inquiries or to subscribe to email alerts, please contact us via email. © 2026 KPN - All rights reserved. Powered By Q4 Inc. 5.53.0.1. (https://ir.kpn.com/results-and-reports/presentations/default.aspx)
+- Comptes et résultats KPN : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS de KPN : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kpn-kon-NL0000009082-comptes.html)
+- KPN Annual Report 2025 : In a year in which connectivity, digitization and artificial intelligence increasingly impacted our society, KPN remained unwavering in its commitment to connecting everyone in the Netherlands to a sustainable future. (https://annualreport2025.kpn/)
+- KPN integrated annual report 2025 : Koninklijke KPN N.V. was incorporated in 1989 and is domiciled in the Netherlands. Koninklijke KPN N.V. (hereafter: "KPN" or "the company") is registered at the Chamber of Commerce (fnle no. 02045200). (https://annualreport2025.kpn/files/KPN-IAR-Financial-statements-2025.pdf)

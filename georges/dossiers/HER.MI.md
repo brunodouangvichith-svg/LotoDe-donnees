@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Hera Spa (HER) Comparaison des Concurrents Déclarés ... : Hera Spa (HER) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/HER/concurrents)
+- Hera Spa (HER) Publicly Disclosed Competitors Comparison  ADVFN : Hera Spa (HER) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/HER/competitors)
+- Hera SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Hera SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/hera-spa/competitors/)
+- Hera S.p.A. (HRASF) Stock Competitors & Similar Stocks ... : Hera S.p.A. (HRASF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/HRASF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Hera S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 25, 2026 · Hera S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 12.812,2 millions d ... (https://www.zonebourse.com/actualite-bourse/hera-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3d08cf326)
-- Results and Presentations - Hera Group : The Hera Group is the leading multi-utility in environmental, water, and energy services based in Bologna. (https://eng.gruppohera.it/group_eng/investor-relations/results-and-presentations)
+- Hera S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 25, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 12.812,2 millions d'euros, contre 12.889,7 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/hera-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3d08cf326)
+- Results and Presentations - Hera Group : Summary data and overall documentation regarding Hera Group's financial statements and results. (https://eng.gruppohera.it/group_eng/investor-relations/results-and-presentations)
 - Risultati e presentazioni - Gruppo Hera : In questa sezione si trovano dati di sintesi e tutta la documentazione su bilanci e risultati del Gruppo Hera. (https://www.gruppohera.it/gruppo/investitori/risultati-e-presentazioni)
 - Société HÉRA (814697892) : Chiffre d'affaires, statuts ... : HÉRA à CHATILLON (92320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/hera-814697892)

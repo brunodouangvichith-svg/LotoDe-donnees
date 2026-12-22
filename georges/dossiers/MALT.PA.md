@@ -68,7 +68,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Malteries Franco-Belges : comptes, chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Malteries Franco-Belges : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/malteries-fco-bel-FR0000030074-comptes.html)
-- Société MALTERIES FRANCO BELGES : Chiffre d'affaires, statuts ... : Description : MALTERIES FRANCO-BELGES Société Anonyme au capital de 15.123.000 € Siège social : Quai du Général Sarrail - 10400 NOGENT SUR SEINE 552 121 816 RCS TROYES AVIS PREALABLE A L’ASSEMBLEE Les actionnaires de la société sont informés qu’ils s (https://www.pappers.fr/entreprise/malteries-franco-belges-552121816)
-- Communiqué de presse Résultats de l’exercice 2025-2026 MFB ... : MFB affiche une bonne résistance dans un contexte de marché dégradé Nogent sur Seine, le 27 octobre 2026 - Malteries Franco-Belges (Euronext Paris / FR0000030074) publie ses résultats annuels clos au 30 juin 2026 arrêtés par le Conseil d’Administrati (https://souffletprdmedias.blob.core.windows.net/malteriesfrancobelges/2026-10-27-MFB-CP-Resultats-FY25-26.pdf)
-- Chiffre d'affaires et résultat Malteries Franco-Belges ... : Consultez les comptes détaillés de la société Malteries Franco-Belges. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/malteries-franco-belges-FR0000030074,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

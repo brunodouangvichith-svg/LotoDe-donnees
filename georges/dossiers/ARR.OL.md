@@ -64,11 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Investor relations for Arribatec Group ASA : Dec 2, 2026 · Arribatec Group is a global supplier of digital business solutions. The company’s core competence is focused on the right mix of ERP systems, cloud services, integrations, business management and consulting services. Arribatec is listed (https://www.arribatec.com/investors/)
+- Financial Reporting - Arribatec Group : Find all financial documents from Arribatec Group ASA here. Watch the stream on 18th November, when Arribatec Group CEO, Ole Jakob Kjølvik, and CFO, Bent Hammer, presented the financial results from the third quarter. (https://www.arribatec.com/investors/financial/)
+- Arribatec Group ASA (0M3T) Publicly Disclosed Competitors ... : Arribatec Group ASA (0M3T) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0M3T/competitors)
+- Arribatec Group ASA, ARR:OSL profile - FT.com : 4 days ago · Arribatec Group ASA (ARR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARR:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reporting - Arribatec Group : Find all financial documents from Arribatec Group ASA here. (https://www.arribatec.com/investors/financial/)
-- Investor relations for Arribatec Group ASA : Dec 2, 2026 · Investor relations Here we will share information with all our investors and capital markets. Arribatec Group ASA presents financial data through quarterly and annual reports and presentations. (https://www.arribatec.com/investors/)
+- Financial Reporting - Arribatec Group : Find all financial documents from Arribatec Group ASA here. Watch the stream on 18th November, when Arribatec Group CEO, Ole Jakob Kjølvik, and CFO, Bent Hammer, presented the financial results from the third quarter. (https://www.arribatec.com/investors/financial/)
+- Investor relations for Arribatec Group ASA : Dec 2, 2026 · Arribatec Group normally publishes its quarterly results at 10:00 am (CET). The results will be available on the company’s website and at Oslo Stock Exchange’s Newsweb. (https://www.arribatec.com/investors/)
 - Arribatec Group ASA 2026 filings — annual reports ... : All 74 regulatory filings released by Arribatec Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arribatec-group-asa/2026/)
-- Arribatec Group ASA (OSL:ARR) Revenue - Stock Analysis : 1 day ago · Arribatec Group ASA had revenue of 131.44M NOK in the quarter ending September 30, 2026, a decrease of 4.06%. This brings the company's total for the last twelve months to 575.80M, up 2.75% year-over-year. In the year 2025, Arribatec Grou (https://stockanalysis.com/quote/osl/ARR/revenue/)
+- Arribatec Group ASA (OSL:ARR) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Arribatec Group ASA (OSL:ARR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ARR/revenue/)

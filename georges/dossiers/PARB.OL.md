@@ -50,14 +50,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Pareto Bank ASA, 8PB:DUS profile - FT.com - Financial Times : 4 days ago · Pareto Bank ASA is a Norway-based bank that focuses on medium-sized Norwegian enterprises. The Bank offers financing primarily to medium-sized corporate customers within three business areas: real estate financing, corporate financing an (https://markets.ft.com/data/equities/tearsheet/profile?s=8PB:DUS)
-- Pareto Bank ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Pareto Bank ASA Banques - Autres (Services Financiers) - Performances sectorielles PARB: (https://www.zonebourse.com/cours/action/PARETO-BANK-ASA-27783216/secteur-notations/)
-- Action Pareto Bank ASA  Cours PARB Bourse Oslo Bors - ZoneboursePareto Bank ASA (PARB) - Investing.com FrancePareto Bank : Dec 11, 2026 · Pareto Bank ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Pareto Bank ASA  PARB  NO0010397581  Oslo Bors Cours de l'action Pareto Bank ASA en bourse Os (https://www.zonebourse.com/cours/action/PARETO-BANK-ASA-27783216/)
-- Pareto Bank ASA (PARB) - Investing.com France : Cours de l'action Pareto Bank ASA en bourse Oslo, y compris cotation action PARB en direct, dernier prix OL:PARB: 47,20, et bien plus encore. (https://fr.investing.com/equities/pareto-bank-asa)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Pareto Bank  Publications : For bedrifter som vil skape noe, finnes det en bank som vil det samme. (https://paretobank.no/ir/publikasjoner)
-- Pareto Bank - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Pareto Bank de 2007 à 2025 (https://companiesmarketcap.com/fr/pareto-bank-asa/rapports-annuels/)
-- Pareto Bank ASA (OSL:PARB) Revenue - Stock Analysis : 11 hours ago · Current and historical revenue information for Pareto Bank ASA (OSL:PARB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PARB/revenue/)
+- Reports  Pareto : Annual reports and statement according to the Transparency Act STATEMENT ACCORDING TO THE TRANSPARENCY ACT - JUNE 2026 (NORWEGIAN) Pareto annual report 2025 Pareto annual report 2024 (https://www.pareto.no/en/reports)
+- Pareto Bank  Investor Relations : Financial Results Q3 2026 Pareto Bank’s profits after tax for the third quarter of 2026 were NOK 27.7 mill., corresponding to a ROE after tax of 1.2 %. (https://paretobank.no/ir)
 - Résultats entreprise PARETO BANK, chiffre d'affaires (CA) et ... : Consultez les données financières de PARETO BANK 0RI3 LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1u0RI3.L/)

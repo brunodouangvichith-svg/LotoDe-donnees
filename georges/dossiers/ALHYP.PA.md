@@ -63,14 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hipay Group SA, ALHYP:PAR profile - FT.com - Financial Times : 21 hours ago · Hipay Group SA (ALHYP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHYP:PAR)
-- HiPay – Investisseurs : Retrouvez les informations sur l'entreprise HiPay, sa mission, ses dirigeants et ses investisseurs. (https://hipay.com/fr/investisseurs/)
+- Hipay Group SA, ALHYP:PAR profile - FT.com - Financial Times : 23 hours ago · Hipay Group SA (ALHYP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHYP:PAR)
 - HiPay – Investors : Find information about the company HiPay, its mission, its managers and its investors. (https://hipay.com/en/investors/)
-- Top 10 HiPay Alternatives & Competitors in December 2026  G2 : The best HiPay alternatives in December 2026: Circula by Personio, Amazon Pay for Business, and Stripe Payments. Compare verified reviews, pricing, and features. (https://www.g2.com/products/hipay-hipay/competitors/alternatives)
+- HiPay Group (EPA:ALHYP) Stock Price, Chart & NewsHIPAY GROUP Cours Action ALHYP, Cotation Bourse Euronext ...Hipay Group : 1 day ago · Get the latest HiPay Group SA (EPA:ALHYP) stock price quote with financials, statistics, dividends, charts, historical data and more. Le cours de l'action HIPAY GROUP ALHYP en temps réel sur Boursorama : historique de la cotation sur Euro (https://stockanalysis.com/quote/epa/ALHYP/)
+- HIPAY GROUP Cours Action ALHYP, Cotation Bourse Euronext ... : Le cours de l'action HIPAY GROUP ALHYP en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALHYP/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Hipay Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Hipay Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hipay-group-FR0012821916-comptes.html)
-- Société HIPAY GROUP : Chiffre d'affaires, statuts, extrait d ...HiPay – InvestisseursHiPay – HiPay Chiffre d'Affaires 20 : Sep 24, 2020 · Description : HIPAY GROUP SA au capital de 25.255.896 € Siège social : 94 Rue de Villiers 92300 Levallois-Perret RCS Nanterre 810 246 421 Par décisions d'Assemblée générale mixte du 04/06/2025, il a été décidé de nommer en qualité d'Ad (https://www.pappers.fr/entreprise/hipay-group-810246421)
 - HiPay – Investisseurs : Depuis 2013, HiPay se positionne en tant que spécialiste européen du paiement, en ligne comme en magasin. Choisir HiPay, c’est bénéficier d’une expérience client fluide, d’une augmentation du taux de conversion à l’achat et d’une croissance du chiffr (https://hipay.com/fr/investisseurs/)
-- HiPay – HiPay Chiffre d'Affaires 2025 : Feb 25, 2026 · You agree to receive communications from Hipay. You can unsubscribe at any time via the link included in our emails or by contacting us. * (https://hipay.com/fr/financial-document/chiffre-affaires-2025/)
+- HiPay – Investors : Find information about the company HiPay, its mission, its managers and its investors. (https://hipay.com/en/investors/)
+- Société HIPAY GROUP : Chiffre d'affaires, statuts, extrait d ...2025 Rapport AnnuelHiPay Group Investor Relations — Annu : Sep 24, 2020 · Ces questions doivent être adressées au siège social de la société, par lettre recommandée avec accusé de réception à l’adresse suivante : HIPAY GROUP ou par voie électronique à l’adresse suivante infofin@hipay.com , au plus tard le qu (https://www.pappers.fr/entreprise/hipay-group-810246421)

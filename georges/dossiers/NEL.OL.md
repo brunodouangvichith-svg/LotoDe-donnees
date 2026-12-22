@@ -65,14 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nel ASA - Wikipedia : Nel ASA is a Norwegian company founded in 1927 and based in Oslo. 1 Nel is a global company providing solutions buzzword  for the production, storage and distribution of hydrogen from renewable energy sources. (https://en.wikipedia.org/wiki/Nel_ASA)
+- Nel ASA - Wikipedia : Nel is a global company providing solutions buzzword  for the production, storage and distribution of hydrogen from renewable energy sources. Nel is listed in the OBX Index of the Oslo Stock Exchange. As of March 2020, the largest shareholder is Clea (https://en.wikipedia.org/wiki/Nel_ASA)
 - Les marques concurrente de Nel ASA : La marque Nel ASA, fondée en 2000 (Norvège), a 10251 marques concurrentes. Nel ASA appartient à Nel ASA, cotée à la bourse de XOSL. Le code ISIN de Nel ASA (numéro mondial de société cotée) est NO0010081235. Nel ASA appartient au secteur d’activité P (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-nel-asa-40000014625-no0010081235/marques-concurrentes/)
-- Nel ASA : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle Nel ASA Energie renouvelable - Equipements et services - Autres (Energie) - Performances sectorielles NELo: (https://www.zonebourse.com/cours/action/NEL-ASA-111964092/secteur-notations/)
-- Nel ASA : Comparaison Sectorielle (Energie renouvelable ... : Comparaison sectorielle Nel ASA Energie renouvelable - Equipements et services - Autres (Energie) - Performances sectorielles NELo: (https://www.zonebourse.com/cours/action/NEL-ASA-111964092/secteur-revisions/)
+- Nel ASA : Comparaison sectorielle par Notation Surperformance© : Principaux concurrents ... Energie renouvelable - Equipements et services - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NEL-ASA-111964092/secteur-notations/)
+- Nel ASA : Comparaison Sectorielle (Energie renouvelable ... : Principaux concurrents ... Energie renouvelable - Equipements et services - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NEL-ASA-111964092/secteur-revisions/)
 
 ## Recherche web : résultats et perspectives
 
-- Nel ASA Annual Report 2025 : Nel ASA  Annual Report 2025 We enter the coming year with discipline, excitement, momentum, and determination. Our mission remains unchanged: to enable a cost competitive, large-scale transition to renewable hydrogen. (https://nelhydrogen.com/wp-content/uploads/2026/02/Annual-Report-2025.pdf)
-- Nel ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Nel ASA de 2014 à 2025 (https://companiesmarketcap.com/fr/nel-asa/rapports-annuels/)
-- Nel ASA (OSL:NEL) Financials Overview - Stock Analysis : 6 hours ago · Financials overview for Nel ASA (OSL:NEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NEL/financials/)
-- Résultats entreprise NEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NEL NLLSF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kNLLSF/)
+- Reports and Presentations - Nel Hydrogen : On this page you will find Nel’s quarterly reports and executive presentations, which provide a comprehensive overview of our business activities, milestones, and strategic outlook. (https://nelhydrogen.com/reports-and-presentations/)
+- Nel ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports de durabilité (https://companiesmarketcap.com/fr/nel-asa/rapports-annuels/)
+- Nel ASA (OSL:NEL) Financials Overview - Stock Analysis : 8 hours ago · Financials overview for Nel ASA (OSL:NEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NEL/financials/)
+- Nel ASA - Annual Reports - CompaniesMarketCap.com : Nel ASA Annual Reports from 2014 to 2025 (https://companiesmarketcap.com/nel-asa/annual-reports/)

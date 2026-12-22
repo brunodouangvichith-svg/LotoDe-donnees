@@ -64,14 +64,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · THE BOARD OF DIRECTORS OF MFE–MEDIAFOREUROPE N.V. APPROVES RESULTS FOR FIRST QUARTER OF 2026 GROUP PERFORMANCE SHOWS STRONG GROWTH (https://www.mfemediaforeurope.com/en/investors/financial-results/)
-- MFE Group - Annual Report 2025 : This copy of the annual report of MFE-MediaForEurope N.V. for the year 2025 is not in the ESEF format as specified by the European Commission in Regulatory Technical Standard on ESEF (Regulation (EU) 2019/815). (https://www.mfemediaforeurope.com/binary/documentRepository/25/MFE+Group+Annual+Report+2025_2495.pdf)
-- MFE-Mediaforeurope N.V. : Comparaison Sectorielle (Diffusion ... : Sep 21, 2026 · Comparaison sectorielle MFE-Mediaforeurope N.V. Diffusion - Autres (Consommation cyclique) - Performances sectorielles ZB_134953190: (https://www.zonebourse.com/cours/action/MFE-MEDIAFOREUROPE-N-V-134953190/secteur-consensus/)
-- Action MFE-Mediaforeurope N.V.  Cours MFEB Bourse Borsa ...MFE-Mediaforeurope N.V. (MFEB.MI) Stock Price, News, Quote .. : Jan 1, 2007 · MFE-Mediaforeurope N.V.: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action MFE ... Find the latest MFE-Mediaforeurope N.V. (MFEB.MI) stock quote, history, news a (https://www.zonebourse.com/cours/action/MFE-MEDIAFOREUROPE-N-V-130615475/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · THE BOARD OF DIRECTORS OF MFE–MEDIAFOREUROPE N.V. APPROVES RESULTS FOR FIRST QUARTER OF 2026 GROUP PERFORMANCE SHOWS STRONG GROWTH (https://www.mfemediaforeurope.com/en/investors/financial-results/)
-- MFE Group - Annual Report 2025 : This copy of the annual report of MFE-MediaForEurope N.V. for the year 2025 is not in the ESEF format as specified by the European Commission in Regulatory Technical Standard on ESEF (Regulation (EU) 2019/815). (https://www.mfemediaforeurope.com/binary/documentRepository/25/MFE+Group+Annual+Report+2025_2495.pdf)
+- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · Download Interim Financial Report at 30 September 2026 Download MFE RESULTS FOR THE FIRST NINE MONTHS OF 2026: PROFITABILITY IMPROVES, EFFICIENCIES DELIVERED FASTER THAN EXPECTED Download (https://www.mfemediaforeurope.com/en/investors/financial-results/)
 - MFE MediaForEurope 2026 filings — annual reports ... : All 89 regulatory filings released by MFE MediaForEurope in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mfe-mediaforeurope/2026/)
-- MFE-Mediaforeurope - Rapports annuels - CompaniesMarketCap.com : Rapports annuels MFE-Mediaforeurope de 2000 à 2024 (https://companiesmarketcap.com/fr/mfe-mediaforeurope/rapports-annuels/)
+- MFE-Mediaforeurope - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports de durabilité (https://companiesmarketcap.com/fr/mfe-mediaforeurope/rapports-annuels/)
+- MFE MEDIAFOREUROPE NV A Chiffre d'affaires - Investing.com : Apr 29, 2025 · La performance de MFE MEDIAFOREUROPE NV A en termes de chiffre d'affaires a baissé en 2020 (2,629 milliards, -9,1%) et 2022 (2,796 milliards, -2,9%) et a augmenté en 2021 (2,88 milliards,... (https://fr.investing.com/pro/XMIL:MFEA/explorer/total_rev)

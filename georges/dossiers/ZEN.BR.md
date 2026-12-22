@@ -60,11 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Immo-Zenobe Gramme (EBR:ZEN) Stock Price, Chart & NewsImmo-Zenobe Gramme (EBR:ZEN) Revenue - Stock AnalysisIMMO - ZENOBE : 4 days ago · Fundamental and historical data is provided by S&P Global Market Intelligence. Get the latest Immo-Zenobe Gramme SA (EBR:ZEN) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 4, 2026 · Curre (https://stockanalysis.com/quote/ebr/ZEN/)
+- Immo-Zenobe Gramme (EBR:ZEN) Revenue - Stock Analysis : Dec 4, 2026 · Current and historical revenue information for Immo-Zenobe Gramme SA (EBR:ZEN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/ZEN/revenue/)
+- IMMO - ZENOBE GRAMME (0456.572.664) : Chiffre d'affaires ... : Nov 16, 1995 · Prospecter dans le même secteur que IMMO - ZENOBE GRAMME Activité Location et exploitation de biens immobiliers résidentiels propres ou loués, sauf logements sociaux, activités des syndics de biens immobiliers (https://www.pappers.be/fr/company/immo-zenobe-gramme-0456572664)
+- Secteur Immo-Zenobe Gramme SA - Zonebourse.com : Comparaison sectorielle Immo-Zenobe Gramme SA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles ZEN.EBR (https://www.zonebourse.com/cours/action/IMMO-ZENOBE-GRAMME-SA-111312878/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Zenobe Gramme : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Zenobe Gramme : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2024. (https://www.ideal-investisseur.fr/actions/zenobe-gramme-cert-BE0003809267-comptes.html)
-- IMMO - ZENOBE GRAMME (0456.572.664) : Chiffre d'affaires ... : Nov 16, 1995 · IMMO - ZENOBE GRAMME à Molenbeek-Saint-Jean (1080) : Bénéfice, perte, bilans, statuts, dirigeants, actionnaires, effectifs.. (https://www.pappers.be/fr/company/immo-zenobe-gramme-0456572664)
+- Comptes et résultats Zenobe Gramme : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Zenobe Gramme : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/zenobe-gramme-cert-BE0003809267-comptes.html)
+- IMMO - ZENOBE GRAMME (0456.572.664) : Chiffre d'affaires ... : Nov 16, 1995 · Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour  (https://www.pappers.be/fr/company/immo-zenobe-gramme-0456572664)
+- Immo Zenobe Gramme (ZEN.BR) Annual Report : Dec 1, 2026 · Immo Zenobe Gramme (ZEN.BR) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/zen-br/annual-report/)
 - Immo-Zenobe Gramme (EBR:ZEN) Revenue - Stock Analysis : Dec 4, 2026 · Current and historical revenue information for Immo-Zenobe Gramme SA (EBR:ZEN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/ZEN/revenue/)
-- Immo - Zenobe Gramme (SA) Molenbeek-Saint-Jean (1080 ... : Jan 29, 2024 · Consultez toutes les données de l'entreprise Immo - Zenobe Gramme située à Molenbeek-Saint-Jean avec le numéro de TVA BE0456572664. (https://www.companyweb.be/fr/0456572664/immo-zenobe-gramme)

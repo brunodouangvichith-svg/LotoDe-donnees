@@ -65,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Informations clés - Carmila : 22 hours ago · Retrouvez toutes les informations sur la Finance de Carmila. (https://www.carmila.com/informations-cles)
-- CARMILA Cours Action CARM, Cotation Bourse ... - Boursorama : 22 hours ago · Le cours de l'action CARMILA CARM en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPCARM/)
-- Société CARMILA CARM Euronext Paris : Secteur d'activité ...Carmila: Shareholders Board Members Managers and Company ... : Retrouvez les actionnaires et les dirigeants de la société CARMILA CARM Euronext Paris, sa capitalisation boursière et ses principales activités sur Boursorama 1 day ago · Carmila is the third-largest listed real estate company specializing in shoppi (https://www.boursorama.com/cours/societe/profil/1rPCARM/)
-- Carmila: Shareholders Board Members Managers and Company ... : 1 day ago · Carmila is the third-largest listed real estate company specializing in shopping centers in Europe. The group manages a portfolio of 80 leading shopping centers across France, Spain, and Italy, valued at EUR 6.8 billion as of June 30, 202 (https://www.marketscreener.com/quote/stock/CARMILA-5189/company/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Carmila publie ses résultats annuels 2025  Carmila : Feb 18, 2026 · RÉSULTATS ANNUELS 2025 :une année de croissance rentableEPS en forte hausse à 1,81 € : +8,7%, dépassant les objectifs Perspectives 2026 : poursuite de la dynamique de croissanceTrois moteurs de croissance : loyers nets en hausse de +8, (https://www.carmila.com/actualites/carmila-resultats-annuels-2025)
+- Carmila publie ses résultats annuels 2025  Carmila : Feb 18, 2026 · Perspectives 2026 : poursuite de la croissance du résultat net récurrent par action • EPS attendu à 1,84 €, soit +2 %, porté par une croissance organique soutenue (https://www.carmila.com/actualites/carmila-resultats-annuels-2025)
 - Publications - Carmila : Nov 17, 2026 · Find out more about Carmila Finance. (https://www.carmila.com/en/publications)
 - Comptes et résultats Carmila : chiffre d'affaires, résultat ... : 6 days ago · Retrouvez les comptes consolidés IFRS de Carmila : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/carmila-FR0010828137-comptes.html)
-- Société CARMILA (381844471) : Chiffre d'affaires, statuts ...ÉTATS FINANCIERS CONSOLIDÉS ET COMMENTAIRES SUR L'ACTIVITÉ  : Informations d'affaires dans le secteur des sites commerciaux ; études de marché relatives à l'aménagement, la construction et/ou la gestion de sites commerciaux ; services de conseils et d'informations commerciales, y compris ceux liés à la concepti (https://www.pappers.fr/entreprise/carmila-381844471)
+- Société CARMILA (381844471) : Chiffre d'affaires, statuts ...CARMILA : RÉSULTATS ANNUELS 2025 - Business WireÉTATS FINAN : Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Feb 18, 2026 · La présentation des résultats annuels 2025 de Carmila sera diffusée en direct par webcast le 19 (https://www.pappers.fr/entreprise/carmila-381844471)

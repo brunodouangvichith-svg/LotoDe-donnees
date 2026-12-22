@@ -67,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Atea ASA : Comparaison Sectorielle (Services et conseil en ... : Comparaison sectorielle Atea ASA Services et conseil en informatique - Autres (Technologie) - Performances sectorielles MKL: (https://www.zonebourse.com/cours/action/ATEA-ASA-50911425/secteur-consensus/)
-- Atea ASA : Comparaison Sectorielle (Services et conseil en ... : 01/09 SB1 Markets abaisse sa recommandation sur Atea à neutre (achat), objectif de cours 180 couronnes norvégiennes (175) FW 01/09 Avis d'analystes du jour : Orsted et Viridien reviennent en ... (https://www.zonebourse.com/cours/action/ATEA-ASA-1413199/secteur-consensus/)
+- Atea ASA : Comparaison Sectorielle (Services et conseil en ... : Services et conseil en informatique - Autres Bourse Actions Action ATEA Secteur Atea ASA Consensus sectoriel (https://www.zonebourse.com/cours/action/ATEA-ASA-1413199/secteur-consensus/)
 - Atea ASA (PK) (ATEAY) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Atea ASA (PK) (ATEAY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/ATEAY/concurrents)
 - Atea ASA (PK) (ATEAY) Publicly Disclosed Competitors ... - ADVFN : Atea ASA (PK) (ATEAY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/ATEAY/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report - atea.com : The main reason for the increased profit in Atea ASA is higher dividend from subsidiaries and increased Group contribution. The Board of Directors proposes to transfer the entire net profit of Atea ASA to retained earnings. (https://atea.com/media/13glmdm5/atea-annual-report-2025.pdf)
-- Atea ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Atea ASA de 2020 à 2025 (https://companiesmarketcap.com/fr/atea-asa/rapports-annuels/)
-- Atea ASA (OSL:ATEA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Atea ASA (OSL:ATEA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ATEA/revenue/)
-- Atea Q3 2026 financial report and presentation - Atea ASA : Oct 22, 2026 · Atea reported strong growth in sales and profitability in the third quarter of 2026, driven by high demand for data center solutions. Gross sales in Q3 increased by 12.6% to NOK 13.9 billion. (https://news.cision.com/atea-asa/r/atea-q3-2026-financial-report-and-presentation,c4413372)
+- Atea ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💼 Services professionnels 🖥️ services informatiques Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/atea-asa/rapports-annuels/)
+- Société ATEA (329558365) : Chiffre d'affaires, statuts ... : Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/atea-329558365)
+- Atea ASA (OSL:ATEA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Atea ASA (OSL:ATEA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ATEA/revenue/)

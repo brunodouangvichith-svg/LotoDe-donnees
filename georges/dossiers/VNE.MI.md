@@ -58,13 +58,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - VNE SpA (VNE) Comparaison des Pairs et Actions Similaires  ADVFN : Sep 27, 2026 · VNE SpA (VNE) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/VNE/comparaison-des-pairs)
+- VNE S.p.A. : Performances sectorielles - Paiements et ... : Comparaison sectorielle VNE S.p.A. Paiements et transactions (Valeurs industrielles) - Performances sectorielles VNE:BIT (https://www.zonebourse.com/cours/action/VNE-S-P-A-157568608/secteur/)
 - VNE S.p.A. : Comparaison Sectorielle (Paiements et ... : Comparaison sectorielle VNE S.p.A. Paiements et transactions (Valeurs industrielles) - Performances sectorielles VNE:BIT (https://www.zonebourse.com/cours/action/VNE-S-P-A-157568608/secteur-consensus/)
-- VNE S.p.A. : Performances sectorielles - Paiements et ... : Agenda Secteur Dérivés Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Notations sectorielles Consensus sectoriel Révisions sectorielles ... (https://www.zonebourse.com/cours/action/VNE-S-P-A-157568608/secteur/)
 - VNE SPA Company Profile  SERAVEZZA, LUCCA, Italy ... : Find company research, competitor information, contact details & financial data for VNE SPA of SERAVEZZA, LUCCA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.vne_spa.19a16363f42eef281b2c43270382ff69.html)
 
 ## Recherche web : résultats et perspectives
 
-- VNE S.p.A. publie ses résultats annuels pour l'exercice clos ... : May 15, 2026 · Le chiffre d'affaires s'est établi à 19,88 millions d'euros, comparativement aux 15,45 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/vne-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adddc88f622)
-- Résultats entreprise VNE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VNE VNE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gVNE/)
-- VNE S.p.A.: Financial Data Forecasts Estimates and ... : Dec 11, 2026 · VNE S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for VNE S.p.A. Stock  VNE  IT0005556110 (https://www.marketscreener.com/quote/stock/VNE-S-P-A-157568608/finances/)
-- Investitori  Informazioni Finanziarie e Governance VNE : Scopri l’area Investitori di VNE: dati economici, bilanci e informazioni sulla governance aziendale. Trasparenza e affidabilità per gli stakeholder. (https://www.vne.it/it/investitori/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

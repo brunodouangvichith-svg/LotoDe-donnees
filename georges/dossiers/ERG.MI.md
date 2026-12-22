@@ -66,7 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Erg (company) - Wikipedia : Erg S.p.A., acronym for Edoardo Raffinerie Garrone, is an Italian energy company founded in 1938 and based in Genoa, Italy. 3 It produces wind and solar energy and operates in Italy, France, Germany, the United Kingdom, Poland, Bulgaria, Romania, Spa (https://en.wikipedia.org/wiki/Erg_(company))
+- ERG SpA (ERG) Publicly Disclosed Competitors Comparison  ADVFN : ERG SpA (ERG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ERG/competitors)
+- ERG S.p.A.: Actionnaires Dirigeants et Profil Société  ERG ... : Jan 1, 1999 · ERG SpA est un producteur d'électricité indépendant basé en Italie, actif dans le secteur des énergies renouvelables, qui produit de l'électricité principalement à partir de sources éoliennes,... (https://www.zonebourse.com/cours/action/ERG-S-P-A-76233/societe/)
+- ERG - Evolving Energies : As the foremost onshore wind operator in Italy and among the top ten in Europe, the Group is also active in solar energy production, ranking among the top ten operators in Italy, and in the battery storage sector. (https://www.erg.eu/en/home)
 
 ## Recherche web : résultats et perspectives
 

@@ -58,10 +58,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Officina Stellare - Wikipedia : Officina Stellare is an international engineering company based in Sarcedo, Italy. It designs opto-mechanical and aerospace instrumentation for ground based and space based applications. (https://en.wikipedia.org/wiki/Officina_Stellare)
-- Officina Stellare  Space, Aerospace, Defense & Security : Space Officina Stellare designs, manufactures, and delivers integrated, complex opto-electronic systems to accelerate knowledge, enhance defense, and secure communication on Earth. (https://www.officinastellare.com/)
-- Officina Stellare S.p.A. Stock (OS) - Quote Borsa Italiana ... : Oct 7, 2015 · Officina Stellare SpA is an Italy-based company specialized in the design and production of optical and aerospace instrumentation for ground and space-based applications. (https://www.marketscreener.com/quote/stock/OFFICINA-STELLARE-S-P-A-60546422/)
+- Officina Stellare  Space, Aerospace, Defense & Security : Officina Stellare designs, manufactures, and delivers integrated, complex opto-electronic systems to accelerate knowledge, enhance defense, and secure communication on Earth. Electro-mechanical systems for fixed and rotary wings aviation platforms, f (https://www.officinastellare.com/)
+- Officina Stellare S.p.A. Stock (OS) - Quote Borsa Italiana ... : Oct 7, 2015 · Officina Stellare SpA is an Italy-based company specialized in the design and production of optical and aerospace instrumentation for ground and space-based applications. It operates through three segments: Aerospace, Scientific Researc (https://www.marketscreener.com/quote/stock/OFFICINA-STELLARE-S-P-A-60546422/)
 - Report Finanziari - Officina Stellare : Jun 30, 2026 · Report finanziari di Officina Stellare S.p.A.: bilanci d'esercizio e consolidati, relazioni semestrali e documenti periodici in PDF. (https://www.officinastellare.com/investors/report-finanziari/)
+- Officina Stellare S.p.A. (OS.MI) Stock Price, News, Quote ... : Find the latest Officina Stellare S.p.A. (OS.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/OS.MI/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 

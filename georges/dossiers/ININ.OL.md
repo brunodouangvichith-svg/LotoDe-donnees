@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Inin Group AS Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Inin Group AS car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XOSL:ININ/explorer/marketcap)
+- Our Companies - Inin Group : The ININ Group platform companies are based in the Nordics, they have growth potential and are entrepreneurial - focused on value creation for their clients and the companies themselves. (https://inin.no/our-companies/)
+- Inin Group : Comparaison sectorielle par Notation ... : Comparaison sectorielle Inin Group Construction de lignes de chemin de fer (Valeurs industrielles) - Performances sectorielles ININ. (https://www.zonebourse.com/cours/action/ININ-GROUP-109916918/secteur-notations/)
+- Inin Group (OB:ININ) - Analyse des actions - Simply Wall St : Recherchez les fondamentaux de Inin Group (OB:ININ), les performances passées, l'évaluation, les dividendes et plus encore. (https://simplywall.st/fr/stocks/no/capital-goods/ob-inin/inin-group-shares)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Inin Group : H1 2022 presentation H2 2022 presentation Company presentations Inin Group Webcast presentation November 2022 Company presentation November 2022 Company and market update June 2022 Simplifai company presentation March 2022 (https://inin.no/reports-and-presentations/)
-- Annual report 2025 - inin.no : About Inin Group ININ Group is a listed investment company that pursues a vertical-focused buy-and-build strategy within infrastructure and industry services niches in the Nordics. pment initiatives. Inin Group combines private equity ownership and v (https://inin.no/wp-content/uploads/2026/05/ININ_2025-Arsrapport_inkl.-revisjonsberetning.pdf)
-- Inin Group AS 2025 filings — annual reports & disclosures : All 88 regulatory filings released by Inin Group AS in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/inin-group-as/2025/)
+- Reports and presentations - Inin Group : Company presentation November 2022 Company and market update June 2022 Simplifai company presentation March 2022 Inin Group operational update webcast (https://inin.no/reports-and-presentations/)
+- Annual report 2025 - inin.no : The board of directors present their annual summary of consolidated financial results and board report for ININ Group AS (“ININ Group”, “the group” or the “Company”) of the year ending 31 December 2025. (https://inin.no/wp-content/uploads/2026/05/ININ_2025-Arsrapport_inkl.-revisjonsberetning.pdf)
 - Inin Group AS 2026 filings — annual reports & disclosures : May 11, 2026 · All 73 regulatory filings released by Inin Group AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/inin-group-as/2026/)
+- Inin Group AS 2025 filings — annual reports & disclosures : All 88 regulatory filings released by Inin Group AS in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/inin-group-as/2025/)

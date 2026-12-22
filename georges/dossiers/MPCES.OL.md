@@ -62,13 +62,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Reports & Presentations - MPC Energy Solutions : Nov 5, 2026 · Financial Reports and Presentations Find MPC Energy Solutions current releases (https://www.mpc-energysolutions.com/investors/reports-presentations)
-- MPC Energy Solutions NV Capitalisation - Investing.com : Le Capitalisation actuel de MPC Energy Solutions NV est de 43,721 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de MPCES à ses concurrents. (https://fr.investing.com/pro/OB:MPCES/explorer/marketcap)
-- MPC Energy Solutions : We are a global provider of sustainable energy and primarily focus on low-carbon energy infrastructure. (https://www.mpc-energysolutions.com/)
+- MPC Energy Solutions NV Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à MPC Energy Solutions NV car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu... (https://fr.investing.com/pro/OB:MPCES/explorer/marketcap)
 - MPC Energy Solutions N.V. : Comparaison Sectorielle (Services ... : Comparaison sectorielle MPC Energy Solutions N.V. Services d'électricité alternative (Services aux collectivités) - Performances sectorielles MPCES: (https://www.zonebourse.com/cours/action/MPC-ENERGY-SOLUTIONS-N-V-118010472/secteur-revisions/)
+- MPC Energy Solutions N.V. Stock - MarketScreener.com : Apr 30, 2021 · MPC Energy Solutions focuses on utilizing low-carbon energy infrastructure, including solar and wind assets, and other hybrid and energy efficiency solutions. The Company is also engaged in combining renewable sources and energy storag (https://www.marketscreener.com/quote/stock/MPC-ENERGY-SOLUTIONS-N-V-118010472/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports & Presentations - MPC Energy Solutions : Nov 5, 2026 · Financial Reports and Presentations Find MPC Energy Solutions current releases (https://www.mpc-energysolutions.com/investors/reports-presentations)
-- MPC Energy Solutions N.V. 2026 filings — annual reports ... : All 45 regulatory filings released by MPC Energy Solutions N.V. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/mpc-energy-solutions-nv/2026/)
-- MPC Energy Solutions N.V. 2025 filings — annual reports ... : All 55 regulatory filings released by MPC Energy Solutions N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mpc-energy-solutions-nv/2025/)
-- Financial Calendar - MPC Energy Solutions : Financial Calendar 2026 MPC Energy Solutions financial items Quarterly Report - Q3 05 Nov Extraordinary General Meeting (EGM) (https://www.mpc-energysolutions.com/investors/financial-calendar)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

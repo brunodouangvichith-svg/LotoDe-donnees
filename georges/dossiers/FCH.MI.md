@@ -63,11 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- FRANCHETTI  IT0005508574  Euronext exchange Live quotes : Stock FRANCHETTI Common Stock IT0005508574 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005508574-EXGM)
-- Franchetti S.p.A.: Shareholders Board Members Managers and ... : Jun 7, 2013 · Franchetti S.p.A.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Borsa Italiana: FCH  Borsa ... (https://www.marketscreener.com/quote/stock/FRANCHETTI-S-P-A-144531768/company/)
-- Franchetti S.p.A. : Performances sectorielles - Construction ... : Ratings Agenda Secteur Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Notations sectorielles Consensus sectoriel Révisions sectorielles Dérivés (https://www.zonebourse.com/cours/action/FRANCHETTI-S-P-A-144531768/secteur/)
-- Franchetti S.p.A. publie ses résultats pour le semestre clos ... : Sep 30, 2026 · Franchetti S.p.A. a publié ses résultats pour le semestre clos le 30 juin 2026. Sur le semestre, l’entreprise a enregistré un chiffre d’affaires de 12,71 millions d’EUR, contre 2,45 ... (https://www.zonebourse.com/actualite-bourse/franchetti-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ddad089f521)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Franchetti S.p.A. (D0E) Chiffre d'affaires - Investing.com : La performance de Franchetti en termes de chiffre d'affaires a baissé en 2024 (5,8 millions, -7,2%) et a augmenté en 2022 (4,898 millions, +22,9%) et 2023 (6,252 millions, +27,6%). (https://fr.investing.com/pro/DB:D0E/explorer/total_rev)
+- Franchetti S.p.A. publie ses résultats pour le semestre clos ... : Sep 30, 2026 · Sur le semestre, l’entreprise a enregistré un chiffre d’affaires de 12,71 millions d’EUR, contre 2,45 millions d’EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/franchetti-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ddad089f521)
+- Franchetti SpA (FCH.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Franchetti SpA (FCH.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/fch-mi/annual-report/)
+- Franchetti S.p.A. publie ses résultats pour l'exercice clos ... : Mar 31, 2026 · Le chiffre d'affaires s'est établi à 13,09 millions d'euros, comparativement aux 8,99 millions d'euros enregistrés lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/franchetti-s-p-a-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d2da80f221)

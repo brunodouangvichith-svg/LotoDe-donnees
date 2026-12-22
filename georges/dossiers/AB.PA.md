@@ -59,14 +59,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- AB Science SA, AB:PAR profile - FT.com - Financial Times : 1 day ago · AB Science SA (AB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AB:PAR)
+- AB Science SA, AB:PAR profile - FT.com - Financial Times : 1 day ago · AB Science SA, also known as AB Science, is a France-based pharmaceutical company specialized in the research, discovery, development and marketing of protein kinase inhibitors (PKIs). (https://markets.ft.com/data/equities/tearsheet/profile?s=AB:PAR)
 - AB SCIENCE Cours Action AB, Cotation Bourse Euronext Paris ... : Le cours de l'action AB SCIENCE AB en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPAB/)
-- Rapports Annuels - AB Science : Rapports financiers annuels pour AB Science depuis 2010 (https://www.ab-science.com/fr/investisseurs/informations-reglementees/rapports-annuels/)
+- Rapports Annuels - AB Science : RECHERCHE D’EMPLOI careers@ab-science.com RENSEIGNEMENTS CLINIQUES clinical@ab-science.com RENSEIGNEMENTS MÉDIAS / FINANCE investors@ab-science.com PHARMACOVIGILANCE pharmacovigilance@ab-science.com (https://www.ab-science.com/fr/investisseurs/informations-reglementees/rapports-annuels/)
 - AB Science S.A. (ABSCF) Stock Competitors & Similar Stocks ... : AB Science S.A. (ABSCF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ABSCF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports Annuels - AB Science : Rapports financiers annuels pour AB Science depuis 2010 (https://www.ab-science.com/fr/investisseurs/informations-reglementees/rapports-annuels/)
 - Annual reports - AB Science : Annual financial report of AB Science from 2010 (https://www.ab-science.com/investors/regulated-information/annual-financial-reports/)
 - Comptes et résultats AB Science : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'AB Science : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ab-science-FR0010557264-comptes.html)
-- Société AB SCIENCE : Chiffre d'affaires, statuts, extrait d ... : AB SCIENCE à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/ab-science-438479941)
+- Société AB SCIENCE : Chiffre d'affaires, statuts, extrait d ... : Découvrez toutes les fonctionnalités de la plateforme. Chargement des documents... Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procé (https://www.pappers.fr/entreprise/ab-science-438479941)
+- Résultats entreprise AB SCIENCE, chiffre d'affaires (CA) et ... : Consultez les données financières de AB SCIENCE AB Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPAB/)

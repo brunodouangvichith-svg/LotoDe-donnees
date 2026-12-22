@@ -60,8 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Abitare In S.p.A. (ABT.MI) - Operational KPIs : Abitare In S.p.A. is an Italian residential property developer based in Milan. It buys disused or abandoned sites in the city and develops new apartment buildings for families. (https://companiesmarketcap.com/abitare-in-spa/kpis/)
+- Abitare In S.p.A. : Performances sectorielles - Autres ... : Comparaison sectorielle Abitare In S.p.A. Autres services immobiliers (Immobilier) - Performances sectorielles 1BN:FRA (https://www.zonebourse.com/cours/action/ABITARE-IN-S-P-A-129389865/secteur/)
+- Abitare In S.p.A. : Performances sectorielles - Autres ... : Comparaison sectorielle Abitare In S.p.A. Autres services immobiliers (Immobilier) - Performances sectorielles ABT:BIT (https://www.zonebourse.com/cours/action/ABITARE-IN-S-P-A-44531613/secteur/)
+- Abitare In S.p.A. - Rapports annuels - CompaniesMarketCap.com : Qu'est-ce que la capitalisation boursière d'une entreprise ? La capitalisation boursière, parfois appelée Marketcap, est la valeur d'une entreprise cotée en bourse. Dans la plupart des cas, elle peut être facilement calculée en multipliant le prix de (https://companiesmarketcap.com/fr/abitare-in-spa/rapports-annuels/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Abitare In S.p.A. - Rapports annuels - CompaniesMarketCap.com : Abitare In S.p.A. ABT.MI 9826 Rang €77.96 M Capitalisation boursière 🇮🇹 Italie Pays 3,05 € Prix de l'action 0.00% Changement (1 jour) 10.57% Changement (1 an) 🏠 Immobilier Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Rati (https://companiesmarketcap.com/fr/abitare-in-spa/rapports-annuels/)
+- Abitare In SpA (ABT.MI) Annual Report, Segments & Filings : Nov 20, 2026 · Abitare In SpA (ABT.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/abt-mi/annual-report/)
+- Bilanci e Relazioni  Abitare In : Mar 31, 2026 · Bilanci d’esercizio, relazioni finanziarie e documenti periodici della società. Abitare In sviluppa progetti residenziali innovativi a Milano. Design contemporaneo, sostenibilità e qualità della vita. (https://abitarein.com/it/investors/bilanci-e-relazioni)
+- Abitare In S.p.A. - Rapports financiers - CompaniesMarketCap.com : Rapports financiers Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports financiers Rapports de durabilité Rapports ESG (https://companiesmarketcap.com/fr/abitare-in-spa/rapports-financiers/)

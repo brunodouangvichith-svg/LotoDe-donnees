@@ -67,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- EssilorLuxottica — Wikipédia : EssilorLuxottica est une multinationale franco - italienne fondée le 1er octobre 2018 par la fusion du français Essilor et de l'italien Luxottica. C'est le groupe leader dans la conception, la production et la commercialisation de verres ophtalmiques (https://fr.wikipedia.org/wiki/EssilorLuxottica)
-- EssilorLuxottica - Wikipedia : EssilorLuxottica SA is a Franco-Italian vertically integrated multinational holding company registered in Charenton-Le-Pont and headquartered both in Paris and Milan. (https://en.wikipedia.org/wiki/EssilorLuxottica)
-- Les marques concurrente de ESSILORLUXOTTICA : Créée en 2010 (France), ESSILORLUXOTTICA fait partie du Top notoriété web Dispositifs et instruments médicaux, possède 479 marques sœurs et 3057 marques concurrentes. ESSILORLUXOTTICA est une marque de la société ESSILORLUXOTTICA, cotée à la bourse d (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-essilorluxottica-40000032340-fr0000121667/marques-concurrentes/)
-- EssilorLuxottica : analyse du groupe et chiffres clés - Xerfi : Jun 22, 2026 · Étude de marché : EssilorLuxottica – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/essilorluxottica-etude-groupe_ent42)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- EssilorLuxottica 2025 Annual Report : Explore EssilorLuxottica’s 2025 Annual Report for key financial results, strategic progress, and sustainability achievements. Download the full report and discover our vision for the future. (https://www.essilorluxottica.com/en/2025-annual-report/)
-- Résultats T4 et annuels 2025 - essilorluxottica.com : Francesco Milleri, Président-Directeur Général, et Paul du Saillant, Directeur Général Délégué d'EssilorLuxottica ont commenté : « C’est une année historique pour EssilorLuxottica : pour la première fois depuis l’origine du Groupe, notre chiffre d’af (https://www.essilorluxottica.com/fr/media/communiques-de-presse/2025-résultats-t4-et-annuels/)
-- Comptes et résultats EssilorLuxottica : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'EssilorLuxottica : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/essilorluxottica-FR0000121667-comptes.html)
-- Société ESSILORLUXOTTICA : Chiffre d'affaires, statuts ... : Description : EssilorLuxottica Société Anonyme au capital de 8 3 392 126,92 euros Siège social : 147 , rue de Paris - 94220 Charenton-le-Pont 712 049 618 RCS CRETEIL AVIS PREALABLE A L’ASSEMBLEE GENERALE MIXTE DU 28 AVRIL 202 6 Les actionnaires, prop (https://www.pappers.fr/entreprise/essilorluxottica-712049618)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
