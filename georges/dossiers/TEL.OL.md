@@ -71,7 +71,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - Telenor Group : Telenor’s Annual Report for 2025 covers financial statements, sustainability reporting, an overview of 2025 performance and the company’s strategy. (https://www.telenor.com/investors/reports-and-information/annual/annual-report-2025/)
-- Reports and information - Telenor Group : Here you will find an overview of Telenor’s financial reporting, key figures and useful information. (https://www.telenor.com/investors/reports-and-information/)
-- Financial results - Telenor : Telenor is owned by Telenor Group, and our accounting is reported in English as part of the group’s publication of financial results. (https://www.telenor.dk/om-telenor/english/financial-results/)
-- Telenor ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Telenor ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/telenor-asa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

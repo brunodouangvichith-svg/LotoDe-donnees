@@ -10,7 +10,7 @@
 - Effectif : 203,100
 - Devise : EUR
 - Capitalisation : 26,073,774,080
-- PER (12 mois) : 20.589594
+- PER (12 mois) : 20.709301
 - PER (prévu) : 13.625062
 - Cours / valeur comptable : 3.6555827
 - Marge nette : 2.8%
@@ -67,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de VEOLIA EAU - FranceEnvironnement : Concurrents potentiels de VEOLIA EAU Découvrez les entreprises qui peuvent aussi proposer des prestations de Formation à distance, Formation aux technologies de traitement d'eau, Analyse et contrôle de la pollution de l'eau, Analyse des boues etc...  (https://www.franceenvironnement.com/entreprise/veolia-environnement--paris-cdx-08-400039844/concurrents)
-- Des concurrents dans le secteur de l'environnement nombreux ...Veolia, un modèle unique dans un marché très concurrentie : Jan 16, 2025 · On aura beau chercher parmi les entreprises cotées ou privées, « peu d'acteurs sont comparables à Veolia » dans le monde, souligne le groupe lui-même dans son document d'enregistrement universel... Jan 22, 2026 · En dépit de cette surf (https://investir.lesechos.fr/actu-des-valeurs/etudes/des-concurrents-dans-le-secteur-de-lenvironnement-nombreux-mais-peu-de-comparables-a-veolia-2143050)
-- Veolia, un modèle unique dans un marché très concurrentiel : Jan 22, 2026 · En dépit de cette surface, « la plupart des marchés … sont très concurrentiels », reconnaît Veolia dans son rapport annuel. Le groupe se trouve confronté à des compétiteurs extrêmement... (https://investir.lesechos.fr/actu-des-valeurs/etudes/veolia-un-modele-unique-dans-un-marche-tres-concurrentiel-2211375)
-- Veolia Environnement SA (VIE) Publicly Disclosed ... - ADVFN : Veolia Environnement SA (VIE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VIE/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 du Groupe  Veolia : Feb 26, 2026 · Veolia Environnement (Paris Euronext : VIE, Fortune 500, SBF 120) a réalisé, en 2025, un chiffre d’affaires consolidé de 44,4 milliards d’euros. (https://www.veolia.com/fr/nos-medias/nos-communiques-presse/resultats-annuels-2025)
-- Publications financières - Veolia : Commentaires sur les résultats - Comptes consolidés au 31 mars 2026 ( PDF - 3.66 Mo ) Informations financières trimestrielles au 31 mars 2026 - Présentation (en anglais) (https://www.veolia.com/fr/groupe/finance/analystes-investisseurs/presentations-groupe-resultats)
-- Comptes et résultats Veolia : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Veolia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/veolia-environ-FR0000124141-comptes.html)
-- Résultats et chiffres clés  Veolia : RESULTATS ANNUELS 2008 EN LIGNE AVEC LES OBJECTIFS STRATEGIE LONG TERME CONFIRMEE, ADAPTATION DES PRIORITES A COURT TERME PERSPECTIVES DE CROISSANCE EN 2009 (252.14 Ko) (https://www.vigie-sa.veolia.com/fr/resultats-chiffres-cles)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

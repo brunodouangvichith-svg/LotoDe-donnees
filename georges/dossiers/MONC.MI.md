@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Moncler SPA (MONC) Comparaison des Concurrents Déclarés ... : Moncler SPA (MONC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MONC/concurrents)
-- Les marques concurrente de MONCLER : Créée en 1952 (France), MONCLER possède 12 marques sœurs et 502 marques concurrentes. La marque MONCLER est détenue par MONCLER S.P.A., société cotée à Milan. Son code de société cotée dit ISIN est IT0004965148. MONCLER appartient au secteur d’activi (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-moncler-21259739900-it0004965148/marques-concurrentes/)
-- Moncler S.p.A. : Comparaison Sectorielle (Habillement et ... : Sep 18, 2026 · Comparaison sectorielle Moncler S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles MOV: (https://www.zonebourse.com/cours/action/MONCLER-S-P-A-16421020/secteur-consensus/)
-- Moncler S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Moncler S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles MONC:BIT (https://www.zonebourse.com/cours/action/MONCLER-S-P-A-15098901/secteur-notations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations Documents & Reports  Moncler Group : Access all official Investor Relations documents for Moncler Group. Download annual reports, quarterly results, presentations, and financial statements. (https://www.monclergroup.com/en/investor-relations/publications)
-- Moncler-Group-Annual-Report-2025 : Over the past year, we continued to invest in what defines our identity. At Moncler, we worked to further reinforce the three dimensions of the brand – Grenoble, Collection, and Genius – strengthening their relevance and resonance across seasons and  (https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/blt422f41b55fbbc129/69c4220e88fb37f904abf900/Moncler-Group-Annual-Report-2025.pdf)
-- Résultats entreprise MONCLER, chiffre d'affaires (CA) et ... : Consultez les données financières de MONCLER MONC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMONC/)
-- Moncler France (Paris) : chiffre d'affaires, santé financière ... : Nov 20, 2026 · Moncler France : entreprise de commerce de détail, 159 M€ de chiffre d'affaires en 2025, rentable (6,28 M€ de bénéfice). Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/moncler-france-430050799)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -67,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Covivio SA (COV) Comparaison des Concurrents Déclarés ... : Covivio SA (COV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/covivio-COV/concurrents)
-- Covivio SA (COV) Publicly Disclosed Competitors Comparison ... : Covivio SA (COV) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/COV/competitors)
-- Chiffres clés - Covivio : Découvrir en chiffres l'attractivité de Covivio au travers de ses activités immobilières. Découvrez les chiffres clés de Covivio : patrimoine immobilier, engagements RSE, investissements et présence européenne. (https://www.covivio.eu/fr/groupe/a-propos-de-covivio/chiffres-cles/)
-- Best Covivio Alternatives & Competitors (2026)  CompWorth : Similar companies Best Covivio Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/covivio/alternatives)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2024 - Covivio : Feb 19, 2025 · Découvrez les résultats annuels 2024 de Covivio : un bilan renforcé et des perspectives favorables. (https://www.covivio.eu/fr/groupe/communications-groupe/communiques-de-presse/resultats-annuels-2024/)
-- Chiffres clés - Covivio : Découvrez les chiffres clés de Covivio : patrimoine immobilier, engagements RSE, investissements et présence européenne. (https://www.covivio.eu/fr/groupe/a-propos-de-covivio/chiffres-cles/)
-- Comptes et résultats Covivio : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Covivio : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/covivio-FR0000064578-comptes.html)
-- Comptes et résultats Covivio Hotels : chiffre d'affaires ... : Nov 26, 2026 · Retrouvez les comptes consolidés IFRS de Covivio Hotels : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/covivio-hotels-FR0000060303-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

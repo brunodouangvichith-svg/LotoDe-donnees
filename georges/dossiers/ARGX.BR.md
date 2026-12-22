@@ -63,14 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Argenx  Similarweb : Voir les performances de Argenx en juin 2026, analyser l'état des actions et la situation financière de Argenx, découvrir les principaux concurrents de Argenx, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/argenx.com/)
-- argenx SE (ARGX) Stock Competitors & Similar Stocks ...argenx SE (ARGX) Publicly Disclosed Competitors Comparison ...Arg : argenx SE (ARGX) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. argenx SE (ARGX) key stats comparison - compare competitors by market cap, revenue, net income (https://seekingalpha.com/symbol/ARGX/peers/comparison)
-- argenx SE (ARGX) Publicly Disclosed Competitors Comparison ... : argenx SE (ARGX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/NASDAQ/ARGX/competitors)
-- Argenx Se (ARGX) Stock Peers & Competitors Comparison : 4 days ago · Argenx Se (ARGX) is the 17th largest of 790 Pharmaceuticals and Biotechnology companies by market capitalisation, at 70.55 Bn, behind Moderna at 97.27 Bn. It trades on a P/E of 37.59, 130% above the peer median of 16.36. (https://businessquant.com/stocks/argx/peers/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Argenx : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés U.S. GAAP d'Argenx : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/argenx-se-NL0010832176-comptes.html)
-- Annual Report 2025  argenx – Home : Read the entire argenx Annual Report 2025 online – the financial year, corporate governance, patient stories and much more. (https://reports.argenx.com/2025/)
-- argenx Reports Full Year 2025 Financial Results and Provides ... : Feb 26, 2026 · Amsterdam, the Netherlands – argenx (Euronext & Nasdaq: ARGX), a global immunology company committed to improving the lives of people suffering from severe autoimmune diseases, today reported financial results for the full year 2025 an (https://argenx.com/news/2026/press-release-3245199.html)
-- Société ARGENX FRANCE : Chiffre d'affaires, statuts, extrait ... : Jun 16, 2021 · ARGENX FRANCE à ISSY-LES-MOULINEAUX (92130) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/argenx-france-900650938)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

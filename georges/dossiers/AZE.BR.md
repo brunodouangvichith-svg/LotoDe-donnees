@@ -1,0 +1,74 @@
+# Azelis Group NV (AZE.BR)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Basic Materials
+- Industrie : Specialty Chemicals
+- Pays : Belgium
+- Effectif : 3,998
+- Devise : EUR
+- Capitalisation : 2,891,348,480
+- PER (12 mois) : 25.276596
+- PER (prévu) : 13.091198
+- Cours / valeur comptable : 1.0207063
+- Marge nette : 2.7%
+- Marge opérationnelle : 7.8%
+- ROE : 4.1%
+- Dette / capitaux propres (%) : 64.71
+- Liquidité générale : 1.871
+- Rendement du dividende (%) : 1.9
+- Bêta : 0.491
+- Plus haut 52 sem. : 13.57
+- Plus bas 52 sem. : 6.88
+
+## Activité (Yahoo Finance)
+
+Azelis Group NV engages in the distribution of specialty chemicals and food ingredients. The company provides specialty chemical products used in the life sciences, such as personal care, home care, industrial cleaning, pharmaceuticals, healthcare, food and nutrition, animal nutrition, agricultural environmental, flavours and fragrances, and nutraceuticals solutions; and industrial chemicals industry, including CASE, advanced materials and additives, lubricants, metalworking fluids, electronics, essential and fine chemicals, textiles, leather, and paper markets. It operates in Europe, Middle East, and Africa, as well as the Americas and the Asia-Pacific. Azelis Group NV was founded in 1996 and is headquartered in Antwerp, Belgium.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 4,111 | 4,214 | 4,152 | 4,109 |
+| Marge brute | 968 | 1,031 | 984 | 961 |
+| Résultat opérationnel | 313 | 386 | 387 | 388 |
+| EBITDA | 398 | 471 | 467 | 458 |
+| Résultat net | 111 | 181 | 178 | 213 |
+| Total actif | 5,407 | 5,763 | 5,572 | 4,977 |
+| Actif courant | 1,387 | 1,583 | 1,593 | 1,445 |
+| Passif courant | 710 | 819 | 940 | 975 |
+| Capitaux propres | 2,695 | 2,876 | 2,590 | 2,385 |
+| Dette brute | 1,874 | 1,844 | 1,776 | 1,436 |
+| Dette nette | 1,448 | 1,376 | 1,165 | 1,066 |
+| Trésorerie | 263 | 304 | 485 | 268 |
+| Goodwill | 2,472 | 2,537 | 2,409 | 2,174 |
+| Flux d'exploitation | 422 | 323 | 525 | 369 |
+| Free cash flow | 397 | 309 | 510 | 351 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 23.6% | 24.5% | 23.7% | 23.4% |
+| Marge opérationnelle | 7.6% | 9.2% | 9.3% | 9.5% |
+| Marge nette | 2.7% | 4.3% | 4.3% | 5.2% |
+| ROE | 4.1% | 6.3% | 6.9% | 8.9% |
+| Croissance du CA | -2.4% | 1.5% | 1.0% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-11-30 · Simply Wall St. · Azelis Group (ENXTBR:AZE) Stock May Be Above Fair Value On Earnings
+- 2026-11-23 · Investing.com · Barclays Sees 35% Upside in Two EU Chemical Distributors as Growth Returns
+- 2026-11-11 · Investing.com · Jefferies cuts 2 EU specialty chemical distributors as inflation tailwind fades
+- 2026-10-31 · Simply Wall St. · Azelis Group (ENXTBR:AZE) Stock Could Be Cheap After A 56% Slump
+- 2026-07-31 · GuruFocus.com · Azelis Group NV (AZLGF) (H1 2026) Earnings Call Highlights: Organic Growth Returns, Margins ...
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

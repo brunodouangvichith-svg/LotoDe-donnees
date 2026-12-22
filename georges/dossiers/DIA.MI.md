@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de DiaSorin S.p.A ... : Voir les performances de DiaSorin S.p.A en mars 2024, analyser l'état des actions et la situation financière de DiaSorin S.p.A, découvrir les principaux concurrents de DiaSorin S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/diasorin.com/)
-- DiaSorin SpA Peers & Key Competitors - GlobalData : Discover information and data insights on DiaSorin SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/diasorin-spa/competitors/)
-- DiaSorin S.p.A. (DSRLF) Stock Competitors & Similar Stocks ...Financial Results and Investor Information  DiasorinDiasor : DiaSorin S.p.A. (DSRLF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Visit the Investors page and explore Diasorin’s strategy and business proje (https://seekingalpha.com/symbol/DSRLF/peers/comparison)
-- Financial Results and Investor Information  Diasorin : 1 day ago · Visit the Investors page and explore Diasorin’s strategy and business projects, and get information on our financial performance. (https://int.diasorin.com/en/investors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual and Interim Reports - DiaSorin : Diasorin Annual and Financial Reports: visit the website and download the documents and annual financial reports, as well as semi-annual reports. (https://int.diasorin.com/en/investors/finance/reports)
-- Results Presentations  Diasorin Investors : Visit the website and download the presentations of Diasorin’s annual and quarterly financial results. Also available in audio version. (https://int.diasorin.com/en/investors/finance/results)
-- Diasorin (Antony) : chiffre d'affaires, santé financière, bilans : Dec 11, 2026 · Filiale probable. Présidée par la société Diasorin S.p.a., elle fait vraisemblablement partie d'un groupe ; ses comptes dépendent en partie des décisions du groupe (frais refacturés entre sociétés, trésorerie placée ou avancée, dividen (https://www.lescomptes.com/entreprise/diasorin-410392971)
-- Société DIASORIN : Chiffre d'affaires, statuts, extrait d ... : DIASORIN à ANTONY (92160) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/diasorin-410392971)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

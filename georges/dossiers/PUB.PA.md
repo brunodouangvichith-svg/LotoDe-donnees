@@ -9,8 +9,9 @@
 - Pays : France
 - Effectif : 115,782
 - Devise : EUR
+- Capitalisation : 26,020,935,680
 - PER (12 mois) : 16.23053
-- PER (prévu) : 12.073054
+- PER (prévu) : 11.949952
 - Cours / valeur comptable : 2.473708
 - Marge nette : 9.2%
 - Marge opérationnelle : 14.9%
@@ -63,14 +64,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Publicis Groupe Competitors and Alternatives  Craft.co : Publicis Groupe's main competitors include Deloitte Digital, Accenture, Capgemini, Deloitte, R.R. Donnelley & Sons, WPP, Interpublic Group and Omnicom. Compare Publicis Groupe to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/publicis-groupe/competitors)
-- Publicis Groupe SA (PUB) Comparaison des Concurrents Déclarés ... : Publicis Groupe SA (PUB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/publicis-groupe-PUB/concurrents)
-- Publicis Groupe : analyse du groupe et chiffres clés - Xerfi : Sep 7, 2026 · Pour préserver ses positions par rapport à ses principaux concurrents (le Britannique WPP, les Américains Omnicom et Interpublic Group, le Japonais Dentsu et le Français Havas), Publicis Groupe mise sur le numérique. (https://www.xerfi.com/presentationetude/publicis-groupe-etude-groupe_ent45)
-- Analyse Publicis Groupe SA de la part de marché pour mars 2024 : Consultez les performances de Publicis Groupe SA pendant mars 2024, analysez l'état des actions Publicis Groupe SA et la situation financière, découvrez les principaux concurrents de Publicis Groupe SA, les présences numériques et plus encore - Cliqu (https://www.similarweb.com/fr/company/publicisgroupe.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investors & Analysts: Financial Results  Publicis Groupe : Publicis Groupe: Third Quarter 2026 Revenue 2026 - Financials View Webcast View more (https://www.publicisgroupe.com/en/investors/investors-analysts/financial-results)
-- Publicis Groupe : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Publicis Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/publicis-groupe-sa-FR0000130577-comptes.html)
-- Société PUBLICIS GROUPE SA : Chiffre d'affaires, statuts ... : PUBLICIS GROUPE SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/publicis-groupe-sa-542080601)
-- FULL YEAR 2025 RESULTS - documents.publicisgroupe.com : Issued under Publicis Groupe SA's Euro Medium Term Note Program dated May 16, 2025 . (https://documents.publicisgroupe.com/resultats2025/FY-2025-ENG-Mise-en-ligne.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,0 +1,65 @@
+# Akobo Minerals AB (publ) (AKOBO.OL)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Basic Materials
+- Industrie : Gold
+- Pays : Sweden
+- Effectif : 278
+- Devise : NOK
+- Capitalisation : 387,885,408
+- Cours / valeur comptable : -1.7440661
+- Marge nette : -177.1%
+- Marge opérationnelle : 0.0%
+- Liquidité générale : 6.065
+- Rendement du dividende (%) : 0.0
+- Bêta : 1.016
+- Plus haut 52 sem. : 2.7
+- Plus bas 52 sem. : 1.305
+
+## Activité (Yahoo Finance)
+
+Akobo Minerals AB (publ) operates as a gold exploration and mining company in Ethiopia. The company has interests in the Segele Gold and Joru Gold deposits located in Akobo Gold District, Southwest Ethiopia. It also holds an exploration license covering 182 square kilometers and a mining license covering 16 square kilometers located in the Gambela region and Dima Woreda, Ethiopia. In addition, the company operates the Shama village water project, provides clean and reliable freshwater. The company was founded in 2009 and is based in Stockholm, Sweden.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 60 | 17 | 0 | 0 |
+| Marge brute | -1 | 17 | -1 | -0 |
+| Résultat opérationnel | -13 | -64 | -89 | -47 |
+| EBITDA | -198 | -31 | -136 | -51 |
+| Résultat net | -286 | -165 | -169 | -54 |
+| Total actif | 86 | 95 | 143 | 182 |
+| Actif courant | 49 | 34 | 18 | 63 |
+| Passif courant | 17 | 33 | 70 | 60 |
+| Capitaux propres | -325 | -186 | -72 | 25 |
+| Dette brute | 0 | 26 | 61 | 53 |
+| Dette nette | 350 | 253 | 55 | n/d |
+| Trésorerie | 29 | 27 | 6 | 56 |
+| Flux d'exploitation | -177 | -111 | -141 | -51 |
+| Free cash flow | -186 | -173 | -165 | -120 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | -1.6% | 100.0% | n/d | n/d |
+| Marge opérationnelle | -21.3% | -370.6% | n/d | n/d |
+| Marge nette | -479.9% | -953.4% | n/d | n/d |
+| ROE | 87.8% | 89.1% | 235.4% | -219.2% |
+| Croissance du CA | 243.2% | n/d | n/d | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-17 · GuruFocus.com · Akobo Minerals AB (AKOBF) Q3 2026 Earnings Call Highlights: Strong 66% EBITDA Margin, Gold ...
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (No results found.)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (No results found.)

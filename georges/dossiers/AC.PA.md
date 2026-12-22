@@ -67,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Qui sont les concurrents de la chaine Accor ? - Voyage aux ... : Oct 9, 2026 · Découvrez les principaux concurrents de la chaîne Accor, notamment Global Hyatt, Hilton et Marriott, et leur impact sur le secteur hôtelier mondial. (https://www.voyageaupaysdesmerveilles.com/qui-sont-les-concurrents-de-la-chaine-accor/)
-- Le groupe hôtelier AccorHotels face à la concurrence mondiale ... : C’est cette culture du numérique partagée qui permettra à notre groupe de se positionner comme un leader du digital auprès de ses clients, de ses collaborateurs et de ses partenaires, et de s’imposer comme un acteur incontournable du secteur hôtelier (https://shs.cairn.info/revue-realites-industrielles-2015-3-page-68?lang=fr)
-- AccorHotels Peers & Key Competitors - GlobalData : Discover information and data insights on Accor SA's key competitors and market peers. (https://www.globaldata.com/company-profile/accorhotels/competitors/)
-- Top Accor Competitors and Alternatives  Craft.co : Accor's main competitors include Hilton Grand Vacations, Hilton, Hyatt Hotels, Pierre Vacances and Marriott International. Compare Accor to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/accor/competitors)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - Finance  Groupe Accor : Mar 8, 2019 · Découvrez les résultats financiers de Accor : rapports trimestriels, annuels et indicateurs clés. (https://group.accor.com/fr/finance/financial-results)
-- Financial result - Finance  Accor Group : Discover Accor's financial results: quarterly and annual reports, key performance indicators and press releases. (https://group.accor.com/en/finance/financial-results)
-- Accor : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Accor : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/accor-FR0000120404-comptes.html)
-- Résultats entreprise ACCOR, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ACCOR AC Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPAC/)
+- recherche indisponible (No results found.)

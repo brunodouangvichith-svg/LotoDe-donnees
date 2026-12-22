@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 15,356,739,584
 - PER (12 mois) : 17.725
-- PER (prévu) : 10.87757
+- PER (prévu) : 10.862017
 - Cours / valeur comptable : 2.0610466
 - Marge nette : 29.9%
 - Marge opérationnelle : 57.7%
@@ -36,6 +36,7 @@ Banco Comercial Português, S.A. engages in the provision of various banking and
 | Dette nette | 2,135 | 140 | 779 | n/d |
 | Trésorerie | 4,712 | 6,101 | 4,864 | 6,554 |
 | Goodwill | 46 | 45 | 45 | 41 |
+| Flux d'exploitation | 3,578 | n/d | n/d | n/d |
 | Free cash flow | 3,427 | 5,406 | 3,848 | -706 |
 
 Ratios calculés :
@@ -54,10 +55,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Banco Comercial Portugues SA (PK) (BPCGF) Comparaison des ... : Banco Comercial Portugues SA (PK) (BPCGF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BPCGF/concurrents)
-- Banco Comercial Português, S.A. : Comparaison Sectorielle ... : Jul 30, 2026 · Comparaison sectorielle Banco Comercial Português, S.A. Banques - Autres (Services Financiers) - Performances sectorielles BCPu: (https://www.zonebourse.com/cours/action/BANCO-COMERCIAL-PORTUGUES-111961345/secteur-consensus/)
-- Banco Comercial Portugues SA (BCP) Publicly Disclosed ... - ADVFN : Banco Comercial Portugues SA (BCP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BCP/competitors)
-- Banco Comercial Português, S.A. : Comparaison Sectorielle de ... : Comparaison sectorielle Banco Comercial Português, S.A. Banques - Autres (Services Financiers) - Performances sectorielles BCP:ELI (https://www.zonebourse.com/cours/action/BANCO-COMERCIAL-PORTUGUES-5813/secteur-valorisation/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -10,7 +10,7 @@
 - Effectif : 437
 - Devise : EUR
 - Capitalisation : 4,854,913,024
-- PER (12 mois) : 30.091742
+- PER (12 mois) : 29.954336
 - PER (prévu) : 10.000092
 - Cours / valeur comptable : 0.47837815
 - Marge nette : 18.4%
@@ -62,14 +62,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Gecina : Comparaison Sectorielle (Sociétés de placement ... : Sep 24, 2026 · Comparaison sectorielle Gecina Sociétés de placement immobilier diversifié (Immobilier) - Performances sectorielles GI6A: (https://www.zonebourse.com/cours/action/GECINA-55942408/secteur-consensus/)
-- Gecina - Gecina : 1 day ago · Gecina has identified the fraudulent use of its name and logo — and those of several subsidiaries, including Cofitem, Gec 7 and Khapa — to market unauthorized savings and investment products. (https://www.gecina.fr/en)
-- Top Gecina Alternatives, Competitors - CB Insights : Gecina 's alternatives and competitors See how Gecina compares to similar products. Gecina 's top competitors include Galia Group, Redman, and Befimmo. (https://www.cbinsights.com/company/gecina/alternatives-competitors)
-- RAPPORT FINANCIER SEMESTRIEL 2025 - gecina.fr : La politique de gestion du risque de taux d’intérêt de Gecina a pour objectif de couvrir son exposition au risque de taux. Pour cela, Gecina a recours à de la dette à taux fixe et à des produits dérivés (principalement des caps et des swaps) afin de  (https://www.gecina.fr/sites/default/files/2025-07/gecina_-_rapport_semestriel_2025.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT - Gecina : Apr 11, 2022 · Annual report now available with podcasts. The real estate group Gecina publishes " (Grand) Paris A-Side & B-Side" (https://press.gecina.fr/annual-report.html)
-- RESULTS - Gecina : Feb 10, 2026 · FINANCES GECINA FOUNDATION GENDER EQUALITY GENERAL MEETING GOVERNANCE GREEN FINANCE HIGHLIGHTS INDIVIDUAL SHAREHOLDERS INNOVATION INVESTMENTS LEASES LYON MOBILITY EXTRA-FINANCIAL RATINGS OFFICE BUILDING Podcasts PRESS RELEASES PROPTECH (https://press.gecina.fr/results.html)
-- RAPPORT ANNUEL - Gecina : Apr 11, 2022 · « (Grand) Paris Pile & Face » par Gecina : quand le rapport annuel se décline en podcasts. Rapport d'activité : le BTP dynamite l'exercice ! (https://presse.gecina.fr/rapport-annuel.html)
-- Comptes et résultats Gecina : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Gecina : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gecina-FR0010040865-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,0 +1,72 @@
+# Gascogne SA (ALBI.PA)
+
+*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+
+## Fiche
+
+- Secteur : Consumer Cyclical
+- Industrie : Packaging & Containers
+- Pays : France
+- Effectif : 1,432
+- Devise : EUR
+- Capitalisation : 76,036,984
+- Cours / valeur comptable : 0.39889413
+- Marge nette : -5.5%
+- Marge opérationnelle : -3.8%
+- ROE : -10.7%
+- Dette / capitaux propres (%) : 179.782
+- Liquidité générale : 1.522
+- Rendement du dividende (%) : 0.0
+- Bêta : 0.808
+- Plus haut 52 sem. : 2.42
+- Plus bas 52 sem. : 1.85
+
+## Activité (Yahoo Finance)
+
+Gascogne SA, together with its subsidiaries, engages in the wood and paper packaging business in France, Germany, the European Union, and internationally. The company operates through four segments: Wood, Paper, Sacks, and Flexible. It offers decorative wood, wood frame walls, and wood siding products; machine glazed natural kraft papers, natural sack kraft papers, and technical coated papers; paper, plastic, and hybrid sacks; and multilayer laminates, single and double side release liners, gummed papers, and printed materials under various brand names. The company is also involved in forest management; and supply of sawmills and paper mills. It exports its products. The company was formerly known as Groupe Gascogne SA and changed its name to Gascogne SA in June 2006. Gascogne SA was founded in 1925 and is headquartered in Mimizan, France.
+
+## États financiers (4 derniers exercices)
+
+| (millions) | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 400 | 391 | 411 | 460 |
+| Marge brute | 196 | 199 | 201 | 239 |
+| Résultat opérationnel | -5 | 5 | 17 | 35 |
+| EBITDA | 17 | 30 | 38 | 58 |
+| Résultat net | -10 | -1 | 10 | 23 |
+| Total actif | 651 | 648 | 532 | 467 |
+| Actif courant | 261 | n/d | n/d | n/d |
+| Passif courant | 199 | 177 | 167 | 184 |
+| Capitaux propres | 205 | 214 | 193 | 185 |
+| Dette brute | 254 | 254 | 179 | 133 |
+| Dette nette | 205 | 140 | 123 | 93 |
+| Trésorerie | 37 | 105 | 47 | 33 |
+| Goodwill | 1 | 1 | 1 | 1 |
+| Flux d'exploitation | -4 | 22 | 34 | 38 |
+| Free cash flow | -63 | -43 | -48 | -8 |
+
+Ratios calculés :
+
+| | 2025 | 2024 | 2023 | 2022 |
+|---|---|---|---|---|
+| Marge brute | 48.9% | 51.0% | 48.9% | 51.8% |
+| Marge opérationnelle | -1.2% | 1.2% | 4.2% | 7.6% |
+| Marge nette | -2.6% | -0.2% | 2.4% | 4.9% |
+| ROE | -5.0% | -0.3% | 5.0% | 12.2% |
+| Croissance du CA | 2.2% | -4.9% | -10.6% | n/d |
+
+## Actualités récentes (Yahoo Finance)
+
+- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
+- 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
+- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
+- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
+- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
+
+## Recherche web : secteur et parts de marché
+
+- recherche indisponible (No results found.)
+
+## Recherche web : résultats et perspectives
+
+- recherche indisponible (No results found.)

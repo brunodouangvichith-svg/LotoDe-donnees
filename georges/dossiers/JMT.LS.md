@@ -10,9 +10,9 @@
 - Effectif : 124,800
 - Devise : EUR
 - Capitalisation : 11,946,534,912
-- PER (12 mois) : 18.637255
-- PER (prévu) : 14.697696
-- Cours / valeur comptable : 3.7289133
+- PER (12 mois) : 20.663044
+- PER (prévu) : 15.025055
+- Cours / valeur comptable : 3.6508548
 - Marge nette : 1.5%
 - Marge opérationnelle : 3.5%
 - ROE : 17.2%
@@ -66,14 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Jerónimo Martins - Wikipedia : Jerónimo Martins is listed on Euronext Lisbon, under the code JMT, and is part of the PSI-20 index. In Portugal, Jerónimo Martins operates the Pingo Doce chain of super- and hypermarkets as well as the Recheio chain of cash-and-carry stores. (https://en.wikipedia.org/wiki/Jerónimo_Martins)
-- Analyse Jeronimo Martins de la part de marché pour avril 2026 : Voir les performances de Jeronimo Martins en avril 2026, analyser l'état des actions et la situation financière de Jeronimo Martins, découvrir les principaux concurrents de Jeronimo Martins, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/jeronimomartins.com/)
-- Financial Results  Investors  Jerónimo Martins : Financial Results In this section you will find all the information on the Jerónimo Martins Group’s financial results. (https://www.jeronimomartins.com/en/investors/financial-results/)
-- Investors - Jerónimo Martins : Find out all the information about the Jerónimo Martins Group’s financial results. Read our 2024 Annual Report. Read our 2023 Annual Report. View the simplified version of our 2022 Annual Report. View and download the annual, half-yearly and quarterl (https://www.jeronimomartins.com/en/investors/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results  Investors  Jerónimo Martins : Financial Results In this section you will find all the information on the Jerónimo Martins Group’s financial results. (https://www.jeronimomartins.com/en/investors/financial-results/)
-- Comptes et résultats Jeronimo Martins : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Jeronimo Martins : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/j-martins-sgps-PTJMT0AE0001-comptes.html)
-- Non-ESEF compliant version - reports.jeronimomartins.com : This document is the PDF/printed version of the Annual Report 2025 of Jerónimo Martins, SGPS, S.A.. This version has been prepared for ease of use and is not presented in the format foreseen as specified in the Regulatory Technical Standards on ESEF  (https://reports.jeronimomartins.com/annual-report/2025/_assets/downloads/entire-jeronimomartins-ar25.pdf)
-- Jerónimo Martins, SGPS, S.A. publie ses résultats annuels ... : Mar 18, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 35 991 millions d'euros, contre 33 464 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/jer-nimo-martins-sgps-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed9d18ff52c)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

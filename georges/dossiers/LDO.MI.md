@@ -67,10 +67,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Leonardo (entreprise) — WikipédiaLes marques concurrente de LeonardoTop Leonardo Competitors and Alternatives  Craft.coM : Leonardo S.p.A., anciennement Finmeccanica S.p.A., est le deuxième groupe industriel italien, l'un des premiers constructeurs au monde d'hélicoptères civils 4 et l'un des principaux groupes internationaux du secteur aéronautique et spatial. La marque (https://fr.wikipedia.org/wiki/Leonardo_(entreprise))
-- Leonardo SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Leonardo SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/leonardo-spa/competitors/)
-- Les marques concurrente de Leonardo : La marque Leonardo, fondée en 1948 (Italie), a 51 marques sœurs et 2173 marques concurrentes. La marque Leonardo est détenue par LEONARDO S.P.A., société cotée à Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-leonardo-40000029800-it0003856405/marques-concurrentes/)
-- Top Leonardo Competitors and Alternatives  Craft.co : Leonardo's main competitors include Astronics Advanced Electronic Systems, Aerosonic, ULTRAX Aerospace and United Aircraft Technologies. Compare Leonardo to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/leonardo/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

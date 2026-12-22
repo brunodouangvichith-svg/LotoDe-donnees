@@ -54,14 +54,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Société générale — Wikipédia : Le groupe va se développer autour de trois grands pôles : banque de détail, gestions d’actifs (SGAM - Société générale Asset Management) et banque de financement et d’investissement (SGCIB - Societe Generale Corporate & Investment Banking). (https://fr.wikipedia.org/wiki/Société_générale)
-- Analyse Societe Generale S.A. de la part de marché pour ... : Consultez les performances de Societe Generale S.A. pendant octobre 2025, analysez l'état des actions Societe Generale S.A. et la situation financière, découvrez les principaux concurrents de Societe Generale S.A., les présences numériques et plus en (https://www.similarweb.com/fr/company/societegenerale.fr/)
-- Societe Generale SA (GLE) Comparaison des Concurrents ... : Societe Generale SA (GLE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/societe-generale-GLE/concurrents)
-- Societe Generale : secteur d’activité, comparables et ...Société Générale: Shareholders Board Members Managers and ...So : Societe Generale et son secteur Banques : comparaison avec 37 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. 4 days ago · Société Générale is one of the largest French banking groups. Net interest income (https://www.abcbourse.com/marches/secteur/GLEp)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Société Générale : comptes, chiffre d'affaires, résultat net ... : 20 hours ago · Retrouvez les comptes consolidés IFRS de Société Générale : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/societe-generale-FR0000130809-comptes.html)
-- Résultats entreprise SOCIETE GENERALE, chiffre d'affaires (CA ... : Consultez les données financières de SOCIETE GENERALE GLE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPGLE/)
-- Chiffre d'affaires et résultat Société Générale, comptes ... : Consultez les comptes détaillés de la société Société Générale. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/societe-generale-FR0000130809,FR.html)
-- Rapports financiers - Société Générale : Dec 31, 2024 · Comptes consolidés de Société Générale Assurances mai 2026 Comptes consolidés 2025 au 31/12/25 (https://www.assurances.societegenerale.com/fr/investisseur-journaliste/investisseurs/rapports-financiers/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

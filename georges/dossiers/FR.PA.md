@@ -10,8 +10,8 @@
 - Effectif : 86,226
 - Devise : EUR
 - Capitalisation : 2,840,951,296
-- PER (12 mois) : 14.243903
-- PER (prévu) : 6.150055
+- PER (12 mois) : 13.904762
+- PER (prévu) : 6.4530034
 - Cours / valeur comptable : 0.82842755
 - Marge nette : 1.0%
 - Marge opérationnelle : 5.9%
@@ -59,22 +59,16 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Investing.com · OEM sector outlook: sentiment and stock pick
 - 2026-12-08 · Just Auto · Valeo plans to triple revenue from India by 2028 – report
 - 2026-11-24 · Simply Wall St. · Valeo (ENXTPA:FR) Stock Looks Below Fair Value As Shares Fell 48%
-- 2026-11-08 · Simply Wall St. · BlackBerry (TSX:BB) Lands Valeo QNX Win, Is The Stock Already Pricey?
-- 2026-11-08 · Simply Wall St. · BlackBerry (TSX:BB) Secured Multiple Smart Camera Design Wins In China
 - 2026-10-27 · Simply Wall St. · Did Confirmed 2026 Guidance Just Shift Valeo (ENXTPA:FR) Stock Narrative?
+- 2026-10-19 · Simply Wall St. · European EV Stocks With China Supply Links Investors Should Watch
 
 ## Recherche web : secteur et parts de marché
 
-- Valeo — Wikipédia : En 1938, une publicité de la société indique qu'elle tient 90 % de parts du marché automobile français pour les garnitures de friction et qu'elle produit des embrayages et disques de frein, des joints industriels, des poudres à mouler, résines, isola (https://fr.wikipedia.org/wiki/Valeo)
-- Valeo - Wikipedia : Valeo is a French global automotive supplier headquartered in France, listed on the Paris Stock Exchange (CAC Mid 60 Index). It supplies a wide range of products to automakers and the aftermarket. (https://en.wikipedia.org/wiki/Valeo)
-- Valeo SE (PK) (VLEEY) Comparaison des Concurrents Déclarés ... : Valeo SE (PK) (VLEEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/VLEEY/concurrents)
-- Les marques concurrente de Valeo : Valeo, créée en 1923 (France), a 184 marques sœurs et 2259 marques concurrentes. Valeo appartient à Valéo, cotée à la bourse de Paris. Son code de société cotée dit ISIN est FR0013176526. Valeo appartient au secteur d’activité Véhicules et pièces. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-valeo-20575841200-fr0013176526/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results and presentations  Valeo : May 7, 2024 · Results and presentations The Valeo Group’s financial information is available on this page. They include first-quarter and third-quarter sales, as well as half-yearly and annual results. (https://www.valeo.com/en/results-and-presentations/)
-- Résultats et présentations  Valeo : May 7, 2024 · Les informations financières du Groupe Valeo sont disponibles sur cette page. Elles incluent les chiffres d’affaires trimestriels à 3 et 9 mois, ainsi que les résultats semestriels et annuels. (https://www.valeo.com/fr/resultats-et-presentations/)
-- Valeo : comptes, chiffre d'affaires, résultat net et bilan : 20 hours ago · Retrouvez les comptes consolidés IFRS de Valeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valeo-FR0013176526-comptes.html)
-- Résultats entreprise VALEO, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VALEO FR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFR/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

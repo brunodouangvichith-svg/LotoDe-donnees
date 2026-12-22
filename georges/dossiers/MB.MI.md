@@ -54,14 +54,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Mediobanca - Banca di Credito Finanziario SpA Peers & Key ... : Mediobanca - Banca di Credito Finanziario SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/mediobanca-banca-di-credito-finanziario-spa/competitors/)
-- Mediobanca - Overview, News & Similar companies  ZoomInfo.com : Mediobanca competes with major global financial institutions such as Evercore, Stifel, and Jefferies, consistently demonstrating its capacity to provide high-level strategic advisory. (https://www.zoominfo.com/c/mediobanca-banca-di-credito-finanziario-spa/369973581)
-- Mediobanca - Banca di Credito Finanziario S.p.a. (Italy ... : Learn about Mediobanca - Banca di Credito Finanziario S.p.a. (Italy), specializing in private banking, asset management. Explore its financial positions, market share, credit ratings, deposit guarantee, bank identifiers, contacts, social networks. (https://thebanks.eu/banks/16022)
-- Mediobanca - 2026 Company Profile, Funding & Investors  The ... : Aug 10, 2026 · Its legal entity is Mediobanca Banca di Credito Finanziario S.p.A. Its competitors include Poste Italiane and Banca Mediolanum. Mediobanca is engaged in providing highly specialized financial services, including investment banking, wea (https://www.thecompanycheck.com/company/b/mediobanca/4rqp0d4i7pwwtelm0)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results - Mediobanca Group : Dec 31, 2025 · CheBanca! Press Release. CheBanca! Press Release. CheBanca! Press release. CheBanca! Press release. (https://www.mediobanca.com/en/investor-relations/results-and-financial-statements/results.html)
-- Financial results - Mediobanca Group : “We have closed the first nine months of the year with revenues of approx. €3bn and a net profit of over €1bn, highest levels ever. Mediobanca has once again confirmed the strength of its brand and franchise, based on the standing of our clients and  (https://www.mediobanca.com/en/investor-relations/financial-results.html)
-- MB.IT  Mediobanca Banca di Credito Finanziario S.p.A ... : Mediobanca Banca di Credito Finanziario S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View MB.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/MB/financials)
-- Mediobanca Banca di Credito Finanziario SpA (MDBI) : Find the Mediobanca financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/mediobanca-financial-summary)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

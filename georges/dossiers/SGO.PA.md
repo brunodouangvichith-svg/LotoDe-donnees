@@ -67,11 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - Saint-Gobain : Feb 26, 2026 · Résultats financiers. (https://www.saint-gobain.com/fr/finance/resultats-financiers)
-- Comptes et résultats Saint-Gobain : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Saint-Gobain : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/saint-gobain-FR0000125007-comptes.html)
-- Résultats entreprise SAINT-GOBAIN, chiffre d'affaires (CA) et ... : Consultez les données financières de SAINT-GOBAIN SGO Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSGO/)
-- Compagnie de Saint-Gobain S.A. publie ses résultats annuels ... : Feb 26, 2026 · Compagnie de Saint-Gobain S.A. a publié ses résultats pour l'exercice annuel clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/compagnie-de-saint-gobain-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdddf8ff222)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

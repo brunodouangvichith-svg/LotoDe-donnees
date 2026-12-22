@@ -67,11 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Safran (entreprise) — Wikipédia : Safran est un groupe industriel et technologique français, présent au niveau international dans les domaines de l’ aéronautique, de l'espace et de la défense. Il est créé en 2005 lors de la fusion entre Snecma et Sagem. Depuis septembre 2011, il est  (https://fr.wikipedia.org/wiki/Safran_(entreprise))
-- Safran SA (SAF) Comparaison des Concurrents Déclarés ... : Safran SA (SAF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/safran-SAF/concurrents)
-- Les marques concurrente de SAFRAN : Créée en 2005 (France), SAFRAN fait partie du Top 50 Croissance Web Aérospatial et Défense, possède 258 marques sœurs et 2173 marques concurrentes. SAFRAN est une marque de la société SAFRAN, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-safran-20453520900-fr0000073272/marques-concurrentes/)
-- Safran : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Safran est issu de la fusion en 2005 des groupes Sagem et Snecma. Le groupe est aujourd’hui l’un des principaux acteurs mondiaux dans les domaines de l’aéronautique, de l’espace et de la défense. (https://www.xerfi.com/presentationetude/safran-etude-groupe_ent62)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

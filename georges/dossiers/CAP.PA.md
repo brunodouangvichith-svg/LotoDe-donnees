@@ -10,8 +10,8 @@
 - Effectif : 417,610
 - Devise : EUR
 - Capitalisation : 20,812,865,536
-- PER (12 mois) : 16.194408
-- PER (prévu) : 9.04878
+- PER (12 mois) : 15.599754
+- PER (prévu) : 9.130578
 - Cours / valeur comptable : 1.847155
 - Marge nette : 5.9%
 - Marge opérationnelle : 11.2%
@@ -67,11 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Capgemini_-_2026-02-13-_-2025_Resultats_Annuels : Le résultat d'exploitation de Capgemini s'établit à 2 199 millions d'euros, soit 9,8 % du chiffre d'affaires, contre 2 356 millions d'euros et 10,7 % du chiffre d'affaires en 2024. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/02/Capgemini_-_2026-02-13-_-2025_Resultats_Annuels.pdf)
-- FY 2025 Results – Capgemini Investors FR : Feb 13, 2026 · Le résultat d’exploitation de Capgemini s’établit à 2 199 millions d’euros, soit 9,8 % du chiffre d’affaires, contre 2 356 millions d’euros et 10,7 % du chiffre d’affaires en 2024. (https://investors.capgemini.com/fr/publication/resultats-annuels-2025/)
-- Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels : Au cours du 1er semestre 2026, le Groupe a réalisé un chiffre d'affaires de 12 082 millions d'euros, en hausse de +8,8 % sur un an en données publiées. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/07/Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels.pdf)
-- Résultats de l’année 2025 - Capgemini France : Feb 13, 2026 · Le résultat d’exploitation de Capgemini s’établit à 2 199 millions d’euros, soit 9,8 % du chiffre d’affaires, contre 2 356 millions d’euros et 10,7 % du chiffre d’affaires en 2024. (https://www.capgemini.com/fr-fr/actualites/communiques-de-presse/resultats-de-lannee-2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

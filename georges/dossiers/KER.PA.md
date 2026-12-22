@@ -66,11 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Kering (KER) Comparaison des Concurrents Déclarés ... : Kering (KER) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/kering-KER/concurrents)
-- Kering : analyse du groupe et chiffres clés - XerfiKering SA Peers & Key Competitors - GlobalDataKering Competitors - Co : VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. L'organisation du groupe 1. La répartition géographique de l'activité 1. Gucci 1. Yves Saint Laurent 1. Bottega Veneta 1. Les autres maisons de luxe 1. Le parc de magasins L (https://www.xerfi.com/presentationetude/kering-etude-group_ent10)
-- Kering SA Peers & Key Competitors - GlobalData : Discover information and data insights on Kering SA key competitors and market peers. (https://www.globaldata.com/company-profile/kering/competitors/)
-- Kering Competitors - Comparably : See below how Kering compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/kering/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
