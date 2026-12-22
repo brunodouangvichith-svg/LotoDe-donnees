@@ -65,8 +65,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Carel Industries — Wikipédia : Sur le marché de la réfrigération, l’entreprise opère dans la conception, la fabrication et la commercialisation de systèmes de contrôle et d’humidification dans les secteurs de la vente au détail et des produits alimentaires. (https://fr.wikipedia.org/wiki/Carel_Industries)
 - Carel Industries - Wikipedia : Within few years, the company expanded first on the domestic market and then on the European market, initially in the air conditioning and humidification sectors and soon afterwards in the refrigeration sector. (https://en.wikipedia.org/wiki/Carel_Industries)
+- Carel Industries — Wikipédia : Sur le marché de la réfrigération, l’entreprise opère dans la conception, la fabrication et la commercialisation de systèmes de contrôle et d’humidification dans les secteurs de la vente au détail et des produits alimentaires. (https://fr.wikipedia.org/wiki/Carel_Industries)
 - Carel Industries S.P.A Peers & Key Competitors - GlobalData : Discover information and data insights on Carel Industries SPA's key competitors and market peers. Carel Industries S.P.A peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/carel-industries-spa/competitors/)
 - Carel Competitors and Alternatives - Owler : Carel's top competitors include MTA, Euroklimat and Blue Box Group. See the full list of Carel alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/carel/competitors)
 

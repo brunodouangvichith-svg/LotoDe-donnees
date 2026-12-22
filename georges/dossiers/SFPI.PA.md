@@ -66,10 +66,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe SFPI Competitors & Alternatives (2026) - ZoomInfo : Groupe SFPI competitors & alternatives Groupe SFPI is a diversified industrial group specializing in three main pillars: air treatment, security, and industrial equipment. By operating through a network of specialized subsidiaries, the company provid (https://www.zoominfo.com/competitors/groupe-sfpi/464080592)
-- Groupe SFPI SA, SFPI:PAR profile - FT.com - Financial Times : 22 hours ago · Groupe SFPI SA is a group of manufacturing companies based in France. Each company of the Group designs, produces and distributes equipment for the construction and manufacturing industries. The Group divides its business activities in (https://markets.ft.com/data/equities/tearsheet/profile?s=SFPI:PAR)
 - Groupe SFPI (SFPI) Peers & Similar Stocks Comparison  ADVFN : Groupe SFPI (SFPI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/SFPI/peers-comparison)
+- Groupe SFPI SA, SFPI:PAR profile - FT.com - Financial Times : 23 hours ago · Groupe SFPI SA is a group of manufacturing companies based in France. Each company of the Group designs, produces and distributes equipment for the construction and manufacturing industries. The Group divides its business activities in (https://markets.ft.com/data/equities/tearsheet/profile?s=SFPI:PAR)
 - SFPI Group – Groupe industriel européen  Sécurité & performance : Le groupe organise ses activités en deux branches. La branche Bâtiment avec les pôles Sfpi Access et Sfpi Home et la branche industrie regroupe quant à elle les pôles Sfpi Heat et Sfpi Air. (https://www.sfpi-group.com/global/fr)
+- Groupe SFPI : Groupe industriel européen axé sur la sécurité ... : À travers quatre divisions spécialisées, le Groupe associe expertise industrielle, innovation technologique et proximité avec ses marchés. Cette organisation soutient une croissance durable tout en renforçant l’efficacité opérationnelle et le dévelop (https://www.sfpi-group.com/global/fr/le-groupe)
 
 ## Recherche web : résultats et perspectives
 

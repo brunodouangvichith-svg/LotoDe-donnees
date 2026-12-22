@@ -63,11 +63,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- U10 Corp : Performances sectorielles - Appareils, outils et ... : Principaux concurrents ... Appareils, outils et articles ménagers - Autres Bourse Actions (https://www.zonebourse.com/cours/action/U10-CORP-5118/secteur/)
+- Les marques concurrente de U10 : La marque U10, fondée en 2002 (Allemagne), a 2170 marques sœurs et 10286 marques concurrentes. La marque U10 est détenue par Siemens, société cotée à Francfort. Son code de société cotée dit ISIN est DE0007236101. U10 fait partie du secteur d’activit (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-u10-10078755600-de0007236101/marques-concurrentes/)
+- U10 Corp. : secteur d’activité, comparables et performances ...U10 Corp - Rapports semestriels - CompaniesMarketCap.comU : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. U10 Corp est un fournisseur français d'articles de décoratio (https://www.abcbourse.com/marches/secteur/ALU10p)
+- U10 Corp - Rapports semestriels - CompaniesMarketCap.com : U10 Corp est un fournisseur français d'articles de décoration et de maison pour la distribution, basé à Thizy-les-Bourgs. Ses gammes sont sous-traitées. Ses marques comprennent Douceur d'intérieur, Love Story et Homéa. Sa filiale asiatique achète aus (https://companiesmarketcap.com/fr/u10-corp/rapports-semestriels/)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 RAPPORT ANNUEL - u10.com : U10 affinera les résultats obtenus par le calcul annuel de son empreinte et suivra les effets des actions mises en place, notamment la réduction des émissions issues de ses achats de biens et services (scope 3). (https://u10.com/app/uploads/2026/04/U10-Rapport-annuel-2025.pdf)
-- U10 Corp : comptes, chiffre d'affaires, résultat net et bilan : 21 hours ago · Retrouvez les comptes consolidés IFRS d'U10 Corp : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/u10-corp-FR0000079147-comptes.html)
-- U10- Résultats annuels 2024 : Comme annoncé, la croissance qualitative du chiffre d’affaires se reflète dans le résultat d’exploitation de l’exercice 2024, particulièrement au second semestre. (https://u10.com/app/uploads/2025/04/U10-Resultats-annuels-2024.pdf)
-- U10 Corp 2026 filings — annual reports & disclosures : All 34 regulatory filings released by U10 Corp in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/u10-corp/2026/)
+- recherche indisponible (No results found.)

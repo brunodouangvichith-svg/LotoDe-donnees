@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Arctic Bioscience Competitors and Alternatives  Craft.co : Arctic Bioscience's main competitors include Northeast Pharmaceutical Group, Servier, Libbs Farmaceutica and Merz North America. Compare Arctic Bioscience to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/arctic-bioscience/competitors)
-- BioArctic Competitors: Complete List & Market Landscape : The complete competitive landscape for BioArctic, including Eli Lilly and Company, Biogen, Clene, Roche, VectorY Therapeutics, Alzinova, and Neurimmune. (https://www.distillintelligence.com/competitors/bioarctic)
-- Arctic Bioscience : Comparaison sectorielle par Notation ... : Comparaison sectorielle Arctic Bioscience Pharmacies - Autres (Santé) - Performances sectorielles ABS. (https://www.zonebourse.com/cours/action/ARCTIC-BIOSCIENCE-119313662/secteur-notations/)
-- Arctic Bioscience : Performances sectorielles - Pharmacies ... : Comparaison sectorielle Arctic Bioscience Pharmacies - Autres (Santé) - Performances sectorielles 9TD:FRA (https://www.zonebourse.com/cours/action/ARCTIC-BIOSCIENCE-122370129/secteur/)
+- Arctic Bioscience - 2026 Company Profile, Funding, Competitors & Financials - Tracxn : January 2, 2026 - Arctic Bioscience's top competitors include Aclaris Therapeutics, Samsung Bioepis and Alumis. 
+- Arctic Bioscience (OB:ABS) - Stock Analysis - Simply Wall St : May 19, 2026 - Research Arctic Bioscience's (OB:ABS) fundamentals, past performance, valuation, dividends and more. 
+- Arctic Bioscience Competitors  Companies like Arctic Bioscience : View Arctic Bioscience's top competitors like Aker BioMarine, Blue Star Foods, and Herbal Life. 
+- Arctic Bioscience - Products, Competitors, Financials, Employees, Headquarters Locations : Arctic Bioscience serves the healthcare sector and operates in both B2C and B2B markets for its Omega-3 products. 
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2024 ARCTIC BIOSCIENCE : This is Arctic Bioscience · Board of Directors’ Report 
+- ANNUAL REPORT 2025 ARCTIC BIOSCIENCE : -42 636 265 · -49 126 757 · Profit/loss before tax · -41 026 095 · -47 932 964 · Arctic Bioscience AS  Annual Report 2025 · Arctic Bioscience is a clinical stage biotech- 
+- ANNUAL REPORT 2024 ARCTIC BIOSCIENCE : This is Arctic Bioscience · Board of Directors’ Report · 2.3 million was received from Innovation Norway to develop the pre-clinical material. 2 Results represented are based on… 
 - 1 Arctic Bioscience Presentation of financial results; : Other income increased with NOK 1,9 million · Improvement mainly due to increased activity in Arctic Algae 
-- Gross Profit - Arctic Bioscience AS (OSE:ABS) - Alpha Spread : Based on the financial report for Dec 31, 2025, Arctic Bioscience AS's Gross Profit amounts to 11m NOK. 
-- Arctic Bioscience AS, ABS:OSL profile - FT.com : Arctic Bioscience AS had net income fall 5.31% from a loss of 45.51m to a larger loss of 47.93m despite a 28.84% increase in revenues from 33.75m to 43.48m. 
+- Reports & Presentations - Arctic Bioscience : Company Presentation: Webcasts: Annual Reports: Interim Reports · Get the latest news and stock exchange notifications from Arctic Bioscience by subscribing to our newsletter. Published: September 11, 2026 

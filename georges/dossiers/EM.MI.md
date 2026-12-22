@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Compare EMAK SPA (EM) vs. Competitors - TipRanks : Find EMAK SPA Stock competitors. Compare other Stocks that are similar to EM in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:em/similar-stocks)
-- Emak S P A Company Profile — SWOT, Financials & Market ... : Emak S P A is profiled as a key player in 10+ market research reports spanning Construction and Manufacturing, Chemicals and Materials. Explore the reports below to see how Emak S P A is positioned against competitors. (https://www.marketresearchintellect.com/fr/companies/emak-s-p-a/)
-- Emak S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Emak S.p.A. (EK4). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/EMAK-S-P-A-45013464/finances-segments/)
-- Emak S.p.A. : Comparaison Sectorielle (Machines pour l ... : Comparaison sectorielle Emak S.p.A. Machines pour l'agriculture (Valeurs industrielles) - Performances sectorielles EK4: (https://www.zonebourse.com/cours/action/EMAK-S-P-A-209671736/secteur-revisions/)
+- recherche indisponible (DecodeError: DecodeError('error decoding response body  requ)
 
 ## Recherche web : résultats et perspectives
 
 - Emak S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 13, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 612,49 millions d'euros, contre 601,91 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/emak-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edad88cf722)
 - Annual report - emakgroup.com : The Ordinary General Meeting of the Shareholders of the Parent Company, Emak S.p.A. on 29 April 2022 appointed the Board of Directors and the Board of Statutory Auditors for the financial years 2022-2024. (https://www.emakgroup.com/media/filer_public/1a/91/1a917ba7-a541-4296-a481-65a2a782a6b8/emak_annual_report_2024_final.pdf)
-- Résultats entreprise EMAK, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de EMAK EM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gEM/)
 - Emak S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/emak-spa/rapports-annuels/)
+- Résultats entreprise EMAK, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de EMAK EM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gEM/)

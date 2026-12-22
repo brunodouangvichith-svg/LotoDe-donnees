@@ -62,12 +62,12 @@ Ratios calculés :
 
 - Cetus Maritime Holdings Ltd Compare against Competitors : Compare Cetus Maritime Holdings Ltd against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:CTUS/compare)
 - Cetus Maritime  Global Shipowner & Operator : Cetus is an international dry bulk shipping company that owns, operates and manages a fleet of geared bulk carriers in the Handysize and Ultramax segments. (https://www.cetusmaritime.com/)
+- Investor Relations  Cetus Maritime (CTUS) : Share information, reports, financial calendar and governance for Cetus Maritime Holdings Limited, listed on Euronext Growth Oslo as CTUS. (https://cetusmaritime.com/investors)
 - Cetus Maritime Holdings Limited - Euronext Live : Nov 17, 2026 · Cetus Maritime Holdings Limited ("Cetus") is an international shipowner and operator that owns, commercially operates and technically manages a fleet of geared dry bulk vessels in the Handysize and Ultramax segments. (https://live.euronext.com/en/ipo-showcase/cetus-maritime-holdings-limited)
-- Cetus Maritime Holdings (OSL:CTUS) Stock Price, Chart & News : 13 hours ago · Cetus Maritime Holdings Limited, an international shipping company, owns, operates, and manages dry bulk vessels. The company operates geared dry bulk vessels ranging from 13,000 to 70,000 dead weight tons. (https://stockanalysis.com/quote/osl/CTUS/)
 
 ## Recherche web : résultats et perspectives
 
-- Cetus Maritime Holdings (OSL:CTUS) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Cetus Maritime Holdings Limited (OSL:CTUS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/CTUS/revenue/)
 - Investor Relations  Cetus Maritime (CTUS) : Access Cetus Maritime’s financial reports, sustainability disclosures, investor presentations, and regulatory announcements published in accordance with Euronext Growth Oslo requirements. (https://cetusmaritime.com/investors)
+- Cetus Maritime Holdings (OSL:CTUS) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Cetus Maritime Holdings Limited (OSL:CTUS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/CTUS/revenue/)
 - Cetus Maritime Holdings (OSL:CTUS) Financials Overview : 1 day ago · Financials overview for Cetus Maritime Holdings (OSL:CTUS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/CTUS/financials/)
-- CTUS.NO  Cetus Maritime Holdings Ltd. Annual Balance Sheet - WSJ : Cetus Maritime Holdings Ltd. annual balance sheet for CTUS.NO company financials. (https://www.wsj.com/market-data/quotes/NO/CTUS/financials/annual/balance-sheet)
+- Cetus Maritime Holdings Ltd, CTUS:OSL profile - FT.com : 1 day ago · Cetus Maritime Holdings Ltd (CTUS:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CTUS:OSL)

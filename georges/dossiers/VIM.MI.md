@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vimi Fasteners SpA (MIL:VIM) Competitors 2026 - GuruFocus : Compare Vimi Fasteners SpA (MIL:VIM) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/MIL:VIM/analysis)
+- Home - Vimi : Established in 1967 Vimi Fasteners operates in the field of high-precision mechanical components and is a leader in the design and production of highly engineered fasteners for the automotive, industrial, oil & gas, aerospace and motorsport sectors. (https://vimifasteners.com/en/home-english/)
+- Financial statements and reports - Vimi : Financial statements and reports 2019 Bilancio Vimi Fasteners al 31.12.2019 Bilancio Consolidato al 31.12.2019 Relazione Finanziaria Semestrale consolidata al 30.06.2019 (https://vimifasteners.com/en/investor-relation-en/budgets-and-reports/)
+- Vimi Fasteners S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Vimi Fasteners S.p.A. Pièces et composants Industriels (Valeurs industrielles) - Performances sectorielles VIM:BIT (https://www.zonebourse.com/cours/action/VIMI-FASTENERS-S-P-A-45166587/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements and reports - Vimi : Financial statements and reports 2019 Bilancio Vimi Fasteners al 31.12.2019 Bilancio Consolidato al 31.12.2019 Relazione Finanziaria Semestrale consolidata al 30.06.2019 (https://vimifasteners.com/en/investor-relation-en/budgets-and-reports/)
+- Bilanci e Relazioni - Vimi Fasteners : Jun 30, 2026 · Bilanci e relazioni 2019 Bilancio Vimi Fasteners al 31.12.2019 Bilancio Consolidato al 31.12.2019 Relazione Finanziaria Semestrale consolidata al 30.06.2019 (https://vimifasteners.com/investor-relation/bilanci-e-relazioni/)
 - Résultats entreprise VIMI FASTENERS, chiffre d'affaires (CA ... : Consultez les données financières de VIMI FASTENERS VIM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gVIM/)
-- Résultats entreprise VIMI FASTENERS, chiffre d'affaires (CA ... : Consultez les données financières de VIMI FASTENERS IT0004717200 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0004717200/)
 - Vimi Fasteners S.p.A. publie ses résultats annuels pour l ... : Mar 27, 2026 · Sur la période, la société a fait état d'un chiffre d'affaires de 56,94 millions d'euros, contre 56,19 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/vimi-fasteners-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9dd80f325)

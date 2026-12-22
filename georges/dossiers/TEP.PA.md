@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Alternatives et concurrents de Teleperformance : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. (https://www.g2.com/fr/products/teleperformance/competitors/alternatives)
-- 10 Top Teleperformance Alternatives & Competitors in 2026 : May 19, 2026 · Evaluating Teleperformance alternatives in 2026? Get verified pricing, sentiment scores, analyst recognition, and honest limitations for the strongest options. (https://www.1840andco.com/blog/teleperformance-alternatives)
-- Teleperformance SE (TEP) Comparaison des Concurrents Déclarés ... : Teleperformance SE (TEP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/teleperformance-TEP/concurrents)
-- Teleperformance SE (RCF) Competitive Analysis & Comparison ... : Oct 20, 2026 · Competition analysis of Teleperformance SE (RCF). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/RCF/competition)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Publications financières  Investisseurs Teleperformance : Delve into our comprehensive range of financial publications available in France. Stay informed about the latest news from Teleperformance. Discover more today. (https://www.tp.com/fr-fr/investisseurs/publications-et-evenements/publications-financieres/)
 - Résultats entreprise TELEPERFORMANCE, chiffre d'affaires (CA ... : Consultez les données financières de TELEPERFORMANCE TEP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTEP/)
+- COMMUNIQUÉ DE PRESSE Résultats annuels 2024 : Le chiffre d’affaires de l’année 2024 s’est élevé à 10 280 millions d’euros, soit une progression de + 23,2 % à données publiées et de + 2,6 % à données pro forma1 par rapport à la même période de l’année dernière. (https://www.tp.com/media/puobx1vy/tp-communiqué-de-presse-résultats-annuels-2024.pdf)
 - Teleperformance : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Teleperformance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/teleperformance-FR0000051807-comptes.html)
-- Société TELEPERFORMANCE SE : Chiffre d'affaires, statuts ... : Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Information générée automatiquement à partir des actes publiés par les sociétés TELEPERFORMANCE SE et INST FORMATION PERFECT. SCES ET ACCUEIL. (https://www.pappers.fr/entreprise/teleperformance-se-301292702)

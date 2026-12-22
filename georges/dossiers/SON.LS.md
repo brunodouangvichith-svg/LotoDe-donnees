@@ -61,14 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Sonae SGPS SA (SON) Publicly Disclosed Competitors ... - ADVFN : 22 hours ago · Sonae SGPS SA (SON) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/SON/competitors)
+- Sonae SGPS SA (SON) Publicly Disclosed Competitors ... - ADVFN : 23 hours ago · Sonae SGPS SA (SON) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/SON/competitors)
 - Sonae - SGPS, SA: Objectif de Cours et Consensus des ... : Dec 11, 2026 · Sonae - SGPS, SA: Evolution du consensus et de l'objectif de cours des analystes Action Sonae - SGPS, SA  SON  PTSON0AM0001  Euronext Lisbonne (https://www.zonebourse.com/cours/action/SONAE-SGPS-SA-5837/consensus/)
-- Sonae - SGPS, SA : Comparaison Sectorielle (Supermarchés et ... : Comparaison sectorielle Sonae - SGPS, SA Supermarchés et Épiceries (Consommation non cyclique) - Performances sectorielles YSON: (https://www.zonebourse.com/cours/action/SONAE-SGPS-SA-50916293/secteur-consensus/)
 - Sonae SGPS SA (PK) (SOSSF) Comparaison des Concurrents ... : Sep 26, 2026 · Sonae SGPS SA (PK) (SOSSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SOSSF/concurrents)
+- Sonae - SGPS, SA : Comparaison Sectorielle (Supermarchés et ... : Comparaison sectorielle Sonae - SGPS, SA Supermarchés et Épiceries (Consommation non cyclique) - Performances sectorielles YSON:FRA (https://www.zonebourse.com/cours/action/SONAE-SGPS-SA-3024083/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Sonae financial results  Reports and performance : Nov 30, 2026 · Explore Sonae’s financial results, presentations, accounts and performance indicators for each reporting period. (https://www.sonae.pt/en/investors/financial-information/financial-data)
 - Comptes et résultats Sonae : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Sonae : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sonae-PTSON0AM0001-comptes.html)
+- Resultados Financeiros Sonae  Contas e desempenho : Jul 29, 2026 · Acompanhe os resultados financeiros da Sonae, com apresentações, contas, indicadores de desempenho e informação por período de reporte. (https://www.sonae.pt/pt/investidores/informacao-financeira)
 - Integrated Annual Report 2025 - mc.sonae.pt : This document is a PDF translation of the original Portuguese version of the 2025 Annual Integrated Report of Sonae SGPS, S.A., submitted to the CMVM on April 1, 2026, in ESEF format. (https://mc.sonae.pt/wp-content/uploads/2026/04/Sonae-SGPS_Annual-Report-2025_EN.pdf)
-- Investors - Sonae : Nov 19, 2026 · Sonae’s NAV is calculated based on market benchmarks, such as trading multiples of comparable companies, external valuations, financing rounds, and market capitalizations. (https://www.sonae.pt/en/investors)

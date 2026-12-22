@@ -58,7 +58,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Capital Tankers Corp. (CPTKF) Stock Competitors & Similar ...Capital Tankers Corp.Capital Tankers Corp. (CPTKF) Related  : Capital Tankers Corp. (CPTKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Capital Tankers Corp. ("Capital Tankers") is a next-generation shipping company w (https://seekingalpha.com/symbol/CPTKF/peers/comparison)
+- Capital Tankers Corp. : Capital Tankers Corp. ("Capital Tankers") is a next-generation shipping company with a young, technologically advanced crude tanker fleet trading predominantly in the spot and short-term charter markets. (https://www.capitaltankers.com/)
+- Capital Tankers Corp. (CPTKF) Related Stock Performance ... : Nov 5, 2026 · Stay informed with the latest on Capital Tankers Corp. (CPTKF) stock performance. Track and compare performance trends of peers over time in the stock market. (https://seekingalpha.com/symbol/CPTKF/peers/related-stocks/performance)
+- Capital Tankers Corp. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Capital Tankers Corp. (CTNKY). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/CAPITAL-TANKERS-CORP-212626924/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 

@@ -62,14 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Pozzi Milano Spa (POZ) Peers & Similar Stocks Comparison  ADVFN : Pozzi Milano Spa (POZ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/POZ/peers-comparison)
 - Top Pozzi Milano Alternatives, Competitors - CB Insights : Pozzi Milano 's top competitors include Snaidero, Legami, and Compagnie europeenne de luxe et traditions. Snaidero specializes in kitchen design, rooted in the tradition of Italian design. The company offers kitchen furnishings that combine aesthetic (https://www.cbinsights.com/company/pozzi-milano/alternatives-competitors)
 - Pozzi Milano S.p.A. : Comparaison Sectorielle (Publicité ... : Comparaison sectorielle Pozzi Milano S.p.A. Publicité extérieure (Consommation cyclique) - Performances sectorielles POZ:BIT (https://www.zonebourse.com/cours/action/POZZI-MILANO-S-P-A-141140530/secteur-consensus/)
-- The Group – Pozzi Milano : Dec 31, 2025 · The Group Pozzi Milano S.p.A. is one of the leading players in the tableware and home products market. In the tableware sector, the company stands out with historic brands catering to different occasions of use, offering a wide range o (https://www.pozzimilano.it/en/the-group/)
+- Pozzi Milano Spa (POZ) Peers & Similar Stocks Comparison  ADVFN : Pozzi Milano Spa (POZ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/POZ/peers-comparison)
+- Investor relations – Pozzi Milano : Feb 20, 2025 · Investor relations Welcome to the Investor Relations Section of Pozzi Milano S.p.A.. This area is designed to efficiently and transparently meet the informational needs of the entire financial community. (https://www.pozzimilano.it/en/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
-- Pozzi Milano 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 71 regulatory filings released by Pozzi Milano in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pozzi-milano/2026/)
-- Investor relations – Pozzi Milano : Feb 20, 2025 · Investor relations Welcome to the Investor Relations Section of Pozzi Milano S.p.A.. This area is designed to efficiently and transparently meet the informational needs of the entire financial community. (https://www.pozzimilano.it/en/investor-relations/)
-- Pozzi Milano 2025 filings — annual reports & disclosures : All 33 regulatory filings released by Pozzi Milano in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/pozzi-milano/2025/)
-- Résultats entreprise POZZI MILANO, chiffre d'affaires (CA) et ... : Consultez les données financières de POZZI MILANO POZ MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gPOZ/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

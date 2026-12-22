@@ -69,8 +69,11 @@ Ratios calculés :
 - Classement mondial des entreprises leader par secteur : Le classement mondial des entreprises par secteur d'activité économique regroupe les listes des plus grandes firmes transnationales par chiffre d'affaires et leur capitalisation boursière. (https://fr.wikipedia.org/wiki/Classement_mondial_des_entreprises_leader_par_secteur)
 - Nos SGPS SA. (NOS) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Nos SGPS SA. (NOS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nos-sgps-NOS/concurrents)
 - Nos SGPS SA. (NOS) Publicly Disclosed Competitors ... - ADVFN : Nos SGPS SA. (NOS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NOS/competitors)
-- Our Investors  NOS institutional : Discover the latest investor information at NOS. Stay informed on our performance, strategy, and financial results. (https://www.nos.pt/en/institutional/investors)
+- NOS, S.G.P.S. : résultats, chiffre d'affaires et PER : Consultez les données financières de NOS, S.G.P.S. (ELI NOS) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/nos-nos-sgps/finances)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Results and Presentations  NOS Institucional : Stay informed on NOS financial results and performance. Access our latest reports, presentations, and results. results NOS. (https://www.nos.pt/en/institutional/investors/results-and-presentations)
+- Comptes et résultats NOS : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de NOS : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nos-sgps-PTZON0AM0006-comptes.html)
+- NOS, S.G.P.S. : résultats, chiffre d'affaires et PER : Consultez les données financières de NOS, S.G.P.S. (ELI NOS) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/nos-nos-sgps/finances)
+- NOS, S.G.P.S., S.A. publie ses résultats pour le deuxième ... : Jul 23, 2026 · Sur l'ensemble des six mois, le chiffre d'affaires s'établit à 918,5 millions d'euros, contre 909,8 millions d'euros un par an auparavant. Le bénéfice net ressort à 139,5 millions d'euros,... (https://www.zonebourse.com/actualite-bourse/nos-s-g-p-s-s-a-publie-ses-resultats-pour-le-deuxieme-trimestre-et-le-premier-semestre-clos-le-3-ce7f51dfdb8df327)

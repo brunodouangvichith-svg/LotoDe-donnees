@@ -66,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Ryanair (RYAAY) Competitors 2026  MarketBeat : 23 hours ago · Is Ryanair (NASDAQ:RYAAY) the best stock in the Passenger Airlines industry? Compare RYAAY to competitors like DAL and UAL with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/RYAAY/competitors-and-alternatives/)
+- Ryanair Holdings Plc Market share relative to its competitors ... : To get a more accurate picture of Ryanair Holdings Plc's market divisions, geographic dispersion, segments, products, and services, visit Ryanair Holdings Plc's Business Segment. The list includes publicly traded companies only. More information abou (https://csimarket.com/stocks/competitionSEG2.php?code=RYAAY)
+- Ryanair Holdings plc : Comparaison Sectorielle (Compagnies ... : Comparaison sectorielle Ryanair Holdings plc Compagnies aériennes - Autres (Valeurs industrielles) - Performances sectorielles RY4D:FRA (https://www.zonebourse.com/cours/action/RYANAIR-HOLDINGS-PLC-24749765/secteur-consensus/)
+- Ryanair Holdings plc : Comparaison Sectorielle de la ... : Comparaison sectorielle Ryanair Holdings plc Compagnies aériennes - Autres (Valeurs industrielles) - Performances sectorielles RYA: (https://www.zonebourse.com/cours/action/RYANAIR-HOLDINGS-PLC-1412410/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Ryanair  Report : April 2025 September 2024 April 2024 Ryanair CMD – Sep. 23 September 2023 Boeing Order – May. 23 April 2023 (https://investor.ryanair.com/results-centre/)
-- Ryanair  Reports & Presentations : 2026 © Ryanair Group. All rights reserved. (https://investor.ryanair.com/results-/)
+- Ryanair  Investor Relations : Ryanair operates an efficient and resilient business model that offers growth and opportunity for shareholders. (https://investor.ryanair.com/)
 - Résultats entreprise RYANAIR HLDGS, chiffre d'affaires (CA ... : Consultez les données financières de RYANAIR HLDGS RY4C XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1zRY4C/)
-- Résultats entreprise RYANAIR HLDGS, chiffre d'affaires (CA ... : Consultez les données financières de RYANAIR HLDGS RY4C Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTRY4C/)
+- Ryanair Chiffre d'affaires 2012-2026  RYA Historique : De EUR 4,39B en FY2012 à EUR 15,54B en FY2026, le niveau de chiffre d'affaires de Ryanair a progressé de +9,45% par an en rythme composé. C'est un taux annuel composé, pas la moyenne des variations annuelles : cette moyenne surestime la croissance d' (https://marketgenius.app/stocks/quotes/RYA:XMSM/statistics/revenue?lang=fr)

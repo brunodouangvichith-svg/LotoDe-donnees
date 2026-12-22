@@ -53,10 +53,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Reports  SpareBank 1 Sør-Norge : Here you will find the reports for SpareBank 1 Sør-Norge and the former SpareBank 1 SR-Bank. 2026 (https://www.sparebank1.no/en/sor-norge/about-us/investor/financial-info/reports.html)
-- Investor Relations  SpareBank 1 Sør-Norge : We will create value and profitability and concurrently consider climate, environment and social conditions. Stopping climate change and contributing to the transition to a more sustainable business community has a special focus for SpareBank 1 Sør-N (https://www.sparebank1.no/en/sor-norge/about-us/investor.html)
-- SpareBank 1 Sør-Norge ASA (SBRKF) Stock Competitors & Similar ...SpareBank 1 Sør-Norge ASA (OSL:SB1NO) Revenue - Stock A : SpareBank 1 Sør-Norge ASA (SBRKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 6 hours ago · Current and historical revenue information for SpareBank 1 Sør- (https://seekingalpha.com/symbol/SBRKF/peers/comparison)
-- SpareBank 1 Sør-Norge ASA (OSL:SB1NO) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for SpareBank 1 Sør-Norge ASA (OSL:SB1NO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SB1NO/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

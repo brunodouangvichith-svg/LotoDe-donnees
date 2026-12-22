@@ -68,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - LVMH - Wikipedia : In addition to Louis Vuitton and Moët Hennessy, LVMH's portfolio includes Christian Dior SE, Givenchy, Fendi, Celine, Kenzo, Tiffany & Co., Bulgari, Loewe, TAG Heuer, Sephora and Loro Piana. (https://en.wikipedia.org/wiki/LVMH)
-- LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF ...Lvmh Moet Hennessy Louis Vuitton SE (MC) Comparaison de : LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Lvmh Moet Hennessy Louis Vuitton SE (MC) comparaison d (https://seekingalpha.com/symbol/LVMHF/peers/comparison)
+- Bonne résistance de LVMH dans le contexte actuel : Oct 15, 2024 · L’annonce d’un partenariat mondial de 10 ans de LVMH avec la Formule 1 constitue un événement marquant ; plusieurs Maisons emblématiques de LVMH seront impliquées à partir de 2025 : Louis Vuitton, Moët Hennessy et TAG Heuer notamment. (https://www.lvmh.com/fr/publications/bonne-resistance-de-lvmh-dans-le-contexte-actuel)
 - Lvmh Moet Hennessy Louis Vuitton SE (MC) Comparaison des ... : Lvmh Moet Hennessy Louis Vuitton SE (MC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lvmh-moet-hennessy-louis-MC/concurrents)
 - Chiffres clés - LVMH : Leader mondial du luxe, LVMH fédère plus de 75 Maisons d’exception, réalisant 80,8 milliards d’euros de ventes en 2025 avec un réseau mondial de plus de 6 280 boutiques. (https://www.lvmh.com/fr/actionnaires/chiffres-cles)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - LVMH : LVMH, the world’s leading luxury products group, gathers 75 prestigious brands, with 84.7 billion euros revenue in 2024 and a retail network of over 6,3... (https://www.lvmh.com/en/investors)
 - Chiffres clés - LVMH : Leader mondial du luxe, LVMH fédère plus de 75 Maisons d’exception, réalisant 80,8 milliards d’euros de ventes en 2025 avec un réseau mondial de plus de 6 280 boutiques. (https://www.lvmh.com/fr/actionnaires/chiffres-cles)
+- Investors - LVMH : LVMH, the world’s leading luxury products group, gathers 75 prestigious brands, with 84.7 billion euros revenue in 2024 and a retail network of over 6,3... (https://www.lvmh.com/en/investors)
 - LVMH – DEU 2025 : Le groupe LVMH a été créé en 1987 par la fusion de Moët Hennessy et Louis Vuitton. C’est en 1989 que Monsieur Arnault en devient l’actionnaire principal et le Président-directeur général avec l’ambition de faire de LVMH le leader mondial du luxe. (https://urd.lvmh.com/fr/2025)
 - LVMH Moet Hennessy Louis Vuitton : chiffre d'affaires et bilans : Nov 24, 2026 · LVMH Moet Hennessy Louis Vuitton (Paris) : société mère rentable (8,98 Md€ de bénéfice en 2025) et peu endettée. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/lvmh-moet-hennessy-louis-vuitton-775670417)

@@ -62,10 +62,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Informations investisseurs du groupe PASSAT Passat.fr : Mise à disposition des informations financières de la société PASSAT à travers les communiqués et documents financiers classés par années. (https://www.passat.fr/informations-investisseurs.html)
-- Aperçu financier de Passat SA (ALPAS.PA) : Passat SA Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/passat-sa/apercu/)
-- Action Passat  Cours ALPAS Bourse Euronext Paris - Zonebourse : Jun 30, 2026 · Passat: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Passat  ALPAS  FR0000038465  Euronext Paris (https://www.zonebourse.com/cours/action/PASSAT-15737493/)
-- Passat SA, 6JF:FRA profile - FT.com - Financial Times : 1 day ago · Passat SA is a France-based holding company engaged in the video-assisted promotion and remote sale of various categories of products. The Company operates through its direct and indirect subsidiaries, such as Passat USA, Passat Espagne S (https://markets.ft.com/data/equities/tearsheet/profile?s=6JF:FRA)
+- Passat Société Anonyme (6JF) Chiffre d'affaires - Investing.com : Nov 17, 2026 · Le chiffre d'affaires de Passat Société Anonyme pour les douze derniers mois est de 58,576 millions. Consulter tendances, graphiques du Chiffre d'affaires de Passat Société Anonyme et plus. (https://fr.investing.com/pro/DB:6JF/explorer/total_rev)
+- Passat Société Anonyme (6JF) PER - Investing.com : Jul 20, 2025 · Le PER moyen des entreprises dans Secteur est de 9,5x avec un écart-type de 28,7x. Veuillez noter que les valeurs du Secteur et de l'Industrie peuvent différer d'autres sources, car aucun... (https://fr.investing.com/pro/DB:6JF/explorer/pe_ltm)
+- Passat: Actionnaires Dirigeants et Profil Société  ALPAS ... : Passat est le leader européen de la vente assistée par l'image. Le groupe propose aux grandes surfaces de distribution des espaces de vente clés en mains disposant de moniteurs vidéo. (https://www.zonebourse.com/cours/action/PASSAT-15737493/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Informations investisseurs du groupe PASSAT Passat.fr : Mise à disposition des informations financières de la société PASSAT à travers les communiqués et documents financiers classés par années. (https://www.passat.fr/informations-investisseurs.html)
+- Comptes et résultats Passat : chiffre d'affaires, résultat ... : 23 hours ago · Retrouvez les comptes consolidés IFRS de Passat : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/passat-FR0000038465-comptes.html)
+- Société PASSAT (342721107) : Chiffre d'affaires, statuts ... : PASSAT à SAINT-GERMAIN-EN-LAYE (78100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/passat-342721107)
+- Résultats entreprise PASSAT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de PASSAT ALPAS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALPAS/)

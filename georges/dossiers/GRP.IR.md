@@ -38,7 +38,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Greencoat Renewables (GRP) Competitors 2026  MarketBeat : 23 hours ago · Greencoat Renewables's main competitors and comparable companies include Drax Group (DRX), Greencoat UK Wind (UKW), Good Energy Group (GOOD), Invinity Energy Systems (IES), and SIMEC Atlantis Energy (SAE). Companies are selected based  (https://www.marketbeat.com/stocks/LON/GRP/competitors-and-alternatives/)
+- Top Greencoat Renewables Competitors and Alternatives - Craft : Greencoat Renewables's main competitors include Henan Senyuan Electric, Troms Kraft, Vindenergi Danmark and Verbund. Compare Greencoat Renewables to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/greencoat-renewables/competitors)
+- Greencoat Renewables PLC (GRP) Competitive Analysis : Nov 18, 2025 · Competition analysis of Greencoat Renewables PLC (GRP). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/AIM/GRP/competition)
+- Compare Greencoat Renewables Plc (GRP) vs. Competitors : Find Greencoat Renewables Plc Share competitors. Compare other Shares that are similar to GRP in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/gb:grp/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 

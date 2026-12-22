@@ -61,11 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- M Vest Water : Comparaison sectorielle par Notation ... : Comparaison sectorielle M Vest Water Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles 7YA: (https://www.zonebourse.com/cours/action/M-VEST-WATER-123640076/secteur-notations/)
-- M Vest Water : Comparaison sectorielle par Notation ... : Comparaison sectorielle M Vest Water Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles MVW: (https://www.zonebourse.com/cours/action/M-VEST-WATER-123219063/secteur-notations/)
 - M Vest Water AS, MVW:OSL profile - FT.com - Financial Times : 1 day ago · M Vest Water AS (MVW:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MVW:OSL)
+- M Vest Water : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle M Vest Water Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles 7YA:FRA (https://www.zonebourse.com/cours/action/M-VEST-WATER-123687636/secteur-valorisation/)
+- M Vest Water : Comparaison sectorielle par Notation ... : Comparaison sectorielle M Vest Water Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles 7YA: (https://www.zonebourse.com/cours/action/M-VEST-WATER-123640076/secteur-notations/)
 - About - M Vest Water : As part of our growth strategy, we have initiated strategic alliances with many leading international industry players including Dryden Aqua – makers of AFM® Advanced Filtration Media, as well as Nijhuis Saur Industries, and Downstream Marine. (https://mvestwater.com/about/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor relations - M Vest Water : Reference is made to the announcement on 3 March 2026 regarding “High activity and strong revenue visibility in aquaculture,” where M Vest Water (MVW) outlined significant commercial momentum driven by stricter EU discharge regulations and estimated  (https://mvestwater.com/investor-relations/)
+- M Vest Water AS 2026 filings — annual reports & disclosures : All 44 regulatory filings released by M Vest Water AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/m-vest-water-as/2026/)
+- M Vest Water AS (MVW) Chiffre d'affaires - Investing.com : La performance de M Vest Water en termes de chiffre d'affaires a baissé en 2021 (436,436 mille, -89,1%) et a augmenté en 2020 (4,022 millions, +265,1%), 2022 (1,818 millions, +316,5%)... (https://fr.investing.com/pro/OB:MVW/explorer/total_rev)
+- M Vest Water AS (OSL:MVW) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for M Vest Water AS (OSL:MVW) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MVW/revenue/)

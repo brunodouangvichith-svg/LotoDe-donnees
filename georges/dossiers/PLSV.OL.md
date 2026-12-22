@@ -73,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor relations - Paratus Energy : Apr 30, 2026 · Investor relations For all investor-related inquiries, please reach out to us at info@paratus-energy.com. (https://www.paratus-energy.com/investor-relations)
+- Paratus Energy: Publication of the 2025 Annual Report : The 2025 Annual Report, available in both PDF and XHTML format, is attached to this release and has been made available on the Company's website www.paratus-energy.com. (https://www.paratus-energy.com/news/paratus-energy-publication-of-the-2025-annual-report)
+- Paratus Energy Services Ltd. 2026 filings — annual reports ... : All 65 regulatory filings released by Paratus Energy Services Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/paratus-energy-services-ltd/2026/)
+- Paratus Energy Services (OSL:PLSV) Revenue - Stock Analysis : 1 day ago · Paratus Energy Services had revenue of $153.20M USD in the twelve months ending September 30, 2026, up 228.76% year-over-year. In the year 2025, Paratus Energy Services had annual revenue of $153.20M, down 28.38%. That makes Paratus Energ (https://stockanalysis.com/quote/osl/PLSV/revenue/)

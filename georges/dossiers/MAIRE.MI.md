@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors  Maire : Oct 27, 2026 · A complete source of information and online tools for the investors of Maire. Find presentations, financial results, press releases and much more. (https://www.groupmaire.com/en/investors/)
+- Résultats entreprise MAIRE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MAIRE MAIRE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMAIRE/)
+- Maire SpA (MAIRE.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Maire SpA (MAIRE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/maire-mi/annual-report/)
+- MAIRE enregistre une année record, avec bénéfice et chiffre d ... : Mar 4, 2026 · MAIRE Spa a annoncé mercredi avoir clôturé l'exercice 2025 avec un bénéfice net de 284,5 millions d'euros, en hausse de 34 % par rapport aux 212,4 millions d'euros de l'exercice précédent ... (https://www.zonebourse.com/actualite-bourse/maire-enregistre-une-annee-record-avec-benefice-et-chiffre-d-affaires-en-forte-hausse-ce7e5cd3de8cf120)

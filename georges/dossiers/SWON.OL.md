@@ -64,14 +64,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Alternatives et concurrents de SoftwareOne AG : Basé sur les données d'évaluation de G2, SoftwareOne AG est le plus couramment utilisé dans des industries comme Datadog Consulting Services Software, Services de conseil en cybersécurité, Services de conseil Microsoft. (https://www.g2.com/fr/products/softwareone-ag/competitors/alternatives)
-- SoftwareOne Holding AG (SWONF) Stock Competitors & Similar ...Shareholder information - SoftwareOneSoftwareOne Holding A : SoftwareOne Holding AG (SWONF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · SoftwareOne Holding AG is listed on the SIX Swiss Exchange since 25 (https://seekingalpha.com/symbol/SWONF/peers/comparison)
-- Shareholder information - SoftwareOne : 4 days ago · SoftwareOne Holding AG is listed on the SIX Swiss Exchange since 25 October 2019. Since 3 July 2025, SoftwareOne has a secondary listing on the Oslo Stock Exchange. (https://www.softwareone.com/en/investors/key-figures)
-- SoftwareOne Holding AG: Shareholders Board Members Managers ... : Oct 31, 2022 · SoftwareOne Holding AG is a Switzerland-based company principally engaged in the software licensing and cloud services industry. The Company provides solutions in software sourcing, asset management, cloud migration, and lifecycle mana (https://www.marketscreener.com/quote/stock/SOFTWAREONE-HOLDING-AG-72370735/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations  SoftwareOne : SoftwareOne is a leading global provider of end-to-end software and cloud technology solutions headquartered in Switzerland. Visit to find our latest earnings, disclosures and financial statements and upcoming investor events. (https://www.softwareone.com/en/about/investors)
 - Results center - SoftwareOne : On 15 February 2024, SoftwareOne presented a strategy update, growth priorities and new financial targets, along with its full-year 2023 results at its Capital Markets Day 2024. (https://www.softwareone.com/en/investors/results-centre)
 - SoftwareONE  Half-Year Report 2026 : SoftwareONE HY26: acceleration in Solutions & Services and increased profitability (http://report.softwareone.com/)
-- SoftwareOne publishes 2025 Annual Report : Mar 31, 2026 · SoftwareOne Holding AG (SIX: SWON), a leading global software and cloud solutions provider, today published its 2025 Annual Report. (https://www.softwareone.com/en/media-releases/2026/03/31/softwareone-publishes-2025-annual-report)
+- Investor Relations  SoftwareOne : SoftwareOne is a leading global provider of end-to-end software and cloud technology solutions headquartered in Switzerland. Visit to find our latest earnings, disclosures and financial statements and upcoming investor events. (https://www.softwareone.com/en/about/investors)
+- Softwareone relève ses perspectives de croissance du chiffre ... : May 12, 2026 · Profil Société SoftwareOne Holding AG est une société basée en Suisse qui opère principalement dans le secteur des licences logicielles et des services cloud. (https://www.zonebourse.com/actualite-bourse/softwareone-releve-ses-perspectives-de-croissance-du-chiffre-d-affaires-pour-2026-ce7f5bd9d18bf120)

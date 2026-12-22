@@ -60,14 +60,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ocean Geoloop ASA, OCEAN:OSL profile - FT.com : 4 days ago · Ocean Geoloop ASA (OCEAN:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OCEAN:OSL)
-- Ocean GeoLoop AS (OSL:OCEAN) Stock Price, Chart & NewsOcean GeoLoop ASA - LinkedInOCEAN Stock Price  Ocean GeoLoop A/S S : 22 hours ago · Get the latest Ocean GeoLoop AS (OSL:OCEAN) stock price quote with financials, statistics, dividends, charts, historical data and more. Energy-efficient cooling solutions for AI data centers and industrial applications.  Ocean GeoLoop  (https://stockanalysis.com/quote/osl/OCEAN/)
-- Ocean GeoLoop ASA - LinkedIn : Energy-efficient cooling solutions for AI data centers and industrial applications.  Ocean GeoLoop ASA uses nature’s own way to solve the challenges of our time in a circular way. (https://www.linkedin.com/company/ocean-geoloop-asa)
-- OCEAN Stock Price  Ocean GeoLoop A/S Stock Quote (Norway ...Ocean GeoLoop: Results for the first half of 2025Ocean GeoLo : Ocean GeoLoop A/S Ocean-Geoloop ASA is a green tech company, which engages in the business of industrializing disruptive green technology. Sep 4, 2025 · Ocean GeoLoop AS today announces imminent international market scaling towards the European lime  (https://www.marketwatch.com/investing/stock/ocean?countrycode=no)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Ocean GeoLoop: Annual report and 2025 financial results : May 21, 2026 · Ocean GeoLoop: Annual report and 2025 financial results (Verdal, 21 May 2026) Ocean GeoLoop AS (Ocean GeoLoop, OSE: OCEAN) today announces 2025 revenues of NOK 204.9 million, compared to NOK 235,7 million in 2024. (https://oceangeoloop.com/2026/05/ocean-geoloop-annual-report-and-2025-financial-results/)
-- Ocean GeoLoop AS 2026 filings — annual reports & disclosures : Jun 23, 2026 · All 70 regulatory filings released by Ocean GeoLoop AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ocean-geoloop-as/2026/)
-- 2025 - oceangeoloop.com : Ocean GeoLoop continued to build on the technical achievements reported in 2024, including the development of its water-based carbon capture process and related work on energy efficiency and process optimisation. (https://oceangeoloop.com/wp-content/uploads/2026/05/ocean_geoloop_annual_report_2025.pdf)
-- Ocean GeoLoop AS Annual Reports & Filings  FinancialFilings : Ocean GeoLoop AS annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ocean-geoloop-as/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

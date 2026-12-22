@@ -65,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Antin Infrastructure Partners - Wikipedia : Led by former banker Alain Rauscher, Antin manages four funds for infrastructure investment in Europe and North America, each with a focus on Energy & Environment, Digital technology, Transportation, and Social infrastructure sectors. 5 (https://en.wikipedia.org/wiki/Antin_Infrastructure_Partners)
-- Antin Infrastructure Partners SAS, ANTIN:PAR profile - FT.com : 21 hours ago · Antin Infrastructure Partners SAS (ANTIN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ANTIN:PAR)
-- Stock information - Antin : 21 hours ago · Antin operates a simple, capital-light business model currently centred around recurring management fees that delivers strong growth and high margins. Material upside from performance revenue is expected in the medium-term. As of 17 Se (https://www.antin-ip.com/shareholders/stock-information)
-- Investments - Antin : Explore our diverse Portfolio in Energy & Environment, Digital, Transport, and Social Infrastructure. (https://www.antin-ip.com/investments)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Reports & presentations - Antin : Jan 8, 2022 · In accordance with French legislation (AMF) this page provides access to all regulated information published by antin. Access the latest company-compiled consensus. Access Antin's library of official reports and presentations, as well a (https://www.antin-ip.com/shareholders/reports-presentations)
 - Antin Infrastructure Partners : comptes, chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Antin Infrastructure Partners : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/antin-infra-partn-FR0014005AL0-comptes.html)
 - Société ANTIN INFRASTRUCTURE PARTNERS : Chiffre d'affaires ... : May 19, 2022 · Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que Antin Infrastructure Partners applique soit diff (https://www.pappers.fr/entreprise/antin-infrastructure-partners-900682667)
-- Antin Infrastructure Partners : chiffre d'affaires et bilans : Analyse financière et comptes expliqués d'Antin Infrastructure Partners Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2024, et ce qui a changé d (https://www.lescomptes.com/entreprise/antin-infrastructure-partners-789002300)
+- Société ANTIN INFRASTRUCTURE PARTNERS : Chiffre d'affaires ... : Information générée automatiquement à partir des actes publiés par les sociétés Antin Infrastructure Partners et BNP PARIBAS ASSET MANAGEMENT HOLDING PAR ABREVIATION "BNPP AM HOLDING" (https://www.pappers.fr/entreprise/antin-infrastructure-partners-789002300)

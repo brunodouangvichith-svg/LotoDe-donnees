@@ -72,7 +72,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025  Corporate  STEF : Mar 12, 2026 · Avec un an d’avance, le Groupe STEF atteint son objectif de 5 milliards d’euros de chiffre d’affaires (y compris effet des croissances externes) fixé dans le cadre de son plan stratégique 2022-2026. Le chiffre d’affaires du Groupe prog (https://www.stef.com/corporate/fr/newsroom/communique-de-presse/resultats-annuels-2025)
-- Résultats Financiers  Corporate  STEF : Leader européen des services de logistique et de transport sous température contrôlée, STEF est le trait d'union entre les univers de l'agro-alimentaire et de la consommation. (https://www.stef.com/corporate/fr/finance/resultats-financiers)
-- Comptes et résultats Stef : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Stef : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/stef-FR0000064271-comptes.html)
-- Résultats entreprise STEF, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de STEF STF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSTF/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -62,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Verimatrix (VMX) Publicly Disclosed Competitors Comparison ... : Verimatrix (VMX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VMX/competitors)
 - Verimatrix (VMX) Comparaison des Concurrents Déclarés ... : Verimatrix (VMX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/verimatrix-VMX/concurrents)
-- Best Verimatrix Corporation Alternatives & Competitors (2026) : How Verimatrix Corporation compares in its market Verimatrix Corporation operates in fintech and serves businesses in San Diego, California, United States. Below is a curated list of companies that buyers most often evaluate alongside Verimatrix Corp (https://compworth.com/company/verimatrix-corporation/alternatives)
+- Verimatrix (VMX) Publicly Disclosed Competitors Comparison ... : Verimatrix (VMX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VMX/competitors)
 - Verimatrix SA, VMX:PAR profile - FT.com - Financial Times : 1 day ago · Verimatrix SA (VMX:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VMX:PAR)
+- Page d'accueil  Verimatrix Investisseurs : Consultez, rassemblez et téléchargez toutes les informations nécessaires en tant qu'investisseur de Verimatrix et abonnez-vous pour recevoir nos derniers communiqués de presse ! (https://investors.verimatrix.com/fr/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats financiers  Verimatrix Investisseurs : Accès complet à nos communiqués de résultats, états financiers et présentations sur les performances, classés par exercice fiscal. (https://investors.verimatrix.com/fr/financial-results/)
+- Periodic Information  Verimatrix Investor : Including quarterly revenue reports, half-year financial reports, annual reports, Universal Registration Documents, and regulatory filings for investors. Keep up with Verimatrix’s latest financial news and company announcements. (https://investors.verimatrix.com/periodic-information/)
+- Comptes et résultats Verimatrix : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de Verimatrix : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/verimatrix-FR0010291245-comptes.html)
+- Chiffre d’affaires et résultats de l’exercice 2025 : hiffre d’affaires et ses résultats financiers de l’exercice 2025 clos au 31 décembre. « En dépit d’une progression continue des revenus issus des abonnements, les résultats 2025 ne sont pas à la hauteur de nos attentes, en raison des difficultés de l (https://info.verimatrix.com/hubfs/Finance/Communiqués+de+presse+(FR)/2026/2026+03+12_VERIMATRIX_RA+2025_FR.pdf)

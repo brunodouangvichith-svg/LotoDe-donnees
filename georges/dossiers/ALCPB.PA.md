@@ -67,9 +67,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Capital B (ALCPB) Comparaison des Concurrents Déclarés ... : Capital B (ALCPB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/capital-b-ALCPB/concurrents)
-- Capital B : secteur d’activité, comparables et performances ...Capital B (ALCPB.PA) Stock Price, News, Quote & History . : Capital B et son secteur Médias : comparaison avec 54 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Find the latest Capital B (ALCPB.PA) stock quote, history, news and other vital information to help yo (https://www.abcbourse.com/marches/secteur/ALCPBp)
-- Capital B (ALCPB.PA) Stock Price, News, Quote & History ... : Find the latest Capital B (ALCPB.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALCPB.PA/?fr=sycsrp_catchall)
-- Action Capital B  Cours ALCPB Bourse Euronext Paris - Zonebourse : 4 days ago · Capital B: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Capital B  ALCPB  FR0014019Y19  Euronext Paris (https://www.zonebourse.com/cours/action/CAPITAL-B-8165306/)
+- Capital B : secteur d’activité, comparables et performances ...Capital B (FR0014019Y19) : cours, analyse, consensus des  : Capital B et son secteur Médias : comparaison avec 54 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. 23 hours ago · Cours de l'action Capital B (FR0014019Y19), analyse boursière complète, consensus des a (https://www.abcbourse.com/marches/secteur/ALCPBp)
+- Capital B (FR0014019Y19) : cours, analyse, consensus des ... : 23 hours ago · Cours de l'action Capital B (FR0014019Y19), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/capital-b-FR0014019Y19.html)
+- Capgemini (CAP) Analyse et présentation de la part de marché ... : Consultez les performances de Capgemini pendant novembre 2026, analysez l'état des actions Capgemini et la situation financière, découvrez les principaux concurrents de Capgemini, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/capgemini.com/)
 
 ## Recherche web : résultats et perspectives
 

@@ -56,12 +56,12 @@ Ratios calculés :
 
 - Malin Corporation plc (MLLNF) Stock Competitors & Similar ... : Malin Corporation plc (MLLNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/MLLNF/peers/comparison)
 - Malin Corporation plc competitors and similar companies ... : Malin Corporation plc: the 50 companies most like it. Closest matches to Malin Corporation plc, ranked on shared categories and backers, then on how comparable the company is in stage, size and location. Find more like this (https://seedtable.com/companies/malin-corporation/competitors)
-- Reports & Presentations - Malin PLC : Malin is a publicly listed company investing in highly innovative life sciences companies. (https://malinplc.com/investors/reports-presentations/)
 - Malin Corporation PLC (MLLNF) Competitors 2025 - GuruFocus : Compare Malin Corporation PLC (MLLNF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/MLLNF/analysis)
+- Reports & Presentations - Malin PLC : Malin is a publicly listed company investing in highly innovative life sciences companies. (https://malinplc.com/investors/reports-presentations/)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Centre - Malin PLC : Mar 13, 2025 · Our 2026 Interim Report was published on Wednesday, 26 August 2026. Malin is a publicly listed company investing in highly innovative life sciences companies. (https://malinplc.com/investors/results-centre/)
 - Reports & Presentations - Malin PLC : Malin is a publicly listed company investing in highly innovative life sciences companies. (https://malinplc.com/investors/reports-presentations/)
+- Investor Centre - Malin PLC : Mar 13, 2025 · Our 2026 Interim Report was published on Wednesday, 26 August 2026. Malin is a publicly listed company investing in highly innovative life sciences companies. (https://malinplc.com/investors/results-centre/)
 - Malin Corporation Plc 2026 filings — annual reports ... : All 9 regulatory filings released by Malin Corporation Plc in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/malin-corporation-plc/2026/)
-- Malin Corporation (ISE:MLC) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Malin Corporation (ISE:MLC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ise/MLC/financials/)
+- Malin Corporation (ISE:MLC) Revenue - Stock Analysis : 15 hours ago · Current and historical revenue information for Malin Corporation plc (ISE:MLC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ise/MLC/revenue/)

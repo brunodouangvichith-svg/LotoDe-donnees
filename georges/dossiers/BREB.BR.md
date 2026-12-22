@@ -49,14 +49,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Brederode (EBR:BREB) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for Brederode SA (EBR:BREB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/BREB/revenue/)
-- Brederode : Son portefeuille est désormais constitué de deux secteurs opérationnels distincts et complémentaires: celui des participations non cotées en bourse, ou Private Equity et celui des titres cotés. (https://brederode.eu/fr/)
-- Brederode  : Brederode Mission & strategy Brederode S.A. (hereafter «Brederode») is an international private equity investment company whose shares are listed on the regulated markets of Euronext Brussels and the Luxembourg Stock Exchange. (https://brederode.eu/)
-- Brederode SA, BREB:BRU profile - FT.com - Financial Times : 1 day ago · Brederode SA (BREB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BREB:BRU)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers - Brederode : Transparence sur la performance des investissements Rapports financiers 2025 Rapport annuel Etats Financiers – IFRS Comptes annuels comptes sociaux Luxembourg GAAP (https://brederode.eu/fr/rapports-financiers/)
 - Comptes et résultats Brederode : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Brederode : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/brederode-LU1068091351-comptes.html)
-- Brederode - Rapports annuels - CompaniesMarketCap.com : Brederode S.A. est une société d'investissement luxembourgeoise. Elle investit surtout dans des fonds de capital-investissement, en majorité de rachat, gérés par des sociétés américaines et européennes. Elle détient aussi des actions cotées de grands (https://companiesmarketcap.com/fr/brederode/rapports-annuels/)
 - Relations investisseurs  Brederode : Brederode est une société internationale d’investissement en capital à risque dont les actions sont cotées sur les marchés règlementés d’Euronext Bruxelles et de la Bourse de Luxembourg. (https://brederode.eu/fr/relations-investisseurs/)
+- Brederode - Rapports annuels - CompaniesMarketCap.com : Brederode S.A. est une société d'investissement luxembourgeoise. Elle investit surtout dans des fonds de capital-investissement, en majorité de rachat, gérés par des sociétés américaines et européennes. Elle détient aussi des actions cotées de grands (https://companiesmarketcap.com/fr/brederode/rapports-annuels/)

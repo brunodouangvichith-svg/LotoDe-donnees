@@ -66,14 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- AF Group - Wikipedia : Civil engineering is the largest division in the AF Group. It is divided into three business units: AF Civil Engineering, AF Harbour, AF Oil & Energy and has projects all over Norway, and western Sweden. (https://en.wikipedia.org/wiki/AF_Group)
-- AF Gruppen ASA (PK) (AGRUF) - InvestorsHub : AF Gruppen ASA (PK) (AGRUF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/USOTC/af-gruppen-asa-pk-AGRUF/competitors)
-- Frontpage - AF Gruppen : Nov 13, 2026 · Strøm Gundersen, a company in AF Gruppen, has entered into an agreement with Drammen Helsepark AS for the construction of the BK2 Spinneriet project. The contract is a design-and-build contract valued at NOK 673 million, excluding VAT. (https://www.afgruppen.com/)
-- AF Gruppen ASA : Comparaison Sectorielle (Construction et ... : Comparaison sectorielle AF Gruppen ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles AF8: (https://www.zonebourse.com/cours/action/AF-GRUPPEN-ASA-127643656/secteur-consensus/)
+- AF Gruppen (0DH7L): Histoire, propriété, mission, comment cela fonctionne & fait de l'argent – DCFmodeling.com : February 20, 2025 - Position et stratégie du marché En octobre 2023, AF Gruppen Asa détient approximativement 10% de part de marché sur le marché de la… 
+- AF Gruppen ASA Competitors & Alternatives (2026) : Veidekke competes with AF Gruppen in the Norwegian residential and civil engineering markets. 
+- AF Gruppen ASA (AGRU.F) Market Cap - Investing.com IN : April 8, 2026 - AF Gruppen ASA's Market Cap of 2.123 B ranks in the 85.6% percentile for the Sector. 
+- AF Gruppen’s Competitors, Revenue, Number of Employees, Funding, Acquisitions & News - Owler Company Profile : …and rebuilding services to residential and commercial sectors. AF Gruppen’s primary competitors include Skanska , NCC, Veidekke and 13 more. 
 
 ## Recherche web : résultats et perspectives
 
-- AF Gruppen (DB:AF8) Stock Forecast & Analyst Predictions - Simply Wall St : AF Gruppen is forecast to grow earnings and revenue by 8.1% and 4.5% per annum respectively. EPS is expected to grow by 6.5% per annum. 
-- AF Gruppen (DB:AF8) - Earnings & Revenue Performance - Simply Wall St : Revenues have been growing at an average rate of 2.9% per year. AF Gruppen's return on equity is 36.4%, and it has net margins of 3.6%. 
-- OL:AFGA Financials  Af Gruppen ASA - Investing.com : November 21, 2025 - Af Gruppen reported sales of 7,803.00, net income of 258.00, and EPS of 2.36 for the latest quarter., net income of 258.00, and EPS of… 
-- Af Gruppen (AFGA) Earnings Date & Report - Investing.com : On this page, you can find detailed information about Af Gruppen earnings and financial performance, including the latest Af Gruppen earnings report… 
+- AF Gruppen ASA (OSL:AFG) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for AF Gruppen ASA (OSL:AFG) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AFG/revenue/)
+- Af Gruppen ASA (AFG) Chiffre d'affaires - Investing.com : Nov 18, 2026 · En termes de chiffre d'affaires, Af Gruppen a affiché une médiane de 30,584 milliards pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/OB:AFG/explorer/total_rev)
+- Résultats entreprise AF GRUPPEN -A-, chiffre d'affaires (CA ... : Consultez les données financières de AF GRUPPEN -A- AF8 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTAF8/)
+- Reports - AF Gruppen : CEO Amund Tøftum describes 2025 as a year with strong results, solid cash flow and very good order intake. High satisfaction and motivation among our employees, together with a solid order backlog, give us a strong foundation for continued profitable (https://www.afgruppen.com/investor/reports/)

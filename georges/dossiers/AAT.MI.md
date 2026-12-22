@@ -64,12 +64,12 @@ Ratios calculés :
 
 - AATECH. Società Benefit (BIT:AAT) Stock Price - Simply Wall St : A. Società Benefit provides tech solutions for the fintech and energy transition sectors. 
 - AATECH S.p.A. Società Benefit: Shareholders, Shareholding Structure - MarketScreener : Find the distribution by types of shareholders of AATECH S.p.A. Società Benefit listed on the Borsa Italiana stock exchange. 
-- AATECH S.p.A. Società benefit Bilancio Consolidato Al 30/06/2025 : E le seguenti partecipazioni di minoranza: Termo S.p.A. Società Benefit - (primo operatore full service nel mercato HVAC (Heating, Ventilator and Air Conditioning) 
 - Aatech Stocks Quotes: Company Profile - Borsa Italiana : A. is a benefit company that develops technologies, digital platforms, and specialized services to support banks, financial intermediaries, and credit institutions. 
+- AATECH S.p.A. Società Benefit (AAT.MI) company profile and facts - Yahoo Finance : A. Società Benefit provides tech solutions for the fintech and energy transition sectors. 
 
 ## Recherche web : résultats et perspectives
 
-- AATECH S.p.A. Società Benefit (BIT:AAT) Revenue : 4 days ago · Current and historical revenue information for AATECH S.p.A. Società Benefit (BIT:AAT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/AAT/revenue/)
-- AATECH S.p.A. Società Benefit: Financial Data Forecasts ... : AATECH S.p.A. Società Benefit: Forcasts, revenue, earnings, analysts expectations, ratios for AATECH S.p.A. Società Benefit Stock  AAT  IT0005548521 (https://www.marketscreener.com/quote/stock/AATECH-S-P-A-SOCIETA-BENE-156430649/finances/)
-- AATech  Tecnologia e servizi per il settore finanziario : Condividiamo aggiornamenti e comunicazioni del Gruppo AATech, con approfondimenti su innovazione tecnologica, finanza e sostenibilità. AATech integra tecnologia, dati e servizi specialistici per supportare banche e operatori finanziari nella gestione (https://aatech.it/)
-- Résultats entreprise AATECH, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de AATECH AAT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gAAT/)
+- AATECH S.p.A. Società Benefit (BIT:AAT) Revenue : In the year 2025, AATECH S.p. A. Società Benefit had annual revenue of 13.12M with 323.28% growth. 
+- AATECH S.p.A. Società Benefit Reports Earnings Results for the Full Year Ended December 31, 2024  MarketScreener : March 13, 2025 - For the full year, the company reported sales was EUR 1.36 million compared to EUR 1.14 million a... Stock AAT AATECH S.P.A. SOCIETÀ BENEFIT 
+- Aatech Stocks Quotes: Company Profile - Borsa Italiana : Millenium: Net sales; 2025: 12,726; 2024: 891; 2023: 624; 2022: 1,156 · Aatech Stocks: Company Profile. Discover Aatech stock price, stock quotes, interactive charts and financial news on… 
+- AATECH S.p.A. Società Benefit (BIT:AAT) Revenue by Segment & Geography : Detailed annual and quarterly revenue breakdowns for AATECH S.p. A. Società Benefit (BIT:AAT), including sales by segment and geography. 

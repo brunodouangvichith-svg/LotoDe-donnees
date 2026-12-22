@@ -64,7 +64,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Geox SPA (EM) (GXSBY) Comparaison des Concurrents Déclarés ... : Nov 30, 2026 · Geox SPA (EM) (GXSBY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GXSBY/concurrents)
+- Concurrents de geox.com - Top sites comme geox.com  Similarweb : Les 10 sites les plus performants comme geox.com en novembre 2025 sont classés par leur affinité avec geox.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/geox.com/competitors/)
+- Geox S.p.A. : Comparaison Sectorielle (Chaussures - Autres ... : Comparaison sectorielle Geox S.p.A. Chaussures - Autres (Consommation cyclique) - Performances sectorielles GXSBF: (https://www.zonebourse.com/cours/action/GEOX-S-P-A-120789434/secteur-revisions/)
+- Top 1 des concurrents de geox.com et de ses alternatives : Découvrez la liste complète des concurrents de geox.com et ses alternatives. Analysez gratuitement des sites web comme geox.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs de rech (https://fr.semrush.com/website/geox.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 

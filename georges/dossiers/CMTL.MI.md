@@ -67,13 +67,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Com.Tel S.p.A. : Performances sectorielles - Matériels et ... : Comparaison sectorielle Com.Tel S.p.A. Matériels et logiciels intégrés (Technologie) - Performances sectorielles CMTL:BIT (https://www.zonebourse.com/cours/action/COM-TEL-S-P-A-182941597/secteur/)
-- Com.Tel S.p.A. Financials  CMTL  Barron's : Dec 4, 2026 · Com.Tel S.p.A. detailed financials by Barron's. View CMTL business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/cmtl/financials?countrycode=it)
 - Com.Tel S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Com.Tel S.p.A. Matériels et logiciels intégrés (Technologie) - Performances sectorielles CMTL:BIT (https://www.zonebourse.com/cours/action/COM-TEL-S-P-A-182941597/secteur-valorisation/)
+- Com.Tel S.p.A. Financials  CMTL  Barron's : Dec 4, 2026 · Com.Tel S.p.A. detailed financials by Barron's. View CMTL business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/cmtl/financials?countrycode=it)
 - Com.Tel (BIT:CMTL) - Stock Analysis - Simply Wall St : Com Tel S.p.A. provides information and communications technology system integration solutions for companies in Italy. (https://simplywall.st/stocks/it/software/bit-cmtl/comtel-shares)
 
 ## Recherche web : résultats et perspectives
 
-- Com.Tel S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Le chiffre d'affaires s'est établi à 83,83 millions d'euros. Le résultat net s'est élevé à 3,87 millions d'euros. (https://www.zonebourse.com/actualite-bourse/com-tel-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e50dbdb88f024)
-- Résultats entreprise COM.TEL, chiffre d'affaires (CA) et ... : Consultez les données financières de COM.TEL CMTL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCMTL/)
-- Résultats entreprise COM.TEL, chiffre d'affaires (CA) et ... : Consultez les données financières de COM.TEL IT0005632945 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005632945/)
-- RÉSULTATS ANNUELS 2025-26 - eutelsat.com : Pour l'exercice 2025-26, le chiffre d'affaires de la Connectivité Mobile s'établit à 172,4 millions d'euros, en rebond de 15,9 % sur un an. Cette progression s'explique par les très bons résultats continus, enregistrés par le segment Aero, tant pour  (https://www.eutelsat.com/system/files/2026-08/DOC_Investors_PR-FY-2025-26-final_FR_070826.pdf)
+- recherche indisponible (No results found.)

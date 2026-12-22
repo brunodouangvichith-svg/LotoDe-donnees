@@ -67,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Acomo (OTCPK:ACNF.F) - Stock Analysis - Simply Wall St : September 16, 2026 - Research Acomo's (OTCPK:ACNF.F) fundamentals, past performance, valuation, dividends and more. 
+- Acomo N.V. — Company analysis · Kosmovia : ACOMO avoids this volume competition and occupies niches in which specialist knowledge, food safety and reliability of supply count for more than… 
+- ACOMO N.V.: Sectoral Comparison of Valuation (Other Fishing & Farming ) : Sector comparison ACOMO N.V. Other Fishing & Farming (Consumer Non-Cyclicals) - Sector performance 8AC:FRA 
+- What is Competitive Landscape of Acomo Company? – Pestel-analysis.com : September 9, 2025 - Acomo operates within a competitive global market for agricultural commodities and food ingredients. 
 
 ## Recherche web : résultats et perspectives
 
-- Investor publications - Acomo : Acomo presents strategy & medium term financial targets at Capital Markets Day. (https://acomo.nl/investors/investors-publications)
-- Acomo : comptes, chiffre d'affaires, résultat net et bilan : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Acomo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/acomo-NL0000313286-comptes.html)
-- ACOMO N.V. 2026 filings — annual reports & disclosures : All 17 regulatory filings released by ACOMO N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/acomo-nv/2026/)
-- ACOMO N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · ACOMO N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. (https://financialfilings.com/companies/acomo-nv/)
+- ACOMO N.V.: Prévisions et Estimations des Analystes  ACOMO  Zonebourse : January 28, 2025 - Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2019: 701,4; 2020: 707,4; 2021: 1 254; 2022: 1 423; 2023: 1 266; 2024: 1 279; 2025: 1… 
+- Données financières Acomo N.V. (ACOMO.AS) : Le chiffre d'affaires 2025 de la société Acomo N.V. est de 1.46 Mrd (EUR), en augmentation de 7.4%. 
+- ACOMO Stock Price, Performance & Company Data  Lightyear : The headline earnings trend is weakening despite Acomo calling H1 its second-best first half. 
+- Acomo (OTCPK:ACNF.F) - Earnings & Revenue Performance - Simply Wall St : Revenues have been growing at an average rate of 10.8% per year. Acomo's return on equity is 16.8%, and it has net margins of 4.8%. 

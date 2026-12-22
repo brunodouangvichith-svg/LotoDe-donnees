@@ -52,14 +52,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- SpareBank 1 Helgeland (0EO8) Comparaison des Concurrents ... : Dec 5, 2026 · SpareBank 1 Helgeland (0EO8) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0EO8/concurrents)
-- SpareBank 1 Helgeland (0EO8) Publicly Disclosed Competitors ... : SpareBank 1 Helgeland (0EO8) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://ca.advfn.com/stock-market/london/0EO8/competitors)
-- Rapporter  SpareBank 1 Helgeland : Alternative resultatmål I kvartals- og årsrapporten presenteres det alternative resultatmål (APM) i tillegg til måltall som reguleres av IFRS. Les mer om APM for SpareBank 1 Helgeland (excel) (https://www.sparebank1.no/nb/helgeland/om-oss/investor/finansiell-info/rapporter.html)
-- SpareBank 1 Helgeland : Comparaison Sectorielle (Banques ... : Comparaison sectorielle SpareBank 1 Helgeland Banques - Autres (Services Financiers) - Performances sectorielles HELG: (https://www.zonebourse.com/cours/action/SPAREBANK-1-HELGELAND-1413166/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Rapporter  SpareBank 1 Helgeland : Alternative resultatmål I kvartals- og årsrapporten presenteres det alternative resultatmål (APM) i tillegg til måltall som reguleres av IFRS. Les mer om APM for SpareBank 1 Helgeland (excel) (https://www.sparebank1.no/nb/helgeland/om-oss/investor/finansiell-info/rapporter.html)
 - Reports in English  SpareBank 1 Helgeland : Here you can download financial reports and presentations from SpareBank 1 Helgeland and Helgeland Boligkreditt. (https://www.sparebank1.no/nb/helgeland/om-oss/investor/finansiell-info/rapporter1.html)
 - SpareBank 1 Helgeland 2026 filings — annual reports ... : All 169 regulatory filings released by SpareBank 1 Helgeland in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-helgeland/2026/)
-- SpareBank 1 Helgeland Investor Relations — Annual Reports ... : Dec 31, 2025 · SpareBank 1 Helgeland investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-helgeland/)
+- SpareBank 1 Helgeland: Financial Data Forecasts Estimates and ... : SpareBank 1 Helgeland: Forcasts, revenue, earnings, analysts expectations, ratios for SpareBank 1 Helgeland Stock  HELG  NO0010029804 (https://www.marketscreener.com/quote/stock/SPAREBANK-1-HELGELAND-1413166/finances/)

@@ -62,13 +62,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Lhyfe: the producer and supplier of renewable and green hydrogen : Lhyfe, one of the world’s pioneers in the production of green and renewable hydrogen. Discover our green hydrogen solutions. (https://www.lhyfe.com/)
-- Communiqués financiers - Lhyfe : Lhyfe et Messer, acteur mondial des gaz industriels, franchissent une étape majeure : contrat de 10 ans et investissement de Messer à hauteur de 30 % dans quatre sites de production d'hydrogène renouvelable développés et opérés par Lhyfe (https://fr.lhyfe.com/investisseurs/communiques-financiers/)
-- Lhyfe SA, ALHYF:PAR profile - FT.com - Financial Times : 21 hours ago · Use our equities screener to discover other potential opportunities. Lhyfe SA is a France-based public company which primarily involves in the production of 100% green hydrogen for mobility and... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHYF:PAR)
-- Lhyfe : chiffres clés, résultats et profil de la société ... : Lhyfe cible surtout la France, l’Allemagne, la Suède, les Pays-Bas, le Danemark, la Belgique, l’Espagne et le Royaume-Uni. En juillet 2026, Messer a pris 30 % de quatre sites et signé un contrat d’approvisionnement de dix ans, renforçant la visibilit (https://www.abcbourse.com/analyses/chiffres/ALHYFp)
+- Lhyfe in the Green Hydrogen Market:Company Profile & Analysis : Explore lhyfe in Green Hydrogen market size, share, growth trends, key drivers, challenges, opportunities, regional analysis, and forecasts through 2030. (https://www.marketsandmarkets.com/Market-Reports/company/green-hydrogen-market/lhyfe)
+- Lhyfe SA, ALHYF:PAR profile - FT.com - Financial Times : 23 hours ago · Use our equities screener to discover other potential opportunities. Lhyfe SA is a France-based public company which primarily involves in the production of 100% green hydrogen for mobility and... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHYF:PAR)
+- LHYFE Cours Action ALHYF, Cotation Bourse Euronext Paris ... : Le cours de l'action LHYFE ALHYF en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALHYF/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial documents - Lhyfe : Oct 29, 2026 · If you would like to receive free financial information from company LHYFE, register here. Each PDF has been scanned by antimalware and incorporates a SECURITY MASTER Footprint. To check its authenticity: (https://www.lhyfe.com/investors/financial-documents/)
-- LHYFE : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Retrouvez les comptes consolidés IFRS de LHYFE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lhyfe-FR0014009YQ1-comptes.html)
-- Communiqués financiers - Lhyfe : Lhyfe annonce la finalisation de son partenariat avec Messer qui investit 21 M EUR dans 4 de ses sites de production, ajuste ses prévisions de chiffre d'affaires 2026 et confirme ses perspectives de croissance 2027 (https://fr.lhyfe.com/investisseurs/communiques-financiers/)
-- Financial press releases - Lhyfe : Oct 29, 2026 · Financial press releases: If you would like to receive free financial information from company LHYFE, register here. (https://www.lhyfe.com/investors/financial-press-releases/)
+- recherche indisponible (No results found.)

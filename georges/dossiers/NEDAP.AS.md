@@ -65,11 +65,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nedap NV (NEDAP) Publicly Disclosed Competitors Comparison ... : Nedap NV (NEDAP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NEDAP/competitors)
+- Nedap N.V. : Comparaison Sectorielle (Communications et ... : Comparaison sectorielle Nedap N.V. Communications et réseaux - Autres (Technologie) - Performances sectorielles NEDAP: (https://www.zonebourse.com/cours/action/NEDAP-N-V-111966434/secteur-consensus/)
+- Top Nedap Competitors and Alternatives  Craft.co : Nedap's main competitors include Checkpoint Systems, DeLaval, OutboundEngine and Board International. Compare Nedap to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/nedap/competitors)
+- Les marques concurrente de NEDAP : NEDAP, créée en 1937 (Pays-Bas), a 20 marques sœurs et 330 marques concurrentes. La marque NEDAP est détenue par NEDAP, société cotée à Amsterdam. Son code de société cotée dit ISIN est NL0000371243. NEDAP fait partie du secteur d’activité Matériel H (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-nedap-20661769100-nl0000371243/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Nedap Publications  Annual reports & financial updates : Access Nedap’s annual reports, half-year figures, trading updates and press releases. Download official investor publications and financial documents. (https://www.nedap.com/en/investors/publications)
 - Nedap : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Nedap : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nedap-NL0000371243-comptes.html)
-- Annual Report 2025 / Nedap Reports : In 2025, the Step Up! strategy delivered solid results for Nedap. In 2025, Nedap translated focus into performance. By executing our Step Up! and Create & Scale strategies across four key markets, we delivered double-digit revenue growth and further  (https://annualreport.nedap.com/2025/)
 - Nedap Investors  Financial Results & Share Information : Explore Nedap’s financial results, annual reports, share information and corporate governance. Discover our strategy for long-term value creation. (https://www.nedap.com/en/investors)
+- Annual Report 2025 / Nedap Reports : In 2025, the Step Up! strategy delivered solid results for Nedap. In 2025, Nedap translated focus into performance. By executing our Step Up! and Create & Scale strategies across four key markets, we delivered double-digit revenue growth and further  (https://annualreport.nedap.com/2025/)

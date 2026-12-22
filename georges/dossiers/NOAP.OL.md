@@ -68,8 +68,8 @@ Ratios calculés :
 
 - Les marques concurrente de Nordic Aqua Partners AS : Nordic Aqua Partners AS, créée en (Norvège), a 335 marques concurrentes. Nordic Aqua Partners AS est une marque de la société Nordic Aqua Partners AS, cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est NO0012928805. Nordic Aqua  (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-nordic-aqua-partners-as-40000036217-no0012928805/marques-concurrentes/)
 - Nordic Aqua Partners : Financial calendar for Nordic Aqua Partners AS . This calendar might be subject to changes. The consensus estimates are provided by Modular Finance and are based on forecasts from analysts following Nordic Aqua Partners. (https://www.nordicaquapartners.com/en/investor)
-- Nordic Aqua Partners A/S : Segments d'activités et ... : Comprendre l'activité et la répartition du chiffre d'affaires de Nordic Aqua Partners A/S (NOAPF). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/NORDIC-AQUA-PARTNERS-A-S-193472800/finances-segments/)
 - Nordic Aqua Partners A/S : Comparaison Sectorielle (Pêche et ... : Comparaison sectorielle Nordic Aqua Partners A/S Pêche et agriculture - Autres (Consommation non cyclique) - Performances sectorielles NOAP: (https://www.zonebourse.com/cours/action/NORDIC-AQUA-PARTNERS-A-S-115958465/secteur-consensus/)
+- Nordic Aqua Partners A/S : Segments d'activités et ... : Comprendre l'activité et la répartition du chiffre d'affaires de Nordic Aqua Partners A/S (NOAPF). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/NORDIC-AQUA-PARTNERS-A-S-193472800/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 

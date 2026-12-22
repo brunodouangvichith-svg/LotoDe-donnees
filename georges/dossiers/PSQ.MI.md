@@ -62,14 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Pasquarelli Auto S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Pasquarelli Auto S.p.A. Détaillants d'automobiles, pièces détachées et services d'entretien (Consommation cyclique) - Performances sectorielles PSQ:BIT (https://www.zonebourse.com/cours/action/PASQUARELLI-AUTO-S-P-A-154991697/secteur-valorisation/)
 - Pasquarelli Auto S.p.A. : Comparaison Sectorielle ... : Principaux concurrents ... Détaillants d'automobiles, pièces détachées et services d'entretien (https://www.zonebourse.com/cours/action/PASQUARELLI-AUTO-S-P-A-154991697/secteur-revisions/)
 - Pasquarelli Auto S.p.A.: Sector comparison by Surperformance ... : Sector comparison Pasquarelli Auto S.p.A. Other Auto Vehicles, Parts & Service Retailers (Consumer Cyclicals) - Sector performance PSQ:BIT (https://www.marketscreener.com/quote/stock/PASQUARELLI-AUTO-S-P-A-154991697/sector-ratings/)
-- Pasquarelli Auto S.p.A. : Comparaison sectorielle de la santé ... : Principaux concurrents ... Détaillants d'automobiles, pièces détachées et services d'entretien (https://www.zonebourse.com/cours/action/PASQUARELLI-AUTO-S-P-A-154991697/secteur-finances/)
-- Pasquarelli Auto S.p.A. (PSQ) - List of Industry Peers and ... : See the industry peers and competitors for Pasquarelli Auto S.p.A. (PSQ). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/BIT-PSQ/industry/)
+- Compare Pasquarelli Auto SpA (PSQ) vs. Competitors : Find Pasquarelli Auto SpA Stock competitors. Compare other Stocks that are similar to PSQ in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:psq/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
 - INVESTOR RELATIONS - Pasquarelli Auto : Aug 6, 2026 · Le Azioni Ordinarie di Pasquarelli Auto S.p.A. sono ammesse alle negoziazioni sull’Euronext Growth Milan. La seguente tabella illustra la composizione della compagine sociale, secondo le risultanze del libro soci nonché sulla base delle (https://www.pasquarelliauto.it/investor-relations/)
 - Pasquarelli Auto 2026 filings — annual reports & disclosures : All 18 regulatory filings released by Pasquarelli Auto in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pasquarelli-auto/2026/)
 - Pasquarelli Auto 2025 filings — annual reports & disclosures : All 11 regulatory filings released by Pasquarelli Auto in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/pasquarelli-auto/2025/)
-- Pasquarelli Auto S.p.A. Reports Earnings Results for the Full ... : Apr 9, 2026 · Pasquarelli Auto S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 506.61 million. Revenue was EUR 508.86 million. Net income was EUR 3.28 million. (https://www.marketscreener.com/news/pasquarelli-auto-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e50d3de88ff22)
+- Pasquarelli Auto S.p.A. publie ses résultats annuels pour l ... : Apr 9, 2026 · Le chiffre d'affaires s'est établi à 508,86 millions d'euros. Le résultat net s'est élevé à 3,28 millions d'euros. (https://www.zonebourse.com/actualite-bourse/pasquarelli-auto-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d3de88ff22)

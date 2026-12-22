@@ -62,10 +62,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Altarea — Wikipédia : Altarea, anciennement Altarea Cogedim, est un promoteur immobilier français spécialisé dans le secteur du logement, de l'immobilier d'entreprise et du commerce. La société est également une foncière détenant principalement des centres commerciaux. Al (https://fr.wikipedia.org/wiki/Altarea)
-- Les marques concurrente de ALTAREA : La marque ALTAREA, fondée en 1999 (France), a 31 marques sœurs et 51 marques concurrentes. La marque ALTAREA est détenue par Altarea, société cotée à Paris. Le code ISIN de Altarea (numéro mondial de société cotée) est FR0000033219. ALTAREA appartien (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-altarea-20114824600-fr0000033219/marques-concurrentes/)
-- Altarea SCA, ALTA:PAR profile - FT.com - Financial Times : 5 days ago · Altarea SCA (ALTA:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALTA:PAR)
-- Groupe - Altarea : Leader de la transformation urbaine bas carbone, Altarea les accompagne dans leurs transitions écologique, sociale et sociétale en mobilisant toute la palette de ses expertises. (https://www.altarea.com/groupe/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

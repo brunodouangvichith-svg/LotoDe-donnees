@@ -63,13 +63,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Komplett ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Komplett ASA Détaillants d'ordinateurs et d'électronique (Consommation cyclique) - Performances sectorielles KOMPL: (https://www.zonebourse.com/cours/action/KOMPLETT-ASA-124007890/secteur-valorisation/)
+- Komplett ASA (OB:KOMPL) Market Cap - Investing.com : 3 days ago · Komplett ASA (OB:KOMPL) Market Cap as of today is 1.224 B. Compare the current Market Cap against historical performance and benchmark the KOMPL Market Cap against competitors. (https://www.investing.com/pro/OB:KOMPL/explorer/marketcap)
 - Komplett ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Komplett ASA Détaillants d'ordinateurs et d'électronique (Consommation cyclique) - Performances sectorielles GJ60:FRA (https://www.zonebourse.com/cours/action/KOMPLETT-ASA-124047167/secteur-valorisation/)
-- Komplett ASA (OSL:KOMPL) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Komplett ASA (OSL:KOMPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOMPL/revenue/)
-- Komplett ASA: Shareholders Board Members Managers and Company ... : Oct 26, 2026 · Komplett ASA is a Norway-based online retailer of electronic products in Scandinavia. The Company operates within three reporting segments: B2C, B2B and Distribution. (https://www.marketscreener.com/quote/stock/KOMPLETT-ASA-124007890/company/)
+- Komplett ASA, KOMPL:OSL profile - FT.com - Financial Times : 23 hours ago · Komplett ASA is a Norway-based online retailer of electronic products in Scandinavia. The Company operates within three reporting segments: B2C, B2B and Distribution. (https://markets.ft.com/data/equities/tearsheet/profile?s=KOMPL:OSL)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Komplett : Annual reports Komplett Group Investor Relations Financial information Annual Reports Financial information Quarterly Reports Annual Reports Presentations (https://www.komplettgroup.com/investor-relations/financial-information/annual-reports/)
 - Financial information - Komplett : Komplett Group's year over year financial information, annual or quarterly numbers. (https://www.komplettgroup.com/investor-relations/financial-information/)
 - Komplett ASA 2026 filings — annual reports & disclosures : Jun 10, 2026 · All 102 regulatory filings released by Komplett ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/komplett-asa/2026/)
-- Komplett ASA (OSL:KOMPL) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Komplett ASA (OSL:KOMPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOMPL/revenue/)
+- Komplett ASA (OSL:KOMPL) Revenue - Stock Analysis : 8 hours ago · Current and historical revenue information for Komplett ASA (OSL:KOMPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOMPL/revenue/)

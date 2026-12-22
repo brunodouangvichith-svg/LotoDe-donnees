@@ -66,8 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Allcore S.p.A. : Performances sectorielles - Fournisseurs d ... : Comparaison sectorielle Allcore S.p.A. Fournisseurs d'informations juridiques et fiscales (Valeurs industrielles) - Performances sectorielles CORE:BIT (https://www.zonebourse.com/cours/action/ALLCORE-S-P-A-129052343/secteur/)
+- Allcore S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Allcore S.p.A. Fournisseurs d'informations juridiques et fiscales (Valeurs industrielles) - Performances sectorielles CORE:BIT (https://www.zonebourse.com/cours/action/ALLCORE-S-P-A-129052343/secteur-notations/)
+- ALLCORE SPA Company Profile  FASANO, BRINDISI  Competitors ... : Find company research, competitor information, contact details & financial data for ALLCORE SPA of FASANO, BRINDISI. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.allcore_spa.a2c280c2b1ced2533f335701f4d758dc.html)
+- Allcore spa (CORE) Peers & Similar Stocks Comparison  ADVFN : Allcore spa (CORE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/CORE/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

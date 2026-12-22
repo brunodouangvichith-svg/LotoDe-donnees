@@ -62,11 +62,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Fournisseurs d’eau en France en 2025 : parts de marché : Cette cartographie du marché de la distribution d’eau potable révèle à la fois la diversité des fournisseurs d’eau en France et la structure duale du secteur, partagé entre régies publiques et sociétés d’eau privées. (https://www.data.gouv.fr/reuses/fournisseurs-deau-en-france-en-2025-parts-de-marche)
+- Concurrents de WATERA (ex-OSMOSUN) - FranceEnvironnement : Concurrents de la société WATERA (ex-OSMOSUN). Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/mascara-sas-400035992/concurrents)
+- THE WATER SPECIALISTS - Watera : Clean, fresh water is not only essential to human life, it is also vital to agricultural, industrial and recreational applications as well as environmental conservation. Watera is an international company based in Luxembourg that has been active in t (https://www.watera.com/)
+- Parts de marché des acteurs de la distribution d'eau : Nov 9, 2026 · Parmi ces entreprises, Veolia, Suez et la Saur dominent, d'après la base de données des services d'eau de Selectra, détaillée par distributeur et par département. (https://eau.selectra.info/parts-de-marche)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Watera : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Watera : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/osmosun-FR001400IUV6-comptes.html)
-- WATERA - Résultats annuels 2025 - 30/04/2026 - 18H30 ... : Apr 30, 2026 · Le chiffre d'affaires ressort à 1,8 M€ en 2025 (contre 1,9 M€ en 2024), porté notamment par les contrats de grande capacité signés en 2022 et 2023, notamment aux Caraïbes et en Afrique. (https://www.actusnews.com/en/watera/pr/2026/04/30/resultats-annuels-2025)
-- WATERA : Résultats annuels 2025 - 30/04/2026 à 18:30 - Boursorama : Apr 30, 2026 · Le chiffre d'affaires ressort à 1,8 M€ en 2025 (contre 1,9 M€ en 2024), porté notamment par les contrats de grande capacité signés en 2022 et 2023, notamment aux Caraïbes et en Afrique. (https://www.boursorama.com/bourse/actualites/watera-resultats-annuels-2025-6abb6ce113911f2438bd0bfaecd8f96d)
-- WATERA (800480683) : chiffre d'affaires, solvabilité, dirigeants : Sur l’exercice 2025, WATERA déclare un chiffre d’affaires de 1.81 M€, en baisse de 3,5 % sur un an, pour un total de bilan de 10.08 M€ et une perte nette de 2.17 M€. (https://rubi.coface.com/fr-fr/companies/watera-800480683)
+- recherche indisponible (No results found.)

@@ -50,9 +50,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Reinet Investments S.C.A. - Home : Dec 8, 2026 · Reinet Investments was created as a result of the restructuring of Richemont, the Swiss luxury goods business. Reinet Investments S.C.A. is a securitisation vehicle incorporated under the laws of Luxembourg. (https://www.reinet.com/)
-- Reinet Investments SCA (REINA) Peers & Similar Stocks ... - ADVFN : Reinet Investments SCA (REINA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/REINA/peers-comparison)
-- Reinet Investments S.C.A. (RNT) Actions en circulation : Le Actions en circulation de 181,8 M de Reinet Investments S.C.A. se situe dans le 92,8% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives... (https://fr.investing.com/pro/DB:RNT/explorer/shares_out)
 - Reinet Investments S.C.A. : Performances sectorielles ... : Comparaison sectorielle Reinet Investments S.C.A. Gestion des placements et exploitants de fonds - Autres (Services Financiers) - Performances sectorielles REVNF: (https://www.zonebourse.com/cours/action/REINET-INVESTMENTS-S-C-A-120792503/secteur/)
+- Reinet Investments S.C.A., RNI:JNB profile - FT.com : 23 hours ago · Reinet Investments SCA is a Luxembourg-based securitization vehicle that is listed on the Luxembourg and Johannesburg Stock Exchanges. The Company is established as a regulated securitization... (https://markets.ft.com/data/equities/tearsheet/profile?s=RNI:JNB)
+- Reinet Investments S.C.A. (REVNF) Stock Competitors & Similar ... : Reinet Investments S.C.A. (REVNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/REVNF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 

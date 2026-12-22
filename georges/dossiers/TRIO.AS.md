@@ -49,14 +49,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Triodos Competitors and Alternatives  Craft.co : Triodos's main competitors include ING Bank, Charity Bank, Spring Bank and TreeCard. Compare Triodos to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/triodos/competitors)
 - Analyse Triodos Bank de la part de marché pour mai 2026 : Voir les performances de Triodos Bank en mai 2026, analyser l'état des actions et la situation financière de Triodos Bank, découvrir les principaux concurrents de Triodos Bank, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/triodos.de/)
+- Top Triodos Competitors and Alternatives  Craft.co : Triodos's main competitors include ING Bank, Charity Bank, Spring Bank and TreeCard. Compare Triodos to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/triodos/competitors)
 - Triodos Bank NV (TRIO) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · Triodos Bank NV (TRIO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/triodos-bank-nv-TRIO/concurrents)
 - Triodos Bank NV (TRIO) Publicly Disclosed Competitors ... - ADVFN : Triodos Bank NV (TRIO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/TRIO/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 Annual Results  Triodos Bank : Mar 12, 2026 · Triodos Bank reports a net loss of EUR 25 million for 2025 amid one-off provisions, underlying performance and capital position remains solid. (https://www.triodos.com/en/press-releases/2026/2025-annual-results)
-- Jaarresultaten 2025  Triodos Bank : Mar 12, 2026 · De verkorte geconsolideerde financiële informatie van Triodos Bank N.V. is opgesteld in overeenstemming met de International Financial Reporting Standards zoals aanvaard binnen de Europese Unie. (https://www.triodos.com/en/investor-relations/annual-report/jaarresultaten-2025)
-- Comptes et résultats Triodos Bank : chiffre d'affaires ... : Dec 8, 2026 · Retrouvez les comptes consolidés IFRS de Triodos Bank : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/triodos-bank-NL0010407946-comptes.html)
-- 2025 Annual Results - triodos.co.uk : Mar 12, 2026 · Triodos Bank reports a net loss of EUR 25 million for 2025 amid one-off provisions, underlying performance and capital position remains solid (https://www.triodos.co.uk/press-releases/2026/triodos-bank-annual-results-2025)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -65,10 +65,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- About us - Fjord Defence Group : Fjord Defence Group is strategically positioned as a defence compounder, focused on building a portfolio of fast-growing, profitable companies to capitalise on a multi-decade upcycle in defense spending. (https://www.fjorddefencegroup.no/about)
-- Fjord Defence Group ASA (0RU7) Peers & Similar Stocks ... - ADVFN : Fjord Defence Group ASA (0RU7) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/0RU7/peers-comparison)
-- Fjord Defence Group : We scale high-performing companies into a focused, future-ready portfolio. Since founding the Fjord Defence Group, we have acquired Fjord Defence AS, Fjord Defence Marine AS, PartnerTech AB and Scanfiber Composites A/S, four Scandinavian niche suppli (https://www.fjorddefencegroup.no/)
-- Fjord Defence Group ASA : Comparaison Sectorielle (Gestion ... : Principaux concurrents ... Gestion des placements et exploitants de fonds - Autres Bourse Actions (https://www.zonebourse.com/cours/action/FJORD-DEFENCE-GROUP-ASA-195897773/secteur-consensus/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

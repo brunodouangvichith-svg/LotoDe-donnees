@@ -56,11 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Circle S.p.A. : Performances sectorielles - Services de ... : Comparaison sectorielle Circle S.p.A. Services de conseils en management (Valeurs industrielles) - Performances sectorielles CIRC:BIT (https://www.zonebourse.com/cours/action/CIRCLE-S-P-A-46844058/secteur/)
+- Classement mondial des entreprises leader par secteur : Le classement mondial des entreprises par secteur d'activité économique regroupe les listes des plus grandes firmes transnationales par chiffre d'affaires et leur capitalisation boursière. (https://fr.wikipedia.org/wiki/Classement_mondial_des_entreprises_leader_par_secteur)
 - Circle SpA (CIRC) Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Circle pour les douze derniers mois est de 24,871 millions. Consulter tendances, graphiques du Chiffre d'affaires de Circle SpA et plus. (https://fr.investing.com/pro/BIT:CIRC/explorer/total_rev)
-- Top Circle Competitors and Alternatives  Craft.co : Circle's main competitors include Ethereum, Blockchain, Coinbase and Remitly. Compare Circle to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/circle/competitors)
-- Circle SpA (CIRC) Actions en circulation - Investing.com : Feb 9, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à Circle SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/BIT:CIRC/explorer/shares_out)
+- Circle S.p.A. : Performances sectorielles - Services de ... : Comparaison sectorielle Circle S.p.A. Services de conseils en management (Valeurs industrielles) - Performances sectorielles CIRC:BIT (https://www.zonebourse.com/cours/action/CIRCLE-S-P-A-46844058/secteur/)
+- Circle S.p.A. Financials  CIRC  Barron's : Dec 11, 2026 · Circle S.p.A. detailed financials by Barron's. View CIRC business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/circ/financials?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Highlights - Circle Group SpA : Dec 31, 2025 · NFP 2.6 M€ Equity 18.3 M€ 2012-2024 Group Revenues © 2026 Circle Group SpA. All Rights Reserved (https://www.circlegroup.eu/investor-relations/financial-highlights/)
+- Financial Reports - Circle Group SpA : Apr 28, 2026 · Reasoned proposal for the appointment of statutory auditors for Circle Group Download 14/04/2026 Report of the Board of Statutory Auditors of Circle Spa Download 14/04/2026 Audit report on the 2025 financial statements of Circle Spa (https://www.circlegroup.eu/investor-relations/financial-reports/)
+- Résultats entreprise CIRCLE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de CIRCLE CIRC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCIRC/)
+- Société CIRCLE (877986992) : Chiffre d'affaires, statuts ... : Sep 19, 2019 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/circle-877986992)

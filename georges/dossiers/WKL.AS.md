@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Wolters Kluwers NV (WKL) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Wolters Kluwers NV (WKL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/wolters-kluwers-nv-WKL/concurrents)
 - Wolters Kluwers NV (WKL) Peers & Similar Stocks Comparison ... : Wolters Kluwers NV (WKL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/WKL/peers-comparison)
 - Wolters Kluwer N.V. Peers & Key Competitors - GlobalData : Discover information and data insights on Wolters Kluwer N.V. key competitors and market peers. (https://www.globaldata.com/company-profile/wolters-kluwer-nv/competitors/)
-- Wolters Kluwers NV (WKL) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Wolters Kluwers NV (WKL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/wolters-kluwers-nv-WKL/concurrents)
-- Wolters Kluwer N.V.: Valuation Ratios, Analysts' Forecasts ... : 1 day ago · Find analyst estimates regarding the valuation of Wolters Kluwer N.V.. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/WOLTERS-KLUWER-N-V-6291/valuation/)
+- Wolters Kluwer N.V., WOLTF:PKL profile - FT.com : 1 day ago · Wolters Kluwer N.V. (WOLTF:PKL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=WOLTF:PKL)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Wolters Kluwer : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Wolters Kluwer : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/wolters-kluwer-NL0000395903-comptes.html)
-- Expert AI - assets.contenthub.wolterskluwer.com : Wolters Kluwer has tremendous product platforms, market positions, and technology capabilities that position the company well. Today, nearly 70% of our digital revenues are from AI-powered solutions, and we are exceptionally well positioned to pursue (https://assets.contenthub.wolterskluwer.com/api/public/content/3210406-wolters-kluwer-2025-annual-report-pdf-8bb01b4e47)
-- WOLTF  Wolters Kluwer N.V. Financial Statements - WSJ : Wolters Kluwer N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View WOLTF financial statements in full. (https://www.wsj.com/market-data/quotes/WOLTF/financials)
-- Wolters Kluwer 2025 Full-Year Report : Feb 25, 2026 · Wolters Kluwer 2025 Full-Year Report Alphen aan den Rijn, February 25, 2026 – Wolters Kluwer, a global leader in professional information solutions, software and services, today releases its full-year 2025 results. (https://assets.contenthub.wolterskluwer.com/api/public/content/3118646-2026-02-25-wolters-kluwer-2025-full-year-results-7391945524)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

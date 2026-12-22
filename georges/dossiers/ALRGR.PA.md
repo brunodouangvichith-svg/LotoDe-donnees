@@ -64,8 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Rougier (ALRGR) Publicly Disclosed Competitors Comparison  ADVFN : Rougier (ALRGR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALRGR/competitors)
+- Financial documentation and reports  GROUPE ROUGIER : Apr 30, 2025 · 27.02.2018 EURONEXT notice - Suspension of trading 14.02.2018 With declining 2017 turnover, the Rougier group is bearing the full brunt of the situation at the port of Douala (https://www.rougier.fr/en/financial-documentation-and-reports/)
+- RSA_Rapport_Financier_Annuel_2025 - rougier.fr : La Société ROUGIER SA est la holding du Groupe industriel et familial ROUGIER, dont l’objet est la prise et la gestion de participations dans toutes sociétés, en France ou à l’étranger, dans le secteur du Bois. (https://www.rougier.fr/wp-content/uploads/2026/05/RSA_Rapport_Financier_Annuel_2025.pdf)
+- Concurrents de ROUGIER - FranceEnvironnement : Concurrents potentiels de ROUGIER Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ROUGIER. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/rougier--st-junien-400060261/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Publications financières  GROUPE ROUGIER : Jun 30, 2026 · 29.04.2024 Report de la publication des résultats annuels 2023 08.02.2024 Chiffre d’affaires annuel estimé 2023 : 99 M€ 27.10.2023 Résultats du premier semestre 2023 17.05.2023 (https://www.rougier.fr/publications-financieres/)
+- RSA_Rapport_Financier_Annuel_2025 - rougier.fr : Le chiffre d’affaires de Rougier Afrique International s’inscrit en recul et s’élève à 45,2 millions d’euros, contre 54,9 millions d’euros en 2024, en lien avec la baisse des flux intra-groupe et le ralentissement de la demande internationale. (https://www.rougier.fr/wp-content/uploads/2026/05/RSA_Rapport_Financier_Annuel_2025.pdf)
+- Comptes et résultats Rougier : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Rougier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/rougier-s-a-FR0000037640-comptes.html)
+- Rougier (ALRGR) Annual Reports & Filings  FinancialFilings : Rougier annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/rougier/)

@@ -64,11 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- MediaForEurope - Wikipedia : MFE specialises primarily in free-to-air and pay-TV production and distribution on multiple platforms, as well as in film and multimedia production and distribution, and advertising sales. (https://en.wikipedia.org/wiki/MediaForEurope)
 - MEDIAFOREUROPE - Financial results : Sep 30, 2026 · Download Interim Financial Report at 30 September 2026 Download MFE RESULTS FOR THE FIRST NINE MONTHS OF 2026: PROFITABILITY IMPROVES, EFFICIENCIES DELIVERED FASTER THAN EXPECTED Download (https://www.mfemediaforeurope.com/en/investors/financial-results/)
-- MFE-Mediaforeurope N.V. (MFEA.MI) Stock Price, News, Quote ... : MFE-Mediaforeurope N.V. operates in the television industry in Italy and Spain. It is involved in the content production and third-party content acquisition; and content distribution for... (https://finance.yahoo.com/quote/MFEA.MI/?fr=sycsrp_catchall)
-- MFE-MediaForEurope NV Peers & Key Competitors - GlobalData : Discover information and data insights on MFE-MediaForEurope NV key competitors and market peers. (https://www.globaldata.com/company-profile/mfe-mediaforeurope-nv/competitors/)
+- MFE-Mediaforeurope N.V. : Comparaison Sectorielle (Diffusion ... : Sep 21, 2026 · Comparaison sectorielle MFE-Mediaforeurope N.V. Diffusion - Autres (Consommation cyclique) - Performances sectorielles ZB_134953190: (https://www.zonebourse.com/cours/action/MFE-MEDIAFOREUROPE-N-V-134953190/secteur-consensus/)
+- Action MFE-Mediaforeurope N.V.  Cours MFEB Bourse Borsa ...MFE-Mediaforeurope N.V.: Financial Data Forecasts Estimates . : Jan 1, 2007 · Elle est également impliquée dans l’acquisition, la gestion, la production et la revente de contenus et de droits, par l’intermédiaire de filiales, notamment R.T.I., Medusa et Taodue. 5 days ago · MFE-Mediaforeurope N.V.: Forcasts, reve (https://www.zonebourse.com/cours/action/MFE-MEDIAFOREUROPE-N-V-130615475/)
+- MFE-Mediaforeurope N.V.: Financial Data Forecasts Estimates ... : 5 days ago · MFE-Mediaforeurope N.V.: Forcasts, revenue, earnings, analysts expectations, ratios for MFE-Mediaforeurope N.V. Stock  MFEB  NL0015001OJ9 (https://www.marketscreener.com/quote/stock/MFE-MEDIAFOREUROPE-N-V-130615475/finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · Download Interim Financial Report at 30 September 2026 Download MFE RESULTS FOR THE FIRST NINE MONTHS OF 2026: PROFITABILITY IMPROVES, EFFICIENCIES DELIVERED FASTER THAN EXPECTED Download (https://www.mfemediaforeurope.com/en/investors/financial-results/)
+- MFE MediaForEurope 2026 filings — annual reports ... : All 89 regulatory filings released by MFE MediaForEurope in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mfe-mediaforeurope/2026/)
+- MFE-Mediaforeurope - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports de durabilité (https://companiesmarketcap.com/fr/mfe-mediaforeurope/rapports-annuels/)
+- Résultats de MFE MEDIAFOREUROPE A - Investing.com : Nov 17, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de MFE MEDIAFOREUROPE A (MFEA). (https://fr.investing.com/equities/mfe-mediaforeurope-nv-earnings)
