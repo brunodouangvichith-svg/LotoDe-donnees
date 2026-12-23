@@ -58,22 +58,16 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-22 · Insider Monkey · 5 Most Valuable Companies in the World Right Now
+- 2026-12-22 · TheStreet · Why Apple Remains Matt Maley’s Favorite Big Tech Stock
 - 2026-12-22 · 24/7 Wall St. · The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.
 - 2026-12-22 · Trefis · Is 65 Too Late For A Roth Conversion?
-- 2026-12-22 · NY Post · How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall
-- 2026-12-22 · 24/7 Wall St. · Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where the Money Goes After It Lands
-- 2026-12-22 · Trefis · Apple Stock At $337.76: Own More Than You Think?
+- 2026-12-22 · NY Post · How Wall Street legend Carl Icahn lost most of his $26B fortune — and the disastrous bets behind his downfall
 
 ## Recherche web : secteur et parts de marché
 
-- Apple Inc Competitors: Market Share & Financial Comparison - CSIMarket : 1 month ago - Key Findings: Apple Inc vs Its Competitors: TTM: Trailing 12-month revenue of 478,834M vs 2,216,817M combined for its competitors (17.8% combined share). 
-- Who Are Apple’s Main Competitors in Tech? : September 14, 2026 - The company’s competitors in the computer market include HP, Acer, Dell, Lenovo, and Toshiba, with Lenovo leading the market. 
-- Market Analysis: Apple And Competitors In Technology Hardware, Storage & Peripherals Industry - Apple - Benzinga : September 4, 2026 - For Apple in the Technology Hardware, Storage & Peripherals industry, the PE ratio is low compared to peers, indicating… 
-- Apple and Competitors 2026: Samsung, Google & Microsoft - FourWeekMBA : November 6, 2026 - Updated October 2026 · reviewed for today In short Apple’s main competitors are Samsung, Google and Chinese Android makers such… 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Société Actions Apple - AAPL US0378331005 - Investir : Profil de la société: 416,16 Md $ · Résultat net 2025 · 112,01 Md $ Chiffre d’affaires 2026 (est.) 477,62 Md $ 
-- Compte de résultat Apple Inc. (AAPL) - Yahoo Finance : Découvrez le chiffre d’affaires, le coût d’exploitation, ainsi que les bénéfices ou les pertes réalisés au cours du dernier exercice fiscal. 
-- Résultats entreprise APPLE, chiffre d'affaires (CA) et bilan APPLE AAPL NASDAQ - Boursorama : milliers eur: Chiffre d'affaires de l'année; 2022: 405 216 158; 2023: 362 194 419; 2024: 350 298 757; 2025: 354 922 647; 2026: 422 021 470 
-- Apple Inc.: Agenda Calendrier Financier et Publications de Résultats  AAPL  US0378331005  Zonebourse :  Chiffre d'affairesMillions USD  PubliéPrévisionEcart  95 35994 7070.69%  94 03689 1625.47%  102 466102… 
+- recherche indisponible (No results found.)

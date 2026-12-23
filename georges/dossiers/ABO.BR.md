@@ -63,10 +63,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ABO-Group Environment NV: Actionnaires Dirigeants et Profil Société  ABO  BE0974278104  Zonebourse : ABO-Group Environment NV est une société d'ingénierie spécialisée dans la recherche sur les sols, les études géotechniques et géophysiques… 
-- Société ABO-GROUP ABO Euronext Bruxelles : Secteur d'activité, Actionnaire, PDG et Capitalisation - Boursorama : Chargement... secteur (niv. 2) Services aux entreprises · ouverture 3,0800 · clôture veille 3,0400 
-- ABO-Group Environment Chiffres semestriels 2026 : September 17, 2026 - Nos plus grandes entreprises environnementales, comme ABO NV en Belgique et ERG Environnement en France, ont le vent en poupe, avec une… 
-- ABO-Group Environment Chiffres semestriels 2026 - ADVFN : September 17, 2026 - Nos plus grandes entreprises environnementales, comme ABO NV en Belgique et ERG Environnement en France, ont le vent en poupe, avec une… 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
