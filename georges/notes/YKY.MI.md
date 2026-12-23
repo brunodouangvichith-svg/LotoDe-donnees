@@ -1,6 +1,6 @@
 # Note comptable : Yakkyo S.p.A. (YKY.MI)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 23/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 

@@ -22,7 +22,7 @@
 | Autonomie financière (capitaux propres / actif) | 58.9% | 61.3% | 66.9% | 68.4% |
 | Conversion (flux d'exploitation / résultat net) | 0.34 | 0.19 | 1.06 | -3.71 |
 | Free cash flow / résultat net | -1.11 | -0.56 | -0.06 | -5.76 |
-| Liquidité générale | 1.65 | n/d | n/d | n/d |
+| Liquidité générale | n/d | n/d | n/d | n/d |
 | Dette nette / EBITDA | 2.11 | 1.37 | 0.85 | 0.00 |
 | Goodwill / capitaux propres | 19.4% | 19.6% | 19.2% | 21.2% |
 

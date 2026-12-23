@@ -1,4 +1,4 @@
-# Notes comptables : 2026-12-22
+# Notes comptables : 2026-12-23
 
 *Calculées sans IA à partir des dossiers. Règles et limites dans chaque note. Informatif, pas un conseil financier. 1287 valeurs.*
 

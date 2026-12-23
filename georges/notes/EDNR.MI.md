@@ -16,7 +16,7 @@
 
 | Ratio | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
-| Marge opérationnelle | 4.6% | 8.0% | 8.2% | 2.8% |
+| Marge opérationnelle | n/d | n/d | 8.2% | 2.8% |
 | Marge nette | 1.3% | 2.6% | 2.8% | 0.5% |
 | ROE | 3.7% | 6.2% | 8.0% | 2.7% |
 | Autonomie financière (capitaux propres / actif) | 50.4% | 48.8% | 47.4% | 32.6% |
