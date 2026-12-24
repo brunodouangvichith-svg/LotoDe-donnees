@@ -250,7 +250,7 @@ def _semaine(nom: str, df: pd.DataFrame, debut: pd.Timestamp, aujourdhui: dt.dat
             "dernier_tirage": derniere_date.isoformat(), "dernier_gain": bool(gain[-1]),
             "cagnotte_dernier": float(cagnotte[-1]), "cagnotte_prochaine": prochaine, "tranches": tranches,
             "tranche_actuelle": actuelle, "taux_conditionnel": cond, "taux_base": base, "echantillon": echantillon,
-            "ratio": ratio, "verdict": verdict, "reseau": reseau_gagnant.estimer(nom, d, dates, prochaine), "depuis": d["date"].iloc[0].strftime("%Y-%m-%d"), "tirages": len(d)}
+            "ratio": ratio, "verdict": verdict, "reseau": reseau_gagnant.estimer(nom, d, dates, prochaine), "reseau_prochain": reseau_gagnant.estimer(nom, d, dates[:1], prochaine), "depuis": d["date"].iloc[0].strftime("%Y-%m-%d"), "tirages": len(d)}
 
 
 def semaine_propice() -> dict:
