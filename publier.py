@@ -56,6 +56,15 @@ for nom, f in {
 }.items():
     ajoute("/api/" + nom, f)
 
+# Grille du réseau après chaque tirage : l'application en a besoin si elle n'a pas été ouverte entre deux tirages.
+try:
+    suivi = json.loads((SORTIE / "donnees.json").read_text(encoding="utf-8")).get("/api/reseau-grilles", {})
+except FileNotFoundError:
+    suivi = {}
+g = d["/api/reseau"]["reseau"]["grille"]
+suivi[d["/api/reseau"]["dernier_tirage"]] = {"boules": g["boules"], "chance": g["chance"]}
+d["/api/reseau-grilles"] = suivi
+
 texte = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
 SORTIE.mkdir(exist_ok=True)
 (SORTIE / "donnees.json").write_text(texte, encoding="utf-8")
