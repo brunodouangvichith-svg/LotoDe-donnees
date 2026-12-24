@@ -74,6 +74,9 @@ g = em_appris["reseau"]["grille"]
 suivi[em_appris["dernier_tirage"]] = {"boules": g["boules"], "etoiles": g["etoiles"]}
 d["/api/reseau-grilles-euromillions"] = suivi
 
+# Montants par rang des derniers tirages (gains.py).
+ajoute("/api/gains", lambda: json.loads((SORTIE.parent / "historique_site" / "gains.json").read_text(encoding="utf-8")))
+
 texte = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
 SORTIE.mkdir(exist_ok=True)
 (SORTIE / "donnees.json").write_text(texte, encoding="utf-8")
