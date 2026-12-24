@@ -76,6 +76,9 @@ d["/api/reseau-grilles-euromillions"] = suivi
 
 # Montants par rang des derniers tirages (gains.py).
 ajoute("/api/gains", lambda: json.loads((SORTIE.parent / "historique_site" / "gains.json").read_text(encoding="utf-8")))
+# Classement du Quinté (turf.json), quand il existe : l'onglet Turf le reçoit sans nouvel APK.
+if (SORTIE.parent / "historique_site" / "turf.json").exists():
+    ajoute("/api/turf", lambda: json.loads((SORTIE.parent / "historique_site" / "turf.json").read_text(encoding="utf-8")))
 
 texte = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
 SORTIE.mkdir(exist_ok=True)
