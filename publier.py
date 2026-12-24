@@ -65,6 +65,15 @@ g = d["/api/reseau"]["reseau"]["grille"]
 suivi[d["/api/reseau"]["dernier_tirage"]] = {"boules": g["boules"], "chance": g["chance"]}
 d["/api/reseau-grilles"] = suivi
 
+try:
+    suivi = json.loads((SORTIE / "donnees.json").read_text(encoding="utf-8")).get("/api/reseau-grilles-euromillions", {})
+except FileNotFoundError:
+    suivi = {}
+em_appris = json.loads((Path(__file__).parent / "resultats_euromillions" / "apprentissage.json").read_text(encoding="utf-8"))
+g = em_appris["reseau"]["grille"]
+suivi[em_appris["dernier_tirage"]] = {"boules": g["boules"], "etoiles": g["etoiles"]}
+d["/api/reseau-grilles-euromillions"] = suivi
+
 texte = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
 SORTIE.mkdir(exist_ok=True)
 (SORTIE / "donnees.json").write_text(texte, encoding="utf-8")
