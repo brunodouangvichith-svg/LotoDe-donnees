@@ -7,7 +7,7 @@ on:
     - cron: "43 6 * * *"
   workflow_dispatch:
   push:
-    paths: ["gains.py"]
+    paths: ["gains.py", "historique_site/turf.json"]
 
 permissions:
   contents: write
