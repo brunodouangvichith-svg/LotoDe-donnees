@@ -7,7 +7,7 @@ on:
     - cron: "43 6 * * *"
   workflow_dispatch:
   push:
-    paths: ["gains.py", "historique_site/turf.json"]
+    paths: ["gains.py", "historique_site/turf.json", ".github/workflows/collecte.yml"]
 
 permissions:
   contents: write
@@ -38,10 +38,12 @@ jobs:
       - name: Enregistrer les nouveaux tirages
         run: |
           git add historique_site
-          if git diff --cached --quiet && [ -f public/version.json ]; then echo "Aucun nouveau tirage."; exit 0; fi
+          # Un envoi manuel (classement du Quinté, correctif) doit aussi mettre public/ à jour.
+          if git diff --cached --quiet && [ -f public/version.json ] && [ "$GITHUB_EVENT_NAME" != push ]; then echo "Aucun nouveau tirage."; exit 0; fi
           git add resultats_loto/apprentissage.json resultats_euromillions/apprentissage.json
           python -X utf8 publier.py
           git add public
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Nouveaux tirages du $(date -u +%Y-%m-%d)"
