@@ -1,0 +1,31 @@
+{
+ "courses": [
+  {
+   "date": "2026-12-25",
+   "heure": "15:15",
+   "lieu": "Vincennes",
+   "nom": "Prix Du Gard",
+   "discipline": "trot attelé",
+   "distance": 2100,
+   "partants": 18
+  },
+  {
+   "date": "2026-12-26",
+   "heure": "15:15",
+   "lieu": "Vincennes",
+   "nom": "Prix De Strasbourg",
+   "discipline": "trot attelé",
+   "distance": 2700,
+   "partants": 14
+  },
+  {
+   "date": "2026-12-27",
+   "heure": "15:15",
+   "lieu": "Vincennes",
+   "nom": "Prix Tenor De Baune-Amerique Races Q4",
+   "discipline": "trot attelé",
+   "distance": 2700,
+   "partants": 18
+  }
+ ]
+}
