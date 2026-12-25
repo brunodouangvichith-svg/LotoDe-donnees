@@ -27,5 +27,52 @@
    "distance": 2700,
    "partants": 18
   }
- ]
+ ],
+ "favoris": {
+  "2026-12-25": {
+   "releve": "25/12 à 12 h 52",
+   "chevaux": [
+    {
+     "num": 13,
+     "nom": "INSERT BOY",
+     "cote": 3.2
+    },
+    {
+     "num": 7,
+     "nom": "IZIJAL",
+     "cote": 6.1
+    },
+    {
+     "num": 9,
+     "nom": "HEAVEN D'ECAJEUL",
+     "cote": 8.4
+    },
+    {
+     "num": 18,
+     "nom": "INDY DE MAI",
+     "cote": 8.9
+    },
+    {
+     "num": 2,
+     "nom": "HILTON DU HOULET",
+     "cote": 11.0
+    },
+    {
+     "num": 4,
+     "nom": "INDY DE LA FYE",
+     "cote": 13.0
+    },
+    {
+     "num": 5,
+     "nom": "HORACE D'ARTHENAY",
+     "cote": 16.0
+    },
+    {
+     "num": 3,
+     "nom": "IASELMA",
+     "cote": 22.0
+    }
+   ]
+  }
+ }
 }
