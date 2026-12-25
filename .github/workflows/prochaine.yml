@@ -1,6 +1,6 @@
 name: Prochaine course
 
-# Toutes les 30 minutes en journée (heure UTC) : la course suivante s'affiche dès qu'une course est partie.
+# Toutes les 30 minutes en journée (heure UTC) : course suivante et favoris du PMU (cotes).
 on:
   schedule:
     - cron: "7,37 6-22 * * *"

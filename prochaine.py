@@ -11,8 +11,8 @@ PARIS = ZoneInfo("Europe/Paris")
 SORTIE = Path(__file__).parent / "historique_site" / "prochaine.json"
 
 
-def lire(jour):
-    requete = urllib.request.Request(BASE + jour.strftime("%d%m%Y"), headers={"User-Agent": "prochaine/1.0", "Accept": "application/json"})
+def lire(jour, suite=""):
+    requete = urllib.request.Request(BASE + jour.strftime("%d%m%Y") + suite, headers={"User-Agent": "prochaine/1.0", "Accept": "application/json"})
     try:
         with urllib.request.urlopen(requete, timeout=30) as r:
             corps = r.read()
@@ -31,9 +31,22 @@ def quinte(programme):
     return None
 
 
+def cotes(jour, reunion, course):
+    """Les partants classés par cote PMU (la plus basse = le plus joué)."""
+    reponse = lire(jour, f"/R{reunion['numOfficiel']}/C{course['numOrdre']}/participants")
+    chevaux = []
+    for p in (reponse or {}).get("participants", []):
+        cote = (p.get("dernierRapportDirect") or p.get("dernierRapportReference") or {}).get("rapport")
+        if p.get("statut") == "PARTANT" and cote:
+            chevaux.append({"num": p["numPmu"], "nom": p["nom"], "cote": cote})
+    return sorted(chevaux, key=lambda h: (h["cote"], h["num"]))
+
+
 def main():
     maintenant = dt.datetime.now(PARIS)
     courses = []
+    ancien = json.loads(SORTIE.read_text(encoding="utf-8")) if SORTIE.exists() else {}
+    favoris = ancien.get("favoris", {})
     for ecart in range(5):
         programme = lire(maintenant.date() + dt.timedelta(days=ecart))
         trouve = programme and quinte(programme)
@@ -43,6 +56,12 @@ def main():
         depart = dt.datetime.fromtimestamp(c["heureDepart"] / 1000, PARIS)
         if depart <= maintenant:
             continue
+        # Cotes relevées tant que la course n'est pas partie ; le dernier relevé reste ensuite.
+        if ecart < 2:
+            liste = cotes(maintenant.date() + dt.timedelta(days=ecart), reunion, c)
+            jour = depart.date().isoformat()
+            if len(liste) >= 5 and liste[:8] != favoris.get(jour, {}).get("chevaux"):
+                favoris[jour] = {"releve": maintenant.strftime("%d/%m à %H h %M"), "chevaux": liste[:8]}
         courses.append({
             "date": depart.date().isoformat(),
             "heure": depart.strftime("%H:%M"),
@@ -57,7 +76,7 @@ def main():
     if not courses:
         print("Aucune course à venir trouvée : fichier inchangé.")
         return
-    SORTIE.write_text(json.dumps({"courses": courses}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    SORTIE.write_text(json.dumps({"courses": courses, "favoris": dict(sorted(favoris.items())[-5:])}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(courses)
 
 
