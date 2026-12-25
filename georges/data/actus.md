@@ -1,4 +1,4 @@
-# Actualités des candidates : 2026-12-24
+# Actualités des candidates : 2026-12-25
 
 *Informatif, pas un conseil financier. Tri automatique sans IA, non validé par backtest ; cours Yahoo Finance, devise locale, parfois différés.*
 

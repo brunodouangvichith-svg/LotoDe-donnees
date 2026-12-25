@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "total": 126,
  "candidates": [
   {
@@ -342,9 +342,9 @@
    "ticker": "EDPR.LS",
    "etat": "candidate",
    "prix": 14.05,
-   "objectif": 14.23,
-   "stop": 13.87,
-   "gain_potentiel": 0.0125,
+   "objectif": 14.22,
+   "stop": 13.88,
+   "gain_potentiel": 0.0123,
    "horizon_jours": 5,
    "proba": 0.632,
    "esperance": 0.0013,
@@ -507,5 +507,7 @@
    "es_jour": 0.0545
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "AAPL"
+ ]
 }

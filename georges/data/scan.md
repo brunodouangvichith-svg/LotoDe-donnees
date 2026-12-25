@@ -1,8 +1,8 @@
-# Tri du panier : 2026-12-24
+# Tri du panier : 2026-12-25
 
 *Informatif, pas un conseil financier. Tri automatique sans IA, non validé par backtest ; cours Yahoo Finance, devise locale, parfois différés.*
 
-42 candidates d'achat sur 126 valeurs (0 sans données).
+42 candidates d'achat sur 126 valeurs (1 sans données).
 
 | Valeur | Probabilité | Entrée | Objectif | Stop | Gain potentiel (5 j) | Perte des pires jours |
 |---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 | FGR.PA | 64% | 113.2 | 114.63 | 111.77 | +1.3% | 4.7% |
 | DG.PA | 64% | 116.6 | 117.89 | 115.31 | +1.1% | 4.2% |
 | GFC.PA | 63% | 66.75 | 67.49 | 66.01 | +1.1% | 3.4% |
-| EDPR.LS | 63% | 14.05 | 14.23 | 13.87 | +1.2% | 5.6% |
+| EDPR.LS | 63% | 14.05 | 14.22 | 13.88 | +1.2% | 5.6% |
 | NN.AS | 63% | 84.32 | 85.28 | 83.36 | +1.1% | 3.4% |
 | CAP.PA | 62% | 129.75 | 132.02 | 127.48 | +1.8% | 8.8% |
 | PUB.PA | 62% | 105.75 | 107.06 | 104.44 | +1.2% | 7.5% |
