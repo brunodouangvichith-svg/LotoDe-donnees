@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2026-12-25",
-   "heure": "15:15",
-   "lieu": "Vincennes",
-   "nom": "Prix Du Gard",
-   "discipline": "trot attelé",
-   "distance": 2100,
-   "partants": 18
-  },
-  {
    "date": "2026-12-26",
    "heure": "15:15",
    "lieu": "Vincennes",
