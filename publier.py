@@ -80,6 +80,10 @@ ajoute("/api/gains", lambda: json.loads((SORTIE.parent / "historique_site" / "ga
 if (SORTIE.parent / "historique_site" / "turf.json").exists():
     ajoute("/api/turf", lambda: json.loads((SORTIE.parent / "historique_site" / "turf.json").read_text(encoding="utf-8")))
 
+# Prochains Quinté (prochaine.py).
+if (SORTIE.parent / "historique_site" / "prochaine.json").exists():
+    ajoute("/api/prochaine", lambda: json.loads((SORTIE.parent / "historique_site" / "prochaine.json").read_text(encoding="utf-8")))
+
 texte = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
 SORTIE.mkdir(exist_ok=True)
 (SORTIE / "donnees.json").write_text(texte, encoding="utf-8")
