@@ -1,6 +1,6 @@
 # Italmobiliare S.p.A. (ITM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 1,927
 - Devise : EUR
-- Capitalisation : 1,132,646,016
-- PER (12 mois) : 18.20946
-- PER (prévu) : 11.926046
-- Cours / valeur comptable : 0.7862644
+- Capitalisation : 1,134,747,392
+- PER (12 mois) : 18.243242
+- PER (prévu) : 11.948172
+- Cours / valeur comptable : 0.7877232
 - Marge nette : 7.9%
 - Marge opérationnelle : 13.6%
 - ROE : 4.6%
 - Dette / capitaux propres (%) : 36.437
 - Liquidité générale : 1.537
-- Rendement du dividende (%) : 4.17
+- Rendement du dividende (%) : 4.07
 - Bêta : 0.571
 - Plus haut 52 sem. : 30.3
 - Plus bas 52 sem. : 24.35
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 3.7% | 6.3% | 4.4% | 1.5% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · Italmobiliare (BIT:ITM) Stock Seems Reasonably Priced After Its 12% Run
@@ -67,14 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Italmobiliare SPA (ITM) vs. Competitors - TipRanks : Find Italmobiliare SPA Stock competitors. Compare other Stocks that are similar to ITM in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:itm/similar-stocks)
-- Italmobiliare S.p.A. (IMSMF) Stock Competitors & Similar ... : Italmobiliare S.p.A. (IMSMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/IMSMF/peers/comparison)
-- Italmobiliare S.p.A., ITM:MIL profile - FT.com : 22 hours ago · Italmobiliare SpA is an Italy-based investment holding company engaged in investing in securities and/or minority and majority stakes of other companies for their own profits. (https://markets.ft.com/data/equities/tearsheet/profile?s=ITM:MIL)
-- Italmobiliare S.p.A. (DB:ITM1) Market Cap - Investing.com : Dec 1, 2026 · We've identified the following companies as similar to Italmobiliare S.p.A. because they operate in a related industry or sector. (https://www.investing.com/pro/DB:ITM1/explorer/marketcap)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 Annual Report  Italmobiliare : Mar 24, 2026 · Investor Letter to the Stakeholders Highlights Italmobiliare Spa Italmobiliare Group NAV Information to shareholders (https://www.italmobiliare.it/en/archive/financial-reports/2025-annual-report)
-- Italmobiliare - Annual Reports - CompaniesMarketCap.com : Italmobiliare S.p.A. is an Italian investment holding company based in Milan and controlled by the Pesenti family. Its portfolio includes Caffè Borbone coffee, the perfumer Santa Maria Novella and the CDS-Casa della Salute clinics. It also invests in (https://companiesmarketcap.com/italmobiliare/annual-reports/)
-- Résultats entreprise ITALMOBILIARE, chiffre d'affaires (CA ... : Consultez les données financières de ITALMOBILIARE ITM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gITM/)
-- Italmobiliare (ITM) Annual Reports & Filings : Italmobiliare annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/italmobiliare/)
+- Italmobiliare Annual Report 2025 (IT) - financialfilings.com : Mar 24, 2026 · Italmobiliare nasce nel 1946 per volontà di Carlo Pesenti (1907-1984) al fine di creare una società in cui far confluire gli investimenti diversificati rispetto a quelli in Italcementi. Nel dopoguerra emerge la capacità di raccogliere  (https://financialfilings.com/filings/italmobiliare/annual-report/2026/33033168/)
+- Italmobiliare Annual Report 2025 : Mar 24, 2026 · Italmobiliare (ITM · IT0005253205) Annual Report 2025, published March 24, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), business conduct (ESRS G1). (https://financialfilings.com/filings/italmobiliare/annual-report/2026/33033164/)
+- Italmobiliare SpA (ITM.MI) Annual Report, Segments & Filings : Italmobiliare SpA (ITM.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/itm-mi/annual-report/)
+- Italmobiliare SPA (ITM) Q3 2026 Earnings Report - TipRanks : Nov 12, 2026 · Italmobiliare SPA (ITM) Q3 2026 earnings report: EPS and revenue results vs. estimates, earnings call summary, audio and slide deck. (https://www.tipranks.com/stocks/it:itm/earnings/q3-2026-report)

@@ -1,6 +1,6 @@
 # OMER S.p.A. (OMER.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | 13.9% | 17.2% | 15.2% | 17.2% |
 | Croissance du CA | 12.5% | 17.2% | 16.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Omeros Competitors: Market Share & Financial Comparison ... : Dec 2, 2026 · Omeros's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Omeros (OMER) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each peer's (https://csimarket.com/stocks/OMER-Competitors)
+- OMER's Market share relative to its competitors, as of Q3 2026 : Aug 29, 2026 · Omeros's Q3 2026 quarter and 12 months market share, relative to the OMER's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=OMER)
 - OMER S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle OMER S.p.A. Moteurs et matériels roulants pour locomotives (Valeurs industrielles) - Performances sectorielles OMER:BIT (https://www.zonebourse.com/cours/action/OMER-S-P-A-125460650/secteur-valorisation/)
-- Omeros Corporation (OMER) Stock Competitors & Similar Stocks ...OMER SPA Company Profile  CARINI, PALERMO  Competitors . : Omeros Corporation (OMER) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find company research, competitor information, contact details & financial data for O (https://seekingalpha.com/symbol/OMER/peers/comparison)
-- OMER SPA Company Profile  CARINI, PALERMO  Competitors ... : Find company research, competitor information, contact details & financial data for OMER SPA of CARINI, PALERMO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.omer_spa.f5d34f9db0fc33809d0d98ab998ca9b4.html)
+- Top Omeros (OMER) Competitors 2026  MarketBeat : 2 days ago · Is Omeros (NASDAQ:OMER) the best stock in the Biotechnology industry? Compare OMER to competitors like RLAY and TNGX with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/OMER/competitors-and-alternatives/)
+- Profil de l'entreprise Omer SpA (OMR) - Investing.com : Cette page affiche le profil détaillé de Omer SpA, dont un aperçu général des activités de l'entreprise ainsi que des détails sur OMR filiales. (https://fr.investing.com/equities/omer-spa-company-profile)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - OMER SPA : OMER is active on an international scale in the design and production of railway components with high engineering and innovative content, designed to be fitted on high-speed, regional and subway trains. (https://omerspa.com/en/investor-relations-en/financial-reports/)
-- Résultats entreprise OMER, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de OMER OMER MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gOMER/)
-- OMER S.p.A. - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏭 Fabrication Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/omer-spa/rapports-annuels/)
 - OMER S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 23, 2026 · Le chiffre d'affaires s'est établi à 91,5 millions d'euros, comparativement aux 84 millions d'euros de l'exercice précédent. Le résultat net s'est élevé à 10,11 millions d'euros, contre 11,14... (https://www.zonebourse.com/actualite-bourse/omer-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed2db8fff24)
+- OMER S.p.A. - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏭 Fabrication Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/omer-spa/rapports-annuels/)
+- OMER S.p.A. (OMER.MI) - Aperçu financier : Ces chiffres proviennent des rapports annuels et intermédiaires d'OMER S.p.A.. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les périod (https://companiesmarketcap.com/fr/omer-spa/apercu/)

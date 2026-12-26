@@ -1,6 +1,6 @@
 # Delfingen Société Anonyme (ALDEL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 3,840
 - Devise : EUR
-- Capitalisation : 89,441,312
-- PER (12 mois) : 5.5663433
-- PER (prévu) : 5.6362677
-- Cours / valeur comptable : 0.5877931
+- Capitalisation : 91,261,328
+- PER (12 mois) : 5.6796117
+- PER (prévu) : 5.7509584
+- Cours / valeur comptable : 0.5997539
 - Marge nette : 4.2%
 - Marge opérationnelle : 8.3%
 - ROE : 10.9%
 - Dette / capitaux propres (%) : 97.126
 - Liquidité générale : 1.747
-- Rendement du dividende (%) : 5.0
+- Rendement du dividende (%) : 4.93
 - Bêta : 0.694
 - Plus haut 52 sem. : 37.8
 - Plus bas 52 sem. : 24.6
@@ -57,24 +57,28 @@ Ratios calculés :
 | ROE | 8.7% | -0.1% | 4.7% | 5.6% |
 | Croissance du CA | -5.5% | -7.2% | 9.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Delfingen — Wikipédia : Durant cette même année, l’entreprise continue son expansion aux Philippines, en Chine, et sur le marché indien. Au cours de l’année 2016, Delfingen ouvre un nouveau site de production à Tanger, au Maroc 6, ainsi qu'une quatrième usine en Chine à Cho (https://fr.wikipedia.org/wiki/Delfingen)
-- Accueil  DELFINGEN : DELFINGEN et PT Askara Internal, entreprise indonésienne spécialisée dans la production de faisceaux de câbles, de pièces injectées plastique et caoutchouc, annoncent aujourd’hui la signature d’un accord de JointVenture. (https://delfingen.com/)
-- Home  DELFINGEN : DELFINGEN and PT Askara Internal, an Indonesian company specialized in wiring harness production, injection molding and rubber parts, today announced the signing of a Joint Venture agreement to jointly address the rapidly evolving Indonesian... (https://delfingen.com/en/)
-- Société DELFINGEN : Chiffre d'affaires, statuts, extrait d ... : Jul 4, 2025 · Tubes annelés fendus (non métalliques) scellables ou refermables, en particulier pour des applications automobiles. (https://www.pappers.fr/entreprise/delfingen-354013575)
+- Delfingen — Wikipédia : Delfingen acquiert également le Groupe Drossbach North America avec une usine à Trenton (Ontario, Canada) et un entrepôt à Stow (Ohio, États-Unis) réf. nécessaire. À la fin de 2020, Delfingen reprend les actifs Europe et Afrique de son principal conc (https://fr.wikipedia.org/wiki/Delfingen)
+- Accueil  DELFINGEN : DELFINGEN, un équipementier automobile mondial, leader dans les solutions de protection des réseaux embarqués et les tubes pour transfert de fluides. (https://delfingen.com/)
+- Home  DELFINGEN : DELFINGEN, a global automotive supplier and a leading manufacturer of on-board networks protection solutions and fluid transfer tubing. (https://delfingen.com/en/)
+- DELFINGEN  FR0000054132  Company information - Euronext Live : Dec 18, 2026 · DELFINGEN is a global automotive supplier and a leading manufacturer of on-board networks protection solutions and fluid transfer tubing. Net sales (before intragroup eliminations) break down by market into Automotive (84%) and Industr (https://live.euronext.com/en/product/equities/FR0000054132-ALXP/company-information)
 
 ## Recherche web : résultats et perspectives
 
-- Publications - DELFINGEN : 5 février 2021 : Chiffre d’affaires du 4ème trimestre 2020 23 décembre 2020 : DELFINGEN révise nettement à la hausse ses anticipations de performance pour l’année 2020 (https://delfingen.com/publications-financieres/)
-- Publications - DELFINGEN : 23 December 2020 : DELFINGEN revises its performance expectations significantly upwards for the year 2020 23 December 2020 : DELFINGEN finalized the acquisition from Intercable of its shares in their Joint Venture (https://delfingen.com/en/publications/)
-- Comptes et résultats Delfingen : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Delfingen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/delfingen-FR0000054132-comptes.html)
-- Société DELFINGEN : Chiffre d'affaires, statuts, extrait d ... : Jul 4, 2025 · Les comptes annuels et les comptes consolidés arrêtés au 31 décembre 2024 ainsi que l’affectation du résultat tels qu’ils figurent dans le Rapport Financier Annuel publié le 29 avril 2025 via le site de l’AMF et sur le site Internet de  (https://www.pappers.fr/entreprise/delfingen-354013575)
+- Publications - DELFINGEN : 10 mai 2019 : Chiffre d’affaires du 1er trimestre 2019 29 avril 2019 : Descriptif du programme de rachat d’actions propres autorisé par l’Assemblée Générale Ordinaire des actionnaires du 6 juin 2018 29 avril 2019 : Mise en oeuvre d’un nouveau contrat (https://delfingen.com/publications-financieres/)
+- Comptes et résultats Delfingen : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Delfingen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/delfingen-FR0000054132-comptes.html)
+- Société DELFINGEN : Chiffre d'affaires, statuts, extrait d ... : Jul 4, 2025 · DELFINGEN à ANTEUIL (25340) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/delfingen-354013575)
+- Société DELFINGEN à ANTEUIL (25340). Chiffre d'affaires ... : Oct 4, 2024 · DELFINGEN à ANTEUIL (25340). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 354013575 (https://www.societe.com/societe/delfingen-354013575.html)

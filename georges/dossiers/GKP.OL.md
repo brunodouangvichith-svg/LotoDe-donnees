@@ -1,6 +1,6 @@
 # Gulf Keystone Petroleum Limited (GKP.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Bermuda
 - Effectif : 433
 - Devise : NOK
-- Capitalisation : 5,327,362,560
-- PER (12 mois) : 15.909091
-- Cours / valeur comptable : 1.1884114
+- Capitalisation : 5,218,640,896
+- PER (12 mois) : 15.584416
+- Cours / valeur comptable : 1.1641581
 - Marge nette : 18.3%
 - Marge opérationnelle : 13.5%
 - ROE : 7.3%
 - Dette / capitaux propres (%) : 0.249
 - Liquidité générale : 1.996
-- Rendement du dividende (%) : 4.06
+- Rendement du dividende (%) : 4.04
 - Bêta : 0.18
 - Plus haut 52 sem. : 31.95
 - Plus bas 52 sem. : 20.2
@@ -54,6 +54,10 @@ Ratios calculés :
 | ROE | 3.2% | 1.4% | -2.1% | 46.4% |
 | Croissance du CA | 9.0% | 22.4% | -73.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · 3 British Growth Stocks To Own In December 2026
@@ -64,14 +68,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Gulf Keystone Petroleum - Wikipedia : Gulf Keystone Petroleum Limited is an independent oil and gas exploration and production company that operates in the Kurdistan region of Iraq. It is also the operator of the Shaikan oil field broken anchor. (https://en.wikipedia.org/wiki/Gulf_Keystone_Petroleum)
-- Gulf Keystone Petroleum (GKP) Competitors - MarketBeat : 22 hours ago · Gulf Keystone Petroleum's main competitors and comparable companies include Energean (ENOG), Serica Energy (SQZ), Kosmos Energy (KOS), Rockhopper Exploration (RKH), and Diversified Energy (DEC). Companies are selected based on similari (https://www.marketbeat.com/stocks/LON/GKP/competitors-and-alternatives/)
+- Gulf Keystone Petroleum (GKP) Competitors - MarketBeat : 2 days ago · Is Gulf Keystone Petroleum (LON:GKP) the best stock in the Oil, Gas & Consumable Fuels industry? Compare GKP to competitors like ENOG and SQZ with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/GKP/competitors-and-alternatives/)
 - Gulf Keystone Petroleum Limited (GUKYF) Stock Competitors ... : Gulf Keystone Petroleum Limited (GUKYF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/GUKYF/peers/comparison)
-- Gulf Keystone Petroleum Limited : Comparaison sectorielle par ... : Sep 15, 2026 · Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GULF-KEYSTONE-PETROLEUM-L-215749007/secteur-notations/)
+- Best Gulf Keystone Petroleum Alternatives & Competitors (2026) : Gulf Keystone Petroleum operates in energy/oil and serves businesses in United States. Below is a curated list of companies that buyers most often evaluate alongside Gulf Keystone Petroleum, with quick access to revenue, team size, location and links (https://compworth.com/company/gulf-keystone-petroleum/alternatives)
+- Gulf Keystone Petroleum Limited : Comparaison Sectorielle ... : Comparaison sectorielle Gulf Keystone Petroleum Limited Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles GKP: (https://www.zonebourse.com/cours/action/GULF-KEYSTONE-PETROLEUM-L-215749007/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Summary Financials - Gulf Keystone Petroleum : Gulf Keystone Petroleum summary financials page allows easy access to key financial information. Such as gross production (bopd), EBITDA, and more. (https://www.gulfkeystone.com/investors/summary-financials/)
-- Results Centre - Gulf Keystone Petroleum : Aug 25, 2026 · Explore Gulf Keystone Petroleum Results Centre. Here you will be able to read & download the latest reports & presentations and other key information. (https://www.gulfkeystone.com/investors/results-centre/)
 - Gulf Keystone Petroleum Ltd 2026 filings — annual reports ... : All 156 regulatory filings released by Gulf Keystone Petroleum Ltd in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gulf-keystone-petroleum-ltd/2026/)
-- Résultats entreprise GULF KEYSTONE PT, chiffre d'affaires (CA ... : Consultez les données financières de GULF KEYSTONE PT GKP LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1uGKP.L/)
+- Results Centre - Gulf Keystone Petroleum : Aug 25, 2026 · Explore Gulf Keystone Petroleum Results Centre. Here you will be able to read & download the latest reports & presentations and other key information. (https://www.gulfkeystone.com/investors/results-centre/)
+- LON:GKP Financials  Gulf Keystone - Investing.com : Explore the LON:GKP financials. Find the Gulf Keystone financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/gulf-keystone-petroleum-financial-summary)

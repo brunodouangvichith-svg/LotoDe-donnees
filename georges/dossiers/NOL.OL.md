@@ -1,6 +1,6 @@
 # Northern Ocean Ltd. (NOL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Bermuda
 - Effectif : 7
 - Devise : NOK
-- Capitalisation : 2,732,235,008
-- PER (prévu) : -9.836065
-- Cours / valeur comptable : 0.752816
+- Capitalisation : 2,748,794,112
+- PER (prévu) : -9.895678
+- Cours / valeur comptable : 0.7573785
 - Marge nette : -69.3%
 - Marge opérationnelle : -48.0%
 - ROE : -32.5%
@@ -55,14 +55,31 @@ Ratios calculés :
 | ROE | -29.8% | -14.7% | -16.2% | -18.3% |
 | Croissance du CA | 5.9% | 11.4% | 993.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1 | 34 | 13 | 111 |
+| Résultat opérationnel | n/d | 3 | -22 | -26 |
+| Résultat net | n/d | -2 | -23 | -50 |
+| Croissance du CA sur un an | -97.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-01-08 · Simply Wall St. · European Insider-Favored Growth Stocks To Watch In January 2026
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Compare Northern Ocean Ltd. (NOL) vs. Competitors : Find Northern Ocean Ltd. Stock competitors. Compare other Stocks that are similar to NOL in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:nol/similar-stocks)
+- NTNOF - Northern Ocean Ltd. Related Stocks Valuation : Northern Ocean Ltd. (NTNOF) related stocks - discover similar stocks and their valuation, compare dividends and return. Compare momentum and price performance. (https://seekingalpha.com/symbol/NTNOF/peers/related-stocks)
+- Northern Ocean Ltd (NOL) Capitalisation - Investing.com : Le Capitalisation actuel de Northern Ocean Ltd est de 2,665 B. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de NOL à ses concurrents. (https://fr.investing.com/pro/XOSL:NOL/explorer/marketcap)
+- Northern Ocean (OSL:NOL) Stock Price, Chart & NewsAbout Northern Ocean Ltd (NOL) - Investing.comNorthern Ocean Ltd, NOL: : 3 days ago · Get the latest Northern Ocean Ltd. (OSL:NOL) stock price quote with financials, statistics, dividends, charts, historical data and more. This page offers an in-depth profile of Northern Ocean Ltd, including a general overview of the comp (https://stockanalysis.com/quote/osl/NOL/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Northern Ocean Ltd. 2026 filings — annual reports ... : All 45 regulatory filings released by Northern Ocean Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/northern-ocean-ltd/2026/)
+- Northern Ocean Income Statement - Investing.com : Analyze the Northern Ocean Ltd income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/northern-ocean-ltd-income-statement)
+- Northern Ocean Ltd. (NTNOF) Financials - The Wall Street Journal : Dec 9, 2026 · View the latest Northern Ocean Ltd. (NTNOF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/ntnof/financials/income-statement/annual)
+- NOL.NO  Northern Ocean Ltd. Financial Statements - WSJ : Northern Ocean Ltd. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NOL.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/NOL/financials)

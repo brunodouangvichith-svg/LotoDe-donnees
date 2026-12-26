@@ -1,6 +1,6 @@
 # Emova Group SA (ALEMV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -57,20 +57,24 @@ Ratios calculés :
 | ROE | 5.5% | -47.8% | -10.9% | 2.3% |
 | Croissance du CA | 0.1% | -6.8% | -6.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Fournisseurs & Partenaires - Emova Group : La majorité des plantes et fleurs vendues dans nos magasins a poussé en Europe, principalement aux Pays-Bas où elles sont cultivées toute l'année, mais aussi en France au sein de dizaines de producteurs partenaires. (https://www.emova-group.com/fournisseurs-partenaires)
-- Informations Financières - Emova Group : Dec 7, 2007 · Cotation Mode : Cotation en continu depuis le 15 mai 2017 Marché : Alternext by Euronext – Placement privé Titre Type : Action ordinaire Nombres de titres composant le capital : 8.332.622 actions Eligibilité PEA : Oui PEA PME : Oui (https://www.emova-group.com/informations-financières)
-- EMOVA Group: Shareholders Board Members Managers and Company ... : Dec 18, 2014 · EMOVA Group is the world's leading retail flower distribution company. The group also offers indoor and outdoor decorative plants. At the end of September 2025, products were being marketed through a network of 40 own shops and 251 fra (https://www.marketscreener.com/quote/stock/EMOVA-GROUP-47006688/company/)
-- Emova Group : secteur d’activité, comparables et performances ...EMOVA GRP Cours Action ALEMV, Cotation Bourse ... - Bou : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Le cours de l'action EMOVA GRP ALEMV en temps réel sur Bours (https://www.abcbourse.com/marches/secteur/ALEMVp)
+- Emova Group : secteur d’activité, comparables et performances ...Emova Group SA, ALEMV:PAR profile - FT.comEmova Group ( : Emova Group et son secteur Détaillants : comparaison avec 22 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. 2 days ago · Emova Group SA, formerly Groupe Monceau Fleurs SA, is a France-based company prima (https://www.abcbourse.com/marches/secteur/ALEMVp)
+- Emova Group SA, ALEMV:PAR profile - FT.com : 2 days ago · Emova Group SA, formerly Groupe Monceau Fleurs SA, is a France-based company primarily engaged in the retail of flowers and plants. It offers a range of cut flowers, blooming and green plants available in flower shops in nine countries,  (https://markets.ft.com/data/equities/tearsheet/profile?s=ALEMV:PAR)
+- Emova Group (EPA:ALEMV) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Emova Group SA (EPA:ALEMV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALEMV/revenue/)
+- Emova Group  franchise fleuriste leader : Emova Group Leader français de la distribution de végétaux d'intérieur - Depuis 1965 - (https://www.emova-group.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Emova Group : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Emova Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/emova-group-FR0013356755-comptes.html)
+- Comptes et résultats Emova Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Emova Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/emova-group-FR0013356755-comptes.html)
 - Société EMOVA GROUP : Chiffre d'affaires, statuts, extrait d ... : EMOVA GROUP à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/emova-group-421025974)
-- EMOVA Group 2026 filings — annual reports & disclosures : All 7 regulatory filings released by EMOVA Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/emova-group/2026/)
-- EMOVA GROUP (421025974) : chiffre d'affaires, solvabilité : Sur l’exercice 2024, EMOVA GROUP déclare un chiffre d’affaires de 6 K€, en hausse de 0,4 % sur un an, pour un total de bilan de 102 K€ et une perte nette de 3 K€. (https://rubi.coface.com/fr-fr/companies/emova-group-421025974)
+- EMOVA Group 2025 filings — annual reports & disclosures : All 16 regulatory filings released by EMOVA Group in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/emova-group/2025/)
+- EMOVA Group Investor Relations — Annual Reports & Filings ... : Mar 31, 2026 · EMOVA Group is a company specializing in the retail distribution of flowers and plants. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from the reports. (https://financialfilings.com/companies/emova-group/)

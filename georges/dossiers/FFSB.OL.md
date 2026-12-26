@@ -1,6 +1,6 @@
 # Flekkefjord Sparebank (FFSB.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -16,7 +16,7 @@
 - Marge nette : 36.1%
 - Marge opérationnelle : 45.3%
 - ROE : 7.6%
-- Rendement du dividende (%) : 5.64
+- Rendement du dividende (%) : 5.55
 - Bêta : 0.205
 - Plus haut 52 sem. : 127.84
 - Plus bas 52 sem. : 111.0
@@ -45,6 +45,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 8.0% | 8.3% | 8.2% | 5.9% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 32 | 28 | 29 | 33 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -55,4 +61,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Flekkefjord Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Flekkefjord Sparebank is an independent savings bank that provides a range of financial services for personal and corporate markets. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years  (https://financialfilings.com/companies/flekkefjord-spareb/)
+- Flekkefjord Sparebank 2025 filings — annual reports ... : All 69 regulatory filings released by Flekkefjord Sparebank in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/flekkefjord-spareb/2025/)
+- FFSB.NO  Flekkefjord Sparebank Annual Income Statement - WSJ : Flekkefjord Sparebank annual income statement. View FFSB.NO financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NO/XOSL/FFSB/financials/annual/income-statement)
+- Flekkefjord Sparebank (OSL:FFSB) Filings & Investor Relations ... : Aug 14, 2026 · Filings and investor relations documents for Flekkefjord Sparebank, including annual reports, quarterly reports, earnings releases and slides. (https://stockanalysis.com/filings/OSL:FFSB/)

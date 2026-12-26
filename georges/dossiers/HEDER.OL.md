@@ -1,6 +1,6 @@
 # HEDER BANK ASA (HEDER.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 26
 - Devise : NOK
-- Capitalisation : 616,196,672
-- Cours / valeur comptable : 4.382879
+- Capitalisation : 618,257,536
+- Cours / valeur comptable : 4.397537
 - Marge nette : 0.0%
 - Marge opérationnelle : -565.2%
 - ROE : -30.7%
@@ -32,20 +32,24 @@ Ratios calculés :
 | | 2025 |
 |---|---|
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Ramp Banking - High-Yield Business Banking : Open your online business banking account in minutes with no hidden fees and fast setup. Combine high-yield business checking, corporate cards, and bill pay in one platform. (https://www.bing.com/aclick?ld=e8TiTB_gHnb08nwZPxPotb6zVUCUwB1dJXnpCGEh6xjYSfnNROgysDusc2EgTMPalNfhjrxkc_meh2HOM_MC7nuFBtmtmTgvTCobT1oBLbzYEjrZWbpkHaKhVGRKV5Cu_XV5yGF6mT28FkTq3VA91wTLoAcKrD0Veuyg1fOWMnEFMVr7XgqMcriePU_Ky0z53FoDDHjg&u=aHR0cHMlM2ElMmYlMmZyYW1wLmNvbSUyZmxwMiUyZm1lcmN1cnktdnMtcmFtcCUzZnV0bV9jYW1wYWlnbiUzZGJpbmctc2VhcmNoLWNvbXBldGl0b3ItbWVyY3VyeSUyNnV0bV9jYW1wYWlnbl9pZCUzZDUzMzcyMDkxMiUyNnV0bV9hZF9ncm91cCUzZG1lcmN1cnktcmVzZWFyY2glMjZ1dG1fYWRfZ3JvdXBfaWQlM2QxMzYxMTk4MTUzOTcyNzE2JTI2dXRtX2FkJTNkODUwNzUzMTI3ODQ1NzAlMjZ1dG1fYWRfaWQlM2QlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZjb250ZW50JTNkJTdiY29udGVudCU3ZCUyNnV0bV90ZXJtJTNkbWVyY3VyeSUyNTIwY29tcGV0aXRvcnMlMjZoc2FfZ3JwJTNkMTM2MTE5ODE1Mzk3MjcxNiUyNnV0bV9tYXRjaHR5cGUlM2RwJTI2Y3FfY29uJTNkbWVyY3VyeS1yZXNlYXJjaCUyNmNxX25ldCUzZG8lMjZjcV9wbHQlM2RicCUyNm1zY2xraWQlM2RlMjM2ZmYyNDExN2IxMDU0NGVjZjk0MGVlNDVhNTNlYSUyNnV0bV9jb250ZW50JTNkbWVyY3VyeS1yZXNlYXJjaA&rlid=e236ff24117b10544ecf940ee45a53ea)
 - Heder Bank ASA Compare against Competitors - Investing.com : Compare Heder Bank ASA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:HEDER/compare)
-- Heder Bank - Products, Competitors, Financials, Employees ... : The bank offers savings accounts and mortgage loans to customers who demonstrate financial responsibility, such as timely bill payments and systematic savings. Heder Bank serves customers who prioritize financial discipline. (https://www.cbinsights.com/company/mybank-asa/alternatives-competitors)
-- Heder Bank ASA : Sector performance - Commercial Banks : Sector comparison Heder Bank ASA Commercial Banks (Financials) - Sector performance HEBANK: (https://www.marketscreener.com/quote/stock/HEDER-BANK-ASA-120973867/sector/)
+- Compare Heder Bank ASA (HEDER) vs. Competitors - TipRanks : Find Heder Bank ASA Stock competitors. Compare other Stocks that are similar to HEDER in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:heder/similar-stocks)
+- Heder Bank - Products, Competitors, Financials, Employees ... : Heder Bank provides financial services to individuals with sound financial management. The bank offers savings accounts and mortgage loans to customers who demonstrate financial responsibility, such as timely bill payments and systematic savings. (https://www.cbinsights.com/company/mybank-asa/alternatives-competitors)
+- Heder Bank ASA, HEDER:OSL profile - FT.com - Financial Times : 3 days ago · Heder Bank ASA is a Norway-based company primarily engaged in the banking and financial services industry. The Company focuses on providing digital banking services to individuals, particularly residential mortgage financing and savings  (https://markets.ft.com/data/equities/tearsheet/profile?s=HEDER:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations — Heder Bank Investor Relations : Heder Bank's interim and annual reports, presentations and webcasts are collected here, grouped by year with the most recent first. (https://hederbank.no/investor/reports-and-presentations)
+- Reports and presentations — Heder Bank Investor Relations : Heder Bank's interim and annual reports, presentations and webcasts are collected here, grouped by year with the most recent first. Other reports, such as Pillar 3 disclosures and investor presentations, follow below. (https://hederbank.no/investor/reports-and-presentations)
 - Rapporter og presentasjoner  Heder Bank : Finn Heder Banks kvartalsrapporter, årsrapporter og presentasjoner. Last ned dokumenter og følg bankens finansielle utvikling over tid. (https://hederbank.no/om-oss/investor/rapporter)
-- Heder Bank ASA (OSL:HEDER) Revenue - Stock Analysis : 14 hours ago · Current and historical revenue information for Heder Bank ASA (OSL:HEDER) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HEDER/revenue/)
-- HEDER BANK ASA - 916012683 - Finance Info : Detailed yearly finacials for HEDER BANK ASA, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more. (https://yra.no/en/company/916012683/finances)
+- HEDER.NO  Heder Bank ASA Annual Income Statement - WSJ : Heder Bank ASA annual income statement. View HEDER.NO financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NO/HEDER/financials/annual/income-statement)
+- Heder Bank Income Statement - Investing.com : Analyze the Heder Bank ASA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/heder-bank-income-statement)

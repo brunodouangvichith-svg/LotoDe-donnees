@@ -1,6 +1,6 @@
 # Rai Way S.p.A. (RWAY.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 599
 - Devise : EUR
-- Capitalisation : 1,225,784,064
-- PER (12 mois) : 14.265626
-- PER (prévu) : 13.11857
-- Cours / valeur comptable : 7.223101
+- Capitalisation : 1,237,867,392
+- PER (12 mois) : 14.406251
+- PER (prévu) : 13.247889
+- Cours / valeur comptable : 7.294304
 - Marge nette : 29.3%
 - Marge opérationnelle : 43.1%
 - ROE : 49.1%
 - Dette / capitaux propres (%) : 96.233
 - Liquidité générale : 0.66
-- Rendement du dividende (%) : 7.67
+- Rendement du dividende (%) : 7.16
 - Bêta : 0.415
 - Plus haut 52 sem. : 6.25
 - Plus bas 52 sem. : 4.04
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 46.2% | 46.7% | 46.0% | 41.8% |
 | Croissance du CA | 2.4% | 1.5% | 10.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 72 | 72 | 72 | 72 |
+| Résultat opérationnel | 32 | 33 | 32 | 31 |
+| Résultat net | 22 | 23 | 22 | 18 |
+| Croissance du CA sur un an | 1.9% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-22
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Rai Way (BIT:RWAY) Stock May Be 44% Undervalued On Cash Flow
@@ -67,8 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Rai Way Competitors and Alternatives  Craft.co : Rai Way's main competitors include Gedi Gruppo Editoriale, Vetrya, Giglio Group and Intersputnik. Compare Rai Way to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/rai-way-s-p-a/competitors)
+- Rai Way S.p.A. (RWAY) Publicly Disclosed Competitors ... - ADVFN : Rai Way S.p.A. (RWAY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/RWAY/competitors)
+- Rai Way S.p.A. Competitors  Companies like Rai Way S.p.A. : View Rai Way S.p.A.'s top competitors like Classica HD, Eutelsat, and Fastweb. (https://rocketreach.co/rai-way-spa-competitors_b44649f1faeac36d)
+- Rai Way SpA : Comparaison sectorielle par Notation ... : Dec 8, 2025 · Comparaison sectorielle Rai Way SpA Autres services intégrés de télécommunications (Technologie) - Performances sectorielles 0R40: (https://www.zonebourse.com/cours/action/RAI-WAY-SPA-39435784/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bilanci, relazioni e risultati di gestione  Rai Way : Mar 31, 2025 · Consulta bilanci, relazioni finanziarie e resoconti intermedi di gestione di Rai Way, con documenti annuali e semestrali per investitori. (https://www.raiway.it/it/investitori/bilanci-e-risultati)
+- RWAY.IT  Rai Way S.p.A. Annual Income Statement - WSJRai Way S.p.A. Financials  RWAY  Barron'sRai Way S.p.A.: Financial  : Rai Way S.p.A. annual income statement. View RWAY.IT financial statements in full, including balance sheets and ratios. Dec 17, 2026 · About Rai Way S.p.A. Rai Way SpA is engages in the management and development of the terrestrial broadcast infrastr (https://www.wsj.com/market-data/quotes/IT/XMIL/RWAY/financials/annual/income-statement)
+- Rai Way S.p.A. Financials  RWAY  Barron's : Dec 17, 2026 · About Rai Way S.p.A. Rai Way SpA is engages in the management and development of the terrestrial broadcast infrastructure, which carries the television and radio signals of Rai. (https://www.barrons.com/market-data/stocks/rway/financials?countrycode=it)
+- Rai Way S.p.A.: Financial Data Forecasts Estimates and ... : 5 days ago · Rai Way S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Rai Way S.p.A. Stock  RWAY  IT0005054967 (https://www.marketscreener.com/quote/stock/RAI-WAY-S-P-A-18578978/finances/)

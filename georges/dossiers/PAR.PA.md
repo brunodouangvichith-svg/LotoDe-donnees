@@ -1,6 +1,6 @@
 # Paref SA (PAR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 53
 - Devise : EUR
-- Capitalisation : 26,817,750
-- Cours / valeur comptable : 0.29888552
+- Capitalisation : 26,514,722
+- Cours / valeur comptable : 0.29550827
 - Marge nette : -67.1%
 - Marge opérationnelle : 9.0%
 - ROE : -16.7%
@@ -49,20 +49,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -12.1% | -4.8% | -13.6% | 2.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Le Groupe - PAREF Group : Engagé, le Groupe a pour ambition de contribuer à une création de valeur durable et inscrit les enjeux RSE au cœur de sa stratégie. PAREF est une société foncière SIIC, cotée sur le compartiment C d’Euronext Paris. (https://paref.com/groupe/)
-- Le Groupe - PAREF Group : PAREF is a leading European player in real estate investment and asset management, with over 30 years of experience and a recognised track record. Operating in France, Italy, Germany and Switzerland, the Group, through its subsidiaries, manages and e (https://paref.com/en/group/)
-- Paref : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/PARp)
-- Paref (EPA:PAR) Stock Price, Chart & NewsProfil de la société et faits concernant Paref SA (PAR.PA ...PAR Stock Price (X : 6 days ago · Get the latest Paref SA (EPA:PAR) stock price quote with financials, statistics, dividends, charts, historical data and more. Consultez le profil de l’entreprise Paref SA (PAR.PA), qui contient un aperçu de son activité, des informations (https://stockanalysis.com/quote/epa/PAR/)
+- Le Groupe - PAREF Group : Discover PAREF Group: over 30 years of expertise in European real estate. Active in France, Switzerland, Italy and Germany. A listed SIIC company. (https://paref.com/en/group/)
+- Paref : secteur d’activité, comparables et performances ... : Paref et son secteur Fonds de placement immobilier : comparaison avec 46 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et… (https://www.abcbourse.com/marches/secteur/PARp)
+- Nous connaître - Paref Gestion : Notre gamme de fonds immobiliers en France et en Europe répond aux besoins de nos clients particuliers et institutionnels. (https://paref-gestion.com/nous-connaitre/)
+- Paref S.A. Price: Quote, Forecast, Charts & News (PAR.PA) : 2 days ago · Paref S.A. (Euronext Paris: PAR) is a Paris-based, SIIC-listed diversified real estate company founded in 1997. It combines European real estate investment and asset management with a smaller own-account property portfolio of about €165  (https://www.perplexity.ai/finance/PAR.PA)
 
 ## Recherche web : résultats et perspectives
 
-- Publications - PAREF Group : Find all our complete news on the French version of the site. Subscribe to all PAREF financial information by registering here. Each PDF has been scanned by antimalware and incorporates a SECURITY MASTER Footprint. To check its authenticity: (https://paref.com/en/investors/publications/)
-- Publications - PAREF Group : Recevez gratuitement par email toute l'information financière de PAREF en vous inscrivant ici. Chaque document PDF a été scanné par antivirus et intègre une empreinte numérique SECURITY MASTER Footprint. Pour contrôler son authenticité : (https://paref.com/investisseurs/publications/)
+- RESULTATS ANNUELS 2025 - paref.com : PRIORITÉS 2026 Diversification des sources de revenus : un modèle plus résilient PAREF a progressivement renforcé la diversification de ses sources de revenus entre activité foncière et revenus de gestion, afin d’améliorer la résilience du modèle dan (https://paref.com/wp-content/uploads/2026/02/PAREF-Resultats-annuels-2025.pdf)
+- 2024 RESULTATS ANNUELS 2025 - paref.com : PRIORITÉS 2026 Diversification des sources de revenus : un modèle plus résilient PAREF a progressivement renforcé la diversification de ses sources de revenus entre activité foncière et revenus de gestion, afin d’améliorer la résilience du modèle dan (https://paref.com/wp-content/uploads/2026/03/PAREF-Resultats-annuels-2025.pdf)
 - Paref : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Paref : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/paref-FR0010263202-comptes.html)
-- Paref SA publie ses résultats annuels pour l’exercice ... : Feb 26, 2026 · Paref SA a communiqué ses résultats financiers pour l’ensemble de l’exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d’affaires de... (https://www.zonebourse.com/actualite-bourse/paref-sa-publie-ses-resultats-annuels-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd9da8efe26)
+- Paref SA publie ses résultats annuels pour l’exercice ... : Feb 26, 2026 · Paref SA a communiqué ses résultats financiers pour l’ensemble de l’exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d’affaires de 7,13 ... (https://www.zonebourse.com/actualite-bourse/paref-sa-publie-ses-resultats-annuels-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd9da8efe26)

@@ -1,6 +1,6 @@
 # AIB Group plc (A5G.IR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Ireland
 - Effectif : 10,144
 - Devise : EUR
-- Capitalisation : 21,760,395,264
-- PER (12 mois) : 11.020834
-- PER (prévu) : 10.385377
-- Cours / valeur comptable : 1.5708983
+- Capitalisation : 21,924,935,680
+- PER (12 mois) : 11.104167
+- PER (prévu) : 10.488822
+- Cours / valeur comptable : 1.5827764
 - Marge nette : 49.1%
 - Marge opérationnelle : 56.5%
 - ROE : 15.1%
-- Rendement du dividende (%) : 6.42
+- Rendement du dividende (%) : 6.17
 - Bêta : 0.384
 - Plus haut 52 sem. : 11.85
 - Plus bas 52 sem. : 8.295
@@ -44,6 +44,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 14.6% | 15.3% | 13.7% | 6.3% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-03
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-23 · Simply Wall St. · Is AIB Group (ISE:A5G) Still Below Fair Value On Excess Returns?
@@ -54,14 +60,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- AIB Group Competitors and Alternatives (2026)  BankingNewsAI : 1 week ago - AIB competitors by business: Bank of Ireland and PTSB at home, Revolut and bunq in everyday banking, Davy in wealth, Bank of… 
-- What is Competitive Landscape of AIB Group Company? – Pestel-analysis.com : September 20, 2025 - The primary direct competitors for AIB Group in the Irish market include Bank of Ireland Group and Permanent TSB Group. 
-- AIB Group (AIBG) Competitors and Alternatives 2024 $AIBG : December 29, 2024 - …Money UK (VMUK), Bank of Georgia Group (BGEO), TBC Bank Group (TBCG), Bank of Cyprus Holdings Public (BOCH), Metro Bank… 
-- AIB Group Plc Peers & Key Competitors - GlobalData : Permanent TSB Group Holdings plc · AIB Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. 
+- Top AIB Group (AIBG) Competitors 2026  MarketBeat : 2 days ago · Is AIB Group (LON:AIBG) the best stock in the Banks industry? Compare AIBG to competitors like BGEO and TBCG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/AIBG/competitors-and-alternatives/)
+- AIB Group Plc (AIBG) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · AIB Group Plc (AIBG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/AIBG/concurrents)
+- AIB Group Competitors and Alternatives (2026)  BankingNewsAI : Dec 16, 2026 · What does AIB say about its competition? AIB's 2025 Annual Financial Report (published March 4, 2026), Chief Executive's Review: "In a highly competitive mortgage market, the Group retains an overall market share of 30% and is the prim (https://www.bankingnewsai.com/banks/aib/competitors)
+- AIB Group PLC (PK) (AIBGY) Comparaison des Concurrents ... : AIB Group PLC (PK) (AIBGY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AIBGY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results Centre, Financial Statements  AIB Investor ... : Lastest and archived financial results announcements from AIB. (https://aib.ie/investorrelations/financial-information/results-centre)
 - AIB Group plc AFR Report 2025 : AIB Group plc Annual Financial Report For the year ended 31 December 2025 AIB Group plc is the holding company for Allied Irish Banks, p.l.c. (AIB). AIB is a financial services group operating predominantly in Ireland and the United Kingdom. (https://aib.ie/content/dam/frontdoor/investorrelations/docs/resultscentre/annualreport/2025/aib-group-plc-afr-report-2025.pdf)
-- Résultats entreprise AIB GRP, chiffre d'affaires (CA) et ... : Consultez les données financières de AIB GRP AIBG LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uAIBG.L/)
-- AIB Group Plc Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · AIB Group Plc is a financial services group providing a comprehensive range of services to personal, business, and corporate customers. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 yea (https://financialfilings.com/companies/aib-group-plc/)
+- AIB Group (A5G.IR) Financial Statements & Ratios : 1 day ago · AIB Group (A5G.IR) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/a5g-ir/financials/)
+- IR:AIBG Financials  AIB Group PLC - Investing.com : Access IR:AIBG financials, view the annual report and financial statements, including income statement, balance sheet, cash flow. (https://www.investing.com/equities/allied-irish-b-financial-summary)

@@ -1,6 +1,6 @@
 # Tomra Systems ASA (TOM.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 5,800
 - Devise : NOK
-- Capitalisation : 24,457,351,168
-- PER (12 mois) : 23.945086
-- PER (prévu) : 15.074206
-- Cours / valeur comptable : 3.8426352
+- Capitalisation : 24,914,913,280
+- PER (12 mois) : 24.393064
+- PER (prévu) : 17.62982
+- Cours / valeur comptable : 3.9145253
 - Marge nette : 6.2%
 - Marge opérationnelle : 11.5%
 - ROE : 15.8%
 - Dette / capitaux propres (%) : 101.548
 - Liquidité générale : 1.544
-- Rendement du dividende (%) : 2.6
+- Rendement du dividende (%) : 2.55
 - Bêta : 1.26
 - Plus haut 52 sem. : 139.5
 - Plus bas 52 sem. : 77.2
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 15.9% | 15.5% | 10.1% | 16.1% |
 | Croissance du CA | -2.2% | 4.6% | 7.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 366 | 405 | 334 | 382 |
+| Résultat opérationnel | 39 | 49 | 5 | 63 |
+| Résultat net | 24 | 28 | -3 | 44 |
+| Croissance du CA sur un an | 19.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-20 · Simply Wall St. · Is Tomra Systems (OB:TOM) Undervalued After Its NSW Return And Earn Reappointment?
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- TOMRA - 2026 Company Profile, Team, Funding, Competitors ...Tomra Systems (PK) (TMRAF) Publicly Disclosed Competitors .. : Nov 26, 2026 · TOMRA - Provider of sensor‑based recycling and sorting solutions. Public Company. Raised funding over 2 rounds from 6 investors. Tomra Systems (PK) (TMRAF) key stats comparison - compare competitors by market cap, revenue, net income,  (https://tracxn.com/d/companies/tomra/__H4xaeGWkfF6NFafTEyCj3_DOUGBgfzELPAmHOGggLPA)
-- Tomra Systems (PK) (TMRAF) Publicly Disclosed Competitors ... : Tomra Systems (PK) (TMRAF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/TMRAF/competitors)
-- Tomra Systems (PK) (TMRAY) Comparaison des Concurrents ... : Tomra Systems (PK) (TMRAY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/TMRAY/concurrents)
-- Key figures - Tomra : Delve into TOMRA's Key Figures for a comprehensive view of sustainable technology's financial performance. Make informed decisions with a global leader. (https://www.tomra.com/investor-relations/reports/key-figures)
+- TOMRA Competitors: Complete List & Market Landscape : The complete competitive landscape for TOMRA, including Bühler, Envipco, Key Technology, Pellenc ST, REDWAVE, Sielaff, and STEINERT. (https://www.distillintelligence.com/competitors/tomra)
+- Tomra Systems ASA (TMRAY) Stock Competitors & Similar Stocks ...Tomra Systems ASA, TOM:OSL profile - FT.comTOMRA - 2026  : Tomra Systems ASA (TMRAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · Tomra Systems ASA is a Norway-based sustainable technology company. The  (https://seekingalpha.com/symbol/TMRAY/peers/comparison)
+- Tomra Systems ASA, TOM:OSL profile - FT.com : 3 days ago · Tomra Systems ASA is a Norway-based sustainable technology company. The Company provides technology-led solutions that enable the circular economy with advanced collection and sorting systems that optimize resource recovery and minimize  (https://markets.ft.com/data/equities/tearsheet/profile?s=TOM:OSL)
+- TOMRA - 2026 Company Profile, Team, Funding, Competitors ...TOMRA (TMRAY) Analyse et présentation de la part de marché . : Nov 26, 2026 · TOMRA - Provider of sensor‑based recycling and sorting solutions. Public Company. Raised funding over 2 rounds from 6 investors. Consultez les performances de TOMRA pendant juillet 2026, analysez l'état des actions TOMRA et la situatio (https://tracxn.com/d/companies/tomra/__H4xaeGWkfF6NFafTEyCj3_DOUGBgfzELPAmHOGggLPA)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results - Tomra : Explore TOMRA's Financial Results for a comprehensive view of sustainable technology's economic impact. Invest confidently in a greener and profitable future. (https://www.tomra.com/investor-relations/financial-results)
-- Reports - Tomra : Access TOMRA's Reports for detailed insights into sustainable technology's financial journey. Invest wisely with comprehensive information from a global leader. (https://www.tomra.com/investor-relations/reports)
-- Tomra Systems ASA (OSL:TOM) Revenue - Stock Analysis : 14 hours ago · Current and historical revenue information for Tomra Systems ASA (OSL:TOM) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TOM/revenue/)
-- Résultats entreprise TOMRA SYS, chiffre d'affaires (CA) et ... : Consultez les données financières de TOMRA SYS TMRA Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTTMRA/)
+- Key figures - Tomra : Delve into TOMRA's Key Figures for a comprehensive view of sustainable technology's financial performance. Make informed decisions with a global leader. (https://www.tomra.com/investor-relations/reports/key-figures)
+- Tomra Systems ASA (OSL:TOM) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Tomra Systems ASA (OSL:TOM) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TOM/revenue/)
+- Tomra Systems ASA (TMRAF) Financials - The Wall Street Journal : Dec 17, 2026 · View the latest Tomra Systems ASA (TMRAF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/tmraf/financials/income-statement/annual)

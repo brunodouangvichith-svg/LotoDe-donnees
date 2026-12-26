@@ -1,6 +1,6 @@
 # Arterra Bioscience S.p.A. (ARBS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 38
 - Devise : EUR
-- Capitalisation : 19,345,668
-- PER (12 mois) : 11.423078
-- Cours / valeur comptable : 1.6019418
+- Capitalisation : 19,541,080
+- PER (12 mois) : 11.538462
+- Cours / valeur comptable : 1.618123
 - Marge nette : 32.0%
 - Marge opérationnelle : 36.7%
 - ROE : 13.9%
 - Dette / capitaux propres (%) : 1.931
 - Liquidité générale : 6.515
-- Rendement du dividende (%) : 5.34
+- Rendement du dividende (%) : 5.0
 - Bêta : 0.578
 - Plus haut 52 sem. : 3.51
 - Plus bas 52 sem. : 2.6
@@ -54,17 +54,21 @@ Ratios calculés :
 | ROE | 15.9% | 11.7% | 10.0% | 13.5% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Top Arterra Bioscience Competitors and Alternatives  Craft.co : Arterra Bioscience's main competitors include Verus Healthcare, Antibodies, Biolan and Cambridge Bioscience. Compare Arterra Bioscience to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/arterra-bioscience/competitors)
+- Compare Arterra Bioscience SpA (ARBS) vs. Competitors - TipRanks : Find Arterra Bioscience SpA Stock competitors. Compare other Stocks that are similar to ARBS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:arbs/similar-stocks)
+- Arterra Bioscience Spa (ARBS) Peers & Similar Stocks ... - ADVFN : Arterra Bioscience Spa (ARBS) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/ARBS/peers-comparison)
+- Secteur Arterra Bioscience S.p.A. - Zonebourse.com : Sep 21, 2026 · Comparaison sectorielle Arterra Bioscience S.p.A. Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles ARBS:BIT (https://www.zonebourse.com/cours/action/ARTERRA-BIOSCIENCE-S-P-A-73538207/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial documents - Arterra Bioscience : Jun 30, 2020 · Condensed interim financial statements as of June 30, 2024RE_ARTERRA Bioscience bilancio intermedio 30.06.2024 fascicolo 30092024 (https://arterrabio.it/en/investor-relations/financial-documents/)
-- Investor relations - Arterra Bioscience : The Investor Relations section of Arterra is aligned to provide investors and analysts with information on the Group, as well as communicating strategic and operational developments in a timely and transparent manner, with the aim of consolidating th (https://arterrabio.it/en/investor-relations/)
-- Arterra Bioscience SpA (ARBS.MI) Annual Report : 3 days ago · Arterra Bioscience SpA (ARBS.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/arbs-mi/annual-report/)
-- Résultats entreprise ARTERRA BIOSC, chiffre d'affaires (CA ... : Consultez les données financières de ARTERRA BIOSC ARBS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gARBS/)
+- recherche indisponible (No results found.)

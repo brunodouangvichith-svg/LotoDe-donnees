@@ -1,6 +1,6 @@
 # Aker Solutions ASA (AKSO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 11,585
 - Devise : NOK
-- Capitalisation : 18,271,764,480
-- PER (12 mois) : 5.622755
-- PER (prévu) : 10.243348
-- Cours / valeur comptable : 1.9671102
+- Capitalisation : 18,310,682,624
+- PER (12 mois) : 5.634731
+- PER (prévu) : 10.265165
+- Cours / valeur comptable : 1.9712999
 - Marge nette : 5.5%
 - Marge opérationnelle : 4.5%
 - ROE : 31.4%
 - Dette / capitaux propres (%) : 29.441
 - Liquidité générale : 0.888
-- Rendement du dividende (%) : 9.81
+- Rendement du dividende (%) : 9.56
 - Bêta : -0.122
 - Plus haut 52 sem. : 48.48
 - Plus bas 52 sem. : 30.24
@@ -56,6 +56,16 @@ Ratios calculés :
 | ROE | 22.4% | 23.6% | 61.0% | 12.8% |
 | Croissance du CA | 19.2% | 45.5% | 31.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 |
+|---|---|
+| Chiffre d'affaires | 16,593 |
+| Résultat opérationnel | 632 |
+| Résultat net | 699 |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-16 · Offshore Technology · ExxonMobil awards Longtail umbilical contract to SLB OneSubsea
@@ -66,14 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aker Solutions (AKSO) Competitors & Peer Analysis  Macroaxis : August 14, 2026 - The set below is sector-level rather than industry-level - the closest available comparison group for Aker Solutions: Prosafe SE (PRS)… 
-- Aker Solutions Asa SupplierIQ Procurement Profile  IBISWorld : The 2026 report identifies all NAICS-coded product and service markets Aker Solutions Asa participates in, including market share, concentration… 
-- Aker Solutions in the Carbon Capture, Utilization, And Storage Market:Company Profile & Analysis : 1 month ago - According to Marketsandmarkets Research, With revenue of 59,238 and 11,731 employees, Aker Solutions sits in the upper tier of… 
-- Aker Solutions: Revenue, Competitors, Alternatives : Aker Solutions top competitors are TechnipFMC and they have annual revenue of $10.1B and 29307 employees. 
+- Aker Solutions ASA Peers & Key Competitors - GlobalData : Aker Solutions ASA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/aker-solutions-asa/competitors/)
+- Aker Solutions ASA, AKRTF:PKL profile - FT.com : Dec 8, 2026 · Aker Solutions ASA is a Norway-based provider of integrated solutions, products and services to the global energy industry. The Company owns and manages the group’s subsidiaries. (https://markets.ft.com/data/equities/tearsheet/profile?s=AKRTF:PKL)
+- Aker Solutions ASA (PK) (AKRYY) Comparaison des Concurrents ... : Aker Solutions ASA (PK) (AKRYY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AKRYY/concurrents)
+- Aker Solutions ASA : Comparaison Sectorielle (Services liés ... : Comparaison sectorielle Aker Solutions ASA Services liés au pétrole (Energie) - Performances sectorielles AKSO: (https://www.zonebourse.com/cours/action/AKER-SOLUTIONS-ASA-18088137/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- 20 Annual 25 Report - akerasa.com : Holds overall responsibility for the implementation and monitoring of Aker ASA’s approach, policies, ambitions and sustainability reporting, including the Aker Group’s DMA. (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)
-- Aker Solutions ASA (OSL:AKSO) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Aker Solutions ASA (OSL:AKSO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AKSO/revenue/)
-- AKER SOLUTIONS AS (102843653) : Chiffre d'affaires, statuts ... : Jun 28, 2026 · AKER SOLUTIONS AS à LYSAKER (1366) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/aker-solutions-as-102843653)
-- Annual Reports - Aker Solutions : Our annual reports provide detailed information about our business, people and how we operate. (https://www.akersolutions.com/investors/annual-reports/)
+- Fourth-quarter and full-year 2025 results  Aker Solutions : February 6, 2026 - Aker Solutions expects revenues in 2026 to be between NOK 45 and 50 billion. 
+- Le chiffre d’affaires d’Aker Solutions dépasse les prévisions mais les perspectives 2026 s’assombrissent Par Investing.c : February 6, 2026 - Aker Solutions prévoit un chiffre d’affaires 2026 de 45 milliards à 50 milliards NOK, en baisse par rapport à l’année précédente, et vise… 
+- Transcription de l’alerte résultats : Aker Solutions au T4 2025 enregistre un chiffre d’affaires record, l’action s’envo : February 6, 2026 - Aker Solutions a établi une prévision de chiffre d’affaires de 45-50 milliards NOK pour 2026, avec une prévision de marge d’EBITDA de… 
+- Aker Solutions ASA: Prévisions et Estimations des Analystes  AKSOO  Zonebourse : Période Fiscale : December: Chiffre d'affaires ^ 1; 2020: 29 396; 2021: 29 473; 2022: 41 417; 2023: 36 262; 2024: 53 201; 2025: 63 202; 2026: 49 145… 

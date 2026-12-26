@@ -1,6 +1,6 @@
 # Adventure S.p.A. (ADV.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,20 +56,24 @@ Ratios calculés :
 | ROE | -2.0% | 1.4% | 86.9% | 93.4% |
 | Croissance du CA | 63.7% | 38.5% | 189.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Adventure S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Adventure S.p.A. Publicité et marketing (Consommation cyclique) - Performances sectorielles ADV:BIT (https://www.zonebourse.com/cours/action/ADVENTURE-S-P-A-173773910/secteur-valorisation/)
-- Analyse AS Adventure de la part de marché pour avril 2026 : Voir les performances de AS Adventure en avril 2026, analyser l'état des actions et la situation financière de AS Adventure, découvrir les principaux concurrents de AS Adventure, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/asadventure.com/)
-- Adventure S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Adventure S.p.A. Publicité et marketing (Consommation cyclique) - Performances sectorielles ADV:BIT (https://www.zonebourse.com/cours/action/ADVENTURE-S-P-A-173773910/secteur-finances/)
-- Taille et part du marché du tourisme d’aventure  Rapport ... : Le marché du tourisme d’aventure était estimé à 601,3 milliards de dollars (USD) en 2025 et devrait progresser à un taux de croissance annuel composé (CAGR) de 16,8 % entre 2026 et 2035, porté par la demande croissante de voyages axés sur la nature. (https://www.gminsights.com/fr/industry-analysis/adventure-tourism-market)
+- Société ADVENTURES à PARIS (75008). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnair : 20/11/2026 le marché des montres de luxe Cette étude fournit une analyse détaillée du marché de l'horlogerie de luxe en France : évolution… 
+- Adventure - Multiples.vc - Public Comps and Valuation Multiples : October 26, 2025 - · Adventure main competitors include Groupon, GA Technologies, Maoyan Entertainment, Wirtualna Polska, eDreams ODIGEO, Stitch… 
+- A.S. Adventure – Competitors, Buyers & Valuation – Tablestat : A.S. Adventure's competitors and similar companies include Tile Shop, Kate Spade New York, Eurekakids, Sabon, and Beales. 
+- Adventure S.p.A. Stock (ADV) - Quote Borsa Italiana- MarketScreener : Adventure SpA is an Italy-based company primarily engaged in the digital services sector. 
 
 ## Recherche web : résultats et perspectives
 
 - Société ADVENTURE à SOUSTONS (40140). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionna : Chiffre d'affaires 182500,00 NC - · Résultats net 113200,00 NC - · Marge brute 146500,00 NC - · Résultats d'exploitation 145200,00 NC - 
-- Société ADVENTURE GROUP à SAINTE-FOY-LES-LYON (69110). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, : ADVENTURE GROUP à SAINTE-FOY-LES-LYON (484016324). RCS, K-BIS, RNE, SIREN, SIRET, bilans, statuts, chiffre d'affaires, valeur… 
-- Société ADVENTURE à COIGNIERES (78310). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, action : Performance de l'entreprise: Résultats net -191200,00 68000,00 -381 % 
 - Société ADVENTURE à LIMOGES (87000). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnai : Chiffre d'affaires NC NC - · Résultats net 149200,00 113300,00 32 % · Marge brute NC NC - · Résultats d'exploitation NC NC - · Ebitda NC NC - 
+- ADVENTURE à Coignieres  Chiffre d'Affaires, Statuts : ADVENTURE est une entreprise radiée depuis le 04/09/2024. Chiffre d'affaires 1.71 M € 2016 · Effectif NC - Marge brute 270.67 K € 2016 
+- Adventure S.p.A.  ADV  Azione : Analizza il titolo Adventure S.p.A. ADV con i dati relativi al fatturato trimestrale e annuale, all'utile netto e all'andamento del flusso di cassa dell'ultimo esercizio fiscale. 

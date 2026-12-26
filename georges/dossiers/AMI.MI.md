@@ -1,6 +1,6 @@
 # Friends S.p.A. (AMI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Entertainment
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 19,574,000
-- PER (prévu) : 15.0
+- Capitalisation : 20,095,972
+- PER (prévu) : 15.4
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -3.4%
@@ -44,20 +44,24 @@ Ratios calculés :
 |---|---|---|
 | ROE | -1.7% | -35.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Friends S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Friends S.p.A. Sociétés écrans (Services Financiers) - Performances sectorielles AMI:BIT (https://www.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-finances/)
-- Friends S.p.A. : Comparaison Sectorielle (Sociétés écrans ... : Performances sectorielles Dividendes sectoriels Comparaisons Financières Consensus sectoriel Révisions sectorielles Secteur: Services Financiers Sociétés holdings Sociétés holdings Sociétés holdings Sociétés écrans Région: Monde Europe Amérique du No (https://ch.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-consensus/)
-- FRIENDS Private placement on Euronext Growth : Listing FRIENDS on Euronext Growth Milan. ISIN : IT0005664641 (https://live.euronext.com/en/ipo-showcase/friends)
-- Friends S.p.A. : Dec 1, 2026 · La vera ricchezza si trova nelle persone Friends S.p.A. investe in aziende che offrono sia un ritorno economico che un impatto sociale e ambientale positivo. (https://friendsspa.it/)
+- Part de marché — Wikipédia : La part de marché d'un produit, d'un service, ou d'une entreprise d'un marché donné est le pourcentage de ses ventes sur ce marché par rapport au total des ventes de ce produit faites par ses concurrents et elle-même. Le marché d'un produit donné est (https://fr.wikipedia.org/wiki/Part_de_marché)
+- Friends S.p.A. : Comparaison Sectorielle (Sociétés écrans ... : Valorisation Consensus Agenda Secteur Dérivés Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Consensus sectoriel Révisions sectorielles ... (https://www.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-revisions/)
+- Friends Share Price Today  BIT: AMI - Investing.com IN : The Friends share price today is 1.48, view BIT AMI stock exchange data. Track the latest Friends share price with real-time updates on AMI stock performance including market cap, day range, 52-week range and dividend yield. Access AMI charts, earnin (https://in.investing.com/equities/friends)
+- Friends S.p.A. : Comparaison sectorielle par Notation ... : Graphiques Actualités Finances Consensus Dérivés Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Notations sectorielles Consensus sectoriel Révisions sectorielles Secteur: Services Financiers Sociét (https://ch.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Friends S.p.A. publie ses résultats annuels pour l'exercice ... : Apr 7, 2026 · Friends S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur cette période, la société a enregistré une perte nette de 0,232051 million d ... (https://www.zonebourse.com/actualite-bourse/friends-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e50d9d880f127)
-- Société FRIENDS (830442620) : Chiffre d'affaires, statuts ... : Jun 1, 2017 · FRIENDS à PARIS (75019) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/friends-830442620)
-- Résultats entreprise FRIENDS, chiffre d'affaires (CA) et ... : Consultez les données financières de FRIENDS AMI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gAMI/)
-- Friends S.p.A. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Friends S.p.A. is an Italian holding company of PMG Italia, which develops mobility projects for elderly and disabled people; PMG, based in Bolzano, sells advertising space to fund guaranteed and inclusive mobility services for vulnera (https://financialfilings.com/companies/friends-spa/)
+- Friends (AMI) Earnings Date & Report - Investing.com : Sep 22, 2026 · Get the latest Friends earnings report, revenues and EPS as well as upcoming AMI earnings dates. (https://www.investing.com/equities/friends-earnings)
+- Friends SpA (AMI) Income Statement - Investing.com India : The Income Statement (earnings report) for Friends SpA. Find the company's financial performance, revenue, and more. (https://in.investing.com/equities/friends-income-statement)
+- Friends (AMI) Balance Sheet - Investing.com UK : Access the Friends balance sheet and AMI annual (and quarterly) reports to assess assets, liabilities, shareholder equity and financial health. (https://uk.investing.com/equities/friends-balance-sheet)
+- Friends S.p.A. (AMI) Company Information - Simply Wall St : Friends S.p.A. is covered by 1 analysts. 1 of those analysts submitted the estimates of revenue or earnings used as inputs to our report. Analysts submissions are updated throughout the day. (https://simplywall.st/stocks/it/media/bit-ami/friends-shares/information)

@@ -1,6 +1,6 @@
 # Gyldendal ASA (GYL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,24 +55,25 @@ Ratios calculés :
 | ROE | 8.4% | 2.8% | -4.4% | 2.2% |
 | Croissance du CA | 6.8% | 1.7% | 0.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
+- Gyldendal Compare against Competitors - Investing.com : Compare Gyldendal against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:GYL/compare)
 - Top Gyldendal ASA Competitors and Alternatives  Craft.co : Gyldendal ASA's main competitors include Simon & Schuster UK, Hachette Livre, Disha Publication and Barnes & Noble. Compare Gyldendal ASA to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/gyldendal-asa/competitors)
-- Analyse de la part de marché de Gyldendal Uddannelse pour ... : Voir les performances de Gyldendal Uddannelse en février 2024, analyser l'état des actions et la situation financière de Gyldendal Uddannelse, découvrir les principaux concurrents de Gyldendal Uddannelse, son empreinte numérique et bien plus encore - (https://www.similarweb.com/fr/company/gyldendal-uddannelse.dk/)
-- Gyldendal ASA (OSL:GYL) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Gyldendal ASA (OSL:GYL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/GYL/revenue/)
-- Gyldendal ASA (GYL) - List of Industry Peers & Competitors : Gyldendal ASA (GYL) Gyldendal A/S (GYLD B) Bloomsbury Publishing Plc (BMY) Storytel AB (publ) (STORY B) Alma Media Oyj (ALMA) Bokusgruppen AB (publ) (BOKUS) Sanoma Oyj (SANOMA) Gyldendal ASA (GYL) Gyldendal A/S (GYLD B) Bloomsbury Publishing Plc (BMY (https://fiscal.ai/company/XOSL_GYL/industry/)
+- Gyldendal ASA (OSL:GYL) Revenue - Stock Analysis : 3 days ago · Gyldendal ASA had revenue of 1.20B NOK in the half year ending June 30, 2026, with 11.18% growth. This brings the company's total for the last twelve months to 2.97B, up 6.08% year-over-year. In the year 2025, Gyldendal ASA had annual re (https://stockanalysis.com/quote/osl/GYL/revenue/)
+- Gyldendal ASA (GYL) - List of Industry Peers & Competitors : View the list of industry peers and competitors for Gyldendal ASA (GYL). (https://fiscal.ai/company/XOSL_GYL/industry/)
 
 ## Recherche web : résultats et perspectives
 
-- Gyldendal ASA publie ses résultats annuels pour l'exercice ... : Mar 20, 2026 · Gyldendal ASA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 2 917,08... (https://www.zonebourse.com/actualite-bourse/gyldendal-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edcda8ff22d)
-- Gyldendal ASA (OSL:GYL) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Gyldendal ASA (OSL:GYL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/GYL/revenue/)
-- Rapporter - Gyldendal ASA : Gyldendal omsatte totalt for 2,9 milliarder kroner, som er en vekst på 7 prosent mot året før. Inkludert forholdsmessig andel av inntekter fra deleide selskaper passerer konsernet for første gang totale inntekter på 3 milliarder kroner. (https://www.gyldendal.no/asa/rapporter)
-- GYLDENDAL ASA - 812206222 - Finance Info : Detailed yearly finacials for GYLDENDAL ASA, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more. (https://yra.no/en/company/812206222/finances)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

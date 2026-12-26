@@ -1,6 +1,6 @@
 # Fiera Milano S.p.A. (FM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 860
 - Devise : EUR
-- Capitalisation : 524,106,208
-- PER (12 mois) : 7.978261
-- PER (prévu) : 10.890207
-- Cours / valeur comptable : 2.9103885
+- Capitalisation : 526,962,368
+- PER (12 mois) : 8.021739
+- PER (prévu) : 10.949554
+- Cours / valeur comptable : 2.926249
 - Marge nette : 14.8%
 - Marge opérationnelle : 20.8%
 - ROE : 39.5%
 - Dette / capitaux propres (%) : 177.373
 - Liquidité générale : 0.98
-- Rendement du dividende (%) : 3.5
+- Rendement du dividende (%) : 3.39
 - Bêta : 0.843
 - Plus haut 52 sem. : 9.19
 - Plus bas 52 sem. : 6.75
@@ -57,17 +57,29 @@ Ratios calculés :
 | ROE | 27.7% | 12.3% | 30.7% | -5.3% |
 | Croissance du CA | 39.1% | -3.8% | 28.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 48 | 119 | 126 | 148 |
+| Résultat opérationnel | -17 | 27 | 37 | 45 |
+| Résultat net | -18 | 22 | 27 | 33 |
+| Croissance du CA sur un an | -11.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fiera Milano S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Fiera Milano S.p.A. Expositions et conférences (Valeurs industrielles) - Performances sectorielles FM:BIT (https://www.zonebourse.com/cours/action/FIERA-MILANO-S-P-A-100156/secteur-valorisation/)
+- FIERA MILANO SPA (799641329) : Chiffre d'affaires, statuts ... : Jan 1, 2014 · FIERA MILANO SPA à 20149 MILAN () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fiera-milano-spa-799641329)
+- Fiera Milano S.p.A. : Comparaison Sectorielle (Expositions et ... : Comparaison sectorielle Fiera Milano S.p.A. Expositions et conférences (Valeurs industrielles) - Performances sectorielles FM3: (https://www.zonebourse.com/cours/action/FIERA-MILANO-S-P-A-131149916/secteur-consensus/)
+- Fiera Milano S.p.A.: Shareholders Board Members Managers and ... : Jan 31, 2004 · Fiera Milano SpA is an Italy-based holding company engaged in the trade shows and conferences industry. Its business activities are divided into five segments. The Italian Exhibitions segment covers the organization and hosting of exhi (https://www.marketscreener.com/quote/stock/FIERA-MILANO-S-P-A-131149916/company/)
 
 ## Recherche web : résultats et perspectives
 

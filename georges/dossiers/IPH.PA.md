@@ -1,6 +1,6 @@
 # Innate Pharma S.A. (IPH.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 120
 - Devise : EUR
-- Capitalisation : 80,535,952
-- PER (prévu) : 0.7966851
-- Cours / valeur comptable : -1.6689814
+- Capitalisation : 83,216,760
+- PER (prévu) : 0.82320446
+- Cours / valeur comptable : -1.724537
 - Marge nette : 0.0%
 - Marge opérationnelle : -485.2%
 - Liquidité générale : 0.597
@@ -50,6 +50,12 @@ Ratios calculés :
 | ROE | 226.6% | -560.0% | -14.6% | -107.3% |
 | Croissance du CA | -77.9% | -75.7% | 4.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-31
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-21 · Simply Wall St. · GT Biopharma Is Upping The Dose In Its 2027 Clinical Trials
@@ -60,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Innate Pharma SA (IPHA) Comparaison des Concurrents Déclarés ... : Innate Pharma SA (IPHA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/IPHA/concurrents)
+- Innate Pharma Sa Competitors: Market Share & Financial ... : 3 days ago · Innate Pharma Sa's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Innate Pharma Sa (IPHA) against its publicly traded competitors: sales growth, net income, profitability, valuation and market shar (https://csimarket.com/stocks/IPHA-Competitors)
+- Top Innate Pharma (IPHA) Competitors 2026  MarketBeat : 2 days ago · Is Innate Pharma (NASDAQ:IPHA) the best stock in the Biotechnology industry? Compare IPHA to competitors like AGEN and PRLD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/IPHA/competitors-and-alternatives/)
+- Concurrents de innate-pharma.com - Top sites comme innate ... : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/innate-pharma.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports financiers - Innate Pharma : * Les versions PDF des rapports annuels sont des reproductions des versions officielles déposées auprès de l'AMF et de la SEC. (https://investors.innate-pharma.com/French/investisseurs/Rapports-financiers/Rapports-financiers/default.aspx)
-- Comptes et résultats Innate Pharma : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Innate Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/innate-pharma-FR0010331421-comptes.html)
-- Société INNATE PHARMA : Chiffre d'affaires, statuts, extrait ... : Pendant une période ininterrompue commençant au plus tard le vingt-et-unième jour précédant l'assemblée, la Société publiera sur son site Internet (www.innate-pharma.com) les informations et documents visés à l’article R. 22-10-23 du Code de commerce (https://www.pappers.fr/entreprise/innate-pharma-424365336)
-- Résultats entreprise INNATE PHARMA, chiffre d'affaires (CA ... : Consultez les données financières de INNATE PHARMA IPH Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPIPH/)
+- Rapports financiers - Innate Pharma : Résultats financiers du premier trimestre Communiqué de Presse(opens in new window) Présentation des résultats (opens in new window) Résultats financiers annuels Présentation des résultats (opens in new window) Document d’Enregistrement Universel (UR (https://investors.innate-pharma.com/French/investisseurs/Rapports-financiers/Rapports-financiers/default.aspx)
+- Comptes et résultats Innate Pharma : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Innate Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/innate-pharma-FR0010331421-comptes.html)
+- Société INNATE PHARMA : Chiffre d'affaires, statuts, extrait ... : INNATE PHARMA à MARSEILLE (13009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/innate-pharma-424365336)
+- Résultats entreprise INNATE PHARMA, chiffre d'affaires (CA ... : Consultez les données financières de INNATE PHARMA 0EVI LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/2u0EVI.LQ/)

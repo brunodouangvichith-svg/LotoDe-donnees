@@ -1,6 +1,6 @@
 # EuKedos S.p.A. (EUK.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 545
 - Devise : EUR
-- Capitalisation : 11,370,814
-- PER (12 mois) : 25.0
-- PER (prévu) : 10.0
-- Cours / valeur comptable : 0.390625
+- Capitalisation : 10,915,981
+- PER (12 mois) : 24.0
+- PER (prévu) : 9.599999
+- Cours / valeur comptable : 0.375
 - Marge nette : -1.4%
 - Marge opérationnelle : 10.9%
 - ROE : -2.5%
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | -2.6% | -1.8% | 1.9% | 1.5% |
 | Croissance du CA | 2.3% | 2.1% | 5.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -68,6 +72,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Bilanci - Eukedos : 07/04/2026 Eukedos Spa - Relazione di revisione bilancio consolidato 31.12.2025 363kb 07/04/2026 Eukedos Spa - Attestazione SostenibilitaÌ Consolidata 2025 346kb 07/04/2026 EUKEDOS Relazione Collegio Sindacale 2025 182kb 3 Bilancio Individuale_EUKEDO (https://www.eukedos.it/investor-relations/bilanci/)
-- EUKEDOS_Relazione Finanziaria Annuale 2025 : Eukedos S.p.A. (“Società” o “Capogruppo” o “Eukedos S.p.A.”) è una società per azioni, di diritto italiano, costituita in Italia presso l’Ufficio del Registro delle imprese di Reggio Emilia, avente, alla data della presente relazione, capitale social (https://www.eukedos.it/wp-content/uploads/2026/04/EUKEDOS_Relazione-Finanziaria-Annuale-2025.pdf)
-- Résultats entreprise EUKEDOS, chiffre d'affaires (CA) et ... : Consultez les données financières de EUKEDOS EUK MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gEUK/)
+- EUK.IT  Eukedos S.p.A. Financial Statements - WSJEUKEDOS Relazione Finanziaria Annuale 2025Eukedos 2025 filings — annual : Eukedos S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View EUK.IT financial statements in full. Eukedos S.p.A. (“Società” o “Capogruppo” o “Eukedos S.p.A.”) è una società per azioni, di diritto italiano,  (https://www.wsj.com/market-data/quotes/IT/EUK/financials)
+- EUKEDOS Relazione Finanziaria Annuale 2025 : Eukedos S.p.A. (“Società” o “Capogruppo” o “Eukedos S.p.A.”) è una società per azioni, di diritto italiano, costituita in Italia presso l’Ufficio del Registro delle imprese di Reggio Emilia, avente, alla data della presente relazione, capitale social (https://www.eukedos.it/wp-content/uploads/2026/04/1-Relazione-sulla-Gestione_EUKEDOS_Relazione-Finanziaria-Annuale-2025.pdf)
 - Eukedos 2025 filings — annual reports & disclosures : All 28 regulatory filings released by Eukedos in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eukedos/2025/)

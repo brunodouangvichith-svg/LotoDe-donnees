@@ -1,6 +1,6 @@
 # Valneva SE (VLA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 674
 - Devise : EUR
-- Capitalisation : 424,839,680
-- PER (prévu) : 15.087838
-- Cours / valeur comptable : 6.567647
+- Capitalisation : 440,440,608
+- PER (prévu) : 15.548391
+- Cours / valeur comptable : 6.8088236
 - Marge nette : -102.2%
 - Marge opérationnelle : -71.7%
 - ROE : -127.5%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | -108.5% | -6.8% | -79.1% | -65.2% |
 | Croissance du CA | 3.0% | 10.3% | -57.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 18 | 35 | 31 | 48 |
+| Résultat opérationnel | n/d | -26 | -24 | -28 |
+| Résultat net | n/d | -31 | -32 | -50 |
+| Croissance du CA sur un an | -38.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-01 · Zacks · Does Valneva (VALN) Have the Potential to Rally 102.89% as Wall Street Analysts Expect?
@@ -65,14 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Valneva (VALN) Competitors 2026  MarketBeat : 1 day ago · Is Valneva (NASDAQ:VALN) the best stock in the Biotechnology industry? Compare VALN to competitors like KLRA and ZYME with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/VALN/competitors-and-alternatives/)
+- Valneva — Wikipédia : Valneva est une société franco-autrichienne spécialisée dans le développement, la production et la commercialisation de vaccins contre des maladies infectieuses. (https://fr.wikipedia.org/wiki/Valneva)
+- Valneva Se Competitors: Market Share & Financial Comparison ... : Dec 16, 2026 · Valneva Se's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Valneva Se (VALN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus ea (https://csimarket.com/stocks/VALN-Competitors)
 - Valneva SE (VLA) Comparaison des Concurrents Déclarés ... : Valneva SE (VLA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/valneva-VLA/concurrents)
-- Valneva SE ADR (VALN) Competitors: Peer Stocks Compared : 1 day ago · Valneva SE ADR (VALN) competitors: 12 similar companies, including DBV Technologies, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/VALN/competitors/)
-- Valneva SE (VALN) Stock Competitors & Similar Stocks ...Valneva SE : Comparaison Sectorielle (Recherche ...Valneva : sec : Valneva SE (VALN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 17:52 Pfizer Inc. et Valneva SE concluent une alliance stratégique pour le co-développement d (https://seekingalpha.com/symbol/VALN/peers/comparison)
+- Valneva SE (VALN) Stock Competitors & Similar Stocks ...Valneva SE : Comparaison Sectorielle (Recherche ...VALNEVA Cours : Valneva SE (VALN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 17:52 Pfizer Inc. et Valneva SE concluent une alliance stratégique pour le co-développement d (https://seekingalpha.com/symbol/VALN/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Valneva publie ses résultats financiers audités et consolidés ... : Lyon (France), le 18 mars 2026 –Valneva SE (Nasdaq : VALN ; Euronext Paris : VLA), société spécialisée dans les vaccins, a publié aujourd’hui ses résultats financiers annuels audités et consolidés pour l’exercice clos au 31 décembre 2025, fait un poi (https://valneva.com/wp-content/uploads/2026/03/2026_03_18_FY_2025_Results_PR_FR.pdf)
 - Valneva Reports Full Year 2025 Audited Consolidated Financial ... : Mar 18, 2026 · Lyon (France), le 18 mars 2026 – Valneva SE (Nasdaq : VALN ; Euronext Paris : VLA), société spécialisée dans les vaccins, a publié aujourd’hui ses résultats financiers annuels audités et consolidés pour l’exercice clos au 31 décembre 2 (https://valneva.com/press-release/valneva-reports-full-year-2025-audited-consolidated-financial-results/?lang=fr)
-- Comptes et résultats Valneva : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Valneva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valneva-FR0004056851-comptes.html)
+- Comptes et résultats Valneva : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Valneva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valneva-FR0004056851-comptes.html)
 - Valneva : résultats financiers 2025 et perspectives 2026 : Mar 18, 2026 · Les résultats financiers 2025 de Valneva font ressortir un chiffre d’affaires de 174,7 millions d’euros, une perte nette de 115,2 millions d’euros et une trésorerie de 109,7 millions d’euros. Ces comptes annuels audités révèlent les di (https://www.dualfinances.fr/valneva-resultats-financiers-2025/)

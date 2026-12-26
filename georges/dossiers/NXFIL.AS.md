@@ -1,6 +1,6 @@
 # NX Filtration N.V. (NXFIL.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 156
 - Devise : EUR
-- Capitalisation : 169,259,712
-- PER (prévu) : -12.673913
-- Cours / valeur comptable : 2.0089593
+- Capitalisation : 162,582,224
+- PER (prévu) : -12.173913
+- Cours / valeur comptable : 1.9297036
 - Marge nette : -184.7%
 - Marge opérationnelle : -178.6%
 - ROE : -26.2%
@@ -54,23 +54,26 @@ Ratios calculés :
 | ROE | -26.6% | -19.0% | -19.5% | -6.1% |
 | Croissance du CA | 25.7% | 39.3% | -4.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-08 · Simply Wall St. · Europe’s Water Crunch Is Creating Long Term Demand for Veolia Stock
 - 2026-06-09 · Simply Wall St. · European Penny Stocks With Market Caps Over €100M To Consider
 - 2026-02-13 · Simply Wall St. · Analysts Have Just Cut Their NX Filtration N.V. (AMS:NXFIL) Revenue Estimates By 12%
-- 2025-12-26 · Simply Wall St. · European Penny Stocks To Watch In December 2025
 
 ## Recherche web : secteur et parts de marché
 
+- NX Filtration NV (NXFIL) Comparaison des Concurrents Déclarés ... : NX Filtration NV (NXFIL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nx-filtration-nv-NXFIL/concurrents)
 - NX Filtration NV (NXFIL) Publicly Disclosed Competitors ... : NX Filtration NV (NXFIL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NXFIL/competitors)
 - Concurrents de NX FILTRATION - FranceEnvironnement : Concurrents de la société NX FILTRATION. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/nx-filtration-400038061/concurrents)
-- Top NX Filtration Competitors and Alternatives  Craft.co : NX Filtration's main competitors include Jiangsu Yudi Optical, Nanometer Technologies, Northlab Photonics and LightPath Technologies. Compare NX Filtration to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/nx-filtration/competitors)
-- NX Filtration N.V. : Comparaison Sectorielle de la ... : Comparaison sectorielle NX Filtration N.V. Machines industrielles (Valeurs industrielles) - Performances sectorielles NXFIL:AMS (https://www.zonebourse.com/cours/action/NX-FILTRATION-N-V-123528861/secteur-valorisation/)
+- NX Filtration N.V. : Comparaison Sectorielle (Machines ... : Comparaison sectorielle NX Filtration N.V. Machines industrielles (Valeurs industrielles) - Performances sectorielles NXFIL:AMS (https://www.zonebourse.com/cours/action/NX-FILTRATION-N-V-123528861/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Publications - NX Filtration : Publications Financial reports and presentations Press Release - NX Filtration successfully completes equity offering Download Company Presentation Download (https://nxfiltration.com/investors/publications/)
 - Annual Report - nxfiltration.com : Once these OEM customers have worked with NX Filtration’s membrane technology, they become an important element in the further commercial rollout of NX Filtration’s products, leading to repeat orders from existing clients, and periodic module replace (https://nxfiltration.com/app/uploads/NX-Filtration-2025-Annual-Report.pdf)
+- Publications - NX Filtration : Publications Financial reports and presentations Press Release - NX Filtration successfully completes equity offering Download Company Presentation Download (https://nxfiltration.com/investors/publications/)
 - Comptes et résultats NX Filtration : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de NX Filtration : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nx-filtration-NL0015000D50-comptes.html)
 - NX Filtration N.V. 2026 filings — annual reports & disclosures : All 15 regulatory filings released by NX Filtration N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nx-filtration-nv/2026/)

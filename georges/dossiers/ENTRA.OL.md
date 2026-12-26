@@ -1,6 +1,6 @@
 # Entra ASA (ENTRA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 182
 - Devise : NOK
-- Capitalisation : 18,989,051,904
-- PER (prévu) : 16.9638
-- Cours / valeur comptable : 0.818768
+- Capitalisation : 19,349,374,976
+- PER (prévu) : 17.285696
+- Cours / valeur comptable : 0.8343044
 - Marge nette : -26.9%
 - Marge opérationnelle : 87.6%
 - ROE : -2.8%
 - Dette / capitaux propres (%) : 122.844
 - Liquidité générale : 0.323
-- Rendement du dividende (%) : 2.1
+- Rendement du dividende (%) : 2.05
 - Bêta : 1.167
 - Plus haut 52 sem. : 118.8
 - Plus bas 52 sem. : 89.9
@@ -49,6 +49,17 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 782 | 781 | n/d | n/d |
+| Résultat opérationnel | 669 | 675 | 689 | 764 |
+| Résultat net | -450 | -838 | 171 | 344 |
+| Croissance du CA sur un an | 2.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-05 · Simply Wall St. · Is Entra (OB:ENTRA) Priced Below Fair Value On Sales?
@@ -59,11 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Entra  Similarweb : Voir les performances de Entra en juin 2026, analyser l'état des actions et la situation financière de Entra, découvrir les principaux concurrents de Entra, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/entra.no/)
+- Entra ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Entra ASA Développement de l'immobilier de bureau (Immobilier) - Performances sectorielles ENTRA: (https://www.zonebourse.com/cours/action/ENTRA-ASA-18278856/secteur-notations/)
+- Compare Entra ASA (ENTRA) vs. Competitors - TipRanks : Find Entra ASA Stock competitors. Compare other Stocks that are similar to ENTRA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:entra/similar-stocks)
+- Qui possède Entra ASA ? Les actionnaires de ENTRA - Investing.com : Découvrez qui possède Entra ASA, y compris les principaux actionnaires et les investisseurs institutionnels de ENTRA. (https://fr.investing.com/equities/entra-asa-ownership)
 
 ## Recherche web : résultats et perspectives
 
-- Entra ASA Annual report 2025 : Entra delivered an improvement in financial performance in 2025, supported by higher net rental income adjusted for divestments, positive value changes and positive effects of the extensive financing measures executed over the past years. (https://www.entra.no/investor-relations/reports-and-presentations/2025/Entra+ASA+Annual+Report+2025.pdf)
-- Reports and presentations - Entra : Select from the options below to receive news and other financial information by email. Vi tilbyr miljøledende og fleksible kontorbygg med sentral beliggenhet og høy kvalitet i de største byene i Norge. (https://www.entra.no/investor-relations/reports-and-presentations)
-- Entra ASA (OSL:ENTRA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Entra ASA (OSL:ENTRA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ENTRA/revenue/)
-- Entra 2026 filings — annual reports & disclosures : All 229 regulatory filings released by Entra in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/entra/2026/)
+- Reports and presentations - Entra : Vi tilbyr miljøledende og fleksible kontorbygg med sentral beliggenhet og høy kvalitet i de største byene i Norge. (https://www.entra.no/investor-relations/reports-and-presentations)
+- Entra ASA Annual report 2025 : Entra works proactively, engaging tenants well ahead of lease expiries to tailor workspaces to their current and future needs. This long-term perspective supports higher renewal rates and fosters lasting partnerships. (https://www.entra.no/investor-relations/reports-and-presentations/2025/Entra+ASA+Annual+Report+2025.pdf)
+- Entra 2026 filings — annual reports & disclosures : All 237 regulatory filings released by Entra in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/entra/2026/)
+- Entra ASA Income Statement - Investing.com : Analyze the Entra ASA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/entra-asa-income-statement)

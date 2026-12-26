@@ -1,6 +1,6 @@
 # Sats ASA (SATS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 10,000
 - Devise : NOK
-- Capitalisation : 9,177,816,064
-- PER (12 mois) : 17.170818
-- PER (prévu) : 13.397046
-- Cours / valeur comptable : 6.8400908
+- Capitalisation : 9,225,369,600
+- PER (12 mois) : 17.259787
+- PER (prévu) : 13.466461
+- Cours / valeur comptable : 6.8755317
 - Marge nette : 9.8%
 - Marge opérationnelle : 17.7%
 - ROE : 39.8%
 - Dette / capitaux propres (%) : 465.018
 - Liquidité générale : 0.364
-- Rendement du dividende (%) : 2.98
+- Rendement du dividende (%) : 2.97
 - Bêta : 0.808
 - Plus haut 52 sem. : 49.9
 - Plus bas 52 sem. : 38.35
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 32.6% | 24.3% | 22.0% | -28.6% |
 | Croissance du CA | 8.8% | 7.0% | 16.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,324 | 1,442 | 1,483 | 1,428 |
+| Résultat opérationnel | 240 | 318 | 221 | 228 |
+| Résultat net | 133 | 196 | 106 | 121 |
+| Croissance du CA sur un an | 2.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-09
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-28 · Simply Wall St. · SATS (OB:SATS) Stock Sees Q3 Earnings Strength Through Margin Expansion
@@ -67,8 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sats Asa PER - Investing.com : Dec 6, 2026 · Le per de Sats pour les douze derniers mois est de 16,8x. Consulter tendances, graphiques du PER de Sats Asa et plus. (https://fr.investing.com/pro/XOSL:SATS/explorer/pe_ltm)
+- Sats ASA : Performances sectorielles - Gymnases, centres de ... : Comparaison sectorielle Sats ASA Gymnases, centres de fitness et spas (Consommation cyclique) - Performances sectorielles SATS: (https://www.zonebourse.com/cours/action/SATS-ASA-71984982/secteur/)
+- Sats ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sats ASA Gymnases, centres de fitness et spas (Consommation cyclique) - Performances sectorielles 2S0: (https://www.zonebourse.com/cours/action/SATS-ASA-124268103/secteur-notations/)
+- Sats Asa Actions en circulation - Investing.com : Dec 6, 2026 · Le actions en circulation de Sats est de 192,1 millions. Consulter tendances, graphiques du Actions en circulation de Sats Asa et plus. (https://fr.investing.com/pro/XOSL:SATS/explorer/shares_out)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports annuels - SATS : Rapports annuels Téléchargez et consultez les communiqués de presse et autres documents relatifs à nos principales dates d’information financière, ainsi que nos présentations récentes et historiques. (https://www.sats.com.sg/fr/investors/financial-reports/annual-reports)
+- Annual Reports - SATS : Access and download SATS annual reports, financial presentations, and key press releases. Explore historical and recent materials from key financial reporting dates for comprehensive investor insights. (https://www.sats.com.sg/investors/financial-reports/annual-reports)
+- SATS 2026 filings — annual reports & disclosures : All 108 regulatory filings released by SATS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sats/2026/)
+- SATS Annual Report 2025 - SATS ASA: Annual Report… (PDF) : Mar 27, 2026 · SATS ASA was listed on the Oslo Stock Exchange in 2019 and had a market capitalization of NOK 8,270 million at year-end 2025. SATS aims to generate positive value and offer long-term financial returns to its shareholders. (https://financialfilings.com/filings/sats/annual-report/2026/33064655/)

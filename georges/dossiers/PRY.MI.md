@@ -1,6 +1,6 @@
 # Prysmian S.p.A. (PRY.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 34,703
 - Devise : EUR
-- Capitalisation : 30,876,377,088
-- PER (12 mois) : 25.659204
-- PER (prévu) : 15.812283
-- Cours / valeur comptable : 3.6554682
+- Capitalisation : 31,445,112,832
+- PER (12 mois) : 26.131842
+- PER (prévu) : 16.103542
+- Cours / valeur comptable : 3.7228012
 - Marge nette : 5.5%
 - Marge opérationnelle : 6.7%
 - ROE : 16.8%
@@ -57,18 +57,35 @@ Ratios calculés :
 | ROE | 19.6% | 14.3% | 14.0% | 14.1% |
 | Croissance du CA | 15.4% | 10.9% | -4.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 6,417 | 6,021 | 5,218 | 4,966 |
+| Résultat opérationnel | 598 | 452 | 333 | 355 |
+| Résultat net | 408 | 323 | 246 | 248 |
+| Croissance du CA sur un an | 27.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · Simply Wall St. · 3 Energy Infrastructure Stocks With Pricing Power Investors May Be Missing
 - 2026-12-21 · Power Technology · Prysmian secures notice to proceed for Peninsula–Baleares 2 project
 - 2026-12-17 · Power Technology · Prysmian receives Alessandro Volta cable-laying vessel
 - 2026-12-06 · Simply Wall St. · 3 AI Infrastructure Stocks To Watch With Up To 43% Earnings Growth
 - 2026-12-04 · Simply Wall St. · Prysmian (BIT:PRY) Stock Could Be Fully Priced On Cash Flow
-- 2026-11-26 · Power Technology · Prysmian secures notice to proceed on $997m Greek cable projects
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Prysmian Competitors and Alternatives  Craft.co : Prysmian's main competitors include Fujikura, Bekaert, ILJIN Group, Elsewedy Electric, Bahra Electric, Vistance Networks, Nexans, Furukawa Electric Group and Sumitomo Electric. Compare Prysmian to its competitors by revenue, employee growth and other (https://craft.co/prysmian/competitors)
+- Analyse Prysmian S.p.A de la part de marché pour février 2026 : Analyse Prysmian S.p.A de la part de marché pour février 2026 Prysmian has a wide range of products and accessories suitable for construction and infrastructures in any sector. Find out more! (https://www.similarweb.com/fr/company/prysmian.com/)
+- Prysmian SpA Compare against Competitors - Investing.com : Compare Prysmian SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:PRY/compare/ENXTPA:SU,ENXTPA:NEX,DB:LRC,XTRA:PFSE,BIT:WBD,BIT:MAIRE)
+- Prysmian S.p.A. (PRYMY) Stock Competitors & Similar Stocks ...Prysmian Competitors: Complete List & Market LandscapeTop  : Prysmian S.p.A. (PRYMY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. The complete competitive landscape for Prysmian, including NKT, Hellenic Cables, Nexans (https://seekingalpha.com/symbol/PRYMY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Group Results Centre  Prysmian : All data, information and results transmitted to the market in relation to the updated Prysmian's financial performance. Discover more! (https://www.prysmian.com/en/investors/results-centre)
+- Annual Report  Prysmian : Find Prysmian's Annual Reports in this section. Visit prysmian.com and discover more! (https://www.prysmian.com/en/media/media-library/annual-report)
+- Results Centre of the Group  Prysmian : All data, information and results transmitted to the market in relation to the updated Prysmian Group's financial performance. (https://na.prysmian.com/investors/results-centre)
+- Résultats entreprise PRYSMIAN, chiffre d'affaires (CA) et ... : Consultez les données financières de PRYSMIAN PRY MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPRY/)

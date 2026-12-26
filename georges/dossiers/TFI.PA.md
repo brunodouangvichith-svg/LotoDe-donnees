@@ -1,6 +1,6 @@
 # TF1 SA (TFI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 3,036
 - Devise : EUR
-- Capitalisation : 1,379,093,888
-- PER (12 mois) : 13.645834
-- PER (prévu) : 14.757903
-- Cours / valeur comptable : 0.6894737
+- Capitalisation : 1,409,623,552
+- PER (12 mois) : 13.947917
+- PER (prévu) : 15.084604
+- Cours / valeur comptable : 0.7047369
 - Marge nette : 4.7%
 - Marge opérationnelle : 7.7%
 - ROE : 5.4%
 - Dette / capitaux propres (%) : 9.957
 - Liquidité générale : 1.568
-- Rendement du dividende (%) : 9.9
+- Rendement du dividende (%) : 9.41
 - Bêta : 0.688
 - Plus haut 52 sem. : 8.335
 - Plus bas 52 sem. : 5.705
@@ -56,24 +56,32 @@ Ratios calculés :
 | ROE | 7.4% | 10.1% | 9.8% | 9.5% |
 | Croissance du CA | -2.5% | 2.6% | -8.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 461 | 522 | 472 | 699 |
+| Résultat opérationnel | 28 | 61 | 7 | 42 |
+| Résultat net | 20 | 46 | 4 | 30 |
+| Croissance du CA sur un an | -7.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Groupe TF1  Similarweb : Voir les performances de Groupe TF1 en mai 2024, analyser l'état des actions et la situation financière de Groupe TF1, découvrir les principaux concurrents de Groupe TF1, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-tf1.fr/)
 - Television Francaise TF1 (TFI) Comparaison des Concurrents ... : Television Francaise TF1 (TFI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/television-francaise-tf1-TFI/concurrents)
+- Analyse & Aperçu des parts de marché de Groupe TF1  Similarweb : Voir les performances de Groupe TF1 en mai 2024, analyser l'état des actions et la situation financière de Groupe TF1, découvrir les principaux concurrents de Groupe TF1, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-tf1.fr/)
 - Concurrents de tf1.fr - Top sites comme tf1.fr  Similarweb : m6.fr se classe au quatrième rang des sites les plus similaires à tf1.fr et canalplus.com occupe la cinquième place en novembre 2026. Les cinq autres concurrents du top 10 sont tf1info.fr, youtube.com, primevideo.com, netflix.com et bfmtv.com. (https://www.similarweb.com/fr/website/tf1.fr/competitors/)
-- TF1 : analyse, chiffres clés et valorisation : 22 hours ago · TF1 : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900.html)
+- TF1 : analyse, chiffres clés et valorisation : 2 days ago · TF1 : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900.html)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats & Publications  Investisseurs - Groupe TF1 : Jul 24, 2026 · Le groupe TF1 met à votre disposition une information financière de qualité et la plus complète possible. Vous trouverez dans cette rubrique nos documents liés à nos résultats financiers : nos communiqués, présentations et rapports fin (https://groupe-tf1.fr/fr/investisseurs/resultat-et-publication)
-- Rapport financiers  Groupe TF1 : actualités, communiqués ... : Groupe TF1 - Communiqués, actualité financière, résultats, rapports, documents de référence, informations réglementées, chiffres clés, capital, assemblée ... (https://groupe-tf1.fr/fr/investisseurs/resultats-et-publications/rapports-annuels)
-- Comptes et résultats TF1 : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de TF1 : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900-comptes.html)
-- CP TF1 Résultats FY 2025 - Groupe Bouygues : Résultats annuels Le chiffre d’affaires consolidé du groupe TF1 s’élève à 2 297 millions d’euros en 2025, en retrait de 2,5% sur un an, et quasi-stable à périmètre et change constants (-0,8%). (https://www.bouygues.com/app/uploads/2026/02/cp-tf1-resultats-fy25.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Sporting Clube de Portugal - Futebol, SAD (SCP.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,13 +54,17 @@ Ratios calculés :
 | ROE | 46.0% | n/d | 57.6% | 283.2% |
 | Croissance du CA | 26.7% | 44.6% | 32.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
@@ -68,4 +72,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Official website of Sporting Clube de Portugal : Nesta área pode consultar informação de natureza institucional. Consulte os relatórios e contas dos anos mais recentes, bem como mais informação de natureza financeira, mas também jurídica. Se necessitar de mais algum documento, ou de esclarecimentos (https://www.sporting.pt/en/node/990)
+- Site oficial do Sporting Clube de Portugal : Prestação de Contas Anuais Título Data Sporting Clube de Portugal - Futebol, SAD informa sobre: Relatório e Contas 2025/2026 - Versão ESEF 22-09-2026 A Sporting Clube de Portugal - Futebol, SAD informa sobre: Relatório e Contas 2025/2026 - versão não (https://www.sporting.pt/pt/node/31266)
+- Sporting Clube de Portugal - Futebol Investor Relations ... : Jun 30, 2026 · Sporting Clube de Portugal - Futebol Sporting Clube de Portugal - Futebol, commonly known as Sporting CP, is the professional football department of the multi-sport club Sporting Clube de Portugal. Investor relations documents and fili (https://financialfilings.com/companies/sporting-clube-de-portugal-futebol/)
+- ELI:SPSO Financials  Sporting - Investing.com : Explore the ELI:SPSO financials. Find the Sporting Clube financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/sporting-clube-de-portugal-financial-summary)

@@ -1,6 +1,6 @@
 # Nexi S.p.A. (NEXI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 9,595
 - Devise : EUR
-- Capitalisation : 5,285,793,792
-- PER (prévu) : 6.8101664
-- Cours / valeur comptable : 0.77716357
+- Capitalisation : 5,245,848,064
+- PER (prévu) : 6.7587004
+- Cours / valeur comptable : 0.7712904
 - Marge nette : -53.0%
 - Marge opérationnelle : 12.9%
 - ROE : -38.6%
 - Dette / capitaux propres (%) : 86.669
 - Liquidité générale : 1.004
-- Rendement du dividende (%) : 7.11
+- Rendement du dividende (%) : 6.72
 - Bêta : 1.054
 - Plus haut 52 sem. : 4.73
 - Plus bas 52 sem. : 2.643
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -47.8% | 1.5% | -8.9% | 1.1% |
 | Croissance du CA | 2.7% | 5.1% | 9.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Digital Euro Could Reprice Nexi Stock And European Payments Shares
@@ -70,4 +76,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results and Presentations  Nexi : Easily browse the complete archive of Nexi financial results presentations organized in chronological order. Learn more about Nexigroup.com. (https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-results/)
+- Report and Financial Statements  Nexi : Jun 30, 2024 · Browse the complete archive of financial statements and reports to examine the growth of the Nexi Group. Read the details on Nexigroup.com. (https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-statements/)
+- Nexi SpA (NEXI.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Nexi SpA (NEXI.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/nexi-mi/annual-report/)
+- Nexi S.p.A. (NEXPF) Financials - The Wall Street Journal : Nov 25, 2026 · View the latest Nexi S.p.A. (NEXPF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/nexpf/financials/income-statement/annual)

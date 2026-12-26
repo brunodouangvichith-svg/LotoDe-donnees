@@ -1,6 +1,6 @@
 # Ascopiave S.p.A. (ASC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 750
 - Devise : EUR
-- Capitalisation : 625,505,408
-- PER (12 mois) : 17.0
-- PER (prévu) : 15.750178
-- Cours / valeur comptable : 0.69371104
+- Capitalisation : 627,669,824
+- PER (12 mois) : 17.058825
+- PER (prévu) : 15.804677
+- Cours / valeur comptable : 0.69611144
 - Marge nette : 13.3%
 - Marge opérationnelle : 37.6%
 - ROE : 4.2%
 - Dette / capitaux propres (%) : 76.194
 - Liquidité générale : 0.59
-- Rendement du dividende (%) : 5.57
+- Rendement du dividende (%) : 5.52
 - Bêta : 0.832
 - Plus haut 52 sem. : 3.95
 - Plus bas 52 sem. : 2.59
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 9.5% | 4.2% | 4.3% | 3.8% |
 | Croissance du CA | 19.2% | 13.4% | 10.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 75 | 78 | 71 | 60 |
+| Résultat opérationnel | 25 | 24 | 11 | 21 |
+| Résultat net | 12 | 7 | 7 | 11 |
+| Croissance du CA sur un an | -1.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-16 · Simply Wall St. · 3 European Gas Stocks Investors Should Watch As Energy Costs Stay High
@@ -65,13 +76,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Ascopiave (ASC) Comparaison des Concurrents Déclarés ... : Ascopiave (ASC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ASC/concurrents)
-- Ascopiave SpA, ASC:MIL profile - FT.com - Financial Times : 1 day ago · Ascopiave SpA is an Italy-based company engaged in the utilities sector. The Company is primarily active in the distribution and sale of natural gas. Ascopiave SpA is also involved in the... (https://markets.ft.com/data/equities/tearsheet/profile?s=ASC:MIL)
-- Gruppo Ascopiave: distribuzione gas naturale ed energia : Sep 23, 2026 · Azienda del Nord Est distributrice di gas metano naturale, partecipata da 91 comuni e con partecipazioni in altre 16 aziende del settore energia. (https://www.gruppoascopiave.it/)
-- ASC Stock Price (XMIL) & Analyst Rating  MorningstarAscopiave - Annual Reports - CompaniesMarketCap.comAscopiave S p A : : 1 day ago · Ascopiave SpA is an Italy-based company engaged in the utility sector. It operates mainly in the field of natural gas distribution through its natural gas and LPG distribution networks across... Ascopiave S.p.A. is an Italian gas utility  (https://www.morningstar.com/stocks/xmil/asc/quote)
+- Ascopiave S.p.A. (ASCOF) Stock Competitors & Similar Stocks ... : Ascopiave S.p.A. (ASCOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ASCOF/peers/comparison)
+- Compare Ascopiave S.p.A. (ASC) vs. Competitors - TipRanks : Find Ascopiave S.p.A. Stock competitors. Compare other Stocks that are similar to ASC in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:asc/similar-stocks)
+- Ascopiave SpA Peers & Key Competitors - GlobalData : Ascopiave SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/ascopiave-spa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Bilanci annuali - Ascopiave Group : Mar 31, 2026 · Explore Ascopiave Group's annual reports and financial data for comprehensive insights into the company's performance and achievements. (https://www.gruppoascopiave.it/en/investor-relations/financial-data/annual-reports)
-- Financial data - Ascopiave Group : Mar 9, 2026 · Financial data of Ascopiave Group, company owned by 91 municipalities and active in the energy sector in the North East (Italy) and expanding all over the country. (https://www.gruppoascopiave.it/en/investor-relations/financial-data)
-- Ascopiave 2026 filings — annual reports & disclosures : All 108 regulatory filings released by Ascopiave in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ascopiave/2026/)
+- Ascopiave - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports de durabilité (https://companiesmarketcap.com/fr/ascopiave-spa/rapports-annuels/)
 - Ascopiave SpA (ASC.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Ascopiave SpA (ASC.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/asc-mi/annual-report/)
+- Résultats entreprise ASCOPIAVE, chiffre d'affaires (CA) et ... : Consultez les données financières de ASCOPIAVE ASC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gASC/)

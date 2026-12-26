@@ -1,6 +1,6 @@
 # Capital Tankers Corp. (CAPT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,14 +8,14 @@
 - Industrie : Marine Shipping
 - Pays : Greece
 - Devise : NOK
-- Capitalisation : 25,134,206,976
-- PER (12 mois) : 34.30657
-- PER (prévu) : 6.1328177
-- Cours / valeur comptable : 1.2598195
+- Capitalisation : 25,385,549,824
+- PER (12 mois) : 34.649635
+- PER (prévu) : 6.194146
+- Cours / valeur comptable : 1.2724178
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Dette / capitaux propres (%) : 32.611
-- Rendement du dividende (%) : 3.83
+- Rendement du dividende (%) : 3.69
 - Plus haut 52 sem. : 215.95
 - Plus bas 52 sem. : 113.0
 
@@ -51,6 +51,14 @@ Ratios calculés :
 | ROE | 4.2% | 0.0% | n/d |
 | Croissance du CA | 89.6% | -24.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 |
+|---|---|---|---|
+| Chiffre d'affaires | 189 | 149 | 35 |
+| Résultat opérationnel | n/d | 93 | 22 |
+| Résultat net | n/d | 93 | 23 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-04 · GuruFocus.com · Capital Tankers Corp (CPTKF) (Q3 2026) Earnings Call Highlights: $577 Million Embedded Value ...
@@ -58,11 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Presentations  Capital Tankers Corp. : Jan 9, 2026 · b.gallagher@capitalmaritime.com +44 770 368 4996 Address Capital Building, 3, Iasonos Street, 18537 Piraeus, Greece Telephone +30 210 4584900 Follow us (https://www.capitaltankers.com/presentations)
-- Capital Tankers Corp. 2026 filings — annual reports ... : Nov 30, 2026 · All 55 regulatory filings released by Capital Tankers Corp. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/capital-tankers-corp/2026/)
-- CPTKF  Capital Tankers Corp. Financial Statements - WSJ : Capital Tankers Corp. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CPTKF financial statements in full. (https://www.wsj.com/market-data/quotes/CPTKF/financials)
-- Capital Tankers Corp. (CPTKF) Financials - The Wall Street ... : Dec 14, 2026 · View the latest Capital Tankers Corp. (CPTKF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/cptkf/financials/income-statement/annual)
+- Capital Tankers Corp. (CPTKF) Stock Financials: Annual Income ... : Oct 20, 2026 · Get Capital Tankers Corp. (CPTKF) income statement. Up to 10 years of financial statements. Quarterly or annual. View as % YoY growth or as % of revenue. (https://seekingalpha.com/symbol/CPTKF/income-statement)
+- CPTKF  Capital Tankers Corp. Annual Income Statement - WSJ : Capital Tankers Corp. annual income statement. View CPTKF financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/CPTKF/financials/annual/income-statement)
+- Financial Calendar  Capital Tankers Corp. : Financial Calendar Upcoming Events Capital Tankers Corp. Results Announcement Q4 /FY 2026 March 2, 2027 1:27 PM CET Add to Outlook Add to Google Calendar (https://www.capitaltankers.com/financial-calendar)
+- OL:CAPT Financials  Capital Tankers Corp - Investing.com : Explore the OL:CAPT financials. Find the Capital Tankers financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/capital-tankers-corp-financial-summary)

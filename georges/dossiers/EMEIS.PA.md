@@ -1,6 +1,6 @@
 # emeis Société anonyme (EMEIS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 84,600
 - Devise : EUR
-- Capitalisation : 1,858,266,624
-- PER (prévu) : 57.75
-- Cours / valeur comptable : 1.3710827
+- Capitalisation : 1,842,177,664
+- PER (prévu) : 57.25
+- Cours / valeur comptable : 1.3592118
 - Marge nette : -3.4%
 - Marge opérationnelle : 4.3%
 - ROE : -10.6%
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -21.2% | -23.9% | 71.8% | 268.2% |
 | Croissance du CA | 4.6% | 8.4% | 11.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · emeis (ENXTPA:EMEIS) Stock Looks About Right On Sales Today
@@ -66,7 +72,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Emeis — Wikipédia : Ancien logo. Emeis (graphié « emeis »), anciennement nommé Orpea, est un groupe français fondé en 1989. L'entreprise couvre cinq métiers liés aux soins à la personne avec les cliniques psychiatriques, les cliniques de soins médicaux et de réadaptatio (https://fr.wikipedia.org/wiki/Emeis)
+- Emeis SA (EMEIS) Publicly Disclosed Competitors Comparison ... : Emeis SA (EMEIS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EMEIS/competitors)
 - Emeis SA (EMEIS) Comparaison des Concurrents Déclarés ... : La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités commerciales. Si les sociétés comparables (pairs) sont utiles po (https://fr.advfn.com/bourses/EURONEXT/emeis-EMEIS/concurrents)
 - emeis Société anonyme (ORPEF) Stock Competitors & Similar ... : emeis Société anonyme (ORPEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ORPEF/peers/comparison)
 - Analyse & Aperçu des parts de marché de emeis  Similarweb : Voir les performances de emeis en avril 2026, analyser l'état des actions et la situation financière de emeis, découvrir les principaux concurrents de emeis, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/emeis.be/)
@@ -74,6 +80,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Résultats et présentations - emeis.com : Documents complémentaires Chiffre d’affaires et activité à fin mars 2026 : Une dynamique de redressement qui se poursuit au premier trimestre 06-05-2026 results.documents.download (PDF, 0.95 Mo) (https://www.emeis.com/fr/investisseurs-actionnaires/informations-financieres-publications/resultats-presentations)
-- Société EMEÏS (884394362) : Chiffre d'affaires, statuts ... : Jun 19, 2020 · La prise de participations directes ou indirectes de la société, par tous moyens, dans toutes entreprises ou sociétés, notamment par voie de création de sociétés nouvelles, d'apport, commandite, souscription ou rachat de titres ou droi (https://www.pappers.fr/entreprise/emeis-884394362)
-- Résultats entreprise EMEIS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de EMEIS EMEIS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPEMEIS/)
 - Emeis : comptes, chiffre d'affaires, résultat net et bilan : May 12, 2026 · Retrouvez les comptes consolidés IFRS d'Emeis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/emeis-FR001400NLM4-comptes.html)
+- Société EMEIS (401251566) : Chiffre d'affaires, statuts ... : EMEIS à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/emeis-401251566)
+- Résultats entreprise EMEIS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de EMEIS EMEIS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPEMEIS/)

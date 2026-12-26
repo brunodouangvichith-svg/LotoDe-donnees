@@ -1,6 +1,6 @@
 # MARR S.p.A. (MARR.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 1,856
 - Devise : EUR
-- Capitalisation : 329,236,288
-- PER (12 mois) : 17.699999
-- PER (prévu) : 11.239522
-- Cours / valeur comptable : 1.0697018
+- Capitalisation : 350,317,344
+- PER (12 mois) : 18.833332
+- PER (prévu) : 11.95919
+- Cours / valeur comptable : 1.1381949
 - Marge nette : 0.9%
 - Marge opérationnelle : 2.3%
 - ROE : 5.8%
 - Dette / capitaux propres (%) : 190.005
 - Liquidité générale : 1.473
-- Rendement du dividende (%) : 9.09
+- Rendement du dividende (%) : 8.32
 - Bêta : 0.842
 - Plus haut 52 sem. : 9.69
 - Plus bas 52 sem. : 4.73
@@ -57,17 +57,28 @@ Ratios calculés :
 | ROE | 9.4% | 12.4% | 13.3% | 7.8% |
 | Croissance du CA | 1.9% | 0.1% | 8.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | n/d | 2,072 |
+| Résultat opérationnel | 27 | 19 | -3 | 10 |
+| Résultat net | 14 | 10 | -7 | 1 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-12
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Marr Alternatives, Competitors - CB Insights : Explore Marr's alternatives and competitors. Cremeitalia Cremeitalia specializes in dairy products, focusing on a range of Italian cheeses. The company offers various cheeses including mozzarella, ricotta, and cream cheese, along with cheese dips and (https://www.cbinsights.com/company/marr-spa/alternatives-competitors)
+- Concurrents de marr.it - Top sites comme marr.it  Similarweb : campbells.com.au se classe au quatrième rang des sites les plus similaires à marr.it et tropicanawholesale.com occupe la cinquième place en octobre 2026. Les cinq autres concurrents du top 10 sont globalresourcesdirect.com, dgfs-butik.dk, kayco.com,  (https://www.similarweb.com/fr/website/marr.it/competitors/)
+- MARR’s Competitors, Revenue, Number of Employees, Funding ... : MARR’s Profile, Revenue and Employees. MARR is an Italy-based foodservice firm that distributes fresh, dried, and frozen food products to restaurants, hotels, and canteens. MARR’s primary competitors include Sligro, Nippon Meat Packers, Ki Group and  (https://www.owler.com/company/marr)
+- Marr SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Marr SpA key competitors and market peers. (https://www.globaldata.com/company-profile/marr-spa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- MARR S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 13, 2026 · Le chiffre d'affaires s'établit à 2 127,42 millions d'euros, comparativement aux 2 097,96 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/marr-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d188f025)
-- Résultats entreprise MARR, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MARR MARR MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMARR/)
-- MARR - Marr SpA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Marr SpA (MARR:XMIL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xmil/marr/financials)
-- MARR S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports de durabilité (https://companiesmarketcap.com/fr/marr/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

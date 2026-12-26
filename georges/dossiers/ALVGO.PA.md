@@ -1,6 +1,6 @@
 # Vogo SA (ALVGO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 71
 - Devise : EUR
-- Capitalisation : 15,033,362
-- PER (prévu) : -5.0
-- Cours / valeur comptable : 1.7664024
+- Capitalisation : 18,224,116
+- PER (prévu) : -6.0612245
+- Cours / valeur comptable : 2.1413124
 - Marge nette : -11.6%
 - Marge opérationnelle : -11.8%
 - ROE : -17.1%
@@ -19,7 +19,7 @@
 - Liquidité générale : 1.808
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.196
-- Plus haut 52 sem. : 2.71
+- Plus haut 52 sem. : 2.97
 - Plus bas 52 sem. : 1.51
 
 ## Activité (Yahoo Finance)
@@ -56,20 +56,21 @@ Ratios calculés :
 | ROE | -26.6% | -14.6% | -24.8% | -21.8% |
 | Croissance du CA | 5.6% | 10.3% | -19.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Vogo SA (ALVGO) Peers & Similar Stocks Comparison  ADVFN : Vogo SA (ALVGO) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALVGO/peers-comparison)
-- Espace investisseurs  VOGO : Nov 30, 2018 · Espace investisseurs Retrouvez les résultats financiers du Groupe VOGO, ainsi que les dernières informations réglementaires. L’année 2026 s’annonce comme une étape clé pour VOGO, marquée par une forte dynamique d’innovation, une activi (https://www.vogo-group.com/espace-investisseur/)
-- VOGO - 2025 Company Profile, Funding & Competitors - Tracxn : Sep 3, 2025 · VOGO is a funded company based in South Korea, founded in 2019. It operates as a Retail platform offering multi category products. The company has 12013 active competitors, including 276 funded and 212 that have exited. Its top competit (https://tracxn.com/d/companies/vogo/__tympwSPMlpMtz-fncvXQO11hzLRU1YQ-Y18koosa5aY)
-- Vogo SA (EPA:ALVGO) Stock Price, Chart & NewsVogo : secteur d’activité, comparables et performances ...VOGO Cours Action : 4 days ago · Get the latest Vogo SA (EPA:ALVGO) stock price quote with financials, statistics, dividends, charts, historical data and more. Vogo et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteu (https://stockanalysis.com/quote/epa/ALVGO/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Vogo : chiffre d'affaires, résultat net ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Vogo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vogo-FR0011532225-comptes.html)
-- Résultats Annuels 2024 : Progression du chiffre d’affaires (+10%) : Poursuite de la dynamique commerciale et nouvelle amélioration des résultats VOGO (ISIN : FR0011532225 - ALVGO) annonce la publication de ses résultats annuels au 31 décembre 2024, arrêtés par le Conseil d’Administration le 15 avril 2025. (https://www.vogo-group.com/wp-content/uploads/2025/04/VOGO-CP-RA2024-FR.pdf)
-- Résultats semestriels 2026 R - vogo-group.com : Une solide dynamique commerciale portée par le Sport et l’Industrie Sur le premier semestre 2026, le chiffre d’affaires de VOGO atteint 6,1 M€, en progression de +15% par rapport au premier semestre 2025. Cette évolution confirme l’accélération de la (https://www.vogo-group.com/wp-content/uploads/2026/10/VOGO-CP-RS2026-FR.pdf)
-- Société VOGO (793342866) : Chiffre d'affaires, statuts ... : Les demandes motivées d’inscription de points ou de projets de résolutions à l’ordre du jour par les actionnaires remplissant les conditions légales et réglementaires en vigueur, ou du Comité Social et Economique, doivent être adressées au siège soci (https://www.pappers.fr/entreprise/vogo-793342866)
+- VOGO (EPA:ALVGO)  VOGO : Résultats Annuels 2025. : April 16, 2026 - Sur l’exercice, le Groupe a enregistré un chiffre d’affaires de 11,2 M€, en croissance de 6%, porté par un second semestre… 
+- Vogo : des perspectives favorables malgré une perte de 1,6 ME en 2024 : April 16, 2025 - Ainsi, le chiffre d'affaires de Vogo atteint 10,6 millions d'euros, en croissance de +10% par rapport à l'année 2023. 
+- VOGO (EPA:ALVGO)  VOGO : Résultats Annuels 2024 : Progression du chiffre d’affaires (+10%). Forte augmentation des reven : December 9, 2025 - Résultats Annuels 2024 : Progression du chiffre d’affaires (+10%) · Forte augmentation des revenus récurrents (+39%) 
+- VOGO : Résultats Annuels 2024  Zonebourse : April 16, 2025 - Chiffre d'affaires · 9 616 · 10 603 · +10% · Il s'élève à 456 K€ (contre -557 K€ en 2023). 

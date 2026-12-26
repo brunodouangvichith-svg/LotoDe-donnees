@@ -1,6 +1,6 @@
 # Paratus Energy Services Ltd. (PLSV.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Bermuda
 - Effectif : 435
 - Devise : NOK
-- Capitalisation : 8,527,316,992
-- PER (12 mois) : 14.200542
-- PER (prévu) : 9.1837635
-- Cours / valeur comptable : 11.877667
+- Capitalisation : 8,397,128,704
+- PER (12 mois) : 13.983739
+- PER (prévu) : 9.043553
+- Cours / valeur comptable : 11.696328
 - Marge nette : 35.8%
 - Marge opérationnelle : 26.5%
 - ROE : 67.0%
 - Dette / capitaux propres (%) : 773.012
 - Liquidité générale : 7.588
-- Rendement du dividende (%) : 16.21
+- Rendement du dividende (%) : 16.14
 - Bêta : 0.589
 - Plus haut 52 sem. : 54.0
 - Plus bas 52 sem. : 41.34
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 48.0% | 12.3% | -10.6% | -15.4% |
 | Croissance du CA | -28.4% | 28.2% | 12.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | n/d | 33 |
+| Résultat opérationnel | n/d | -2 | -2 | 6 |
+| Résultat net | n/d | 4 | 14 | 20 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-30 · Simply Wall St. · CFO Change Could Recast The Case For 2020 Bulkers Stock
@@ -66,11 +77,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Paratus Energy Services Ltd.: Valuation Ratios, Analysts ... : 6 days ago · Find analyst estimates regarding the valuation of Paratus Energy Services Ltd.. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/PARATUS-ENERGY-SERVICES-L-171869488/valuation/)
 - Paratus Energy Services Ltd. : Comparaison Sectorielle de la ... : Comparaison sectorielle Paratus Energy Services Ltd. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles PLSV: (https://www.zonebourse.com/cours/action/PARATUS-ENERGY-SERVICES-L-171869488/secteur-valorisation/)
-- Secteur Paratus Energy Services Ltd. - Zonebourse.com : Services financiers aux entreprises - Autres Bourse Actions Action PLSV Secteur Paratus Energy Services Ltd. (https://www.zonebourse.com/cours/action/PARATUS-ENERGY-SERVICES-L-171869488/secteur/)
-- Paratus Energy Services Ltd. Research & Ratings - Barron's : 4 days ago · Paratus Energy Services Ltd. research and ratings by Barron's. View PLSV revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/plsv/research-ratings?countrycode=no)
+- Secteur Paratus Energy Services Ltd. - Zonebourse.com : Comparaison sectorielle Paratus Energy Services Ltd. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles PLSV: (https://www.zonebourse.com/cours/action/PARATUS-ENERGY-SERVICES-L-171869488/secteur/)
+- Paratus Energy Services Ltd., PLSV:OSL profile - FT.com : 3 days ago · Paratus Energy Services Ltd. is a Bermuda-based investment holding company with a 50% joint venture interest in Seagems. Seagems is a subsea services company that owns and operates a fleet of six multi-purpose pipe-laying support vessels (https://markets.ft.com/data/equities/tearsheet/profile?s=PLSV:OSL)
+- Paratus Energy Services Ltd  PLSV  Stock : 3 days ago · Paratus Energy Services Ltd PLSV Stock: Get the latest price, growth trends, performance insights, and sustainability analysis to make informed investment decisions. (https://global.morningstar.com/en-nd/investments/stocks/0P0001T8EC/quote)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor relations - Paratus Energy : Apr 30, 2026 · Paratus Energy Services Ltd. Announces Cash Tender Offer for up to $17,607,991 Senior Secured Notes due 2026 Paratus Energy Services Ltd – Secondary Sale of Shares in Archer Limited Completed (https://www.paratus-energy.com/investor-relations)
+- Paratus Energy: Publication of the 2025 Annual Report : The Paratus Group is primarily comprised of its ownership of Fontis Energy and a 50/50 JV interest in Seagems. Fontis Energy is an offshore drilling company with a fleet of five high -specification jack-up rigs in Mexico. Seagems is a leading subsea  (https://www.paratus-energy.com/news/paratus-energy-publication-of-the-2025-annual-report)
+- Paratus Energy Services Ltd. 2026 filings — annual reports ... : All 65 regulatory filings released by Paratus Energy Services Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/paratus-energy-services-ltd/2026/)
+- PLSVF  Paratus Energy Services Ltd. Financial Statements - WSJParatus Energy Services (OSL:PLSV) Financials OverviewPARA : Paratus Energy Services Ltd. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View PLSVF financial statements in full. 3 days ago · Financials overview for Paratus Energy Services (OSL:PLSV) with charts and tables  (https://www.wsj.com/market-data/quotes/PLSVF/financials)

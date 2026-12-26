@@ -1,6 +1,6 @@
 # Unilever PLC (UNA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : United Kingdom
 - Effectif : 93,731
 - Devise : EUR
-- Capitalisation : 130,666,356,736
-- PER (12 mois) : 14.311321
-- PER (prévu) : 17.450771
-- Cours / valeur comptable : 8.068076
+- Capitalisation : 131,829,178,368
+- PER (12 mois) : 14.438681
+- PER (prévu) : 17.60607
+- Cours / valeur comptable : 8.139875
 - Marge nette : 18.3%
 - Marge opérationnelle : 20.0%
 - ROE : 31.9%
 - Dette / capitaux propres (%) : 175.397
 - Liquidité générale : 0.74
-- Rendement du dividende (%) : 3.12
+- Rendement du dividende (%) : 3.05
 - Bêta : 0.45
 - Plus haut 52 sem. : 63.39
 - Plus bas 52 sem. : 46.97
@@ -57,24 +57,27 @@ Ratios calculés :
 | ROE | 61.0% | 28.7% | 35.8% | 40.2% |
 | Croissance du CA | -3.8% | 1.5% | -14.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 24/7 Wall St. · McCormick Stock Hasn’t Had a Year This Bad Since Nixon Resigned
 - 2026-12-19 · Simply Wall St. · What Does Unilever (LSE:ULVR) Food Exit Mean For Its Gen Z Beauty Push?
 - 2026-12-18 · Reuters · UK dealmaking at highest since 2021 on multibillion-dollar foreign takeovers
 - 2026-12-18 · TIKR · Better Dividend Stock for Retirees: McCormick vs. A. O. Smith
 - 2026-12-17 · Fortune · Unilever’s $44.8 billion gamble: The consumer goods giant is betting on Gen Z’s beauty habits and shedding its food business
-- 2026-12-17 · Marketing Dive · How household cleaning brand Blueland is taking on Unilever, Clorox
 
 ## Recherche web : secteur et parts de marché
 
-- Unilever Plc Market share relative to its competitors, as of ... : 5 days ago · Market share of Unilever Plc relative to its competitors is part of the product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships such as partners and joint ventures. (https://csimarket.com/stocks/competitionSEG2.php?code=ULVR)
-- Top 18 Unilever Competitors: Full FMCG Rival Analysis : Aug 19, 2026 · Discover 18 major Unilever competitors—from P&G to Kao—with verified revenues, key brand battles & strategies shaping global FMCG. (https://thebrandhopper.com/brand/top-unilever-competitors-fmcg-market-analysis/)
-- Top 19 Unilever Competitors & Alternatives in 2026 - Marketing91 : Nov 27, 2024 · Unilever is a British-Dutch multinational consumer goods company that produces and sells a wide range of products, including foods, beverages, cleaning agents, and personal care products, in over 190 countries worldwide. In this articl (https://www.marketing91.com/unilever-competitors/)
-- Unilever (UL) Competitors & Peer Comparison  Macroaxis : 5 days ago · Which stocks compete with Unilever PLC ADR (UL)? Henkel, Church & Dwight and Clorox, measured against Unilever on scale, margins and co-movement. (https://www.macroaxis.com/competition/UL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report and Accounts 2025 - Unilever : Explore Unilever’s Annual Report and Accounts 2025, including financial results, strategic progress, sustainability updates and investor insights. (https://www.unilever.com/investors/annual-report-and-accounts/)
-- Comptes et résultats Unilever : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Unilever : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/unilever-GB00BVZK7T90-comptes.html)
-- Unilever PLC publie ses résultats annuels pour l'exercice ... : Feb 12, 2026 · Unilever PLC a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 50,503 millions ... (https://www.zonebourse.com/actualite-bourse/unilever-plc-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ad2df8ffe2d)
+- Comptes et résultats Unilever : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Unilever : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/unilever-GB00BVZK7T90-comptes.html)
 - Résultats entreprise UNILEVER, chiffre d'affaires (CA) et ... : Consultez les données financières de UNILEVER ULVR LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uULVR.L/)
+- Unilever PLC publie ses résultats annuels pour l'exercice ... : Feb 12, 2026 · Unilever PLC a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 50,503 millions ... (https://www.zonebourse.com/actualite-bourse/unilever-plc-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ad2df8ffe2d)

@@ -1,6 +1,6 @@
 # Bohus ASA (BOHUS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 1,300
 - Devise : NOK
-- Capitalisation : 4,332,520,960
-- PER (12 mois) : 13.141994
-- PER (prévu) : 11.9015045
-- Cours / valeur comptable : 3.8794255
+- Capitalisation : 4,342,480,896
+- PER (12 mois) : 13.172205
+- PER (prévu) : 11.9288645
+- Cours / valeur comptable : 3.8883436
 - Marge nette : 6.2%
 - Marge opérationnelle : 10.9%
 - Dette / capitaux propres (%) : 157.418
 - Liquidité générale : 0.6
 - Rendement du dividende (%) : 0.0
-- Plus haut 52 sem. : 44.1
+- Plus haut 52 sem. : 44.2
 - Plus bas 52 sem. : 32.06
 
 ## Activité (Yahoo Finance)
@@ -55,20 +55,26 @@ Ratios calculés :
 | ROE | 15.3% | 23.6% | 21.5% | n/d |
 | Croissance du CA | 105.2% | 8.6% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,030 | 962 | 868 | 1,566 |
+| Résultat opérationnel | 134 | 124 | 55 | 262 |
+| Résultat net | 80 | 71 | 20 | 155 |
+| Croissance du CA sur un an | 19.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Bohus ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Bohus ASA Commerce de gros mobilier de maison (Consommation cyclique) - Performances sectorielles BOHUS O:STO (https://www.zonebourse.com/cours/action/BOHUS-ASA-210934331/secteur-valorisation/)
-- Bohus ASA : Comparaison Sectorielle (Commerce de gros ... : Comparaison sectorielle Bohus ASA Commerce de gros mobilier de maison (Consommation cyclique) - Performances sectorielles BOHUS O:STO (https://www.zonebourse.com/cours/action/BOHUS-ASA-210934331/secteur-consensus/)
-- Bohus ASA : Comparaison sectorielle par Notation ... : Oct 7, 2026 · Comparaison sectorielle Bohus ASA Commerce de gros mobilier de maison (Consommation cyclique) - Performances sectorielles BOHUS: (https://ch.zonebourse.com/cours/action/BOHUS-ASA-209852293/secteur-notations/)
-- Bohus - 2025 Company Profile & Competitors - Tracxn : Jul 29, 2025 · Bohus - About the company Bohus is an unfunded company based in Oslo (Norway), founded in 1976. It operates as an Offline chain of retail stores selling furniture and other household products. Bohus has not raised any funding yet. The  (https://tracxn.com/d/companies/bohus/__KjTZf_BALskxCR_pguuRvyjIbQgLslextJXCwBPT9i4)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Bohus ASA 2026 filings — annual reports & disclosures : Oct 8, 2026 · All 22 regulatory filings released by Bohus ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bohus-asa/2026/)
-- Bohus Investor Relations  Norway's Largest mid-market ... : Get to know Bohus, Norway’s largest mid-market furniture retail chain. Here you will find our financial reports, presentations, company announcements and key information on strategy, performance and governance. (https://www.bohusasa.com/)
+- BOHUS.NO  Bohus ASA Financial Statements - WSJ : Bohus ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BOHUS.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/BOHUS/financials)
 - Bohus ASA Investor Relations — Annual Reports & Filings ... : Sep 30, 2026 · Bohus ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/bohus-asa/)
-- BOHUS NORGE AS - 928601110 - Finance Info : Detailed yearly finacials for BOHUS NORGE AS, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more. (https://yra.no/en/company/928601110/finances)
+- Bohus ASA (OSL:BOHUS) Income Statement - Stock Analysis : Dec 31, 2023 · Detailed annual and quarterly income statement for Bohus ASA (OSL:BOHUS). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/osl/BOHUS/financials/income-statement/)

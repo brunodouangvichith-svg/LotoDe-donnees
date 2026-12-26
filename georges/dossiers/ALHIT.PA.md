@@ -1,6 +1,6 @@
 # HITECHPROS Société anonyme (ALHIT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 18
 - Devise : EUR
-- Capitalisation : 18,108,332
-- PER (12 mois) : 12.24719
-- Cours / valeur comptable : 4.0355425
+- Capitalisation : 18,440,598
+- PER (12 mois) : 12.47191
+- Cours / valeur comptable : 4.109589
 - Marge nette : 5.7%
 - Marge opérationnelle : 5.9%
 - ROE : 32.5%
 - Dette / capitaux propres (%) : 11.482
 - Liquidité générale : 1.339
-- Rendement du dividende (%) : 8.26
+- Rendement du dividende (%) : 8.11
 - Bêta : 0.234
 - Plus haut 52 sem. : 15.5
 - Plus bas 52 sem. : 10.8
@@ -53,20 +53,21 @@ Ratios calculés :
 | ROE | 29.9% | 33.4% | 39.5% | 39.5% |
 | Croissance du CA | -2.8% | -11.3% | 12.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Hitechpros — Wikipédia : Un nouveau service est lancé durant la même année, il s'agit de Hitechpros.biz qui est une place de marché dédiée aux rapprochements des sociétés spécialisées dans le secteur informatique par le dépôt d'annonces de cession ou d' acquisition 7. (https://fr.wikipedia.org/wiki/Hitechpros)
-- La communauté IT la plus importante de France HiTechPros : La plus importante communauté IT de France HiTechPros pour ESN, freelances, centres de formation, éditeurs de logiciels et clients finaux. (https://www.hitechpros.com/)
-- Hitechpros: Actionnaires Dirigeants et Profil Société  ALHIT ... : A l'instar d'un site de rencontres, Hitechpros établit le contact entre l'ensemble des acteurs du marché des services informatiques : les directions informatiques, les Sociétés de Services en... (https://www.zonebourse.com/cours/action/HITECHPROS-37143/societe/)
-- HiTechPros - 2025 Company Profile & Team - Tracxn : Sep 11, 2025 · Explore HiTechPros' in-depth company profile, including funding details, key investors, leadership, and competitors. (https://tracxn.com/d/companies/hitechpros/__2VfDQz29L33JAEfDiZoMCUZNLF5mbTFIMEO_vBi-fKk)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Investisseurs - HiTechPros : Le chiffre d’affaires de l’exercice 2025 s’élève à 26,6 millions d’euros, le résultat d’exploitation à 1,9 million d’euros et le résultat net à 1,6 million d’euros. (https://www.hitechpros.com/investisseurs/)
-- Hitechpros (Antony) : chiffre d'affaires, santé financière ... : Dec 9, 2026 · Analyse financière et comptes expliqués de Hitechpros Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2025, et ce qui a changé depui (https://www.lescomptes.com/entreprise/hitechpros-440280162)
-- Société HITECHPROS : Chiffre d'affaires, statuts, extrait d ... : HITECHPROS à ANTONY (92160) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/hitechpros-440280162)
-- Société HITECHPROS à ANTONY (92160). Chiffre d'affaires ... : Jul 1, 2025 · Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. (https://www.societe.com/societe/hitechpros-440280162.html)
+- Investisseurs - HiTechPros : Découvrez l'espace investisseurs de HiTechPros. Accédez aux informations financières, rapports annuels, communiqués de presse… (https://www.hitechpros.com/investisseurs/)
+- Hitechpros (Antony) : chiffre d'affaires, santé financière ... : Dec 9, 2026 · Hitechpros : entreprise de services informatiques, 26,6 M€ de chiffre d'affaires en 2025, rentable (1,61 M€ de bénéfice). Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/hitechpros-440280162)
+- Société HITECHPROS : Chiffre d'affaires, statuts, extrait d ... : Description : HITECHPROS Société anonyme à Conseil d’administration au capital de 657 391,20 euros Siège social : 15/17 boulevard du Général de Gaulle – 92120 Montrouge 440 280 162 RCS Nanterre Avis de réunion valant avis de convocation à une Assembl (https://www.pappers.fr/entreprise/hitechpros-440280162)
+- Société HITECHPROS à ANTONY (92160). Chiffre d'affaires ... : Jul 1, 2025 · HITECHPROS à ANTONY (92160). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 440280162 (https://www.societe.com/societe/hitechpros-440280162.html)

@@ -1,6 +1,6 @@
 # Recticel SA/NV (RECT.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 34
 - Devise : EUR
-- Capitalisation : 677,664,768
-- PER (12 mois) : 31.315788
-- PER (prévu) : 20.308899
-- Cours / valeur comptable : 1.6992718
+- Capitalisation : 693,565,312
+- PER (12 mois) : 32.0
+- PER (prévu) : 20.752623
+- Cours / valeur comptable : 1.7363987
 - Marge nette : -0.8%
 - Marge opérationnelle : 4.1%
 - ROE : 5.2%
 - Dette / capitaux propres (%) : 37.569
 - Liquidité générale : 1.416
-- Rendement du dividende (%) : 2.59
+- Rendement du dividende (%) : 2.55
 - Bêta : 1.016
 - Plus haut 52 sem. : 13.98
 - Plus bas 52 sem. : 8.72
@@ -57,18 +57,30 @@ Ratios calculés :
 | ROE | 2.4% | 4.1% | 0.8% | 14.0% |
 | Croissance du CA | 7.4% | 15.3% | -9.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Home  Recticel Group : Recticel is a pure play insulation company with an unwavering focus on the fight against climate change, with insulation solutions that advance a carbon-free economy and a better life for current and future generations. (https://www.recticel.com/)
+- Recticel (EBR:RECT) Stock Price, Chart & NewsRecticel Group - Research and MarketsRecticel (EBR:RECT) Revenue - Stock An : 2 days ago · Get the latest Recticel SA/NV (EBR:RECT) stock price quote with financials, statistics, dividends, charts, historical data and more. Recticel SA is a Belgium-based manufacturer of polyurethane foam. Their foams are used in bedding, insul (https://stockanalysis.com/quote/ebr/RECT/)
+- Recticel Group - Research and Markets : Recticel SA is a Belgium-based manufacturer of polyurethane foam. Their foams are used in bedding, insulation, and automotive products. The company also produces spring, latex, and foam mattresses, which are sold throughout Europe under a variety of  (https://www.researchandmarkets.com/companies/recticel-group)
+- Recticel (EBR:RECT) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Recticel SA/NV (EBR:RECT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/RECT/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials  Recticel Group : 2 days ago · Financials Recticel's key figures for 2024 - 2025 are displayed below. Click on the links to go directly to a specific topic. (https://www.recticel.com/investors/financials.html)
+- Recticel Insulation : chiffre d'affaires, santé financière ... : En 2025, Recticel Insulation à Bourges (18000) : chiffre d'affaires 80,1 M€, bénéfice de 1,22 M€ (chiffres clés). Comptes complets 2015-2024. (https://www.lescomptes.com/entreprise/recticel-insulation-789395951)
+- Recticel : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Recticel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/recticel-BE0003656676-comptes.html)
+- EBR:RECT Financials  Recticel - Investing.com : Explore the EBR:RECT financials. Find the Recticel financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/recticel-financial-summary)

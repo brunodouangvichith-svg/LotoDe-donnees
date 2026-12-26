@@ -1,6 +1,6 @@
 # Aubay Société Anonyme (AUB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 9,406
 - Devise : EUR
-- Capitalisation : 977,476,416
-- PER (12 mois) : 24.34375
-- PER (prévu) : 18.907768
-- Cours / valeur comptable : 3.373901
+- Capitalisation : 979,985,984
+- PER (12 mois) : 24.40625
+- PER (prévu) : 18.95631
+- Cours / valeur comptable : 3.3825629
 - Marge nette : 6.0%
 - Marge opérationnelle : 8.6%
 - ROE : 14.5%
@@ -56,21 +56,30 @@ Ratios calculés :
 | ROE | 13.1% | 13.8% | 12.8% | 14.2% |
 | Croissance du CA | 11.3% | 1.2% | 4.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-17
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Aubay — Wikipédia : Aubay est une entreprise de services du numérique (ESN) française, qui agit principalement auprès des grands groupes des secteurs de la banque, de la finance et de l'assurance. (https://fr.wikipedia.org/wiki/Aubay)
 - AUBAY : Experts en transformation digitale : En 2024, Aubay poursuit son développement et recrute 1 500 nouveaux consultants en transformation digitale en CDI dont près de 700 en France. (https://aubay.com/)
 - Investors - Aubay : Stock market information Euronext, Compartiment B ISIN FR0000063737-AUB Reuters AUBT.PA Bloomberg AUB:FP (https://aubay.com/en/investors/)
-- Aubay : chiffres clés, résultats et profil de la société ...Aubay (AUB) Publicly Disclosed Competitors Comparison  ADVFN : Aubay : chiffres clés et profil de la société AUB - FR0000063737 Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum A propos de Aubay Aubay est une entreprise de services numériques spécialisée dans la transformation (https://www.abcbourse.com/analyses/chiffres/AUBp)
+- Société AUBAY (391504693) : Chiffre d'affaires, statuts ...Aubay (AUB) Comparaison des Concurrents Déclarés Publiquement : AUBAY à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... Aubay (AUB) comparaison des indicateurs - comparez les concurrents par capitalisati (https://www.pappers.fr/entreprise/aubay-391504693)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 6 – Informations financières - Aubay : 6 – Informations financières Retrouvez l’ensemble des informations financières : Les chiffres clés Les communiqués de presse d’annonce des résultats Les données semestrielles et annuelles (https://aubay.com/investisseurs/informations-financieres/)
+- 8 – Communiqués financiers - Aubay : 8 – Communiqués financiers Retrouvez l’ensemble des communiqués financiers Aubay par année. (https://aubay.com/investisseurs/communiques-financiers/)
+- Comptes et résultats Aubay : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Aubay : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aubay-FR0000063737-comptes.html)
+- Société AUBAY (391504693) : Chiffre d'affaires, statuts ...EPA:AUBT Financials  Aubay - Investing.comAubay Société Anony : AUBAY à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... Explore the EPA:AUBT financials. Find the Aubay financial statements for a comprehe (https://www.pappers.fr/entreprise/aubay-391504693)

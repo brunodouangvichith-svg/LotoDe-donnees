@@ -1,6 +1,6 @@
 # Technip Energies N.V. (TE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 18,000
 - Devise : EUR
-- Capitalisation : 6,177,687,552
-- PER (12 mois) : 23.605265
-- PER (prévu) : 12.502309
-- Cours / valeur comptable : 2.8830857
+- Capitalisation : 6,239,671,296
+- PER (12 mois) : 23.842106
+- PER (prévu) : 12.62775
+- Cours / valeur comptable : 2.912013
 - Marge nette : 3.6%
 - Marge opérationnelle : 5.4%
 - ROE : 12.3%
 - Dette / capitaux propres (%) : 75.365
 - Liquidité générale : 1.059
-- Rendement du dividende (%) : 2.85
+- Rendement du dividende (%) : 2.76
 - Bêta : 0.6
 - Plus haut 52 sem. : 41.58
 - Plus bas 52 sem. : 26.94
@@ -56,6 +56,16 @@ Ratios calculés :
 | ROE | 16.3% | 18.8% | 15.7% | 17.6% |
 | Croissance du CA | 7.2% | 11.9% | -4.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2,043 | 1,782 | 1,748 | 1,853 |
+| Résultat opérationnel | -15 | 110 | 139 | 133 |
+| Résultat net | 12 | 84 | 88 | 101 |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-16 · Simply Wall St. · 3 Oil And Gas Infrastructure Stocks Linked To LNG And Energy Security
@@ -67,13 +77,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Top Technip Energies Competitors and Alternatives  Craft.co : Technip Energies's main competitors include PTW Energy Services, Electric Sky, ESM Power and Resonance Power Systems. Compare Technip Energies to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/technip-energies/competitors)
+- Technip Energies N.V. (THNPY) Stock Competitors & Similar ...Technip Energies NV (TE) Comparaison des Concurrents Déclar : Technip Energies N.V. (THNPY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Technip Energies NV (TE) comparaison des indicateurs - comparez les concurrents p (https://seekingalpha.com/symbol/THNPY/peers/comparison)
 - Technip Energies NV (TE) Comparaison des Concurrents Déclarés ... : Technip Energies NV (TE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/technip-energies-nv-TE/concurrents)
-- Technip Energies N.V. (THNPY) Stock Competitors & Similar ...Technip Competitors - ComparablyConcurrents de TECHNIP - Fr : Technip Energies N.V. (THNPY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Technip competitors include Saipem, Petrofac and Total. Technip ranks 1st in Empl (https://seekingalpha.com/symbol/THNPY/peers/comparison)
 - Technip Competitors - Comparably : Technip competitors include Saipem, Petrofac and Total. Technip ranks 1st in Employee Net Promoter Score on Comparably vs its competitors. See below how Technip compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer (https://www.comparably.com/companies/technip/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Technip Energies : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Technip Energies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/technip-energies-NL0014559478-comptes.html)
-- Rapport annuel 2025 de Technip Energies  Technip Energies : Technip Energies a poursuivi avec succès la réalisation de ses objectifs en 2025. La solide exécution des projets et la robustesse de notre modèle opérationnel hybride ont favorisé l’augmentation du chiffre d’affaires et des performances. (https://www.ten.com/fr/medias/bibliotheque-numerique/rapport-annuel-2025-de-technip-energies)
-- Résultats Financiers De Technip Energies Pour l'Exercice 2025 : Feb 26, 2026 · 26 février 2026 : Technip Energies (la « Société »), une entreprise de technologies et d’ingénierie de premier plan dans les infrastructures énergétiques et de décarbonation, annonce aujourd’hui ses résultats financiers non audités pou (https://www.ten.com/fr/medias/communiques-presse/resultats-financiers-de-technip-energies-pour-lexercice-2025)
-- Technip Energies Full Year 2025 Financial Results - Technip ... : Feb 26, 2026 · Paris, Thursday, February 26, 2026. Technip Energies (the “ Company ”), a global technology & engineering powerhouse leading in energy and decarbonization infrastructure, today announces its unaudited financial results for full year 20 (https://investors.technipenergies.com/news-releases/news-release-details/technip-energies-full-year-2025-financial-results)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

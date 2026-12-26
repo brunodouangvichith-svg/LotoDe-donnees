@@ -1,6 +1,6 @@
 # Téléverbier SA (TVRB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Switzerland
 - Effectif : 531
 - Devise : EUR
-- Capitalisation : 91,000,000
-- PER (12 mois) : 16.455696
-- Cours / valeur comptable : 0.5248859
+- Capitalisation : 91,700,000
+- PER (12 mois) : 17.607527
+- Cours / valeur comptable : 0.52892345
 - Marge nette : 5.4%
 - Marge opérationnelle : 8.4%
 - ROE : 3.4%
 - Dette / capitaux propres (%) : 33.181
 - Liquidité générale : 1.716
-- Rendement du dividende (%) : 1.13
+- Rendement du dividende (%) : 1.12
 - Bêta : -0.022
 - Plus haut 52 sem. : 77.0
 - Plus bas 52 sem. : 55.0
@@ -56,24 +56,28 @@ Ratios calculés :
 | ROE | 2.5% | 0.7% | 3.2% | 8.5% |
 | Croissance du CA | 20.6% | 4.8% | -13.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Téléverbier – Rapport d'activité 2024 – 2025 : Téléverbier place la formation au cœur de sa stratégie de développement des compétences et de performance collective. Depuis 2022, des formations en leadership et conduite d’équipes sont proposées aux cadres. (https://rapportannuel.televerbier.ch/)
-- Ventes de smartphones dans le monde : Quels sont les part de ... : May 18, 2026 · Dans ce rapport, nous analysons les parts de marché des principaux fabricants de smartphones en 2025. Les fabricants étudiés incluent Apple, Samsung, Xiaomi, Vivo et OPPO. Pour établir les classements des vendeurs de smartphones, nous  (https://www.eco-conscient.com/art-714-quels-sont-les-parts-de-marche-des-fabricants-de-smartphone-apple-rim-htc-samsung-nokia.html)
 - Données Financières EPA: TLVB  Récapitulatif financier ... : Consultez la situation financière de l'action Téléverbier SA ainsi que le résumé des Données Financières de TLVB dans le marché financier. (https://fr.investing.com/equities/televerbier-sa-financial-summary)
-- Résultats entreprise TELEVERBIER, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTVRB/)
+- Televerbier SA, TVRB:PAR profile - FT.com - Financial Times : 3 days ago · Televerbier SA (TVRB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TVRB:PAR)
+- Televerbier SA: Actionnaires Dirigeants et Profil Société ... : Dec 12, 2026 · Televerbier SA: Présentation de la société Televerbier SA, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées ... (https://www.zonebourse.com/cours/action/TELEVERBIER-SA-5405/societe/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Televerbier : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Televerbier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/televerbier-CH0008175645-comptes.html)
 - Téléverbier – Rapport d'activité 2024 – 2025 : Téléverbier place la formation au cœur de sa stratégie de développement des compétences et de performance collective. Depuis 2022, des formations en leadership et conduite d’équipes sont proposées aux cadres. (https://rapportannuel.televerbier.ch/)
-- Finances – Téléverbier – Rapport d'activité 2024 – 2025 : Téléverbier – Rapport d'activité 2024 – 2025 - 2024-2025 Quelques mots sur la saison actuelle (2023-2024) Nous avons ouvert notre domaine skiable entre le lac des Vaux et les Ruinettes dès le 10 novembre 2023, grâce aux chutes de neige précoces. Aprè (https://rapportannuel.televerbier.ch/finances/)
-- Téléverbier affiche une croissance de 20,6% de son chiffre d ... : Feb 26, 2026 · Téléverbier affiche une croissance de 20,6% de son chiffre d'affaires sur l'exercice 2024-2025 Le groupe suisse de remontées mécaniques a présenté jeudi ses résultats consolidés pour l'exercice clos au 31 octobre 2025, marqués par une  (https://www.ideal-investisseur.fr/actions-b/tlverbier-affiche-une-croissance-de-206-de-son-chiffre-daffaires-sur-lexercice-20242025/14653.html)
+- Téléverbier : chiffre d'affaires annuel 2024-2025 : Jan 5, 2026 · Le chiffre d'affaires de l'exercice 2024-2025 (du 1er novembre 2024 au 31 octobre 2025) ressort ainsi à 85,6 MCHF (91,2 ME). Il est en croissance de +14,9 MCHF (+17,2 ME). (https://www.boursier.com/actions/actualites/news/televerbier-chiffre-d-affaires-annuel-2024-2025-975310.html)
+- Rapport annuel Téléverbier OK 2008 : Résultats et perspectives au beau fixe En poursuivant sa politique d’investissement, notamment dans les infrastructures de restauration et de transport, Téléverbier maintient son cap et ses objectifs. La société confirme son ambition de rendre la mon (https://rapportannuel.televerbier.ch/wp-content/uploads/2024/03/Televerbier-RA2023-20240301-WEB.pdf)

@@ -1,6 +1,6 @@
 # Aquafil S.p.A. (ECNL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 2,326
 - Devise : EUR
-- Capitalisation : 113,170,216
-- PER (prévu) : 6.8063912
-- Cours / valeur comptable : 0.77725124
+- Capitalisation : 112,997,696
+- PER (prévu) : 6.7960153
+- Cours / valeur comptable : 0.77606636
 - Marge nette : -0.4%
 - Marge opérationnelle : 5.1%
 - ROE : -1.3%
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | -3.6% | -10.3% | -20.6% | 16.6% |
 | Croissance du CA | -3.0% | -5.1% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 131 | 134 | 136 | n/d |
+| Résultat opérationnel | 5 | 7 | 6 | 1 |
+| Résultat net | -0 | 2 | 1 | -5 |
+| Croissance du CA sur un an | 6.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-27 · GuruFocus.com · Aquafil SpA (ECNLF) (H1 2026) Earnings Call Highlights: Profitability Rises, Net Debt Improves ...
@@ -64,13 +75,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Aquafil S.p.A ... : Voir les performances de Aquafil S.p.A en novembre 2026, analyser l'état des actions et la situation financière de Aquafil S.p.A, découvrir les principaux concurrents de Aquafil S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/aquafil.com/)
-- Aquafil S.p.A. (ECNLF) Stock Competitors & Similar Stocks ...Aquafil S.p.A. : Comparaison Sectorielle de la Valorisation : Aquafil S.p.A. (ECNLF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Aquafil S.p.A. Tissus synthétiques (Consommation cyclique) - Per (https://seekingalpha.com/symbol/ECNLF/peers/comparison)
-- Aquafil S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Aquafil S.p.A. Tissus synthétiques (Consommation cyclique) - Performances sectorielles ECNLF: (https://www.zonebourse.com/cours/action/AQUAFIL-S-P-A-145141909/secteur-valorisation/)
-- Aquafil SpA (ECNLF) Competitors 2025 - GuruFocus : Compare Aquafil SpA (ECNLF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/ECNLF/analysis)
+- Aquafil S.p.A. (ECNLF) Stock Competitors & Similar Stocks ...Concurrents de aquafil.com - Top sites comme aquafil.com .. : Aquafil S.p.A. (ECNLF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en au (https://seekingalpha.com/symbol/ECNLF/peers/comparison)
+- Concurrents de aquafil.com - Top sites comme aquafil.com ... : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/aquafil.com/competitors/)
+- Top Aquafil Alternatives, Competitors - CB Insights : Aquafil 's alternatives and competitors See how Aquafil compares to similar products. Aquafil 's top competitors include Rester, Gommatex Spalmati, and Recover. (https://www.cbinsights.com/company/aquafil/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports  Aquafil Investor Relations : Welcome in Aquafil Investor Relations sections: here you can find all the details about Financial Reports (https://www.aquafil.com/investor-relations/financial-reports/)
 - Results and Presentations  Aquafil Investor Relations : Welcome in Aquafil Investor Relations sections: here you can find all the details about Results and Presentations (https://www.aquafil.com/investor-relations/results-and-presentations/)
-- Résultats entreprise AQUAFIL, chiffre d'affaires (CA) et ... : Consultez les données financières de AQUAFIL ECNL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gECNL/)
 - Aquafil 2026 filings — annual reports & disclosures : All 75 regulatory filings released by Aquafil in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aquafil/2026/)
+- Aquafil Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Aquafil is a global producer of synthetic fibers, specializing in Polyamide 6. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from the reports. (https://financialfilings.com/companies/aquafil/)

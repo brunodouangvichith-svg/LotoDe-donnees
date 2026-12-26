@@ -1,6 +1,6 @@
 # Vitura SA (VTR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 2
 - Devise : EUR
-- Capitalisation : 39,210,256
-- PER (prévu) : 0.97046417
-- Cours / valeur comptable : 0.1764751
+- Capitalisation : 36,823,548
+- PER (prévu) : 0.9113925
+- Cours / valeur comptable : 0.16573314
 - Marge nette : -59.1%
 - Marge opérationnelle : 57.3%
 - ROE : -14.9%
@@ -50,20 +50,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -8.4% | -90.4% | -46.9% | -0.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Vitura SA, VTR:PAR profile - FT.com - Financial Times : 22 hours ago · Vitura SA (VTR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VTR:PAR)
-- VITURA \ Workplaces for people. By people. : Dec 31, 2025 · We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will  (https://vitura.fr/en/)
-- Analyse comparative des parts de marche comment comparer ... : May 15, 2026 · L’analyse comparative des parts de marché est un aspect crucial pour comprendre le paysage concurrentiel et évaluer les performances d’une entreprise au sein de son secteur. En comparant votre part de marché avec celle de vos concurren (https://fastercapital.com/fr/contenu/Analyse-comparative-des-parts-de-marche---comment-comparer-votre-part-de-marche-avec-celle-de-vos-concurrents-et-des-leaders-du-secteur.html)
-- Vitura SA (VTR.PA) Stock Price, News, Quote & History - Yahoo ... : Find the latest Vitura SA (VTR.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/VTR.PA/?fr=sycsrp_catchall)
+- Vitura (VTR) Publicly Disclosed Competitors Comparison  ADVFN : Vitura (VTR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VTR/competitors)
+- Vitura SA, VTR:PAR profile - FT.com - Financial Times : 4 days ago · Vitura SA (VTR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VTR:PAR)
+- VITURA \ Investor RelationsAnalyse concurrentielle : Guide complet  SimilarwebMapping concurrentiel, méthode complète et : We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will unlock people's (https://vitura.fr/en/investor-relations/)
+- Vitura: Actionnaires Dirigeants et Profil Société  VTR ... : Dec 16, 2026 · Vitura: Présentation de la société Vitura, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/VITURA-16623/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Vitura : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Vitura : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vitura-FR0010309096-comptes.html)
-- VITURA \ Investor RelationsFinancial Reports - VituraInvestors - VituraVitura SA - Rapports annuels - CompaniesMarketCap : We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will unlock people's (https://vitura.fr/en/investor-relations/)
+- Comptes et résultats Vitura : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vitura : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vitura-FR0010309096-comptes.html)
 - Financial Reports - Vitura : Access Vitura Health’s latest financial reports, annual reports and key financial information for shareholders and investors. (https://www.vitura.com.au/financial-reports/)
-- Investors - Vitura : View the latest Vitura Health Limited (ASX:VIT) Investor Announcements, Share Price Data, Corporate Governance and Dividend Information (https://www.vitura.com.au/investors/)
+- VITURA \ Investor RelationsVitura: 2025 Annual Results - Yahoo FinanceInvestors - VituraVitura Health (VIT.AX) Annual Re : We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will unlock people's (https://vitura.fr/en/investor-relations/)
+- Vitura: 2025 Annual Results - Yahoo Finance : Apr 2, 2026 · This year, Vitura once again received two Gold Awards from the European Public Real Estate Association (EPRA) for the quality and transparency of its financial and non-financial reporting. (https://finance.yahoo.com/markets/stocks/articles/vitura-2025-annual-results-053000811.html?fr=sycsrp_catchall)
