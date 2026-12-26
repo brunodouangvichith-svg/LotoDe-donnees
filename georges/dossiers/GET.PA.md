@@ -1,6 +1,6 @@
 # Getlink SE (GET.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 3,626
 - Devise : EUR
-- Capitalisation : 11,188,407,296
-- PER (12 mois) : 34.366665
-- PER (prévu) : 32.078907
-- Cours / valeur comptable : 4.5791698
+- Capitalisation : 11,394,594,816
+- PER (12 mois) : 35.0
+- PER (prévu) : 32.67008
+- Cours / valeur comptable : 4.663558
 - Marge nette : 18.8%
 - Marge opérationnelle : 38.6%
 - ROE : 13.3%
 - Dette / capitaux propres (%) : 217.021
 - Liquidité générale : 2.692
-- Rendement du dividende (%) : 3.89
+- Rendement du dividende (%) : 3.81
 - Bêta : 0.516
 - Plus haut 52 sem. : 21.12
 - Plus bas 52 sem. : 15.67
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 11.6% | 12.7% | 13.2% | 10.4% |
 | Croissance du CA | 2.2% | -11.8% | 13.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-07 · Simply Wall St. · Will Credit Upgrade Change Getlink Stock Narrative
@@ -69,12 +75,12 @@ Ratios calculés :
 
 - Analyse & Aperçu des parts de marché de Getlink S.E.  Similarweb : Voir les performances de Getlink S.E. en septembre 2026, analyser l'état des actions et la situation financière de Getlink S.E., découvrir les principaux concurrents de Getlink S.E., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/getlinkgroup.com/)
 - Getlink SE (GET) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Getlink SE (GET) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/getlink-GET/concurrents)
+- Getlink SE (GRPTF) Stock Competitors & Similar Stocks ...Getlink : secteur d’activité, comparables et performances ...Ac : Getlink SE (GRPTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de ch (https://seekingalpha.com/symbol/GRPTF/peers/comparison)
 - Getlink : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/GETp)
-- Action Getlink : faut-il l'acheter ? Avis des analystes : 22 hours ago · Action Getlink : cours, consensus et objectif de cours des analystes, dividende et analyse technique. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/getlink-se-FR0010533075.html)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats et rapports financiers - Getlink : Mar 20, 2026 · Retrouvez l'ensemble de l'information financière du groupe Getlink : résultats, rapports et présentations aux investisseurs institutionnels et analystes financiers. (https://www.getlinkgroup.com/actionnaires-et-investisseurs/resultats-rapports-financiers/)
 - Annual financial reports - Getlink : Download Getlink SE's Universal Registration Documents, which include the annual financial reports filed with the AMF, year by year. (https://www.getlinkgroup.com/en/shareholders-investors/regulated-information/annual-financial-reports/)
-- annual results - Getlink : Feb 26, 2026 · Annual results 2025: EBITDA at €859 million, above guidance - Dividend of €0.80 per share Finance annual results Getlink Eurotunnel LeShuttle LeShuttle Freight (https://press.getlinkgroup.com/annual-results.html)
+- Financial Information - Getlink : Mar 23, 2026 · Find out in one click all the publications per year of the quarterly trafic and revenue figures, half-year and annual results of Getlink. View the presentations made to the institutional investors and financial analysts, which include  (https://www.getlinkgroup.com/en/shareholders-investors/financial-results-and-reports/)
 - résultats annuels - Getlink : Feb 26, 2026 · Résultats annuels 2025 : EBITDA à 859 millions d’euros, au-dessus de la guidance - Dividende de 80 centimes d’euro par action résultats annuels Getlink Eurotunnel (https://presse.getlinkgroup.com/resultats-annuels.html)
+- annual results - Getlink : Feb 26, 2026 · Annual results 2025: EBITDA at €859 million, above guidance - Dividend of €0.80 per share Finance annual results Getlink Eurotunnel LeShuttle LeShuttle Freight (https://press.getlinkgroup.com/annual-results.html)

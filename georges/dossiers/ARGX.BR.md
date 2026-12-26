@@ -1,6 +1,6 @@
 # argenx SE (ARGX.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 1,863
 - Devise : EUR
-- Capitalisation : 66,879,336,448
-- PER (12 mois) : 42.79678
-- PER (prévu) : 30.911827
-- Cours / valeur comptable : 8.877013
+- Capitalisation : 68,451,487,744
+- PER (12 mois) : 43.802814
+- PER (prévu) : 31.63848
+- Cours / valeur comptable : 9.085688
 - Marge nette : 31.7%
 - Marge opérationnelle : 31.9%
 - Dette / capitaux propres (%) : 0.558
@@ -53,6 +53,17 @@ Ratios calculés :
 | ROE | 17.6% | 15.2% | -7.2% | -25.2% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,721 | 1,515 | 1,298 | n/d |
+| Résultat opérationnel | 485 | 494 | 394 | 360 |
+| Résultat net | 506 | 472 | 366 | 533 |
+| Croissance du CA sur un an | 52.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Fall in Friday Trading, Shed Over 3% for Week
@@ -63,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Argenx  Similarweb : Voir les performances de Argenx en juin 2026, analyser l'état des actions et la situation financière de Argenx, découvrir les principaux concurrents de Argenx, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/argenx.com/)
+- argenx SE (ARGX) Stock Competitors & Similar Stocks ...Compare Argenx Se (ARGX) vs. Competitors - TipRanksargenx SE : Co : argenx SE (ARGX) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find Argenx Se Stock competitors. Compare other Stocks that are similar to ARGX in performance (https://seekingalpha.com/symbol/ARGX/peers/comparison)
+- Compare Argenx Se (ARGX) vs. Competitors - TipRanks : Find Argenx Se Stock competitors. Compare other Stocks that are similar to ARGX in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/argx/similar-stocks)
+- argenx SE : Comparaison Sectorielle (Médicaments bio ... : Sep 21, 2026 · Comparaison sectorielle argenx SE Médicaments bio-thérapeutiques (Santé) - Performances sectorielles ARGX:EBR (https://www.zonebourse.com/cours/action/ARGENX-SE-16911676/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Argenx : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés U.S. GAAP d'Argenx : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/argenx-se-NL0010832176-comptes.html)
+- Annual Report 2025  argenx – Home : Read the entire argenx Annual Report 2025 online – the financial year, corporate governance, patient stories and much more. (https://reports.argenx.com/2025/)
+- argenx Reports Full Year 2025 Financial Results and Provides ... : Feb 26, 2026 · Amsterdam, the Netherlands – argenx (Euronext & Nasdaq: ARGX), a global immunology company committed to improving the lives of people suffering from severe autoimmune diseases, today reported financial results for the full year 2025 an (https://www.argenx.com/news/2026/press-release-3245199)
+- argenx SE (ARGX) Revenue 2011-2026 - Stock Analysis : 2 days ago · Current and historical revenue information for argenx SE (ARGX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/argx/revenue/)

@@ -1,6 +1,6 @@
 # ICOP S.p.A. Società Benefit (ICOP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Italy
 - Effectif : 1,100
 - Devise : EUR
-- Capitalisation : 892,887,808
-- PER (12 mois) : 21.374046
-- PER (prévu) : 13.753536
-- Cours / valeur comptable : 5.5172415
+- Capitalisation : 905,643,328
+- PER (12 mois) : 21.67939
+- PER (prévu) : 13.950015
+- Cours / valeur comptable : 5.5960593
 - Marge nette : 7.5%
 - Marge opérationnelle : 12.6%
 - ROE : 32.2%
 - Dette / capitaux propres (%) : 170.176
 - Liquidité générale : 1.527
-- Rendement du dividende (%) : 0.52
+- Rendement du dividende (%) : 0.49
 - Bêta : 0.655
 - Plus haut 52 sem. : 32.5
-- Plus bas 52 sem. : 16.7
+- Plus bas 52 sem. : 17.1
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 20.8% | 18.4% | 11.2% | 10.5% |
 | Croissance du CA | 134.1% | 55.9% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-28 · Simply Wall St. · ICOP (BIT:ICOP) Stock Stays Hard To Call On Future Cash Flow
@@ -66,12 +70,12 @@ Ratios calculés :
 
 - I.CO.P. - Wikipedia : ICOP S.p.A. Società Benefit is an Italian underground engineering company founded in 1920, operating internationally and specialising in special foundations, microtunnelling and maritime works. It is based in Basiliano in the province of Udine. (https://en.wikipedia.org/wiki/I.CO.P.)
 - Financial Statements and Rating – ICOP : It is one of the most solid companies in the European special foundations market. Taking into account the typical fluctuations of each sector, during its more than forty years of activity, ICOP has followed a path of constant growth, with a strong ac (https://www.icop.it/en/investor-relations/bilanci-rating/)
-- ICOP – 100 anni di storia e innovazione : Feb 17, 2023 · I.CO.P. operates in the road works sector, in particular bridges, viaducts and underpasses. For railway underpasses, I.CO.P. uses its own patented system“ One night solution ”. Up to the present day, the I.CO.P. Group has worked in 25  (https://www.icop.it/en/)
 - ICOP S.p.A. Societa Benefit, ICOP:MIL profile - FT.com : 4 days ago · ICOP SpA Societa Benefit is an Italy-based company which is focused on building and road constructions. The Company is engaged in designing new solutions and creating new construction... (https://markets.ft.com/data/equities/tearsheet/profile?s=ICOP:MIL)
+- ICOP S.p.A. Società Benefit (ICOP.MI) Stock Price, News ... : Find the latest ICOP S.p.A. Società Benefit (ICOP.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ICOP.MI/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Statements and Rating – ICOP : It is one of the most solid companies in the European special foundations market. Taking into account the typical fluctuations of each sector, during its more than forty years of activity, ICOP has followed a path of constant growth, with a strong ac (https://www.icop.it/en/investor-relations/bilanci-rating/)
 - I.CO.P. S.p.A. Società Benefit publie ses résultats annuels ... : Mar 23, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 417,57 millions d'euros, contre 175,6 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/i-co-p-s-p-a-societa-benefit-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3de8cf72d)
-- ICOP S.p.A. Società Benefit (BIT:ICOP) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for ICOP S.p.A. Società Benefit (BIT:ICOP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/ICOP/revenue/)
-- ICOP S.p.A. Società Benefit (BIT:ICOP) Financials Overview : 5 days ago · Financials overview for ICOP S.p.A. Società Benefit (BIT:ICOP) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/ICOP/financials/)
+- ICOP S.p.A. Societa Benefit : chiffre d'affaires, bénéfice et ... : Oct 21, 2026 · Chiffre d'affaires, bénéfice net et comptes de ICOP S.p.A. Societa Benefit (ICOP) de 2021 à 2025 : compte de résultat, bilan et flux de trésorerie, annuels et trimestriels. (https://tickerlandia.com/fr/actions/icop-s-p-a-societa-benefit-icop/finances)
+- I.CO.P. S.p.A. Società Benefit publie ses résultats annuels ... : Mar 23, 2026 · I.CO.P. S.p.A. Società Benefit a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre... (https://ch.zonebourse.com/actualite-bourse/i-co-p-s-p-a-societa-benefit-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3de8cf72d)

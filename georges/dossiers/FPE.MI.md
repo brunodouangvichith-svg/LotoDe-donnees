@@ -1,6 +1,6 @@
 # Fope S.p.A. (FPE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 122
 - Devise : EUR
 - Capitalisation : 381,353,568
-- PER (12 mois) : 41.176468
+- PER (12 mois) : 41.666668
 - PER (prévu) : 21.443977
 - Cours / valeur comptable : 6.616257
 - Marge nette : 13.9%
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 19.9% | 18.5% | 25.2% | 32.1% |
 | Croissance du CA | n/d | 19.6% | 9.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-19 · Simply Wall St. · Uncovering 3 Undiscovered Gems in Europe for Savvy Investors
@@ -70,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fope : chiffre d'affaires préliminaire annuel de 93,6 ... : Jan 15, 2026 · Profil Société Fope SpA est une société basée en Italie qui opère dans le secteur de la mode. La société conçoit, fabrique et commercialise des bijoux. (https://www.zonebourse.com/actualite-bourse/fope-chiffre-d-affaires-preliminaire-annuel-de-93-6-millions-eur-ce7e58d9dd8bf320)
+- Fope 2026 filings — annual reports & disclosures : Jun 9, 2026 · All 57 regulatory filings released by Fope in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fope/2026/)
+- Fope SpA (FPE.MI) Annual Report, Segments & Filings : Nov 26, 2026 · Fope SpA (FPE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/fpe-mi/annual-report/)
+- Fope S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 8, 2026 · Fope S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/fope-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e50d9dd81f221)

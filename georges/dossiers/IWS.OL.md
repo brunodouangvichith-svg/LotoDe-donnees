@@ -1,6 +1,6 @@
 # Integrated Wind Solutions ASA (IWS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Norway
 - Effectif : 133
 - Devise : NOK
-- Capitalisation : 2,836,808,960
-- PER (12 mois) : 11.892797
-- PER (prévu) : 10.699216
-- Cours / valeur comptable : 1.5865055
+- Capitalisation : 2,860,781,824
+- PER (12 mois) : 10.766917
+- PER (prévu) : 10.963653
+- Cours / valeur comptable : 1.6021729
 - Marge nette : 17.0%
 - Marge opérationnelle : 27.2%
 - ROE : 15.0%
 - Dette / capitaux propres (%) : 92.261
 - Liquidité générale : 2.495
-- Rendement du dividende (%) : 5.76
+- Rendement du dividende (%) : 5.59
 - Bêta : 0.443
-- Plus haut 52 sem. : 71.0
-- Plus bas 52 sem. : 47.105
+- Plus haut 52 sem. : 72.6
+- Plus bas 52 sem. : 48.2
 
 ## Activité (Yahoo Finance)
 
@@ -57,20 +57,26 @@ Ratios calculés :
 | ROE | 9.9% | 2.8% | -1.1% | -2.8% |
 | Croissance du CA | 90.9% | 142.6% | 5.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 39 | 36 | 35 | 29 |
+| Résultat opérationnel | 11 | 11 | 7 | 8 |
+| Résultat net | 7 | 7 | 3 | 6 |
+| Croissance du CA sur un an | 61.4% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-14 · Power Technology · Kongsberg Maritime wins contract for four offshore wind service vessels
 
 ## Recherche web : secteur et parts de marché
 
-- Integrated Wind Solutions ASA, IWS:OSL profile - FT.com : 4 days ago · Integrated Wind Solutions ASA (IWS:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=IWS:OSL)
-- Integrated Wind Solutions ASA : Comparaison Sectorielle (Fret ... : Comparaison sectorielle Integrated Wind Solutions ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles IWS O:STO (https://www.zonebourse.com/cours/action/INTEGRATED-WIND-SOLUTIONS-182307551/secteur-consensus/)
-- Secteur Integrated Wind Solutions ASA Nasdaq Stockholm : Comparaison sectorielle Integrated Wind Solutions ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles IWS O:STO (https://www.zonebourse.com/cours/action/INTEGRATED-WIND-SOLUTIONS-182307551/secteur/)
-- Integrated Wind Solutions ASA (OSL:IWS) Company Profile ...Integrated Wind Solutions (OB:IWS) Stock Forecast & Analyst . : 8 hours ago · The IWS Services segment provides design, engineering, construction, operation, and management services for onshore and offshore wind industry. The company also provides asset management consulting and advisory, and commercial and techn (https://stockanalysis.com/quote/osl/IWS/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
+- Integrated Wind Solutions  Investor  Reports : Integrated Wind Solutions is listed on Euronext Growth. See our latest reports & presentations. (https://www.integratedwind.com/investor/reports-presentations)
 - Integrated Wind Solutions ASA 2026 filings — annual reports ... : All 36 regulatory filings released by Integrated Wind Solutions ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/integrated-wind-solutions-asa/2026/)
-- Integrated Wind Solutions ASA (OSL:IWS) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Integrated Wind Solutions ASA (OSL:IWS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/IWS/revenue/)
-- Integrated Wind Solutions - Rapports annuels : Changement (1 an) 🏗 Construction 🌞 Énergie renouvelable Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/integrated-wind-solutions-asa/rapports-annuels/)
-- Integrated Wind Solutions ASA (9UG1) Chiffre d'affaires : Le chiffre d'affaires de Integrated Wind Solutions pour les douze derniers mois est de 123,9 millions. Consulter tendances, graphiques du Chiffre d'affaires de Integrated Wind Solutions ASA et plus. (https://fr.investing.com/pro/XFRA:9UG1/explorer/total_rev)
+- Integrated Wind Solutions - Rapports annuels : Changement (1 an) 🏗 Construction 🌞 Énergie renouvelable Catégories Aperçu Capitalisation boursière Revenus Bénéfices Flux de trésorerie disponible Indicateurs Employés Rapports annuels Plus (https://companiesmarketcap.com/fr/integrated-wind-solutions-asa/rapports-annuels/)
+- Integrated Wind Solutions ASA Investor Relations — Annual ... : Dec 31, 2024 · Integrated Wind Solutions ASA is an integrated service provider for the offshore wind industry. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from the reports. (https://financialfilings.com/companies/integrated-wind-solutions-asa/)

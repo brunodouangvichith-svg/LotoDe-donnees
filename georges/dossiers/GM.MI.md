@@ -1,6 +1,6 @@
 # Gentili Mosconi S.p.A. (GM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 248
 - Devise : EUR
-- Capitalisation : 39,900,000
-- PER (12 mois) : 199.5
-- PER (prévu) : 13.1970625
-- Cours / valeur comptable : 1.0818872
+- Capitalisation : 40,000,000
+- PER (12 mois) : 200.0
+- PER (prévu) : 13.230138
+- Cours / valeur comptable : 1.0845987
 - Marge nette : 0.3%
 - Marge opérationnelle : 2.2%
 - ROE : 0.3%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.721
 - Plus haut 52 sem. : 3.6
-- Plus bas 52 sem. : 1.955
+- Plus bas 52 sem. : 1.95
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | -2.0% | 2.2% | 13.8% | 38.7% |
 | Croissance du CA | n/d | -22.5% | -4.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-24 · Simply Wall St. · Discover 3 European Penny Stocks With At Least €50M Market Cap
@@ -67,14 +71,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Gentili Mosconi - 2026 Company Profile & Team - TracxnTop Gentili Mosconi Alternatives, Competitors - CB InsightsFinanci : Sep 21, 2026 · Gentili Mosconi is a public company based in Como (Italy), founded in 1988 by Patrizia Mosconi. It operates as a Brand of apparel and home collection products. The company has 17 active competitors, including 1 funded and 3 that have e (https://tracxn.com/d/companies/gentili-mosconi/__ITUvM2LlmT8ufCSr-QH33AwS6CvmhhJdvlCj494ftow)
-- Top Gentili Mosconi Alternatives, Competitors - CB Insights : Explore Gentili Mosconi's alternatives and competitors. Manifattura Sesia specializes in the creation of high-quality yarns for the fashion industry, focusing on sustainable and innovative textile production. Their products include a variety of yarns (https://www.cbinsights.com/company/gentili-mosconi/alternatives-competitors)
-- ANNUAL FINANCIAL REPORT - gentilimosconi.it : Gentili Mosconi S.p.A. controls 98% of Emme S.r.l., a company acquired in 2015, a long-established company specialising in the printing of top-quality textiles that builds on expertise, tradition and technological innovation. The remaining 2% is equa (https://www.gentilimosconi.it/wp-content/uploads/2024/10/ANNUAL-FINANCIAL-REPORT-2023-ENG.pdf)
-- Gentili Mosconi : un acteur italien du luxe qui collabore ... : May 6, 2026 · La société Gentili Mosconi fait son introduction en bourse sur le marché Euronext Growth de Milan en 2023 et se transforme en société à mission pour renforcer ses engagements en matière de ... (https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/gentili-mosconi-un-acteur-italien-du-luxe-qui-collabore-avec-les-plus-grands-noms-europeens-2230340)
+- Top Gentili Mosconi Alternatives, Competitors - CB Insights : Gentili Mosconi 's alternatives and competitors See how Gentili Mosconi compares to similar products. Gentili Mosconi 's top competitors include Beltrami, MyCamicia, and Gommatex Spalmati. Beltrami Unclaimed (https://www.cbinsights.com/company/gentili-mosconi/alternatives-competitors)
+- Gentili Mosconi - 2026 Company Profile & Team - TracxnGentili Mosconi : un acteur italien du luxe qui collabore ...Genti : Sep 21, 2026 · Explore Gentili Mosconi's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. May 6, 2026 · Le spécialiste italien du textile, accessoires de modes et produits de maison, est p (https://tracxn.com/d/companies/gentili-mosconi/__ITUvM2LlmT8ufCSr-QH33AwS6CvmhhJdvlCj494ftow)
+- Gentili Mosconi S.p.A. Company & People  GM  Barron's : Dec 14, 2026 · Gentili Mosconi SpA engages in providing textile products. It offers printed and dyed fabrics, in jacquard and yarn-dyed processes, fabrics with original prints or garment prints, and other... (https://www.barrons.com/market-data/stocks/gm/company-people?countrycode=it)
+- Gentili Mosconi S.p.A. Research & Ratings  GM  Barron's : Dec 3, 2026 · Gentili Mosconi SpA engages in providing textile products. It offers printed and dyed fabrics, in jacquard and yarn-dyed processes, fabrics with original prints or garment prints, and other... (https://www.barrons.com/market-data/stocks/gm/research-ratings?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- Gentili Mosconi S.p.A. 2026 filings — annual reports ... : All 15 regulatory filings released by Gentili Mosconi S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/gentili-mosconi-spa/2026/)
-- Gentili Mosconi S.p.A. 2025 filings — annual reports ... : All 27 regulatory filings released by Gentili Mosconi S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gentili-mosconi-spa/2025/)
-- Gentili Mosconi - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Bilans Financiers Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/gentili-mosconi/rapports-annuels/)
-- GENTILI MOSCONI S.P.A. - Bilancio, Fatturato, Visure, Rating ... : GENTILI MOSCONI S.P.A. (Casnate con Bernate, CO) - Fatturato € 38,40 Mln nel 2025 (Utile € -1,52 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/gentili_mosconi_spa_co)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

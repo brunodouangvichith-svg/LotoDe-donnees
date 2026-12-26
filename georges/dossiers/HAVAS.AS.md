@@ -1,6 +1,6 @@
 # Havas N.V. (HAVAS.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 22,960
 - Devise : EUR
-- Capitalisation : 1,792,463,744
-- PER (12 mois) : 9.314721
-- PER (prévu) : 7.8680735
-- Cours / valeur comptable : 0.9764794
+- Capitalisation : 1,812,000,000
+- PER (12 mois) : 9.416244
+- PER (prévu) : 7.953829
+- Cours / valeur comptable : 0.9871222
 - Marge nette : 6.8%
 - Marge opérationnelle : 12.2%
 - ROE : 12.2%
 - Dette / capitaux propres (%) : 35.626
 - Liquidité générale : 0.805
-- Rendement du dividende (%) : 4.47
+- Rendement du dividende (%) : 4.31
 - Bêta : 1.025
 - Plus haut 52 sem. : 20.1
 - Plus bas 52 sem. : 13.9
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 10.4% | 9.2% | 8.6% | 9.2% |
 | Croissance du CA | 1.7% | -0.3% | 3.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · MediaPost · Report: IPG-Fortified Omnicom Takes 2026 Billings Crown
@@ -67,13 +73,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Havas NV (HAVAS) Comparaison des Concurrents Déclarés ... : Havas NV (HAVAS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/havas-nv-HAVAS/concurrents)
+- Havas N.V. : Performances sectorielles - Production de ... : Comparaison sectorielle Havas N.V. Production de divertissement (Consommation cyclique) - Performances sectorielles HAVAS:AMS (https://www.zonebourse.com/cours/action/HAVAS-N-V-179444375/secteur/)
 - Top Havas Group Competitors and Alternatives  Craft.co : Havas Group's main competitors include Publicis Worldwide, Valnet, DigiSay and Spafax Networks. Compare Havas Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/havas-group/competitors)
-- Havas N.V. : Comparaison Sectorielle (Production de ... : Comparaison sectorielle Havas N.V. Production de divertissement (Consommation cyclique) - Performances sectorielles HAVAS:AMS (https://www.zonebourse.com/cours/action/HAVAS-N-V-179444375/secteur-consensus/)
-- Top Havas Alternatives, Competitors - CB Insights : Havas 's alternatives and competitors See how Havas compares to similar products. Havas 's top competitors include Ceetadel, Interpublic Group, and Leo. (https://www.cbinsights.com/company/havas-group/alternatives-competitors)
+- Havas N.V. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Havas N.V. Production de divertissement (Consommation cyclique) - Performances sectorielles HAVAS:AMS (https://www.zonebourse.com/cours/action/HAVAS-N-V-179444375/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 ANNUAL REPORT - havas.com : This report comprises regulated information within the meaning of Chapters 1:1 and 5:25c of the Dutch Financial Markets Supervision Act (Wet op het Financieel Toezicht). This document is the PDF version of the Annual Report of Havas N.V. for the fina (https://www.havas.com/wp-content/uploads/2026/03/annual-report-2025.pdf)
-- Havas : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Havas : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/havas-NL0015002K83-comptes.html)
-- Havas : chiffre d'affaires annuel à 2,91 milliards d'euros et ... : Feb 17, 2026 · Havas NV : Bénéfice net part du groupe annuel : 189 millions d'euros Chiffre d'affaires annuel : 2,91 milliards d'euros EBIT ajusté annuel : 358 millions d'euros, marge EBIT ajustée : 12,9 %... (https://www.zonebourse.com/actualite-bourse/havas-chiffre-d-affaires-annuel-a-2-91-milliards-d-euros-et-perspectives-pour-2026-ce7e5dd9da89f527)
-- CLEAN_ARIAL_CP_Résultats AR 2025_V5 - havas.fr : • Le chiffre d'affaires au titre de l'exercice 2025 s'élève à 2 913 millions d'euros, en hausse de 1,7 % par rapport à 2024. (https://www.havas.fr/wp-content/uploads/2026/02/cp_resultats-ar-2025_vdef.pdf)
+- Havas : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Havas : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/havas-NL0015002K83-comptes.html)
+- Havas (HAVAS.AS) Financial Statements & Ratios : 2 days ago · Havas (HAVAS.AS) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/havas-as/financials/)
+- Havas : chiffre d'affaires annuel à 2,91 milliards d'euros et ... : Feb 17, 2026 · Havas N.V. figure parmi les plus grands groupes mondiaux de conseil en communication. Groupe multiculturel, Havas N.V. est présent dans plus de 100 pays au travers de ses agences et ses... (https://www.zonebourse.com/actualite-bourse/havas-chiffre-d-affaires-annuel-a-2-91-milliards-d-euros-et-perspectives-pour-2026-ce7e5dd9da89f527)
+- CP Résultats Annuels 3034 FR V Def - havas.com : Une description de certains facteurs, risques et incertitudes importants susceptibles d'influer sur les activités et/ou les résultats du Groupe Havas figure à la Section 1, « Risk Factors » du prospectus de Havas en date du 30 octobre 2024 et disponi (https://www.havas.com/wp-content/uploads/2025/03/cp-resultats-annuels-3034-fr-v-def-.pdf)

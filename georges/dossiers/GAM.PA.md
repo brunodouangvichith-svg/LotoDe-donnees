@@ -1,6 +1,6 @@
 # Gaumont SA (GAM.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -19,7 +19,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.173
 - Plus haut 52 sem. : 134.0
-- Plus bas 52 sem. : 94.0
+- Plus bas 52 sem. : 92.0
 
 ## Activité (Yahoo Finance)
 
@@ -54,24 +54,28 @@ Ratios calculés :
 | ROE | -11.8% | -4.2% | -1.9% | -6.2% |
 | Croissance du CA | 0.1% | -12.8% | -20.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - Gaumont — Wikipédia : La société se diversifie dans la production de films en 1897, en raison du nombre important de produits concurrents bien que le marché soit très récent. (https://fr.wikipedia.org/wiki/Gaumont)
-- Pathé Cinémas — Wikipédia : Pathé était la plus importante société au monde de salles de cinéma et de production de films à partir du milieu des années 1900 jusqu'à la première guerre mondiale. Sa part de marché mondial durant cette période est estimé entre 30% et 50%, y compri (https://fr.wikipedia.org/wiki/Pathé_Cinémas)
 - Analyse Pathé Gaumont Cinemas de la part de marché pour ... : Voir les performances de Pathé Gaumont Cinemas en septembre 2026, analyser l'état des actions et la situation financière de Pathé Gaumont Cinemas, découvrir les principaux concurrents de Pathé Gaumont Cinemas, son empreinte numérique et bien plus enc (https://www.similarweb.com/fr/company/cinemaspathegaumont.com/)
-- Results & Publications  Gaumont : Regulated information, results, annual reports and shareholder meetings: access all of Gaumont’s financial publications. (https://www.gaumont.com/en/finance/results-publications)
+- Gaumont SA (GAM.PA) Stock Price, News, Quote & History ... : Gaumont SA, together with its subsidiaries, engages in production of all media in Central and Eastern Europe, Asia, North America, Latin America, Western Europe, and internationally. (https://finance.yahoo.com/quote/GAM.PA/?fr=sycsrp_catchall)
+- Gaumont : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Gaumont Production et distribution de films et téléfilms (Consommation cyclique) - Performances sectorielles GAM:EPA (https://www.zonebourse.com/cours/action/GAUMONT-5020/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats et Publications  Gaumont : Information réglementée, résultats, rapports annuels et assemblées générales : consultez les publications financières de Gaumont. (https://www.gaumont.com/fr/finance)
 - Communiqué de presse - Résultats 2025 - gaumont.com : Le chiffre d'affaires de l'activité de production et de distribution de programmes audiovisuels s'élève à M€ 70,3 en 2025 contre M€ 51,1 en 2024. Huit programmes ont été livrés en 2025, contre quatre en 2024. (https://www.gaumont.com/sites/com/files/2026-03/Résultats+annuels+consolidés+au+31+décembre+2025.pdf)
-- Comptes et résultats Gaumont : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Gaumont : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gaumont-FR0000034894-comptes.html)
-- Résultats entreprise GAUMONT, chiffre d'affaires (CA) et ... : Consultez les données financières de GAUMONT GAM Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPGAM/)
+- Comptes et résultats Gaumont : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Gaumont : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gaumont-FR0000034894-comptes.html)
+- GAUMONT : Résultats annuels consolidés au 31 décembre 2025 : Mar 12, 2026 · Le chiffre d'affaires de la distribution de films en salles en France s'élève à M€ 14,0 en 2025 contre M€ 7,4 en 2024. Huit films sortis en 2025 ont enregistré au cours de l'année 5,0 millions... (https://fr.finance.yahoo.com/actualites/gaumont-résultats-annuels-consolidés-au-200000272.html)

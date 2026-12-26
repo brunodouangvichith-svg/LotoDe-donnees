@@ -1,6 +1,6 @@
 # Value8 N.V. (VALUE.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Netherlands
 - Effectif : 2,009
 - Devise : EUR
-- Capitalisation : 58,583,716
-- PER (12 mois) : 4.728682
-- Cours / valeur comptable : 0.55631554
+- Capitalisation : 59,063,912
+- PER (12 mois) : 4.767442
+- Cours / valeur comptable : 0.56087554
 - Marge nette : 82.6%
 - Marge opérationnelle : 85.7%
 - ROE : 11.2%
 - Dette / capitaux propres (%) : 21.185
 - Liquidité générale : 0.738
-- Rendement du dividende (%) : 3.5
+- Rendement du dividende (%) : 3.41
 - Bêta : 0.18
 - Plus haut 52 sem. : 7.0
 - Plus bas 52 sem. : 5.75
@@ -50,20 +50,21 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 14.2% | 6.9% | 6.0% | -2.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-10 · Simply Wall St. · One Value8 Insider Raised Their Stake In The Previous Year
 
 ## Recherche web : secteur et parts de marché
 
-- Value8 N.V. Competitors  Companies like Value8 N.V. : View Value8 N.V.'s top competitors like Bain Capital, Blue Horizon, and European Investment Fund (EIF). (https://rocketreach.co/value8-nv-competitors_b5cdbec4f42e0b72)
-- Les marques concurrente de Value8 N.V. : Créée en 2000 (Pays-Bas), Value8 N.V. possède 1412 marques concurrentes. La marque Value8 N.V. est détenue par Value8 N.V., société cotée à Amsterdam. Le code ISIN de Value8 N.V. (numéro mondial de société cotée) est NL0010661864. Value8 N.V. apparti (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-value8-nv-40000010308-nl0010661864/marques-concurrentes/)
-- Value8 NV (VALUE) Peers & Similar Stocks Comparison  ADVFN : Value8 NV (VALUE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/VALUE/peers-comparison)
-- Compare VALUE8 N V (VALUE) vs. Competitors - TipRanks : Find VALUE8 N V Stock competitors. Compare other Stocks that are similar to VALUE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:value/similar-stocks)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Value8 : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Value8 : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/value8-NL0010661864-comptes.html)
-- Value8 N.V. Annual Report 2025 - financialfilings.com : Mar 2, 2026 · Value8 NV (hereafter: Value8) is a listed investment company that specialises in small caps and small and medium-sized enterprises (SMEs). Our mission is to support these companies in achieving their growth objectives. (https://financialfilings.com/filings/value8-nv/annual-report/2026/32868198/)
+- Comptes et résultats Value8 : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Value8 : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/value8-NL0010661864-comptes.html)
 - V Â Ã¼8Âº 5 8NÃ ÃŽ Ã Ã“ - value8.com : We thank all employees at the companies, those at the central Value8 organisation, the managers of our companies, and our business partners and associates for contributing to Value8's prosperous development. (https://www.value8.com/wp-content/uploads/2026/03/Annual-report-Value8-2025.pdf)
-- Financiële publicaties – Value8 : Neem contact op met Value8 voor investeringsvoorstellen, informatie over onze corporate finance dienstverlening of voor een kennismaking. (https://www.value8.com/aandeelhouders/financiele-publicaties/)
+- Value8 N.V. publie ses résultats annuels pour l'exercice clos ... : Mar 2, 2026 · Value8 N.V. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 20,37... (https://www.zonebourse.com/actualite-bourse/value8-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fdeda89f623)
+- Value8 N.V. Annual Report 2025 - financialfilings.com : Mar 2, 2026 · Value8 NV (hereafter: Value8) is a listed investment company that specialises in small caps and small and medium-sized enterprises (SMEs). Our mission is to support these companies in achieving their growth objectives. (https://financialfilings.com/filings/value8-nv/annual-report/2026/32868198/)

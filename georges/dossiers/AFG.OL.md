@@ -1,6 +1,6 @@
 # AF Gruppen ASA (AFG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Norway
 - Effectif : 6,600
 - Devise : NOK
-- Capitalisation : 25,687,568,384
-- PER (12 mois) : 18.765638
-- PER (prévu) : 17.045454
-- Cours / valeur comptable : 7.5795856
+- Capitalisation : 25,858,818,048
+- PER (12 mois) : 18.890743
+- PER (prévu) : 17.159092
+- Cours / valeur comptable : 7.6301165
 - Marge nette : 3.8%
 - Marge opérationnelle : 5.7%
 - ROE : 39.5%
 - Dette / capitaux propres (%) : 35.945
 - Liquidité générale : 0.733
-- Rendement du dividende (%) : 2.92
+- Rendement du dividende (%) : 2.87
 - Bêta : 0.534
-- Plus haut 52 sem. : 226.5
+- Plus haut 52 sem. : 227.0
 - Plus bas 52 sem. : 165.0
 
 ## Activité (Yahoo Finance)
@@ -56,24 +56,35 @@ Ratios calculés :
 | ROE | 37.7% | 27.2% | 17.3% | 37.2% |
 | Croissance du CA | 5.4% | 0.2% | -2.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 8,881 | 9,052 | 7,978 | 9,252 |
+| Résultat opérationnel | 605 | 526 | 307 | 600 |
+| Résultat net | 377 | 338 | 203 | 423 |
+| Croissance du CA sur un an | 13.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- AF Group - Wikipedia : Civil engineering is the largest division in the AF Group. It is divided into three business units: AF Civil Engineering, AF Harbour, AF Oil & Energy and has projects all over Norway, and western Sweden. (https://en.wikipedia.org/wiki/AF_Group)
+- AF Gruppen ASA, AFG:OSL profile - FT.com - Financial Times : 5 days ago · Af Gruppen ASA is a Norway-based contractor and industrial group. The Company has activities within facilities, construction, real estate, energy and the environment, as well as offshore. (https://markets.ft.com/data/equities/tearsheet/profile?s=AFG:OSL)
 - AF Gruppen ASA (PK) (AGRUF) - InvestorsHub : AF Gruppen ASA (PK) (AGRUF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/USOTC/af-gruppen-asa-pk-AGRUF/competitors)
-- Frontpage - AF Gruppen : Nov 13, 2026 · Strøm Gundersen, a company in AF Gruppen, has entered into an agreement with Drammen Helsepark AS for the construction of the BK2 Spinneriet project. The contract is a design-and-build contract valued at NOK 673 million, excluding VAT. (https://www.afgruppen.com/)
+- AF Gruppen Competitors: Complete List  Distill : 1 day ago · The complete competitive landscape for AF Gruppen, including Skanska, Peab, NCC, NRC Group, Backe, Veidekke, Consto, and HENT. (https://www.distillintelligence.com/competitors/af-gruppen)
 - AF Gruppen ASA : Comparaison Sectorielle (Construction et ... : Comparaison sectorielle AF Gruppen ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles AF8: (https://www.zonebourse.com/cours/action/AF-GRUPPEN-ASA-127643656/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- AF Gruppen (DB:AF8) Stock Forecast & Analyst Predictions - Simply Wall St : AF Gruppen is forecast to grow earnings and revenue by 8.1% and 4.5% per annum respectively. EPS is expected to grow by 6.5% per annum. 
-- AF Gruppen (DB:AF8) - Earnings & Revenue Performance - Simply Wall St : Revenues have been growing at an average rate of 2.9% per year. AF Gruppen's return on equity is 36.4%, and it has net margins of 3.6%. 
-- OL:AFGA Financials  Af Gruppen ASA - Investing.com : November 21, 2025 - Af Gruppen reported sales of 7,803.00, net income of 258.00, and EPS of 2.36 for the latest quarter., net income of 258.00, and EPS of… 
-- Af Gruppen (AFGA) Earnings Date & Report - Investing.com : On this page, you can find detailed information about Af Gruppen earnings and financial performance, including the latest Af Gruppen earnings report… 
+- Af Gruppen ASA (AFG) Chiffre d'affaires - Investing.com : Nov 18, 2026 · En termes de chiffre d'affaires, Af Gruppen a affiché une médiane de 30,584 milliards pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/OB:AFG/explorer/total_rev)
+- AF Gruppen ASA (OSL:AFG) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for AF Gruppen ASA (OSL:AFG) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AFG/revenue/)
+- AF Gruppen ASA (OSL:AFG) Financials Overview - Stock Analysis : 3 days ago · Financials overview for AF Gruppen ASA (OSL:AFG) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/AFG/financials/)
+- Reports - AF Gruppen : CEO Amund Tøftum describes 2025 as a year with strong results, solid cash flow and very good order intake. High satisfaction and motivation among our employees, together with a solid order backlog, give us a strong foundation for continued profitable (https://www.afgruppen.com/investor/reports/)

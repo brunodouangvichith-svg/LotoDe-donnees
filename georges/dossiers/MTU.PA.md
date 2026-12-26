@@ -1,6 +1,6 @@
 # Manitou BF SA (MTU.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 5,955
 - Devise : EUR
-- Capitalisation : 836,089,024
-- PER (12 mois) : 12.206704
-- PER (prévu) : 8.122677
-- Cours / valeur comptable : 0.8359157
+- Capitalisation : 859,048,000
+- PER (12 mois) : 12.5419
+- PER (prévu) : 8.345725
+- Cours / valeur comptable : 0.8588699
 - Marge nette : 3.2%
 - Marge opérationnelle : 6.1%
 - ROE : 9.0%
 - Dette / capitaux propres (%) : 32.046
 - Liquidité générale : 1.48
-- Rendement du dividende (%) : 3.73
+- Rendement du dividende (%) : 3.34
 - Bêta : 1.383
 - Plus haut 52 sem. : 24.35
 - Plus bas 52 sem. : 17.44
@@ -57,18 +57,30 @@ Ratios calculés :
 | ROE | 7.0% | 12.5% | 16.0% | 6.9% |
 | Croissance du CA | -3.4% | -7.5% | 21.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-02
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Manitou BF SA (PK) (MAOIF) Comparaison des Concurrents ... : Dec 12, 2026 · Manitou BF SA (PK) (MAOIF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/MAOIF/concurrents)
+- Manitou BF SA (PK) (MAOIF) Publicly Disclosed Competitors ... : Manitou BF SA (PK) (MAOIF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/MAOIF/competitors)
+- Manitou BF (MTU) Comparaison des Concurrents Déclarés ... : Manitou BF (MTU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/manitou-bf-MTU/concurrents)
+- Les marques concurrente de MANITOU : Créée en 1958 (France), MANITOU possède 31 marques sœurs et 10287 marques concurrentes. La marque MANITOU est détenue par Manitou B.F., société cotée à Paris. L'ISIN, code boursier de la société, est FR0000038606. MANITOU appartient au secteur d’acti (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-manitou-20654852300-fr0000038606/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial information - Manitou Group : All the financial information of the Manitou Group, world leader in rough terrain material handling, specializing in the design, production, distribution and service of handling, lifting and earth moving equipment. (https://www.manitou-group.com/en/investors/financial-information/)
+- Information financière - Manitou Group : Toutes les informations financières du groupe Manitou, leader mondial de la manutention tout-terrain, spécialisé dans la conception, la production, la distribution et le service de matériels de manutention, d'élévation de personnes et de terrassement (https://www.manitou-group.com/fr/investisseurs/information-financiere/)
+- Comptes et résultats Manitou : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Manitou : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/manitou-bf-FR0000038606-comptes.html)
+- Manitou : chiffre d'affaires annuel de 2 564 millions d'euros ... : Mar 11, 2026 · Manitou BF est spécialisé dans la fabrication et la commercialisation de matériels de manutention, d'élévation de personnes et de terrassement destinés aux marchés de la construction (63% du... (https://www.zonebourse.com/actualite-bourse/manitou-chiffre-d-affaires-annuel-de-2-564-millions-d-euros-les-objectifs-2026-reportes-ce7e5fdcd181f72c)

@@ -1,6 +1,6 @@
 # Energeia AS (ENERG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 45
 - Devise : NOK
-- Capitalisation : 66,226,372
-- PER (prévu) : -79.11111
-- Cours / valeur comptable : 0.5888678
+- Capitalisation : 70,319,016
+- PER (prévu) : -83.99999
+- Cours / valeur comptable : 0.62525845
 - Marge nette : -41.4%
 - Marge opérationnelle : -46.1%
 - ROE : -23.7%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -30.1% | -42.9% | -13.9% | 3.0% |
 | Croissance du CA | -21.0% | -5.0% | -10.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Top Energeia Competitors and Alternatives  Craft.co : Energeia's main competitors include Fluence, Saipem, State Grid Corporation of China and Guangdong Electric Power Development. Compare Energeia to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/energeia/competitors)
-- Energeia AS - Company Profile and News - Bloomberg MarketsEnergeia - Products, Competitors, Financials, Employees ...Ana : Aug 26, 2010 · The Company operates and builds large-scale ground-mounted solar power plants. Energeia serves customers in Norway, Italy, and the Netherlands. Energeia is a company focused on the development and operation of agrivoltaic solar power p (https://www.bloomberg.com/profile/company/ENERG:NO)
-- Energeia - Products, Competitors, Financials, Employees ... : Energeia is a company focused on the development and operation of agrivoltaic solar power plants within the renewable energy sector. (https://www.cbinsights.com/company/energeia)
 - Analyse & Aperçu des parts de marché de Dalkia  Similarweb : Voir les performances de Dalkia en novembre 2026, analyser l'état des actions et la situation financière de Dalkia, découvrir les principaux concurrents de Dalkia, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/dalkia.fr/)
+- Concurrents Engie : prix, notes et comparatif (2026) : Mar 8, 2019 · En 2026, Engie reste leader sur le gaz mais ses parts de marché s'érodent face à EDF, à des majors comme TotalEnergies, à des coopératives comme Enercoop, et à des acteurs verts comme Ilek ou Mint Énergie. (https://www.fournisseurs-electricite.com/fournisseurs/engie/concurrents)
+- Energeia AS (OSL:ENERG) Stock Price, Chart & NewsEnergeia AS (OSL:ENERG) Market Cap & Net Worth - Stock AnalysisEnergeia : 3 days ago · Energeia AS engages in the develops, manages, and owns solar power plants in Norway and the Netherlands. It installs, sells, and services energy equipment and systems. The company also operates solar power plant with an installed capacit (https://stockanalysis.com/quote/osl/ENERG/)
 
 ## Recherche web : résultats et perspectives
 
+- Energeia AS (OSL:ENERG) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Energeia AS (OSL:ENERG) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ENERG/revenue/)
+- Års- og delårsrapporter — Energeia : Energeia AS konsernregnskap og morselskap.pdf 2024-Energeia-Q3.pdf 2024-Energeia-Q2.pdf 2024-Energeia-Q1.pdf 2023-Energeia.pdf Energeia AS 2023 konsernregnskap.pdf 2023-Energeia-Q4.pdf 2023-Energeia-Q3.pdf (https://www.energeia.no/reports)
+- Energeia AS (ENERG) Annual Reports & Filings : Energeia AS annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/energeia-as/)
 - Société ENERGEIA : Chiffre d'affaires, statuts, extrait d ... : Jul 14, 2026 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/energeia-978743896)
-- Société ENERGEIA : Chiffre d'affaires, statuts, extrait d ... : Jul 28, 2025 · ENERGEIA à SAINT-GEORGES-SUR-LAYON (49700) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/energeia-493S0493005010)
-- Energeia AS (F62) Chiffre d'affaires - Investing.com : La performance de Energeia en termes de chiffre d'affaires a baissé en 2021 (2,393 millions, -78,6%) et 2023 (6,193 millions, -16,6%) et a augmenté en 2022 (7,428 millions, +210,4%). (https://fr.investing.com/pro/DB:F62/explorer/total_rev)
-- OL:ENERG Financials  Energeia AS - Investing.com : Find the Energeia AS financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/energeia-as-financial-summary)

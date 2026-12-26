@@ -1,6 +1,6 @@
 # Drone Volt SA (ALDRV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 64
 - Devise : EUR
-- Capitalisation : 12,587,126
-- Cours / valeur comptable : 0.44064516
+- Capitalisation : 13,403,742
+- Cours / valeur comptable : 0.45483872
 - Marge nette : -110.6%
 - Marge opérationnelle : -43.5%
 - Rendement du dividende (%) : 0.0
@@ -52,17 +52,24 @@ Ratios calculés :
 | ROE | -64.1% | -84.2% | -23.5% | -143.0% |
 | Croissance du CA | -73.3% | 36.1% | 74.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Drone Volt : analyse, chiffres clés et valorisation : 2 days ago · Drone Volt : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/drone-volt-FR001400SVN0.html)
+- DOCUMENTS INVESTISSEURS - DRONE VOLT : Oct 14, 2026 · DRONE VOLT annonce la signature d’un protocole engageant avec Tonner Drones comprenant la cession des actifs de la société Azur Drones, ainsi qu’un partenariat industriel et commercial (https://www.dronevolt.com/fr/investissement-drone-volt/documents/)
+- Drone Volt : chiffre d'affaires en hausse de 15 % et perte ... : Sep 17, 2026 · Drone Volt a publié le 16 septembre 2026 ses comptes du premier semestre, marqués par une progression du chiffre d'affaires et un nouveau bond du taux de marge brute. Le constructeur français de drones professionnels réduit sa perte ne (https://www.ideal-investisseur.fr/actions-b/drone-volt-chiffre-daffaires-en-hausse-de-15-et-perte-nette-ramenee-a-46-m-au-premier-semestre-2026/25169.html)
+- Drone Volt: Actionnaires Dirigeants et Profil Société  ALDRV ... : 2 days ago · Drone Volt est spécialisé dans la conception, l'assemblage et la commercialisation de drones terrestres et aériens télécommandés destinés aux secteurs des médias (notamment de la diffusion ... (https://www.zonebourse.com/cours/action/DRONE-VOLT-25740071/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- DRONE VOLT : DRONE VOLT a enregistré en 2025 un chiffre d'affaires de 8,7 millions d'euros (32,7 millions d'euros en 2024), qui reflète l'arrêt du contrat de distribution historique à la fin du 3ème trimestre 2024 et le tournant vers les activités à forte marge. (https://www.dronevolt.com/wp-content/dv-investors/documents/CO/aldrv_resultats_annuels_2025.pdf)
-- Comptes et résultats Drone Volt : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Drone Volt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/drone-volt-FR001400SVN0-comptes.html)
-- DRONE VOLT : DRONE VOLT annonce ses résultats pour l'exercice ... : 1 Dans son communiqué du chiffre d'affaires annuel publié le 15 janvier 2025, DRONE VOLT avait annoncé un chiffre d'affaires non audité de 32 681 k€ et une marge brute de 4 031 k€. (https://www.dronevolt.com/wp-content/dv-investors/documents/CO/ALDRV_Resultats_2024.pdf)
-- Résultats entreprise DRONE VOLT, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALDRV/)
+- DRONE VOLT : Le chiffre d'affaires de DRONE VOLT FACTORY, SERVICES & ACADEMY (activités de production, de prestations de services et de formation) atteint 5,3 millions d'euros, en forte progression de +21% par rapport à 2024. (https://www.dronevolt.com/wp-content/dv-investors/documents/CO/aldrv_resultats_annuels_2025.pdf)
+- Comptes et résultats Drone Volt : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Drone Volt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/drone-volt-FR001400SVN0-comptes.html)
+- Documents investisseurs - DRONE VOLT : Oct 14, 2026 · DRONE VOLT Annonce une augmentation de capital d’un montant de 12,4 millions d’euros afin d’accompagner son dynamisme commercial et sa trajectoire de croissance (https://www.dronevolt.com/fr/investissement-drone-volt/documents/)
+- Drone Volt 2026 filings — annual reports & disclosures : All 78 regulatory filings released by Drone Volt in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/drone-volt/2026/)

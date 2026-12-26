@@ -1,6 +1,6 @@
 # Wendel (MF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 88,439
 - Devise : EUR
-- Capitalisation : 3,349,290,752
-- PER (prévu) : 17.24378
-- Cours / valeur comptable : 1.0925621
+- Capitalisation : 3,362,819,328
+- PER (prévu) : 17.313433
+- Cours / valeur comptable : 1.0969752
 - Marge nette : -1.1%
 - Marge opérationnelle : 11.9%
 - ROE : 8.0%
 - Dette / capitaux propres (%) : 113.442
 - Liquidité générale : 1.375
-- Rendement du dividende (%) : 7.22
+- Rendement du dividende (%) : 7.07
 - Bêta : 0.969
 - Plus haut 52 sem. : 91.65
 - Plus bas 52 sem. : 72.35
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -4.3% | 9.1% | 5.3% | 23.5% |
 | Croissance du CA | 6.1% | 0.1% | 5.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · Wendel (ENXTPA:MF) Stock Could Be 39% Overvalued After Committed Advisors Deal
@@ -70,7 +76,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 : Wendel Principal Investments : performance globale robuste et rotation active du portefeuille en 2025 • Solide croissance du chiffre d'affaires consolidé au global (+6,1 %) par rapport à 2024. • Belles performances opérationnelles de Bureau Veritas,  (https://www.wendelgroup.com/wp-content/uploads/2026/02/wendel-fr-fy-2025.pdf)
-- Comptes et résultats Wendel : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Wendel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/wendel-FR0000121204-comptes.html)
-- Résultats entreprise WENDEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de WENDEL MF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPMF/)
-- Activité et résultats annuels 2024 : une année très active ... : Le chiffre d'affaires de l'année 2024 s'est élevé à 6 240,9 M€, soit une hausse de 6,4 % par rapport à 2023. La croissance organique s'est établie à 10,2 %, dont 9,6 % au quatrième trimestre 2024, bénéficiant de solides tendances sous-jacentes dans l (https://wendelgroup.com/wp-content/uploads/2025/02/wendel-fr-fy-2024.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

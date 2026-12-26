@@ -1,6 +1,6 @@
 # AutoStore Holdings Ltd. (AUTO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 969
 - Devise : NOK
-- Capitalisation : 59,142,213,632
-- PER (12 mois) : 37.062504
-- PER (prévu) : 27.968102
-- Cours / valeur comptable : 4.165162
+- Capitalisation : 58,909,499,392
+- PER (12 mois) : 36.916668
+- PER (prévu) : 27.858051
+- Cours / valeur comptable : 4.1487727
 - Marge nette : 23.3%
 - Marge opérationnelle : 31.8%
 - ROE : 10.6%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 5.3% | 10.6% | -2.6% | 7.4% |
 | Croissance du CA | -10.4% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 192 | 166 | 180 |
+| Résultat opérationnel | 56 | 66 | 53 | 57 |
+| Résultat net | 38 | 51 | 40 | 41 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-06 · Simply Wall St. · What AutoStore Holders Got Right
@@ -68,13 +79,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Autostore Holdings Ltd (PK) (AUTSF) Comparaison des ... : Oct 29, 2026 · Autostore Holdings Ltd (PK) (AUTSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AUTSF/concurrents)
-- AutoStore Holdings Ltd. : Performances sectorielles ... : Comparaison sectorielle AutoStore Holdings Ltd. Équipement commercial (Valeurs industrielles) - Performances sectorielles ATOHY: (https://www.zonebourse.com/cours/action/AUTOSTORE-HOLDINGS-LTD-222160393/secteur/)
 - AutoStore Holdings Ltd (AUTO) Capitalisation - Investing.com : Nov 12, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à AutoStore Holdings Ltd car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte... (https://fr.investing.com/pro/OB:AUTO/explorer/marketcap)
+- AutoStore Shareholders - Full Share Overview  AutoStore : 3 days ago · Insights into AutoStore published reports, presentation material, and other items relevant to the financial market. Read more about AutoStore Shareholders. (https://www.autostoresystem.com/investors/share-information)
 - AutoStore Investor Relations and Reports  Learn more : Nov 5, 2026 · Find out how it all started and what AutoStore has planned for the future of order fulfillment. Investor relations, reports and presentations from AutoStore. Gain valuable insights into our performance, growth opportunities and press re (https://www.autostoresystem.com/investors)
 
 ## Recherche web : résultats et perspectives
 
-- AutoStore Investor Relations and Reports  Learn more : Nov 5, 2026 · Investor relations, reports and presentations from AutoStore. Gain valuable insights into our performance, growth opportunities and press releases. (https://www.autostoresystem.com/investors)
-- Autostore Holdings Ltd. 2026 filings — annual reports ... : All 97 regulatory filings released by Autostore Holdings Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/autostore-holdings-ltd/2026/)
+- AutoStore: Annual Report 2025 : Apr 23, 2026 · AutoStore™ combines automation, software, and AI to enable Intelligent Fulfillment across the entire lifecycle. Founded in Norway, we’ve grown into a global technology company delivering advanced technology that automates and orchestra (https://www.autostoresystem.com/investors/press-releases/autostore-annual-report-2025-c1bd1)
 - AutoStore Holdings - Rapports annuels - CompaniesMarketCap.com : AutoStore Holdings Ltd. est une société norvégienne d'automatisation d'entrepôts basée à Nedre Vats. Elle est connue pour son stockage en cube : des robots sur une grille apportent les bacs aux opérateurs. Elle vend via des partenaires à la distribut (https://companiesmarketcap.com/fr/autostore-holdings/rapports-annuels/)
-- AutoStore Holdings (OSL:AUTO) Revenue - Stock Analysis : 10 hours ago · Current and historical revenue information for AutoStore Holdings Ltd. (OSL:AUTO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AUTO/revenue/)
+- Autostore Holdings Annual Report 2025 - AutoStore: Annual… (PDF) : Apr 23, 2026 · As a result, AutoStore maintained healthy fundamentals, delivering 72% gross margin, 42% adjusted EBITDA margin, and 76% cash conversion. This financial strength allowed us to continue investing in growth and innovation. (https://financialfilings.com/filings/autostore-holdings-ltd/annual-report/2026/35569268/)
+- AutoStore Holdings (OSL:AUTO) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for AutoStore Holdings Ltd. (OSL:AUTO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AUTO/revenue/)

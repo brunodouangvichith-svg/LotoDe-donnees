@@ -1,6 +1,6 @@
 # Banca Generali S.p.A. (BGN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,13 +10,13 @@
 - Effectif : 1,366
 - Devise : EUR
 - Capitalisation : 6,479,895,552
-- PER (12 mois) : 12.428884
+- PER (12 mois) : 12.321041
 - PER (prévu) : 14.854488
 - Cours / valeur comptable : 4.3213634
 - Marge nette : 44.5%
 - Marge opérationnelle : 61.5%
 - ROE : 33.7%
-- Rendement du dividende (%) : 5.16
+- Rendement du dividende (%) : 5.02
 - Bêta : 0.684
 - Plus haut 52 sem. : 69.75
 - Plus bas 52 sem. : 48.54
@@ -44,6 +44,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 28.4% | 29.5% | 26.9% | 19.9% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 105 | 152 | 126 | 131 |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · Is Banca Generali (BIT:BGN) Priced For Perfection After A 105% Run?
@@ -55,10 +63,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Banca Generali S.p.A. : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles 0DQZ:LON (https://www.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-9677308/secteur-consensus/)
-- Banca Generali S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles B7A: (https://www.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-131086256/secteur-notations/)
-- Banca Generali S.p.A. : Comparaison Sectorielle de la ... : Aug 10, 2026 · Secteur: Services Financiers Services bancaires et d'investissements Services bancaires et d'investissements Banques Banques privées Région: Monde Europe Amérique du Nord Afrique Asie Océanie Moyen-Orient Amérique du Sud Amérique centr (https://ch.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-111964873/secteur-valorisation/)
-- Analyse comparative pour Banca Generali SpA. Comparez la ... : Comprenez rapidement comment les performances financières de Banca Generali SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la performance du cours de l'action, la rotation des stocks (https://fr.investing.com/pro/WBAG:BGN/compare/BIT:BMED,BIT:PRO,ENXTAM:VLK,BIT:1DBK,DB:QB7,DB:BFV)
+- Banca Generali S.p.A. : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Banca Generali S.p.A. Banques privées (Services Financiers) - Performances sectorielles B7A: (https://www.zonebourse.com/cours/action/BANCA-GENERALI-S-P-A-131086256/secteur-consensus/)
+- Analyse comparative pour Banca Generali SpA. Comparez la ... : Comprenez rapidement comment les performances financières de Banca Generali SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges,... (https://fr.investing.com/pro/WBAG:BGN/compare/BIT:BMED,BIT:PRO,ENXTAM:VLK,BIT:1DBK,DB:QB7,DB:BFV)
+- Banca Generali - 2025 Company Profile & Team - Tracxn : Oct 15, 2025 · Explore Banca Generali's in-depth company profile, including leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/banca-generali/__t_1n8_ttdnCrvfaJkc0Fz8ZkqKIjOUiZRJa06BG5bPM)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

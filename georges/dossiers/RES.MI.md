@@ -1,6 +1,6 @@
 # Recupero Etico Sostenibile S.p.A. (RES.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 89
 - Devise : EUR
-- Capitalisation : 128,803,552
-- PER (12 mois) : 27.586208
-- PER (prévu) : 16.359919
-- Cours / valeur comptable : 3.1545742
+- Capitalisation : 125,583,464
+- PER (12 mois) : 26.896553
+- PER (prévu) : 15.950921
+- Cours / valeur comptable : 3.0757098
 - Marge nette : 12.3%
 - Marge opérationnelle : 19.4%
 - ROE : 13.7%
 - Dette / capitaux propres (%) : 39.701
 - Liquidité générale : 2.438
-- Rendement du dividende (%) : 1.02
+- Rendement du dividende (%) : 1.03
 - Bêta : -0.358
 - Plus haut 52 sem. : 8.52
 - Plus bas 52 sem. : 6.18
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 9.8% | 28.2% | 14.0% | 0.1% |
 | Croissance du CA | 9.1% | 45.5% | -11.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-13 · Simply Wall St. · 3 European Stocks Possibly Trading At Discounts Of Up To 39.3%
@@ -68,13 +72,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Recupero Etico Sostenibile S.p.A. Transfer on Euronext : Dec 10, 2026 · Recupero Etico Sostenibile S.p.A. is specialized in waste management services. The group provides industrial recycling and disposal of urban waste, through sorting, collection, transport and treatment operations, up to their energy rec (https://live.euronext.com/en/ipo-showcase/recupero-etico-sostenibile-spa)
-- RES  Recupero Etico Sostenibile S.p.A. Stock Overview (Italy ... : 4 days ago · Complete Recupero Etico Sostenibile S.p.A. stock information by Barron's. View real-time RES stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/res?countrycode=it)
-- Recupero Etico Sostenibile SpA, RES:MIL profile - FT.com : 22 hours ago · Use our equities screener to discover other potential opportunities. Recupero Etico Sostenibile SpA is an Italy-based company engaged in the waste management industry. (https://markets.ft.com/data/equities/tearsheet/profile?s=RES:MIL)
+- Cours Recupero Etico Sostenibile S.p.A. - Zonebourse.com : 5 days ago · Recupero Etico Sostenibile SpA est une société basée en Italie qui opère dans le secteur de la gestion des déchets. (https://www.zonebourse.com/cours/action/RECUPERO-ETICO-SOSTENIBIL-154159736/)
 - Recupero Etico Sostenibile S.p.A. (RES) Stock Price Today - WSJ : View the latest Recupero Etico Sostenibile S.p.A. (RES) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/IT/RES)
+- Azioni Recupero Etico Sostenibile S.p.A. - MarketScreener : 3 days ago · Recupero Etico Sostenibile SpA è un'azienda con sede in Italia che opera nel settore della gestione dei rifiuti. (https://it.marketscreener.com/quotazioni/azione/RECUPERO-ETICO-SOSTENIBIL-154159736/)
 
 ## Recherche web : résultats et perspectives
 
 - Recupero Etico Sostenibile 2025 filings — annual reports ... : All 58 regulatory filings released by Recupero Etico Sostenibile in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/recupero-etico-sostenibile/2025/)
-- Relazione di revisione - RECUPERO ETICO SOSTENIBILE S.p.A. : Abbiamo svolto la revisione contabile del bilancio consolidato del Gruppo Recupero Etico Sostenibile (il Gruppo) costituito dallo stato patrimoniale al 31 dicembre 2025, dal conto economico, dal rendiconto finanziario per l’esercizio chiuso a tale da (https://recuperoeticosostenibile.it/wp-content/uploads/2026/04/Bilancio-consolidato-Res-Spa-2025.pdf)
 - Recupero Etico Sostenibile S.p.A. publie ses résultats ... : Apr 10, 2026 · Le chiffre d'affaires s'est établi à 33,9 millions d'euros, comparativement aux 31,73 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/recupero-etico-sostenibile-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2-ce7e50d3de8ff62c)
-- Recupero Etico Sostenibile S.p.A. Reports Earnings Results ... : Apr 9, 2026 · Recupero Etico Sostenibile S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 30.47 million compared to EUR 27.92 million a year ago. Revenue was EUR 33.9 mi (https://www.marketscreener.com/news/recupero-etico-sostenibile-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e50d3de8ff62c)
+- RECUPERO ETICO SOSTENIBILE S.p.A. : Abbiamo svolto la revisione contabile del bilancio d’esercizio della Recupero Etico sostenibile S.p.A. (la Società) costituito dallo stato patrimoniale al 31 dicembre 2025, dal conto economico e dal rendiconto finanziario per l’esercizio chiuso a tal (https://recuperoeticosostenibile.it/wp-content/uploads/2026/04/progetto-di-bilancio-di-esercizio-al-31-dicembre-2025.pdf)
+- Recupero Etico Sostenibile Investor Relations — Annual ... : Dec 31, 2025 · Recupero Etico Sostenibile (RES) is a company specializing in waste management and the circular economy. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the reports. (https://financialfilings.com/companies/recupero-etico-sostenibile/)

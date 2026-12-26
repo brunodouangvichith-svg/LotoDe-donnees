@@ -1,6 +1,6 @@
 # Ubaldi Costruzioni S.p.A. (UBA.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 53
 - Devise : EUR
-- Capitalisation : 62,025,044
-- PER (12 mois) : 11.962962
-- PER (prévu) : 9.161302
-- Cours / valeur comptable : 0.5136768
+- Capitalisation : 62,217,072
+- PER (12 mois) : 12.0
+- PER (prévu) : 9.189665
+- Cours / valeur comptable : 0.5152672
 - Marge nette : 10.6%
 - Marge opérationnelle : 18.2%
 - ROE : 26.9%
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | 27.4% | 33.3% | 34.0% | 7.4% |
 | Croissance du CA | n/d | n/d | 57.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
+- Ubaldi Costruzioni (BIT:UBA) Market Cap & Net Worth : 3 days ago · Current and historical market capitalization for Ubaldi Costruzioni S.p.A. (BIT:UBA) stock, including annual, quarterly and daily history with a chart and statistics. (https://stockanalysis.com/quote/bit/UBA/market-cap/)
 - Ubaldi Costruzioni S.p.A.: Sector comparison by ... : Jan 15, 2026 · Sector comparison Ubaldi Costruzioni S.p.A. Other Construction & Engineering (Industrials) - Sector performance UBA:BIT (https://www.marketscreener.com/quote/stock/UBALDI-COSTRUZIONI-S-P-A-180736888/sector-ratings/)
-- Ubaldi Costruzioni S.p.A.: Sector Comparison (Other ... : Sector comparison Ubaldi Costruzioni S.p.A. Other Construction & Engineering (Industrials) - Sector performance UBA:BIT (https://www.marketscreener.com/quote/stock/UBALDI-COSTRUZIONI-S-P-A-180736888/sector-consensus/)
-- UBALDI COSTRUZIONI SPA (UBA) Chiffre d'affaires : 1 day ago · Nous avons identifié les entreprises suivantes comme étant similaires à UBALDI COSTRUZIONI SPA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte... (https://fr.investing.com/pro/XMIL:UBA/explorer/total_rev)
-- UBALDI COSTRUZIONI  IT0005628158  Euronext exchange Live quotes : Stock UBALDI COSTRUZIONI Common Stock IT0005628158 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005628158-EXGM)
+- Ubaldi Costruzioni S.p.A.: Shareholders Board Members ... : Dec 31, 2016 · Ubaldi Costruzioni SpA is an Italy-based company primarily engaged in Construction Industry. The Company is active through a variety of sectors, including Infrastructure Development, Maritime Works, Hydraulic Engineering , Civil and Co (https://www.marketscreener.com/quote/stock/UBALDI-COSTRUZIONI-S-P-A-180619640/company/)
+- Ubaldi Costruzioni S.p.A. Financials  UBA  Barron's : Ubaldi Costruzioni S.p.A. detailed financials by Barron's. View UBA business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/uba/financials?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- Ubaldi Costruzioni S.p.A. 2025 filings — annual reports ... : Oct 15, 2025 · All 43 regulatory filings released by Ubaldi Costruzioni S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ubaldi-costruzioni-spa/2025/)
-- Ubaldi Costruzioni S.p.A. publie ses résultats annuels pour l ... : Apr 7, 2026 · Le chiffre d'affaires s'est établi à 44,97 millions d'euros, comparativement aux 36,27 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/ubaldi-costruzioni-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50dbdf80f321)
 - UBA.IT  Ubaldi Costruzioni S.p.A. Annual Income Statement - WSJ : Ubaldi Costruzioni S.p.A. annual income statement. View UBA.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/UBA/financials/annual/income-statement)
+- Ubaldi Costruzioni S.p.A. 2025 filings — annual reports ... : Oct 15, 2025 · All 43 regulatory filings released by Ubaldi Costruzioni S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ubaldi-costruzioni-spa/2025/)
+- UBA.IT  Ubaldi Costruzioni S.p.A. Financial Statements - WSJ : Ubaldi Costruzioni S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View UBA.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/UBA/financials)
 - Ubaldi Costruzioni : résultat et chiffre d'affaires en ... : Mar 23, 2026 · Ubaldi Costruzioni Spa a annoncé lundi avoir clôturé l'exercice 2025 sur un bénéfice net de 5,1 millions EUR, contre 3,5 millions EUR au 31 décembre 2024, soit une progression de 47%. (https://www.zonebourse.com/actualite-bourse/ubaldi-costruzioni-resultat-et-chiffre-d-affaires-en-croissance-a-deux-chiffres-en-2025-ce7e5edcd18af620)

@@ -1,6 +1,6 @@
 # We.Connect SA (ALWEC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 300
 - Devise : EUR
-- Capitalisation : 75,495,880
-- PER (12 mois) : 2.0015821
-- Cours / valeur comptable : 0.7312561
+- Capitalisation : 75,197,480
+- PER (12 mois) : 1.993671
+- Cours / valeur comptable : 0.72836584
 - Marge nette : 7.2%
 - Marge opérationnelle : 8.1%
 - ROE : 44.4%
 - Dette / capitaux propres (%) : 24.171
 - Liquidité générale : 2.212
-- Rendement du dividende (%) : 1.61
+- Rendement du dividende (%) : 1.59
 - Bêta : 0.733
 - Plus haut 52 sem. : 29.6
 - Plus bas 52 sem. : 20.8
@@ -56,14 +56,24 @@ Ratios calculés :
 | ROE | 38.7% | 12.6% | 18.7% | 18.4% |
 | Croissance du CA | 51.2% | 13.7% | 11.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- We.Connect (EPA:ALWEC) Stock Price, Chart & NewsWE.CONNECT Cours Action ALWEC, Cotation Bourse ... - BoursoramaWe. Conne : 3 days ago · Get the latest We.Connect SA (EPA:ALWEC) stock price quote with financials, statistics, dividends, charts, historical data and more. Le cours de l'action WE.CONNECT ALWEC en temps réel sur Boursorama : historique de la cotation sur Euron (https://stockanalysis.com/quote/epa/ALWEC/)
+- WE.CONNECT Cours Action ALWEC, Cotation Bourse ... - Boursorama : Le cours de l'action WE.CONNECT ALWEC en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALWEC/)
+- We. Connect SA, ALWEC:PAR profile - FT.com : 2 days ago · We. Connect SA (ALWEC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.markitdigital.com/data/equities/tearsheet/profile?s=ALWEC:PAR)
+- We. Connect SA, ALWEC:PAR profile - FT.com : 3 days ago · We. Connect SA is a French-based company specializes in the design, manufacturing and distribution of computer, peripheral and electronic equipment and products to professionals. The Company products mainly include computers, monitors, m (https://markets.ft.com/data/equities/tearsheet/profile?s=ALWEC:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Communiqués Financiers - WE Connect : 18 avril 2023 : Résultats annuels 2022 – Chiffre d’affaires consolidé en hausse de 9,2% ; stabilité du résultat d’exploitation ; résultat net en hausse de 24,0% (http://www.connect-we.fr/content/6-communiques-financiers)
+- Communiqués financiers - WE Connect : 18 avril 2023 Résultats annuels 2022 – Chiffre d’affaires consolidé en hausse de 9,2% ; stabilité du résultat d’exploitation ; résultat net en hausse de 24,0% PDF (https://www.connect-we.com/communiques-financiers)
+- Informations financières - WE Connect : 30 avril 2015 : Rapports et comptes annuels Techniline 2014. (http://www.connect-we.fr/content/11-informations-financieres)
+- Comptes et résultats We.Connect : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de We.Connect : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/we-connect-FR0013079092-comptes.html)

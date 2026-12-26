@@ -1,6 +1,6 @@
 # Atari SA (ALATA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 299
 - Devise : EUR
-- Capitalisation : 46,910,356
-- Cours / valeur comptable : 10.302535
+- Capitalisation : 47,818,776
+- Cours / valeur comptable : 10.502044
 - Marge nette : -7.1%
 - Marge opérationnelle : -14.1%
 - ROE : -800.0%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | -117.6% | 663.2% | -103.1% | -121.8% |
 | Croissance du CA | 66.7% | 63.1% | 104.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -64,11 +68,11 @@ Ratios calculés :
 - Atari SA (ALATA) Comparaison des Concurrents Déclarés ... : Atari SA (ALATA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/atari-ALATA/concurrents)
 - ATARI SA (PK) (PONGF) Comparaison des Concurrents Déclarés ... : ATARI SA (PK) (PONGF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/PONGF/concurrents)
 - Atari S.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Atari S.A. Jeux, jouets et véhicules pour enfants (Consommation cyclique) - Performances sectorielles ALATA:EPA (https://www.zonebourse.com/cours/action/ATARI-S-A-2168735/secteur-notations/)
-- Atari : secteur d’activité, comparables et performances ...Atari SA (IFG) Actions en circulation - Investing.comLes marq : Atari et son secteur Biens de loisirs : comparaison avec 26 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Sep 17, 2026 · Le actions en circulation de Atari est de 2,901 millions. Consulter tendances, gr (https://www.abcbourse.com/marches/secteur/ALATAp)
+- Les marques concurrente de ATARI : La marque ATARI, fondée en 1972 (États-Unis), a 48 marques sœurs et 1166 marques concurrentes. La marque ATARI est détenue par ATARI, société cotée à Paris. Son code de société cotée dit ISIN est FR0010478248. Le secteur de ATARI est Médias interacti (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-atari-20737908400-fr0010478248/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- Publications financières - ATARI Investisseurs : Aug 5, 2026 · DOCUMENTATION FINANCIÈRE 3 août 2017 Document de référence / Rapport annuel 2016 – 2017 Chiffre d’affaires et Résultats annuels 2016-2017 Actualisation du Document de référence / Rapport semestriel 2016 – 2017 Chiffre d’affaires et Résu (https://atari-investisseurs.fr/publications-financieres/)
+- Publications financières - ATARI Investisseurs : Aug 5, 2026 · Chiffre d’affaires et Résultats semestriels 2016-2017 Avis EURONEXT relatif à l’ajustement du ratio de conversion des OCEANE Résultat de l’augmentation de capital close le 10 novembre 2016 Note d’Opération – Augmentation de capital du 2 (https://atari-investisseurs.fr/publications-financieres/)
 - Atari : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Atari : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/atari-FR00140173Y6-comptes.html)
-- Résultats entreprise ATARI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ATARI ALATA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALATA/)
-- ATARI - Rapports annuels - CompaniesMarketCap.com : Pour certaines années, ATARI ne publie pas de rapport annuel distinct. Dans ces cas, le rapport intégré ou le document d'enregistrement universel est affiché à la place. (https://companiesmarketcap.com/fr/atari/rapports-annuels/)
+- Résultats entreprise ATARI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ATARI ALATA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALATA/)
+- Atari : chiffre d'affaires de 64 M$ en 2026, en hausse de 79 ... : May 27, 2026 · Cette progression place Atari à ses plus hauts niveaux de chiffre d'affaires depuis plus d'une décennie. Le communiqué souligne que cette dynamique découle principalement de la stratégie jeux vidéo initiée quatre ans auparavant, combin (https://www.ideal-investisseur.fr/actions-b/atari-chiffre-daffaires-de-64-m-en-2026-en-hausse-de-79-sur-un-an/19790.html)

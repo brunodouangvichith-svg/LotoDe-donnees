@@ -1,6 +1,6 @@
 # Signaux Girod S.A. (ALGIR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : France
 - Effectif : 754
 - Devise : EUR
-- Capitalisation : 15,566,808
-- Cours / valeur comptable : 0.30754855
+- Capitalisation : 15,960,905
+- Cours / valeur comptable : 0.31533462
 - Marge nette : -0.6%
 - Marge opérationnelle : 2.7%
 - ROE : -1.2%
 - Dette / capitaux propres (%) : 40.894
 - Liquidité générale : 2.585
-- Rendement du dividende (%) : 9.43
+- Rendement du dividende (%) : 9.26
 - Bêta : 0.304
 - Plus haut 52 sem. : 20.2
 - Plus bas 52 sem. : 14.45
@@ -55,24 +55,28 @@ Ratios calculés :
 | ROE | 1.4% | 1.6% | 5.4% | -7.1% |
 | Croissance du CA | -0.2% | -3.2% | 2.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - Concurrents de SIGNAUX GIROD - FranceEnvironnement : Concurrents potentiels de SIGNAUX GIROD Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à SIGNAUX GIROD. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exh (https://www.franceenvironnement.com/entreprise/signaux-girod--morez-400163181/concurrents)
 - Signaux Girod - 2026 Company Profile & Team - Tracxn : Mar 8, 2026 · Explore Signaux Girod's in-depth company profile, including funding details, key investors, and competitors. (https://tracxn.com/d/companies/signauxgirod/__avF2OSepLTaoKM0XbPhCH3PEMDCe0LLWT2R_S5gjl8Y)
+- Signaux Girod SA, ALGIR:PAR profile - FT.com : 2 days ago · Signaux Girod SA (ALGIR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALGIR:PAR)
 - Signaux Girod - Overview, News & Similar companies - ZoomInfo : Signaux Girod, established in 1905, is a prominent French manufacturer operating within the Building Materials and Manufacturing sectors. The company specializes in providing comprehensive road signage and urban development solutions. (https://www.zoominfo.com/c/signaux-girod-sa/207552722)
-- Signaux Girod SA, ALGIR:PAR profile - FT.com : 1 day ago · Use our equities screener to discover other potential opportunities. Signaux Girod SA is a France-based company engaged in the design, development, installation, maintenance and lease of... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALGIR:PAR)
 
 ## Recherche web : résultats et perspectives
 
 - Signaux Girod Chiffre d'affaires annuel 2025 2026 : En raison d’une dégradation de son activité en France et à l’international au cours du second semestre, le groupe confirme qu’il ne sera pas en mesure d’atteindre ses objectifs annuels. (https://girod-group.com/wp-content/plugins/we-accordion/uploads/SG_CA_annuel_2025_2026.pdf)
-- Comptes et résultats Signaux Girod : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Signaux Girod : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/signaux-girod-FR0000060790-comptes.html)
-- Société SIGNAUX GIROD : Chiffre d'affaires, statuts, extrait ... : SIGNAUX GIROD à BELLEFONTAINE (39400) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/signaux-girod-646050476)
+- Signaux Girod : Chiffre d'affaires annuel 2025/2026 : Nov 26, 2026 · Prochain communiqué : Résultats annuels le 28 janvier 2027 après bourse. Retrouvez ce communiqué et les informations sur le groupe Girod sur notre site www.girod-group.com Pièce jointe Signaux Girod Chiffre d'affaires annuel 2025 2026 (https://markets.ft.com/data/announce/detail?dockey=1330-1001315688fr-5IKCLTP9KB85NV3NQRKCH4CK4Q)
+- Comptes et résultats Signaux Girod : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Signaux Girod : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/signaux-girod-FR0000060790-comptes.html)
 - Signaux Girod : Chiffre d'affaires annuel 2025/2026 - Le Devoir : Nov 26, 2026 · Le chiffre d’affaires de l’activité Signalisation France diminue de 2,8% sur l’exercice (-6,2 % à périmètre constant). Cette détérioration s’est notamment matérialisée au second semestre, à... (https://www.ledevoir.com/communiques-de-presse/1027946/signaux-girod-chiffre-affaires-annuel-2025-2026)

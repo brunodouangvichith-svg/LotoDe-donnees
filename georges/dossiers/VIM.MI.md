@@ -1,6 +1,6 @@
 # Vimi Fasteners S.p.A. (VIM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 265
 - Devise : EUR
-- Capitalisation : 18,578,692
-- PER (12 mois) : 13.8
-- Cours / valeur comptable : 0.5646481
+- Capitalisation : 19,521,092
+- PER (12 mois) : 14.5
+- Cours / valeur comptable : 0.59328973
 - Marge nette : 2.3%
 - Marge opérationnelle : 4.6%
 - ROE : 4.1%
 - Dette / capitaux propres (%) : 71.409
 - Liquidité générale : 1.015
-- Rendement du dividende (%) : 7.35
+- Rendement du dividende (%) : 6.9
 - Bêta : 0.311
 - Plus haut 52 sem. : 1.9
 - Plus bas 52 sem. : 1.08
@@ -56,17 +56,21 @@ Ratios calculés :
 | ROE | 4.4% | 1.7% | 6.2% | 5.8% |
 | Croissance du CA | 1.3% | -8.4% | 15.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vimi Fasteners S.p.A. Company & People  VIM  Barron's : 3 days ago · Vimi Fasteners SpA engages in the manufacture and marketing of mechanical fasteners for industrial applications. (https://www.barrons.com/market-data/stocks/vim/company-people?countrycode=it)
+- Home - Vimi : Established in 1967 Vimi Fasteners operates in the field of high-precision mechanical components and is a leader in the design and production of highly engineered fasteners for the automotive, industrial, oil & gas, aerospace and motorsport sectors. (https://vimifasteners.com/en/home-english/)
+- Secteur Vimi Fasteners S.p.A. - Zonebourse.com : Comparaison sectorielle Vimi Fasteners S.p.A. Pièces et composants Industriels (Valeurs industrielles) - Performances sectorielles VIM:BIT (https://www.zonebourse.com/cours/action/VIMI-FASTENERS-S-P-A-45166587/secteur/)
+- Home - Vimi Fasteners : Fondata nel 1967 Vimi Fasteners opera nel settore della meccanica di alta precisione ed è leader nella progettazione e produzione di organi di fissaggio di alta ingegneria per i settori automotive, veicoli industriali, oil & gas, aerospace e motorspo (https://vimifasteners.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements and reports - Vimi : Financial statements and reports 2019 Bilancio Vimi Fasteners al 31.12.2019 Bilancio Consolidato al 31.12.2019 Relazione Finanziaria Semestrale consolidata al 30.06.2019 (https://vimifasteners.com/en/investor-relation-en/budgets-and-reports/)
-- Résultats entreprise VIMI FASTENERS, chiffre d'affaires (CA ... : Consultez les données financières de VIMI FASTENERS VIM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gVIM/)
-- Résultats entreprise VIMI FASTENERS, chiffre d'affaires (CA ... : Consultez les données financières de VIMI FASTENERS IT0004717200 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0004717200/)
-- Vimi Fasteners S.p.A. publie ses résultats annuels pour l ... : Mar 27, 2026 · Sur la période, la société a fait état d'un chiffre d'affaires de 56,94 millions d'euros, contre 56,19 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/vimi-fasteners-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9dd80f325)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

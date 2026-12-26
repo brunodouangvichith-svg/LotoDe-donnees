@@ -1,6 +1,6 @@
 # Moreld ASA (MORLD.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 2,800
 - Devise : NOK
-- Capitalisation : 5,440,850,432
-- PER (12 mois) : 19.28125
-- PER (prévu) : 11.220631
-- Cours / valeur comptable : 7.5686946
+- Capitalisation : 5,432,031,744
+- PER (12 mois) : 19.25
+- PER (prévu) : 11.202444
+- Cours / valeur comptable : 7.5564275
 - Marge nette : 3.5%
 - Marge opérationnelle : 5.3%
 - ROE : 37.7%
 - Dette / capitaux propres (%) : 393.387
 - Liquidité générale : 1.037
-- Rendement du dividende (%) : 6.6
+- Rendement du dividende (%) : 6.49
 - Bêta : -0.798
 - Plus haut 52 sem. : 31.6
 - Plus bas 52 sem. : 15.48
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 36.0% | -101.8% | 103.0% |
 | Croissance du CA | 38.0% | 665749.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2,210 | 2,511 | 1,379 | 2,199 |
+| Résultat opérationnel | 296 | 247 | -167 | 65 |
+| Résultat net | 220 | 137 | -182 | 71 |
+| Croissance du CA sur un an | 6.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-06 · GuruFocus.com · Moreld ASA (FRA:C28) (Q3 2026) Earnings Call Highlights: Raised EBITDA Guidance and Record ...
@@ -66,13 +75,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Moreld ASA : Performances sectorielles - Construction et ... : Comparaison sectorielle Moreld ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles MORLD: (https://www.zonebourse.com/cours/action/MORELD-ASA-180320347/secteur/)
-- Moreld ASA, MORLD:OSL profile - FT.com - Financial Times : 1 day ago · Moreld ASA (MORLD:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MORLD:OSL)
+- Moreld ASA, MORLD:OSL profile - FT.com - Financial Times : 3 days ago · Moreld ASA (MORLD:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MORLD:OSL)
+- Moreld ASA publie ses résultats pour le troisième trimestre ... : Nov 5, 2026 · La société opère dans de nombreux secteurs, notamment l'énergie offshore, les énergies renouvelables, l'industrie maritime, l'aquaculture et les marchés terrestres. (https://www.zonebourse.com/actualite-bourse/moreld-asa-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-30-septembre-20-ce785fddd88ef020)
 - Moreld - Enabling the energy transition : Moreld is the parent company of Ocean Installer, Moreld Apply and Global Maritime. Ocean Installer are specialists within marine and subsea construction, and experts in delivering large and complex subsea projects worldwide. (https://www.moreld.com/)
-- Moreld ASA: Shareholders Board Members Managers and Company ... : 13 hours ago · It aims to support the lifecycle of offshore infrastructure, including oil and gas platforms, subsea installations as well as renewable energy projects. Moreld ASA operates through several subsidiaries, including Moreld Apply, Ocean In (https://www.marketscreener.com/quote/stock/MORELD-ASA-180320347/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Moreld ASA publie ses résultats annuels pour l'exercice clos ... : Feb 12, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 9 828,69 millions de NOK, contre 7 124,59 millions de NOK un an plus tôt. Les revenus se sont élevés à 9 838,33... (https://www.zonebourse.com/actualite-bourse/moreld-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ddada8bf52d)
-- Moreld ASA (OSL:MORLD) Revenue - Stock Analysis : 22 hours ago · Current and historical revenue information for Moreld ASA (OSL:MORLD) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MORLD/revenue/)
-- Third quarter 2026 results  Moreld Group : Nov 5, 2026 · Stavanger, 5 November 2026: Moreld delivered another strong quarter with revenues of NOK 2.2 billion and adjusted EBITDA of NOK 376 million, corresponding to an EBITDA margin of 17 per cent. The result was driven by high vessel utilisat (https://www.moreld.com/news/moreld-asa-third-quarter-2026-results)
-- Moreld AS 2026 filings — annual reports & disclosures : All 152 regulatory filings released by Moreld AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/moreld-as/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

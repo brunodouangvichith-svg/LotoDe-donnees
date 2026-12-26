@@ -1,6 +1,6 @@
 # Hera S.p.A. (HER.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 10,051
 - Devise : EUR
-- Capitalisation : 5,401,862,144
-- PER (12 mois) : 11.7625
-- PER (prévu) : 11.485064
-- Cours / valeur comptable : 1.3371226
+- Capitalisation : 5,413,343,232
+- PER (12 mois) : 11.7875
+- PER (prévu) : 11.509475
+- Cours / valeur comptable : 1.3399645
 - Marge nette : 3.4%
 - Marge opérationnelle : 5.2%
 - ROE : 12.1%
 - Dette / capitaux propres (%) : 133.526
 - Liquidité générale : 1.025
-- Rendement du dividende (%) : 4.28
+- Rendement du dividende (%) : 4.24
 - Bêta : 0.808
 - Plus haut 52 sem. : 4.45
 - Plus bas 52 sem. : 3.412
@@ -57,21 +57,35 @@ Ratios calculés :
 | ROE | 11.4% | 13.4% | 12.8% | 7.5% |
 | Croissance du CA | -0.6% | -15.9% | -23.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,756 | 2,988 | 3,518 | 3,447 |
+| Résultat opérationnel | 150 | 136 | 249 | 296 |
+| Résultat net | 69 | 81 | 155 | 170 |
+| Croissance du CA sur un an | 45.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-24
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Hera S.p.A. - Wikipedia : Managing networks spanning 20 thousand km, Hera Group distributes natural gas in the provinces of Bologna, Ravenna, Forlì-Cesena, Ferrara, Modena, Rimini, Padua, Trieste, Gorizia and Udine. Through its subsidiary Marche Multiservizi, it also has a pr (https://en.wikipedia.org/wiki/Hera_S.p.A.)
+- Hera Spa (HER) Comparaison des Concurrents Déclarés ... : Hera Spa (HER) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/HER/concurrents)
+- Hera SpA (PK) (HRASF) Comparaison des Concurrents Déclarés ... : Hera SpA (PK) (HRASF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/HRASF/concurrents)
+- Hera Spa (HER) Publicly Disclosed Competitors Comparison  ADVFN : Hera Spa (HER) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/HER/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Hera S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 25, 2026 · Hera S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 12.812,2 millions d ... (https://www.zonebourse.com/actualite-bourse/hera-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3d08cf326)
-- Results and Presentations - Hera Group : The Hera Group is the leading multi-utility in environmental, water, and energy services based in Bologna. (https://eng.gruppohera.it/group_eng/investor-relations/results-and-presentations)
+- Hera S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 25, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 12.812,2 millions d'euros, contre 12.889,7 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/hera-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3d08cf326)
+- Results and Presentations - Hera Group : Summary data and overall documentation regarding Hera Group's financial statements and results. (https://eng.gruppohera.it/group_eng/investor-relations/results-and-presentations)
 - Risultati e presentazioni - Gruppo Hera : In questa sezione si trovano dati di sintesi e tutta la documentazione su bilanci e risultati del Gruppo Hera. (https://www.gruppohera.it/gruppo/investitori/risultati-e-presentazioni)
-- Société HÉRA (814697892) : Chiffre d'affaires, statuts ... : HÉRA à CHATILLON (92320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/hera-814697892)
+- Société HERA GROUPE : Chiffre d'affaires, statuts, extrait d ... : Mar 18, 2022 · Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Nouveau siège. (https://www.pappers.fr/entreprise/hera-groupe-911533818)

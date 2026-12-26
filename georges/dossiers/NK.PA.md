@@ -1,6 +1,6 @@
 # Imerys S.A. (NK.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : France
 - Effectif : 12,300
 - Devise : EUR
-- Capitalisation : 2,130,677,120
-- PER (12 mois) : 17.205479
-- PER (prévu) : 12.788271
-- Cours / valeur comptable : 0.79877895
+- Capitalisation : 2,151,033,856
+- PER (12 mois) : 17.369864
+- PER (prévu) : 12.910452
+- Cours / valeur comptable : 0.8064106
 - Marge nette : -12.5%
 - Marge opérationnelle : 6.7%
 - Dette / capitaux propres (%) : 87.594
-- Rendement du dividende (%) : 3.06
+- Rendement du dividende (%) : 2.96
 - Bêta : 0.731
 - Plus haut 52 sem. : 28.54
 - Plus bas 52 sem. : 19.68
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | -15.7% | -2.9% | 1.6% | 7.1% |
 | Croissance du CA | -6.1% | -5.0% | -11.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · Imerys (ENXTPA:NK) Stock Could Be A Bargain Based On Cash Flow
@@ -65,11 +71,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Imerys (NK) Comparaison des Concurrents Déclarés Publiquement ... : Imerys (NK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/imerys-NK/concurrents)
-- Imerys Competitors - Comparably : Imerys competitors include Omya, Eramet, Arkema, Lomiko Metals and Technologies and Terreal. Imerys ranks 1st in Overall Culture Score on Comparably vs its competitors. (https://www.comparably.com/companies/350444/competitors)
-- Imerys SA Peers & Key Competitors - GlobalData : Discover information and data insights on Imerys SA's key competitors and market peers. (https://www.globaldata.com/company-profile/imerys-sa/competitors/)
-- Analyse Imerys S.A. de la part de marché pour mars 2024 : Consultez les performances de Imerys S.A. pendant mars 2024, analysez l'état des actions Imerys S.A. et la situation financière, découvrez les principaux concurrents de Imerys S.A., les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/imerys.co.jp/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats financiers - Imerys : Calendrier Financier 18 fév 2027 — 18:30 (CET) Résultats annuels 2026 Ajouter au calendrier 29 avr 2027 — 18:00 (CEST) (https://www.imerys.com/fr/investisseurs/resultats-financiers)
+- Comptes et résultats Imerys : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Imerys : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/imerys-FR0000120859-comptes.html)
+- Résultats entreprise IMERYS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IMERYS NK Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNK/)
+- Chiffre d'affaires et résultat Imerys, comptes détaillés ... : Consultez les comptes détaillés de la société Imerys. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/imerys-FR0000120859,FR.html)

@@ -1,6 +1,6 @@
 # Alia Mentis Spa (ALMS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 30.9% | 33.6% |
 | Croissance du CA | 92.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Alia Mentis Spa : Comparaison Sectorielle (Roues et produits ... : Comparaison sectorielle Alia Mentis Spa Roues et produits en caoutchouc - Autres (Consommation cyclique) - Performances sectorielles ALMS:BIT (https://www.zonebourse.com/cours/action/ALIA-MENTIS-SPA-211403364/secteur-consensus/)
+- Alia Mentis Spa : Comparaison sectorielle de la santé ... : Comparaison sectorielle Alia Mentis Spa Roues et produits en caoutchouc - Autres (Consommation cyclique) - Performances sectorielles ALMS:BIT (https://www.zonebourse.com/cours/action/ALIA-MENTIS-SPA-211403364/secteur-finances/)
 - Alia Mentis Spa : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Alia Mentis Spa Roues et produits en caoutchouc - Autres (Consommation cyclique) - Performances sectorielles ALMS:BIT (https://www.zonebourse.com/cours/action/ALIA-MENTIS-SPA-211403364/secteur-valorisation/)
-- Cours Action ALMS  Cotation Action Alia Mentis SpA bourse ... : Cours de l'action Alia Mentis SpA en bourse Milan, y compris cotation action ALMS en direct, dernier prix BIT:ALMS: 4,90, et bien plus encore. (https://fr.investing.com/equities/alia-mentis)
-- Alia Mentis SpA (ALMS) Capitalisation - Investing.com : Jul 12, 2026 · Le Capitalisation actuel de Alia Mentis SpA est de 152,6 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de ALMS à ses concurrents. (https://fr.investing.com/pro/BIT:ALMS/explorer/marketcap)
+- About Alia Mentis SpA (ALMS) - Investing.com : This page offers an in-depth profile of Alia Mentis SpA, including a general overview of the company's business and key management. (https://www.investing.com/equities/alia-mentis-company-profile)
+- Alia Mentis SpA, ALMS:MIL profile - FT.com - Financial Times : Alia Mentis SpA (ALMS:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALMS:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Information – Alia Mentis SpA: Unconventional ... : Dec 31, 2025 · 2026 Half-Year Financial Statement – Auditor’s report (in Italian Only) (https://alia-mentis.com/financial-information/)
-- Annual Financial Statements – Alia Mentis SpA: Unconventional ... : 2025 Sustainability Report – Greenhouse gas (GHG) emissions disclosure (in Italian only) 2025 Sustainability Report (in Italian only) 2025 Annual Financial Statement – RSM Independent Auditor’s Report 2025 Annual Financial Statement – Minutes 2025 An (https://alia-mentis.com/category/annual-financial-statements/)
-- Résultats entreprise ALIA MENTIS-RG, chiffre d'affaires (CA ... : Consultez les données financières de ALIA MENTIS-RG ALMS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gALMS/)
-- Alia Mentis Spa (BIT:ALMS) Revenue by Segment & Geography : Detailed annual and quarterly revenue breakdowns for Alia Mentis Spa (BIT:ALMS), including sales by segment and geography. (https://stockanalysis.com/quote/bit/ALMS/financials/metrics/)
+- Alia Mentis Spa (BIT:ALMS) Revenue : This brings the company's total for the last twelve months to 15.84M. In the year 2025, Alia Mentis Spa had annual revenue of 14.84M with 87.04% growth. 
+- Alia Mentis Spa (BIT:ALMS) Revenue by Segment & Geography : Detailed annual and quarterly revenue breakdowns for Alia Mentis Spa (BIT:ALMS), including sales by segment and geography. 
+- Alia Mentis Stocks Quotes: Company Profile - Borsa Italiana : June 26, 2026 - Alia Mentis Stocks: Company Profile. Discover Alia Mentis stock price, stock quotes, interactive charts and financial news on Borsa Italiana. 
+- Alia Mentis (BIT:ALMS) Stock Forecast & Analyst Predictions - Simply Wall St : Alia Mentis is forecast to grow earnings and revenue by 54.5% and 33.7% per annum respectively. EPS is expected to grow by 41.1% per annum. 

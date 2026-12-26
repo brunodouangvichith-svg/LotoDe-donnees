@@ -1,6 +1,6 @@
 # F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A. (FILA.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 3,100
 - Devise : EUR
-- Capitalisation : 431,925,600
-- PER (12 mois) : 7.5796456
-- PER (prévu) : 8.434934
-- Cours / valeur comptable : 0.704069
+- Capitalisation : 436,212,064
+- PER (12 mois) : 7.654867
+- PER (prévu) : 8.518642
+- Cours / valeur comptable : 0.7110563
 - Marge nette : 9.2%
 - Marge opérationnelle : 12.1%
 - ROE : 10.0%
 - Dette / capitaux propres (%) : 60.733
 - Liquidité générale : 2.799
-- Rendement du dividende (%) : 2.79
+- Rendement du dividende (%) : 2.77
 - Bêta : 0.33
 - Plus haut 52 sem. : 10.99
 - Plus bas 52 sem. : 7.72
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 2.5% | 13.0% | 29.9% | 6.3% |
 | Croissance du CA | -6.6% | -21.4% | 1.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 175 | 214 | 129 | 103 |
+| Résultat opérationnel | 10 | 45 | 5 | 10 |
+| Résultat net | 5 | 57 | 2 | -6 |
+| Croissance du CA sur un an | 13.3% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-18 · Simply Wall St. · European Dividend Stocks To Watch In May 2026
@@ -65,12 +74,12 @@ Ratios calculés :
 
 - F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A. Company ... : Detailed SWOT Analysis of the company including key strengths and weaknesses of F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A., on which it can build its business along with potential opportunities and threats in the near to medium term future a (https://www.marketresearch.com/OG-Analysis-v3922/Fabbrica-Italiana-Lapis-ed-Affini-39542155/)
 - FILA - FABBRICA ITALIANA LAPIS ED AFFINI S.p.A. : Learn more about FILA - FABBRICA ITALIANA LAPIS ED AFFINI S.p.A.'s company details, contact information, competitors, and more. Find accurate contact data easily with LeadIQ. (https://leadiq.com/c/fila---fabbrica-italiana-lapis-ed-affini-spa/5b4c5c5a3700000e80eb5275)
+- F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A. : Research F.I.L.A. - Fabbrica Italiana Lapis ed Affini's (BIT:FILA) fundamentals, past performance, valuation, dividends and more. (https://simplywall.st/stocks/it/commercial-services/bit-fila/fila-fabbrica-italiana-lapis-ed-affini-shares)
 - F I L A Fabbrica Italiana Lapis ed Affini S p A : FILA Group ... : Apr 24, 2026 · On April 15, 2025, the parent company F.I.L.A. S.p.A. acquired 35.5% of the share capital of Industria Maimeri S.p.A. for Euro 66,960 from non-controlling interests. (https://www.marketscreener.com/news/f-i-l-a-fabbrica-italiana-lapis-ed-affini-s-p-a-fila-group-fy-2025-annual-report-ce7f59dfdc8df12c)
-- F.I.L.A. Group: Pencils, Art, and Creativity Since 1920 ... : Discover the world of F.I.L.A., a global leader in art and creativity products. With over 100 years of history, 25 iconic brands, and a sustainable vision, we color the future. (https://www.filagroup.it/en/homepage/)
 
 ## Recherche web : résultats et perspectives
 
+- F.I.L.A.-Fabbrica Italiana Lapis ed Affini S.p.A. (FILAF ... : 5 days ago · View the latest F.I.L.A.-Fabbrica Italiana Lapis ed Affini S.p.A. (FILAF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/filaf/financials/income-statement/annual)
 - F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A. Reports ... : Mar 22, 2026 · F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 572.2 million compared to EUR 612.6 million a year ago. (https://www.marketscreener.com/news/f-i-l-a-fabbrica-italiana-lapis-ed-affini-s-p-a-reports-earnings-results-for-the-full-year-ended-ce7e5edddd88f225)
-- FILAF  F.I.L.A.-Fabbrica Italiana Lapis ed Affini S.p.A ... : F.I.L.A.-Fabbrica Italiana Lapis ed Affini S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View FILAF financial statements in... (https://www.wsj.com/market-data/quotes/FILAF/financials)
 - F I L A Fabbrica Italiana Lapis ed Affini S p A : FILA Group ... : Apr 24, 2026 · The F.I.L.A. Group uses this measure as an internal management target and in external presentations (for analysts and investors), as it is useful in measuring the overall operating performance of the F.I.L.A. Group and of F.I.L.A. S.p. (https://www.marketscreener.com/news/f-i-l-a-fabbrica-italiana-lapis-ed-affini-s-p-a-fila-group-fy-2025-annual-report-ce7f59dfdc8df12c)
-- FILA Group Annual Report 2024 - F.I.L.A. Group : Jun 17, 2025 · Governance Investors Sostenibilità Il Nostro Impegno Governance People Product & Planet Report di Sostenibilità F.I.L.A. nel mondo Lavora con Noi F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A. Via XXV Aprile 5 - 20016 Pero (Mi) P. (https://www.filagroup.it/documents-pdf/fila-group-annual-report-2024/)
+- BILANCIO D’ESERCIZIO DI F.I.L.A. S.p.A. - filagroup.it : sono costituiti principalmente da addebiti da parte della capogruppo F.I.L.A. S.p.A. alle società controllate afferenti principalmente a servizi e prestazioni resi per consulenze, coperture assicurative e costi sostenuti per l’implementazione dell’ER (https://www.filagroup.it/wp-content/uploads/2026/04/relazione-finanziaria-annuale-al-31-dicembre-2025.pdf)

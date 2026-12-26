@@ -1,6 +1,6 @@
 # KKO International SA (ALKKO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 57
 - Devise : EUR
-- Capitalisation : 13,002,847
-- Cours / valeur comptable : 0.7126437
+- Capitalisation : 13,063,400
+- Cours / valeur comptable : 0.6896552
 - Marge nette : -10.6%
 - Marge opérationnelle : -2.4%
 - ROE : -9.7%
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 0.8% | 13.8% | -50.5% | -5.5% |
 | Croissance du CA | 85.4% | 299.9% | 109.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-21 · Just Food · Spanish confectioner Lacasa buys stake in cocoa processor KKO International
 
 ## Recherche web : secteur et parts de marché
 
-- Kko International SA, ALKKO:PAR profile - FT.com : 21 hours ago · Kko International SA (ALKKO:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALKKO:PAR)
-- KKO International SA : Performances sectorielles - Culture de ... : Comparaison sectorielle KKO International SA Culture de café, thé et cacao (Consommation non cyclique) - Performances sectorielles ALKKO:EPA (https://www.zonebourse.com/cours/action/KKO-INTERNATIONAL-SA-47253576/secteur/)
-- KKO International : secteur d’activité, comparables et ...KKO INTL Cours Action ALKKO, Cotation Bourse ... - BoursoramaC : KKO International et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum KKO International fait partie du secteur Producteurs de denrées alimentaires, qui regroupe 18 sociétés cotées suivies p (https://www.abcbourse.com/marches/secteur/ALKKOp)
-- KKO INTL Cours Action ALKKO, Cotation Bourse ... - Boursorama : Le cours de l'action KKO INTL ALKKO en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALKKO/)
+- KKO International : secteur d’activité, comparables et performances boursières  ABC Bourse : Nom: KKO International; Dernier: 0.0538; Var. jour: 0.00%; Var. 1er janv: -48.52%; Force relative: -28.84%; Capi. (ME): 11 
+- Action Kko international - Guide bourse complet : …au niveau d'un pays, ou au niveau d'un compartiment économique comme celui du secteur Produits alimentaires de l'action Kko international. 
+- KKO International - Multiples.vc - Public Comps and Valuation Multiples : October 2, 2026 - · KKO International main competitors include Agroliga Group, Barfresh Food Group, Industrias Productos Alimenticios, Asia Seed… 
+- Profil société KKO International, activité, actionnaires et dirigeants de l'entreprise ALKKO - FR0013374667 - Boursier.c : Consultez le profil de la société KKO International. Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques boursières de la valeur. 
 
 ## Recherche web : résultats et perspectives
 
-- Rapports financiers — KKO InternationalInvestisseurs — KKO InternationalComptes et résultats KKO International : chiffre : 31.12.2025: 2025 Rapport Financier Annuel Annexe 1 - Rapport_comptes_annuels Annexe 2 - Rapport_comptes_consolides Annexe 3 - Rapport_special_sur_conventions_réglementées Apr 30, 2026 · Actionnaire Information Veuillez trouver toutes les informations (https://kko-international.com/rapports-financiers)
-- Investisseurs — KKO InternationalComptes et résultats KKO International : chiffre d'affaires ...KKO International Invest : Apr 30, 2026 · Actionnaire Information Veuillez trouver toutes les informations pour les investisseurs Lettre aux actionnaires Rapports Financiers Télécharger le rapport semestriels 2026 Retrouvez tous nos rapports financiers annuels et semestriels C (https://kko-international.com/investisseurs)
-- Comptes et résultats KKO International : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de KKO International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kko-international-FR0013374667-comptes.html)
-- KKO International Investor Relations — Annual Reports ... : Dec 31, 2025 · KKO International specializes in the production and processing of cocoa. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the reports. (https://financialfilings.com/companies/kko-international/)
+- RESULTATS ANNUELS 2025 ET SUCCES DE L’AUGMENTATION DE CAPITAL RESERVEE : April 30, 2026 - Nom de l'emetteur: KKO INTERNATIONAL SA · Chiffre d’affaires annuel de 17.258.908 € · Nom de l'emetteur: Succès de l’augmentation de capital réservée au profit de Lacasa S.A.U. 
+- KKO INTERNATIONAL SA  RESULTATS ANNUELS 2025 ET SUCCES DE L’AUGMENTATION DE CAPITAL RESERVEE : April 30, 2026 - Chiffre d’affaires annuel de 17.258.908 € · KKO International présente ses résultats annuels 2025 avec succès d'augmentation de capital… 
+- Résultats annuels de 31.12.24 — KKO International : May 20, 2026 - Cette évolution devrait se traduire par un chiffre d’affaires annuel autour de 20 M€1 pour 2025 (à prix constant). 
+- KKO International : Rapport financier et les comptes annuels audités de KKO International  Zonebourse : May 2, 2026 - Dans ce contexte, les perspectives du Groupe reposent sur la capacité à transformer les investissements réalisés en croissance rentable… 

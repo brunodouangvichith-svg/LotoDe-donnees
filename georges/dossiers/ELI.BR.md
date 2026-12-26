@@ -1,6 +1,6 @@
 # Elia Group SA/NV (ELI.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Belgium
 - Effectif : 4,572
 - Devise : EUR
-- Capitalisation : 17,492,518,912
-- PER (12 mois) : 24.689653
-- PER (prévu) : 19.416107
-- Cours / valeur comptable : 1.9905475
+- Capitalisation : 17,663,537,152
+- PER (12 mois) : 24.931034
+- PER (prévu) : 19.60593
+- Cours / valeur comptable : 2.0100083
 - Marge nette : 13.9%
 - Marge opérationnelle : 40.3%
 - ROE : 8.4%
 - Dette / capitaux propres (%) : 175.519
 - Liquidité générale : 1.191
-- Rendement du dividende (%) : 1.45
+- Rendement du dividende (%) : 1.43
 - Bêta : 0.812
-- Plus haut 52 sem. : 144.5
-- Plus bas 52 sem. : 107.1
+- Plus haut 52 sem. : 145.2
+- Plus bas 52 sem. : 108.1
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 7.2% | 8.1% | 7.0% | 6.8% |
 | Croissance du CA | 17.9% | -2.0% | 6.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-03
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
@@ -67,10 +73,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Elia Group SA NV (0NTU) Publicly Disclosed Competitors ... : Elia Group SA NV (0NTU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/london/0NTU/competitors)
 - Elia Group SA/NV (ELIAF) Stock Competitors & Similar Stocks ...Elia Group SA NV (0NTU) Comparaison des Concurrents Décla : Elia Group SA/NV (ELIAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Elia Group SA NV (0NTU) comparaison des indicateurs - comparez les concurrents par cap (https://seekingalpha.com/symbol/ELIAF/peers/comparison)
 - Elia Group SA NV (0NTU) Comparaison des Concurrents Déclarés ... : Elia Group SA NV (0NTU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NTU/concurrents)
-- Secteur Elia Group NV/SA - Zonebourse.com : 1 day ago · Comparaison sectorielle Elia Group NV/SA Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles ELI:EBR (https://www.zonebourse.com/cours/action/ELIA-GROUP-NV-SA-5989/secteur/)
-- Elia Group SA/NV (ELI.BR) Stock: Valuation, Revenue & Peers : Dec 7, 2026 · Elia Group SA/NV (plein) face aux 29 autres entreprises du secteur des services aux collectivités parmi les 600 entreprises du STOXX Europe 600. Touchez ou survolez un point pour le lire. (https://andramarkets.com/fr/companies/eli-br/)
+- Secteur Elia Group NV/SA - Zonebourse.com : 3 days ago · Comparaison sectorielle Elia Group NV/SA Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles ELI:EBR (https://www.zonebourse.com/cours/action/ELIA-GROUP-NV-SA-5989/secteur/)
 
 ## Recherche web : résultats et perspectives
 

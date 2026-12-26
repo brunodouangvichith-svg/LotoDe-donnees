@@ -1,6 +1,6 @@
 # Sofina Société Anonyme (SOF.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,17 +9,17 @@
 - Pays : Belgium
 - Effectif : 84
 - Devise : EUR
-- Capitalisation : 10,111,083,520
-- PER (12 mois) : 7.4221992
-- Cours / valeur comptable : 0.8766341
+- Capitalisation : 10,301,858,816
+- PER (12 mois) : 7.5622406
+- Cours / valeur comptable : 0.89317435
 - Marge nette : 93.9%
 - Marge opérationnelle : 95.6%
 - ROE : 12.8%
 - Dette / capitaux propres (%) : 11.263
 - Liquidité générale : 21.98
-- Rendement du dividende (%) : 1.29
+- Rendement du dividende (%) : 1.26
 - Bêta : 1.176
-- Plus haut 52 sem. : 288.4
+- Plus haut 52 sem. : 292.4
 - Plus bas 52 sem. : 203.6
 
 ## Activité (Yahoo Finance)
@@ -44,6 +44,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 1.0% | 13.2% | -1.1% | -20.1% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-24 · Simply Wall St. · Sofina (ENXTBR:SOF) Stock Looks Cheap On Earnings Alone
@@ -56,12 +62,12 @@ Ratios calculés :
 
 - Sofina - Wikipedia : Sofina, Société Financière de Transports et d'Entreprises Industrielles, is a Belgian holding company, headquartered in Brussels with offices in Singapore and Luxembourg. As part of the Bel20 index, it is one of the twenty largest capitalisation in B (https://en.wikipedia.org/wiki/Sofina)
 - Sofina — Wikipédia : Plus ancienne holding ou société de portefeuille de Belgique en activité 10, elle investit dans des entreprises en Europe, aux Etats-Unis, et en Asie. Elle détient notamment des participations dans Biomérieux, Byju's, Cognita (en), Colruyt, Danone, N (https://fr.wikipedia.org/wiki/Sofina)
-- Sofina SA, SOF:BRU profile - FT.com - Financial Times : 22 hours ago · Sofina SA (SOF:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SOF:BRU)
-- Sofina SA: Shareholders Board Members Managers and Company ... : Dec 14, 2026 · Sofina SA is a holding company owning shares, directly and indirectly through funds, in listed and unlisted companies. At the end of 2025, its portfolio, valued at a fair value of EUR 10,509.3 million, breaks down by activity as follow (https://www.marketscreener.com/quote/stock/SOFINA-SA-5960/company/)
+- Sofina - Société d’investissement : Nous investissons dans un groupe diversifié d'entreprises innovantes en forte croissance, à travers différentes zones géographiques, secteurs et stades de développement. (https://www.sofinagroup.com/fr)
+- Sofina SA, SOF:BRU profile - FT.com - Financial Times : 2 days ago · Sofina SA (SOF:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SOF:BRU)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Sofina : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Sofina : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sofina-BE0003717312-comptes.html)
 - Rapports et publications - Sofina : Consultez les rapports annuels, les présentations et autres ressources clés destinés aux investisseurs de Sofina. (https://www.sofinagroup.com/fr/investisseurs/rapports-et-publications)
+- Comptes et résultats Sofina : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Sofina : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sofina-BE0003717312-comptes.html)
 - Société SARL SOFINA : Chiffre d'affaires, statuts, extrait d ... : Jul 17, 2003 · SARL SOFINA à BRON (69500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sarl-sofina-449372994)
-- Société SOFINA à SURESNES (92150). Chiffre d'affaires ... : Valorisation Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. (https://www.societe.com/societe/sofina-326966728.html)
+- Résultats entreprise SOFINA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOFINA BE0003717312 After Hours : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/6rPBE0003717312/)

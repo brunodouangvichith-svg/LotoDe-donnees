@@ -1,6 +1,6 @@
 # Biophytis S.A. (ALBPS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 19
 - Devise : EUR
-- Capitalisation : 12,451,414
-- PER (prévu) : -0.013559385
-- Cours / valeur comptable : -0.087687686
+- Capitalisation : 11,854,428
+- PER (prévu) : -0.012909276
+- Cours / valeur comptable : -0.08348348
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Liquidité générale : 0.35
@@ -53,20 +53,24 @@ Ratios calculés :
 | ROE | n/d | 441.4% | 1288.8% | -534.1% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-03-16 · Pharmaceutical Technology · Biophytis and LynxKite expand alliance to boost AI-driven drug discovery
 
 ## Recherche web : secteur et parts de marché
 
-- Action Biophytis - Guide bourse complet : …le même secteur d'activté sont : Abivax, Adocia, Advicenne, Asit biotech, Biom'up, Bioquanta, Bok holdings ltd, Bone therapeutics, Cellectis… 
-- Biophytis : secteur d’activité, comparables et performances boursières  ABC Bourse : Biophytis évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Biophytis et son secteur d’activité en bourse : comparaison avec les sociétés du secteur Biens… 
-- Action Biophytis (ALBPS) : cours, BIO101, avis et comment l'acheter : November 3, 2026 - Positionnement muscle et GLP-1, un marché en forte croissance · Continuité d’exploitation : capitaux propres négatifs, comptes 2025 non… 
-- Biophytis S.A.: Graphique Boursier Sectoriel  ALBPS  FR001400OLP5  Zonebourse : BEONE MEDICINES AG Action BeOne Medicines AG; Capi.: 47,97 Md · Biophytis S.A.: Graphique de comparaison sectorielle Recherche biotechnologique et… 
+- Biophytis SWOT Analysis 2026  Platform Executive : May 10, 2026 · Biophytis SA operates in a highly competitive market, with numerous players vying for a share of the healthcare industry. The company faces competition from pharmaceutical giants as well as smaller biotech companies, all striving to de (https://www.platformexecutive.com/swot_analysis/biophytis-sa/)
+- BIOPHYTIS Cours Action ALBPS, Cotation Bourse Euronext Paris ... : Le cours de l'action BIOPHYTIS ALBPS en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALBPS/)
+- Biophytis S.A. (BPTSY) Stock Competitors & Similar Stocks ... : Biophytis S.A. (BPTSY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BPTSY/peers/comparison)
+- Biophytis S.A. : Performances sectorielles - Médicaments bio ... : Comparaison sectorielle Biophytis S.A. Médicaments bio-thérapeutiques (Santé) - Performances sectorielles ALBPS:EPA (https://www.zonebourse.com/cours/action/BIOPHYTIS-S-A-169452711/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - RAPPORT FINANCIER ANNUEL 2025 - biophytis.com : L'activité de Biophytis repose principalement sur le développement clinique de BIO101, dont les perspectives de création de valeur sont étroitement liées aux résultats des études cliniques, aux décisions des autorités réglementaires et à la capacité  (https://www.biophytis.com/wp-content/uploads/2026/07/31-12-2025_Biophytis-Rapport_Financier.pdf)
-- Société BIOPHYTIS : Chiffre d'affaires, statuts, extrait d ...Comptes et résultats Biophytis : chiffre d'affaires, résul : Description : BIOPHYTIS SA au capital de 2.762.207,30 € Siège social : 14 avenue de l’Opéra 75001 Paris RCS Paris 492 002 225 Par décisions du Directeur général du 24/09/2025, il a été décidé d'augmenter le capital social pour le porter de 2.762.207, (https://www.pappers.fr/entreprise/biophytis-492002225)
 - Comptes et résultats Biophytis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Biophytis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/biophytis-FR001400OLP5-comptes.html)
+- Société BIOPHYTIS : Chiffre d'affaires, statuts, extrait d ...Résultats financiers provisoires de Biophytis 2025Biophyti : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que BIOPHYTIS applique soit différente. Biophytis présente ses résultats financiers provisoires 2025, non audités, et partage ses perspectives str (https://www.pappers.fr/entreprise/biophytis-492002225)
 - Résultats financiers provisoires de Biophytis 2025 : Biophytis présente ses résultats financiers provisoires 2025, non audités, et partage ses perspectives stratégiques pour la suite de son développement. (https://www.biophytis.com/biophytis-communique-ses-resultats-financiers-provisoires-et-partage-ses-perspectives-strategique/)

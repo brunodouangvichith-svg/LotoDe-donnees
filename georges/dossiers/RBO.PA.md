@@ -1,6 +1,6 @@
 # Roche Bobois S.A. (RBO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : France
 - Effectif : 1,074
 - Devise : EUR
-- Capitalisation : 153,682,000
-- PER (12 mois) : 20.675676
-- PER (prévu) : 17.519152
-- Cours / valeur comptable : 1.7882189
+- Capitalisation : 159,708,736
+- PER (12 mois) : 21.486486
+- PER (prévu) : 18.206177
+- Cours / valeur comptable : 1.858345
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.4%
 - ROE : 8.7%
 - Dette / capitaux propres (%) : 225.201
 - Liquidité générale : 0.87
-- Rendement du dividende (%) : 4.94
+- Rendement du dividende (%) : 5.03
 - Bêta : 0.543
-- Plus haut 52 sem. : 33.4
+- Plus haut 52 sem. : 32.7
 - Plus bas 52 sem. : 12.3
 
 ## Activité (Yahoo Finance)
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 11.0% | 16.5% | 30.4% | 33.6% |
 | Croissance du CA | -2.8% | -3.6% | 5.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Roche Bobois SA (RBO) Comparaison des Concurrents Déclarés ... : Roche Bobois SA (RBO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/roche-bobois-RBO/concurrents)
-- Concurrents de roche-bobois.com - Top sites comme roche ... : roche-bobois.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme roche-bobois.com classés par mot-clés et similarité d'audience gratuitement en un clic ici. (https://www.similarweb.com/fr/website/roche-bobois.com/competitors/)
 - Quel est le concurrent de Roche Bobois ? la liste choc. : Mar 26, 2026 · Découvrez quel est le concurrent de Roche Bobois pour aménager votre intérieur. Comparez Ligne Roset, Minotti et Cassina pour votre salon. (https://www.lametallerie.net/concurrent-roche-bobois/)
 - Roche Bobois Competitors and Alternatives - Owler : Roche Bobois's top competitors include Maisons Du Monde, Mis En Demeure and Tediber. See the full list of Roche Bobois alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/roche-bobois/competitors)
+- Top Roche Bobois Competitors and Alternatives  Craft.co : Roche Bobois's main competitors include Corporate Interior Systems, McWaters, Arnold's Office Furniture and Collov. Compare Roche Bobois to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/roche-bobois/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Roche Bobois - Communiqué sur comptes, résultats : Jan 29, 2026 · Roche Bobois SA, la référence internationale de l'ameublement haut de gamme et du French Art de Vivre. (https://www.finance-roche-bobois.com/fr/informations-financieres/communique-sur-comptes-resultats.html)
-- Chiffres clés - Roche Bobois : Dec 31, 2025 · Roche Bobois SA, la référence internationale de l'ameublement haut de gamme et du French Art de Vivre. (https://www.finance-roche-bobois.com/fr/societe/chiffres-cles.html)
 - Comptes et résultats Roche Bobois : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Roche Bobois : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/roche-bobois-FR0013344173-comptes.html)
+- Chiffres clés - Roche Bobois : Dec 31, 2025 · Roche Bobois SA, la référence internationale de l'ameublement haut de gamme et du French Art de Vivre. (https://www.finance-roche-bobois.com/fr/societe/chiffres-cles.html)
 - Roche Bobois S.A. 9M 2026 Earnings Release (FR) : Oct 22, 2026 · Au vu de la tendance d’activité, le Groupe confirme ses perspectives pour le second semestre, à savoir un chiffre d’affaires et un EBITDA à des niveaux proches de ceux du premier semestre (au 1 er semestre 2026, le chiffre d’affaires é (https://financialfilings.com/filings/roche-bobois-sa/earnings-release/2026/74540278/)

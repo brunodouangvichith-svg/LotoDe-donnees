@@ -1,6 +1,6 @@
 # ESI S.p.A. (ESI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 50
 - Devise : EUR
-- Capitalisation : 22,976,262
-- Cours / valeur comptable : 1.9694117
+- Capitalisation : 22,564,500
+- Cours / valeur comptable : 1.9341176
 - Marge nette : -16.2%
 - Marge opérationnelle : -15.0%
 - ROE : -39.1%
@@ -50,14 +50,21 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -93.8% | -31.8% | 0.2% | 25.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - ESI Spa : Jun 30, 2026 · ESI S.p.A. financial reports: annual and half-year financial reports, year by year. (https://www.esi-spa.com/en/report-finanziari)
+- Résultats  ESI Group : Résultats Année 2023 T1 Communiqué de presse Présentation (en anglais) Conference Call (https://investors.esi-group.com/fr/information-financiere-historique/resultats)
+- Report Finanziari - ESI Spa : Jun 30, 2026 · Report finanziari di ESI S.p.A.: relazioni finanziarie annuali e semestrali, anno per anno. (https://www.esi-spa.com/it/report-finanziari)
+- ESI.IT  ESI S.p.A. Financial Statements - WSJ : Dec 1, 2026 · ESI S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ESI.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/ESI/financials)

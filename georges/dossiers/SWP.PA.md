@@ -1,6 +1,6 @@
 # Sword Group S.E. (SWP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Luxembourg
 - Effectif : 2,546
 - Devise : EUR
-- Capitalisation : 399,781,344
-- PER (12 mois) : 18.716814
-- PER (prévu) : 14.436859
-- Cours / valeur comptable : 5.8393154
+- Capitalisation : 400,632,768
+- PER (12 mois) : 18.738937
+- PER (prévu) : 14.453924
+- Cours / valeur comptable : 5.846217
 - Marge nette : 5.8%
 - Marge opérationnelle : 8.8%
 - ROE : 31.5%
 - Dette / capitaux propres (%) : 193.406
 - Liquidité générale : 2.132
-- Rendement du dividende (%) : 4.77
+- Rendement du dividende (%) : 4.72
 - Bêta : 0.836
 - Plus haut 52 sem. : 43.15
 - Plus bas 52 sem. : 28.35
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 25.5% | 22.8% | 21.9% | 108.9% |
 | Croissance du CA | 10.8% | 12.1% | 5.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-31 · Simply Wall St. · 3 Enterprise AI Stocks Retail Investors May Be Missing
@@ -66,11 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Sword Group  Similarweb : Voir les performances de Sword Group en juillet 2026, analyser l'état des actions et la situation financière de Sword Group, découvrir les principaux concurrents de Sword Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/sword-group.com/)
+- Sword Group (SWP) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Sword Group (SWP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sword-SWP/concurrents)
+- Top 10 Alternatives et concurrents de Sword Group - G2 : Basé sur les données d'évaluation de G2, Sword Group est le plus couramment utilisé dans des industries comme Services de conseil ServiceNow, Services de conseil UKG, Services de conseil Microsoft. (https://www.g2.com/fr/products/sword-group/competitors/alternatives)
+- Sword Group - A global leader in technology transformation : Sword Group is a world-leading IT and digital transformation partner that helps streamline your business, improve quality and reduce costs. (https://www.sword-group.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Actualités Financières - Sword Group : Dec 14, 2026 · 10 mars 2027 CHIFFRE D’AFFAIRES ANNUEL 2026 22 avril 2027 CHIFFRE D’AFFAIRES DU PREMIER TRIMESTRE 2027 Autres Événements : 11 mars 2027 RÉUNION SFAF RÉSULTATS ANNUELS  Paris 2026 28 avril 2027 ASSEMBLÉE GÉNÉRALE ANNUELLE  Luxembourg 20 (https://www.sword-group.com/fr/actualites-financieres/)
-- Comptes et résultats Sword Group : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Sword Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sword-group-FR0004180578-comptes.html)
-- Sword Group  Une année 2024 exigeante, relevée avec succès : Sword Group  Une année 2024 exigeante, relevée avec succès Confirmation des Performances Annuelles 2024 Chiffre d’Affaires Consolidé : 323 M€ Croissance Organique : + 15,9 % (1) Rentabilité (Marge d’EBITDA) : 12,0 % (https://www.sword-group.com/wp-content/uploads/2025/03/SwordGroup_Resultats-2024-VF.pdf)
-- Résultats entreprise SWORD GROUP, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSWP/)
+- Actualités Financières - Sword Group : Dec 14, 2026 · Retrouvez tous les résultats du Groupe dans le rapport financier 2026 ! Chiffre d’Affaires Consolidé : 97,0 M€ – Croissance organique + 13,7 % à périmètre et taux de change constants. (https://www.sword-group.com/fr/actualites-financieres/)
+- Investisseurs - Sword Group : Oct 4, 2021 · Une multitude d’informations sur la structure et les performances de Sword Group pour les investisseurs actuels et potentiels, comprenant notamment les états financiers, les rapports annuels, les actualités du groupe, les communiqués de (https://www.sword-group.com/fr/investisseurs/)
+- Comptes et résultats Sword Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sword Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sword-group-FR0004180578-comptes.html)
+- Sword Group S.E. publie ses résultats annuels pour l'exercice ... : Mar 27, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 357,74 millions d'euros, contre 323,02 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/sword-group-s-e-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8df8cf321)

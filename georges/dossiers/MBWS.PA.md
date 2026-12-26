@@ -1,6 +1,6 @@
 # Marie Brizard Wine & Spirits SA (MBWS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 558
 - Devise : EUR
-- Capitalisation : 276,348,000
-- PER (12 mois) : 30.875002
-- PER (prévu) : 30.875002
-- Cours / valeur comptable : 1.2337662
+- Capitalisation : 264,040,992
+- PER (12 mois) : 29.5
+- PER (prévu) : 29.5
+- Cours / valeur comptable : 1.1788211
 - Marge nette : 5.1%
 - Marge opérationnelle : 3.9%
 - ROE : 3.9%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.346
 - Plus haut 52 sem. : 3.11
-- Plus bas 52 sem. : 2.42
+- Plus bas 52 sem. : 2.22
 
 ## Activité (Yahoo Finance)
 
@@ -56,24 +56,25 @@ Ratios calculés :
 | ROE | 4.1% | 4.5% | 4.3% | -0.5% |
 | Croissance du CA | -8.7% | -3.0% | 7.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Marie Brizard Wine And Spirits (MBWS) Comparaison des ... : Marie Brizard Wine And Spirits (MBWS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/marie-brizard-wine-and-s-MBWS/concurrents)
-- Marie Brizard Wine and Spirits : secteur d’activité ... : Marie Brizard Wine and Spirits et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Marie Brizard Wine and Spirits fait partie du secteur Boissons, qui regroupe 19 sociétés cotées suivies pa (https://www.abcbourse.com/marches/secteur/MBWSp)
-- Marie Brizard Wine & Spirits SA (via Public) / Marie Brizard ... : La part de marché de William Peel est en baisse très significative alors que la marque Marie Brizard bénéficie toujours d'une bonne dynamique ; Le secteur Hors Domicile enregistre des ventes en hausse de 12,6 % sur le 1 er semestre 2025, avec des cro (https://www.publicnow.com/view/864AB3C98117DF1BE8009FE45DFCA3E05ECF0CF4)
-- Marie Brizard Wine & Spirits: Chiffre d’affaires du 1er ... : Apr 24, 2025 · NB : Toutes les variations de chiffres d’affaires mentionnées dans ce communiqué sont à taux de change et à périmètre constants, sauf mention contraire. Marie Brizard Wine & Spirits (Euronext : MBWS) annonce aujourd’hui son chiffre d’a (https://live.euronext.com/fr/products/equities/company-news/2025-04-24-marie-brizard-wine-spirits-chiffre-daffaires-du-1er)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 : NB : Toutes les variations de chiffres d'affaires mentionnées dans ce communiqué sont à taux de change et à périmètre constants, sauf mention contraire. Marie Brizard Wine & Spirits (Euronext : MBWS) annonce aujourd'hui ses résultats consolidés annue (https://mbws.com/wp-content/uploads/2026/04/MBWS-CP-Resultats-annuels-2025-VF.pdf)
-- Résultats annuels 2024 : NB : Toutes les variations de chiffres d'affaires mentionnées dans ce communiqué sont à taux de change et à périmètre constants, sauf mention contraire. Marie Brizard Wine & Spirits (Euronext : MBWS) annonce aujourd'hui ses résultats consolidés annue (https://mbws.com/wp-content/uploads/2025/04/CP-MBWS-2024-Resultats-annuels-vfin.pdf)
-- Marie Brizard Wine & Spirits: Résultats annuels 2025 - Le Soleil : Apr 16, 2026 · NB : Toutes les variations de chiffres d’affaires mentionnées dans ce communiqué sont à taux de change et à périmètre constants, sauf mention contraire. Marie Brizard Wine & Spirits (Euronext : MBWS) annonce aujourd’hui ses résultats c (https://www.lesoleil.com/communiques-de-presse/2026/04/16/marie-brizard-wine-amp-spirits-resultats-annuels-2025-QRAMBWCEYRFGBNBV75LEAZCVEY/)
-- Marie Brizard Wine & Spirits: Résultats annuels 2024 : Apr 17, 2025 · Marie Brizard Wine & Spirits (Euronext : MBWS) annonce aujourd’hui ses résultats consolidés annuels 2024, arrêtés par le conseil d’administration du Groupe qui s’est tenu le 17 avril 2025. Toutes les procédures d’audit ont été effectué (https://lesechos-comfi.lesechos.fr/press-release/mbws-epa-mbws-marie-brizard-wine-spirits-resultats-annuels-2024-Sp265gchDLZ)
+- Résultats annuels 2025 : En 2025, le chiffre d’affaires du Groupe s’élève à 172,0 M€ en recul de -8,6% par rapport à l’année précédente. (https://mbws.com/wp-content/uploads/2026/04/MBWS-CP-Resultats-annuels-2025-VF.pdf)
+- Résultats annuels 2024 : Marie Brizard Wine & Spirits (Euronext : MBWS) annonce aujourd'hui ses résultats consolidés annuels 2024, arrêtés par le conseil d'administration du Groupe qui s'est tenu le 17 avril 2025. Toutes les procédures d'audit ont été effectuées. (https://mbws.com/wp-content/uploads/2025/04/CP-MBWS-2024-Resultats-annuels-vfin.pdf)
+- Marie Brizard Wine & Spirits: Résultats annuels 2025 - Le Soleil : Apr 16, 2026 · Compte de résultat simplifié de l’exercice 2025. En 2025, le chiffre d’affaires du Groupe s’élève à 172,0 M€ en recul de -8,6% par rapport à l’année précédente. (https://www.lesoleil.com/communiques-de-presse/2026/04/16/marie-brizard-wine-amp-spirits-resultats-annuels-2025-QRAMBWCEYRFGBNBV75LEAZCVEY/)
+- Marie Brizard : résultats 2025 et objectif de cours en Bourse : Apr 20, 2026 · Marie Brizard Wine & Spirits publie des résultats annuels 2025 en recul, avec un chiffre d'affaires de 172 M€ (-8,7%) et un EBITDA de 13,6 M€. Le groupe résiste, mais l'horizon reste chargé. **Marie Brizard Wine & Spirits** (MBWS) a pu (https://www.lerevenu.com/reussir-bourse/conseils-bourse/marie-brizard-resultats-annuels-2025/)

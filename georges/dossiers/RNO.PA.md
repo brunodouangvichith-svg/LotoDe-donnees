@@ -1,6 +1,6 @@
 # Renault SA (RNO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 100,000
 - Devise : EUR
-- Capitalisation : 8,197,948,416
-- PER (12 mois) : 8.663609
-- PER (prévu) : 4.600161
-- Cours / valeur comptable : 0.3995994
+- Capitalisation : 8,449,703,936
+- PER (12 mois) : 8.929664
+- PER (prévu) : 4.74143
+- Cours / valeur comptable : 0.4118709
 - Marge nette : 1.6%
 - Marge opérationnelle : 5.8%
 - ROE : 5.0%
 - Dette / capitaux propres (%) : 327.722
 - Liquidité générale : 1.033
-- Rendement du dividende (%) : 8.25
+- Rendement du dividende (%) : 7.53
 - Bêta : 0.804
 - Plus haut 52 sem. : 36.76
 - Plus bas 52 sem. : 24.38
@@ -57,24 +57,27 @@ Ratios calculés :
 | ROE | -52.6% | 2.5% | 7.4% | -1.2% |
 | Croissance du CA | 3.0% | 7.4% | 13.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · 24/7 Wall St. · Tesla Europe Sales Soar 140%
 - 2026-12-22 · Simply Wall St. · 3 Auto Stocks With Tariff Tailwinds Retail Investors Should Watch
 - 2026-12-21 · AFP · Turkey lobbies hard to join 'Made in Europe'
 - 2026-12-17 · GuruFocus.com · Stellantis stock just lost its crown to a much smaller rival
 - 2026-12-17 · AFP · Jeep maker Stellantis struggles to sell its recovery plan
-- 2026-12-17 · International Business Times · Stellantis Keeps Struggling as Chinese Competition Threatens Its Recovery. Shares Have Plunged Over 70% This Year.
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Renault Group ... : Voir les performances de Renault Group en novembre 2026, analyser l'état des actions et la situation financière de Renault Group, découvrir les principaux concurrents de Renault Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/renault.sa/)
-- Renault Sa Competitors: Market Share & Financial Comparison ... : Dec 3, 2026 · Renault Sa's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Renault Sa (RNOEPA) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus e (https://csimarket.com/stocks/RNOEPA-Competitors)
-- Renault SA (RNO) Comparaison des Concurrents Déclarés ... : Renault SA (RNO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/renault-RNO/concurrents)
-- Renault : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Son activité est organisée autour de 4 marques globales : Renault (marque française historique), Dacia (marque roumaine), Alpine (marque française sportive) et Mobilize, dédiée aux services de mobilité. Les marques du groupe ont représ (https://www.xerfi.com/presentationetude/renault-etude-groupe_ent08)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats, rapports et infos investisseurs - Renault Group : Consultez les derniers résultats financiers de Renault Group, nos rapports annuels, publications officielles et toutes les infos utiles pour les investisseurs. (https://www.renaultgroup.com/finance/)
-- Chiffres clés - Renault Group : Retrouvez dans ce tableau les chiffres clés de Renault Group, publiés par année. Vous pouvez également consulter l’historique et les retraitements au format Excel. (https://www.renaultgroup.com/finance/chiffres-cles/)
+- Résultats Financiers 2025 - Renault Group : Mar 10, 2026 · Résultats Financiers 2025 Résultats Financiers 2025 - 19 février 2026 Conférence Regarder Communiqué de presse (https://www.renaultgroup.com/popin/resultats-financiers-2025/)
 - Renault affiche une marge opérationnelle de 6,3 % en 2025 ... : Feb 19, 2026 · Renault Group a publié ses résultats annuels 2025 marqués par une croissance du chiffre d'affaires à 57,9 milliards d'euros et une solide marge opérationnelle. Le groupe a également relevé ses perspectives pour 2026 et confirmé sa poli (https://www.ideal-investisseur.fr/actions-b/renault-affiche-une-marge-oprationnelle-de-63-en-2025-malgr-limpact-nissan/14111.html)
-- Comptes et résultats Renault : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Renault : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/renault-FR0000131906-comptes.html)
+- Comptes et résultats Renault : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Renault : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/renault-FR0000131906-comptes.html)
+- Résultats, rapports et infos investisseurs - Renault Group : Consultez les derniers résultats financiers de Renault Group, nos rapports annuels, publications officielles et toutes les infos utiles pour les investisseurs. (https://www.renaultgroup.com/finance/)

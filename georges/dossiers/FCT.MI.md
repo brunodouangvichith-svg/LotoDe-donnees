@@ -1,6 +1,6 @@
 # Fincantieri S.p.A. (FCT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 24,451
 - Devise : EUR
-- Capitalisation : 5,326,588,928
-- PER (12 mois) : 26.537737
-- PER (prévu) : 18.224104
-- Cours / valeur comptable : 3.120009
+- Capitalisation : 5,440,202,752
+- PER (12 mois) : 27.103775
+- PER (prévu) : 18.612816
+- Cours / valeur comptable : 3.1865573
 - Marge nette : 2.2%
 - Marge opérationnelle : 4.4%
 - ROE : 14.9%
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 12.3% | 3.9% | -12.2% | -52.8% |
 | Croissance du CA | 12.2% | 6.8% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-22
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-18 · Milwaukee Journal Sentinel · Wisconsin shipyards land $1.2 billion contract to build Navy ships
@@ -67,14 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Fincantieri de la part de marché pour avril 2026 : Voir les performances de Fincantieri en avril 2026, analyser l'état des actions et la situation financière de Fincantieri, découvrir les principaux concurrents de Fincantieri, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fincantieri.com/)
+- Fincantieri — Wikipédia : Fincantieri S.p.A. est un groupe industriel italien spécialisé dans la construction navale dont le siège est situé à Trieste. La société est présente dans les secteurs de la construction navale de haute technologie, des navires de croisière aux navir (https://fr.wikipedia.org/wiki/Fincantieri)
+- Analyse Fincantieri de la part de marché pour novembre 2026 : Voir les performances de Fincantieri en novembre 2026, analyser l'état des actions et la situation financière de Fincantieri, découvrir les principaux concurrents de Fincantieri, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fincantieri.com/)
 - Top Fincantieri Competitors and Alternatives  Craft.co : Fincantieri's main competitors include SUMEC, HD Hyundai Heavy Industries, General Dynamics, Everllence and Naval Group. Compare Fincantieri to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/fincantieri/competitors)
-- Fincantieri SpA (1F80) Comparaison des Concurrents Déclarés ... : Fincantieri SpA (1F80) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/1F80/concurrents)
-- Fincantieri SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Fincantieri SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/fincantieri-spa/competitors/)
+- Fincantieri SpA (1F80) Publicly Disclosed Competitors ... - ADVFN : Fincantieri SpA (1F80) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/TG/1F80/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Fincantieri  Financial Statements and Presentations : Apr 8, 2026 · Financial Statements & Presentations: Archive of Fincantieri's reports. Access quarterly results, half-year reports, and investor presentations. (https://www.fincantieri.com/en/investor-relations/data-documents-and-financial-highlights/financial-statements-and-presentations)
-- Fincantieri  Data, documents and Financial highlights : Download Fincantieri's financial statements, presentations, and earnings results. (https://www.fincantieri.com/en/investor-relations/data-documents-and-financial-highlights)
-- Société FINCANTIERI S.P.A. : Chiffre d'affaires, statuts ... : Jul 23, 2019 · FINCANTIERI S.P.A. à TRIESTE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fincantieri-spa-853866895)
-- Société FINCANTIERI SI S.P.A. : Chiffre d'affaires, statuts ... : Sep 10, 2026 · Actionnaires et bénéficiaires effectifs de FINCANTIERI SI S.P.A. Accès restreint aux données des bénéficiaires effectifs (https://www.pappers.fr/entreprise/fincantieri-si-spa-851061689)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

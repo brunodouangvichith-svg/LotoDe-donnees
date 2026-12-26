@@ -1,6 +1,6 @@
 # Stellantis N.V. (STLAM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 258,668
 - Devise : EUR
-- Capitalisation : 8,265,029,120
-- PER (prévu) : 3.637584
-- Cours / valeur comptable : 0.1471151
+- Capitalisation : 8,507,563,008
+- PER (prévu) : 3.7443273
+- Cours / valeur comptable : 0.15143211
 - Marge nette : -9.5%
 - Marge opérationnelle : -0.8%
 - ROE : -26.5%
@@ -56,24 +56,32 @@ Ratios calculés :
 | ROE | -41.8% | 6.7% | 22.8% | 23.3% |
 | Croissance du CA | -2.1% | -17.2% | 5.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 37,611 | 43,482 | 38,132 | 42,041 |
+| Résultat opérationnel | -208 | 983 | 687 | n/d |
+| Résultat net | -470 | 266 | 390 | n/d |
+| Croissance du CA sur un an | 1.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-01-28
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · Investing.com · OEM sector outlook: sentiment and stock pick
-- 2026-12-22 · GuruFocus.com · Stellantis Raises $228 Million as Turnaround Pressure Mounts
-- 2026-12-22 · Motley Fool · Stellantis Has a Secret Weapon in the Electric Vehicle Race
-- 2026-12-22 · Zacks · Rio Tinto Nearly Doubles Stake in McEwen Copper With $228M Deal
-- 2026-12-22 · TIKR · Washington Passes a 15-Year Ban on Chinese Cars, Joint Ventures Included. That’s a Great Shield for GM and Ford
+- 2026-12-26 · Motley Fool · NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?
+- 2026-12-24 · 24/7 Wall St. · Stellantis Stock Is Down 71% This Year. Buy the Dip?
+- 2026-12-24 · Investing.com · Toyota vs Hyundai: valuation verdict for global auto stocks
+- 2026-12-24 · Trefis · Is Carvana Stock A Buy Today At This Price?
+- 2026-12-24 · Barchart · General Motors Outperformed Auto Stocks This Year. What GM Investors Can Expect in 2027.
 
 ## Recherche web : secteur et parts de marché
 
-- Stellantis (STLA) Competitors & Peer Comparison  Macroaxis : 22 hours ago · Which stocks compete with Stellantis NV (STLA)? GM, Ford and Renault SA. Stellantis has a market value of $9.7 billion. (https://www.macroaxis.com/competition/STLA)
-- Stellantis N V Market share relative to its competitors, as ... : Oct 22, 2026 · Market share of Stellantis N v relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relat (https://csimarket.com/stocks/competitionSEG2.php?code=STLA)
-- Who are Stellantis’ Top Competitors and Alternatives? : May 18, 2025 · Discover the top competitors of Stellantis and see how they stack up in the global auto industry in terms of innovation and electrification. (https://thebrandhopper.com/brand/who-are-stellantis-top-competitors-and-alternatives/)
-- Stellantis NV (STLAP) Comparaison des Concurrents Déclarés ... : La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités commerciales. Si les sociétés comparables (pairs) sont utiles po (https://fr.advfn.com/bourses/EURONEXT/stellantis-nv-STLAP/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Stellantis : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de Stellantis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/stellantis-nv-NL00150001Q9-comptes.html)
-- Résultats financiers pour le troisième trimestre de 2026 : Oct 28, 2026 · Stellantis publie ses résultats financiers du 3e trimestre 2026 La mise en œuvre du plan stratégique FaSTLAne 2030 se poursuit avec une amélioration de tous les indicateurs financiers par rapport à l’année précédente ; Réaffirmation de (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/octobre/resultats-financiers-pour-le-troisieme-trimestre-de-2026)
-- Résultats de l’année 2025 - Stellantis : Feb 26, 2026 · Le chiffre d’affaires net de Stellantis au second semestre 2025 a augmenté de 10 % par rapport à la même période en 2024. Ces résultats reflètent les premiers effets de l’amélioration de l’efficacité opérationnelle, des stratégies comm (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/fevrier/resultats-de-l-annee-2025)
-- Stellantis publie ses résultats financiers du 3e trimestre 2026 : Oct 28, 2026 · » Antonio Filosa, CEO AMSTERDAM – 28 octobre 2026 — Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-publie-ses-resultats-financiers-du-3e-trimestre-2026)
+- Stellantis présente ses résultats financiers pour l’année 2025 : • Confirmation des perspectives financières pour 2026. La société prévoit d'améliorer progressivement le chiffre d'affaires net, la marge AOI(3) et le free cash-flow industriel(4) en 2026, et de voir des améliorations progressives entre le premier se (https://www.stellantis.com/content/dam/stellantis-corporate/news/press-releases/2026/february/26-02-26/fr/FR-20260226-Stellantis-FY-2025-Financial-Results.pdf)
+- Résultats financiers pour le troisième trimestre de 2026 : Oct 28, 2026 · AMSTERDAM – Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/octobre/resultats-financiers-pour-le-troisieme-trimestre-de-2026)
+- Stellantis : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Stellantis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stellantis-nv-NL00150001Q9-comptes.html)
+- Stellantis publie ses résultats financiers du 3e trimestre 2026 : Oct 28, 2026 · AMSTERDAM – 28 octobre 2026 — Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-publie-ses-resultats-financiers-du-3e-trimestre-2026)

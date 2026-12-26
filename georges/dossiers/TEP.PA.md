@@ -1,6 +1,6 @@
 # Teleperformance SE (TEP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 446,716
 - Devise : EUR
-- Capitalisation : 3,610,652,672
-- PER (12 mois) : 7.795196
-- PER (prévu) : 4.570014
-- Cours / valeur comptable : 0.854881
+- Capitalisation : 3,698,488,832
+- PER (12 mois) : 7.9848294
+- PER (prévu) : 4.6811886
+- Cours / valeur comptable : 0.87567765
 - Marge nette : 4.7%
 - Marge opérationnelle : 11.5%
 - ROE : 11.4%
 - Dette / capitaux propres (%) : 120.367
 - Liquidité générale : 1.395
-- Rendement du dividende (%) : 7.63
+- Rendement du dividende (%) : 7.12
 - Bêta : 0.686
 - Plus haut 52 sem. : 82.7
 - Plus bas 52 sem. : 43.65
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 12.1% | 11.5% | 14.0% | 17.5% |
 | Croissance du CA | n/d | 23.2% | 2.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Top 10 Alternatives et concurrents de Teleperformance : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. (https://www.g2.com/fr/products/teleperformance/competitors/alternatives)
-- 10 Top Teleperformance Alternatives & Competitors in 2026 : May 19, 2026 · Evaluating Teleperformance alternatives in 2026? Get verified pricing, sentiment scores, analyst recognition, and honest limitations for the strongest options. (https://www.1840andco.com/blog/teleperformance-alternatives)
+- Teleperformance SE Peers & Key Competitors - GlobalData : Discover information and data insights on Teleperformance SE's key competitors and market peers. (https://www.globaldata.com/company-profile/teleperformance-se/competitors/)
 - Teleperformance SE (TEP) Comparaison des Concurrents Déclarés ... : Teleperformance SE (TEP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/teleperformance-TEP/concurrents)
-- Teleperformance SE (RCF) Competitive Analysis & Comparison ... : Oct 20, 2026 · Competition analysis of Teleperformance SE (RCF). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/RCF/competition)
+- 10 Top Teleperformance Alternatives & Competitors in 2026 : May 19, 2026 · Evaluating Teleperformance alternatives in 2026? Get verified pricing, sentiment scores, analyst recognition, and honest limitations for the strongest options. (https://www.1840andco.com/blog/teleperformance-alternatives)
 
 ## Recherche web : résultats et perspectives
 
 - Publications financières  Investisseurs Teleperformance : Delve into our comprehensive range of financial publications available in France. Stay informed about the latest news from Teleperformance. Discover more today. (https://www.tp.com/fr-fr/investisseurs/publications-et-evenements/publications-financieres/)
-- Résultats entreprise TELEPERFORMANCE, chiffre d'affaires (CA ... : Consultez les données financières de TELEPERFORMANCE TEP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTEP/)
 - Teleperformance : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Teleperformance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/teleperformance-FR0000051807-comptes.html)
+- Résultats entreprise TELEPERFORMANCE, chiffre d'affaires (CA ... : Consultez les données financières de TELEPERFORMANCE TEP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTEP/)
 - Société TELEPERFORMANCE SE : Chiffre d'affaires, statuts ... : Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Information générée automatiquement à partir des actes publiés par les sociétés TELEPERFORMANCE SE et INST FORMATION PERFECT. SCES ET ACCUEIL. (https://www.pappers.fr/entreprise/teleperformance-se-301292702)

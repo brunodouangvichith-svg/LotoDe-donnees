@@ -1,6 +1,6 @@
 # Iren SpA (IRE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 12,168
 - Devise : EUR
-- Capitalisation : 2,963,904,768
-- PER (12 mois) : 10.043478
-- PER (prévu) : 9.59143
-- Cours / valeur comptable : 1.0
+- Capitalisation : 2,989,566,208
+- PER (12 mois) : 10.130434
+- PER (prévu) : 9.674472
+- Cours / valeur comptable : 1.008658
 - Marge nette : 4.5%
 - Marge opérationnelle : 7.8%
 - ROE : 8.7%
 - Dette / capitaux propres (%) : 128.841
 - Liquidité générale : 0.85
-- Rendement du dividende (%) : 6.03
+- Rendement du dividende (%) : 5.95
 - Bêta : 0.811
 - Plus haut 52 sem. : 2.868
 - Plus bas 52 sem. : 2.202
@@ -57,24 +57,35 @@ Ratios calculés :
 | ROE | 8.7% | 9.3% | 9.1% | 8.2% |
 | Croissance du CA | 8.8% | -6.9% | -17.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,758 | 1,443 | 1,814 | 1,734 |
+| Résultat opérationnel | 84 | 121 | 213 | 133 |
+| Résultat net | 40 | 53 | 129 | 82 |
+| Croissance du CA sur un an | 29.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - Iren SPA (PK) (IRDEY) Comparaison des Concurrents Déclarés ... : Iren SPA (PK) (IRDEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/IRDEY/concurrents)
-- Iren Spa (IRE) Publicly Disclosed Competitors Comparison  ADVFN : Iren Spa (IRE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/IRE/competitors)
-- IREN SpA Peers & Key Competitors - GlobalData : IREN SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/iren-spa/competitors/)
-- Top IREN (IREN) Competitors 2026  MarketBeat $IREN : 22 hours ago · Is IREN (NASDAQ:IREN) the best stock in the IT Services industry? Compare IREN to competitors like BTBT and CIFR with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/IREN/competitors-and-alternatives/)
+- Iren SpA (IRDEY) Stock Competitors & Similar Stocks ... : Iren SpA (IRDEY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/IRDEY/peers/comparison)
+- Iren Spa (IRE) Peers & Similar Stocks Comparison  ADVFN : Iren Spa (IRE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/IRE/peers-comparison)
+- IREN SpA Peers & Key Competitors - GlobalData : Discover information and data insights on IREN SpA's key competitors and market peers. IREN SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/iren-spa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - IREN Financial Reports  Quarterly Results & Investor Updates : Aug 28, 2026 · Access IREN's financial reports, earnings presentations, and monthly investor updates. Stay informed on our performance, growth, and operational milestones. (https://iren.com/investors/reports)
-- Iren Group's Integrated Annual Report - gruppoiren.it : Integrated annual report 2025 Introduction For the Iren Group, 2025 represents an evolution in the way it tells the story of its commitment: a single report integrates economic performance and sustainability goals, reflecting the synergy between indu (https://www.gruppoiren.it/en/investors/results-center/integrated-annual-report.html)
-- IREN chiffre d'affaires 2026 : 707 M $ (+41,1 %) : Sur l'exercice clos en juin 2026, IREN a réalisé un chiffre d'affaires de 707 M $ (+41,11 % sur un an). La perte nette s'est élevée à 702,6 M $. Chiffre d'affaires, bénéfice net et comptes de IREN (IREN) de 2019 à 2026 : compte de résultat, bilan et  (https://tickerlandia.com/fr/actions/iren-iren/finances)
-- Iren SpA publie ses résultats annuels pour l'exercice clos le ... : Mar 23, 2026 · Iren SpA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 6 333,39 millions d ... (https://www.zonebourse.com/actualite-bourse/iren-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5eddd98af02c)
+- Iren Group's Integrated Annual Report - gruppoiren.it : Read the full 2025 Integrated Annual Report to get an overview of costs incurred and revenues earned by the Iren Group during the year. A single document that transparently discloses the Group's economic results and ESG impacts. (https://www.gruppoiren.it/en/investors/results-center/integrated-annual-report.html)
+- Iren SpA publie ses résultats annuels pour l'exercice clos le ... : Mar 23, 2026 · Iren SpA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 6 333,39 millions... (https://www.zonebourse.com/actualite-bourse/iren-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5eddd98af02c)
+- IREN SEC Filings  6-K, 20-F, Prospectuses & Ownership Reports : Dec 1, 2026 · View IREN's official SEC filings including 6-Ks, 20-Fs, F-1s, S-8s, and ownership disclosures. (https://iren.com/investors/sec-filings)

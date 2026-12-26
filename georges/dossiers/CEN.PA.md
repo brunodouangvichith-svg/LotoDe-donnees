@@ -1,6 +1,6 @@
 # Groupe CRIT SA (CEN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 10,628
 - Devise : EUR
-- Capitalisation : 520,424,064
-- PER (12 mois) : 15.107034
-- PER (prévu) : 8.20598
-- Cours / valeur comptable : 0.73517376
+- Capitalisation : 503,568,224
+- PER (12 mois) : 14.617737
+- PER (prévu) : 7.9401994
+- Cours / valeur comptable : 0.7113624
 - Marge nette : 1.0%
 - Marge opérationnelle : 1.8%
 - ROE : 5.3%
 - Dette / capitaux propres (%) : 28.785
 - Liquidité générale : 1.28
-- Rendement du dividende (%) : 3.03
+- Rendement du dividende (%) : 3.14
 - Bêta : 0.49
 - Plus haut 52 sem. : 67.6
 - Plus bas 52 sem. : 44.5
@@ -56,24 +56,28 @@ Ratios calculés :
 | ROE | 4.4% | 9.8% | 9.7% | 9.4% |
 | Croissance du CA | 7.9% | 23.2% | 8.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe Crit — Wikipédia : En 2001, CRIT rachete le leader européen du secteur Groupe Europe Handling et s'empare du numéro quatre français de l'intérim, EURISTT. Une filiale en Suisse est créée, et l'activité est renforcée à l'international, notamment en Allemagne et en Espag (https://fr.wikipedia.org/wiki/Groupe_Crit)
+- Groupe Crit — Wikipédia : La société se diversifie en s'adressant à d'autres secteurs d'activités et auprès de diverses entreprises, mettant ainsi en place un nouveau service de mise à disposition de travailleurs temporaires. (https://fr.wikipedia.org/wiki/Groupe_Crit)
 - Analyse & Aperçu des parts de marché de Groupe Crit  Similarweb : Voir les performances de Groupe Crit en juin 2026, analyser l'état des actions et la situation financière de Groupe Crit, découvrir les principaux concurrents de Groupe Crit, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-crit.com/)
-- Groupe Crit SA, CEN:PAR profile - FT.com - Financial Times : 1 day ago · Groupe Crit SA (CEN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CEN:PAR)
-- Groupe Crit (CEN) Publicly Disclosed Competitors Comparison ... : Groupe Crit (CEN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/CEN/competitors)
+- Groupe Crit SA, CEN:PAR profile - FT.com - Financial Times : 2 days ago · For its airport assistance services, the Company operates via Groupe Europe Handling Maintenance in France, Sky Handling Partner in Ireland and Congo Handling in Congo, among others. (https://markets.ft.com/data/equities/tearsheet/profile?s=CEN:PAR)
+- Groupe Crit : secteur d’activité, comparables et performances ...Groupe Crit — WikipédiaGroupe CRIT (EPA:CEN) Stock Pric : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/CENp)
 
 ## Recherche web : résultats et perspectives
 
-- Présentation PowerPoint - groupe-crit.com : Une activité en croissance • Chiffre d'affaires en hausse de 23,2% (+0,9% à P.C.) • Travail temporaire Sur performance en France et intégration structurante d'OpenjobMetis • Aéroportuaire Progression de près de 10% malgré une base de comparaison plus (https://groupe-crit.com/infos/pres_financieres/GroupeCrit_RA2024_25032025.pdf)
-- Comptes et résultats Groupe Crit : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Groupe Crit : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/groupe-crit-FR0000036675-comptes.html)
-- CRIT Travail Temporaire Acteur leader de l'intérim : Résultats annuels 2025 - Résilience de l’activité et des résultats 2025 Annual results - Resilience of activity and results 28 janvier 2026 Chiffre d’affaires 2025 : 3 372,0 M€ (+7,9%) - Retour à la croissance organique au quatrième trimestre 2025 Re (https://www.groupe-crit.com/fr/infos_commu.php)
-- CEN - Groupe CRIT SA Financials  Morningstar : 4 days ago · Review quarterly and annual revenue, net income, and cash flow for Groupe CRIT SA (CEN:XPAR) stock through the last fiscal year. (https://www.morningstar.com/stocks/xpar/cen/financials)
+- CRIT Travail Temporaire Acteur leader de l'intérim : Chiffre d'affaires du deuxième trimestre 2023 : 653 M€ (+9,7%) - Solidité de l'activité Travail temporaire, en France et à l'international - Progression continue des activités aéroportuaires (https://www.groupe-crit.com/fr/infos_commu.php)
+- Présentation PowerPoint - groupe-crit.com : Des résultats résilients • EBITDA : 149,1 M€ • Marge d'EBITDA : 4,8% • ROC : 96,6 M€ • Résultat net : 75,4 M€ (https://groupe-crit.com/infos/pres_financieres/GroupeCrit_RA2024_25032025.pdf)
+- Comptes et résultats Groupe Crit : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Groupe Crit : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/groupe-crit-FR0000036675-comptes.html)
+- Société GROUPE CRIT : Chiffre d'affaires, statuts, extrait d ... : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que Groupe Crit applique soit différente. (https://www.pappers.fr/entreprise/groupe-crit-622045383)
