@@ -46,6 +46,32 @@ def etats(t):
         r.append("| Croissance du CA | " + " | ".join("n/d" if pd.isna(c[i]) or pd.isna(c[i + 1]) or not c[i + 1] else f"{c[i] / c[i + 1] - 1:.1%}" for i in range(len(c) - 1)) + " | n/d |")
     return out + ["", "Ratios calculés :", "", "| | " + " | ".join(str(c.year) for c in df.columns) + " |", "|---|" + "---|" * len(df.columns)] + [x for x in r if x]
 
+def trimestriels(t):
+    """Étape 2 : cinq derniers trimestres (CA, résultat opérationnel, résultat net), croissance du CA sur un an et dates de publication. Vide si Yahoo n'a rien."""
+    out = []
+    try:
+        q = t.quarterly_financials
+        q = q.reindex(columns=sorted(q.columns, reverse=True)).iloc[:, :5]
+        cell = lambda v: "n/d" if pd.isna(v) else f"{v / 1e6:,.0f}"
+        cols = q.columns[:4]
+        out += ["| (millions) | " + " | ".join(c.strftime("%m/%Y") for c in cols) + " |", "|---|" + "---|" * len(cols)]
+        for k, nom in (("Total Revenue", "Chiffre d'affaires"), ("Operating Income", "Résultat opérationnel"), ("Net Income", "Résultat net")):
+            if k in q.index: out.append(f"| {nom} | " + " | ".join(cell(q.loc[k, c]) for c in cols) + " |")
+        if "Total Revenue" in q.index and q.shape[1] >= 5:
+            v = q.loc["Total Revenue"].tolist()
+            croiss = ["n/d" if pd.isna(v[i]) or pd.isna(v[i + 4]) or not v[i + 4] else f"{v[i] / v[i + 4] - 1:.1%}" for i in range(min(4, len(v) - 4))]
+            out.append("| Croissance du CA sur un an | " + " | ".join(croiss + ["n/d"] * (len(cols) - len(croiss))) + " |")
+        if len(out) <= 2: out = []
+    except Exception:
+        out = []
+    if not out: out = ["Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre)."]
+    try:
+        dates = (t.calendar or {}).get("Earnings Date") or []
+        if dates: out += ["", "Prochaine publication de résultats : " + ", ".join(str(d) for d in dates[:2])]
+    except Exception:
+        pass
+    return out
+
 def web(requete):
     time.sleep(1.5)  # DuckDuckGo limite le débit
     res, err = [], ""
@@ -75,6 +101,8 @@ def dossier(ticker):
         L += ["", "## Activité (Yahoo Finance)", "", nettoie(info["longBusinessSummary"], 900)]
     tab = etats(t)
     L += ["", "## États financiers (4 derniers exercices)", ""] + (tab or ["Non disponibles pour ce titre (indice, crypto ou société non couverte)."])
+    trim = trimestriels(t)
+    L += ["", "## Résultats trimestriels (derniers trimestres publiés)", ""] + (trim or ["Non disponibles chez Yahoo pour ce titre."])
     try:
         actus = [f"- {n['content']['pubDate'][:10]} · {nettoie(n['content'].get('provider', {}).get('displayName'), 40)} · {nettoie(n['content']['title'], 160)}" for n in t.news[:5]]
     except Exception:

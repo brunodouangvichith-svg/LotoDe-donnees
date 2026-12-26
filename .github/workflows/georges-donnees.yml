@@ -36,10 +36,12 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r georges/requirements.txt
       - run: python -X utf8 georges/liste_euronext.py
+      - name: Contrôle de couverture (étape 1)
+        run: python -X utf8 georges/couverture_ci.py
       - name: Enregistrer la liste
         env: { BRANCHE: "${{ github.ref_name }}", MESSAGE: "Liste des actions Euronext" }
         run: |
-          git add georges/euronext.json
+          git add georges/euronext.json georges/data/couverture.md
           if git diff --cached --quiet; then echo "Liste inchangée."; exit 0; fi
           eval "$PUBLIER"
 

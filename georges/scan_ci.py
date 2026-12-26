@@ -16,18 +16,21 @@ def trier(t):
         c = d["close"]
         if len(c) < 60:
             raise ValueError("historique trop court")
-        avis = filtres.avis_regles(c.iloc[-1], c.rolling(50).mean().iloc[-1], TA.RSI(d).iloc[-1])
+        sma, rsi = c.rolling(50).mean().iloc[-1], TA.RSI(d).iloc[-1]
+        avis = filtres.avis_regles(c.iloc[-1], sma, rsi)
+        tech = {"avis": avis, "prix": round(float(c.iloc[-1]), 2), "rsi": round(float(rsi), 1), "ecart_sma50": round(float(c.iloc[-1] / sma - 1), 4),
+                "perf_3m": round(float(c.iloc[-1] / c.iloc[-64] - 1), 4) if len(c) > 64 else None}
         if avis != "achat":
-            return {"ticker": t, "etat": "écartée"}
+            return {"ticker": t, "etat": "écartée", **tech}
         vol, prix = filtres.vol_parkinson(d["high"], d["low"]), float(c.iloc[-1])
         p = filtres.proba_monte_carlo(prix, vol, 1, mu_jour=float(c.pct_change().tail(60).mean()))
         ecart = filtres.MULT_BARRIERES * vol * np.sqrt(filtres.JOURS)
         ev = p * ecart - (1 - p) * ecart - 2 * FRAIS
         if p < filtres.SEUIL_MC or ev <= 0:
-            return {"ticker": t, "etat": "écartée"}
+            return {"ticker": t, "etat": "écartée", **tech}
         pertes = -c.pct_change().dropna()
         pertes = pertes[pertes > 0]
-        return {"ticker": t, "etat": "candidate", "prix": round(prix, 2), "objectif": round(prix * (1 + ecart), 2), "stop": round(prix * (1 - ecart), 2),
+        return {"ticker": t, "etat": "candidate", **tech, "prix": round(prix, 2), "objectif": round(prix * (1 + ecart), 2), "stop": round(prix * (1 - ecart), 2),
                 "gain_potentiel": round(float(ecart), 4), "horizon_jours": filtres.JOURS, "proba": round(p, 3), "esperance": round(float(ev), 4),
                 "es_jour": round(float(pertes[pertes >= np.quantile(pertes, 0.975)].mean()), 4)}
     except Exception as e:
@@ -40,12 +43,16 @@ def actus(t):
         return []
 
 if __name__ == "__main__":
-    with ThreadPoolExecutor(6) as ex:
-        res = list(ex.map(trier, VEILLE))
+    try: tickers = sorted(set(VEILLE) | set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "euronext.json")))["tickers"]))  # toutes les valeurs Euronext
+    except (OSError, ValueError, KeyError): tickers = VEILLE
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(trier, tickers))
     erreurs = [r for r in res if r["etat"] == "erreur"]
     if len(erreurs) > len(res) / 2:  # Yahoo bloque ou est en panne : on n'écrase pas les données existantes
         sys.exit(f"{len(erreurs)} erreurs sur {len(res)} valeurs : abandon sans rien écrire")
     cand = sorted((r for r in res if r["etat"] == "candidate"), key=lambda r: -r["proba"])
+    json.dump({r["ticker"]: {k: r[k] for k in ("etat", "avis", "prix", "rsi", "ecart_sma50", "perf_3m", "proba") if k in r} for r in res if r["etat"] != "erreur"},
+              open(f"{DATA}/technique.json", "w"), separators=(",", ":"))  # toutes les valeurs : base du pré-signal et du tri local
     os.makedirs(DATA, exist_ok=True)
     date = time.strftime("%Y-%m-%d")
     json.dump({"date": date, "total": len(res), "candidates": cand, "erreurs": [r["ticker"] for r in erreurs]}, open(f"{DATA}/scan.json", "w"), ensure_ascii=False, indent=1)
