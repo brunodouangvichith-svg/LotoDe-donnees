@@ -1,5 +1,5 @@
 {
- "dernier_tirage": "2026-12-23",
+ "dernier_tirage": "2026-12-25",
  "historique": [
   {
    "annee": 2009,
@@ -275,30 +275,30 @@
   },
   {
    "annee": 2026,
-   "tirages": 158,
+   "tirages": 159,
    "choix": "Témoin au hasard",
-   "succes_agent": 28,
+   "succes_agent": 29,
    "succes": {
     "Fréquences hautes": 29,
     "Fréquences basses": 22,
     "Équilibrée": 22,
     "Récentes (2 ans)": 29,
-    "Retard": 26,
-    "Témoin au hasard": 28,
+    "Retard": 27,
+    "Témoin au hasard": 29,
     "Poids appris": 31,
     "Réseau de neurones": 23
    }
   }
  ],
  "poids": {
-  "Fréquences hautes": 0.06681238013523216,
-  "Fréquences basses": 0.10738786115011817,
-  "Équilibrée": 0.07930236387280207,
-  "Récentes (2 ans)": 0.05943755945847472,
-  "Retard": 0.05818201296097075,
-  "Témoin au hasard": 0.36538135308200864,
-  "Poids appris": 0.13290265033945797,
-  "Réseau de neurones": 0.1305938190009355
+  "Fréquences hautes": 0.06496407817944012,
+  "Fréquences basses": 0.10470843020711791,
+  "Équilibrée": 0.07732369323593356,
+  "Récentes (2 ans)": 0.057793275013402645,
+  "Retard": 0.06031673441296371,
+  "Témoin au hasard": 0.37848590359219075,
+  "Poids appris": 0.12912318509403167,
+  "Réseau de neurones": 0.12728470026491964
  },
  "poids_appris": {
   "par_annee": {
@@ -609,25 +609,25 @@
     "retard": -0.0234
    },
    "2027": {
-    "fréquence totale": 0.0385,
-    "100 derniers tirages": -0.0728,
-    "20 derniers tirages": -0.046,
-    "retard": -0.0131
+    "fréquence totale": 0.0347,
+    "100 derniers tirages": -0.0729,
+    "20 derniers tirages": -0.0362,
+    "retard": -0.0176
    }
   },
   "par_tirage": {
-   "tirages": 2887,
-   "bons_par_tirage": 0.5122965015587114,
+   "tirages": 2888,
+   "bons_par_tirage": 0.5121191135734072,
    "hasard": 0.5102040816326531,
-   "ecarts_types": 0.17348672831098408
+   "ecarts_types": 0.158806631649341
   }
  },
  "reseau": {
   "par_tirage": {
-   "tirages": 2887,
-   "bons_par_tirage": 0.5310010391409767,
+   "tirages": 2888,
+   "bons_par_tirage": 0.5311634349030471,
    "hasard": 0.5102040816326531,
-   "ecarts_types": 1.7243174144963715
+   "ecarts_types": 1.7380829131805973
   },
   "grille": {
    "boules": [
@@ -642,34 +642,34 @@
   },
   "graines": [
    {
-    "tirages": 2887,
-    "bons_par_tirage": 0.5310010391409767,
+    "tirages": 2888,
+    "bons_par_tirage": 0.5311634349030471,
     "hasard": 0.5102040816326531,
-    "ecarts_types": 1.7243174144963715
+    "ecarts_types": 1.7380829131805973
    },
    {
-    "tirages": 2887,
-    "bons_par_tirage": 0.513335642535504,
+    "tirages": 2888,
+    "bons_par_tirage": 0.5135041551246537,
     "hasard": 0.5102040816326531,
-    "ecarts_types": 0.25964398865462235
+    "ecarts_types": 0.273663088487977
    },
    {
-    "tirages": 2887,
-    "bons_par_tirage": 0.511950121233114,
+    "tirages": 2888,
+    "bons_par_tirage": 0.5121191135734072,
     "hasard": 0.5102040816326531,
-    "ecarts_types": 0.14476764152978053
+    "ecarts_types": 0.158806631649341
    },
    {
-    "tirages": 2887,
-    "bons_par_tirage": 0.5136820228611015,
+    "tirages": 2888,
+    "bons_par_tirage": 0.5138504155124654,
     "hasard": 0.5102040816326531,
-    "ecarts_types": 0.2883630754358351
+    "ecarts_types": 0.3023772026976337
    },
    {
-    "tirages": 2887,
-    "bons_par_tirage": 0.5264980949082092,
+    "tirages": 2888,
+    "bons_par_tirage": 0.5266620498614959,
     "hasard": 0.5102040816326531,
-    "ecarts_types": 1.3509692863406333
+    "ecarts_types": 1.3647994284550327
    }
   ],
   "structure": {
@@ -702,37 +702,37 @@
     ],
     [
      -0.047,
-     -0.017,
+     -0.016,
      0.033,
      0.097,
      -0.018,
      0.125,
      -0.065,
-     0.05
+     0.051
     ],
     [
      0.081,
-     0.025,
+     0.024,
      -0.064,
-     -0.074,
+     -0.075,
      -0.046,
      0.025,
      -0.084,
-     0.014
+     0.013
     ]
    ],
    "sorties": [
-    -0.002,
+    -0.003,
     0.058,
     -0.003,
-    0.025,
-    -0.021,
-    0.005,
-    0.007,
-    0.096
+    0.027,
+    -0.02,
+    0.006,
+    0.006,
+    0.097
    ],
    "estimations": [
-    10.26,
+    10.31,
     10.14,
     10.08,
     10.1,
@@ -740,42 +740,42 @@
     10.33,
     10.33,
     10.28,
-    10.28,
-    10.24,
-    10.12,
+    10.23,
+    10.29,
+    10.13,
     10.3,
     10.23,
     10.12,
-    10.16,
+    10.2,
     10.18,
     10.12,
     10.12,
-    10.39,
+    10.4,
     10.14,
     10.26,
     10.1,
-    10.29,
-    10.31,
-    10.24,
+    10.3,
     10.32,
+    10.24,
+    10.27,
     10.27,
     10.16,
     10.16,
     10.17,
     10.32,
-    9.94,
+    9.98,
     10.31,
     10.29,
     10.17,
-    10.45,
-    10.14,
+    10.44,
+    10.15,
     10.17,
-    10.16,
-    10.2,
+    10.11,
+    10.21,
     10.29,
     10.06,
     10.24,
-    10.26,
+    10.21,
     10.09,
     10.06,
     10.13,
@@ -785,11 +785,11 @@
   }
  },
  "bilan": {
-  "tirages": 2887,
-  "succes": 485,
-  "taux": 0.16799445791479045,
+  "tirages": 2888,
+  "succes": 486,
+  "taux": 0.1682825484764543,
   "hasard": 0.1670774415223999,
-  "ecarts_types": 0.1320806722488886
+  "ecarts_types": 0.17360529480968143
  },
  "projection": {
   "annee": 2027,
