@@ -1,6 +1,6 @@
 # Burelle SA (BUR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 26,832
 - Devise : EUR
-- Capitalisation : 557,482,304
-- PER (12 mois) : 4.257028
-- Cours / valeur comptable : 0.3147792
+- Capitalisation : 576,766,272
+- PER (12 mois) : 4.404284
+- Cours / valeur comptable : 0.32566777
 - Marge nette : 1.3%
 - Marge opérationnelle : 4.1%
 - ROE : 8.2%
 - Dette / capitaux propres (%) : 88.399
 - Liquidité générale : 0.829
-- Rendement du dividende (%) : 5.48
+- Rendement du dividende (%) : 5.17
 - Bêta : 0.77
 - Plus haut 52 sem. : 440.0
 - Plus bas 52 sem. : 307.0
@@ -56,20 +56,26 @@ Ratios calculés :
 | ROE | 7.1% | 7.0% | 7.2% | 8.4% |
 | Croissance du CA | -2.6% | 1.7% | 20.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-08
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - Burelle - Wikipedia : Burelle Participations, fully owned by Burelle SA, is a private equity investor focused on medium-sized companies outside the automotive sector. Its net asset value grew 11% in 2024, reaching €144 million, with new investment commitments totaling €39 (https://en.wikipedia.org/wiki/Burelle)
+- Burelle SA SWOT Analysis 2026: Strengths, Risks and Rivals : Burelle, headquartered in Quebec, Canada, was founded in 1941. It is a global plastics company, producing a broad range of plastic products and services for multiple markets, including automotive, medical, and industrial. (https://www.platformexecutive.com/swot_analysis/burelle/)
+- Burelle SA, BUR:PAR profile - FT.com - Financial Times : 3 days ago · Burelle SA is a France-based holding company active in three areas: Industry and Services, through its subsidiary Compagnie Plastic Omnium SA, investment in other businesses through Burelle... (https://markets.ft.com/data/equities/tearsheet/profile?s=BUR:PAR)
 - Accueil - Burelle SA : Holding familiale cotée en Bourse, Burelle SA contrôle et anime trois filiales opérant dans des secteurs différents, avec une même ambition de croissance et un même esprit de transmission. (https://burelle.fr/)
-- Modèle d'affaires - Burelle SA : Le modèle de Burelle SA est construit sur des secteurs d’activité complémentaires aux cycles différents et est réparti sur des continents aux dynamiques économiques contrastées. (https://burelle.fr/le-groupe/modele-daffaires/)
-- Burelle SA, BUR:PAR profile - FT.com - Financial Times : 4 days ago · Burelle SA is a France-based holding company active in three areas: Industry and Services, through its subsidiary Compagnie Plastic Omnium SA, investment in other businesses through Burelle... (https://markets.ft.com/data/equities/tearsheet/profile?s=BUR:PAR)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # RCS MediaGroup S.p.A. (RCS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 2,922
 - Devise : EUR
-- Capitalisation : 429,430,144
-- PER (12 mois) : 8.299999
-- PER (prévu) : 7.5454545
-- Cours / valeur comptable : 0.93363327
+- Capitalisation : 436,156,160
+- PER (12 mois) : 8.429999
+- PER (prévu) : 7.663636
+- Cours / valeur comptable : 0.9482565
 - Marge nette : 6.5%
 - Marge opérationnelle : 10.6%
 - ROE : 11.6%
 - Dette / capitaux propres (%) : 28.842
 - Liquidité générale : 1.051
-- Rendement du dividende (%) : 8.57
+- Rendement du dividende (%) : 8.3
 - Bêta : 0.427
 - Plus haut 52 sem. : 1.008
 - Plus bas 52 sem. : 0.792
@@ -57,22 +57,26 @@ Ratios calculés :
 | ROE | 11.9% | 14.0% | 13.7% | 12.8% |
 | Croissance du CA | -3.8% | -1.1% | -2.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 156 | 258 | 170 | 205 |
+| Résultat opérationnel | -2 | 49 | 2 | 36 |
+| Résultat net | -6 | 34 | -0 | 23 |
+| Croissance du CA sur un an | -0.8% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-26 · Simply Wall St. · 3 European Penny Stocks With Market Caps Over €10M To Watch
-- 2025-12-24 · Simply Wall St. · Exploring 3 Undiscovered European Stocks with Promising Potential
-- 2025-12-24 · Simply Wall St. · 3 European Dividend Stocks To Consider With At Least 3% Yield
 
 ## Recherche web : secteur et parts de marché
 
-- RCS MediaGroup : RCS è attiva in tutti i settori dell’editoria, dai quotidiani ai periodici, dal digitale ai libri, dalla tv ai new media, oltre ad essere tra i principali operatori nel mercato della raccolta pubblicitaria e a organizzare eventi iconici e format spor (https://www.rcsmediagroup.it/en/)
 - Top RCS MediaGroup Competitors and Alternatives  Craft.co : RCS MediaGroup's main competitors include Politico, Chinese Universe Publishing and Media Group, The Week and Axel Springer. Compare RCS MediaGroup to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/rcs-mediagroup/competitors)
 - RCS MediaGroup S.p.A. (RCS) - List of Industry Peers and ... : See the industry peers and competitors for RCS MediaGroup S.p.A. (RCS). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/BIT-RCS/industry/)
-- RCS MediaGroup S.p.A. Research & Ratings  RCS  Barron's : 22 hours ago · RCS MediaGroup SpA engages in multimedia publishing activities. It operates through the following segments: Newspapers Italy, Magazines Italy, Advertising and Sport, Unidad Editorial and... (https://www.barrons.com/market-data/stocks/rcs/research-ratings?countrycode=it)
+- RCS MediaGroup : RCS è attiva in tutti i settori dell’editoria, dai quotidiani ai periodici, dal digitale ai libri, dalla tv ai new media, oltre ad essere tra i principali operatori nel mercato della raccolta pubblicitaria e a organizzare eventi iconici e format spor (https://www.rcsmediagroup.it/en/)
+- RCS MediaGroup S.p.A. : Performances sectorielles - Edition ... : Comparaison sectorielle RCS MediaGroup S.p.A. Edition grand public - Autres (Consommation cyclique) - Performances sectorielles RCS:BIT (https://www.zonebourse.com/cours/action/RCS-MEDIAGROUP-S-P-A-13323416/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Rcs Mediagroup -Annual Report 2025 - financialfilings.com : Apr 15, 2026 · Rcs Mediagroup (RCS · IT0004931496) Annual Report 2025, published April 15, 2026. Covers: climate change (ESRS E1), biodiversity (ESRS E4), own workforce (ESRS S1), business conduct (ESRS G1). (https://financialfilings.com/filings/rcs-mediagroup/annual-report/2026/34582382/)
-- Résultats entreprise RCS MEDIAGROUP, chiffre d'affaires (CA ... : Consultez les données financières de RCS MEDIAGROUP RCS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gRCS/)
-- Rcs Mediagroup 2026 filings — annual reports & disclosures : All 26 regulatory filings released by Rcs Mediagroup in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/rcs-mediagroup/2026/)
-- Sintesi dei risultati economici  RCS MediaGroup : Dec 31, 2024 · Copyright © 2024 - RCS MediaGroup S.p.A. - Sede Legale: Via Angelo Rizzoli, 8 - 20132 MILANO - Tel. +39 02 25841 Capitale sociale € 270.000.000,00 interamente versato C.F./P.IVA/Registro Imprese di Milano: 12086540155 - R.E.A. di Milan (https://www.rcsmediagroup.it/en/investors/sintesi-risultati-economici)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Vow ASA (VOW.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 230
 - Devise : NOK
-- Capitalisation : 622,933,312
-- PER (prévu) : 2.4554977
-- Cours / valeur comptable : 3.7631578
+- Capitalisation : 654,878,656
+- PER (prévu) : 2.5814207
+- Cours / valeur comptable : 3.9561405
 - Marge nette : -14.1%
 - Marge opérationnelle : 2.4%
 - ROE : -56.5%
@@ -56,20 +56,31 @@ Ratios calculés :
 | ROE | -132.6% | -26.5% | -39.5% | 2.7% |
 | Croissance du CA | 1.6% | 10.9% | 17.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 191 | 253 | 284 | 347 |
+| Résultat opérationnel | -5 | 17 | 11 | 3 |
+| Résultat net | -26 | 7 | -22 | -116 |
+| Croissance du CA sur un an | -11.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Vow ASA (SSHPF) Stock Competitors & Similar Stocks Comparison ...Best Vow ASA Alternatives & Competitors (2026)  CompWor : Vow ASA (SSHPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Similar companies Best Vow ASA Alternatives & Competitors (2026) Explore similar companies by r (https://seekingalpha.com/symbol/SSHPF/peers/comparison)
-- Best Vow ASA Alternatives & Competitors (2026)  CompWorth : Similar companies Best Vow ASA Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/vow-asa/alternatives)
-- Vow ASA : Oct 26, 2026 · At Vow, we turn waste into value — helping industries reduce emissions, recover resources, and move towards a cleaner future. Scanship, our maritime solutions, deliver world-leading technology that help make our oceans cleaner. We spec (https://www.vowasa.com/)
+- Vow ASA: Actionnaires Dirigeants et Profil Société  VOW ... : 3 days ago · Description de l'Activité: Vow ASA Vow ASA, anciennement Scanship Holding ASA, est un développeur et fournisseur basé en Norvège de technologies et de solutions qui mettent fin aux déchets. (https://www.zonebourse.com/cours/action/VOW-ASA-16290106/societe/)
+- Vow ASA : At Vow, we turn waste into value — helping industries reduce emissions, recover resources, and move towards a cleaner future. Scanship, our maritime solutions, deliver world-leading technology that help make our oceans cleaner. We specialize in advan (https://www.vowasa.com/)
+- Vow ASA (SSHPF) Stock Competitors & Similar Stocks Comparison ...Vow ASA : Comparaison sectorielle par Notation Surperfo : Vow ASA (SSHPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Principaux concurrents ... Gestion des déchets, services de recyclage et d'élimination des déch (https://seekingalpha.com/symbol/SSHPF/peers/comparison)
 - Vow ASA : Comparaison sectorielle par Notation Surperformance© : Principaux concurrents ... Gestion des déchets, services de recyclage et d'élimination des déchets Bourse Actions (https://www.zonebourse.com/cours/action/VOW-ASA-97828427/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Vow ASA 2026 filings — annual reports & disclosures : All 42 regulatory filings released by Vow ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vow-asa/2026/)
+- Vow ASA 2026 filings — annual reports & disclosures : All 45 regulatory filings released by Vow ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vow-asa/2026/)
 - Vow ASA publie ses résultats annuels pour l'exercice clos au ... : Feb 25, 2026 · Vow ASA a publié ses résultats financiers pour l'exercice clos au 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 1 034,2 millions de NOK... (https://www.zonebourse.com/actualite-bourse/vow-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cd8db81f724)
-- Vow ASA (OSL:VOW) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Vow ASA (OSL:VOW) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VOW/revenue/)
-- Vow ASA (VOW) Annual Reports & Filings  FinancialFilings : Vow ASA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/vow-asa/)
+- Vow ASA (OSL:VOW) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Vow ASA (OSL:VOW) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VOW/revenue/)
+- Annual and Sustainability Report 2025 - vowasa.com : On 24 February 2026, Vow ASA obtained a formal covenant waiver for the reporting period ending 31 March 2026, and agreed on a new covenant structure for following reporting periods. (https://www.vowasa.com/wp-content/uploads/2026/04/Vow-Annual-and-Sustainability-Report-2025.pdf)

@@ -1,6 +1,6 @@
 # Koninklijke BAM Groep nv (BAMNB.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Netherlands
 - Effectif : 13,500
 - Devise : EUR
-- Capitalisation : 3,734,828,544
-- PER (12 mois) : 15.802197
-- PER (prévu) : 12.238298
-- Cours / valeur comptable : 3.8072546
+- Capitalisation : 3,750,412,032
+- PER (12 mois) : 15.868131
+- PER (prévu) : 12.289362
+- Cours / valeur comptable : 3.82314
 - Marge nette : 3.3%
 - Marge opérationnelle : 3.6%
 - ROE : 25.3%
 - Dette / capitaux propres (%) : 42.39
 - Liquidité générale : 0.973
-- Rendement du dividende (%) : 2.19
+- Rendement du dividende (%) : 2.08
 - Bêta : 0.649
-- Plus haut 52 sem. : 14.42
+- Plus haut 52 sem. : 14.52
 - Plus bas 52 sem. : 8.135
 
 ## Activité (Yahoo Finance)
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 22.0% | 9.2% | 19.0% | 22.2% |
 | Croissance du CA | 9.1% | 2.9% | -5.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-02 · Simply Wall St. · BAM (ENXTAM:BAMNB) Stock Still Looks Cheap Following Its Huge Three Year Run
@@ -66,14 +72,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Royal BAM Group NV (BAMNB) Publicly Disclosed Competitors ... : Royal BAM Group NV (BAMNB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BAMNB/competitors)
-- Koninklijke Bam Groep NV (PK) (KBAGF) Publicly Disclosed ... : 1 day ago · Koninklijke Bam Groep NV (PK) (KBAGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/KBAGF/competitors)
-- Top Royal BAM Group Competitors and Alternatives  Craft.co : Royal BAM Group's main competitors include Sweco Nederland, Consolidated Contractors, Orascom Construction, Ballast Nedam and VolkerWessels. Compare Royal BAM Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/royal-bam/competitors)
-- Royal BAM Group NV (BAMNB) Comparaison des Concurrents ... : Sep 17, 2026 · Royal BAM Group NV (BAMNB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/royal-bam-group-nv-BAMNB/concurrents)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise KON BAM GROEP, chiffre d'affaires (CA ... : Consultez les données financières de KON BAM GROEP BAMNB Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rABAMNB/)
 - Downloads - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/downloads)
-- Koninklijke BAM Groep nv (AMS:BAMNB) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Koninklijke BAM Groep nv (AMS:BAMNB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/BAMNB/revenue/)
-- Royal BAM Group : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Royal BAM Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bam-groep-kon-NL0000337319-comptes.html)
+- Royal BAM Group : comptes, chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Royal BAM Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bam-groep-kon-NL0000337319-comptes.html)
+- Koninklijke BAM Groep nv (AMS:BAMNB) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Koninklijke BAM Groep nv (AMS:BAMNB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/BAMNB/revenue/)
+- Home - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/)

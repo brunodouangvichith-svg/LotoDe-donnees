@@ -1,6 +1,6 @@
 # Lagardere SA (MMB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 33,000
 - Devise : EUR
-- Capitalisation : 2,763,164,928
-- PER (12 mois) : 13.156463
-- PER (prévu) : 8.114118
-- Cours / valeur comptable : 3.1580665
+- Capitalisation : 2,686,013,440
+- PER (12 mois) : 12.789115
+- PER (prévu) : 7.88756
+- Cours / valeur comptable : 3.0698888
 - Marge nette : 2.2%
 - Marge opérationnelle : 6.8%
 - ROE : 27.8%
 - Dette / capitaux propres (%) : 499.701
 - Liquidité générale : 0.776
-- Rendement du dividende (%) : 3.52
+- Rendement du dividende (%) : 3.56
 - Bêta : 0.821
 - Plus haut 52 sem. : 20.4
 - Plus bas 52 sem. : 16.96
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 22.9% | 17.2% | 17.2% | 17.9% |
 | Croissance du CA | 4.7% | 10.7% | 16.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-02 · Simply Wall St. · Lagardere (ENXTPA:MMB) Stock Looks Fairly Valued As Earnings Stay In Focus
@@ -67,13 +73,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Lagardère (entreprise) — Wikipédia : Le groupe est fondé en 1992 par Jean-Luc Lagardère, dirigeant de l'équipementier Matra que l'homme d'affaires transforme en conglomérat, se diversifiant dans l’armement, les transports, les télécoms et les médias. (https://fr.wikipedia.org/wiki/Lagardère_(entreprise))
-- Analyse & Aperçu des parts de marché de Lagardere Group ... : Voir les performances de Lagardere Group en février 2026, analyser l'état des actions et la situation financière de Lagardere Group, découvrir les principaux concurrents de Lagardere Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lagardere.com/)
-- Lagardere SA (MMB) Publicly Disclosed Competitors ... - ADVFN : Lagardere SA (MMB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/MMB/competitors)
-- Actionnaires et investisseurs - Lagardère - Lagardere.com ... : Oct 15, 2026 · Lagardère Travel Retail, croissance (+4,8 %) portée par le dynamisme en Amérique du Nord, Europe et Pacifique. Lagardère Live, poursuite de la croissance (+5,9 %). Jeudi 19 février 2026, à partir de 18 heures, suivez la présentation en (https://www.lagardere.com/actionnaires-et-investisseurs/)
+- Analyse Lagardere Group de la part de marché pour février 2026 : Voir les performances de Lagardere Group en février 2026, analyser l'état des actions et la situation financière de Lagardere Group, découvrir les principaux concurrents de Lagardere Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lagardere.com/)
+- Lagardere SA, MMB:PAR profile - FT.com - Financial Times : 3 days ago · Lagardere SA (MMB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MMB:PAR)
+- Lagardère S.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Lagardère S.A. (LAG). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LAGARDERE-S-A-438440/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 - Lagardère - Lagardere.com - Groupe : Feb 19, 2026 · Portés par la vigueur de l’ensemble de nos activités, notre ancrage international et l’engagement de nos équipes, nous réalisons un chiffre d’affaires de 9,4 milliards d’euros. Notre Résop atteint un nouveau record à 641 M€, en hausse  (https://www.lagardere.com/communique-presse/resultats-annuels-2025/)
-- Résultats et présentations - Exercice 2026 - Lagardère ... : Créé en 1992, Lagardère est un groupe de dimension mondiale présent dans plus de 50 pays, comptant plus de 33 000 collaborateurs et ayant dégagé un chiffre d’affaires de 9 353 M€ en 2025. (https://www.lagardere.com/actionnaires-et-investisseurs/resultats-et-presentations/resultats-et-presentations-exercice-2026/)
-- Comptes et résultats Lagardère : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Lagardère : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lagardere-sa-FR0000130213-comptes.html)
-- Société LAGARDERE SA : Chiffre d'affaires, statuts, extrait d ... : LAGARDERE SA à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/lagardere-sa-320366446)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # NABLA (NABLA.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Household & Personal Products
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 16,469,338
-- PER (12 mois) : 10.954546
-- PER (prévu) : 9.64
+- Capitalisation : 17,221,050
+- PER (12 mois) : 11.454545
+- PER (prévu) : 10.08
 - Marge nette : 9.6%
 - Marge opérationnelle : 8.2%
 - Dette / capitaux propres (%) : 18.419
@@ -51,20 +51,24 @@ Ratios calculés :
 | ROE | 36.4% | 16.7% |
 | Croissance du CA | 14.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Nabla - 2026 Company Profile & Competitors - TracxnTop 10 Nabla Alternatives & Competitors in December 2026  G2Nabla - 2 : Feb 19, 2026 · Nabla is an unfunded company based in Milano (Italy), founded in 2022. It operates as a Provider of blockchain technology services. Nabla has not raised any funding yet. The company has 1913 active competitors, including 56 funded and  (https://tracxn.com/d/companies/nabla/__VWE-P3R-5KAqApP7BfKWLRMlFCp1PD_UPIRdV0UhevI)
-- Top 10 Nabla Alternatives & Competitors in December 2026  G2 : The best Nabla alternatives in December 2026: Carepatron, ModMed, and Pabau Practice Management. Compare verified reviews, pricing, and features. (https://www.g2.com/products/nabla-nabla/competitors/alternatives)
+- Top 10 Alternatives et concurrents de NABLA Mobility - G2 : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment NABLA Mobility se compare à la concurrence et trouver le meilleur p (https://www.g2.com/fr/products/nabla-mobility/competitors/alternatives)
+- Nabla - 2026 Company Profile & Competitors - TracxnNabla - 2026 Company Profile, Team, Funding, Competitors ...Startups  : Feb 19, 2026 · Who are the top competitors of Nabla? Nabla's top competitors include Olas, Azilen and BIPROGY. Among them, Eightco secured the most recent funding round in September, 2025. Where is Nabla located? Nabla is headquartered in Milano, Ita (https://tracxn.com/d/companies/nabla/__VWE-P3R-5KAqApP7BfKWLRMlFCp1PD_UPIRdV0UhevI)
 - Nabla - 2026 Company Profile, Team, Funding, Competitors ... : Mar 24, 2026 · Explore Nabla's in-depth company profile, including funding details, key investors, leadership, and competitors. (https://tracxn.com/d/companies/nabla/__9HH3-1wWpzD4sdQ2lByXePi71KyKD3MkB_6kBcu2pQw)
-- Meilleures alternatives et concurrents de 10 Nabla en ... - G2 : Les meilleures alternatives à Nabla en Novembre 2026 : CarepatronetModMedetAcuity Scheduling. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/nabla-nabla/competitors/alternatives)
+- Startups IA : Legora, Nabla et autres dominent le marché avec ... : Oct 22, 2026 · La bataille se joue donc sur deux fronts : d’une part, gagner en parts de marché avant que les concurrents ne se rapprochent ; d’autre part, prouver que ces outils génèrent une valeur suffisante pour justifier leur coût. (https://cybercanal.fr/2026/10/22/l-essor-fulgurant-des-startups-ia-comment-legora-nabla-et-autres-capte/)
 
 ## Recherche web : résultats et perspectives
 
-- Société NABLA TECHNOLOGIES : Chiffre d'affaires, statuts ... : Aug 31, 2020 · NABLA TECHNOLOGIES à PARIS (75003) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/nabla-technologies-838878155)
+- Société NABLA TECHNOLOGIES : Chiffre d'affaires, statuts ... : Aug 31, 2020 · Descriptif : Les comptes annuels sont accompagnés d'une présentation simplifiée du bilan et de l'annexe ainsi que d'une déclaration de publication simplifiée en application du troisième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/nabla-technologies-838878155)
 - Société NABLA (522800986) : Chiffre d'affaires, statuts ... : NABLA à BORDEAUX (33800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/nabla-522800986)
+- Données Financières BIT: NABLA  Récapitulatif financier ... : Cette page fournit une brève analyse des performances financières de Nabla SpA ainsi que les éléments clés de ses résultats financiers (Données financières BIT: NABLA). (https://fr.investing.com/equities/nabla-financial-summary)
 - Résultats entreprise NABLA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NABLA NABDD MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gNABDD/)
-- NABLA (ASSERAC) Chiffre d'affaires, résultat, bilans sur ... : Apr 27, 2025 · Présentation NABLA est une Société par actions simplifiée qui est active depuis le 24/04/2025. Établie à ASSERAC - 44410, elle est spécialisée dans le secteur d'activité Tierce maintenance de systèmes et d'applications informatiques. (https://www.societe.com/societe/nabla-943710046.html)

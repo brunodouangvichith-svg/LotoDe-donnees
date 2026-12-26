@@ -1,6 +1,6 @@
 # ABIVAX Société Anonyme (ABVX.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 92
 - Devise : EUR
-- Capitalisation : 6,312,744,960
-- PER (prévu) : -24.886095
-- Cours / valeur comptable : 5.792095
+- Capitalisation : 6,689,233,408
+- PER (prévu) : -26.370289
+- Cours / valeur comptable : 6.137532
 - Marge nette : 0.0%
 - Marge opérationnelle : -5907.2%
 - ROE : -40.0%
@@ -56,24 +56,33 @@ Ratios calculés :
 | ROE | -73.8% | -434.3% | -75.4% | -844.9% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | n/d | -84 | -56 | -72 |
+| Résultat net | n/d | -117 | -48 | -82 |
+
+Prochaine publication de résultats : 2027-03-22
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Rise Thursday
+- 2026-12-24 · Investing.com · Abivax rises after filing FDA application for ulcerative colitis drug obefazimod
+- 2026-12-23 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Higher Wednesday
 - 2026-12-15 · Simply Wall St. · Is ABIVAX Société Anonyme (ENXTPA:ABVX) Undervalued As Investors Reassess Its Latest Results?
 - 2026-12-15 · Investing.com · Abivax earnings analysis: questions answered and next catalysts
-- 2026-12-15 · Proactive · Abivax shares rally 14% as ulcerative colitis filing nears
-- 2026-12-15 · Zacks · The Zacks Analyst Blog Highlights Abivax, Relmada Therapeutics and Gossamer Bio
-- 2026-12-15 · TIKR · Abivax Soars 11% on €1 Billion Cash Pile as Colitis Drug Filing Stays on Track
 
 ## Recherche web : secteur et parts de marché
 
 - Abivax — Wikipédia : Abivax est une société de biotechnologie cotée à la bourse de Paris. Ses recherches et essais cliniques exploitent le système immunitaire afin de développer des nouveaux traitements contre les maladies inflammatoires, les maladies virales et le cance (https://fr.wikipedia.org/wiki/Abivax)
 - Abivax - Wikipedia : Abivax SA is a clinical stage biotechnology company focused on developing innovative treatments that harness the body’s natural regulatory mechanisms to modulate the immune response in patients with chronic inflammatory diseases. (https://en.wikipedia.org/wiki/Abivax)
-- Investor Relations  Abivax : Dec 14, 2026 · Abivax is a clinical-stage biotechnology company focused on developing therapeutics that harness the body’s natural regulatory mechanisms to stabilize the immune response in patients with chronic inflammatory diseases. (https://ir.abivax.com/investor-relations)
+- ABIVAX Société Anonyme (ABVX) Stock Price, News, Quote ... : Find the latest ABIVAX Société Anonyme (ABVX) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ABVX/?fr=sycsrp_catchall)
 - ABIVAX Cours Action ABVX, Cotation Bourse Euronext Paris ... : Le cours de l'action ABIVAX ABVX en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPABVX/)
 
 ## Recherche web : résultats et perspectives
 
-- Données financières ABIVAX Société Anonyme (ABVX.PA) : Le chiffre d'affaires 2024 de la société ABIVAX Société Anonyme est de 10.79 M (EUR), en augmentation de 133.54%. 
-- ABIVAX Société Anonyme au capital de 634.542,05 euros : ABTECT-2 sur le traitement d’induction de la RCH prévue au troisième trimestre 2025. Société Anonyme au capital de 634.542,05 euros · Siège social : 7-11 Boulevard Haussmann 
-- ABIVAX Société Anonyme: Prévisions et Estimations des Analystes  ABVX  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 9,7; 2022: 0,1; 2023: 4,6; 2024: 12,5; 2025: 4,6; 2026: 3,678; 2027: 71,87; 2028: 339,2 
-- Abivax : comptes, chiffre d'affaires, résultat net et bilan : September 24, 2026 - Le chiffre d'affaires consolidé s'établit à 0 k€. Le résultat net s'établit à -336 M€ (-90,7 % vs 2024). 
+- Financial Reports - Abivax : Apr 7, 2026 · Investor Contact Patrick Malloy Head of Investor Relations Email investors@abivax.com Phone +1 847 987 4878 Subscribe to our Email Alerts Subscribe (https://ir.abivax.com/financial-information/financial-reports/)
+- Société ABIVAX (799363718) : Chiffre d'affaires, statuts ... : ABIVAX à PARIS (75009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/abivax-799363718)
+- Comptes et résultats Abivax : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Abivax : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/abivax-FR0012333284-comptes.html)
+- Investor Relations  Abivax : 3 days ago · The Investor Relations website contains information about Abivax's business for stockholders, potential investors, and financial analysts. (https://ir.abivax.com/investor-relations)

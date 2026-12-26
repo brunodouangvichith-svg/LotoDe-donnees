@@ -1,6 +1,6 @@
 # bioMérieux S.A. (BIM.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 14,562
 - Devise : EUR
-- Capitalisation : 11,251,362,816
-- PER (12 mois) : 24.51282
-- PER (prévu) : 20.460182
-- Cours / valeur comptable : 2.618389
+- Capitalisation : 11,357,285,376
+- PER (12 mois) : 24.74359
+- PER (prévu) : 20.6528
+- Cours / valeur comptable : 2.643039
 - Marge nette : 11.6%
 - Marge opérationnelle : 16.0%
 - ROE : 11.2%
 - Dette / capitaux propres (%) : 9.811
 - Liquidité générale : 2.302
-- Rendement du dividende (%) : 1.04
+- Rendement du dividende (%) : 1.02
 - Bêta : 0.585
 - Plus haut 52 sem. : 116.1
 - Plus bas 52 sem. : 65.6
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 9.7% | 10.3% | 9.5% | 12.6% |
 | Croissance du CA | 2.3% | 8.3% | 2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · bioMérieux (ENXTPA:BIM) Stock May Be 18% Undervalued On Cash Flow
@@ -76,5 +82,5 @@ Ratios calculés :
 
 - bioMérieux – Résultats annuels au 31 décembre 2025 : L'EBITDA s'est élevé à 960 millions d'euros, soit 23,6 % du chiffre d'affaires, en hausse organique de 10 % par rapport à 2024, dépassant nettement la croissance organique du chiffre d'affaires et reflétant le renforcement de l'effet de levier opérat (https://www.biomerieux.com/content/dam/biomerieux-com/investor/02---news---reports/2026/fr/communiqu--de-presse/CP-bioMerieux-Resultats-Financiers-2025.pdf)
 - bioMérieux – Résultats annuels au 31 décembre 2025 : Dec 31, 2025 · Le chiffre d’affaires consolidé s’est élevé à 4 070 millions d’euros en 2025, en hausse de 6,2 % en données comparables par rapport aux 3 980 millions d’euros de l’exercice précédent. La croissance publiée s’est établie à +2,3 % sur l’ (https://www.biomerieux.com/corp/fr/journalistes/communiques-de-presse/2025-financial-results.html)
-- Comptes et résultats bioMérieux : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de bioMérieux : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/biomerieux-FR0013280286-comptes.html)
+- Comptes et résultats bioMérieux : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de bioMérieux : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/biomerieux-FR0013280286-comptes.html)
 - bioMérieux S.A. publie ses résultats annuels pour l'exercice ... : Feb 27, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 4 069,8 millions EUR, contre 3 979,9 millions EUR l'année précédente. (https://www.zonebourse.com/actualite-bourse/biomerieux-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cdfde88f22d)

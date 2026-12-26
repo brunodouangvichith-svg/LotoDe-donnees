@@ -1,6 +1,6 @@
 # Novacyt S.A. (ALNOV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 228
 - Devise : EUR
-- Capitalisation : 30,546,618
-- PER (prévu) : 1.621154
-- Cours / valeur comptable : 1.3545108
+- Capitalisation : 30,401,674
+- PER (prévu) : 1.6134616
+- Cours / valeur comptable : 1.3480836
 - Marge nette : -102.5%
 - Marge opérationnelle : -50.3%
 - ROE : -75.2%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | -97.9% | -87.2% | -32.4% | -22.3% |
 | Croissance du CA | 2.0% | 84.8% | -49.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-11 · Proactive · Novacyt shares rise over 6% after Australian approval for chemotherapy toxicity test
@@ -62,11 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Action Novacyt - Guide bourse complet : Tout connaître sur l'action Novacyt son pôle et secteur d'activité ainsi que ses concurrents. 
-- Acheter des actions Novacyt (EPA: ALNOV) → Comment investir ? : Grâce à ses solutions automatisées et sa présence dans plus de 150 pays, bioMérieux est un concurrent direct de Novacyt, en particulier sur le marché… 
-- Novacyt : Performances sectorielles - Appareils bio-médicaux : Comparaison sectorielle Novacyt Appareils bio-médicaux (Santé) - Performances sectorielles NYZ: 
-- Où faut-il acheter l’action Novacyt ou vendre ce titre ? : August 14, 2025 - Eurobio Scientific · Becton Dickinson · Hologic · Partenaires · Immunexpress · Athotis · Astrazeneca · Questions fréquemment posées 
+- Novacyt - Wikipedia : Novacyt Group (/ ˈnoʊvəsaɪt / NOH-və-syte) is an Anglo-French biotechnology group focused on clinical diagnostics, with offices in Camberley, Surrey, United Kingdom and Vélizy-Villacoublay, France. 12 The company produces in vitro and molecular diagn (https://en.wikipedia.org/wiki/Novacyt)
+- Top Novacyt (NCYT) Competitors 2026  MarketBeat : 4 days ago · Is Novacyt (LON:NCYT) the best stock in the Healthcare Equipment & Supplies industry? Compare NCYT to competitors like EKF and SPEC with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/NCYT/competitors-and-alternatives/)
+- Novacyt S.A. SWOT Analysis 2026: Strengths, Risks and Rivals : Novacyt S.A. operates in a highly competitive environment within the biotechnology and medical diagnostics industry. The market is characterised by intense competition from established players as well as emerging companies. (https://www.platformexecutive.com/swot_analysis/novacyt-s-a/)
+- NCYT - Résultats intermédiaires pour 2026  Novacyt : Sep 30, 2026 · La société développe, fabrique et commercialise une gamme de tests moléculaires et d’instruments pour offrir des flux de travail et des services complets et continus, de l’échantillon au résultat, dans divers secteurs, notamment la san (https://novacyt.com/fr/investors/rns/ncyt-resultats-intermediaires-pour-2026/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - Novacyt : Find Novacyt's comprehensive financial reports. Review our annual and quarterly financial performance and key metrics. (https://novacyt.com/investors/financial-reports/)
+- Comptes et résultats Novacyt : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Novacyt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/novacyt-FR0010397232-comptes.html)
+- Financial Reports - Novacyt : Trouvez les rapports financiers complets de Novacyt. Examinez nos performances financières annuelles et trimestrielles, ainsi que nos indicateurs clés. (https://novacyt.com/fr/investors/financial-reports/)
+- Résultats entreprise NOVACYT, chiffre d'affaires (CA) et ... : Consultez les données financières de NOVACYT NCYT LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uNCYT.L/)

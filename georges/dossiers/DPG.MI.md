@@ -1,6 +1,6 @@
 # Dipietro Group S.r.l. (DPG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,15 +8,15 @@
 - Industrie : Specialty Industrial Machinery
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 14,478,000
-- PER (12 mois) : 12.7
+- Capitalisation : 14,364,000
+- PER (12 mois) : 12.599999
 - Marge nette : 4.4%
 - Marge opérationnelle : 8.4%
 - Dette / capitaux propres (%) : 38.135
 - Liquidité générale : 1.595
 - Rendement du dividende (%) : 0.0
 - Plus haut 52 sem. : 1.9
-- Plus bas 52 sem. : 1.25
+- Plus bas 52 sem. : 1.22
 
 ## Activité (Yahoo Finance)
 
@@ -51,16 +51,20 @@ Ratios calculés :
 | ROE | 10.3% | 27.5% |
 | Croissance du CA | 11.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Homepage-EN - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the Oil & Gas, Chemical, Petrochemical and Energy sectors. Thanks to our skills gained in the execution of complex projects all over the world, we have acqui (https://www.dipietrogroup.it/en/homepage-03-english/)
-- Who we are - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the energy, chemical, petrochemical and oil & gas sectors. With a strong commitment to innovation, quality and sustainability, we have a proven track record  (https://www.dipietrogroup.it/en/who-we-are/)
 - DIPIETRO GROUP SRL : Find company research, competitor information, contact details & financial data for DIPIETRO GROUP SRL of MELILLI, SIRACUSA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.dipietro_group_srl.e730926d93e36dd0e7d0a427bc14b271.html)
-- Dipietro Group S.r.l. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Dipietro Group S.r.l. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles DPG:BIT (https://www.zonebourse.com/cours/action/DIPIETRO-GROUP-S-R-L-213577083/secteur-finances/)
+- Dipietro Group S.r.l.: Sector Comparison (Other Industrial ... : Sector comparison Dipietro Group S.r.l. Other Industrial Machinery & Equipment (Industrials) - Sector performance DPG:BIT (https://www.marketscreener.com/quote/stock/DIPIETRO-GROUP-S-R-L-213577083/sector-consensus/)
+- Who we are - Dipietro Group : Our team of engineers and researchers work to develop cutting-edge solutions that increase efficiency, reduce costs and minimize environmental impact. Leveraging our industry expertise, we partner with our clients with a common goal of shaping the fu (https://www.dipietrogroup.it/en/who-we-are/)
+- Homepage-EN - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the Oil & Gas, Chemical, Petrochemical and Energy sectors. (https://www.dipietrogroup.it/en/homepage-03-english/)
 
 ## Recherche web : résultats et perspectives
 

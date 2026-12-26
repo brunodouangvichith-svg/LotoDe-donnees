@@ -1,6 +1,6 @@
 # Smart Capital S.p.A. (SMCAP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,7 +17,7 @@
 - ROE : 27.0%
 - Dette / capitaux propres (%) : 35.482
 - Liquidité générale : 0.346
-- Rendement du dividende (%) : 3.45
+- Rendement du dividende (%) : 3.33
 - Bêta : 0.049
 - Plus haut 52 sem. : 1.62
 - Plus bas 52 sem. : 1.41
@@ -50,6 +50,10 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 17.9% | 4.8% | 3.5% | 3.7% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -57,13 +61,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Smart Capital S.p.A. : Comparaison Sectorielle (Capital ... : Comparaison sectorielle Smart Capital S.p.A. Capital investissement (Services Financiers) - Performances sectorielles SMCAP:BIT (https://www.zonebourse.com/cours/action/SMART-CAPITAL-S-P-A-178902553/secteur-consensus/)
-- Smart Capital  Long term investors : Who is Smart Capital? It is an initiative founded on the concept of “family” as the basis for sustainable business and creativity, which supports visionary entrepreneurs by letting them do their job well, as they have done for decades. (https://smart-capital.it/)
 - Smart Capital S.p.A. : Performances sectorielles - Capital ... : Comparaison sectorielle Smart Capital S.p.A. Capital investissement (Services Financiers) - Performances sectorielles SMCAP:BIT (https://www.zonebourse.com/cours/action/SMART-CAPITAL-S-P-A-178902553/secteur/)
-- Smart Capital SpA, SMCAP:MIL profile - FT.com : Nov 20, 2026 · Smart Capital SpA is an Italy-based holding company focused on long-term minority investments in private and public companies. The Company's operations focus primarily on investing through... (https://markets.ft.com/data/equities/tearsheet/profile?s=SMCAP:MIL)
+- Smart Capital  Long term investors : Who is Smart Capital? It is an initiative founded on the concept of “family” as the basis for sustainable business and creativity, which supports visionary entrepreneurs by letting them do their job well, as they have done for decades. (https://smart-capital.it/)
+- Smart Capital SpA, SMCAP:MIL profile - FT.com : 4 days ago · Smart Capital SpA is an Italy-based holding company focused on long-term minority investments in private and public companies. The Company's operations focus primarily on investing through... (https://markets.ft.com/data/equities/tearsheet/profile?s=SMCAP:MIL)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Statements & Periodic Disclosures  Smart Capital : Access Smart Capital’s financial statements and periodic disclosures, providing transparent and timely financial information for investors (https://smart-capital.it/investor-relations/financial-statements-and-periodic-communications/)
-- Smart Capital S.p.A. 2026 filings — annual reports ... : All 77 regulatory filings released by Smart Capital S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/smart-capital-spa/2026/)
-- Smart Capital S.p.A. 2025 filings — annual reports ... : All 26 regulatory filings released by Smart Capital S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/smart-capital-spa/2025/)
-- Investor Relations  Smart Capital : Smart Capital’s Investor Relations section provides financial information, corporate updates and disclosures for investors and stakeholders. (https://smart-capital.it/investor-relations/)
+- Bilanci e Comunicazioni Periodiche  Smart Capital : Consulta i bilanci e le comunicazioni periodiche di Smart Capital, con informazioni finanziarie aggiornate e trasparenti dedicate a investitori (https://smart-capital.it/it/investor-relations/bilanci-e-relazioni-periodiche/)
+- Smart Capital S.p.A. 2026 filings — annual reports ... : All 78 regulatory filings released by Smart Capital S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/smart-capital-spa/2026/)
+- Smart Capital S.p.A. publie ses résultats annuels pour l ... : Apr 8, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 0,901035 million d'euros, contre 0,684726 million d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/smart-capital-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9dd80ff26)

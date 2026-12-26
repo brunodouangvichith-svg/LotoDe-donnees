@@ -1,6 +1,6 @@
 # FDJ United (FDJU.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 5,785
 - Devise : EUR
-- Capitalisation : 4,370,499,072
-- PER (12 mois) : 181.92308
-- PER (prévu) : 9.694927
-- Cours / valeur comptable : 7.55591
+- Capitalisation : 4,416,698,880
+- PER (12 mois) : 183.84616
+- PER (prévu) : 9.797411
+- Cours / valeur comptable : 7.6357822
 - Marge nette : 0.7%
 - Marge opérationnelle : 14.6%
 - ROE : 3.2%
 - Dette / capitaux propres (%) : 382.645
 - Liquidité générale : 0.546
-- Rendement du dividende (%) : 9.08
+- Rendement du dividende (%) : 8.79
 - Bêta : 0.605
 - Plus haut 52 sem. : 26.75
 - Plus bas 52 sem. : 19.45
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 18.0% | 33.5% | 39.7% | 33.3% |
 | Croissance du CA | 20.0% | 16.9% | 6.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · FDJ United (ENXTPA:FDJU) Stock Looks Below Fair Value Following Its 31% Slide
@@ -67,13 +73,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - FDJ United (FDJU) Comparaison des Concurrents Déclarés ... : FDJ United (FDJU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fdj-united-FDJU/concurrents)
-- FDJ United : secteur d’activité, comparables et performances ...FDJ United : Performances sectorielles - Casinos et cent : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comparaison sectorielle FDJ United Casinos et centres de jeu (https://www.abcbourse.com/marches/secteur/FDJUp)
-- FDJ United : Performances sectorielles - Casinos et centres ... : Comparaison sectorielle FDJ United Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles 1WE: (https://www.zonebourse.com/cours/action/FDJ-UNITED-112014474/secteur/)
+- FDJ United : secteur d’activité, comparables et performances ...FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext P : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Le cours de l'action FDJ UNITED FDJU en temps réel sur Bours (https://www.abcbourse.com/marches/secteur/FDJUp)
+- FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris ... : Le cours de l'action FDJ UNITED FDJU en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPFDJU/)
 - FDJ United : Comparaison Sectorielle (Casinos et centres de ... : Oct 9, 2026 · Comparaison sectorielle FDJ United Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles FDJU:EPA (https://www.zonebourse.com/cours/action/FDJ-UNITED-75739100/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Publications et résultats - FDJ UNITED : Jul 29, 2026 · Découvrez les résultats financiers et extra-financiers, les présentations investisseurs, les rapports et les informations sur les acquisitions concernant FDJ UNITED. (https://www.fdjunited.com/fr/publications-et-resultats/)
-- Résultats entreprise FDJ UNITED, chiffre d'affaires (CA) et ... : Consultez les données financières de FDJ UNITED FDJU Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFDJU/)
-- Comptes et résultats FDJ : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS de FDJ : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fdj-united-FR0013451333-comptes.html)
-- Chiffre d’affaires à fin septembre 2026 - FDJ UNITED : Oct 21, 2026 · Chiffre d’affaires à fin septembre impacté par des aléas propres aux jeux d’argent, une baisse de fréquentation des points de vente dans un contexte conjoncturel défavorable et des hausses de fiscalité (https://www.fdjunited.com/fr/presse/chiffre-daffaires-a-fin-septembre-2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

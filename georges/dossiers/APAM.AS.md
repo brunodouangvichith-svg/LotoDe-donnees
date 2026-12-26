@@ -1,6 +1,6 @@
 # Aperam S.A. (APAM.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Luxembourg
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 2,433,334,016
-- PER (12 mois) : 15.765258
-- PER (prévu) : 9.674641
-- Cours / valeur comptable : 0.7411986
+- Capitalisation : 2,511,594,752
+- PER (12 mois) : 16.272299
+- PER (prévu) : 9.985796
+- Cours / valeur comptable : 0.76503694
 - Marge nette : 2.5%
 - Marge opérationnelle : 1.0%
 - ROE : 4.8%
 - Dette / capitaux propres (%) : 38.951
 - Liquidité générale : 3.03
-- Rendement du dividende (%) : 6.33
+- Rendement du dividende (%) : 5.77
 - Bêta : 1.788
 - Plus haut 52 sem. : 53.85
 - Plus bas 52 sem. : 30.76
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 0.3% | 6.9% | 5.9% | 18.5% |
 | Croissance du CA | -2.8% | -5.1% | -19.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,510 | 1,689 | 1,575 | 1,358 |
+| Résultat opérationnel | 1,449 | 102 | 34 | -29 |
+| Résultat net | 7 | 116 | 3 | 29 |
+| Croissance du CA sur un an | 7.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-05
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · Aperam (ENXTAM:APAM) Stock May Trade At A Discount Following Capital Markets Day
@@ -67,14 +78,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aperam - Wikipedia : Aperam S.A. is a global leader in stainless, electrical, alloy and specialty steels, with recycling activities and customers across more than 40 countries. The company is listed on the Amsterdam, Brussels, Paris, Madrid and Luxembourg stock exchanges (https://en.wikipedia.org/wiki/Aperam)
-- Aperam SA (APAM) Publicly Disclosed Competitors Comparison ... : Aperam SA (APAM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/APAM/competitors)
-- Les marques concurrente de APERAM : Créée en 2010 (Luxembourg), APERAM fait partie du Top notoriété web Acier, possède 36 marques sœurs et 843 marques concurrentes. La marque APERAM est détenue par Aperam, société cotée à Amsterdam. Son code de société cotée dit ISIN est LU0569974404.  (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-aperam-10109750200-lu0569974404/marques-concurrentes/)
-- Concurrents de Aperam - FranceEnvironnement : Concurrents potentiels de Aperam Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à Aperam. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/aperam/concurrents)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Report - aperam : 0 Secret Link Aperam Made for Life – Are You Subscribed? Did you receive the latest edition of Made for Life – Aperam's official customer newsletter? If not, you're missing out on exciting insights, product information and news. Subscribe today and,  (https://www.aperam.com/financial-report/)
+- Financial Report - aperam : What is Stainless ? Stainless by Aperam. Services Centres & Sales Agencies. Service Centres - Europe. Service Centres - Americas. Transformation Centres - Europe. Transformation Centres - Americas. Markets. (https://www.aperam.com/financial-report/)
 - Comptes et résultats Aperam : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Aperam : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aperam-LU0569974404-comptes.html)
-- Résultats entreprise APERAM, chiffre d'affaires (CA) et bilan ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAAPAM/)
-- Résultats entreprise APERAM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de APERAM APAM Sibe : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/FF55-APAM/)
+- Résultats entreprise APERAM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de APERAM APAM Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAAPAM/)
+- Résultats entreprise APERAM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de APERAM 7AA Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT7AA/)

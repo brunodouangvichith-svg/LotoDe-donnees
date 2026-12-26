@@ -1,6 +1,6 @@
 # Accsys Technologies PLC (AXS.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 247
 - Devise : EUR
-- Capitalisation : 154,807,872
-- PER (12 mois) : 20.933334
-- PER (prévu) : 12.56
-- Cours / valeur comptable : 1.4638696
+- Capitalisation : 154,561,360
+- PER (12 mois) : 20.9
+- PER (prévu) : 12.539999
+- Cours / valeur comptable : 1.4615384
 - Marge nette : 3.7%
 - Marge opérationnelle : 7.8%
 - ROE : 5.6%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 6.2% | -23.5% | -15.0% | -57.0% |
 | Croissance du CA | 12.2% | 0.3% | -16.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-02 · GuruFocus.com · Accsys Technologies PLC (LSE:AXS) (Q2 2027) Earnings Call Highlights: Resilient Margins, Robust ...
@@ -66,10 +70,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Accsys Technologies PLC : Comparaison sectorielle par ... : Comparaison sectorielle Accsys Technologies PLC Bois (Matériaux de base) - Performances sectorielles ACSY.F: (https://www.zonebourse.com/cours/action/ACCSYS-TECHNOLOGIES-PLC-120790256/secteur-notations/)
-- Accsys Annual Reports & Financial Results - Company Information : Nov 24, 2026 · View Accsys Technologies PLC annual reports and financial report records and results. Download all information here. (https://www.accsysplc.com/investors/reports-results/)
-- Accsys Technologies PLC (ACSYF) Stock Competitors & Similar ... : Accsys Technologies PLC (ACSYF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ACSYF/peers/comparison)
-- Accsys Technologies PLC, AXS:LSE profile - FT.com : 21 hours ago · Accsys Technologies PLC (AXS:LSE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AXS:LSE)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

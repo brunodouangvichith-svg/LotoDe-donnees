@@ -1,6 +1,6 @@
 # Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine Société coopérative (CCN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : France
 - Effectif : 1,665
 - Devise : EUR
-- Capitalisation : 671,355,840
-- PER (12 mois) : 7.737979
-- Cours / valeur comptable : 0.18955824
+- Capitalisation : 683,206,144
+- PER (12 mois) : 7.985866
+- Cours / valeur comptable : 0.19290419
 - Marge nette : 27.0%
 - Marge opérationnelle : 31.8%
 - ROE : 3.1%
-- Rendement du dividende (%) : 3.15
+- Rendement du dividende (%) : 3.07
 - Bêta : 0.417
 - Plus haut 52 sem. : 186.7
 - Plus bas 52 sem. : 110.0
@@ -47,13 +47,17 @@ Ratios calculés :
 | ROE | 2.5% | 2.6% | 2.7% | 3.0% |
 | Croissance du CA | 5.8% | 0.6% | -0.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
@@ -66,5 +70,5 @@ Ratios calculés :
 
 - Crédit Agricole Normandie Seine : Rapport Financier Annuel ... : Mar 12, 2026 · Le rapport financier annuel au 31/12/2025 de la Caisse régionale de Crédit Agricole Mutuel Normandie Seine a été déposé auprès de l'Autorité des Marchés Financiers (AMF), au... (https://fr.finance.yahoo.com/actualites/crédit-agricole-normandie-seine-rapport-153400796.html)
 - Crédit Agricole Normandie-Seine : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Crédit Agricole Normandie-Seine : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/crcam-norm-seine-FR0000044364-comptes.html)
-- Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine ... : Jan 1, 2004 · Banque régionale membre du groupe Crédit Agricole, la Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine (société coopérative à capital variable) fait partie des 13... (https://www.zonebourse.com/cours/action/CAISSE-REGIONALE-DE-CREDI-5036/societe/)
-- Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine ... : Mar 14, 2025 · Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine Société coopérative reported earnings results for the full year ended December 31, 2024. For the full year, the company reported net interest income was EUR 126.48 million c (https://www.marketscreener.com/quote/stock/CAISSE-REGIONALE-DE-CREDI-5036/news/Caisse-Regionale-de-Credit-Agricole-Mutuel-de-Normandie-Seine-Societe-cooperative-Reports-Earni-49342831/)
+- Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine ... : Discover the latest data for Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine Société coopérative financials. From earnings and revenue to ROE, net margins, growth rates and more. (https://simplywall.st/stocks/fr/banks/epa-ccn/caisse-regionale-de-credit-agricole-mutuel-de-normandie-seine-societe-cooperative-shares/past)
+- Crédit Agricole Normandie Seine : Rapport Financier Annuel ... : Mar 12, 2026 · Le rapport financier annuel au 31/12/2025 de la Caisse régionale de Crédit Agricole Mutuel Normandie Seine a été déposé auprès de l'Autorité des Marchés Financiers (AMF), au format réglementaire ESEF. (https://www.lesoleil.com/communiques-de-presse/2026/03/12/credit-agricole-normandie-seine-rapport-financier-annuel-2025-format-esef-3QUHDHPWGRAGRBKVTVXMDBTSF4/)

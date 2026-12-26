@@ -1,6 +1,6 @@
 # Virbac SA (VIRP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 6,442
 - Devise : EUR
-- Capitalisation : 3,210,161,920
-- PER (12 mois) : 20.437567
-- PER (prévu) : 16.351799
-- Cours / valeur comptable : 2.637523
+- Capitalisation : 3,222,734,336
+- PER (12 mois) : 20.51761
+- PER (prévu) : 16.415838
+- Cours / valeur comptable : 2.6478527
 - Marge nette : 10.4%
 - Marge opérationnelle : 15.8%
 - ROE : 13.6%
 - Dette / capitaux propres (%) : 29.71
 - Liquidité générale : 1.766
-- Rendement du dividende (%) : 0.39
+- Rendement du dividende (%) : 0.38
 - Bêta : 0.734
 - Plus haut 52 sem. : 390.5
 - Plus bas 52 sem. : 297.0
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 13.4% | 13.9% | 13.5% | 14.5% |
 | Croissance du CA | 4.8% | 12.1% | 2.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-04 · Simply Wall St. · Can Virbac (ENXTPA:VIRP) Still Be Fully Priced After Axiota?
@@ -66,13 +72,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Virbac SA (VIRP) Comparaison des Concurrents Déclarés ... : Virbac SA (VIRP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/virbac-VIRP/concurrents)
-- Virbac SA (VIRP) Publicly Disclosed Competitors Comparison ... : Virbac SA (VIRP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VIRP/competitors)
-- Concurrents de virbac.com - Top sites comme virbac.com ... : Les 10 sites les plus performants comme virbac.com en septembre 2026 sont classés par leur affinité avec virbac.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/virbac.com/competitors/)
 - Analyse & Aperçu des parts de marché de Virbac Corporation ... : Comprendre la part de marché et la portée potentielle du marché de Virbac Corporation. Analyser les métriques d'engagement Virbac Corporation. Découvrez comment Virbac Corporation maintenir l'engagement des utilisateurs, nourrir leur intérêt et les e (https://www.similarweb.com/fr/company/virbac.com/)
+- Concurrents de virbac.com - Top sites comme virbac.com ... : Les 10 sites les plus performants comme virbac.com en septembre 2026 sont classés par leur affinité avec virbac.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/virbac.com/competitors/)
+- Top Virbac Group Alternatives, Competitors - CB Insights : Virbac Group 's alternatives and competitors See how Virbac Group compares to similar products. Virbac Group 's top competitors include Ceva, PetIQ, and Axience. (https://www.cbinsights.com/company/virbac-group/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Rapport annuel - Virbac : Communiqués, rapport annuel, chiffre d’affaires, cours de Bourse… Accédez à nos informations financières et boursières. (https://corporate.virbac.com/rapport-annuel.html)
 - Résultats annuels 2025 - corporate.virbac.com : Mar 17, 2026 · Hors effets de change, le chiffre d'affaires affiche une croissance significative de +8,7 %. À taux de change et périmètre constants, la croissance pour l'exercice 2025 s'établit à +7,9 %. (https://corporate.virbac.com/fr/home/news-media/financial-public-releases/pagecontent/tous-les-communiques-financiers/2025-annual-results.html)
-- Comptes et résultats Virbac : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Virbac : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/virbac-FR0000031577-comptes.html)
-- Résultats entreprise VIRBAC, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VIRBAC VIRP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVIRP/)
+- Comptes et résultats Virbac : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Virbac : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/virbac-FR0000031577-comptes.html)
+- Santé animale : Virbac publie ses résultats 2025 et confirme ... : Une progression du chiffre d’affaires Virbac enregistre en 2025 un chiffre d’affaires de 1 465 millions d’euros, contre 1 397 millions d’euros en 2024, soit une hausse de 4,8 % en données publiées. (https://www.investincotedazur.com/virbac-resultats-2025/)

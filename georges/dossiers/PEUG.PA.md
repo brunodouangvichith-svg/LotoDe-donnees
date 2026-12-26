@@ -1,6 +1,6 @@
 # Peugeot Invest Société anonyme (PEUG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,16 +8,16 @@
 - Industrie : Asset Management
 - Pays : France
 - Devise : EUR
-- Capitalisation : 1,362,860,928
-- PER (12 mois) : 5.7366776
-- PER (prévu) : 6.5357146
-- Cours / valeur comptable : 0.38191837
+- Capitalisation : 1,355,413,504
+- PER (12 mois) : 5.705329
+- PER (prévu) : 6.5
+- Cours / valeur comptable : 0.37983134
 - Marge nette : 91.3%
 - Marge opérationnelle : 84.0%
 - ROE : 5.8%
 - Dette / capitaux propres (%) : 15.087
 - Liquidité générale : 1.191
-- Rendement du dividende (%) : 6.25
+- Rendement du dividende (%) : 5.95
 - Bêta : 1.067
 - Plus haut 52 sem. : 79.0
 - Plus bas 52 sem. : 48.8
@@ -45,6 +45,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 5.4% | 3.2% | 2.3% | 4.9% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · Peugeot Invest Société Anonyme (ENXTPA:PEUG) Stock Could Be 28% Overvalued On Weak Equity Returns
@@ -55,14 +61,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- actifs - Peugeot Invest : Peugeot Invest détient des participations, cotées ou non, dans des entreprises basées en Europe et en Amérique du Nord et relevant de nos quatre secteurs prioritaires. (https://peugeot-invest.com/actifs)
+- Peugeot Invest : Peugeot Invest est une société d'investissement cotée détenue majoritairement par la société Établissements Peugeot Frères. La mission de Peugeot Invest est de créer de la valeur grâce au développement de ses participations. (http://peugeot-invest.com/)
 - Société PEUGEOT INVEST : Chiffre d'affaires, statuts, extrait ... : Analyses financières et de rentabilité en vue de la prise de participation dans tous types de sociétés ; prises de participation dans toutes sociétés ou entreprises financières, commerciales, industrielles, mobilières ou immobilières ; activité de ca (https://www.pappers.fr/entreprise/peugeot-invest-562075390)
 - Peugeot Invest (0HV8) Comparaison des Concurrents Déclarés ... : Oct 12, 2026 · Peugeot Invest (0HV8) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HV8/concurrents)
-- PEUGEOT INVEST Cours Action PEUG, Cotation ... - BoursoramaPeugeot InvestPeugeot Invest Société anonyme (PEUG.PA) - Mark : Le cours de l'action PEUGEOT INVEST PEUG en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières S'appuyant sur son expérience industrielle, elle a dévelop (https://www.boursorama.com/cours/1rPPEUG/)
-- Peugeot Invest : S'appuyant sur son expérience industrielle, elle a développé une activité d’investissement dans des actifs diversifiés, composés de participations directes minoritaires, de véhicules de capital-investissement, de co-investissements et d’immobilier. (https://peugeot-invest.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Publications - Peugeot Invest : Investir à vos côtés pour une croissance durable (https://peugeot-invest.com/medias/publications)
-- Publications - Peugeot Invest : Investing at your side toward sustainable growth (https://peugeot-invest.com/en/media/publications)
-- Société PEUGEOT INVEST : Chiffre d'affaires, statuts, extrait ... : Le Conseil d'administration A propos de Peugeot Invest : Peugeot Invest est une société d'investissement cotée sur Euronext, détenue majoritairement par les Établissements Peugeot Frères. (https://www.pappers.fr/entreprise/peugeot-invest-562075390)
-- Comptes et résultats Peugeot Invest : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Peugeot Invest : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/peugeot-invest-FR0000064784-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

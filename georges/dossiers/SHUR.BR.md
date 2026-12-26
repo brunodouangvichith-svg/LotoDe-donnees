@@ -1,6 +1,6 @@
 # Shurgard Self Storage Ltd (SHUR.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Guernsey
 - Effectif : 821
 - Devise : EUR
-- Capitalisation : 2,514,210,816
-- PER (12 mois) : 8.058252
-- PER (prévu) : 14.660857
-- Cours / valeur comptable : 0.5543928
+- Capitalisation : 2,554,599,680
+- PER (12 mois) : 8.187702
+- PER (prévu) : 14.896373
+- Cours / valeur comptable : 0.5632987
 - Marge nette : 68.4%
 - Marge opérationnelle : 56.1%
 - ROE : 7.1%
 - Dette / capitaux propres (%) : 39.255
 - Liquidité générale : 0.656
-- Rendement du dividende (%) : 4.76
+- Rendement du dividende (%) : 4.62
 - Bêta : 0.793
 - Plus haut 52 sem. : 32.9
 - Plus bas 52 sem. : 21.15
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 13.2% | 10.0% | 14.8% | 20.1% |
 | Croissance du CA | 10.9% | 13.6% | 6.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Shurgard Self Storage (ENXTBR:SHUR) Stock May Be 16% Below Fair Value
@@ -66,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Shurgard Self Storage Ltd (SSSAF) Stock Competitors & Similar ...Top Shurgard Competitors and Alternatives  Craft.coShur : Shurgard Self Storage Ltd (SSSAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Shurgard to its competitors by revenue, employee growth and other met (https://seekingalpha.com/symbol/SSSAF/peers/comparison)
 - Top Shurgard Competitors and Alternatives  Craft.co : Compare Shurgard to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/shurgard/competitors)
-- Shurgard Self Storage Ltd (PK) (SSSAF) Publicly Disclosed ... : 4 days ago · Shurgard Self Storage Ltd (PK) (SSSAF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/SSSAF/competitors)
+- Shurgard Self Storage Ltd (SSSAF) Stock Competitors & Similar ...Shurgard Self Storage SA Peers & Key Competitors - Glob : Shurgard Self Storage Ltd (SSSAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Shurgard Self Storage Ltd's key com (https://seekingalpha.com/symbol/SSSAF/peers/comparison)
 - Shurgard Self Storage SA Peers & Key Competitors - GlobalData : Discover information and data insights on Shurgard Self Storage Ltd's key competitors and market peers. Shurgard Self Storage SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/shurgard-self-storage-sa/competitors/)
+- Analyse de la taille et de la part du marché européen du self ... : Le stockage de biens ménagers représente 61,25 % de la part de marché en 2025, constituant l'application principale du secteur au service des particuliers lors de déménagements, de réductions de logement et de besoins de stockage saisonniers. (https://www.mordorintelligence.com/fr/industry-reports/europe-self-storage-market)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and Presentations  Shurgard Investor Relations : Year 2024 Type Presentation Title Shurgard Investment Strategy in Germany Document Year 2024 Type Presentation Title Shurgard Bond Issuance Presentation Document Download (https://www.shurgard.com/corporate/investors/reports-and-presentations)
-- Shurgard : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Shurgard : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/shurgard-GG00BQZCBZ44-comptes.html)
-- Shurgard Self Storage (EBR:SHUR) Revenue - Stock Analysis : 9 hours ago · Current and historical revenue information for Shurgard Self Storage Ltd (EBR:SHUR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/SHUR/revenue/)
-- Shurgard Self Storage (EBR:SHUR) Financials Overview : 1 day ago · Financials overview for Shurgard Self Storage (EBR:SHUR) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/SHUR/financials/)
+- Shurgard : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS de Shurgard : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/shurgard-GG00BQZCBZ44-comptes.html)
+- Shurgard Self Storage Ltd. (SSSAF) Financials - The Wall ... : 5 days ago · View the latest Shurgard Self Storage Ltd. (SSSAF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/sssaf/financials/income-statement/annual)
+- Shurgard Self Storage (EBR:SHUR) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Shurgard Self Storage Ltd (EBR:SHUR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/SHUR/revenue/)

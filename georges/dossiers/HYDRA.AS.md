@@ -1,6 +1,6 @@
 # Hydratec Industries NV (HYDRA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 964
 - Devise : EUR
-- Capitalisation : 246,971,120
-- PER (12 mois) : 9.382716
-- Cours / valeur comptable : 1.48236
+- Capitalisation : 240,471,872
+- PER (12 mois) : 9.135802
+- Cours / valeur comptable : 1.4433504
 - Marge nette : 26.8%
 - Marge opérationnelle : 11.3%
 - ROE : 20.3%
@@ -56,21 +56,25 @@ Ratios calculés :
 | ROE | 20.6% | 17.4% | 16.7% | 18.5% |
 | Croissance du CA | -2.6% | -4.4% | -0.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Hydratec Industries NV (HYTCF) Stock Competitors & Similar ... : Hydratec Industries NV (HYTCF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/HYTCF/peers/comparison)
-- Top Hydratec Industries Competitors and Alternatives  Craft.co : Hydratec Industries's main competitors include Carr's Group, Wynnstay Group, ForFarmers and Produce Investments. Compare Hydratec Industries to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/hydratec_industries/competitors)
-- Hydratec Industries NV, HYDRA:AEX profile - FT.com : 1 day ago · Hydratec Industries NV is a producer of industrial systems and components based in the Netherlands. The Company focuses on the agriculture and food, automotive and health technology markets,... (https://markets.ft.com/data/equities/tearsheet/profile?s=HYDRA:AEX)
-- Compare Hydratec Industries NV (HYDRA) vs. Competitors : Find Hydratec Industries NV Stock competitors. Compare other Stocks that are similar to HYDRA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:hydra/similar-stocks)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports  Hydratec Industries : These financial publications can be accessed by clicking on the button below. This page contains the financial reports of Hydratec Industries. (https://www.hydratec.nl/en/investors/reporting/)
+- Hydratec : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Hydratec : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hydratec-NL0009391242-comptes.html)
+- Hydratec Industries - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Hydratec Industries de 2013 à 2025 (https://companiesmarketcap.com/fr/hydratec-industries/rapports-annuels/)
+- Hydratec Industries NV (AMS:HYDRA) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Hydratec Industries NV (AMS:HYDRA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/HYDRA/revenue/)

@@ -1,6 +1,6 @@
 # ABC arbitrage SA (ABCA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 119
 - Devise : EUR
-- Capitalisation : 363,072,000
-- PER (12 mois) : 10.727273
-- PER (prévu) : 9.536124
-- Cours / valeur comptable : 1.8600253
+- Capitalisation : 364,918,112
+- PER (12 mois) : 10.781817
+- PER (prévu) : 9.584612
+- Cours / valeur comptable : 1.869483
 - Marge nette : 44.8%
 - Marge opérationnelle : 44.3%
 - ROE : 18.4%
 - Dette / capitaux propres (%) : 1.092
 - Liquidité générale : 10.663
-- Rendement du dividende (%) : 7.6
+- Rendement du dividende (%) : 7.42
 - Bêta : 0.293
 - Plus haut 52 sem. : 5.98
 - Plus bas 52 sem. : 4.865
@@ -45,24 +45,27 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 14.8% | 16.4% | 10.6% | 18.0% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-23
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Action Abc arbitrage - Guide bourse complet : 9. Abc arbitrage et son secteur d'activité : Activités financières spécialisées 
-- ABC ARBITRAGE FR0004040608 · ABCA · Euronext Paris · Capitalisation 344 M€ · : September 22, 2026 - Les concurrents les plus directs, fonds quantitatifs et teneurs de marché comme Jane Street, Optiver, Two Sigma ou Citadel 
-- ABC arbitrage: Shareholders Board Members Managers and Company Profile  FR0004040608  MarketScreener : ABC arbitrage specializes in the design of arbitration strategies on most European and American financial markets. 
-- ABC Arbitrage — Wikipédia : August 23, 2026 - ABC Arbitrage est une société française spécialisée dans la conception de stratégies d'arbitrages sur la plupart des marchés financiers européens et américains. 
+- ABC Arbitrage — Wikipédia : La société ABC Arbitrage, créée en mars 1995, vend ses conseils dans le domaine boursier aux investisseurs institutionnels. Depuis 1997, elle gère ses fonds propres sur les marchés financiers européens et américains. (https://fr.wikipedia.org/wiki/ABC_Arbitrage)
+- ABC Arbitrage SA, ABCA:PAR profile - FT.com : 2 days ago · ABC Arbitrage SA (ABCA:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ABCA:PAR)
+- Abc Arbitrage : secteur d’activité, comparables et ...» Chiffres clés  ABC arbitrageABC Arbitrage — WikipédiaAbc Arbitra : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ABCAp)
+- » Chiffres clés  ABC arbitrage : Les titres de la société ABC arbitrage sont négociables sur le compartiment B d'Euronext Paris. Ces titres sont inscrits par défaut au porteur, sur le compte de l'actionnaire. (https://www.abc-arbitrage.com/fr/chiffres-cles/)
 
 ## Recherche web : résultats et perspectives
 
-- » Financial information  ABC arbitrage : ABC arbitrage - Webinar pre-AGM June 2024 4 June 2024 Consult Annual Financial Report 2023 - ESEF (xHTML - French Version) 24 April 2024 Consult 2023 Annual results presentation ver. 27/03/2024 27 March 2024 Consult 2023 Annual Results 26 March 2024  (https://www.abc-arbitrage.com/financial-informations/)
-- Société ABC ARBITRAGE : Chiffre d'affaires, statuts, extrait ... : ABC ARBITRAGE à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/abc-arbitrage-400343182)
-- Comptes et résultats ABC Arbitrage : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'ABC Arbitrage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/abc-arbitrage-FR0004040608-comptes.html)
-- ABCA - ABC arbitrage SA Key Metrics  Morningstar : 1 day ago · Review the current ABC arbitrage SA (ABCA:XPAR) growth, profitability and efficiency, financial health, and cash flow key metrics to decide if ABCA is the best investment for you. (https://www.morningstar.com/stocks/xpar/abca/key-metrics)
+- recherche indisponible (No results found.)

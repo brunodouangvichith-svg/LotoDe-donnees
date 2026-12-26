@@ -1,6 +1,6 @@
 # Cyberoo S.p.A. (CYB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : Italy
 - Effectif : 136
 - Devise : EUR
-- Capitalisation : 74,362,624
-- PER (12 mois) : 20.222221
-- PER (prévu) : 18.2
-- Cours / valeur comptable : 2.7492447
+- Capitalisation : 60,459,604
+- PER (12 mois) : 16.444445
+- PER (prévu) : 14.8
+- Cours / valeur comptable : 2.2356496
 - Marge nette : 9.1%
 - Marge opérationnelle : 15.3%
-- Dette / capitaux propres (%) : 25.547
+- Dette / capitaux propres (%) : 60.981
 - Liquidité générale : 2.568
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.752
@@ -56,17 +56,24 @@ Ratios calculés :
 | ROE | 17.6% | 19.3% | 18.6% | 1.4% |
 | Croissance du CA | 14.1% | 28.7% | 76.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-01-02 · Simply Wall St. · Discover 3 European Penny Stocks With Market Caps Over €50M
 
 ## Recherche web : secteur et parts de marché
 
-- Cyberoo - 2025 Company Profile & Competitors - TracxnInvestors Relations  CyberooCYBEROO  Above The Rest  Cybersecurity  : Jun 23, 2025 · Cyberoo is a public company based in Reggio Emilia (Italy), founded in 2008. It operates as a Provider of cybersecurity services. The company has 1188 active competitors, including 56 funded and 85 that have exited. Its top competitor  (https://tracxn.com/d/companies/cyberoo/__G6lpHhE5MArtYYEZtpbxQr3w3adfYhwGF4W4NZvf1wc)
-- Investors Relations  Cyberoo : 1 day ago · Cyberoo invests in technological skills for data and behavioural analysis, including AI, machine learning, deep learning and big data, for maximum impact. (https://cyberoo.com/en/investors-relations/)
-- CYBEROO  Above The Rest  Cybersecurity Solutions : Our Partner Program is constantly expanding: Partners who choose to join become invaluable allies in our ability to combat and ward off cyber attacks and threats. A fully managed Managed Detection & Response process that harnesses the capabilities of (https://cyberoo.com/en/)
-- Cyberoo clôture le semestre dans le rouge, mais son chiffre d ... : 22 hours ago · Cyberoo Spa a annoncé mardi avoir clôturé les six premiers mois de l'exercice au 30 septembre sur une perte de 1,0 million d'euros, contre un bénéfice de 310.000 euros enregistré au 30 juin ... (https://www.zonebourse.com/actualite-bourse/cyberoo-cloture-le-semestre-dans-le-rouge-mais-son-chiffre-d-affaires-progresse-a-deux-chiffres-ce7959dad98ef123)
+- Investors Relations  Cyberoo : 3 days ago · Cyberoo invests in technological skills for data and behavioural analysis, including AI, machine learning, deep learning and big data, for maximum impact. (https://cyberoo.com/en/investors-relations/)
+- Cyberoo - 2025 Company Profile & Competitors - TracxnCYBEROO  Above The Rest  Cybersecurity SolutionsCyberoo SpA (CYB) C : Jun 23, 2025 · Cyberoo is a public company based in Reggio Emilia (Italy), founded in 2008. It operates as a Provider of cybersecurity services. The company has 1188 active competitors, including 56 funded and 85 that have exited. Its top competitor  (https://tracxn.com/d/companies/cyberoo/__G6lpHhE5MArtYYEZtpbxQr3w3adfYhwGF4W4NZvf1wc)
+- CYBEROO  Above The Rest  Cybersecurity Solutions : CYBEROO is named “Representative Vendor” in the Gartner® Market Guide for Managed Detection and Response Services for three consecutive years. Today we go beyond MDR with ORBIS, the integrated cyber risk governance model. (https://cyberoo.com/en/)
+- Cyberoo SpA (CYB) Comparaison des Pairs et Actions Similaires ... : Cyberoo SpA (CYB) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/CYB/comparaison-des-pairs)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors Relations  Cyberoo : 3 days ago · Cyberoo invests in technological skills for data and behavioural analysis, including AI, machine learning, deep learning and big data, for maximum impact. (https://cyberoo.com/en/investors-relations/)
+- Investors Relations  Cyberoo : Oct 3, 2019 · La comunicazione deve essere effettuata utilizzando il modulo allegato, anticipato via e-mail all’indirizzo amministrazione@pec.cyberoo.com e successivamente inviata in originale tramite raccomandata a: CYBEROO S.p.A. – Via Brigata Emil (https://cyberoo.com/investors-relations/)
+- Résultats entreprise CYBEROO, chiffre d'affaires (CA) et ... : Consultez les données financières de CYBEROO CYB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCYB/)
+- Cyberoo clôture le semestre dans le rouge, mais son chiffre d ... : 4 days ago · Le chiffre d'affaires des ventes et prestations s'élève à 11,2 millions d'euros, en hausse de 23% par rapport aux 9,1 millions d'euros enregistrés au 30 juin 2025. (https://www.zonebourse.com/actualite-bourse/cyberoo-cloture-le-semestre-dans-le-rouge-mais-son-chiffre-d-affaires-progresse-a-deux-chiffres-ce7959dad98ef123)

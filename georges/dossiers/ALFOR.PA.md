@@ -1,6 +1,6 @@
 # Forsee Power S.A. (ALFOR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 584
 - Devise : EUR
-- Capitalisation : 11,110,625
-- PER (prévu) : -0.5
-- Cours / valeur comptable : 0.58641976
+- Capitalisation : 11,157,407
+- PER (prévu) : -0.50210524
+- Cours / valeur comptable : 0.5888889
 - Marge nette : -59.5%
 - Marge opérationnelle : -50.8%
 - ROE : -98.8%
@@ -56,17 +56,24 @@ Ratios calculés :
 | ROE | -75.4% | -25.4% | -47.2% | -82.1% |
 | Croissance du CA | -20.6% | -11.4% | 54.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Forsee Power SA (ALFOR) Comparaison des Concurrents Déclarés ... : Forsee Power SA (ALFOR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/forsee-power-ALFOR/concurrents)
-- Forsee Power : secteur d’activité, comparables et ... : Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de leur secteur ou sous-secteur d'activité. (https://www.abcbourse.com/marches/secteur/ALFORp)
-- Forsee Power – Competitor List & Expansion Signals – 2026 : Discover Forsee Power's estimated revenue, valuation, funding history, employee data, and top competitors. (https://compworth.com/company/forsee-power)
-- Forsee Power: Revenue, Competitors, Alternatives - Growjo : Forsee Power top competitors are NantEnergy, PTI Security Systems and Privoro and they have annual revenue of $141.8M and 463 employees. (https://growjo.com/company/Forsee_Power)
+- Forsee Power : analyse de la stratégie et des perspectives financières  Les Investisseurs Heureux : …de prendre une importante part de marché et de développer un atout technologique (R&D égale à 8% du CA2020, environ 5m€ ce qui n'est pas énorme face à d'éventuels concurrents chinois). 
+- Profil société Forsee Power, activité, actionnaires et dirigeants de l'entreprise ALFOR - FR0014005SB3 - Boursier.com : Forsee Power est spécialisé dans la conception, la fabrication et la commercialisation de systèmes de batteries intelligents destinés au marché de l'électromobilité. 
+- Forsee Power : Comparaison Sectorielle (Batteries et sources d'alimentation ininterrompues) par Consensus des Analystes : Comparaison sectorielle Forsee Power Batteries et sources d'alimentation ininterrompues (Valeurs industrielles) - Performances sectorielles 4OY:FRA 
+- What is Competitive Landscape of Forsee Power Company? – CanvasBusinessModel.com : July 11, 2025 - Forsee Power's direct competitors include Akasol (now part of BorgWarner), a German company known for its high-performance battery… 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Société FORSEE POWER : Chiffre d'affaires, statuts, extrait d ... : FORSEE POWER à IVRY-SUR-SEINE (94200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/forsee-power-494605488)
+- Comptes et résultats ForSee Power : chiffre d'affaires ... : Nov 23, 2026 · Retrouvez les comptes consolidés IFRS de ForSee Power : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/forsee-power-FR0014005SB3-comptes.html)
+- Résultats entreprise FORSEE POWER, chiffre d'affaires (CA) et ... : Consultez les données financières de FORSEE POWER ALFOR Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALFOR/)
+- Forsee Power publie ses résultats annuels 2024 marqués par l ... : Apr 9, 2025 · Au cours du premier trimestre 2025, le chiffre d’affaires progresse par rapport à la moyenne des trois derniers trimestres et s’établit à 37,1 M€ à comparer à 52,8 M€ au T1 2024, trimestre historique du Groupe, avec une contribution enc (https://www.forseepower.com/fr/communique-de-presse/forsee-power-resulats-annuels-2024/)

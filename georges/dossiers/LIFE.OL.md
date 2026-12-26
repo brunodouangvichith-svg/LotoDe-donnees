@@ -1,6 +1,6 @@
 # Lifecare ASA (LIFE.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 22
 - Devise : NOK
-- Capitalisation : 129,108,280
-- PER (prévu) : -1.7647059
-- Cours / valeur comptable : 2.6086957
+- Capitalisation : 123,728,768
+- PER (prévu) : -1.6911764
+- Cours / valeur comptable : 2.5
 - Marge nette : 0.0%
 - Marge opérationnelle : -811.2%
 - ROE : -301.0%
@@ -19,7 +19,7 @@
 - Liquidité générale : 3.821
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.642
-- Plus haut 52 sem. : 4.43
+- Plus haut 52 sem. : 1.55
 - Plus bas 52 sem. : 0.27
 
 ## Activité (Yahoo Finance)
@@ -54,6 +54,15 @@ Ratios calculés :
 | ROE | 438.8% | -96.8% | -53.1% | -30.5% |
 | Croissance du CA | -95.5% | -41.8% | -37.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 0 | 0 | 6 |
+| Résultat opérationnel | -12 | -13 | -19 | -17 |
+| Résultat net | -12 | 5 | -37 | -21 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-25 · Simply Wall St. · Lifecare (OB:LIFE) Stock Draws Fresh Price Target Split After Analyst Model Revisions
@@ -63,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Lifecare ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Lifecare ASA Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles LIFE O:STO (https://www.zonebourse.com/cours/action/LIFECARE-ASA-177440765/secteur-valorisation/)
+- Lifecare ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/LIFECARE-ASA-177440765/secteur-valorisation/)
 - Lifecare ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Lifecare ASA (LIFE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LIFECARE-ASA-44644729/finances-segments/)
-- Analyse & Aperçu des parts de marché de Lifecare  Similarweb : Voir les performances de Lifecare en avril 2024, analyser l'état des actions et la situation financière de Lifecare, découvrir les principaux concurrents de Lifecare, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lifecare.com.au/)
 - Lifecare: Reports and Presentations : Reports & presentations LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
+- Analyse & Aperçu des parts de marché de Life Care  Similarweb : Voir les performances de Life Care en mars 2024, analyser l'état des actions et la situation financière de Life Care, découvrir les principaux concurrents de Life Care, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lifecare.org.au/)
 
 ## Recherche web : résultats et perspectives
 
-- Lifecare: Reports and Presentations : Reports & presentations LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
+- Lifecare: Reports and Presentations : LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
 - Lifecare ASA Annual Report 2025 – Lifecare : Mar 24, 2026 · Lifecare ASA has today released its 2025 Annual Report, providing insights into Lifecare’s business strategy, key milestones, and next steps toward obtaining CE certification for its glucose sensor for use in the human market. (https://lifecare.no/mfn_news/lifecare-asa-annual-report-2025/)
-- Lifecare ASA (LFC0) Chiffre d'affaires - Investing.com : Nov 19, 2026 · Le chiffre d'affaires de Lifecare pour les douze derniers mois est de 692,493 mille. Consulter tendances, graphiques du Chiffre d'affaires de Lifecare ASA et plus. (https://fr.investing.com/pro/DB:LFC0/explorer/total_rev)
-- Lifecare ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Lifecare ASA is a clinical-stage medical sensor company specializing in the development of nanotechnology for medical applications. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years o (https://financialfilings.com/companies/lifecare/)
+- Lifecare ASA (LFC0) Chiffre d'affaires - Investing.com : Nov 19, 2026 · Le Chiffre d'affaires de 692,493 K de Lifecare ASA se situe dans le 13,5% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives supplémentaires : (https://fr.investing.com/pro/DB:LFC0/explorer/total_rev)
+- Lifecare ASA 2026 filings — annual reports & disclosures : All 232 regulatory filings released by Lifecare ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lifecare/2026/)

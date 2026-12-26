@@ -1,6 +1,6 @@
 # Mexedia Società Per Azioni S.B. (ALMEX.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 11
 - Devise : EUR
-- Capitalisation : 20,271,570
-- Cours / valeur comptable : 0.97447795
+- Capitalisation : 25,677,324
+- Cours / valeur comptable : 1.2343388
 - Marge nette : -135.1%
 - Marge opérationnelle : -10.4%
 - ROE : -104.0%
@@ -55,14 +55,24 @@ Ratios calculés :
 | ROE | -48.4% | -42.3% | 6.7% | 7.1% |
 | Croissance du CA | 62.0% | -77.5% | 129.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Mexedia SPA (ALMEX) Comparaison des Concurrents Déclarés ... : Mexedia SPA (ALMEX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/mexedia-ALMEX/concurrents)
+- Mexedia S.p.A. : Performances sectorielles - Autres services ... : Oct 16, 2026 · Principaux concurrents ... Autres services intégrés de télécommunications Bourse Actions (https://www.zonebourse.com/cours/action/MEXEDIA-S-P-A-127218827/secteur/)
+- Mexedia S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Mexedia S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles 41R: (https://www.zonebourse.com/cours/action/MEXEDIA-S-P-A-205538725/secteur-notations/)
+- Mexedia SpA SB (ALMEX) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Mexedia SpA SB car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/ENXTPA:ALMEX/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Données financières Mexedia Società Per Azioni S.B. (ALMEX.PA) : Le chiffre d'affaires 2025 de la société Mexedia Società Per Azioni S.B. est de 118.09 M (EUR), en augmentation de 61.99%. 
+- Mexedia : les comptes s'améliorent en 2025 : March 30, 2026 - (Boursier.com) — En 2025, Mexedia réalise un chiffre d'affaires consolidé à 118,1 millions d'euros, en hausse de +62% par rapport à 2024… 
+- Mexedia (IT0005450819): price, analysis, analyst consensus and financial data : October 8, 2026 - Mexedia share price (IT0005450819), complete market analysis, analyst consensus, earnings, news and outlook. 
+- Consensus, prévisions et conseils MEXEDIA SPA - EasyBourse : Chiffre d'affaires; Réalisé 2025: 118.086 M€; Estimation 2026: -- M€; Estimation 2027: -- M€ · Retrouvez sur EasyBourse le consensus des analystes pour le titre MEXEDIA SPA 

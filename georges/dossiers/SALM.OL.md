@@ -1,6 +1,6 @@
 # SalMar ASA (SALM.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 3,066
 - Devise : NOK
-- Capitalisation : 75,235,901,440
-- PER (12 mois) : 22.954544
-- PER (prévu) : 15.679556
-- Cours / valeur comptable : 4.0063753
+- Capitalisation : 75,506,778,112
+- PER (12 mois) : 23.03719
+- PER (prévu) : 15.736008
+- Cours / valeur comptable : 4.0207996
 - Marge nette : 10.6%
 - Marge opérationnelle : 18.5%
 - ROE : 16.6%
 - Dette / capitaux propres (%) : 100.58
 - Liquidité générale : 1.388
-- Rendement du dividende (%) : 1.84
+- Rendement du dividende (%) : 1.79
 - Bêta : 0.597
 - Plus haut 52 sem. : 623.5
 - Plus bas 52 sem. : 448.0
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 6.2% | 16.6% | 16.1% | 17.1% |
 | Croissance du CA | 3.9% | -6.3% | 40.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 8,660 | 7,612 | 6,501 | 8,176 |
+| Résultat opérationnel | 2,163 | 1,028 | 526 | 1,912 |
+| Résultat net | 1,384 | 367 | 569 | 959 |
+| Croissance du CA sur un an | 10.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-19 · Simply Wall St. · SalMar (OB:SALM) Stock Looks Above Fair Value On Current Earnings
@@ -68,10 +79,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de SalMar  Similarweb : Voir les performances de SalMar en février 2026, analyser l'état des actions et la situation financière de SalMar, découvrir les principaux concurrents de SalMar, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/salmar.no/)
+- SalMar ASA : Performances sectorielles - Préparation et ... : Comparaison sectorielle SalMar ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles SALM: (https://www.zonebourse.com/cours/action/SALMAR-ASA-1413264/secteur/)
 - SalMar ASA (SALRF) Stock Competitors & Similar Stocks ... : SalMar ASA (SALRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SALRF/peers/comparison)
 - Salmar ASA (PK) (SALRY) Comparaison des Concurrents Déclarés ... : Salmar ASA (PK) (SALRY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SALRY/concurrents)
-- SalMar - Passion for Salmon : SalMar is the second largest salmon farmer in the world, and has production in Norway, Offshore, Iceland and Scotland. With a passion for salmon, SalMar has been a driver for sustainable development of the aquaculture industry since 1991. (https://www.salmar.no/en/front-page/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - Salmar : Apr 28, 2023 · salmarasa-2024-12-31-0-en Download (https://www.salmar.no/en/investor/annual-reports/)
+- Reports & Presentations - Salmar : Aug 25, 2026 · Reports & Presentations Financial & Sustainability Reports 2026 Report Presentation Sustainability Webcast NO Webcast EN ESEF SalMar – Q3 2026 03.11.26 (https://www.salmar.no/en/investor/reports-presentations/)
+- SalMar ASA 2026 filings: annual reports & disclosures : All 169 regulatory filings released by SalMar ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/salmar-asa/2026/)
+- Salmar ASA (SALM) Chiffre d'affaires - Investing.com : Dec 31, 2021 · Le chiffre d'affaires de Salmar pour les douze derniers mois est de 30,045 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Salmar ASA et plus. (https://fr.investing.com/pro/OB:SALM/explorer/total_rev)

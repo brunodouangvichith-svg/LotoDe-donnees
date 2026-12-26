@@ -1,6 +1,6 @@
 # Aeroporto Guglielmo Marconi di Bologna S.p.A. (ADB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 673
 - Devise : EUR
-- Capitalisation : 327,298,528
-- PER (12 mois) : 12.942858
-- PER (prévu) : 21.597141
-- Cours / valeur comptable : 1.3844744
+- Capitalisation : 329,466,048
+- PER (12 mois) : 13.028571
+- PER (prévu) : 21.233992
+- Cours / valeur comptable : 1.393643
 - Marge nette : 12.8%
 - Marge opérationnelle : 18.8%
 - ROE : 11.0%
 - Dette / capitaux propres (%) : 43.059
 - Liquidité générale : 0.773
-- Rendement du dividende (%) : 3.9
+- Rendement du dividende (%) : 3.84
 - Bêta : 0.625
 - Plus haut 52 sem. : 12.25
 - Plus bas 52 sem. : 8.42
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | 10.9% | 11.1% | 8.1% | 16.4% |
 | Croissance du CA | 9.2% | 14.5% | 7.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 54 | 54 | 42 | 50 |
+| Résultat opérationnel | n/d | 12 | 6 | 7 |
+| Résultat net | n/d | 8 | 3 | 5 |
+| Croissance du CA sur un an | 16.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-23 · Simply Wall St. · Aeroporto Guglielmo Marconi di Bologna And 2 Other European Small Caps With Promising Potential
@@ -65,14 +74,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aeroporto Guglielmo Marconi di Bologna S.p.A. : Comparaison ... : Aug 14, 2026 · Comparaison sectorielle Aeroporto Guglielmo Marconi di Bologna S.p.A. Exploitants aéroportuaires (Valeurs industrielles) - Performances sectorielles ADBm: (https://www.zonebourse.com/cours/action/AEROPORTO-GUGLIELMO-MARCO-111967104/secteur-notations/)
-- Airport G. Marconi Bologna BLQ - Investor Relations : The information regarding the Airport G. Marconi Bologna BLQ and the relationships with investors: financial statements, quotations and financial results. (https://www.bologna-airport.it/en/investor-relations/?idC=62177)
-- AEROPORTO GUGLIELMO MARCONI DI BOLOGNA SPAAEROPORTO GUGLIELMO MARCONI DI BOLOGNA S.P.A.Airport G. Marconi Bologna BLQ -  : Find company research, competitor information, contact details & financial data for AEROPORTO GUGLIELMO MARCONI DI BOLOGNA SPA of BOLOGNA, BOLOGNA. Get the latest business insights from Dun & Bradstreet. Comparaison sectorielle Aeroporto Guglielmo Ma (https://www.dnb.com/business-directory/company-profiles.aeroporto_guglielmo_marconi_di_bologna_spa.dcb72d33da68c7f17384b5477cd2b636.html)
-- AEROPORTO GUGLIELMO MARCONI DI BOLOGNA S.P.A. : Comparaison sectorielle Aeroporto Guglielmo Marconi di Bologna S.p.A. Exploitants aéroportuaires (Valeurs industrielles) - Performances sectorielles 169: (https://www.zonebourse.com/cours/action/AEROPORTO-GUGLIELMO-MARCO-50919430/secteur-notations/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Airport G. Marconi Bologna BLQ - Financial Statements & Reports : All the documents relating to the financial statements: reports and updated reports on the performance of the Airport G. Marconi Bologna BLQ. (https://www.bologna-airport.it/en/investor-relations/documents/financial-statements-e-reports/?idC=62620)
-- Airport G. Marconi Bologna BLQ - Investor Relations : The information regarding the Airport G. Marconi Bologna BLQ and the relationships with investors: financial statements, quotations and financial results. (https://www.bologna-airport.it/en/investor-relations/?idC=62177)
+- AdB Group 2025 Annual Report - bologna-airport.it : 2025 was a year of growth and consolidation for Bologna's Guglielmo Marconi Airport, within a complex macroeconomic and geopolitical environment - although one in which demand for air mobility continued to demonstrate resilience. (https://www.bologna-airport.it/System/3312949/AdB-Group-2025-Annual-Report.pdf)
 - Aeroporto Guglielmo Marconi di Bologna S.p.A. présente ses ... : Mar 16, 2026 · Pour l'année complète, la société a affiché un chiffre d'affaires de 181,41 millions d'euros, contre 166,05 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/aeroporto-guglielmo-marconi-di-bologna-s-p-a-presente-ses-resultats-annuels-pour-l-exercice-clos-le-ce7e5ed9dd8df722)
-- Aeroporto Guglielmo Marconi di Bologna S.p.A. publie ses ... : Apr 24, 2026 · Sur l'ensemble de la période, la société a enregistré un chiffre d'affaires de 181,41 millions d'euros, contre 166,05 millions d'euros un an plus tôt. Le résultat net s'est établi à 24,84... (https://ch.zonebourse.com/actualite-bourse/aeroporto-guglielmo-marconi-di-bologna-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-3-ce7f59dcd88cf727)
+- ADB.IT  Aeroporto Guglielmo Marconi di Bologna S.p.A ... : Aeroporto Guglielmo Marconi di Bologna S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ADB.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/ADB/financials)

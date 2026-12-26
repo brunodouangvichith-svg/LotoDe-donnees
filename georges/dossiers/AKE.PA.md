@@ -1,6 +1,6 @@
 # Arkema S.A. (AKE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 20,700
 - Devise : EUR
-- Capitalisation : 4,180,294,400
-- PER (12 mois) : 99.36364
-- PER (prévu) : 11.262097
-- Cours / valeur comptable : 0.6720364
+- Capitalisation : 4,210,891,264
+- PER (12 mois) : 100.090904
+- PER (prévu) : 11.344527
+- Cours / valeur comptable : 0.6769552
 - Marge nette : 0.9%
 - Marge opérationnelle : 4.6%
 - ROE : 1.2%
 - Dette / capitaux propres (%) : 59.217
 - Liquidité générale : 1.594
-- Rendement du dividende (%) : 6.73
+- Rendement du dividende (%) : 6.54
 - Bêta : 0.995
 - Plus haut 52 sem. : 67.05
 - Plus bas 52 sem. : 48.3
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 0.9% | 4.7% | 5.8% | 13.2% |
 | Croissance du CA | -5.0% | 0.3% | -17.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2,428 | 2,182 | 2,105 | 2,187 |
+| Résultat opérationnel | 188 | 85 | 25 | 108 |
+| Résultat net | 66 | 27 | -68 | 34 |
+| Croissance du CA sur un an | 1.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-14 · Zacks · Arkema Expands PVDF Capacity in China on Rising Demand
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Arkema : Comparaison Sectorielle (Produits chimiques de spécialité) par Consensus des Analystes : Comparaison sectorielle Arkema Produits chimiques de spécialité (Matériaux de base) - Performances sectorielles AKE:EPA 
-- Arkema : Chimiste d'avenir  Zonebourse : February 3, 2022 - L’action s’échange à des prix tout à fait cohérent avec le secteur alors que les chiffres clefs des états financiers sont meilleurs que… 
-- Arkema strategy and specialty chemicals, shares on Euronext in a diversified sector landscape : June 29, 2026 - Arkema competes in the European and global specialty chemicals sector alongside companies such as BASF, Solvay and Clariant. 
-- Arkema - Wikipedia : 2 weeks ago - Arkema S.A. is a publicly listed, multi-national manufacturer of specialty materials, headquartered in La Défense, near Paris, France. 
+- Arkema (AKE) Comparaison des Concurrents Déclarés ... : Arkema (AKE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arkema-AKE/concurrents)
+- Analyse & Aperçu des parts de marché de Arkema S.A.  Similarweb : Voir les performances de Arkema S.A. en décembre 2025, analyser l'état des actions et la situation financière de Arkema S.A., découvrir les principaux concurrents de Arkema S.A., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/arkema.com/)
+- Top Arkema Competitors and Alternatives  Craft.co : Arkema's main competitors include Dow, Evonik Industries, DuPont, H.B. Fuller and LANXESS. Compare Arkema to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/arkema/competitors)
+- Concurrents de ARKEMA - FranceEnvironnement : Concurrents potentiels de ARKEMA Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ARKEMA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/arkema-400030856/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- ARKEMA : RÉSULTATS ANNUELS 2025 : February 26, 2026 - Chiffre d'affaires · 2 737 · 3 376 · 1 542 · 1 380 · 33 · 9 068 
+- ARKEMA : RÉSULTATS ANNUELS 2025 : February 26, 2026 - Chiffre d'affaires · 2 737 · 3 376 · 1 542 · 1 380 · 33 · 9 068 · Forte génération de cash grâce à une gestion stricte des opérations dans un environnement macroéconomique… 
 - Colombes, le 27 février 2025 ARKEMA : RÉSULTATS ANNUELS 2024 : prenantes. Le Groupe a réalisé un chiffre d’affaires d’environ 9,5 milliards d’euros en 202 4 et est présent dans près de 55 pays avec 21 150 collaborateurs. 
-- Paris La Défense, le 26 février 2026 ARKEMA : RÉSULTATS ANNUELS 2025 : en millions d'euros: Chiffre d'affaires; Adhésifs: 2 737; 3 376; 1 542; 1 380; 33; FY'25: 9 068 
-- ARKEMA : RÉSULTATS ANNUELS 2024  Zonebourse : February 27, 2025 - Le Groupe a réalisé un chiffre d’affaires d’environ 9,5 milliards d’euros en 2024 et est présent dans près de 55 pays avec 21… 
+- Paris La Défense, le 26 février 2026 ARKEMA : RÉSULTATS ANNUELS 2025 : Poursuite de la dynamique avec + 16 % de croissance du chiffre d’affaires par rapport à l’an dernier 
+- ARKEMA : RÉSULTATS ANNUELS 2025  Zonebourse : February 26, 2026 - …d'Arkema se confirme avec un chiffre d’affaires en hausse de 16 % en moyenne par rapport à l'an dernier dans les batteries, le… 

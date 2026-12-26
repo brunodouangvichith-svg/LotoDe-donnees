@@ -1,6 +1,6 @@
 # Icape Holding S.A. (ALICA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 665
 - Devise : EUR
-- Capitalisation : 75,147,624
-- PER (12 mois) : 16.666666
-- PER (prévu) : 7.5307174
-- Cours / valeur comptable : 2.859723
+- Capitalisation : 74,356,592
+- PER (12 mois) : 16.491228
+- PER (prévu) : 7.4514465
+- Cours / valeur comptable : 2.8296206
 - Marge nette : 0.1%
 - Marge opérationnelle : 2.7%
 - ROE : 9.0%
 - Dette / capitaux propres (%) : 202.085
 - Liquidité générale : 0.909
-- Rendement du dividende (%) : 0.93
+- Rendement du dividende (%) : 0.96
 - Bêta : 0.615
 - Plus haut 52 sem. : 10.9
 - Plus bas 52 sem. : 3.56
@@ -57,14 +57,26 @@ Ratios calculés :
 | ROE | -1.4% | 12.0% | 12.0% | 19.2% |
 | Croissance du CA | 11.7% | -3.5% | -15.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Icape Holding SA (ALICA) Publicly Disclosed Competitors ... : Icape Holding SA (ALICA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALICA/competitors)
+- Icape Holding SA (ALICA) Comparaison des Concurrents Déclarés ... : Icape Holding SA (ALICA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/icape-ALICA/concurrents)
+- Les marques concurrente de Icape Holding SA : La marque Icape Holding SA, fondée en (France), a 330 marques concurrentes. Icape Holding SA appartient à Icape Holding SA, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR001400A3Q3. Icape Holding SA fait partie du secteur d’a (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-icape-holding-sa-40000033643-fr001400a3q3/marques-concurrentes/)
+- Icape Holding SA (ALICA) Peers & Similar Stocks Comparison ... : Icape Holding SA (ALICA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALICA/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Centre des investisseurs - ICAPE Group : These references are provided by ICAPE Group for information purposes, which in no way implies that the Company shares or accepts this information, conclusions, or recommendations. (https://www.icape-group.com/fr/centre-des-investisseurs/)
+- ICAPE HOLDING - icape-group.com : Le Rapport financier annuel contient des indications sur les perspectives et axes de développement du Groupe. (https://www.icape-group.com/wp-content/uploads/2026/04/Icape-Holding-Rapport-Financier-Annuel-2025-vdef.pdf)
+- Société ICAPE HOLDING : Chiffre d'affaires, statuts, extrait ... : ICAPE HOLDING à FONTENAY-AUX-ROSES (92260) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/icape-holding-515130037)
+- Comptes et résultats iCape : chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS d'iCape : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/icape-holding-FR001400A3Q3-comptes.html)

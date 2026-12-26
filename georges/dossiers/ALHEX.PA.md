@@ -1,6 +1,6 @@
 # Hexaom S.A. (ALHEX.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 1,403
 - Devise : EUR
-- Capitalisation : 155,546,464
-- PER (12 mois) : 7.418301
-- PER (prévu) : 4.8504276
-- Cours / valeur comptable : 0.63464546
+- Capitalisation : 152,805,552
+- PER (12 mois) : 7.2638435
+- PER (prévu) : 4.7649574
+- Cours / valeur comptable : 0.62346226
 - Marge nette : 3.2%
 - Marge opérationnelle : 5.0%
 - ROE : 8.9%
 - Dette / capitaux propres (%) : 39.026
 - Liquidité générale : 1.361
-- Rendement du dividende (%) : 3.65
+- Rendement du dividende (%) : 3.59
 - Bêta : 1.039
 - Plus haut 52 sem. : 36.6
 - Plus bas 52 sem. : 19.1
@@ -56,20 +56,21 @@ Ratios calculés :
 | ROE | 5.9% | 6.2% | 15.5% | -17.5% |
 | Croissance du CA | -15.4% | -28.9% | 6.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Espace investisseur  Groupe HEXAOM : Nov 6, 2026 · Notre Groupe, leader de la construction de maisons en France, intervient également sur les métiers de l’Aménagement foncier, de la Promotion, de la Rénovation pour les particuliers et dans les Services connexes. (https://www.hexaom.fr/investisseurs)
-- Hexaom : secteur d’activité, comparables et performances ...Hexaom SA, ALHEX:PAR summary - FT.com - Financial TimesGROUP : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 1 day ago · Latest Hexaom SA (ALHEX:PAR) share price with in (https://www.abcbourse.com/marches/secteur/ALHEXp)
-- Hexaom SA, ALHEX:PAR summary - FT.com - Financial Times : 1 day ago · Latest Hexaom SA (ALHEX:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=ALHEX:PAR)
-- GROUPE HEXAOM : CA 2025 (3,8 M€)  Numbers.Finance : Oct 31, 2026 · GROUPE HEXAOM exerce dans le secteur Conseil pour les affaires et autres conseils de gestion (code NAF 70.22Z). Consultez la section 'Positionnement sectoriel' ci-dessus pour comparer l'entreprise à ses concurrents. (https://numbers.finance/entreprise/groupe-hexaom-808613442)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025 - hexaom.fr : Mar 26, 2026 · Le Groupe HEXAOM réalise, au titre de l’exercice 2025, un chiffre d’affaires de 616,2 M€ en phase avec l’évolution de l’activité commerciale 2023/2024. À périmètre constant, la production est en repli de 22,0% par rapport à l’exercice  (https://www.hexaom.fr/actualites/resultats-annuels-2025)
-- Comptes et résultats Hexaom : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Hexaom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hexaom-FR0004159473-comptes.html)
 - Investisseurs : Chiffres clés  Groupe HEXAOM : Dec 31, 2023 · Vous êtes investisseurs et vous souhaitez en savoir plus sur le Groupe HEXAOM ? Découvrez les Chiffres clés. (https://www.hexaom.fr/investisseurs/chiffres-cles)
-- HEXAOM S.A. - Pappers : Les résultats sont dégagés selon la méthode de l'avancement à partir de la date de la programmation du chantier (attestation de financement, propriété du terrain et permis de construire obtenus). (https://www.pappers.fr/entreprise/hexaom-095720314/comptes/HEXAOM+-+Comptes+sociaux+2025+05-06-2026.pdf)
+- Comptes et résultats Hexaom : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Hexaom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hexaom-FR0004159473-comptes.html)
+- HEXAOM - RÉSULTATS ANNUELS 2025 - 26/03/2026 - 17H50 ... : Mar 26, 2026 · Le Groupe HEXAOM réalise, au titre de l'exercice 2025, un chiffre d'affaires de 616,2 M€ en phase avec l'évolution de l'activité commerciale 2023/2024. À périmètre constant, la production est en repli de 22,0% par rapport à l'exercice  (https://www.actusnews.com/fr/hexaom/cp/2026/03/26/resultats-annuels-2025)

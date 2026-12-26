@@ -1,6 +1,6 @@
 # Nusco S.p.A. (NUS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 322
 - Devise : EUR
-- Capitalisation : 14,644,138
-- PER (12 mois) : 10.875
-- Cours / valeur comptable : 0.26934984
+- Capitalisation : 14,206,496
+- PER (12 mois) : 10.55
+- Cours / valeur comptable : 0.2613003
 - Marge nette : 1.5%
 - Marge opérationnelle : 4.7%
 - ROE : 1.7%
@@ -56,20 +56,21 @@ Ratios calculés :
 | ROE | 1.8% | 4.1% | 8.6% | 3.6% |
 | Croissance du CA | -5.1% | -9.6% | 40.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Nusco - 2026 Company Profile & Competitors - Tracxn : Mar 11, 2026 · Nusco is an unfunded company based in Nola (Italy), founded in 1968. It operates as a Manufacturer of doors, frames, security gratings, and shutters in wood, wood-aluminum, and PVC. Nusco has not raised any funding yet. The company has (https://tracxn.com/d/companies/nusco/__KkG6lqSOSFkV0b8n_p_ZetjJlA3n2TrvWQa2OXHwHVs)
-- NUSCO SPA Company Profile  NOLA, NAPOLI  Competitors ... : Find company research, competitor information, contact details & financial data for NUSCO SPA of NOLA, NAPOLI. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.nusco_spa.2b620fbbcb2b9f37ef3473412be5a609.html)
-- Nusco S.p.A.: Shareholders Board Members Managers and Company ... : 1 day ago · Nusco SpA is an Italy-based company primarily active in the production and marketing of doors, windows, and fixtures made of wood, PVC, aluminum, and iron. It operates under the Nusco brand. (https://www.marketscreener.com/quote/stock/NUSCO-S-P-A-125509191/company/)
-- Nusco S.p.A. : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Nusco S.p.A. Cadres de portes et de fenêtres (Consommation cyclique) - Performances sectorielles NUS:BIT (https://www.zonebourse.com/cours/action/NUSCO-S-P-A-125509191/secteur-finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial highlights  Investor  Nusco S.p.A. : I principali dati economici, patrimoniali e gli indicatori del Gruppo Nusco dal 2019 al 2023, in migliaia di euro. (https://nuscospa.com/investor/financial-highlights/)
-- Comunicati stampa  Investor  Nusco S.p.A. : Nov 24, 2026 · I 129 comunicati stampa di Nusco S.p.A. dal 2021 a oggi, anno per anno, in PDF. (https://nuscospa.com/investor/comunicati/)
-- Nusco clôture les neuf premiers mois avec un chiffre d ... : Nov 3, 2026 · Nusco Spa a annoncé mardi avoir clôturé les neuf premiers mois de 2026 avec un chiffre d’affaires consolidé préliminaire de 38,7 millions d’euros, en hausse de 4,3 % par rapport aux 37,1 ... (https://www.zonebourse.com/actualite-bourse/nusco-cloture-les-neuf-premiers-mois-avec-un-chiffre-da-affaires-en-hausse-le-carnet-de-commandes-ce785fdedb81fe25)
-- Nusco Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Nusco SpA is a manufacturer of doors and windows, operating since 1968. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the reports. (https://financialfilings.com/companies/nusco/)
+- Comunicati stampa  Investor  Nusco S.p.A. : Nov 24, 2026 · Il CdA di Nusco S.p.A. approva la proposta di aumento di capitale riservato fino a euro 3 milioni a euro 1,35 per azione, con un premio del 214% sulla media di mercato a 90 giorni (https://nuscospa.com/investor/comunicati/)
+- Nusco Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Nusco investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/nusco/)
+- Nusco (BIT NUS) : résultats, chiffre d'affaires et PER : Consultez les données financières de Nusco (BIT NUS, IT0005453110) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/nus-nusco/finances)

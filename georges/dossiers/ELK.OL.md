@@ -1,6 +1,6 @@
 # Elkem ASA (ELK.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 7,000
 - Devise : NOK
-- Capitalisation : 12,406,379,520
-- PER (12 mois) : 25.924242
-- PER (prévu) : 9.532034
-- Cours / valeur comptable : 0.9653305
+- Capitalisation : 12,558,649,344
+- PER (12 mois) : 26.242422
+- PER (prévu) : 9.649025
+- Cours / valeur comptable : 0.97717845
 - Marge nette : -3.7%
 - Marge opérationnelle : 3.8%
 - ROE : 2.6%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | -2.8% | 1.9% | 0.3% | 33.4% |
 | Croissance du CA | -7.2% | -15.7% | -53.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,562 | 3,551 | 4,000 | 3,937 |
+| Résultat opérationnel | 243 | 255 | -139 | 140 |
+| Résultat net | 319 | -768 | 27 | -177 |
+| Croissance du CA sur un an | -2.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-28 · Simply Wall St. · Elkem (OB:ELK) Stock May Be Undervalued On Its Earnings Outlook
@@ -69,11 +80,11 @@ Ratios calculés :
 - Les marques concurrente de Elkem : La marque Elkem, fondée en 1904 (Norvège), a 5802 marques concurrentes. Elkem est une marque de la société Elkem ASA, cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est NO0010816093. Elkem appartient au secteur d’activité Produi (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-elkem-40000016674-no0010816093/marques-concurrentes/)
 - Elkem ASA (ELKEF) Stock Competitors & Similar Stocks ...Elkem ASA : Comparaison Sectorielle (Polymères avancées) par ... : Elkem ASA (ELKEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Elkem ASA Polymères avancées (Matériaux de base) - Performances secto (https://seekingalpha.com/symbol/ELKEF/peers/comparison)
 - Elkem ASA : Comparaison Sectorielle (Polymères avancées) par ... : Comparaison sectorielle Elkem ASA Polymères avancées (Matériaux de base) - Performances sectorielles 1DP:FRA (https://www.zonebourse.com/cours/action/ELKEM-ASA-42503473/secteur-consensus/)
-- Analyse & Aperçu des parts de marché de Elkem  Similarweb : Voir les performances de Elkem en novembre 2026, analyser l'état des actions et la situation financière de Elkem, découvrir les principaux concurrents de Elkem, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/elkem.co.jp/)
+- Elkem ASA (PK) (ELKEF) Publicly Disclosed Competitors ... - ADVFN : Elkem ASA (PK) (ELKEF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ELKEF/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Elkem.com : Elkem provide timely and precise information about Elkem and its operations with its shareholders, Oslo Stock Exchange and the financial markets in general. Elkem ASA is a public limited company, incorporated in accordance with Norwegian law. (https://www.elkem.com/investor/reports-and-presentations/)
 - Financial calendar - Elkem.com : Oct 29, 2026 · Financial calendar For previous financial reports and presentations from Elkem, please see here. Information about general meetings is available here. The latest webcast is available here. (https://www.elkem.com/investor/financial-calendar/)
-- Résultats entreprise ELKEM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ELKEM 1DP Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT1DP/)
-- Elkem ASA (OSL:ELK) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Elkem ASA (OSL:ELK) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ELK/revenue/)
+- Elkem - Annual Reports - CompaniesMarketCap.com : Elkem ASA is a Norwegian producer of silicon-based materials based in Oslo. It makes silicon, ferrosilicon, foundry alloys and microsilica. It also makes carbon products such as electrode paste for metal smelters. (https://companiesmarketcap.com/elkem/annual-reports/)
+- Elkem - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🧪 Chimie Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Rapports annuels Plus (https://companiesmarketcap.com/fr/elkem/rapports-annuels/)

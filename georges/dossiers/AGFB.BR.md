@@ -1,6 +1,6 @@
 # Agfa-Gevaert NV (AGFB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 4,211
 - Devise : EUR
-- Capitalisation : 48,613,648
-- PER (prévu) : 8.915389
-- Cours / valeur comptable : 0.2404288
+- Capitalisation : 48,381,416
+- PER (prévu) : 8.872799
+- Cours / valeur comptable : 0.23928024
 - Marge nette : -10.6%
 - Marge opérationnelle : -4.2%
 - ROE : -41.6%
@@ -56,24 +56,32 @@ Ratios calculés :
 | ROE | -28.0% | -28.5% | -25.8% | -42.5% |
 | Croissance du CA | -4.6% | -1.0% | 0.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 210 | 275 | 236 | 306 |
+| Résultat opérationnel | -12 | -1 | -4 | -48 |
+| Résultat net | -24 | -15 | -12 | -62 |
+| Croissance du CA sur un an | 0.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-10
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Top Agfa-Gevaert Competitors and Alternatives  Craft.co : Agfa-Gevaert's main competitors include GE Global Research, Siemens Healthineers, Eastman Kodak and Konica Minolta. Compare Agfa-Gevaert to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/agfa-gevaert/competitors)
-- Agfa-Gevaert NV (AFGVF) Stock Competitors & Similar Stocks ... : Agfa-Gevaert NV (AFGVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/AFGVF/peers/comparison)
-- Agfa Gevaert NV (EM) (AFGVF) Publicly Disclosed ... - ADVFN : Agfa Gevaert NV (EM) (AFGVF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/AFGVF/competitors)
-- Agfa-Gevaert NV : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Agfa-Gevaert NV (AGE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse. (https://www.zonebourse.com/cours/action/AGFA-GEVAERT-NV-441421/finances-segments/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Agfa-Gevaert : comptes, chiffre d'affaires, résultat net et bilan : 4 weeks ago - Le chiffre d'affaires recule de 4,6 %, à 1,09 Md€ contre 1,14 Md€ sur l'exercice précédent. 
+- Agfa-Gevaert NV: Prévisions et Estimations des Analystes  AGFB  Zonebourse : 0,4080 ^EUR · 0,00 % · Graphique intraday de Agfa-Gevaert NV · +0,49 % · -19,05 % 
+- Agfa-Gevaert : comptes, chiffre d'affaires, résultat net et bilan : 1 month ago - Le chiffre d'affaires recule de 4,6 %, à 1,09 Md€ contre 1,14 Md€ sur l'exercice précédent. 
 - Résultats entreprise AGFA-GEVAERT, chiffre d'affaires (CA) et bilan AGFA-GEVAERT AGFB Euronext Bruxelles - Boursorama : Milliers EUR: Chiffre d'affaires; 12.22: 1 857 000; 12.23: 1 150 000; 12.24: 1 138 000; 12.25: 1 086 000 
 - Agfa-Gevaert (BE0003755692): price, analysis, analyst consensus and financial data : October 19, 2026 - Chiffre d'affaires IFRS; Annuels 2025: 1,1 Md€ 
-- Données financières Agfa-Gevaert NV (AGFB.BR) : Le chiffre d'affaires 2025 de la société Agfa-Gevaert NV est de 1.09 Mrd (EUR), en diminution de -4.57%. 

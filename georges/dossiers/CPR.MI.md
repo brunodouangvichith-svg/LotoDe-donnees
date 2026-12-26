@@ -1,6 +1,6 @@
 # Davide Campari-Milano N.V. (CPR.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 4,935
 - Devise : EUR
-- Capitalisation : 8,412,326,912
-- PER (12 mois) : 43.8375
-- PER (prévu) : 19.81412
-- Cours / valeur comptable : 2.107572
+- Capitalisation : 8,405,130,752
+- PER (12 mois) : 43.8
+- PER (prévu) : 19.79717
+- Cours / valeur comptable : 2.1057692
 - Marge nette : 8.9%
 - Marge opérationnelle : 18.1%
 - ROE : 6.7%
 - Dette / capitaux propres (%) : 70.273
 - Liquidité générale : 2.581
-- Rendement du dividende (%) : 1.42
+- Rendement du dividende (%) : 1.43
 - Bêta : 0.442
 - Plus haut 52 sem. : 7.308
 - Plus bas 52 sem. : 5.274
@@ -57,6 +57,16 @@ Ratios calculés :
 | ROE | 9.0% | 5.2% | 11.3% | 12.4% |
 | Croissance du CA | -0.6% | 5.2% | 8.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 770 | 753 | 862 | 666 |
+| Résultat opérationnel | 127 | n/d | 223 | 133 |
+| Résultat net | -52 | n/d | 99 | 107 |
+
+Prochaine publication de résultats : 2027-03-03
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-05 · Simply Wall St. · Campari (BIT:CPR) Stock May Be Fully Priced On Future Cash Flow
@@ -68,10 +78,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Campari Group - Wikipedia : Davide Campari-Milano N.V., trading as Campari Group, is an Italian company active since 1860 in the branded beverage industry. It produces spirits, wines, and non-alcoholic apéritifs. (https://en.wikipedia.org/wiki/Campari_Group)
-- Davide Campari Milano NV, CPR:MIL profile - FT.com : 22 hours ago · Davide Campari Milano NV, incorporated in the Netherlands, is a company active in the branded spirits industry. It owns an extensive and varied product portfolio of over 50 brands, including Aperol, Appleton Estate, Campari, Grand Marn (https://markets.ft.com/data/equities/tearsheet/profile?s=CPR:MIL)
-- Davide Campari Milano NV  Reuters : Oct 8, 2026 · The latest international Davide Campari Milano NV news and views from Reuters - one of the world's largest news agencies (https://www.reuters.com/company/davide-campari-milano-nv/)
+- Davide Campari Milano NV, CPR:MIL profile - FT.com : 3 days ago · Davide Campari Milano NV, incorporated in the Netherlands, is a company active in the branded spirits industry. It owns an extensive and varied product portfolio of over 50 brands,... (https://markets.ft.com/data/equities/tearsheet/profile?s=CPR:MIL)
+- Investors  Campari Group : Aug 4, 2026 · The Campari Shareholder Centre contains detailed information on the Group’s current and historical share performance as well as details on policy such as dividends and loyalty shares (https://www.camparigroup.com/en/page/investors)
 - Davide Campari-Milano NV - Company Profile and SWOT Analysis : Davide Campari-Milano NV (Campari) is a manufacturer, distributor, and marketer of alcoholic and non-alcoholic beverages. The company's product portfolio includes aperitifs, whisky, tequila, champagne, cognac, vodka, rum, sparkling wines, gin, liqueu (https://www.researchandmarkets.com/reports/5610661/davide-campari-milano-nv-company-profile-and)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - Campari Group : Jun 30, 2026 · Financial Reports Here you will find Campari Group’s most up-to-date Financial Reports, as well as historical reports (https://www.camparigroup.com/en/page/investors/financial-reports)
+- Investors  Campari Group : Aug 4, 2026 · The Campari Shareholder Centre contains detailed information on the Group’s current and historical share performance as well as details on policy such as dividends and loyalty shares (https://www.camparigroup.com/en/page/investors)
+- CPR.IT  Davide Campari-Milano N.V. Financial Statements - WSJ : Davide Campari-Milano N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CPR.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/CPR/financials)
+- Davide Campari-Milano N.V. 2025 filings — annual reports ... : All 164 regulatory filings released by Davide Campari-Milano N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/davide-campari-milano-nv/2025/)

@@ -1,6 +1,6 @@
 # Cofle S.p.A. (CFL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 432
 - Devise : EUR
-- Capitalisation : 10,503,190
-- PER (prévu) : 5.9013605
-- Cours / valeur comptable : 0.5968352
+- Capitalisation : 10,745,339
+- PER (prévu) : 6.037415
+- Cours / valeur comptable : 0.6105951
 - Marge nette : -9.8%
 - Marge opérationnelle : -3.8%
 - ROE : -24.2%
@@ -56,17 +56,21 @@ Ratios calculés :
 | ROE | -58.9% | -21.9% | 1.3% | 8.2% |
 | Croissance du CA | -18.9% | -1.2% | 9.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Cofle - 2026 Company Profile & Competitors - TracxnCofle Spa (CFL) Peers & Similar Stocks Comparison  ADVFNCofle S.p.A.  : Jul 1, 2026 · Its top competitor s include companies like Airxcel, Worksport and Nivel Parts. Cofle is a global company operating in the agricultural, earthmoving, commercial vehicles, and premium automotive sectors, offering a diverse range of produ (https://tracxn.com/d/companies/cofle/__OOLeyTSNO896hV_0bd8wgK5aid5x5_oR8y97HgGO4rg)
-- Cofle Spa (CFL) Peers & Similar Stocks Comparison  ADVFN : Cofle Spa (CFL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/CFL/peers-comparison)
-- Cofle S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Cofle S.p.A. Produits industriels en caoutchouc (Consommation cyclique) - Performances sectorielles CFL:BIT (https://www.zonebourse.com/cours/action/COFLE-S-P-A-129330264/secteur-valorisation/)
-- Société COFLE FRANCE : Chiffre d'affaires, statuts, extrait d ... : Sep 1, 2022 · La construction, l'assemblage et le commerce de câbles de commande et de systèmes de commande à distance, de durites de freins, de gaines, de câbles, revêtus ou non, de tuyau en matériau plastique, d'accessoires et composants de toute s (https://www.pappers.fr/entreprise/cofle-france-918293937)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cofle S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 10, 2026 · Cofle S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/cofle-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cd9da8af223)
+- Cofle S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 10, 2026 · Cofle S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 48,57 millions... (https://ch.zonebourse.com/actualite-bourse/cofle-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cd9da8af223)
+- Cofle 2025 filings — annual reports & disclosures : All 21 regulatory filings released by Cofle in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cofle/2025/)
+- Société COFLE FRANCE : Chiffre d'affaires, statuts, extrait d ... : Sep 1, 2022 · Les déclarations de comptes de COFLE FRANCE nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à 350 000 € en 2022. (https://www.pappers.fr/entreprise/cofle-france-918293937)

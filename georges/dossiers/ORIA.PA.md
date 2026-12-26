@@ -1,6 +1,6 @@
 # Fiducial Real Estate SA (ORIA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,24 +55,28 @@ Ratios calculés :
 | ROE | 7.6% |
 | Croissance du CA |  | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Fiducial Real Estate SA, ORIA:PAR profile - FT.com : 4 days ago · About the company Fiducial Real Estate SA, formerly Orial, is a France-based company engaged in the real estate operations, such as holding of real estate assets and the provision of services for them. The Company’s properties are divide (https://markets.ft.com/data/equities/tearsheet/profile?s=ORIA:PAR)
-- Fiducial Real Estate (LUX:ORIAL) Stock Price, Chart & NewsFIDUCIAL REAL ESTATE Cours Action ORIA, Cotation Bourse ...FID : 4 days ago · Get the latest Fiducial Real Estate SA (LUX:ORIAL) stock price quote with financials, statistics, dividends, charts, historical data and more. Le cours de l'action FIDUCIAL REAL ESTATE ORIA en temps réel sur Boursorama : historique de la (https://stockanalysis.com/quote/lux/ORIAL/)
-- FIDUCIAL REAL ESTATE Cours Action ORIA, Cotation Bourse ...FIDUCIAL Real Estate: Shareholders Board Members Managers and : Le cours de l'action FIDUCIAL REAL ESTATE ORIA en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations... Jul 20, 2010 · FIDUCIAL Real Estate specializes in owning an (https://www.boursorama.com/cours/1rPORIA/)
+- Fiducial Real Estate SA, ORIA:PAR profile - FT.com : 4 days ago · Fiducial Real Estate SA, formerly Orial, is a France-based company engaged in the real estate operations, such as holding of real estate assets and the provision of services for them. The... (https://markets.ft.com/data/equities/tearsheet/profile?s=ORIA:PAR)
 - FIDUCIAL Real Estate: Shareholders Board Members Managers and ... : Jul 20, 2010 · FIDUCIAL Real Estate specializes in owning and managing business real estate properties. Net sales break down by activity as follows: - property rental (81.5%): rental of office buildings (92% of net sales; 277,879 m2), business premis (https://www.marketscreener.com/quote/stock/FIDUCIAL-REAL-ESTATE-5710/company/)
+- Fiducial Real Estate SA (PADI.PA)  Stock Price & Latest News ...Fiducial Real Estate SA, ORIA:PAR summary - FT.comFiduci : Oct 30, 2026 · Infighting has broken out among centrist candidates for France's presidential race, splitting the mainstream vote and making a runoff between far-right Marine Le Pen and hard-left Jean-Luc ... 5 days ago · Latest Fiducial Real Estate S (https://www.reuters.com/markets/companies/PADI.PA/)
+- Fiducial Real Estate SA, ORIA:PAR summary - FT.comFiducial Real Estate (EPA:ORIA) Stock Price, Chart & NewsFIDUCIAL REAL : 5 days ago · Latest Fiducial Real Estate SA (ORIA:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 2 days ago · Get the latest Fiducial Real Estate SA (EPA:ORIA) stock price quot (https://markets.ft.com/data/equities/tearsheet/summary?s=ORIA:PAR)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers - Fiducial Real Estate : Résultats financiers D'une manière synthétique, les chiffres clés consolidés pour le groupe FIDUCIAL REAL ESTATE se présentent comme suit : (https://fiducial-real-estate.fr/resultats-financiers)
-- Fiducial Real Estate : comptes, chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Fiducial Real Estate : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fiducial-real-est-FR0000060535-comptes.html)
+- Fiducial Real Estate : comptes, chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Fiducial Real Estate : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fiducial-real-est-FR0000060535-comptes.html)
 - Fiducial : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Fiducial : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fiducial-off-sol-FR0000061418-comptes.html)
-- Fiducial Real Estate SA Chiffre d'affaires - Investing.com : Jul 27, 2026 · Le chiffre d'affaires de Fiducial Real Estate pour les douze derniers mois est de 89,418 millions. Consulter tendances, graphiques du Chiffre d'affaires de Fiducial Real Estate... (https://fr.investing.com/pro/BST:934/explorer/total_rev)
+- Résultats entreprise FIDUCIAL REAL ESTATE, chiffre d'affaires ... : Consultez les données financières de FIDUCIAL REAL ESTATE ORIA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années,... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPORIA/)

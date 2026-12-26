@@ -1,6 +1,6 @@
 # Ramsay Générale de Santé SA (GDS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 40,597
 - Devise : EUR
-- Capitalisation : 254,931,856
-- PER (prévu) : -6.695652
-- Cours / valeur comptable : 0.22749653
+- Capitalisation : 313,422,720
+- PER (prévu) : -8.231884
+- Cours / valeur comptable : 0.2796927
 - Marge nette : -0.9%
 - Marge opérationnelle : 3.7%
 - ROE : -2.3%
@@ -56,24 +56,27 @@ Ratios calculés :
 | ROE | -4.3% | -4.7% | -4.5% | 4.0% |
 | Croissance du CA | 3.3% | 4.0% | 6.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Ramsay Generale De Sante (GDS) Comparaison des Concurrents ... : Ramsay Generale De Sante (GDS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ramsay-generale-de-sante-GDS/concurrents)
+- Ramsay Generale De Sante (GDS) - ADVFN : Ramsay Generale De Sante (GDS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/GDS/competitors)
 - Ramsay Générale de Santé : Comparaison sectorielle de la ... : Comparaison sectorielle Ramsay Générale de Santé Hôpitaux, cliniques et soins de santé primaires (Santé) - Performances sectorielles GDS:EPA (https://www.zonebourse.com/cours/action/RAMSAY-GENERALE-DE-SANTE-4694/secteur-finances/)
-- Ramsay Generale De Sante : secteur d’activité, comparables et ...Ramsay Générale De Santé (GDS) Capitalisation - Investi : Ramsay Generale De Sante évolue au sein du secteur Prestataires santé. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une m (https://www.abcbourse.com/marches/secteur/GDSp)
-- Ramsay Générale De Santé (GDS) Capitalisation - Investing.com : Nov 22, 2026 · Le Capitalisation actuel de Ramsay Générale De Santé est de 878,5 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de GDS à ses concurrents. (https://fr.investing.com/pro/ENXTPA:GDS/explorer/marketcap)
+- Ramsay Generale De Sante : secteur d’activité, comparables et ...Ramsay Générale De Santé (GDS) Capitalisation - Investi : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Nov 22, 2026 · La section suivante rassemble les information (https://www.abcbourse.com/marches/secteur/GDSp)
 
 ## Recherche web : résultats et perspectives
 
-- Results and publications  Ramsay Santé EU : Nov 5, 2026 · Results and publications Ramsay Santé enters a new phase of its development, with a broader shareholder base and a renewed governance structure on 2026/12/09 Press releases and financial reports Download the document (https://www.ramsaysante.eu/results-and-publications)
-- Résultats et publications  Ramsay Santé : Résultats annuels à fin juin 2026. Croissance du chiffre d’affaires et discipline financière contribuent à l’amélioration de la rentabilité opérationnelle le 06/10/2026 Communiqués et rapports financiers Télécharger le PDF (https://www.ramsaysante.fr/resultats-et-publications)
-- Résultats annuels à fin juin 2025 - ramsaysante.fr : Résultats annuels à fin juin 2025 Croissance du chiffre d'affaires de 4,7 % et EBITDA en hausse de 1,7 % malgré une baisse du financement public ; structure de financement long terme assurée Croissance d’activité et contrôle des coûts viennent atténu (https://www.ramsaysante.fr/sites/default/files/pdf/RS+-+Résultats+définitfs+au+30.06.25.pdf)
-- Comptes et résultats Ramsay Santé : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Ramsay Santé : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ramsay-gen-sante-FR0000044471-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

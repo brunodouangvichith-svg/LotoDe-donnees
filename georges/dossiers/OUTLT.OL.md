@@ -1,6 +1,6 @@
 # OUTLET GROUP HOLDING ASA (OUTLT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 1,800
 - Devise : NOK
-- Capitalisation : 4,830,180,352
-- PER (12 mois) : 21.22549
-- PER (prévu) : 14.104235
+- Capitalisation : 4,707,473,920
+- PER (12 mois) : 20.686275
+- PER (prévu) : 13.745929
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Dette / capitaux propres (%) : 87.722
@@ -53,20 +53,28 @@ Ratios calculés :
 | ROE | 23.8% | 35.7% | 24.0% | 26.5% |
 | Croissance du CA | 11.6% | -1.6% | 7.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|
+| Chiffre d'affaires | 740 | 668 | 636 |
+| Résultat opérationnel | 142 | 105 | 135 |
+| Résultat net | 95 | 65 | 77 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- OUTLET GROUP HOLDING ASA (OUTLT.OL) - Yahoo Finance : Outlet Group Holding ASA operates as a retailer of sports equipment and apparel, as well as toys and creative supplies, in Norway and Poland. The company operates in two segments: Sport... (https://finance.yahoo.com/quote/OUTLT.OL/?fr=sycsrp_catchall)
 - Share information — Outlet Group Corporation : Dec 3, 2026 · Store network During October, the Group opened five new Kids Outlet stores. At month-end, the Group operated a total of 150 stores, comprising 122 Sport Outlet and 28 Kids Outlet stores. Shopping days There were 27 shopping days in Norw (https://outletgroup.com/share-information)
+- OUTLET GROUP HOLDING ASA (OUTLT.OL) - Yahoo Finance : Outlet Group Holding ASA operates as a retailer of sports equipment and apparel, as well as toys and creative supplies, in Norway and Poland. The company operates in two segments: Sport... (https://finance.yahoo.com/quote/OUTLT.OL/?fr=sycsrp_catchall)
+- Outlet Group Holding ASA (OSL:OUTLT) Stock Price, Chart & News : 3 days ago · Outlet Group Holding ASA operates as a retailer of sports equipment and apparel, as well as toys and creative supplies, in Norway and Poland. The company operates in two segments: Sport Outlet and Kids Outlet. (https://stockanalysis.com/quote/osl/OUTLT/)
 - Outlet Group Holding ASA Initial Public offering on Euronext ... : Sep 24, 2026 · Outlet Group is a Norway-based value retailer offering sports equipment, apparel, footwear, toys and creative supplies through its Sport Outlet and Kids Outlet concepts. (https://live.euronext.com/en/ipo-showcase/outlet-group-holding-asa)
-- Outlet Group Holding ASA (OSL:OUTLT) Stock Price, Chart & News : 4 days ago · Outlet Group Holding ASA operates as a retailer of sports equipment and apparel, as well as toys and creative supplies, in Norway and Poland. The company operates in two segments: Sport Outlet and Kids Outlet. (https://stockanalysis.com/quote/osl/OUTLT/)
 
 ## Recherche web : résultats et perspectives
 
 - Outlet Group Holding ASA : operations and expansion Outlet Group continued to deliver solid growth in the third quarter of 2026, driven by positive like-for-like sales development in Sport Outlet and further expans. (https://outletgroup.com/storage/56/outlt-26q3-report.pdf)
-- Share information — Outlet Group Corporation : Dec 3, 2026 · Group revenue increased by 22.0% to NOK 246 million in October 2026, compared with NOK 202 million in the corresponding month last year. Sport Outlet revenue increased by 15.7% to NOK 224 million (NOK 194 million), with like-for-like re (https://outletgroup.com/share-information)
 - OL:OUTLT Financials  Outlet Group Holding ASA - Investing.com : Find the Outlet Holding financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/outlet-holding-financial-summary)
+- Share information — Outlet Group Corporation : Dec 3, 2026 · Group revenue increased by 22.0% to NOK 246 million in October 2026, compared with NOK 202 million in the corresponding month last year. Sport Outlet revenue increased by 15.7% to NOK 224 million (NOK 194 million), with like-for-like re (https://outletgroup.com/share-information)
 - OUTLT.NO  Outlet Group Holding ASA Annual Income Statement - WSJ : Outlet Group Holding ASA annual income statement. View OUTLT.NO financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NO/XOSL/OUTLT/financials/annual/income-statement)

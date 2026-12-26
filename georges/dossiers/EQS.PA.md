@@ -1,6 +1,6 @@
 # Equasens Société anonyme (EQS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 1,500
 - Devise : EUR
-- Capitalisation : 445,642,336
-- PER (12 mois) : 11.447877
-- PER (prévu) : 9.109062
-- Cours / valeur comptable : 1.7829225
+- Capitalisation : 451,654,368
+- PER (12 mois) : 11.602317
+- PER (prévu) : 9.231951
+- Cours / valeur comptable : 1.8069754
 - Marge nette : 16.7%
 - Marge opérationnelle : 20.5%
 - ROE : 17.2%
 - Dette / capitaux propres (%) : 18.027
 - Liquidité générale : 1.174
-- Rendement du dividende (%) : 4.85
+- Rendement du dividende (%) : 4.66
 - Bêta : 0.542
 - Plus haut 52 sem. : 45.35
 - Plus bas 52 sem. : 25.55
@@ -55,16 +55,22 @@ Ratios calculés :
 | Marge nette | 16.6% | n/d | 21.4% | 21.7% |
 | Croissance du CA | 9.1% | -1.4% | 2.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-30
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-19 · Simply Wall St. · European Dividend Stocks To Consider For Income
 
 ## Recherche web : secteur et parts de marché
 
-- Equasens — Wikipédia : Equasens (anciennement Pharmagest Interactive) est une entreprise spécialisée dans le développement et la commercialisation de solutions informatiques pour les professionnels de santé et leurs patients. (https://fr.wikipedia.org/wiki/Equasens)
-- Bienvenue sur l’espace finance - Equasens - Acteur ... : AGENDA ANALYSES FINANCIERES ASSEMBLEE GENERALE AUTRES PUBLICATIONS A TELECHARGER COMMUNIQUE DE PRESSE CONTACT FINANCIER DROIT DE VOTE GOUVERNANCE D’ENTREPRISE INFORMATION REGLEMENTEE ACTION EQUASENS DURABILITE EQUASENSCoté sur Euronext Paris™ – Compa (https://equasens.com/investisseurs/)
-- Equasens - Acteur structurant de solutions pour les ... : Equasens est un acteur structurant du monde de la Santé en Europe grâce à ses solutions logicielles dédiées à l’ensemble des professionnels de santé, à la ville comme à l’hôpital. (https://equasens.com/)
-- Les marques concurrente de Equasens : Equasens, créée en 1996 (France), appartient à notre Top notoriété web Prestataires et services de santé, a 38 marques sœurs et 225 marques concurrentes. La marque Equasens est détenue par EQUASENS, société cotée à Paris. Le code ISIN de EQUASENS (nu (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-equasens-40000030181-fr0012882389/marques-concurrentes/)
+- Equasens — Wikipédia : Equasens (anciennement Pharmagest Interactive) est une entreprise spécialisée dans le développement et la commercialisation de solutions informatiques pour les professionnels de santé et leurs patients. Elle est cotée à la Bourse de Paris, où elle fa (https://fr.wikipedia.org/wiki/Equasens)
+- Equasens - Acteur structurant de solutions pour les ... : Equasens accueille Santé Logiciels, partenaire historique de sa division Medical Solutions, qui équipe plus de 1 000 professionnels de santé. Cette acquisition vise à accélérer le développement de Santé Logiciels et à renforcer la proximité entre les (https://equasens.com/)
+- Equasens SA, EQS:PAR profile - FT.com - Financial Times : 2 days ago · Equasens SA (EQS:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EQS:PAR)
+- Equasens (EQS) Publicly Disclosed Competitors Comparison  ADVFN : Equasens (EQS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EQS/competitors)
 
 ## Recherche web : résultats et perspectives
 

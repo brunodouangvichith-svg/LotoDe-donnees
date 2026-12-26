@@ -1,6 +1,6 @@
 # Cmb.Tech NV (CMBT.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,18 +8,18 @@
 - Industrie : Oil & Gas Midstream
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 5,513,225,216
-- PER (12 mois) : 5.277778
-- PER (prévu) : 8.503977
-- Cours / valeur comptable : 1.772103
+- Capitalisation : 5,565,455,872
+- PER (12 mois) : 5.327778
+- PER (prévu) : 8.58454
+- Cours / valeur comptable : 1.7888913
 - Marge nette : 45.7%
 - Marge opérationnelle : 37.5%
 - ROE : 39.6%
 - Dette / capitaux propres (%) : 141.858
 - Liquidité générale : 1.161
-- Rendement du dividende (%) : 10.64
+- Rendement du dividende (%) : 9.97
 - Bêta : 0.145
-- Plus haut 52 sem. : 19.1
+- Plus haut 52 sem. : 19.18
 - Plus bas 52 sem. : 8.02
 
 ## Activité (Yahoo Finance)
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 6.1% | 73.0% | 36.4% | 9.4% |
 | Croissance du CA | 77.2% | -23.9% | 44.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 803 | 704 | 520 | 589 |
+| Résultat opérationnel | n/d | 304 | 172 | 164 |
+| Résultat net | n/d | 364 | 369 | 89 |
+| Croissance du CA sur un an | 76.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-14 · Motley Fool · Cmb.Tech: 3 Key Takeaways for Long-Term Investors
@@ -66,11 +77,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- CMB.TECH NV (CMBT) Stock Competitors & Similar Stocks ...CMB.TECH NV : Comparaison sectorielle par Notation ...Cmb.Tech  : CMB.TECH NV (CMBT) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle CMB.TECH NV Pétrole et gaz - services de transport - Autres (Energie (https://seekingalpha.com/symbol/CMBT/peers/comparison)
+- CMB.TECH NV : Comparaison sectorielle par Notation ... : Comparaison sectorielle CMB.TECH NV Pétrole et gaz - services de transport - Autres (Energie) - Performances sectorielles CMBTO O:STO (https://www.zonebourse.com/cours/action/CMB-TECH-NV-194104631/secteur-notations/)
+- Cmb.Tech NV (CMBT) Competitive Analysis & Comparison (2026) : Apr 14, 2026 · Competition analysis of Cmb.Tech NV (CMBT). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NYSE/CMBT/competition)
+- CMB.TECH NV : Comparaison Sectorielle (Pétrole et gaz ... : Comparaison sectorielle CMB.TECH NV Pétrole et gaz - services de transport - Autres (Energie) - Performances sectorielles CMBT:NYSE (https://www.zonebourse.com/cours/action/CMB-TECH-NV-22148861/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - CMB.TECH  CMB.TECH annual and financial reports : Aug 28, 2025 · On this page, you can find all CMB.TECH annual and financial (half) year reports. Stay updated with our latest corporate information! (https://cmb.tech/investors/financial-information/annual-financial-reports)
-- CMB.TECH : comptes, chiffre d'affaires, résultat net et bilan : Dec 9, 2026 · Retrouvez les comptes consolidés U.S. GAAP de CMB.TECH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cmb-tech-BE0003816338-comptes.html)
-- Financial Report 2024 - cmb.tech : CMB.TECH NV is a diversified and cleantech maritime group. CMB.TECH NV builds, owns, operates and designs large marine and industrial applications that run on dual fuel diesel-hydrogen and diesel-ammonia engines and monofuel hydrogen engines. (https://cmb.tech/public/242460_CMBTECH_FR_EN_Interactive.pdf)
-- Résultats entreprise CMB.TECH, chiffre d'affaires (CA) et ... : Consultez les données financières de CMB.TECH CMBT NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/CMBT/)
+- CMB.TECH : comptes, chiffre d'affaires, résultat net et bilan : 3 days ago · Retrouvez les comptes consolidés U.S. GAAP de CMB.TECH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cmb-tech-BE0003816338-comptes.html)
+- Financial Report 2025 - cmb.tech : Following the acquisition of CMB.TECH Enterprises in February 2024, the markets in which the Group operates have expanded. Consequently, the Group has decided to update its segment reporting to reflect these changes. (https://cmb.tech/public/Financial-Report-2025-EN_interactief.pdf)
+- CMB.TECH Nv Financial Statements 2016-2026  CMBT - Macrotrends : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for CMB.TECH Nv (CMBT). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/CMBT/cmbtech-nv/financial-statements)

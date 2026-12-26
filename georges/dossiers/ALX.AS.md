@@ -1,6 +1,6 @@
 # Alumexx N.V. (ALX.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 71
 - Devise : EUR
-- Capitalisation : 16,033,167
-- Cours / valeur comptable : 3.2238805
+- Capitalisation : 15,884,711
+- Cours / valeur comptable : 3.19403
 - Marge nette : -2.0%
 - Marge opérationnelle : 2.1%
 - ROE : -14.7%
@@ -19,7 +19,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.452
 - Plus haut 52 sem. : 1.59
-- Plus bas 52 sem. : 1.08
+- Plus bas 52 sem. : 1.04
 
 ## Activité (Yahoo Finance)
 
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | -13.6% | 13.1% | 5.1% | 8.7% |
 | Croissance du CA | 2.5% | 12.9% | 329.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Alumexx N.V. : Performances sectorielles - Aluminium- Autres : Comparaison sectorielle Alumexx N.V. Aluminium- Autres (Matériaux de base) - Performances sectorielles NE8F: (https://www.zonebourse.com/cours/action/ALUMEXX-N-V-50918783/secteur/)
-- Compare ALUMEXX N.V. (NE8F) vs. Competitors - TipRanks : Find ALUMEXX N.V. Stock competitors. Compare other Stocks that are similar to NE8F in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:ne8f/similar-stocks)
-- Alumexx N.V. : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Alumexx N.V. Aluminium- Autres (Matériaux de base) - Performances sectorielles NE8F:FRA (https://www.zonebourse.com/cours/action/ALUMEXX-N-V-119661001/secteur-finances/)
-- Alumexx NV, ALX:AEX profile - FT.com - Financial Times : 21 hours ago · Alumexx NV (ALX:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALX:AEX)
+- Alumexx N.V.: Actionnaires Dirigeants et Profil Société  ALX  NL0012194724  Zonebourse : La société cible les marchés industriel, semi-professionnel et du bricolage. Alumexx est spécialisé dans la production et la distribution… 
+- Alumexx N.V. (Other Aluminum ) : Dividend & yield comparisons : Sector comparison Alumexx N.V. Other Aluminum (Basic Materials) - Sector performance ALMX.F: 
+- Alumexx NV, ALX:AEX profile - FT.com : Alumexx NV, formerly Phelix NV, is a manufacturer of aluminum equipment for working at height, based in the Netherlands. 
+- Alumexx N : Jaarverslag 2024  MarketScreener : May 27, 2025 - Alumexx N.V. signed a letter of intent to acquire an unknown majority stake in DeSteigerConcurrent. · Dec. 08 · CI 
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Alumexx : chiffre d'affaires, résultat ... : Dec 4, 2026 · Retrouvez les comptes consolidés IFRS d'Alumexx : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/alumexx-n-v-NL0012194724-comptes.html)
-- YOUR NEXT LEVEL SUPPORT - alumexx-nv.nl : The Company comprises of three business locations Alumexx North (Krommenie), Alumexx Mid (Rotterdam) and Alumexx South (Etten-Leur) and has a sales office in Hardenberg. (https://www.alumexx-nv.nl/wp-content/uploads/2026/04/Complete-jaarverslag-Alumexx-2025-final.pdf)
+- YOUR NEXT LEVEL SUPPORT - alumexx-nv.nl : Alumexx N.V. ("Alumexx, or the “Company") is a Dutch company with its headquarters in Etten-Leur. The Company became listed in 2018, as carve-out from the aluminum ladder and scaffolding company ASC Group (Etten-Leur, 1991), which had a focus on larg (https://www.alumexx-nv.nl/wp-content/uploads/2026/04/Complete-jaarverslag-Alumexx-2025-final.pdf)
 - Alumexx N.V. 2026 filings — annual reports & disclosures : All 8 regulatory filings released by Alumexx N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/alumexx-nv/2026/)
-- Résultats entreprise ALUMEXX, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 23/11 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAALX/)
+- Alumexx N.V. publie ses résultats annuels pour l'exercice ... : Apr 28, 2026 · Alumexx N.V. a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 40,13... (https://www.zonebourse.com/actualite-bourse/alumexx-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5ddadc8bf725)

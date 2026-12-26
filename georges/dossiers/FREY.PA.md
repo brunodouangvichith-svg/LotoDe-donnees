@@ -1,6 +1,6 @@
 # Frey SA (FREY.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -18,7 +18,7 @@
 - ROE : 11.3%
 - Dette / capitaux propres (%) : 150.296
 - Liquidité générale : 1.923
-- Rendement du dividende (%) : 5.88
+- Rendement du dividende (%) : 5.85
 - Bêta : 0.037
 - Plus haut 52 sem. : 36.6
 - Plus bas 52 sem. : 29.2
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 7.3% | 3.8% | 1.8% | 13.1% |
 | Croissance du CA | 20.9% | 28.8% | 19.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Simply Wall St. · Frey (ENXTPA:FREY) Stock Could Be Undervalued Based On Future Cash Flow
@@ -64,11 +68,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FREY: Actionnaires Dirigeants et Profil Société  FREY ... : 2 days ago · Développeur, investisseur et gestionnaire, FREY est une foncière spécialisée dans le développement et l'exploitation de centres commerciaux de plein air en Europe. (https://www.zonebourse.com/cours/action/FREY-2320963/societe/)
+- Frey SA, FREY:PAR profile - FT.com - Financial Times : 2 days ago · Frey SA, (formerly Immobiliere Frey SA), is a France-based company engaged in the real estate investment activities. The Company specializes mainly in the retail parks and operates as... (https://markets.ft.com/data/equities/tearsheet/profile?s=FREY:PAR)
+- Aperçu financier de Frey SA (FREY.PA) - CompaniesMarketCap.com : Frey SA est une foncière française basée à Bezannes, près de Reims. Elle développe, détient et exploite des centres commerciaux à ciel ouvert et des retail parks en Europe. Elle détient et gère aussi des villages de marques, dont Designer Outlet Berl (https://companiesmarketcap.com/fr/frey-sa/apercu/)
+- Frey : secteur d’activité, comparables et performances ...FREY: Shareholders Board Members Managers and Company Profile  : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 2 days ago · Developer, investor and manager, FREY is a real (https://www.abcbourse.com/marches/secteur/FREYp)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Frey : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Frey : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/frey-FR0010588079-comptes.html)
+- Comptes et résultats Frey : chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Frey : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/frey-FR0010588079-comptes.html)
 - RÉSULTATS ANNUELS 2025 FREY : une plateforme pan-européenne ... : res d’affaires des commerçants dans les centres FREY ont progressé de +2,0 % en 2025. A noter une nouvelle fois, les excellentes performances des centres FREY de la péninsul (https://freygroup.com/app/uploads/2026/03/frey-resultats-annuels-2025-cp.pdf)
 - Résultats entreprise FREY, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FREY FREY Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFREY/)
 - Société FREY (398248591) : Chiffre d'affaires, statuts ... : FREY à BEZANNES (51430) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/frey-398248591)

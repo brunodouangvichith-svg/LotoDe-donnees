@@ -1,6 +1,6 @@
 # B&C Speakers S.p.A. (BEC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 383
 - Devise : EUR
-- Capitalisation : 112,727,888
-- PER (12 mois) : 12.9375
-- PER (prévu) : 10.35
-- Cours / valeur comptable : 2.1300678
+- Capitalisation : 113,817,040
+- PER (12 mois) : 13.0625
+- PER (prévu) : 10.45
+- Cours / valeur comptable : 2.150648
 - Marge nette : 9.7%
 - Marge opérationnelle : 13.6%
 - ROE : 16.1%
 - Dette / capitaux propres (%) : 44.357
 - Liquidité générale : 3.666
-- Rendement du dividende (%) : 6.8
+- Rendement du dividende (%) : 6.7
 - Bêta : 0.42
 - Plus haut 52 sem. : 15.5
 - Plus bas 52 sem. : 9.98
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 18.6% | 32.2% | 30.3% | 33.4% |
 | Croissance du CA | -1.3% | 6.8% | 14.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 47 | n/d | 99 |
+| Résultat opérationnel | 2 | 3 | 5 | 2 |
+| Résultat net | 2 | 3 | 3 | 1 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-20 · Simply Wall St. · European Dividend Stocks To Consider In May 2026
@@ -64,14 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Stock Information - B&C Speakers : Since 1946, B&C Speakers has been one of largest and most prestigious professional loudspeaker transducer manufacturers in the world. In addition to designing and distributing components under the B&C brand name, they also supply OEM components to ma (https://www.bcspeakers.com/en/investor-center)
+- Financial Reports - B&C Speakers : en es B&C Speakers © 2026 P.iva/vat 01398890481 Products About B&C Product Overview Resources Distributors News & Press Support Contacts Investor center Work With Us Social Responsibility MyWhistleblowing Privacy Policy (https://www.bcspeakers.com/en/investor-center/financial-reports)
 - B&C Speakers S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle B&C Speakers S.p.A. Périphériques informatiques (Technologie) - Performances sectorielles BECm: (https://www.zonebourse.com/cours/action/B-C-SPEAKERS-S-P-A-111965113/secteur-notations/)
-- BEC  B&C Speakers S.p.A. Stock Overview (Italy: Milan ... : May 4, 2026 · Complete B&C Speakers S.p.A. stock information by Barron's. View real-time BEC stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/bec?countrycode=it)
+- B&C Speakers S.p.A.: Shareholders Board Members Managers and ... : Dec 31, 1994 · B&C Speakers SpA is an Italy-based company primarily engaged in the manufacture of audio equipment. The Company is focused on design, production, distribution and marketing of professional loudspeakers. (https://www.marketscreener.com/quote/stock/B-C-SPEAKERS-S-P-A-286463/company/)
 - B&C Speakers S.p.A. Fundamental Company Report Including ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, B&C Speakers S.p.A. annual and quarterly forecasts made by stock market experts. The report also enables direct comparison to be made between B&C Speakers S.p (https://www.researchandmarkets.com/reports/4096506/bandc-speakers-s-p-a-fundamental-company-report)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - B&C Speakers : Dec 30, 2025 · 2014-12-30 B&C Speakers S.p.A. Relazione finanziaria annuale separata e consolidata (anno 2014) 2014-12-30 B&C Speakers Group - 2014 Separate and ConsolidatedFinancial Statements 2014-11-13 Resoconto intermedio di gestione al 30 Settem (https://www.bcspeakers.com/en/investor-center/financial-reports)
-- B&C Speakers S.p.A. publie ses résultats annuels pour l ... : Mar 19, 2026 · B&C Speakers S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 99,11 ... (https://www.zonebourse.com/actualite-bourse/b-c-speakers-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dfdc88f32c)
-- B&C Speakers S.p.A.: Financial Data Forecasts Estimates and ... : 5 hours ago · B&C Speakers S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for B&C Speakers S.p.A. Stock  BEC  IT0001268561 (https://www.marketscreener.com/quote/stock/B-C-SPEAKERS-S-P-A-286463/finances/)
-- B&C Speakers S p A : Separate and consolidated financial ... : May 13, 2026 · B&C Speakers Group Annual Financial Report at 31 December 2025 Prepared in compliance with International Financial Reporting Standards approved by the European Union B&C Speakers S.p.A. Via... (https://www.marketscreener.com/news/b-c-speakers-s-p-a-separate-and-consolidated-financial-statements-at-31-december-2025-ce7f5bdcd88dfe24)
+- recherche indisponible (No results found.)
