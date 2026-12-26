@@ -80,6 +80,10 @@ ajoute("/api/gains", lambda: json.loads((SORTIE.parent / "historique_site" / "ga
 if (SORTIE.parent / "historique_site" / "turf.json").exists():
     ajoute("/api/turf", lambda: json.loads((SORTIE.parent / "historique_site" / "turf.json").read_text(encoding="utf-8")))
 
+# Pronostics de presse du Quinté (presse_turf.py).
+if (SORTIE.parent / "historique_site" / "presse.json").exists():
+    ajoute("/api/presse", lambda: json.loads((SORTIE.parent / "historique_site" / "presse.json").read_text(encoding="utf-8")))
+
 # Prochains Quinté (prochaine.py).
 if (SORTIE.parent / "historique_site" / "prochaine.json").exists():
     ajoute("/api/prochaine", lambda: json.loads((SORTIE.parent / "historique_site" / "prochaine.json").read_text(encoding="utf-8")))
