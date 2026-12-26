@@ -1,6 +1,6 @@
 # AFYREN SAS (ALAFY.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 149
 - Devise : EUR
-- Capitalisation : 93,864,136
-- PER (prévu) : -4.6555557
-- Cours / valeur comptable : 1.1096399
+- Capitalisation : 90,951,880
+- PER (prévu) : -4.544742
+- Cours / valeur comptable : 1.0752119
 - Marge nette : -200.7%
 - Marge opérationnelle : -538.3%
 - ROE : -8.5%
@@ -54,6 +54,12 @@ Ratios calculés :
 | ROE | -23.1% | -18.5% | -15.5% | -13.0% |
 | Croissance du CA | -20.6% | -15.3% | -2.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-31
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-01 · Simply Wall St. · European Penny Stocks To Watch In June 2026
@@ -61,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- AFYREN SA, ALAFY:PAR profile - FT.com - Financial Times : 3 days ago · AFYREN SA (ALAFY:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALAFY:PAR)
+- RAPPORT FINANCIER ANNUEL 2023 - afyren.com : Mis à part l’acide acétique (avec les offres existantes de Lenzing, Jubilant Ingrevia, Godavari Biorefineries, SEKAB), il n’existe pas aujourd’hui d’acteurs du secteur des acides carboxyliques biosourcés en mesure de concurrencer directement AFYREN e (https://afyren.com/wp-content/uploads/12.-Rapport-Annuel-Financier-AFYREN-2023-VF_compressed.pdf)
+- AFYREN: Actionnaires Dirigeants et Profil Société  ALAFY ... : 3 days ago · AFYREN: Présentation de la société AFYREN, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/AFYREN-126986323/societe/)
+- AFYREN SAS (ENXTPA:ALAFY) Stock Forecast & Analyst ...Société AFYREN (750830457) à CLERMONT-FERRAND (63100).Résultats :  : Dec 7, 2026 · Discover AFYREN SAS' earnings and revenue growth rates, forecasts, and the latest analyst predictions while comparing them to its industry peers. Accédez à une synthèse de toutes les informations en notre possession pour cette entrepris (https://simplywall.st/stocks/fr/materials/epa-alafy/afyren-sas-shares/future)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Afyren publie ses résultats financiers annuels 2025 : March 31, 2026 - Le chiffre d'affaires de la société mère s'élève à 2,3 M€ en 2025, constitué uniquement des prestations de services à sa filiale… 
+- AFYREN publie ses résultats financiers annuels 2025 et annonce le rachat à 100% de sa bioraffinerie AFYREN NEOXY : March 31, 2026 - Le chiffre d’affaires de la société mère AFYREN s’élève à 2,3 M€ en 2025, constitué uniquement des prestations de services à sa filiale… 
+- COMMUNIQUE DE PRESSE Page 1 sur 9 • Usine AFYREN NEOXY : production et : March 31, 2026 - Compte de résultat simplifié (k€)  12/2025  12/2024  Var. ... Le chiffre d’affaires de la société mère AFYREN s’élève à 2,3 M€ en 2025, constitué uniquement des prestations… 
+- AFYREN publie ses résultats financiers annuels 2025 et annonce le rachat à 100% de sa bioraffinerie AFYREN NEOXY : March 31, 2026 - Le chiffre d’affaires de la société mère AFYREN s’élève à 2,3 M€ en 2025, constitué uniquement des prestations de services à sa filiale… 

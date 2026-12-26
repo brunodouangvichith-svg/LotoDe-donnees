@@ -1,6 +1,6 @@
 # Galp Energia, SGPS, S.A. (GALP.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Portugal
 - Effectif : 6,886
 - Devise : EUR
-- Capitalisation : 13,725,996,032
-- PER (12 mois) : 13.468085
-- PER (prévu) : 7.8918166
-- Cours / valeur comptable : 2.9310079
+- Capitalisation : 13,758,522,368
+- PER (12 mois) : 13.5
+- PER (prévu) : 7.9105177
+- Cours / valeur comptable : 2.9379532
 - Marge nette : 4.3%
 - Marge opérationnelle : 14.6%
 - ROE : 24.6%
 - Dette / capitaux propres (%) : 84.08
 - Liquidité générale : 1.403
-- Rendement du dividende (%) : 3.76
+- Rendement du dividende (%) : 3.57
 - Bêta : -0.021
 - Plus haut 52 sem. : 23.18
 - Plus bas 52 sem. : 14.205
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 25.3% | 22.2% | 28.2% | 35.4% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | 1,158 | 1,208 | 738 | 440 |
+| Résultat net | 201 | 762 | -111 | 179 |
+
+Prochaine publication de résultats : 2027-03-01
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-16 · Zacks · BP Streamlines Portfolio With $3.6B U.K. North Sea Business Sale
@@ -68,13 +77,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Galp Energia Sgps (GALP) Comparaison des Concurrents Déclarés ... : Galp Energia Sgps (GALP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/galp-energia-sgps-GALP/concurrents)
-- Galp Energia SA (PK) (GLPEY) Comparaison des Concurrents ... : Nov 18, 2026 · Galp Energia SA (PK) (GLPEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GLPEY/concurrents)
-- Galp Energia Sgps (GALP) Publicly Disclosed Competitors ... : Galp Energia Sgps (GALP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/GALP/competitors)
+- Galp Energia Sgps (GALP) Publicly Disclosed Competitors ... : 2 days ago · Galp Energia Sgps (GALP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/GALP/competitors)
 - Galp Energia, SGPS, S.A. : Comparaison Sectorielle (Pétrole ... : Sep 18, 2026 · Comparaison sectorielle Galp Energia, SGPS, S.A. Pétrole et gaz - compagnies intégrées (Energie) - Performances sectorielles 0B67: (https://www.zonebourse.com/cours/action/GALP-ENERGIA-SGPS-S-A-16417875/secteur-consensus/)
+- Galp Energia SA (PK) (GLPEY) Comparaison des Concurrents ... : Nov 18, 2026 · Galp Energia SA (PK) (GLPEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GLPEY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Galp Energia : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Galp Energia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/galp-energia-nom-PTGAL0AM0009-comptes.html)
+- Investors - Information to investors  Galp - Galp Energia : Oct 26, 2026 · Galp has published its reports since 2006. View the most recent annual report. The latest quarterly results are available for you to view, as well as its support material. Read the presentation we have prepared for investors and get to (https://www.galp.com/corp/en/investors)
+- Comptes et résultats Galp Energia : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Galp Energia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/galp-energia-nom-PTGAL0AM0009-comptes.html)
 - Galp Energia - Annual Reports - CompaniesMarketCap.com : Galp Energia, SGPS, S.A. is a Portuguese energy company based in Lisbon. It produces oil and gas, mainly in Brazil's pre-salt fields. It runs the Sines refinery and service stations in Portugal and Spain. It also trades gas and power. It owns solar p (https://companiesmarketcap.com/galp-energia/annual-reports/)
-- Galp Energia SGPS SA Financial Statements 2016-2026  GLPEY : Dec 31, 2025 · Galp Energia SGPS SA is an energy company engaged in the exploration and production of oil and natural gas. It is also engaged in refining and marketing of oil products, natural gas marketing and sales and power generation. Galp Energi (https://www.macrotrends.net/stocks/charts/GLPEY/galp-energia-sgps-sa/financial-statements)
 - Galp Energia SGPS (GALP.LS) Annual Report : Nov 27, 2026 · Galp Energia SGPS (GALP.LS) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/galp-ls/annual-report/)

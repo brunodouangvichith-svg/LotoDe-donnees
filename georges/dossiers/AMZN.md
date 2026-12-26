@@ -1,6 +1,6 @@
 # Amazon.com, Inc. (AMZN)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 1,638,000
 - Devise : USD
-- Capitalisation : 2,950,148,390,912
-- PER (12 mois) : 22.055779
-- PER (prévu) : 24.95849
-- Cours / valeur comptable : 4.806984
+- Capitalisation : 2,965,070,413,824
+- PER (12 mois) : 22.16734
+- PER (prévu) : 25.084734
+- Cours / valeur comptable : 4.8312984
 - Marge nette : 16.9%
 - Marge opérationnelle : 13.1%
 - ROE : 27.4%
@@ -57,24 +57,35 @@ Ratios calculés :
 | ROE | 18.9% | 20.7% | 15.1% | -1.9% |
 | Croissance du CA | 12.4% | 11.0% | 11.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 201,944 | 200,606 | 181,519 | 213,386 |
+| Résultat opérationnel | 28,076 | n/d | 23,852 | 24,977 |
+| Résultat net | 20,685 | n/d | 30,255 | 21,192 |
+| Croissance du CA sur un an | 12.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · Yahoo Finance · Majority of investors see an AI capex cliff by 2028, Barclays survey shows
-- 2026-12-22 · Yahoo Finance Video · Major US grid provider warns of power outages to come: What to know
-- 2026-12-22 · Yahoo Finance · Big Tech's AI spending kept growing this year: Chart
-- 2026-12-21 · Yahoo Finance · Amazon's nuclear deal lights up Vistra and X-Energy stocks
-- 2026-12-22 · Reuters · SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket
+- 2026-12-26 · Simply Wall St. · Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?
+- 2026-12-26 · TIKR · UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?
+- 2026-12-26 · 24/7 Wall St. · The Calculator Company Is Beating Every Magnificent Seven Stock in 2026
+- 2026-12-26 · 24/7 Wall St. · Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined
+- 2026-12-26 · TIKR · SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse Amazon.com, Inc. de la part de marché pour novembre 2026 : Consultez les performances de Amazon.com, Inc. pendant novembre 2026, analysez l'état des actions Amazon.com, Inc. et la situation financière, découvrez les principaux concurrents de Amazon.com, Inc., les présences numériques et plus encore - Cliquez (https://www.similarweb.com/fr/company/amazon.com/)
-- Who Are Amazon's (AMZN) Main Competitors? - InvestopediaAmazon Com Inc Competitors: Market Share & Financial ...Top Amaz : Jan 13, 2026 · Learn about companies that Amazon competes with—including Google, Alibaba Group, Walmart, and Target—in each of its different revenue segments. 1 day ago · Amazon Com Inc's Competitiveness A competitive positioning analysis and financi (https://www.investopedia.com/ask/answers/120314/who-are-amazons-amzn-main-competitors.asp)
-- Amazon Com Inc Competitors: Market Share & Financial ... : 1 day ago · Amazon Com Inc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Amazon Com Inc (AMZN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, pl (https://csimarket.com/stocks/AMZN-Competitors)
-- Top Amazon.com (AMZN) Competitors 2026  MarketBeat : 21 hours ago · Is Amazon.com (NASDAQ:AMZN) the best stock in the Broadline Retail industry? Compare AMZN to competitors like TSLA and BABA with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/AMZN/competitors-and-alternatives/)
+- Who Are Amazon's (AMZN) Main Competitors? - InvestopediaAmazon Com Inc Competitors: Market Share & Financial ...Les 5 pr : Jan 13, 2026 · Learn about companies that Amazon competes with—including Google, Alibaba Group, Walmart, and Target—in each of its different revenue segments. 21 hours ago · Amazon Com Inc's Competitiveness A competitive positioning analysis and fina (https://www.investopedia.com/ask/answers/120314/who-are-amazons-amzn-main-competitors.asp)
+- Amazon Com Inc Competitors: Market Share & Financial ... : 21 hours ago · Amazon Com Inc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Amazon Com Inc (AMZN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, (https://csimarket.com/stocks/AMZN-Competitors)
+- Les 5 principaux concurrents d'Amazon en 2026 Rapport basé ... : Dec 22, 2025 · Comme vous pouvez le constater, selon l'analyse SEO de Semrush, Amazon est en concurrence avec Walmart, eBay, Etsy et Target (ignorons les plateformes de médias sociaux et Wikipedia, qui restent en dehors du secteur des marchés en lign (https://brand24.com/blog/fr/concurrents-damazon/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats entreprise AMAZON.COM, chiffre d'affaires (CA) et ... : Consultez les données financières de AMAZON.COM AMZN NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/AMZN/)
+- Amazon.com, Inc.: Agenda Calendrier Financier et Publications ... : Nov 26, 2026 · Amazon.com, Inc.: Agenda, historique des publications de résultats et attentes des analystes pour la société Amazon.com, Inc.  Nasdaq (https://www.zonebourse.com/cours/action/AMAZON-COM-INC-12864605/agenda/)
 - Résultats de Amazon.com - Investing.com : Oct 28, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Amazon.com (AMZN). (https://fr.investing.com/equities/amazon-com-inc-earnings)
 - Chiffre d'affaires et résultat Amazon.com, comptes détaillés ... : Consultez les comptes détaillés de la société Amazon.com. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/amazon-com-US0231351067,US.html)
-- Compte de résultat Amazon.com, Inc. (AMZN) - Yahoo Finance : Obtenez le compte de résultat trimestriel/annuel détaillé de Amazon.com, Inc. (AMZN). Découvrez le chiffre d’affaires, le coût d’exploitation, ainsi que les bénéfices ou les pertes... (https://fr.finance.yahoo.com/quote/AMZN/financials/)

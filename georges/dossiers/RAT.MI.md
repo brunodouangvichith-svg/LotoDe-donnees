@@ -1,6 +1,6 @@
 # Ratti S.p.A. (RAT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,24 +54,28 @@ Ratios calculés :
 | ROE | -16.8% | -0.7% | -3.1% | 4.2% |
 | Croissance du CA | -9.7% | -7.2% | 4.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Ratti S.p.A.: Actionnaires Dirigeants et Profil Société  RAT ... : Aug 11, 2010 · Ratti SpA SB est une société italienne active dans le secteur textile. La société se consacre principalement à la conception, à la fabrication et à la commercialisation de tissus destinés à... (https://www.zonebourse.com/cours/action/RATTI-S-P-A-76254/societe/)
 - Investors - Ratti SpA Società Benefit : In the investors section you can find all regulated and corporate information of the Ratti Group. (https://ratti.it/en/investors/)
+- Ratti SpA SB, RAT:MIL profile - FT.com - Financial Times : 3 days ago · Ratti SpA SB is an Italy-based company engaged in the textile industry. The Company is primarily focused on design, manufacturing and marketing of fabrics for clothing and upholstery. (https://markets.ft.com/data/equities/tearsheet/profile?s=RAT:MIL)
+- Ratti S.p.A. : Performances sectorielles - Vêtement de luxe : Comparaison sectorielle Ratti S.p.A. Vêtement de luxe (Consommation cyclique) - Performances sectorielles RAT:BIT (https://www.zonebourse.com/cours/action/RATTI-S-P-A-76254/secteur/)
 - Analyse CRA-Carlo Ratti Associati de la part de marché pour ... : Voir les performances de CRA-Carlo Ratti Associati en août 2026, analyser l'état des actions et la situation financière de CRA-Carlo Ratti Associati, découvrir les principaux concurrents de CRA-Carlo Ratti Associati, son empreinte numérique et bien p (https://www.similarweb.com/fr/company/carlorattiassociati.com/)
-- Home EN - Ratti SpA Società Benefit : Ratti uses creative flair, advanced technologies and heritage to create printed, plain, yarn-dyed and jacquard fabrics and accessories. (https://ratti.it/en/)
 
 ## Recherche web : résultats et perspectives
 
 - Ratti S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 19, 2026 · Ratti S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/ratti-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8df8ef720)
 - Investors - Ratti SpA Società Benefit : In the investors section you can find all regulated and corporate information of the Ratti Group. (https://ratti.it/en/investors/)
-- Ratti Annual Report 2025 : Apr 8, 2026 · Il presente documento costituisce copia, in formato PDF, della Relazione Finanziaria Annuale del Gruppo Ratti al 31 dicembre 2025. (https://financialfilings.com/filings/ratti/annual-report/2026/33839267/)
+- Ratti -Annual Report 2025 - financialfilings.com : Apr 8, 2026 · Il presente documento costituisce copia, in formato PDF, della Relazione Finanziaria Annuale del Gruppo Ratti al 31 dicembre 2025. (https://financialfilings.com/filings/ratti/annual-report/2026/33839267/)
 - Ratti 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 29 regulatory filings released by Ratti in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ratti/2026/)

@@ -1,6 +1,6 @@
 # VIEL & Cie, société anonyme (VIL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : France
 - Effectif : 2,600
 - Devise : EUR
-- Capitalisation : 1,393,673,216
-- PER (12 mois) : 10.465116
-- PER (prévu) : 46.875
-- Cours / valeur comptable : 2.2708921
+- Capitalisation : 1,430,837,888
+- PER (12 mois) : 10.744185
+- PER (prévu) : 48.125
+- Cours / valeur comptable : 2.3314493
 - Marge nette : 10.4%
 - Marge opérationnelle : 13.8%
 - ROE : 25.3%
 - Dette / capitaux propres (%) : 60.054
 - Liquidité générale : 1.272
-- Rendement du dividende (%) : 2.45
+- Rendement du dividende (%) : 2.34
 - Bêta : 0.401
-- Plus haut 52 sem. : 22.85
+- Plus haut 52 sem. : 23.1
 - Plus bas 52 sem. : 14.1
 
 ## Activité (Yahoo Finance)
@@ -57,24 +57,25 @@ Ratios calculés :
 | ROE | 21.6% | 21.8% | 20.7% | 16.7% |
 | Croissance du CA | 7.4% | 9.4% | 8.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Viel & Cie — Wikipédia : Viel & Cie est une entreprise de type holding dont les participations se concentrent sur le secteur financier. Elle a des participations dans la Compagnie Financière Tradition (CFT), Bourse Direct ainsi que Swiss Life Banque Privée. (https://fr.wikipedia.org/wiki/Viel_&_Cie)
-- VIEL & Cie, société anonyme - Investing.com : Aug 25, 2026 · Le Capitalisation actuel de VIEL & Cie, société anonyme est de 1,19 B. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de VIC à ses concurrents. (https://fr.investing.com/pro/BST:VIC/explorer/marketcap)
-- Viel et Cie SA (VIL) Capitalisation - Investing.com : Le capitalisation de Viel et Cie est de 1,075 milliards Capitalisation de Viel et Cie SA par rapport à ses concurrents Masquer ce widget Nous avons identifié les entreprises suivantes comme étant similaires à Viel et Cie SA car elles opèrent dans une (https://fr.investing.com/pro/ENXTPA:VIL/explorer/marketcap)
-- VIELF VIEL & Cie, société anonyme Related Analysis : Find VIEL & Cie, société anonyme (VIELF) competitor stock analysis of one or more other companies within the same industry. (https://seekingalpha.com/symbol/VIELF/related-analysis)
+- VIEL & Cie, société anonyme - Investing.com : Aug 25, 2026 · La section suivante rassemble les informations en termes de Capitalisation pour VIEL & Cie, société anonyme : Nous avons identifié les entreprises suivantes comme étant similaires à VIEL... (https://fr.investing.com/pro/BST:VIC/explorer/marketcap)
+- Viel et Cie SA (VIL) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Viel et Cie SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/ENXTPA:VIL/explorer/marketcap)
+- Viel & Cie: Shareholders Board Members Managers and Company ... : May 18, 1999 · Viel & Cie is an investment company specializing in acquiring long-term shares in companies operating in the finance sector. Net sales break down by sector of activity as follows: (https://www.marketscreener.com/quote/stock/VIEL-CIE-4790/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffre d'affaires et résultat Viel et Cie, comptes détaillés ... : Consultez les comptes détaillés de la société Viel et Cie. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/viel-et-cie-FR0000050049,FR.html)
-- Investor relations – VIEL & cie : Find investor relations information about VIEL & cie, a French investment company focusing on long-term investments in the financial sector. (https://www.viel.com/en/investor-relations/)
-- Comptes et résultats Viel et Compagnie : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Viel et Compagnie : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/viel-et-compagnie-FR0000050049-comptes.html)
-- Viel & Cie : Rapport annuel 2025 17.39 MB  Zonebourse : May 19, 2026 · 20 25 RAPPORT ANNUEL SOMMAIRE 1 CHIFFRES CLÉS 06  07 RAPPORT DE GESTION 2025 08  169 2COMPTES CONSOLIDÉS 2025 170  247 1.1 ACTIVITÉS 2025 10 (https://www.zonebourse.com/actualite-bourse/viel-cie-rapport-annuel-2025-17-39-mb-ce7f5adbda8efe2d)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

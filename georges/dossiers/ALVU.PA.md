@@ -1,6 +1,6 @@
 # Vente-Unique.com SA (ALVU.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 435
 - Devise : EUR
-- Capitalisation : 158,302,032
-- PER (12 mois) : 19.011627
-- PER (prévu) : 13.568464
-- Cours / valeur comptable : 3.5404937
+- Capitalisation : 158,786,128
+- PER (12 mois) : 19.069767
+- PER (prévu) : 13.609958
+- Cours / valeur comptable : 3.5513208
 - Marge nette : 3.8%
 - Marge opérationnelle : 5.6%
 - ROE : 19.0%
 - Dette / capitaux propres (%) : 66.988
 - Liquidité générale : 1.262
-- Rendement du dividende (%) : 3.02
+- Rendement du dividende (%) : 3.05
 - Bêta : 0.949
 - Plus haut 52 sem. : 18.95
 - Plus bas 52 sem. : 13.0
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 17.4% | 17.9% | 18.8% | 8.0% |
 | Croissance du CA | 12.5% | 10.1% | 13.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-26 · Simply Wall St. · 3 Euro Area Consumer Discretionary Stocks Retail Investors Are Watching on Inflation Signals
@@ -70,6 +74,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Vente-unique.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Vente-unique.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/vente-unique-com-FR0010766667-comptes.html)
-- Société VENTE-UNIQUE.COM : Chiffre d'affaires, statuts ... : Vente sous toutes formes de tout objet et de toute prestation. Toutes operations de toute nature s'y rapportant directement ou indirectement. (https://www.pappers.fr/entreprise/vente-uniquecom-484922778)
 - Résultats annuels de Vente-Unique: l’insolente réussite du ... : De quoi finir l’année 2025-2026 avec un chiffre d’affaires de 243,1 millions d’euros, en hausse de 21 %, quand le volume d’affaires s’établit, lui, à 348,7 millions d’euros, en progression ... (https://www.lsa-conso.fr/marches/meuble-et-deco/resultats-annuels-de-vente-unique-linsolente-reussite-du-specialiste-du-meuble-decryptee-dans-un-marche-morose.DKK3YUF33VH7XEQ2ZZRZW2Z36I.html)
-- Résultats entreprise VENTE UNIQUE.COM, chiffre d'affaires (CA ... : Consultez les données financières de VENTE UNIQUE.COM ALVU Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALVU/)
+- Société VENTE-UNIQUE.COM : Chiffre d'affaires, statuts ... : Vente sous toutes formes de tout objet et de toute prestation. Toutes operations de toute nature s'y rapportant directement ou indirectement. (https://www.pappers.fr/entreprise/vente-uniquecom-484922778)
+- Vente-Unique.com SA publie ses résultats annuels pour l ... : Jan 13, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 200,9 millions d'euros, contre 178,7 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/vente-unique-com-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-30-septembre-2025-ce7e58d9d08fff26)

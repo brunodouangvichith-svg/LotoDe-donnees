@@ -1,6 +1,6 @@
 # Skue Sparebank (SKUE.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 131
 - Devise : NOK
-- Capitalisation : 2,060,402,176
-- PER (12 mois) : 14.104033
-- PER (prévu) : 11.778989
-- Cours / valeur comptable : 0.52840304
+- Capitalisation : 2,022,840,576
+- PER (12 mois) : 13.846913
+- PER (prévu) : 11.130365
+- Cours / valeur comptable : 0.5187701
 - Marge nette : 42.0%
 - Marge opérationnelle : 53.7%
 - ROE : 8.9%
@@ -45,24 +45,30 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 7.5% | 10.5% | 9.1% | 8.5% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 84 | 108 | 66 | 69 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Skue Sparebank Compare against Competitors - Investing.com : Compare Skue Sparebank against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:SKUE/compare)
 - Skue Sparebank : Comparaison sectorielle par Notation ... : Comparaison sectorielle Skue Sparebank Banques commerciales (Services Financiers) - Performances sectorielles SKUE: (https://www.zonebourse.com/cours/action/SKUE-SPAREBANK-6500482/secteur-notations/)
 - Skue Sparebank : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Skue Sparebank Banques commerciales (Services Financiers) - Performances sectorielles SKUE: (https://www.zonebourse.com/cours/action/SKUE-SPAREBANK-6500482/secteur-consensus/)
-- Skue Sparebank (OSL:SKUE) Stock Price, Chart & NewsSkue Sparebank - 2025 Company Profile & Competitors - TracxnSkue Spar : 1 day ago · Get the latest Skue Sparebank (OSL:SKUE) stock price quote with financials, statistics, dividends, charts, historical data and more. Apr 20, 2025 · Skue Sparebank - About the company Skue Sparebank is a public company based in Nesbyen (No (https://stockanalysis.com/quote/osl/SKUE/)
+- Compare Skue Sparebank (SKUE) vs. Competitors - TipRanks : Find Skue Sparebank Stock competitors. Compare other Stocks that are similar to SKUE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:skue/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- Skue Sparebank 2026 filings — annual reports & disclosures : Aug 20, 2026 · All 208 regulatory filings released by Skue Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/skue-sparebank/2026/)
+- Skue Sparebank 2026 filings — annual reports & disclosures : Aug 20, 2026 · All 210 regulatory filings released by Skue Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/skue-sparebank/2026/)
+- Skue Sparebank Q3 2026 report and dividend  exday.no : Nov 4, 2026 · The Q3 2026 report from Skue Sparebank (SKUE) in short: the results, the dividend and the dividend plan, from the company's notice to Oslo Børs. (https://exday.no/en/stocks/SKUE/reports/)
 - Investorinformasjon fra Skue Sparebank : Se opptaket fra kapitalmarkedsdagen 5. november, der Skue Sparebank og Romerike Sparebank presenterte resultater for 3. kvartal og orienterte om det pågående arbeidet mellom bankene. (https://www.skuesparebank.no/ombanken/Investorinformasjon/)
-- Résultats de Skue Sparebank - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Skue Sparebank (SKUE). (https://fr.investing.com/equities/skue-sparebank-earnings)
-- Skue Sparebank Q3 2026 report and dividend  exday.no : The Q3 2026 report from Skue Sparebank (SKUE) in short: the results, the dividend and the dividend plan, from the company's notice to Oslo Børs. (https://exday.no/en/stocks/SKUE/reports/)
+- Skue Sparebank Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Skue Sparebank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/skue-sparebank/)

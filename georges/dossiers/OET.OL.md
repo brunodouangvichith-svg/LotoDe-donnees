@@ -1,6 +1,6 @@
 # Okeanis Eco Tankers Corp. (OET.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Greece
 - Effectif : 14
 - Devise : NOK
-- Capitalisation : 33,422,225,408
-- PER (12 mois) : 4.972697
-- PER (prévu) : 7.109798
-- Cours / valeur comptable : 3.6706884
+- Capitalisation : 33,812,672,512
+- PER (12 mois) : 5.030789
+- PER (prévu) : 7.1928563
+- Cours / valeur comptable : 3.7135704
 - Marge nette : 60.6%
 - Marge opérationnelle : 63.7%
 - ROE : 96.7%
 - Dette / capitaux propres (%) : 77.589
 - Liquidité générale : 2.854
-- Rendement du dividende (%) : 34.58
+- Rendement du dividende (%) : 31.82
 - Plus haut 52 sem. : 966.0
 - Plus bas 52 sem. : 321.0
 
@@ -55,24 +55,35 @@ Ratios calculés :
 | ROE | 21.5% | 26.5% | 35.6% | 20.0% |
 | Croissance du CA | -0.4% | -4.8% | 52.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 502 | 319 | 170 | 127 |
+| Résultat opérationnel | 306 | 239 | 98 | 69 |
+| Résultat net | 300 | 230 | 88 | 59 |
+| Croissance du CA sur un an | 453.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Zacks · Do Okeanis Eco Tankers' Fleet Upgrade Efforts Signal More Upside?
 - 2026-12-21 · Stocktwits · Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts
 - 2026-12-21 · CanadianMarkets.news · Eco Atlantic Oil & Gas Enters 2027 in Strongest Position in Company History, Highlighting Transformational Year and Future Opportunities (TSX-V:ECO)
 - 2026-12-19 · Investing.com · 7 Tanker Stocks to Watch in 2027
 - 2026-12-14 · Zacks · Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW
-- 2026-12-11 · Zacks · Why Is Okeanis Eco Tankers Corp. (ECO) Down 2.4% Since Last Earnings Report?
 
 ## Recherche web : secteur et parts de marché
 
-- Okeanis Eco Tankers (ECO) Competitors: Peer Stocks Compared : 4 days ago · Okeanis Eco Tankers trades at 4.7x earnings, against a median of 5.9x for the 11 of these companies with a P/E. By market cap, Okeanis Eco Tankers ranks 4th of the 13 companies on this page; Kirby (KEX) is the largest at $6.49B. (https://www.gngresearch.com/stock/ECO/competitors/)
-- Okeanis Eco Tankers Corp. (ECO) Stock Competitors & Similar ...Okeanis Eco Tankers Corp. : Comparaison Sectorielle de la : Okeanis Eco Tankers Corp. (ECO) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Okeanis Eco Tankers Corp. Pétroliers (Energie) - Perfor (https://seekingalpha.com/symbol/ECO/peers/comparison)
-- Okeanis Eco Tankers Corp. : Comparaison Sectorielle de la ... : Comparaison sectorielle Okeanis Eco Tankers Corp. Pétroliers (Energie) - Performances sectorielles ECO:NYSE (https://www.zonebourse.com/cours/action/OKEANIS-ECO-TANKERS-CORP-111314538/secteur-valorisation/)
-- Okeanis Eco Tankers Market share relative to its competitors ... : To get a more accurate picture of Okeanis Eco Tankers Corp's market divisions, geographic dispersion, segments, products, and services, visit Okeanis Eco Tankers Corp's Business Segment. The list includes publicly traded companies only. More informat (https://csimarket.com/stocks/competitionSEG2.php?code=ECO)
+- Okeanis Eco Tankers Market share relative to its competitors ... : Okeanis Eco Tankers 's Q4 2025 quarter and 12 months market share, relative to the ECO's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=ECO)
+- Okeanis Eco Tankers Corp. : Comparaison Sectorielle ... : Aug 24, 2026 · Comparaison sectorielle Okeanis Eco Tankers Corp. Pétroliers (Energie) - Performances sectorielles OETo: (https://www.zonebourse.com/cours/action/OKEANIS-ECO-TANKERS-CORP-111967814/secteur-consensus/)
+- OKEANIS ECO TANKERS : Okeanis Eco Tankers Corp. is a leading international tanker company providing seaborne transportation of crude oil and refined products. (https://www.okeanisecotankers.com/en)
+- Okeanis Eco Tankers Corp. : Comparaison Sectorielle ... : Comparaison sectorielle Okeanis Eco Tankers Corp. Pétroliers (Energie) - Performances sectorielles ECO:NYSE (https://www.zonebourse.com/cours/action/OKEANIS-ECO-TANKERS-CORP-111314538/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Reports - Okeanis Eco Tankers : Access Okeanis Eco Tankers annual reports, financial statements, and corporate performance updates. (https://www.okeanisecotankers.com/en/investors/press-releases/annual-report-28)
-- Okeanis Eco Tankers (ECO) Revenue 2016-2026 - Stock Analysis : 1 day ago · Okeanis Eco Tankers had revenue of $501.50M in the quarter ending September 30, 2026, with 453.52% growth. This brings the company's total for the last twelve months to $1.12B, up 219.35% year-over-year. In the year 2025, Okeanis Eco Tank (https://stockanalysis.com/stocks/eco/revenue/)
-- Okeanis Eco Tankers Corp. publie ses résultats pour le ... : Nov 11, 2026 · Okeanis Eco Tankers Corp. a publié ses résultats pour le troisième trimestre et les neuf mois clos le 30 septembre 2026. Au troisième trimestre, le chiffre d’affaires s’est établi à 501 ... (https://www.zonebourse.com/actualite-bourse/okeanis-eco-tankers-corp-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-ce785ed8da8bf225)
-- Okeanis Eco Tankers (ECO) Financials Overview - Stock Analysis : 6 hours ago · Financials overview for Okeanis Eco Tankers (ECO) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/eco/financials/)
+- Okeanis Eco Tankers Financial Statements 2022-2026  ECO : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for Okeanis Eco Tankers (ECO). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/ECO/okeanis-eco-tankers/financial-statements)
+- Okeanis Eco Tankers Corp. - The Wall Street Journal : 2 days ago · View the latest Okeanis Eco Tankers Corp. (ECO) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/eco/financials/income-statement/annual)
+- Okeanis Eco Tankers (ECO) Financial Statements & Ratios : 3 days ago · Okeanis Eco Tankers (ECO) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/eco/financials/)

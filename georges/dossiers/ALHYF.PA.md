@@ -1,6 +1,6 @@
 # LHYFE S.A. (ALHYF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,7 @@
 - Pays : France
 - Effectif : 126
 - Devise : EUR
-- Capitalisation : 86,656,672
+- Capitalisation : 103,531,672
 - PER (prévu) : -3.2432432
 - Cours / valeur comptable : 39.130432
 - Marge nette : 0.0%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | -234.2% | -40.5% | -32.7% | -19.3% |
 | Croissance du CA | 91.6% | 287.2% | 131.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -62,13 +66,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Lhyfe: the producer and supplier of renewable and green hydrogen : Lhyfe, one of the world’s pioneers in the production of green and renewable hydrogen. Discover our green hydrogen solutions. (https://www.lhyfe.com/)
-- Communiqués financiers - Lhyfe : Lhyfe et Messer, acteur mondial des gaz industriels, franchissent une étape majeure : contrat de 10 ans et investissement de Messer à hauteur de 30 % dans quatre sites de production d'hydrogène renouvelable développés et opérés par Lhyfe (https://fr.lhyfe.com/investisseurs/communiques-financiers/)
-- Lhyfe SA, ALHYF:PAR profile - FT.com - Financial Times : 21 hours ago · Use our equities screener to discover other potential opportunities. Lhyfe SA is a France-based public company which primarily involves in the production of 100% green hydrogen for mobility and... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHYF:PAR)
 - Lhyfe : chiffres clés, résultats et profil de la société ... : Lhyfe cible surtout la France, l’Allemagne, la Suède, les Pays-Bas, le Danemark, la Belgique, l’Espagne et le Royaume-Uni. En juillet 2026, Messer a pris 30 % de quatre sites et signé un contrat d’approvisionnement de dix ans, renforçant la visibilit (https://www.abcbourse.com/analyses/chiffres/ALHYFp)
+- Lhyfe: Shareholders Board Members Managers and Company ... : 2 days ago · Lhyfe is a European group devoted to energy transition, and a producer and supplier of green and renewable hydrogen. (https://www.marketscreener.com/quote/stock/LHYFE-137697440/company/)
+- Société LHYFE (850415290) : Chiffre d'affaires, statuts ... : production, génération et transformation d’électricité, énergie et hydrogène, ainsi que conseils dans ces domaines ; consultation professionnelle en matière de production d'hydrogène et d'électricité à partir d'énergies nouvelles et renouvelables (in (https://www.pappers.fr/entreprise/lhyfe-850415290)
 
 ## Recherche web : résultats et perspectives
 
-- Financial documents - Lhyfe : Oct 29, 2026 · If you would like to receive free financial information from company LHYFE, register here. Each PDF has been scanned by antimalware and incorporates a SECURITY MASTER Footprint. To check its authenticity: (https://www.lhyfe.com/investors/financial-documents/)
-- LHYFE : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Retrouvez les comptes consolidés IFRS de LHYFE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lhyfe-FR0014009YQ1-comptes.html)
-- Communiqués financiers - Lhyfe : Lhyfe annonce la finalisation de son partenariat avec Messer qui investit 21 M EUR dans 4 de ses sites de production, ajuste ses prévisions de chiffre d'affaires 2026 et confirme ses perspectives de croissance 2027 (https://fr.lhyfe.com/investisseurs/communiques-financiers/)
-- Financial press releases - Lhyfe : Oct 29, 2026 · Financial press releases: If you would like to receive free financial information from company LHYFE, register here. (https://www.lhyfe.com/investors/financial-press-releases/)
+- LHYFE - Résultats annuels 2025 : Lhyfe poursuit sa croissance et double son chiffre d'affaires en 2025 - Un acteur souve : July 31, 2026 - Le chiffre d'affaires 2025 a quasiment doublé pour s'établir à 9,8 M€, contre 5,1 M€ en 2024. 
+- Lhyfe : Résultats annuels 2025  Zonebourse : March 31, 2026 - 2025, une année marquée par l'essor commercial et le développement industriel Un chiffre d'affaires annuel 2025 d'environ 10 M€, x2 par… 
+- L'action Lhyfe rebondit de 3,6 % après la publication des résultats annuels : 3 weeks ago - Contexte: Perspectives / guidance · Chiffre d'affaires attendu : 12,5 millions d'euros 
+- LHYFE : Résultats annuels 2025 : Lhyfe poursuit sa croissance et double son chiffre d'affaires en 2025 - Un acteur souve : April 2, 2026 - 2025, une année marquée par l'essor commercial et le développement industriel Un chiffre d'affaires annuel 2025 d'environ 10 M€, x2 par… 

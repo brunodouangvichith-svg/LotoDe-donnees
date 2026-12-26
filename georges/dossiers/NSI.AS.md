@@ -1,6 +1,6 @@
 # NSI N.V. (NSI.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : Netherlands
 - Effectif : 63
 - Devise : EUR
-- Capitalisation : 329,122,592
-- PER (prévu) : 9.117851
-- Cours / valeur comptable : 0.5384689
+- Capitalisation : 335,369,280
+- PER (prévu) : 9.290906
+- Cours / valeur comptable : 0.54868895
 - Marge nette : -17.7%
 - Marge opérationnelle : 56.6%
 - Dette / capitaux propres (%) : 57.454
-- Rendement du dividende (%) : 9.52
+- Rendement du dividende (%) : 9.2
 - Bêta : 0.653
 - Plus haut 52 sem. : 20.2
 - Plus bas 52 sem. : 15.96
@@ -53,6 +53,12 @@ Ratios calculés :
 | ROE | -1.5% | 1.8% | -20.1% | -3.5% |
 | Croissance du CA | 1.6% | 2.2% | -0.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-01-28
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-07-15 · GuruFocus.com · NSI NV (NIUWF) (H1 2026) Earnings Call Highlights: Navigating Challenges with Strategic Initiatives
@@ -63,12 +69,12 @@ Ratios calculés :
 
 - NSI NV (NSI) Comparaison des Concurrents Déclarés ... : NSI NV (NSI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nsi-nv-NSI/concurrents)
 - NSI NV (NSI) Publicly Disclosed Competitors Comparison  ADVFN : NSI NV (NSI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NSI/competitors)
-- NSI N.V. : Performances sectorielles - Autres sociétés de ... : Comparaison sectorielle NSI N.V. Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles NSI:AMS (https://www.zonebourse.com/cours/action/NSI-N-V-35928790/secteur/)
 - NSI N.V. : Comparaison Sectorielle (Autres sociétés de ... : Comparaison sectorielle NSI N.V. Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles NSI: (https://www.zonebourse.com/cours/action/NSI-N-V-111962028/secteur-consensus/)
+- NSI NV PER - Investing.com : Dec 19, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à NSI NV car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la... (https://fr.investing.com/pro/XAMS:NSI/explorer/pe_ltm)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats NSI : chiffre d'affaires, résultat net ... : 6 days ago · Retrouvez les comptes consolidés IFRS de NSI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nsi-n-v-NL0012365084-comptes.html)
+- Comptes et résultats NSI : chiffre d'affaires, résultat net ... : 2 days ago · Retrouvez les comptes consolidés IFRS de NSI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nsi-n-v-NL0012365084-comptes.html)
+- NSI N.V. 2026 filings — annual reports & disclosures : All 16 regulatory filings released by NSI N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nsi-nv/2026/)
 - NSI 3 (Marly) : chiffre d'affaires, santé financière, bilans : Dec 9, 2026 · Son chiffre d'affaires a été multiplié par 4,6 depuis 2016 (2,15 M€). Sa marge d'EBITDA a reculé sur la période : 23,3 % en moyenne sur 2016-2018, 7,2 % sur 2023-2025. (https://www.lescomptes.com/entreprise/nsi-3-500594346)
-- Société NSI GROUP : Chiffre d'affaires, statuts, extrait d ... : Oct 29, 2021 · La vente et le commerce en ligne et sur la voie publique de produits électroménagers, jeux vidéos, livres, bricolages, informatiques. Toutes prestations de conseils, d'études et d'audit dans les domaines du digital et des nouvelles tec (https://www.pappers.fr/entreprise/nsi-group-904929817)
-- NSI N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · NSI N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/nsi-nv/)
+- NSI N.V. publie ses résultats financiers pour l'exercice clos ... : Jan 29, 2026 · NSI N.V. a publié ses résultats financiers pour l'ensemble de l'année 2025, clôturée au 31 décembre. Sur l'année, la société a enregistré un chiffre d'affaires de 73,87 millions... (https://www.zonebourse.com/actualite-bourse/nsi-n-v-publie-ses-resultats-financiers-pour-l-exercice-clos-au-31-decembre-2025-ce7e5bdede8fff25)

@@ -1,6 +1,6 @@
 # STIF Société anonyme (ALSTI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 400
 - Devise : EUR
-- Capitalisation : 86,789,184
-- PER (12 mois) : 6.7330675
-- PER (prévu) : 13.226478
-- Cours / valeur comptable : 2.4732912
+- Capitalisation : 95,262,688
+- PER (12 mois) : 7.390438
+- PER (prévu) : 14.51782
+- Cours / valeur comptable : 2.7147665
 - Marge nette : 11.7%
 - Marge opérationnelle : 18.4%
 - ROE : 41.7%
 - Dette / capitaux propres (%) : 123.374
 - Liquidité générale : 1.972
-- Rendement du dividende (%) : 4.04
+- Rendement du dividende (%) : 3.67
 - Bêta : 2.367
 - Plus haut 52 sem. : 69.0
 - Plus bas 52 sem. : 13.4
@@ -57,17 +57,26 @@ Ratios calculés :
 | ROE | 38.5% | 43.0% | 14.6% | 37.7% |
 | Croissance du CA | 47.8% | 72.7% | 13.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-29 · Simply Wall St. · European Stocks That Might Be Trading Below Estimated Value In May 2026
 - 2026-01-27 · Simply Wall St. · 3 European Stocks Estimated To Be Up To 40.5% Below Intrinsic Value
 - 2026-01-26 · Simply Wall St. · STIF Société Anonyme And 2 Other Undiscovered European Gems With Strong Potential
-- 2025-12-26 · Simply Wall St. · Undiscovered Gems in Europe for December 2025
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- STIF Cours Action ALSTI, Cotation Bourse Euronext Paris ... : Le cours de l'action STIF ALSTI en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALSTI/)
+- STIF - Spécialiste des composants pour la manutention - STIF : De l’Europe à l’Asie, en passant par les États-Unis, la société a tissé un réseau international d’une envergure impressionnante. Cette présence globale ne se limite pas à une simple expansion géographique, mais s’inscrit dans une volonté de répondre  (https://www.stifnet.com/)
+- STIF Société anonyme (EPA:ALSTI) Stock Price, Chart & NewsSTIF: Actionnaires Dirigeants et Profil Société  ALSTI ...Stif : 2 days ago · Get the latest STIF Société anonyme (EPA:ALSTI) stock price quote with financials, statistics, dividends, charts, historical data and more. 2 days ago · A fin 2025, le groupe dispose de 4 sites de production implantés en France (2), en C (https://stockanalysis.com/quote/epa/ALSTI/)
+- STIF: Actionnaires Dirigeants et Profil Société  ALSTI ... : 2 days ago · A fin 2025, le groupe dispose de 4 sites de production implantés en France (2), en Chine et aux Etats-Unis. La répartition géographique du CA est la suivante : France (9,3%), Europe (56,9%),... (https://www.zonebourse.com/cours/action/STIF-162866171/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Documentations financières - STIF Investisseurs : Apr 28, 2025 · Présentation des résultats semestriels 2025 et ambitions 2030 Download french version (https://investir.stif.fr/documentations-financieres/)
+- Comptes et résultats Stif : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Stif : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/stif-FR001400MDW2-comptes.html)
+- Stif (FR001400MDW2) : cours, analyse, consensus des analystes ... : 2 days ago · Cette page centralise les principales données de marché et financières de Stif : le cours de Bourse, la variation, la valorisation, le dividende, le calendrier financier, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/actions/stif-FR001400MDW2.html)
+- STIF Société anonyme publie ses résultats annuels pour l ... : Mar 26, 2026 · STIF Société anonyme a fait part de ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/stif-societe-anonyme-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8df8cff24)

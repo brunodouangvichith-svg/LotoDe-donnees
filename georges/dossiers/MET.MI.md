@@ -1,6 +1,6 @@
 # Met.Extra Group S.p.A. (MET.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 26
 - Devise : EUR
-- Capitalisation : 10,646,028
-- PER (12 mois) : 2.96
-- Cours / valeur comptable : 0.26513794
+- Capitalisation : 10,550,118
+- PER (12 mois) : 2.9333334
+- Cours / valeur comptable : 0.2627493
 - Marge nette : 5.4%
 - Marge opérationnelle : 9.6%
 - ROE : 11.2%
@@ -36,7 +36,7 @@ Met.Extra Group S.p.A. processes and markets ferrous and non-ferrous materials u
 | EBITDA | 7 | 5 | 6 | 6 |
 | Résultat net | 3 | 2 | 2 | 3 |
 | Total actif | 50 | 38 | 36 | 43 |
-| Actif courant | 18 | n/d | n/d | n/d |
+| Actif courant | n/d | n/d | n/d | n/d |
 | Passif courant | 9 | 6 | 5 | 15 |
 | Capitaux propres | 33 | 29 | 27 | 24 |
 | Dette brute | 9 | 4 | 5 | 14 |
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 9.8% | 6.9% | 9.3% | 12.0% |
 | Croissance du CA | 44.9% | -14.6% | -8.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -66,4 +70,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Met.Extra Group 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Met.Extra Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/metextra-group/2026/)
+- Met.Extra Group Annual Report 2025 - financialfilings.com : May 29, 2026 · Il bilancio consolidato del Gruppo Met.Extra Group al 31/12/2025 evidenzia i seguenti valori: I dati sono stati svolgsi in modo differente da indicare in base alla situazione attuale. (https://financialfilings.com/filings/metextra-group/annual-report/2026/47890541/)
+- Met.Extra Group : résultats, chiffre d'affaires et PER : Consultez les données financières de Met.Extra Group (BIT MET, IT0005481855) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/met-met-extra-group/finances)
+- Met.Extra Group SpA, MET:MIL profile - FT.com : 3 days ago · Met.Extra Group SpA (MET:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MET:MIL)

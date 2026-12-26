@@ -1,6 +1,6 @@
 # Nicox S.A. (ALCOX.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5
 - Devise : EUR
-- Capitalisation : 24,047,486
-- PER (12 mois) : 2.7055554
-- PER (prévu) : -1.0145833
-- Cours / valeur comptable : 2.933735
+- Capitalisation : 24,096,866
+- PER (12 mois) : 2.711111
+- PER (prévu) : -1.0166667
+- Cours / valeur comptable : 2.9397593
 - Marge nette : 32.0%
 - Marge opérationnelle : 57.2%
 - ROE : 365.6%
@@ -57,14 +57,24 @@ Ratios calculés :
 | ROE | -40.1% | -656.0% | -97.5% | -74.0% |
 | Croissance du CA | 113.4% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Société NICOX SA : Chiffre d'affaires, statuts, extrait d ... : Recherche développement et expérimentation en vue de la mise au point et de la mise sur le marche, de produits pharmaceutiques ou parapharmaceutiques et en particulier de tous composés greffes d'un groupe n, protection par tous moyens des éléments de (https://www.pappers.fr/entreprise/nicox-sa-403942642)
+- Nicox SA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Nicox SA (ALCOX). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/NICOX-SA-25281955/finances-segments/)
+- Nicox SA : Comparaison Sectorielle (Pharmacies spécialisées ... : Comparaison sectorielle Nicox SA Pharmacies spécialisées et de pointe (Santé) - Performances sectorielles ALCOX:EPA (https://www.zonebourse.com/cours/action/NICOX-SA-25281955/secteur-consensus/)
+- Nicox : secteur d’activité, comparables et performances ...Investisseurs - Informations financières et réglementées - Ni : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALCOXp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- RAPPORT ANNUEL 2025 - nicox.com : Nicox est une société internationale spécialisée en ophtalmologie, développant des solutions innovantes visant au maintien de la vision et à l’amélioration de la santé oculaire. (https://www.nicox.com/wp-content/uploads/RAPPORT-ANNUEL-2025_FINAL.pdf)
+- Nicox : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Nicox : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nicox-FR0013018124-comptes.html)
+- Investisseurs - Informations financières et réglementées - Nicox : Nov 22, 2022 · Nicox s’engage à présenter ses activités à ses investisseurs et à l’ensemble de la communauté financière de la manière la plus transparente. Cette section comprend des informations règlementées visées à l’article 221.1 du règlement gén (https://www.nicox.com/fr/investisseurs/investisseurs-financiere-et-informations-reglementees/)
+- Nicox S.A. 2026 filings — annual reports & disclosures : All 38 regulatory filings released by Nicox S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nicox-sa/2026/)

@@ -1,6 +1,6 @@
 # Mediobanca Banca di Credito Finanziario S.p.A. (MB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : Italy
 - Effectif : 5,436
 - Devise : EUR
-- Capitalisation : 21,204,789,248
-- PER (12 mois) : 16.32298
-- PER (prévu) : 13.90491
-- Cours / valeur comptable : 1.7922662
+- Capitalisation : 21,527,539,712
+- PER (12 mois) : 16.571428
+- PER (prévu) : 14.116552
+- Cours / valeur comptable : 1.8195457
 - Marge nette : 41.8%
 - Marge opérationnelle : 59.9%
-- Rendement du dividende (%) : 4.93
+- Rendement du dividende (%) : 4.72
 - Bêta : 0.736
 - Plus haut 52 sem. : 29.22
 - Plus bas 52 sem. : 14.98
@@ -44,6 +44,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 11.7% | 11.4% | 9.1% | 8.5% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 |
+|---|---|
+| Résultat net | 388 |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-24 · Simply Wall St. · Mediobanca (BIT:MB) Stock May Be Trading At A Premium To Earnings
@@ -54,8 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Mediobanca - Banca di Credito Finanziario SpA Peers & Key ... : Mediobanca - Banca di Credito Finanziario SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/mediobanca-banca-di-credito-finanziario-spa/competitors/)
+- Mediobanca - Overview, News & Similar companies  ZoomInfo.com : Mediobanca competes with major global financial institutions such as Evercore, Stifel, and Jefferies, consistently demonstrating its capacity to provide high-level strategic advisory. (https://www.zoominfo.com/c/mediobanca-banca-di-credito-finanziario-spa/369973581)
+- Mediobanca - Banca di Credito Finanziario S.p.a. (Italy ... : Learn about Mediobanca - Banca di Credito Finanziario S.p.a. (Italy), specializing in private banking, asset management. Explore its financial positions, market share, credit ratings, deposit guarantee, bank identifiers, contacts, social networks. (https://thebanks.eu/banks/16022)
+- Results - Mediobanca Group : Dec 31, 2025 · CheBanca! Press Release. CheBanca! Press Release. CheBanca! Press release. CheBanca! Press release. (https://www.mediobanca.com/en/investor-relations/results-and-financial-statements/results.html)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Results - Mediobanca Group : Dec 31, 2025 · CheBanca! Press Release. CheBanca! Press Release. CheBanca! Press release. CheBanca! Press release. (https://www.mediobanca.com/en/investor-relations/results-and-financial-statements/results.html)
+- Financial results - Mediobanca Group : “We have closed the first nine months of the year with revenues of approx. €3bn and a net profit of over €1bn, highest levels ever. Mediobanca has once again confirmed the strength of its brand and franchise, based on the standing of our clients and  (https://www.mediobanca.com/en/investor-relations/financial-results.html)
+- MB.IT  Mediobanca Banca di Credito Finanziario S.p.A ... : Mediobanca Banca di Credito Finanziario S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View MB.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/MB/financials)
+- Mediobanca Banca di Credito Finanziario SpA Annual Report : Dec 17, 2026 · Mediobanca Banca di Credito Finanziario SpA (MB.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/mb-mi/annual-report/)

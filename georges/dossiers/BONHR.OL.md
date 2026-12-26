@@ -1,6 +1,6 @@
 # Bonheur ASA (BONHR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 16.1% | 14.7% | 15.5% | 6.9% |
 | Croissance du CA | -10.8% | 12.2% | 9.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,615 | 3,035 | 2,873 | 2,940 |
+| Résultat opérationnel | 930 | 539 | 476 | 486 |
+| Résultat net | 526 | 302 | 93 | 126 |
+| Croissance du CA sur un an | 6.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-13 · Simply Wall St. · What Bonheur (OB:BONHR) Higher Q3 Earnings Mean For Shareholders
@@ -67,14 +78,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Bonheur ASA (BNHUF) Stock Competitors & Similar Stocks ... : Bonheur ASA (BNHUF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BNHUF/peers/comparison)
-- Bonheur ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Bonheur ASA Services en énergie renouvelable (Energie) - Performances sectorielles BNHU.F: (https://www.zonebourse.com/cours/action/BONHEUR-ASA-120789136/secteur-notations/)
-- Action Bonheur ASA  Cours BONH Bourse Oslo Bors - ZonebourseAperçu financier de Bonheur ASA (BONHR.OL)Bonheur ASA, BONHR : 1 day ago · Bonheur ASA est une société d'investissement basée en Norvège. Les investissements de la société sont liés aux quatre principaux segments : Énergie renouvelable, Service éolien, Croisière et... Ces chiffres proviennent des rapports annuel (https://www.zonebourse.com/cours/action/BONHEUR-ASA-1413099/)
+- Bonheur (company) - Wikipedia : Bonheur is controlled by Fred. Olsen & Co., the private investment vehicle of Norwegian billionaire Anette S. Olsen. In May 2016 Bonheur merged with another Olsen family associated holding company Ganger Rolf ASA, 3 giving Fred. Olsen & Co. a 49.53%  (https://en.wikipedia.org/wiki/Bonheur_(company))
 - Aperçu financier de Bonheur ASA (BONHR.OL) : Ces chiffres proviennent des rapports annuels et intermédiaires de Bonheur ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les pério (https://companiesmarketcap.com/fr/bonheur/apercu/)
+- Bonheur ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Bonheur ASA Services en énergie renouvelable (Energie) - Performances sectorielles BNHU.F: (https://www.zonebourse.com/cours/action/BONHEUR-ASA-120789136/secteur-notations/)
+- Bonheur ASA : Comparaison Sectorielle (Services en énergie ... : Comparaison sectorielle Bonheur ASA Services en énergie renouvelable (Energie) - Performances sectorielles BONH: (https://www.zonebourse.com/cours/action/BONHEUR-ASA-1413099/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Bonheur ASA (BONHR.OL) - Aperçu financier : Bonheur ASA Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/bonheur/apercu/)
-- Bonheur ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 jour) 42.37% Changement (1 an) Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/bonheur/rapports-annuels/)
-- Bonheur ASA (OSL:BONHR) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Bonheur ASA (OSL:BONHR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BONHR/revenue/)
-- Bonheur ASA (BONHRNOK) Chiffre d'affaires - Investing.com : Jul 11, 2025 · La performance de Bonheur en termes de chiffre d'affaires a baissé en 2020 (6,174 milliards, -21,2%) et a augmenté en 2021 (7,541 milliards, +22,1%), 2022 (11,433 milliards, +51,6%), 2023... (https://fr.investing.com/pro/OM:BONHRNOK/explorer/total_rev)
+- recherche indisponible (No results found.)

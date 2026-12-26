@@ -1,6 +1,6 @@
 # Risanamento SpA (RN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,7 @@
 - Pays : Italy
 - Effectif : 29
 - Devise : EUR
-- Capitalisation : 52,584,656
+- Capitalisation : 72,033,768
 - Marge nette : -73.8%
 - Marge opérationnelle : -76.0%
 - ROE : -212.3%
@@ -52,21 +52,32 @@ Ratios calculés :
 | ROE | -918.6% | 20.2% | -128.1% | -26.0% |
 | Croissance du CA | -100.0% | 160873.8% | -38.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|
+| Chiffre d'affaires | 9 | 26 | 0 |
+| Résultat opérationnel | -3 | -2 | -3 |
+| Résultat net | -2 | -1 | -3 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Spa Taille Du Marché, Part Et Prévisions à 2032Analyse du marché des spas et bains à remous  Rapport de ...Marché des sp : Explorez la taille globale du marché Spa, la part, les tendances et le paysage concurrentiel. Analyse complète et prévisions de l'industrie à 2032. Les perspectives de croissance sont stables plutôt que spectaculaires, mais le taux global dissimule d (https://www.databridgemarketresearch.com/fr/reports/global-spa-market)
+- Marché des spas médicaux : taille, part de marché, rapport de ... : L’analyse de l’industrie des spas médicaux met en évidence des partenariats croissants entre dermatologues, chirurgiens plasticiens et centres de bien-être pour élargir les portefeuilles de services. (https://www.fortunebusinessinsights.com/fr/medical-spa-market-116166)
+- Taille, part et prévisions du marché des spas, 2026–2035 : Cette concentration limitée reflète la coexistence de marques hôtelières internationales, de réseaux de franchises, d’opérateurs de centres de bien-être de destination, de spas urbains indépendants et d’établissements thermaux ou médicaux spécialisés (https://www.gminsights.com/fr/industry-analysis/spa-market)
+- Global Spa Taille du marché, part, croissance et analyse. : Cette fusion de voyages et de bien-être a non seulement élargi la base de consommation des spas, mais a également augmenté la demande mondiale de services de spa. (https://www.sphericalinsights.com/fr/reports/spa-market)
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci e Relazioni - Risanamento SpA : In questa sezione è possibile trovare tutti i Bilanci di esercizio e le Relazioni finanziarie infra-annuali pubblicati da Risanamento S.p.A. (https://www.risanamentospa.com/bilanci-e-relazioni/)
 - RISANAMENTO SPA financials: EUR annual revenue, profit ... : Full annual financial statements for RISANAMENTO SPA from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history and a bring-your-own-price va (https://tools.theinvestlog.com/financials/intl/risanamento-spa/)
 - Résultats entreprise RISANAMENTO, chiffre d'affaires (CA) et ... : Consultez les données financières de RISANAMENTO RN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRN/)
+- Risanamento Investor Relations — Annual Reports & Filings ... : Dec 31, 2024 · Risanamento investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/risanamento/)
 - Risanamento SpA (RN) Chiffre d'affaires - Investing.com : Jun 22, 2025 · La performance de Risanamento en termes de chiffre d'affaires a baissé en 2020 (1,509 millions, -89,1%) et 2022 (370 mille, -76,4%) et a augmenté en 2019 (13,79 millions, +524,3%), 2021... (https://fr.investing.com/pro/XMIL:RN/explorer/total_rev)

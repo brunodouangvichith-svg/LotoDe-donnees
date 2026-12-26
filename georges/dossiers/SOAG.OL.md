@@ -1,6 +1,6 @@
 # SpareBank 1 Østfold Akershus (SOAG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -16,7 +16,7 @@
 - Marge nette : 44.9%
 - Marge opérationnelle : 54.7%
 - ROE : 11.4%
-- Rendement du dividende (%) : 5.21
+- Rendement du dividende (%) : 5.27
 - Bêta : 0.097
 - Plus haut 52 sem. : 486.0
 - Plus bas 52 sem. : 420.0
@@ -44,6 +44,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 12.5% | 12.9% | 10.9% | 10.5% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 156 | 183 | 126 | 143 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-22 · Simply Wall St. · April 2026's European Dividend Stocks To Enhance Your Portfolio
@@ -53,13 +59,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - SpareBank 1 Østfold Akershus : Comparaison Sectorielle de la ... : Comparaison sectorielle SpareBank 1 Østfold Akershus Banques - Autres (Services Financiers) - Performances sectorielles SOAG: (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTFOLD-AKERS-6498305/secteur-valorisation/)
-- Investor  SpareBank 1 Østfold Akershus : Finansielle mål og måloppnåelse SpareBank 1 Østfold Akershus konsernet består av morbanken SpareBank 1 Østfold Akershus, samt datterselskapene EiendomsMegler 1 Østfold Akershus AS (100 %), SpareBank 1 Regnskapshuset Østfold Akershus AS (100 %) og Var (https://www.sparebank1.no/nb/ostfold-akershus/om-oss/investor.html)
-- Kvartals- og årsrapporter  SpareBank 1 Østfold Akershus : Kvartals- og årsrapporter Alternative resultatmål SpareBank 1 Østfold Akershus presenterer alternative resultatmål (APM-er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standa (https://www.sparebank1.no/nb/ostfold-akershus/om-oss/investor/rapporter.html)
-- SpareBank 1 Østfold Akershus : Comparaison sectorielle par ... : Comparaison sectorielle SpareBank 1 Østfold Akershus Banques - Autres (Services Financiers) - Performances sectorielles SOAG: (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTFOLD-AKERS-6498305/secteur-notations/)
+- SpareBank 1 Østfold Akershus : Comparaison sectorielle par ... : Bourse Actions Action SOAG Secteur SpareBank 1 Østfold Akershus Notations sectorielles (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTFOLD-AKERS-6498305/secteur-notations/)
+- Kvartals- og årsrapporter  SpareBank 1 Østfold Akershus : SpareBank 1 Østfold Akershus presenterer alternative resultatmål (APM-er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standards) og er nødvendigvis ikke direkte sammenlignbar (https://www.sparebank1.no/nb/ostfold-akershus/om-oss/investor/rapporter.html)
+- SpareBank 1 Østfold Akershus Capitalisation - Investing.com : Feb 11, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à SpareBank 1 Østfold Akershus car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/XSTU:Y4X/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- Kvartals- og årsrapporter  SpareBank 1 Østfold Akershus : Kvartals- og årsrapporter Alternative resultatmål SpareBank 1 Østfold Akershus presenterer alternative resultatmål (APM-er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standa (https://www.sparebank1.no/nb/ostfold-akershus/om-oss/investor/rapporter.html)
-- Investor  SpareBank 1 Østfold Akershus : Finansielle mål og måloppnåelse SpareBank 1 Østfold Akershus konsernet består av morbanken SpareBank 1 Østfold Akershus, samt datterselskapene EiendomsMegler 1 Østfold Akershus AS (100 %), SpareBank 1 Regnskapshuset Østfold Akershus AS (100 %) og Var (https://www.sparebank1.no/nb/ostfold-akershus/om-oss/investor.html)
-- SpareBank 1 Østfold Akershus (OSL:SOAG) Revenue : Nov 12, 2026 · This brings the company's total for the last twelve months to 1.36B, up 1.72% year-over-year. In the year 2025, SpareBank 1 Østfold Akershus had annual revenue of 746.00M with 4.48% growth. That makes SpareBank 1 Østfold Akershus the 2 (https://stockanalysis.com/quote/osl/SOAG/revenue/)
-- SpareBank 1 Østfold Akershus 2026 filings — annual reports ... : All 187 regulatory filings released by SpareBank 1 Østfold Akershus in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-stfold-akershus/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

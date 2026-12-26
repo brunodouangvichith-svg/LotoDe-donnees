@@ -1,6 +1,6 @@
 # Mon Courtier Energie Groupe S.A. (ALMCE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 45
 - Devise : EUR
-- Capitalisation : 17,312,078
-- PER (prévu) : 7.538462
-- Cours / valeur comptable : 1.3928369
+- Capitalisation : 17,170,754
+- PER (prévu) : 7.4769235
+- Cours / valeur comptable : 1.3814669
 - Marge nette : 9.4%
 - Marge opérationnelle : 9.7%
 - ROE : 24.9%
 - Dette / capitaux propres (%) : 9.249
 - Liquidité générale : 1.924
-- Rendement du dividende (%) : 7.99
+- Rendement du dividende (%) : 8.02
 - Bêta : 1.103
 - Plus haut 52 sem. : 7.85
 - Plus bas 52 sem. : 4.4
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 17.7% | -3.5% | 10.2% | 40.8% |
 | Croissance du CA | 13.6% | 17.3% | 9.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -64,7 +68,7 @@ Ratios calculés :
 - Meilleur courtier en énergie : les plus fortes croissances ... : Jun 17, 2026 · Selon le classement « Les Champions de la croissance 2024 » publié par Les Echos, qui classe les entreprises selon leur taux de croissance et leur chiffre d'affaires, les trois premiers courtiers en énergie sont Mon Courtier Énergie, C (https://entreprises.selectra.info/energie/courtier-energie/meilleur)
 - Nos fournisseurs d'énergie - Mon courtier énergie : Retrouvez la liste de nos fournisseurs d'énergie partenaires en électricité, gaz naturel et transition énergétique. — France (https://www.moncourtierenergie.com/fr/fr/notre-entreprise/nos-fournisseurs)
 - L'analyse marché de l'énergie par Mon courtier énergie : 2 days ago · Retrouvez sur notre site, notre analyse du marché de l'énergie qui présente l'évolution des prix de l'électricité et du gaz naturel. — France. (https://www.moncourtierenergie.com/fr/fr/notre-expertise/analyse-du-marche)
-- MON COURTIER ENERGIE GROUPE : Service de démarchage commercial intermédiation commerciale en vue de la diffusion de produits et services dans le domaine de l’énergie ; estimation en affaires commerciales ; services de comparaison de prix, de produits et services de fournisseurs d (https://www.pappers.fr/entreprise/mon-courtier-energie-groupe-907898944)
+- Société MON COURTIER ENERGIE GROUPE : Chiffre d'affaires ... : Service de démarchage commercial intermédiation commerciale en vue de la diffusion de produits et services dans le domaine de l’énergie ; estimation en affaires commerciales ; services de comparaison de prix, de produits et services de fournisseurs d (https://www.pappers.fr/entreprise/mon-courtier-energie-groupe-907898944)
 
 ## Recherche web : résultats et perspectives
 

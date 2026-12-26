@@ -1,6 +1,6 @@
 # Ackermans & Van Haaren NV (ACKB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 24,931
 - Devise : EUR
-- Capitalisation : 8,394,721,792
-- PER (12 mois) : 12.779711
-- PER (prévu) : 12.705475
-- Cours / valeur comptable : 1.4231999
+- Capitalisation : 8,531,912,192
+- PER (12 mois) : 12.988564
+- PER (prévu) : 12.913114
+- Cours / valeur comptable : 1.4464585
 - Marge nette : 11.1%
 - Marge opérationnelle : 13.8%
 - ROE : 11.8%
 - Dette / capitaux propres (%) : 26.865
 - Liquidité générale : 0.757
-- Rendement du dividende (%) : 1.82
+- Rendement du dividende (%) : 1.76
 - Bêta : 0.761
 - Plus haut 52 sem. : 300.2
 - Plus bas 52 sem. : 228.6
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 10.4% | 8.7% | 8.1% | 15.3% |
 | Croissance du CA | -1.4% | 15.7% | 18.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Ackermans & Van Haaren NV Peers & Key Competitors - GlobalData : Ackermans & Van Haaren NV - Company Profile Powered by All the sales intelligence you need on Ackermans & Van Haaren NV in one solution. (https://www.globaldata.com/company-profile/ackermans-van-haaren-nv/competitors/)
-- Ackermans & van Haaren NV : Comparaison Sectorielle ... : Comparaison sectorielle Ackermans & van Haaren NV Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles B3K:FRA (https://www.zonebourse.com/cours/action/ACKERMANS-VAN-HAAREN-NV-5685114/secteur-consensus/)
-- Ackermans & van Haaren NV : Comparaison Sectorielle de la ... : Comparaison sectorielle Ackermans & van Haaren NV Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles B3K: (https://www.zonebourse.com/cours/action/ACKERMANS-VAN-HAAREN-NV-111962106/secteur-valorisation/)
-- Ackermans & Van Haaren NV (AVHNF) Stock Competitors & Similar ...Ackermans and van Haaren: Revenue, Competitors, Alterna : Ackermans & Van Haaren NV (AVHNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Ackermans and van Haaren top competitors are Ackermans and van Haaren, Wikitr (https://seekingalpha.com/symbol/AVHNF/peers/comparison)
+- Ackermans & Van Haaren NV Peers & Key Competitors - GlobalData : Ackermans & Van Haaren NV peers and key competitor information including headquarters, annual revenue and number of employees. 
+- Ackermans & van Haaren NV: Shareholders Board Members Managers and Company Profile  BE0003764785  MarketScreener India : Ackermans & van Haaren NV is a diversified group operating in 4 core sectors: - Marine Engineering & Contracting: DEME (one of the largest dredging… 
+- Ackermans & van Haaren - Wikipedia : June 19, 2026 - Ackermans & van Haaren (often abbreviated as AvH) is a diversified group active in: Marine Engineering & Contracting (DEME, one of the… 
+- Ackermans & Van Haaren NV company overview 2026: revenue €6.5B, Cyborg Score 7/10  AskCyborg : Ackermans & Van Haaren is a diversified investment company engaged in marine engineering and contracting, private banking, real estate and senior… 
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report  Ackermans & van Haaren - avh.be : Ackermans & van Haaren NV has filed the report with the National Bank of Belgium in accordance with the taxonomy and technical guidelines of the National Bank of Belgium. Pursuant to Article 3:36/1, paragraph 3 of the Belgian Code of Companies and As (https://www.avh.be/en/investor-relations/annual-report)
-- Rapport annuel  Ackermans & van Haaren - avh.be : Ackermans & van Haaren SA établit, à partir de l'exercice 2025, un rapport sur les informations relatives à l'impôt sur les revenus tel que visé à l'art. 3:36/1 du Code des sociétés et des associations. Ce rapport, également appelé reporting public p (https://www.avh.be/fr/investor-relations/annual-report)
-- Ackermans & van Haaren : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Ackermans & van Haaren : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ackermans-v-haaren-BE0003764785-comptes.html)
-- Ackermans & Van Haaren NV publie ses résultats annuels pour l ... : Feb 27, 2026 · Ackermans & Van Haaren NV a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 5 ... (https://www.zonebourse.com/actualite-bourse/ackermans-van-haaren-nv-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdcd988f120)
+- Annual Report  Ackermans & van Haaren - avh.be : Ackermans & van Haaren NV is preparing, as from financial year 2025, a report on income tax information as referred to in Art. 3:36/1 of the Belgian Code of Companies and Associations. (https://www.avh.be/en/investor-relations/annual-report)
+- Rapport annuel  Ackermans & van Haaren - avh.be : Vous pouvez consulter le rapport sur les informations relatives à l'impôt sur les revenus via le site web de la Banque nationale de Belgique (nom de l'entité déposante : Ackermans & van Haaren SA). (https://www.avh.be/fr/investor-relations/annual-report)
+- Ackermans & van Haaren : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Ackermans & van Haaren : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ackermans-v-haaren-BE0003764785-comptes.html)
+- Centre De Résultats  Ackermans & van Haaren : Résultats L’accent mis par AvH sur le renforcement de ses secteurs clés se traduit par une belle progression de ses résultats, qui s’élèvent à 312,4 millions d’euros. (https://avh.pid2-e1.investis.com/fr/investors/results-centre/year/archive)

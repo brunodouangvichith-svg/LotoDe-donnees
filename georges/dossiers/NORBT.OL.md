@@ -1,6 +1,6 @@
 # Norbit ASA (NORBT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 588
 - Devise : NOK
-- Capitalisation : 11,980,596,224
-- PER (12 mois) : 25.407608
-- PER (prévu) : 19.74732
-- Cours / valeur comptable : 9.761445
+- Capitalisation : 12,224,052,224
+- PER (12 mois) : 25.923912
+- PER (prévu) : 20.148602
+- Cours / valeur comptable : 9.959806
 - Marge nette : 15.6%
 - Marge opérationnelle : 21.6%
 - ROE : 38.0%
 - Dette / capitaux propres (%) : 87.509
 - Liquidité générale : 1.459
-- Rendement du dividende (%) : 2.69
+- Rendement du dividende (%) : 2.62
 - Bêta : 0.476
 - Plus haut 52 sem. : 244.8
 - Plus bas 52 sem. : 150.5
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 33.4% | 21.0% | 23.4% | 17.8% |
 | Croissance du CA | 42.9% | 15.3% | 30.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 677 | 832 | 732 | 791 |
+| Résultat opérationnel | 116 | 205 | 156 | 178 |
+| Résultat net | 72 | 157 | 111 | 132 |
+| Croissance du CA sur un an | 33.9% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-04 · Simply Wall St. · Is Norbit (OB:NORBT) Still Undervalued Based On Future Cash Flow?
@@ -68,13 +79,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Norbit ASA : Performances sectorielles - Matériel ... : Comparaison sectorielle Norbit ASA Matériel électronique de pointe (Technologie) - Performances sectorielles NBITF: (https://www.zonebourse.com/cours/action/NORBIT-ASA-193546549/secteur/)
-- NORBIT  Tailored technology for demanding applications : NORBIT is a global provider of sonar systems, secure wireless technology, electronics manufacturing and R&D services. We help customers and partners solve demanding challenges through sustainable innovation. (https://norbit.com/)
-- NORBIT investor relations  Reports and share information : Access NORBIT ASA's quarterly reports, stock information, financial calendar, and investor presentations (https://norbit.com/investor)
-- Norbit ASA : Comparaison Sectorielle (Matériel électronique ... : Comparaison sectorielle Norbit ASA Matériel électronique de pointe (Technologie) - Performances sectorielles NBITF: (https://www.zonebourse.com/cours/action/NORBIT-ASA-193546549/secteur-revisions/)
+- Norbit ASA: Prévisions et Estimations des Analystes  NORBT ... : 3 days ago · Norbit ASA : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la valeur Norbit ASA ... (https://www.zonebourse.com/cours/action/NORBIT-ASA-60103203/finances/)
+- Norbit ASA (OB:NORBT) Market Cap - Investing.com : Nov 23, 2026 · We've identified the following companies as similar to Norbit ASA because they operate in a related industry or sector. (https://www.investing.com/pro/OB:NORBT/explorer/marketcap)
+- Compare Norbit ASA (NORBT) vs. Competitors - TipRanks : Find Norbit ASA Stock competitors. Compare other Stocks that are similar to NORBT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:norbt/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - NORBIT : Access NORBIT's financial reports, quarterly results, annual presentations, and investor materials. Stay updated on company performance and key metrics. (https://norbit.com/investor/reports-and-presentations)
 - NORBIT investor relations  Reports and share information : Access NORBIT ASA's quarterly reports, stock information, financial calendar, and investor presentations (https://norbit.com/investor)
-- Résultats entreprise NORBIT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NORBIT 4NK Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT4NK/)
-- Norbit ASA (OSL:NORBT) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Norbit ASA (OSL:NORBT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NORBT/revenue/)
+- Norbit ASA publie ses prévisions de résultats pour 2026 et ... : Aug 13, 2026 · Sur la base des perspectives actuelles, NORBIT table pour 2026 sur un chiffre d'affaires annuel compris entre 2,9 et 3,1 milliards de couronnes norvégiennes (NOK), assorti d'une marge... (https://www.zonebourse.com/actualite-bourse/norbit-asa-publie-ses-previsions-de-resultats-pour-2026-et-2030-ce7859ded189f12c)
+- Norbit ASA publie ses prévisions de résultats pour 2026 et ... : Aug 13, 2026 · Norbit ASA a communiqué ses prévisions de résultats pour les exercices 2026 et 2030. Sur la base des perspectives actuelles, NORBIT table pour 2026 sur un chiffre d'affaires annuel... (https://ch.zonebourse.com/actualite-bourse/norbit-asa-publie-ses-previsions-de-resultats-pour-2026-et-2030-ce7859ded189f12c)

@@ -1,6 +1,6 @@
 # Wolters Kluwer N.V. (WKL.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Netherlands
 - Effectif : 20,771
 - Devise : EUR
-- Capitalisation : 21,629,290,496
-- PER (12 mois) : 16.652992
-- PER (prévu) : 15.539834
-- Cours / valeur comptable : 23.134647
+- Capitalisation : 21,637,627,904
+- PER (12 mois) : 16.731625
+- PER (prévu) : 15.61321
+- Cours / valeur comptable : 23.243885
 - Marge nette : 21.9%
 - Marge opérationnelle : 25.5%
 - ROE : 146.1%
 - Dette / capitaux propres (%) : 590.213
 - Liquidité générale : 0.688
-- Rendement du dividende (%) : 2.78
+- Rendement du dividende (%) : 2.66
 - Bêta : 0.194
-- Plus haut 52 sem. : 97.9
+- Plus haut 52 sem. : 98.6
 - Plus bas 52 sem. : 54.64
 
 ## Activité (Yahoo Finance)
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 163.9% | 69.8% | 57.6% | 44.5% |
 | Croissance du CA | 3.5% | 5.9% | 2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · Can Wolters Kluwer (ENXTAM:WKL) Justify Its Price On Earnings?
@@ -67,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Wolters Kluwers NV (WKL) Peers & Similar Stocks Comparison ... : Wolters Kluwers NV (WKL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/WKL/peers-comparison)
-- Wolters Kluwer N.V. Peers & Key Competitors - GlobalData : Discover information and data insights on Wolters Kluwer N.V. key competitors and market peers. (https://www.globaldata.com/company-profile/wolters-kluwer-nv/competitors/)
+- Top Wolters Kluwer Competitors & Alternatives 2026 - Gartner : Learn more about the top Wolters Kluwer competitors & alternatives. Read the latest reviews and find the best Audit Management Solutions (Transitioning to Audit Management Software) software. (https://www.gartner.com/reviews/market/audit-management-solutions/vendor/wolters-kluwer/alternatives)
 - Wolters Kluwers NV (WKL) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Wolters Kluwers NV (WKL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/wolters-kluwers-nv-WKL/concurrents)
-- Wolters Kluwer N.V.: Valuation Ratios, Analysts' Forecasts ... : 1 day ago · Find analyst estimates regarding the valuation of Wolters Kluwer N.V.. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/WOLTERS-KLUWER-N-V-6291/valuation/)
+- Top Wolters Kluwer Competitors & Alternatives 2026 - Gartner : Check out real reviews verified by Gartner to see how Wolters Kluwer compares to its competitors and find the best software or service for your organization. (https://www.gartner.com/reviews/market/cloud-extended-planning-and-analysis-solutions/vendor/wolters-kluwer/alternatives)
+- Wolters Kluwer N.V. : Performances sectorielles - Information ... : 2 days ago · Comparaison sectorielle Wolters Kluwer N.V. Information professionnelles - Autres (Valeurs industrielles) - Performances sectorielles WKL:AMS (https://www.zonebourse.com/cours/action/WOLTERS-KLUWER-N-V-6291/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Wolters Kluwer : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Wolters Kluwer : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/wolters-kluwer-NL0000395903-comptes.html)
-- Expert AI - assets.contenthub.wolterskluwer.com : Wolters Kluwer has tremendous product platforms, market positions, and technology capabilities that position the company well. Today, nearly 70% of our digital revenues are from AI-powered solutions, and we are exceptionally well positioned to pursue (https://assets.contenthub.wolterskluwer.com/api/public/content/3210406-wolters-kluwer-2025-annual-report-pdf-8bb01b4e47)
-- WOLTF  Wolters Kluwer N.V. Financial Statements - WSJ : Wolters Kluwer N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View WOLTF financial statements in full. (https://www.wsj.com/market-data/quotes/WOLTF/financials)
-- Wolters Kluwer 2025 Full-Year Report : Feb 25, 2026 · Wolters Kluwer 2025 Full-Year Report Alphen aan den Rijn, February 25, 2026 – Wolters Kluwer, a global leader in professional information solutions, software and services, today releases its full-year 2025 results. (https://assets.contenthub.wolterskluwer.com/api/public/content/3118646-2026-02-25-wolters-kluwer-2025-full-year-results-7391945524)
+- WKL.NL  Wolters Kluwer N.V. Financial Statements - WSJWolters Kluwer N.V. publie ses résultats annuels pour l ...Wolters : Wolters Kluwer N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View WKL.NL financial statements in full. Feb 25, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 6 125 mil (https://www.wsj.com/market-data/quotes/NL/XAMS/WKL/financials)
+- Wolters Kluwer N.V. publie ses résultats annuels pour l ... : Feb 25, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 6 125 millions EUR, contre 5 916 millions EUR un an plus tôt. Le résultat net s'est établi à 1 308 millions EUR,... (https://www.zonebourse.com/actualite-bourse/wolters-kluwer-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdbde8df623)
+- Wolters Kluwer : résultats, chiffre d'affaires et PER : Consultez les données financières de Wolters Kluwer (AMS WKL, NL0000395903) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/wkl-wolters-kluwer/finances)

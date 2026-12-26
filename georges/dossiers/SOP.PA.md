@@ -1,6 +1,6 @@
 # Sopra Steria Group SA (SOP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 51,929
 - Devise : EUR
-- Capitalisation : 3,874,663,680
-- PER (12 mois) : 12.664142
-- PER (prévu) : 9.978977
-- Cours / valeur comptable : 1.8480133
+- Capitalisation : 3,913,294,592
+- PER (12 mois) : 12.790404
+- PER (prévu) : 10.078468
+- Cours / valeur comptable : 1.8664382
 - Marge nette : 5.2%
 - Marge opérationnelle : 8.7%
 - ROE : 14.6%
 - Dette / capitaux propres (%) : 65.109
 - Liquidité générale : 0.876
-- Rendement du dividende (%) : 2.72
+- Rendement du dividende (%) : 2.62
 - Bêta : 0.887
 - Plus haut 52 sem. : 210.4
 - Plus bas 52 sem. : 109.4
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 14.2% | 13.0% | 9.8% | 13.4% |
 | Croissance du CA | -2.2% | 5.6% | 7.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · Capgemini Stock And Europe’s AI Work Shift That Could Reshape Software Winners
@@ -67,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Sopra Steria - Wikipedia : Sopra Steria is a European-based consulting, digital services, and software development company with 50,000 consultants. The company is headquartered in Paris and has operations in several countries in Western Europe. (https://en.wikipedia.org/wiki/Sopra_Steria)
-- Top 10 Alternatives et concurrents de Sopra Steria : Les meilleures alternatives à Sopra Steria en Décembre 2026 : CoastaletAccentureetInsight Assurance. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/sopra-steria/competitors/alternatives)
+- Top 10 Alternatives et concurrents de Sopra Steria : Basé sur les données d'évaluation de G2, Sopra Steria est le plus couramment utilisé dans des industries comme Services de conseil AWS, Services de conseil en cybersécurité, Fournisseurs de conseil en cloud. (https://www.g2.com/fr/products/sopra-steria/competitors/alternatives)
 - Les marques concurrente de SOPRA STERIA : SOPRA STERIA, créée en 2015 (France), a 65 marques sœurs et 2355 marques concurrentes. SOPRA STERIA appartient à Sopra Steria Group, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0000050809. SOPRA STERIA appartient au secteur (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-sopra-steria-21362388900-fr0000050809/marques-concurrentes/)
+- Top 10 Alternatives et concurrents de Sopra Steria Group - G2 : Explorez les meilleures alternatives à Sopra Steria Group - France pour les utilisateurs qui ont besoin de nouvelles fonctionnalités logicielles ou qui souhaitent essayer différentes solutions. (https://www.g2.com/fr/products/sopra-steria-group-france/competitors/alternatives)
 - Sopra Steria Group (SOP) Comparaison des Concurrents Déclarés ... : Sopra Steria Group (SOP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sopra-steria-SOP/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports Financiers - Sopra Steria : Jun 30, 2026 · Rapports Financiers CDP 2026 Climate – Réponse de Sopra Steria (English version) 2 octobre 2026 Télécharger PDF - 5751 Ko (https://www.soprasteria.com/fr/investisseurs/publications-rapports-financiers/rapports-financiers)
-- Résultats et Présentations - Sopra Steria - Investisseur : Résultats et Présentations 7h00 - Chiffre d’affaires du 3ème trimestre 2026 29 oct. 2026 Communiqué Télécharger (https://www.soprasteria.com/fr/investisseurs/publications-rapports-financiers/investisseurspublications-rapports-financiersresultats-et-presentations)
+- Financial Reports - Sopra Steria : Jun 30, 2026 · Financial Reports Sopra Steria answer – CDP 2026 Climate Oct 2, 2026 Download PDF - 5751 Kb (https://www.soprasteria.com/investors/financial-publications-reports/financial-reports)
+- Résultats et Présentations - Sopra Steria - Investisseur : Financial results and presentation. Information relating to Sopra Steria Group results. (https://www.soprasteria.com/fr/investisseurs/publications-rapports-financiers/investisseurspublications-rapports-financiersresultats-et-presentations)
+- Comptes et résultats Sopra Steria : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sopra Steria : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sopra-steria-group-FR0000050809-comptes.html)
 - Résultats 2025 et Perspectives 2026 - ssg.sopra-avenir.com : Les résultats 2025 de SOPRA STERIA GROUP ont été publiés le 26 février 2026 et le dividende au titre de l’exercice 2025 est proposé à 5,30 € par action (+14% par rapport à 2024 : 4,65 €) Objectifs 2025 atteints « Croissance organique du chiffre d'aff (https://ssg.sopra-avenir.com/wp-content/uploads/archives/Résultats+2025+et+Perspectives+2026+mars+2026.pdf)
-- Comptes et résultats Sopra Steria : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sopra Steria : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sopra-steria-group-FR0000050809-comptes.html)

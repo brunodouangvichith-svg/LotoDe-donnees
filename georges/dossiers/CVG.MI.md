@@ -1,6 +1,6 @@
 # Convergenze S.p.A. Società Benefit (CVG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 7.2% | 19.0% | 9.1% | -15.5% |
 | Croissance du CA | -3.2% | 17.1% | -19.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -64,12 +68,12 @@ Ratios calculés :
 
 - Investor Relations - Convergenze S.p.A. SB : Sep 12, 2026 · ConLuce is the new electric power service by Convergenze S.p.A. SB for home, condo and business. The ConHOUSING service from Convergenze allows you to install your servers in our Data Room, which provides reliable power, temperature, a (https://convergenze.it/en/investor)
 - Analyse & Aperçu des parts de marché de Convergenze  Similarweb : Voir les performances de Convergenze en juin 2026, analyser l'état des actions et la situation financière de Convergenze, découvrir les principaux concurrents de Convergenze, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/convergenze.it/)
-- Our Company  Convergenze S.p.A. Società BenefitConvergenze Spa Societa Benefit - Company Profile and NewsConvergenze S.p : Convergenze S.p.A. Società Benefit is an integrated technology operator listed on the Italian Stock Exchange (Euronext Growth Milan) active nationwide in the Telecommunications, Energy, E-mobility sectors with the EVO (Electric Vehicles Only) network (https://convergenze.it/en/chi-siamo)
-- Convergenze Spa Societa Benefit - Company Profile and NewsConvergenze S.p.A. Società Benefit: Financial Data Forecasts . : Dec 7, 2026 · Convergenze S.P.A. Societa' Benefit is a telecommunications operating company. The Company offers internet, mobile calling and data, television subscription services. Dec 10, 2026 · Convergenze S.p.A. Società Benefit: Forcasts, revenue, (https://www.bloomberg.com/profile/company/7E0:GR)
+- Convergenze Spa Societa Benefit - Company Profile and NewsOur Company  Convergenze S.p.A. Società BenefitConvergenze S.p : Dec 7, 2026 · Convergenze S.P.A. Societa' Benefit is a telecommunications operating company. The Company offers internet, mobile calling and data, television subscription services. Convergenze S.p.A. Società Benefit is an integrated technology operat (https://www.bloomberg.com/profile/company/7E0:GR)
+- Our Company  Convergenze S.p.A. Società BenefitConvergenze S.p.A. Società Benefit Company DescriptionConvergenze S.p.A.  : Convergenze S.p.A. Società Benefit is an integrated technology operator listed on the Italian Stock Exchange (Euronext Growth Milan) active nationwide in the Telecommunications, Energy, E-mobility sectors with the EVO (Electric Vehicles Only) network (https://convergenze.it/en/chi-siamo)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations - Convergenze S.p.A. SB : Sep 12, 2026 · L'assemblea Ordinaria degli azionisti di Convergenze S.p.A. S.B. ha approvato il bilancio d'esercizio al 31 Dicembre 2025 corredato della Relazione Annuale di Impatto 2025 (https://convergenze.it/en/investor)
+- Rapporti con gli Investitori  Convergenze S.p.A. SBChiffre d'affaires préliminaire annuel de Convergenze : 25,7 ...Conve : L'assemblea Ordinaria degli azionisti di Convergenze S.p.A. S.B. ha approvato il bilancio d'esercizio al 31 Dicembre 2025 corredato della Relazione Annuale di Impatto 2025 Jan 30, 2026 · Convergenze SpA SB est une société italienne de services public (https://convergenze.it/it/investor)
 - Chiffre d'affaires préliminaire annuel de Convergenze : 25,7 ... : Jan 30, 2026 · Convergenze SpA SB est une société italienne de services publics multiples, qui fournit l'Internet, la voix, l'électricité et le gaz. Elle exploite deux unités commerciales ... (https://www.zonebourse.com/actualite-bourse/chiffre-d-affaires-preliminaire-annuel-de-convergenze-25-7-millions-eur-ce7e5bdcde80ff22)
-- CONVERGENZE S.P.A. SOCIETA' BENEFIT - Report Aziende : CONVERGENZE S.P.A. SOCIETA' BENEFIT con sede a Capaccio Paestum (Salerno) ha registrato tra il 2024 e il 2025 un calo del 2,8% del fatturato. Il fatturato è passato da €26,4 milioni nel 2024 (in crescita molto significativa, +16,6%) a €25,7 milioni n (https://www.reportaziende.it/convergenze_spa_societa_benefit_sa_04313920656)
-- Convergenze S.p.A. Società Benefit: Financial Data Forecasts ... : Dec 10, 2026 · Convergenze S.p.A. Società Benefit: Forcasts, revenue, earnings, analysts expectations, ratios for Convergenze S.p.A. Società Benefit Stock  CVG  IT0005426215 (https://www.marketscreener.com/quote/stock/CONVERGENZE-S-P-A-SOCIETA-117084601/finances/)
+- Convergenze S.p.A. Società Benefit publie ses résultats ... : Mar 30, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 25,66 millions d'euros, contre 26,4 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/convergenze-s-p-a-societa-benefit-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-ce7e50d9dd80f12c)

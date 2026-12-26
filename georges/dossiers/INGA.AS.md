@@ -1,6 +1,6 @@
 # ING Groep N.V. (INGA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Netherlands
 - Effectif : 60,000
 - Devise : EUR
-- Capitalisation : 76,355,985,408
-- PER (12 mois) : 11.551283
-- PER (prévu) : 9.058919
-- Cours / valeur comptable : 1.5378926
+- Capitalisation : 77,500,047,360
+- PER (12 mois) : 11.7243595
+- PER (prévu) : 9.194652
+- Cours / valeur comptable : 1.5609353
 - Marge nette : 34.4%
 - Marge opérationnelle : 52.0%
 - ROE : 17.8%
-- Rendement du dividende (%) : 4.36
+- Rendement du dividende (%) : 4.14
 - Bêta : 0.909
 - Plus haut 52 sem. : 32.395
 - Plus bas 52 sem. : 20.985
@@ -45,24 +45,29 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 12.7% | 12.7% | 14.2% | 7.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | n/d | 1,947 | 1,556 | 1,411 |
+
+Prochaine publication de résultats : 2027-01-28
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · IntelliNews · Polish industrial output jumps 9% and retail sales 5.4% in November as October slump fades - ING
+- 2026-12-23 · 24/7 Wall St. · Bought Silver at January’s Peak? The SLV ETF Is Down 65% Since
 - 2026-12-21 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Rise Monday
 - 2026-12-18 · IntelliNews · CORPWATCH: Russia reportedly softens on Western bank exits, giving Raiffeisen chance to sell at a 60% discount
 - 2026-12-17 · Zacks · The Zacks Analyst Blog Highlights Barclays, UBS Group, ING Group, Banco Santander and Deutsche Bank
-- 2026-12-16 · Oilprice.com · Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027
-- 2026-12-16 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Decline Wednesday
 
 ## Recherche web : secteur et parts de marché
 
-- ING Groep N.V. Competitors and Alternatives (2026) : 5 days ago · ING competitors by market: ABN AMRO, Rabobank and bunq at home, BNP Paribas Fortis, Deutsche Bank and Santander abroad, CommBank in Australia, plus Adyen. (https://www.bankingnewsai.com/banks/ing/competitors)
-- ING Groep N.V. (ING) Stock Competitors & Similar Stocks ...ING Groep (ING) Stock Peers & Competitors ComparisonING Groep : ING Groep N.V. (ING) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Ing Groep Nv (ING) is the 24th largest of 408 Banking companies by market capi (https://seekingalpha.com/symbol/ING/peers/comparison)
-- ING Groep (ING) Stock Peers & Competitors Comparison : 1 day ago · Ing Groep Nv (ING) is the 24th largest of 408 Banking companies by market capitalisation, at 80.82 Bn, behind Us Bancorp \De\ at 81.63 Bn. The table below compares all 408 on 7 financial metrics, including companies with a secondary busin (https://businessquant.com/stocks/ing/peers/)
-- ING Groep NV (ING) Publicly Disclosed Competitors Comparison ... : ING Groep NV (ING) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/NYSE/ING/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- ING Group Annual Report 2025 : ING Groep N.V.’s primary banking subsidiary is ING Bank N.V. (together with its consolidated subsidiaries, ‘ING Bank’). References to ‘Executive Board’ or ‘EB’, and ‘Supervisory Board’ or ‘SB’, refer to the Executive Board or Supervisory Board of ING (https://www.ing.com/binaries/content/assets/documents/annual-reports/2025-ing-groep-nv-annual-report.pdf)
-- ING Bank 2025 : The parent company of ING Bank is ING Groep N.V. referred to as ING Group. This Annual Report is intended to inform stakeholder groups that have an impact on, or are affected by, our business. (https://www.ing.com/binaries/content/assets/documents/annual-reports/2025-ing-bank-nv-annual-report.pdf)
-- Comptes et résultats ING Group : chiffre d'affaires, résultat ... : Nov 20, 2026 · Retrouvez les comptes consolidés IFRS d'ING Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ing-groep-n-v-NL0011821202-comptes.html)
-- ING Belgium - Financial Results : Financial results of ING Belgium and ING Group (https://www.ing.be/en/individuals/about-us/investor-information/financial-results)
+- ING Group Annual Report 2025 : This document is the PDF version of the 2025 Annual Report of ING made available on ing.com. Another version of this document has been prepared in the European single electronic reporting format (ESEF). (https://www.ing.com/binaries/content/assets/documents/annual-reports/2025-ing-groep-nv-annual-report.pdf)
+- ING Bank 2025 : This document is the PDF version of the 2025 Annual Report of ING made available on ing.com. Another version of this document has been prepared in the European single electronic reporting format (ESEF). (https://www.ing.com/binaries/content/assets/documents/annual-reports/2025-ing-bank-nv-annual-report.pdf)
+- Comptes et résultats ING Group : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'ING Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ing-groep-n-v-NL0011821202-comptes.html)
+- Résultats entreprise ING GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de ING GROUP INGA Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAINGA/)

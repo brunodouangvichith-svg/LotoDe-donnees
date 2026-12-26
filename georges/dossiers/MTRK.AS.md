@@ -1,6 +1,6 @@
 # MotorK plc (MTRK.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -50.9% | -46.6% | -65.5% | -17.5% |
 | Croissance du CA | 1.5% | -6.1% | 11.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-01-05 · Simply Wall St. · European Penny Stocks To Consider In January 2026
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - MotorK - Wikipedia : MotorK is an AI-centric SaaS vendor working in the automotive retail sector 1 in the Europe region. It is based in Milan, Italy and publicly traded on the Euronext Amsterdam. 2345 (https://en.wikipedia.org/wiki/Motork)
-- MotorK Plc (MTRK) Peers & Similar Stocks Comparison  ADVFN : MotorK Plc (MTRK) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/MTRK/peers-comparison)
-- Top 10 MotorK Alternatives & Competitors in December 2026  G2 : The best MotorK alternatives in December 2026: CDK, Dabadu XRM, and VinSolutions Connect CRM. Compare verified reviews, pricing, and features. (https://www.g2.com/products/motork/competitors/alternatives)
+- Financial Reports - MotorK plc : Financial Reports  Annual and Half-year Reports 2025 2024 2023 2022 2021  MotorK plc (https://investor.motork.io/financial-reports/)
 - MotorK plc : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle MotorK plc Logiciels - Autres (Technologie) - Performances sectorielles 5FS:FRA (https://www.zonebourse.com/cours/action/MOTORK-PLC-129226280/secteur-valorisation/)
+- MotorK plc : Comparaison Sectorielle (Logiciels - Autres) par ... : Comparaison sectorielle MotorK plc Logiciels - Autres (Technologie) - Performances sectorielles MTRK:AMS (https://www.zonebourse.com/cours/action/MOTORK-PLC-128408816/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports  MotorK Investors : Annual and half-year financial reports for MotorK plc from 2021 onwards. (https://www.motork.ai/investor/financial-reports)
+- MotorK Financials  Investor Reports & Key Performance Metrics : Apr 16, 2025 · Access detailed financial information, reports and metrics on MotorK's performance as a leading automotive SaaS company. (https://investor.motork.io/quarterly-results/)
 - Financial Information  MotorK Investors : Quarterly and full-year results for MotorK plc, from 2021 to today. (https://www.motork.ai/investor/financial-information)
-- MotorK FY25 Annual Report Publication - MotorK plc : Apr 30, 2026 · MotorK PLC today published its Board of Directors has approved the Annual Report and Accounts for the financial year ended 31 December 2025. (https://investor.motork.io/regulated-information/motork-plc-annual-report-publication-fy2025/)
-- Comptes et résultats MotorK : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de MotorK : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/motork-GB00BMXH3352-comptes.html)
+- Comptes et résultats MotorK : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de MotorK : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/motork-GB00BMXH3352-comptes.html)

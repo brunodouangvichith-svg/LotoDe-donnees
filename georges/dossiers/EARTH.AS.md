@@ -1,6 +1,6 @@
 # Green Earth Group N.V. (EARTH.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 41
 - Devise : EUR
-- Capitalisation : 11,270,722
-- Cours / valeur comptable : -0.7548117
+- Capitalisation : 11,120,779
+- Cours / valeur comptable : -0.7447698
 - Marge nette : 0.0%
 - Marge opérationnelle : -651.9%
 - Liquidité générale : 0.24
@@ -53,17 +53,21 @@ Ratios calculés :
 | ROE | 49.7% | 66.1% | -115.6% | -18.7% |
 | Croissance du CA | 203.4% | 104.7% | -96.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Green Earth Group N.V. (EARTH) Stock Price Today - WSJ : View the latest Green Earth Group N.V. (EARTH) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/NL/XAMS/EARTH)
-- EARTH.NL  Green Earth Group N.V. Company Profile ... : Company profile for Green Earth Group N.V. including key executives, insider trading, ownership, revenue and average growth rates. View detailed EARTH.NL description & address. (https://www.wsj.com/market-data/quotes/NL/XAMS/EARTH/company-people)
 - GREEN EARTH GROUP  NL0009169515  Euronext exchange Live quotes : Stock GREEN EARTH GROUP N.V. Common Stock NL0009169515 XAMS Euronext Amsterdam Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NL0009169515-XAMS/market-information)
-- Green Earth Group NV, EARTH:AEX profile - FT.com : 4 days ago · Green Earth Group NV, formerly DGB Group NV, is a Netherlands-based Company that operates as an environmental and sustainable commodities enterprise that integrates nature restoration with... (https://markets.ft.com/data/equities/tearsheet/profile?s=EARTH:AEX)
+- Green Earth Group N.V. Stock (EARTH) - Quote Euronext ... : Sep 3, 2020 · Green Earth Group N.V. is a project developer of high-qualisty, large-Scale carbon and biodiversity projects accredited by third parties. The Group is focused on nature conservation and helping biodiversity flourish by assisting governm (https://www.marketscreener.com/quote/stock/GREEN-EARTH-GROUP-N-V-6434/)
+- Green Earth Group NV (EARTH) Peers & Similar Stocks ... - ADVFN : Green Earth Group NV (EARTH) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/EURONEXT/EARTH/peers-comparison)
+- Green Earth Group N.V. Company & People  EARTH  Barron's : Dec 15, 2026 · Green Earth Group NV is a holding company, which engages in the development of projects to generate nature compensation in the form of biodiversity offsets and carbon offsets. (https://www.barrons.com/market-data/stocks/earth/company-people?countrycode=nl)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

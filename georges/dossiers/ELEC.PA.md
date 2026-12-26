@@ -1,6 +1,6 @@
 # Électricite de Strasbourg Société Anonyme (ELEC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 1,130
 - Devise : EUR
-- Capitalisation : 1,190,118,016
-- PER (12 mois) : 9.140969
-- Cours / valeur comptable : 1.8524098
+- Capitalisation : 1,207,324,544
+- PER (12 mois) : 9.172112
+- Cours / valeur comptable : 1.8791916
 - Marge nette : 10.8%
 - Marge opérationnelle : 15.0%
 - ROE : 20.8%
 - Dette / capitaux propres (%) : 2.918
 - Liquidité générale : 1.93
-- Rendement du dividende (%) : 8.32
+- Rendement du dividende (%) : 8.14
 - Bêta : 0.449
 - Plus haut 52 sem. : 252.0
 - Plus bas 52 sem. : 152.6
@@ -55,24 +55,25 @@ Ratios calculés :
 | ROE | 23.4% | 25.7% | 19.7% | 13.2% |
 | Croissance du CA | -11.9% | -17.9% | 36.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - Électricité de Strasbourg — Wikipédia : Électricité de Strasbourg (ES) est une société anonyme française de production d'électricité et de commercialisation de gaz et d'électricité dans le Bas-Rhin. Fondée en 1899 et installée à Strasbourg, elle est aujourd'hui rattachée au groupe Électric (https://fr.wikipedia.org/wiki/Électricité_de_Strasbourg)
-- Électricite de Strasbourg Société Anonyme (ELECP) PER : Oct 3, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Électricite de Strasbourg Société Anonyme car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissanc (https://fr.investing.com/pro/BATS-CHIXE:ELECP/explorer/pe_ltm)
-- Electricité de Strasbourg S.A.: Shareholders Board Members ... : May 25, 2009 · Electricité de Strasbourg S.A. is France's N°2 largest electricity distributor. Net sales break down by activity as follows: - production and sale of electricity and natural gas (73%); - distribution of electricity and natural gas (26. (https://www.marketscreener.com/quote/stock/ELECTRICITE-DE-STRASBOURG-5007/company/)
-- Electricité de Strasbourg S.A. : Performances sectorielles ... : Oct 13, 2026 · Comparaison sectorielle Electricité de Strasbourg S.A. Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles ELEC:EPA (https://www.zonebourse.com/cours/action/ELECTRICITE-DE-STRASBOURG-5007/secteur/)
+- Électricite de Strasbourg Société Anonyme (ELECP) PER : Oct 3, 2026 · La section suivante rassemble les informations en termes de PER pour Électricite de Strasbourg Société Anonyme : Nous avons identifié les entreprises suivantes comme étant similaires à... (https://fr.investing.com/pro/BATS-CHIXE:ELECP/explorer/pe_ltm)
+- Electricité de Strasbourg S.A.: Shareholders Board Members ... : May 25, 2009 · Electricité de Strasbourg S.A.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext ... (https://www.marketscreener.com/quote/stock/ELECTRICITE-DE-STRASBOURG-5007/company/)
+- Électricité de Strasbourg_RA_2024 : Le chiffre d’affaires des offres de marché sur l’exercice 2024, en baisse de l'ordre de –20 % vs 2023, reflète l’écart de prix du marché pour les années 2023 et 2024, tel qu’il était au moment des contractualisations. (https://images.connaissancedesenergies.org/articles/pdf-actualites/rapport-d-activite-2024.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- Investisseurs et actionnaires : és strasbourg, electricité ... : Feb 18, 2026 · Électricité de Strasbourg S.A est cotée sur Euronext (compartiment B). Retrouvez ici nos informations dédiées aux actionnaires, regroupant toutes les informations réglementées essentielles. Accédez à nos rapports d'activité et document (https://groupe.es.fr/investisseurs-et-presse/investisseurs-et-actionnaires)
-- Électricité de Strasbourg : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Électricité de Strasbourg : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/elec-strasbourg-FR0000031023-comptes.html)
-- Chiffre d'affaires et résultat Electricite de Strasbourg ... : Consultez les comptes détaillés de la société Electricite de Strasbourg. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/electricite-de-strasbourg-FR0000031023,FR.html)
-- Société ELECTRICITE DE STRASBOURG : Chiffre d'affaires ... : Description : ELECTRICITE DE STRASBOURG Société Anonyme au capital de 71.693.860 € Siège social : 26, boulevard du Président Wilson 67932 Strasbourg Cedex 9 558 501 912 RCS Strasbourg www.es.fr . Publication au titre de l’article R. 232-11 du Code de (https://www.pappers.fr/entreprise/electricite-de-strasbourg-558501912)
+- recherche indisponible (No results found.)

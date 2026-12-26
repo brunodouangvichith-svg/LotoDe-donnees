@@ -1,6 +1,6 @@
 # GL Events SA (GLO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,16 +8,16 @@
 - Industrie : Specialty Business Services
 - Pays : France
 - Devise : EUR
-- Capitalisation : 881,439,808
-- PER (12 mois) : 10.5438595
-- PER (prévu) : 8.094712
-- Cours / valeur comptable : 1.6097927
+- Capitalisation : 907,839,040
+- PER (12 mois) : 10.85965
+- PER (prévu) : 8.33715
+- Cours / valeur comptable : 1.6580062
 - Marge nette : 4.8%
 - Marge opérationnelle : 10.5%
 - ROE : 14.9%
 - Dette / capitaux propres (%) : 255.461
 - Liquidité générale : 0.945
-- Rendement du dividende (%) : 3.36
+- Rendement du dividende (%) : 3.23
 - Bêta : 1.105
 - Plus haut 52 sem. : 36.25
 - Plus bas 52 sem. : 23.4
@@ -56,24 +56,25 @@ Ratios calculés :
 | ROE | 17.1% | 16.0% | 13.6% | 12.8% |
 | Croissance du CA | 5.1% | 15.1% | 8.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de GL Events  Similarweb : Voir les performances de GL Events en novembre 2026, analyser l'état des actions et la situation financière de GL Events, découvrir les principaux concurrents de GL Events, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/gl-events.com/)
 - Les marques concurrente de GL events : La marque GL events, fondée en 1978 (France), fait partie de notre Top 50 Croissance Web Services aux entreprises, a 69 marques sœurs et 1035 marques concurrentes. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-gl-events-20361694300-fr0000066672/marques-concurrentes/)
 - Concurrents de gl-events-venues.com - Top sites comme gl ... : Les 10 sites les plus performants comme gl-events-venues.com en mai 2025 sont classés par leur affinité avec gl-events-venues.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/gl-events-venues.com/competitors/)
-- Event organisation, event services, venues  GL events : Operating in over 20 countries and with more than 6,000 employees, our Group is structured around three complementary divisions: Live, Exhibitions, and Venues. GL events provides a unique and integrated service package for designing, producing, and h (https://www.gl-events.com/en)
+- Concurrents de GL EVENT EXHIBITIONS - FranceEnvironnement : Concurrents potentiels de GL EVENT EXHIBITIONS Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à GL EVENT EXHIBITIONS. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle (https://www.franceenvironnement.com/entreprise/gl-events--brignais-400131221/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- RÉSULTATS FINANCIERS - GL events : Mar 5, 2026 · Retrouvez toutes les annonces de résultats, chiffres d'affaires et toutes les dates des grands rendez-vous financiers de l'année. (https://www.gl-events.com/fr/resultats-financiers)
-- Résultats annuels GL events : France, Brésil et Chili affichent de bonnes performances commerciales et opérationnelles. Frais fixes rapportés au chiffre d'affaires en légère augmentation (+1,2 pts). Dynamique de la marge opérationnelle affectée par les difficultés rencontrées par (https://www.gl-events.com/sites/default/files/2026-03/RÉSULTATS+ANNUELS+2025+FR.pdf)
-- Comptes et résultats GL Events : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de GL Events : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gl-events-FR0000066672-comptes.html)
-- Société GL EVENTS : Chiffre d'affaires, statuts, extrait d ...Résultats entreprise GL EVENTS, chiffre d'affaires (CA) et : Organisation, préparation et conduite de tous types d'évènements, expositions, salons, concours, festivals, foires et toutes manifestations à buts commerciaux ou de publicité; conseils en organisation et direction des affaires ; services d'organisati (https://www.pappers.fr/entreprise/gl-events-351571757)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

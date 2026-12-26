@@ -1,6 +1,6 @@
 # Vivoryon Therapeutics N.V. (VVY.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Germany
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 25,053,722
-- PER (prévu) : -2.7290323
-- Cours / valeur comptable : 15.962265
+- Capitalisation : 24,046,834
+- PER (prévu) : -2.6193547
+- Cours / valeur comptable : 15.320754
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -285.2%
@@ -54,6 +54,12 @@ Ratios calculés :
 | ROE | -187.3% | -261.0% | -107.8% | -106.2% |
 | Croissance du CA | n/d | -100.0% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-22
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-27 · Simply Wall St. · Here's Why We're Watching Vivoryon Therapeutics' (AMS:VVY) Cash Burn Situation
@@ -61,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Vivoryon Therapeutics N.V. : Comparaison sectorielle par ... : Comparaison sectorielle Vivoryon Therapeutics N.V. Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles VVY:AMS (https://www.zonebourse.com/cours/action/VIVORYON-THERAPEUTICS-N-V-60857040/secteur-notations/)
-- Vivoryon Therapeutics N.V.: Sector comparison by ... : Mar 18, 2026 · Sector comparison Vivoryon Therapeutics N.V. Other Biotechnology & Medical Research (Healthcare) - Sector performance VVYN:VIE (https://www.marketscreener.com/quote/stock/VIVORYON-THERAPEUTICS-N-V-185062175/sector-ratings/)
-- Annual Report 2024 - vivoryon.com : The Company is registered with the name Vivoryon Therapeutics N.V. in the Trade Register of the Netherlands Chamber of Commerce under number 81075480 (Sector ‘Advisering, onderzoek en overige specialistische zakelijke dienstverlening’, Activiteit (SB (https://www.vivoryon.com/wp-content/uploads/2025/04/Vivoyon-Therapeutics_Annual-Report-2024.pdf)
+- Vivoryon Therapeutics N.V.: Sector comparison by ... : Mar 20, 2026 · Sector comparison Vivoryon Therapeutics N.V. Other Biotechnology & Medical Research (Healthcare) - Sector performance 05Y: (https://www.marketscreener.com/quote/stock/VIVORYON-THERAPEUTICS-N-V-116202789/sector-ratings/)
+- Vivoryon Therapeutics N.V. Reports Q3 2026 Financial Results ... : Nov 5, 2026 · Vivoryon has recently signed an agreement with partner Simcere Pharmaceutical Group Ltd. to regain development and commercial rights for lead asset varoglutamstat in Greater China, consolidating global rights and supporting the Company’ (https://www.vivoryon.com/vivoryon-therapeutics-n-v-reports-q3-2026-financial-results-and-provides-business-update/)
 - Vivoryon Therapeutics N.V. : Segments d'activités et ... : Comprendre l'activité et la répartition du chiffre d'affaires de Vivoryon Therapeutics N.V. (VVY). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/VIVORYON-THERAPEUTICS-N-V-60857040/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- Vivoryon Therapeutics N.V. Reports Full Year 2025 Financial ... : Apr 23, 2026 · Halle (Saale) / Munich, Germany, April 23, 2026 – Vivoryon Therapeutics N.V. (Euronext Amsterdam: VVY; NL00150002Q7) (Vivoryon), a clinical stage company developing small molecule medicines for inflammatory and fibrotic disorders, with (https://www.vivoryon.com/vivoryon-therapeutics-n-v-reports-full-year-2025-financial-results-and-provides-business-update/)
-- Vivoryon Therapeutics N.V. 2026 filings — annual reports ... : All 26 regulatory filings released by Vivoryon Therapeutics N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vivoryon-therapeutics-nv/2026/)
+- Vivoryon Therapeutics N.V. Reports H1 2026 Financial Results ... : Aug 6, 2026 · Vivoryon’s key strategic priority is to secure the funding necessary to advance varoglutamstat into a Phase 2b clinical study in patients with advanced diabetic kidney disease (DKD) stage 3b/4 in order to confirm the compelling data obs (https://www.vivoryon.com/vivoryon-therapeutics-n-v-reports-h1-2026-financial-results-and-provides-business-update/)
+- Vivoryon Therapeutics N.V. 2026 filings — annual reports ... : All 35 regulatory filings released by Vivoryon Therapeutics N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vivoryon-therapeutics-nv/2026/)
 - Vivoryon : comptes, chiffre d'affaires, résultat net et bilan : Dec 3, 2026 · Retrouvez les comptes consolidés IFRS de Vivoryon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vivoryon-NL00150002Q7-comptes.html)
-- Vivoryon Therapeutics - Rapports annuels - CompaniesMarketCap.com : Vivoryon Therapeutics N.V. est une biotech en phase clinique basée à Halle-sur-Saale, en Allemagne, et domiciliée à Amsterdam. Ses petites molécules visent les maladies rénales inflammatoires et fibrotiques. Son candidat phare, le varoglutamstat, cib (https://companiesmarketcap.com/fr/vivoryon-therapeutics/rapports-annuels/)
+- Vivoryon Therapeutics N.V. Reports H1 2026 ... - BioSpace : Aug 6, 2026 · Vivoryon's key strategic priority is to secure the funding necessary to advance varoglutamstat into a Phase 2b clinical study in patients with advanced diabetic kidney disease (DKD) stage 3b/4 in order to confirm the compelling data obs (https://www.biospace.com/press-releases/vivoryon-therapeutics-n-v-reports-h1-2026-financial-results-and-provides-business-update)

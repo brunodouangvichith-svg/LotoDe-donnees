@@ -1,6 +1,6 @@
 # REN - Redes Energéticas Nacionais, SGPS, S.A. (RENE.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Portugal
 - Effectif : 822
 - Devise : EUR
-- Capitalisation : 2,573,642,496
-- PER (12 mois) : 13.857143
-- PER (prévu) : 15.957885
-- Cours / valeur comptable : 1.6059604
+- Capitalisation : 2,590,225,152
+- PER (12 mois) : 13.946428
+- PER (prévu) : 16.060705
+- Cours / valeur comptable : 1.616308
 - Marge nette : 17.7%
 - Marge opérationnelle : 22.6%
 - ROE : 12.6%
 - Dette / capitaux propres (%) : 147.748
 - Liquidité générale : 0.314
-- Rendement du dividende (%) : 3.27
+- Rendement du dividende (%) : 3.28
 - Bêta : 0.192
 - Plus haut 52 sem. : 4.05
 - Plus bas 52 sem. : 3.16
@@ -51,6 +51,15 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.5% | 9.8% | 9.9% | 7.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | n/d | 67 | 73 | 64 |
+| Résultat net | n/d | 57 | 36 | 56 |
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-18 · Simply Wall St. · REN (ENXTLS:RENE) Stock Looks About Right on Earnings
@@ -58,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Redes Energeticas Nacionais Sgps SA (RENE) - ADVFN : Redes Energeticas Nacionais Sgps SA (RENE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/RENE/peers-comparison)
 - Redes Energeticas Nacionais Sgps SA (RENE) Comparaison des ... : Redes Energeticas Nacionais Sgps SA (RENE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/redes-energeticas-nacion-RENE/concurrents)
+- REN - Redes Energéticas Nacionais, SGPS, S.A. : Comparaison ... : Notations sectorielles REN - Redes Energéticas Nacionais, SGPS, S.A. OTC Markets (https://www.zonebourse.com/cours/action/REN-REDES-ENERGETICAS-NAC-195174231/secteur-notations/)
+- Investors  Results and presentations REN : REN plays a central role in facilitating the energy transition, promoting the integration of new renewable energy sources into the electricity system and the decarbonization of gas networks. (https://www.ren.pt/en-gb/investors/)
 - REN - Redes Energéticas Nacionais, SGPS, S.A. (RENE N ... : Dec 22, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à REN - Redes Energéticas Nacionais, SGPS, S.A. car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/BMV:RENEN/explorer/shares_out)
-- REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A.Investors  Results and presentations RENREN Redes Energeticas Nacionais SGP : Find company research, competitor information, contact details & financial data for REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A. of LISBOA, LISBOA. Get the latest business insights from Dun & Bradstreet. REN plays a central role in facilitating the  (https://www.dnb.com/business-directory/company-profiles.ren_-_redes_energéticas_nacionais_sgps_sa.c488a65a4c676bbd2a33461aad450146.html)
 
 ## Recherche web : résultats et perspectives
 
-- Investors  Results and presentations REN : REN plays a central role in facilitating the energy transition, promoting the integration of new renewable energy sources into the electricity system and the decarbonization of gas networks. (https://www.ren.pt/en-gb/investors/)
-- REN - Redes Energéticas Nacionais, SGPS, S.A. publie ses ... : Mar 5, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 1 051,2 millions EUR contre 982,87 millions EUR l'année précédente. (https://www.zonebourse.com/actualite-bourse/ren-redes-energeticas-nacionais-sgps-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-3-ce7e5fd8db8bfe26)
-- REN-Redes Energeticas Nacionais -Annual Report 2025 : Mar 20, 2026 · REN's Integrated Report brings together the reporting of operating, financial, sustainability (including economic, social and environmental aspects - ESG) and corporate governance information from all REN Group companies. (https://financialfilings.com/filings/ren-redes-energeticas-nacionais/annual-report/2026/33075626/)
-- REN Redes Energeticas Nacionais SGPS S A : Consolidated and ... : Mar 20, 2026 · REN's Integrated Report brings together the reporting of operating, financial, sustainability (including economic, social and environmental aspects - ESG) and corporate governance information from all REN Group companies. (https://www.marketscreener.com/news/ren-redes-energeticas-nacionais-sgps-s-a-consolidated-and-individual-accountsa-reporting-documen-ce7e5edfd18af02c)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

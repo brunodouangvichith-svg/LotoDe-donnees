@@ -1,6 +1,6 @@
 # Circio Holding ASA (CRNA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 10
 - Devise : NOK
-- Capitalisation : 2,697,333,760
-- PER (prévu) : -29.903227
-- Cours / valeur comptable : 4.9073586
+- Capitalisation : 2,676,965,376
+- PER (prévu) : -29.677418
+- Cours / valeur comptable : 4.8703017
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -25.6%
@@ -52,17 +52,20 @@ Ratios calculés :
 | ROE | 367.5% | -459.8% | 114.6% | -16870.5% |
 | Croissance du CA | n/d | -100.0% | -98.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-14
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Reports – Circio : Circio Holding ASA (OSE:TRVX, to be changed to CRNA), a biotechnology company developing novel circular RNA and immunotherapy medicines. (https://www.circio.com/en/financial-reports/)
-- Annual Report 2025 - circio.com : The research and development of novel pharmaceuticals is time consuming, costly and involves high risk, and as Circio depends on third parties to conduct several of its preclinical studies, delays or other unforeseen issues outside of Circio’s contro (https://www.circio.com/en/wp-content/uploads/sites/2/2023/11/annual-report-2025-circio-group-260415.pdf)
-- Circio Holding ASA 2026 filings — annual reports & disclosures : All 137 regulatory filings released by Circio Holding ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/targovax/2026/)
-- Circio Holding ASA (CRNA) Annual Reports & Filings : Circio Holding ASA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/targovax/)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Lindbergh S.p.A. (LDB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 263
 - Devise : EUR
-- Capitalisation : 107,345,704
-- PER (12 mois) : 35.3125
-- PER (prévu) : 26.588236
-- Cours / valeur comptable : 8.725869
+- Capitalisation : 105,920,760
+- PER (12 mois) : 34.84375
+- PER (prévu) : 26.235292
+- Cours / valeur comptable : 8.610039
 - Marge nette : 8.1%
 - Marge opérationnelle : 11.5%
 - ROE : 28.3%
@@ -57,17 +57,24 @@ Ratios calculés :
 | ROE | 24.0% | 3.8% | 19.6% | 16.8% |
 | Croissance du CA | 36.0% | 49.1% | -28.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Homepage - Lindbergh : Since 2021, Lindbergh S.p.A. has been listed on the Euronext Growth Milan market, which is dedicated to small and medium-sized enterprises with great growth potential that operate in a dynamic, competitive market. We would like to share the present a (https://lindberghspa.it/en/)
+- LINDBERGH  IT0005469272  Euronext exchange Live quotes : 3 days ago · Stock LINDBERGH Common Stock IT0005469272 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005469272-EXGM)
+- Lindbergh S.p.A. : Comparaison Sectorielle (Gestion des ... : Comparaison sectorielle Lindbergh S.p.A. Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles LDBMF: (https://www.zonebourse.com/cours/action/LINDBERGH-S-P-A-193316373/secteur-consensus/)
+- Lindbergh S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Lindbergh S.p.A. Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles LDB:BIT (https://www.zonebourse.com/cours/action/LINDBERGH-S-P-A-130945935/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements and reports - Lindbergh : Esplora i bilanci e le relazioni finanziarie di Lindbergh S.p.A., con dettagli trasparenti sulle performance aziendali e le strategie di crescita. (https://lindberghspa.it/en/financial-statements-and-reports/)
 - Bilanci e Relazioni - Lindbergh : Esplora i bilanci e le relazioni finanziarie di Lindbergh S.p.A., con dettagli trasparenti sulle performance aziendali e le strategie di crescita. (https://lindberghspa.it/it/bilanci-e-relazioni/)
 - Lindbergh S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 26, 2026 · Le chiffre d'affaires s'est établi à 32,83 millions d'euros, comparativement aux 24,13 millions d'euros affichés lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/lindbergh-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8de80f221)
-- Résultats entreprise LINDBERGH, chiffre d'affaires (CA) et ... : Consultez les données financières de LINDBERGH LDB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gLDB/)
+- Lindbergh : le résultat net annuel s'tablit à 2,6 millions d ... : Mar 26, 2026 · Lindbergh S.p.A. est une société basée en Italie dont l'activité principale consiste à fournir une plateforme technologique (T-LINQ) pour les services, les produits et les solutions ... (https://www.zonebourse.com/actualite-bourse/lindbergh-le-resultat-net-annuel-s-tablit-a-2-6-millions-d-euros-ce7e51dad088f720)

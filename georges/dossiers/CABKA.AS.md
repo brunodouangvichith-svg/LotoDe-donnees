@@ -1,6 +1,6 @@
 # Cabka N.V. (CABKA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 423
 - Devise : EUR
-- Capitalisation : 49,616,756
-- PER (prévu) : 28.571428
-- Cours / valeur comptable : 0.95969284
+- Capitalisation : 52,593,760
+- PER (prévu) : 30.285713
+- Cours / valeur comptable : 1.0172744
 - Marge nette : -0.8%
 - Marge opérationnelle : 3.5%
 - ROE : -2.9%
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -14.6% | -16.5% | -2.2% | -40.9% |
 | Croissance du CA | -0.6% | -7.6% | -5.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-15 · Simply Wall St. · Cabka And 2 Other European Penny Stocks To Watch
@@ -63,8 +69,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cabka: specialist in plastic pallets and large containers - Cabka : Since 1994, Cabka makes high quality pallets and containers from recycled plastic that makes logistic systems more sustainable and efficient. (https://cabka.com/)
+- Cabka N.V.: Industry and Sector Chart  CABKA  NL00150000S7 ... : Dec 25, 2025 · Sector Chart Cabka N.V. Stocks CABKA NL00150000S7 Plastic Containers & Packaging ... Summary Quotes (https://www.marketscreener.com/quote/stock/CABKA-N-V-115395161/graphics-sector/)
+- Cabka N.V. : Performances sectorielles - Conteneurs et ... : Comparaison sectorielle Cabka N.V. Conteneurs et emballages en plastique (Matériaux de base) - Performances sectorielles CABKA:AMS (https://www.zonebourse.com/cours/action/CABKA-N-V-115395161/secteur/)
+- Cabka N.V.: Financial Data Forecasts Estimates and ... : 3 days ago · Cabka N.V.: Forcasts, revenue, earnings, analysts expectations, ratios for Cabka N.V. Stock  CABKA  NL00150000S7 (https://www.marketscreener.com/quote/stock/CABKA-N-V-115395161/finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cabka : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Cabka : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cabka-NL00150000S7-comptes.html)
+- Cabka N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Cabka N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/cabka-nv/)
+- Cabka N.V. 2025 filings — annual reports & disclosures : All 24 regulatory filings released by Cabka N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cabka-nv/2025/)
+- Cabka - Annual Reports - CompaniesMarketCap.com : Cabka N.V. is a maker of reusable transport packaging from recycled plastic, headquartered in the Netherlands. It is best known for its plastic pallets. It also makes large containers and ECO products for road construction, traffic safety and gardeni (https://companiesmarketcap.com/cabka/annual-reports/)

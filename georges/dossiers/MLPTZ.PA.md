@@ -1,6 +1,6 @@
 # Reboost Blockchain Corp. (MLPTZ.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,7 +8,7 @@
 - Industrie : Asset Management
 - Pays : France
 - Devise : EUR
-- Capitalisation : 14,617,604
+- Capitalisation : 14,766,764
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Rendement du dividende (%) : 0.0
@@ -41,6 +41,10 @@ Ratios calculés :
 |---|---|---|
 | ROE | 9.5% | -29.0% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -50,7 +54,7 @@ Ratios calculés :
 - Société REBOOST BLOCKCHAIN CORP : Chiffre d ... - Pappers : May 19, 2026 · La Société a pour objet, directement ou indirectement, en France et dans tout autre pays : la prise d'intérêts et de participations dans toutes société ou entreprise française ou étrangère par tout moyen,... Voir plus. Domiciliez votre (https://www.pappers.fr/entreprise/reboost-blockchain-corp-833663172)
 - Reboost Blockchain Corp. : Résultats annuels 202 : REBOOST BLOCKCHAIN CORP. est une société spécialisée dans la prise de participations dans des entreprises technologiques et dans la sécurisation de protocoles décentralisés. (https://pyratzcorp.com/documents/press/2026-04-17-annual-results-2025.pdf)
 - Reboost Blockchain Corp. (MLPTZ.PA) - Yahoo Finance : Find the latest Reboost Blockchain Corp. (MLPTZ.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MLPTZ.PA/?fr=sycsrp_catchall)
-- Reboost Blockchain : Résultats annuels 2025  Zonebourse : Apr 18, 2026 · REBOOST BLOCKCHAIN CORP. est une société spécialisée dans la prise de participations dans des entreprises technologiques et dans la sécurisation de protocoles décentralisés. (https://www.zonebourse.com/actualite-bourse/reboost-blockchain-resultats-annuels-2025-ce7e50d3db89f127)
+- Coretech 5 devient Reboost Blockchain Corp - Boursier.com : Jul 2, 2025 · Conseils et cours de l'action Pyratz Corp (ex Reboost Blockchain Corp, ex-Coretech 5) - MLPTZ - FR0013371507. Retrouvez nos infos exclusives, l'historique de cotation. (https://www.boursier.com/actions/actualites/news/coretech-5-devient-reboost-blockchain-corp-961825.html)
 
 ## Recherche web : résultats et perspectives
 

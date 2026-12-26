@@ -1,6 +1,6 @@
 # Kering SA (KER.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : France
 - Effectif : 41,147
 - Devise : EUR
-- Capitalisation : 18,434,043,904
-- PER (prévu) : 17.871115
-- Cours / valeur comptable : 1.2725856
+- Capitalisation : 18,537,068,544
+- PER (prévu) : 17.970991
+- Cours / valeur comptable : 1.2796979
 - Marge nette : -1.5%
 - Marge opérationnelle : 11.3%
 - ROE : -1.6%
 - Dette / capitaux propres (%) : 116.567
 - Liquidité générale : 2.047
-- Rendement du dividende (%) : 1.97
+- Rendement du dividende (%) : 1.98
 - Bêta : 1.062
 - Plus haut 52 sem. : 320.5
-- Plus bas 52 sem. : 149.6
+- Plus bas 52 sem. : 148.7
 
 ## Activité (Yahoo Finance)
 
@@ -56,18 +56,30 @@ Ratios calculés :
 | ROE | 0.5% | 7.6% | 19.6% | 25.8% |
 | Croissance du CA | -13.0% | -13.8% | -3.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-09
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Investing.com · Kering drops to 10-year low as investors lose patience with Gucci turnaround
 - 2026-12-22 · Investing.com · Jefferies cuts targets on luxury stocks amid weakening demand
 - 2026-12-21 · Moby · Kering’s Luxury Hangover Gets Worse
 - 2026-12-21 · Retail Insight Network · Kering faces potential 2026 loss following €1.2bn Valentino impairment charge
 - 2026-12-21 · Bloomberg · Kering Takes €1.2 Billion Impairment on Its 30% Valentino Stake
-- 2026-12-21 · WWD · Kering Updates Valuation of Valentino Investment
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kering (KER) Comparaison des Concurrents Déclarés ... : Kering (KER) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/kering-KER/concurrents)
+- Kering SA Peers & Key Competitors - GlobalData : Discover information and data insights on Kering SA key competitors and market peers. (https://www.globaldata.com/company-profile/kering/competitors/)
+- Les chiffres clés du Groupe Kering et de ses Maisons : Sep 2, 2026 · Groupe de luxe mondial, Kering regroupe et fait grandir un ensemble de Maisons emblématiques dans la Mode, la Maroquinerie, la Joaillerie et la Lunetterie. Retrouvez ci-dessous toutes les données financières clés du Groupe. (https://www.kering.com/fr/finance/a-propos-de-kering/)
+- Kering Competitors - Comparably : See below how Kering compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/kering/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats 2025 : amélioration séquentielle, cap sur une ... : Feb 9, 2026 · En 2025, le chiffre d’affaires total du segment Kering Eyewear et Corporate, s’élève à 1,6 milliard d’euros, en hausse de 1 % en données publiées et de 3 % en comparable. (https://www.kering.com/fr/actualites/resultats-2025-amelioration-sequentielle-cap-sur-une-nouvelle-phase-de-croissance-durable-et-profitable/)
+- Résultats Annuels 2024  Kering : - Au quatrième trimestre 2024, le chiffre d’affaires est en retrait de 12% en données publiées ainsi qu’en comparable. Les ventes dans le réseau en propre sont en baisse de 13% en comparable. Les tendances dans toutes les régions, hors Japon, s’améli (https://www.kering.com/fr/actualites/resultats-annuels-2024/)
+- Comptes et résultats Kering : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Kering : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kering-FR0000121485-comptes.html)
+- Résultats entreprise KERING, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de KERING KER Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPKER/)

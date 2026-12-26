@@ -1,6 +1,6 @@
 # Zaptec ASA (ZAP.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Norway
 - Effectif : 214
 - Devise : NOK
-- Capitalisation : 6,539,759,104
-- PER (12 mois) : 46.17284
-- PER (prévu) : 26.436794
-- Cours / valeur comptable : 9.908598
+- Capitalisation : 6,723,361,792
+- PER (12 mois) : 47.469135
+- PER (prévu) : 27.179003
+- Cours / valeur comptable : 10.18678
 - Marge nette : 7.4%
 - Marge opérationnelle : 9.9%
 - ROE : 20.7%
 - Dette / capitaux propres (%) : 7.897
 - Liquidité générale : 1.835
-- Rendement du dividende (%) : 5.38
+- Rendement du dividende (%) : 5.2
 - Bêta : 1.395
-- Plus haut 52 sem. : 75.9
+- Plus haut 52 sem. : 76.9
 - Plus bas 52 sem. : 21.4
 
 ## Activité (Yahoo Finance)
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | 7.1% | -0.5% | 3.3% | -16.3% |
 | Croissance du CA | 20.9% | -9.7% | 90.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 512 | 506 | 457 | 433 |
+| Résultat opérationnel | 54 | 62 | 42 | 31 |
+| Résultat net | 34 | 57 | 19 | 32 |
+| Croissance du CA sur un an | 38.6% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-22 · GuruFocus.com · Zaptec ASA (STU:6I4) (Q2 2026) Earnings Call Highlights: Record Revenue and Order Intake Signal ...
@@ -64,11 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Zaptec ASA: Actionnaires Dirigeants et Profil Société  ZAP ... : 3 days ago · Zaptec ASA: Présentation de la société Zaptec ASA, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/ZAPTEC-ASA-113464121/societe/)
+- Zaptec ASA : Comparaison Sectorielle (Equipement et ... : Principaux concurrents ... Equipement et composants électriques - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ZAPTEC-ASA-148532998/secteur-consensus/)
+- Reports and presentations - Zaptec : News from the ZAP ticker will be published at Oslo Stock Exchange. Get Zaptec’s quarterly and annual reports. (https://www.zaptec.com/company/investor-relations/reports-and-presentations)
+- Zaptec ASA (ZAP.OL) Stock Price, News, Quote & History ... : Zaptec ASA engages in the development and sale of chargers, charging systems, and services for electric car charging in Norway, Sweden, Switzerland, Denmark, Iceland, rest of Europe, and... (https://finance.yahoo.com/quote/ZAP.OL/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Zaptec : Get Zaptec’s quarterly and annual reports. (https://www.zaptec.com/company/investor-relations/reports-and-presentations)
-- Rapport annuel 2024  Zaptec : Apr 8, 2025 · Le conseil d'administration de Zaptec ASA a approuvé le rapport annuel de Zaptec pour 2024. Zaptec Pro et Zaptec Go 2 répondent aux exigences de la réglementation européenne AFIR pour 2027. (https://www.zaptec.com/fr/actualites-et-success-stories/actualites/rapport-annuel-2024)
-- Zaptec AS 2026 filings — annual reports & disclosures : All 42 regulatory filings released by Zaptec AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/zaptec-as/2026/)
-- Zaptec ASA (OSL:ZAP) Revenue - Stock Analysis : 14 hours ago · Current and historical revenue information for Zaptec ASA (OSL:ZAP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ZAP/revenue/)
+- Zaptec enregistre un chiffre d’affaires record et améliore ... : Nov 5, 2026 · En progression de 39 % sur un an, le chiffre d’affaires s’accompagne d’un EBITDA qui a presque triplé sur la même période. Une performance qui confirme la dynamique de croissance du groupe et l'amélioration de sa rentabilité. (https://www.zaptec.com/fr/actualites-et-success-stories/actualites/zaptec-enregistre-un-chiffre-daffaires-record-et-ameliore-encore-sa-rentabilite)
+- Zaptec AS 2026 filings — annual reports & disclosures : All 43 regulatory filings released by Zaptec AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/zaptec-as/2026/)
+- Zaptec ASA (OSL:ZAP) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Zaptec ASA (OSL:ZAP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ZAP/revenue/)

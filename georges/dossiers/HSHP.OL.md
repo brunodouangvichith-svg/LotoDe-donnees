@@ -1,6 +1,6 @@
 # Himalaya Shipping Ltd. (HSHP.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Bermuda
 - Effectif : 3
 - Devise : NOK
-- Capitalisation : 7,867,956,224
-- PER (12 mois) : 10.550284
-- PER (prévu) : 10.80849
-- Cours / valeur comptable : 5.1246243
+- Capitalisation : 7,886,823,936
+- PER (12 mois) : 10.575584
+- PER (prévu) : 10.83441
+- Cours / valeur comptable : 5.1369133
 - Marge nette : 39.9%
 - Marge opérationnelle : 65.2%
 - ROE : 47.1%
 - Dette / capitaux propres (%) : 409.013
 - Liquidité générale : 1.223
-- Rendement du dividende (%) : 14.85
+- Rendement du dividende (%) : 14.25
 - Bêta : 0.964
 - Plus haut 52 sem. : 183.8
 - Plus bas 52 sem. : 86.4
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 10.9% | 13.6% | 1.0% | -2.2% |
 | Croissance du CA | 6.7% | 236.8% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 62 | 54 | 34 | 42 |
+| Résultat opérationnel | 45 | 37 | 17 | 26 |
+| Résultat net | 33 | 25 | 5 | 14 |
+| Croissance du CA sur un an | 64.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-12 · GuruFocus.com · Himalaya Shipping Ltd (HSHP) Q3 2026 Earnings Call Highlights: Net Profit Surges to $33. ...
@@ -66,14 +77,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Himalaya Shipping Ltd - Competitors/Peers Analysis : Forecaster Analyst Estimates for Himalaya Shipping Ltd share price target, revenues, EPS, net income and more (https://us.trendlyne.com/us/fundamentals/peer-group/1539304/HSHP/himalaya-shipping-ltd/)
-- Himalaya Shipping (HSHP) Competitors: Peer Stocks Compared : 4 days ago · Himalaya Shipping (HSHP) competitors: 12 similar companies, including Safe Bulkers, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/HSHP/competitors/)
+- Himalaya Shipping Ltd - Competitors/Peers Analysis : Himalaya Shipping Ltd competitor comparison and performance snapshot within industry (https://us.trendlyne.com/us/fundamentals/peer-group/1539304/HSHP/himalaya-shipping-ltd/)
+- Himalaya Shipping (HSHP) Competitors: Peer Stocks Compared : Dec 18, 2026 · Himalaya Shipping (HSHP) competitors: 12 similar companies, including Safe Bulkers, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/HSHP/competitors/)
 - Himalaya Shipping Ltd Market share relative to its ... : Himalaya Shipping Ltd 's Q4 2025 quarter and 12 months market share, relative to the HSHP's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=HSHP)
-- Himalaya Shipping Ltd. : Comparaison Sectorielle (Fret et ... : Comparaison sectorielle Himalaya Shipping Ltd. Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles HSHP:NYSE (https://www.zonebourse.com/cours/action/HIMALAYA-SHIPPING-LTD-145770701/secteur-consensus/)
+- Himalaya Shipping Ltd. : Comparaison Sectorielle (Fret et ... : Comparaison sectorielle Himalaya Shipping Ltd. Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles HSHP O:STO (https://www.zonebourse.com/cours/action/HIMALAYA-SHIPPING-LTD-137177564/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise HIMALAYA SHIPPNG, chiffre d'affaires (CA ... : Consultez les données financières de HIMALAYA SHIPPNG HSHP NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/HSHP/)
-- Himalaya Shipping 2026 filings — annual reports & disclosures : All 436 regulatory filings released by Himalaya Shipping in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/himalaya-shipping/2026/)
-- Himalaya Shipping (OSL:HSHP) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Himalaya Shipping Ltd. (OSL:HSHP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HSHP/revenue/)
-- Himalaya Shipping Annual Report 2025 (Mar 12, 2026, PDF) : Mar 12, 2026 · Himalaya Shipping (HSHP · BMG4660A1036) Annual Report 2025 (PDF), published March 12, 2026. "Himalaya Shipping Ltd. (HSHP) files 2025 Annual Report on Form 20-F - Attachment: Himalaya Shipping Ltd…" (https://financialfilings.com/filings/himalaya-shipping/annual-report/2026/32937066/)
+- Himalaya Shipping 2026 filings — annual reports & disclosures : All 440 regulatory filings released by Himalaya Shipping in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/himalaya-shipping/2026/)
+- Résultats entreprise HIMALAYA SHIPPNG, chiffre d'affaires (CA ... : Consultez les données financières de HIMALAYA SHIPPNG HSHP NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/HSHP/)
+- Himalaya Shipping Ltd - Quarterly Results and Financial ... : Nov 17, 2026 · Himalaya Shipping Ltd quarterly and annual financials: results, revenue, profit, P&L, balance sheet, cash flow, financial ratios, revenue mix, peer comparison, and financial documents (https://trendlyne.com/fundamentals/financials/1539304/HSHP/himalaya-shipping-ltd/)
+- Himalaya Shipping Investor Relations — Annual Reports ... : Dec 31, 2025 · Himalaya Shipping investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/himalaya-shipping/)

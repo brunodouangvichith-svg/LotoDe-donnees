@@ -1,6 +1,6 @@
 # IRCE S.p.A. (IRC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 562
 - Devise : EUR
 - Capitalisation : 56,531,100
-- PER (12 mois) : 5.3500004
+- PER (12 mois) : 5.0952387
 - PER (prévu) : 4.976744
 - Cours / valeur comptable : 0.33516052
 - Marge nette : 2.5%
@@ -18,7 +18,7 @@
 - ROE : 6.6%
 - Dette / capitaux propres (%) : 68.392
 - Liquidité générale : 1.826
-- Rendement du dividende (%) : 2.88
+- Rendement du dividende (%) : 2.8
 - Bêta : 0.734
 - Plus haut 52 sem. : 2.46
 - Plus bas 52 sem. : 1.805
@@ -56,18 +56,33 @@ Ratios calculés :
 | ROE | 4.0% | 4.6% | 5.4% | 6.4% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 113 | 118 | 106 | n/d |
+| Résultat opérationnel | 7 | 8 | 7 | 2 |
+| Résultat net | 2 | 3 | 4 | 1 |
+| Croissance du CA sur un an | 36.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- IRCE SPA (442474474) : Chiffre d'affaires, statuts ... - PappersIRCE S.p.A. : Comparaison sectorielle par Notation ...IR : Jan 1, 2002 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Comparaison sectorielle IRCE S. (https://www.pappers.fr/entreprise/irce-spa-442474474)
+- IRCE S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle IRCE S.p.A. Fils et câbles (Valeurs industrielles) - Performances sectorielles IRCm: (https://www.zonebourse.com/cours/action/IRCE-S-P-A-111962727/secteur-notations/)
+- IRCE S.p.A.: Shareholders Board Members Managers and Company ... : Business description: IRCE S.p.A. IRCE SpA is an Italy-based company engaged in the manufacture of winding wires and cables. (https://www.marketscreener.com/quote/stock/IRCE-S-P-A-76224/company/)
+- IRCE S.p.A. : Segments d'activités et Répartition ... : Jan 1, 2026 · Comprendre l'activité et la répartition du chiffre d'affaires de IRCE S.p.A. (IRCm). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse Suisse (https://ch.zonebourse.com/cours/action/IRCE-S-P-A-111962727/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial statements and reports, Investor relations IRCE : Dec 31, 2025 · Download Financial statements and reports IRCE. (https://www.irce.it/eng/investor-relations-dettaglio.php?id_cat=4)
+- Bilanci e relazioni, Investor relations IRCE : Dec 31, 2025 · Scarica i Bilanci e relazioni IRCE. (https://www.irce.it/ita/investor-relations-dettaglio.php?id_cat=4)
+- IRCE SPA (442474474) : Chiffre d'affaires, statuts, extrait d ...Société IRCE (890929193) : Chiffre d'affaires, statuts  : Jan 1, 2002 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Nov 12, 2020 · Les déclarations (https://www.pappers.fr/entreprise/irce-spa-442474474)
+- Société IRCE (890929193) : Chiffre d'affaires, statuts ... : Nov 12, 2020 · Les déclarations de comptes de IRCE nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à 350 000 € en 2022. (https://www.pappers.fr/entreprise/irce-890929193)

@@ -1,6 +1,6 @@
 # Tenaris S.A. (TEN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Luxembourg
 - Effectif : 24,875
 - Devise : EUR
-- Capitalisation : 28,926,177,280
-- PER (12 mois) : 16.560694
-- PER (prévu) : 13.247659
-- Cours / valeur comptable : 1.928228
+- Capitalisation : 29,370,421,248
+- PER (12 mois) : 17.111765
+- PER (prévu) : 13.451113
+- Cours / valeur comptable : 1.9578413
 - Marge nette : 16.2%
 - Marge opérationnelle : 18.2%
 - ROE : 11.9%
 - Dette / capitaux propres (%) : 2.834
 - Liquidité générale : 3.245
-- Rendement du dividende (%) : 3.9
+- Rendement du dividende (%) : 3.63
 - Bêta : 0.436
-- Plus haut 52 sem. : 28.87
-- Plus bas 52 sem. : 16.19
+- Plus haut 52 sem. : 29.09
+- Plus bas 52 sem. : 16.295
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 11.6% | 12.3% | 23.3% | 18.4% |
 | Croissance du CA | -4.3% | -15.8% | 26.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,102 | 2,967 | 3,100 | 2,995 |
+| Résultat opérationnel | 598 | 494 | 587 | 557 |
+| Résultat net | 509 | 477 | 541 | 449 |
+| Croissance du CA sur un an | 4.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · 24/7 Wall St. · Tuesday’s Top Analyst Dividend Stock Calls From Wall Street: Apple Hospitality REIT, Digital Realty, DTE Energy, Tyson Foods and More
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Tenaris Sa Market share relative to its competitors, as of Q4 ... : May 9, 2026 · Market share of Tenaris Sa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationsh (https://csimarket.com/stocks/competitionSEG2.php?code=TS)
-- Top Tenaris (TS) Competitors 2026  MarketBeat : 22 hours ago · Is Tenaris (NYSE:TS) the best stock in the Energy Equipment & Services industry? Compare TS to competitors like SLB and BKR with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/TS/competitors-and-alternatives/)
 - Tenaris SA (TEN) Publicly Disclosed Competitors Comparison ... : Tenaris SA (TEN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/TEN/competitors)
+- Top Tenaris (TS) Competitors 2026  MarketBeat : 2 days ago · Should you buy Tenaris stock or one of its competitors? Tenaris's main competitors and comparable companies include SLB (SLB), Baker Hughes (BKR), Halliburton (HAL), TechnipFMC (FTI), and NOV (NOV). Companies are selected based on simila (https://www.marketbeat.com/stocks/NYSE/TS/competitors-and-alternatives/)
+- Tenaris Sa Market share relative to its competitors, as of Q4 ... : May 9, 2026 · Market share of Tenaris Sa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationsh (https://csimarket.com/stocks/competitionSEG2.php?code=TS)
 - Tenaris SA (TS) Competitors 2026 - GuruFocus : Compare Tenaris SA (TS) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/TS/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- Tenaris Files its 2025 Annual Report and its Annual Report on ... : Mar 30, 2026 · LUXEMBOURG, March 30, 2026 (GLOBE NEWSWIRE) -- Tenaris S.A. (NYSE and Mexico: TS and EXM Italy: TEN) filed today its 2025 Annual Report with the Luxembourg Stock Exchange, with the U.S. Securities and Exchange Commission (SEC) and with (https://ir.tenaris.com/news-releases/news-release-details/tenaris-files-its-2025-annual-report-and-its-annual-report-form)
+- Informes Anuales - Tenaris : Report any conduct contrary to Tenaris’s Code of Conduct or its principles. Subscribe to our newsletter to stay up to date on all things Tenaris. Any questions? Get in touch. We'd love to hear from you. (https://ir.tenaris.com/sp/informes-anuales)
+- Tenaris Files its 2025 Annual Report and its Annual Report on ... : Mar 30, 2026 · Tenaris will also file tomorrow, March 31, 2026, its annual report on Form 20-F for the year ended December 31, 2025, with the U.S. Securities and Exchange Commission (SEC). (https://ir.tenaris.com/news-releases/news-release-details/tenaris-files-its-2025-annual-report-and-its-annual-report-form)
 - Résultats entreprise TENARIS, chiffre d'affaires (CA) et ... : Consultez les données financières de TENARIS TEN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gTEN/)
 - Quarterly Results - Tenaris : The Investor Relations website contains information about Tenaris's business for stockholders, potential investors, and financial analysts. (https://ir.tenaris.com/financial-and-sustainability-reports/quarterly-results)
-- Tenaris 2024 Annual Report: Industrial leadership ... : Apr 3, 2025 · Tenaris has released its 2024 Annual Report, highlighting the company's commitment to industrial excellence, sustainability, and innovation. (https://www.tenaris.com/en/news/2025/tenaris-2024-annual-report-industrial-leadership-sustainability-and-community-impact)

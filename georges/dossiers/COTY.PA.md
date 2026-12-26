@@ -1,6 +1,6 @@
 # Coty Inc. (COTY.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,21 +56,35 @@ Ratios calculés :
 | ROE | -19.3% | -10.0% | 2.3% | 12.9% |
 | Croissance du CA | -1.5% | -3.7% | 10.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,555 | 1,269 | 1,282 | 1,679 |
+| Résultat opérationnel | 172 | -46 | -10 | 154 |
+| Résultat net | 110 | -141 | -408 | -124 |
+| Croissance du CA sur un an | -1.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Insider Monkey · Coty Inc. (COTY) is Amongst the Best NYSE-Listed Penny Stocks According to Hedge Funds
+- 2026-12-23 · Trefis · What Next For e.l.f. Beauty Stock After The Drop?
 - 2026-12-12 · Simply Wall St. · How Investors Are Reacting To Coty (COTY) Gucci License Loss
 - 2026-12-11 · Insider Monkey · Coty Inc. (COTY) Sinks for 5th Straight Session. Analyst Weighs In
 - 2026-12-10 · Investing.com · Coty downgraded to Sell at Goldman as risk/reward skews negative
-- 2026-12-09 · Just Drinks · Former Campari CEO to join Diageo board
-- 2026-12-09 · Zacks · Zacks Industry Outlook Highlights The Estee Lauder, e.l.f. Beauty, Coty and Helen of Troy
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Coty (COTY) Competitors 2026  MarketBeat $COTY : 2 days ago · Should you buy Coty stock or one of its competitors? Coty's main competitors and comparable companies include Celsius (CELH), e.l.f. Beauty (ELF), Interparfums (IPAR), Herbalife (HLF), and Edgewell Personal Care (EPC). Companies are sele (https://www.marketbeat.com/stocks/NYSE/COTY/competitors-and-alternatives/)
+- Top Coty Competitors and Alternatives  Craft.co : Coty's main competitors include Shiseido, Estee Lauder, L'Oreal and Sally Beauty. Compare Coty to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/coty/competitors)
+- Coty Inc Competitors: Market Share & Financial Comparison ... : Dec 19, 2026 · Coty Inc's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/COTY-Competitors)
+- Coty Inc (COTY) Competitors 2026 - GuruFocus : Compare Coty Inc (COTY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/COTY/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Reports and Additional Information  coty.com : November 13, 2023 Supplemental Information: Prestige Sell Out September 28, 2023 Coty EU Prospectus June 6, 2021 Additional Financial Information (https://investors.coty.com/financial-information/annual-reports-and-s4-filings/default.aspx)
-- Comptes et résultats Coty : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Coty : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/coty-US2220702037-comptes.html)
-- Résultats entreprise COTY, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de COTY COTY NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/COTY/)
-- Chiffre d'affaires et résultat Coty, comptes détaillés, bilan ... : Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/coty-US2220702037,FR.html)
+- Société Actions Coty - COTY US2220702037 - Investir : Comptes de résultats: Chiffre d'affaires · 5 806 600 · 5 892 900 · 6 118 000 
+- Coty : comptes, chiffre d'affaires, résultat net et bilan : September 28, 2026 - Le chiffre d'affaires recule de 1,5 %, à 5,81 MdUSD contre 5,89 MdUSD sur l'exercice précédent. Le résultat net s'établit à -605 MUSD (-64,4 % vs 2025). 
+- Coty : chiffres clés, résultats et profil de la société  ABC Bourse : Sur l'exercice 2026, elle a réalisé un chiffre d'affaires de 5 807 M$ et un résultat net de -605 M$. 
+- Coty Inc.: Prévisions et Estimations des Analystes  COTY  Zonebourse : Période Fiscale : Juin: Chiffre d'affaires ^ 1; 2021: 4 630; 2022: 5 304; 2023: 5 554; 2024: 6 118; 2025: 5 893; 2026: 5 738; 2027: 5 749… 

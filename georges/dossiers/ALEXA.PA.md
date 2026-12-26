@@ -1,6 +1,6 @@
 # Exacompta Clairefontaine S.A. (ALEXA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 3,377
 - Devise : EUR
-- Capitalisation : 157,275,712
-- PER (12 mois) : 6.25
-- Cours / valeur comptable : 0.2842774
+- Capitalisation : 153,881,280
+- PER (12 mois) : 6.115108
+- Cours / valeur comptable : 0.27814192
 - Marge nette : 3.2%
 - Marge opérationnelle : 4.8%
 - ROE : 4.6%
 - Dette / capitaux propres (%) : 36.143
 - Liquidité générale : 2.981
-- Rendement du dividende (%) : 4.97
+- Rendement du dividende (%) : 5.22
 - Bêta : 0.21
 - Plus haut 52 sem. : 171.0
 - Plus bas 52 sem. : 136.0
@@ -56,24 +56,25 @@ Ratios calculés :
 | ROE | 3.9% | 5.9% | 8.4% | 5.7% |
 | Croissance du CA | -3.5% | -1.4% | 0.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Exacompta Clairefontaine — Wikipédia : Exacompta Clairefontaine est créé en 1996 par le regroupement d' Exacompta, Clairefontaine et AFA 2. Avec le rachat de Rhodia en 1997 3 et de Éditions Quo Vadis en 1999 4, le groupe est premier en France quant aux parts de marché, face à son concurre (https://fr.wikipedia.org/wiki/Exacompta_Clairefontaine)
-- Société EXACOMPTA CLAIREFONTAINE : Chiffre d'affaires ... : Jan 6, 2022 · EXACOMPTA CLAIREFONTAINE à ETIVAL-CLAIREFONTAINE (88480) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE ... (https://www.pappers.fr/entreprise/exacompta-clairefontaine-505780296)
-- THE GROUP - Exacompta Clairefontaine : Exacompta Clairefontaine is the only group in Western Europe to produce and process paper at the same time. This enables it to control all the manufacturing stages and to offer products of constant quality. (https://www.exacomptaclairefontaine.fr/en/the-group/)
-- Exacompta Clairefontaine SA, ALEXA:PAR profile - FT.com : 4 days ago · Exacompta Clairefontaine SA (ALEXA:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALEXA:PAR)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Archives des Rapports annuels - Exacompta Clairefontaine : Explorez les rapports annuels archivés d'Exacompta Clairefontaine pour un aperçu complet de leurs activités et réalisations. (https://www.exacomptaclairefontaine.fr/category/infos-reglementaires/rapports-annuels/)
-- Exacompta Clairefontaine : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Exacompta Clairefontaine : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/exacompta-clairef-FR0000064164-comptes.html)
-- Société EXACOMPTA CLAIREFONTAINE : Chiffre d'affaires ... : Jan 6, 2022 · EXACOMPTA CLAIREFONTAINE à ETIVAL-CLAIREFONTAINE (88480) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE ... (https://www.pappers.fr/entreprise/exacompta-clairefontaine-505780296)
-- EXERCICE 2025 - exacomptaclairefontaine.fr : En exécution de la mission qui nous a été confiée par votre Assemblée Générale, nous avons effectué l’audit des comptes annuels de la société EXACOMPTA CLAIREFONTAINE relatifs à l’exercice clos le 31 décembre 2025, tels qu’ils sont joints au présent  (https://www.exacomptaclairefontaine.fr/wp-content/uploads/2026/05/Rapport-Annuel-2025.pdf)
+- Exacompta Clairefontaine : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Exacompta Clairefontaine : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/exacompta-clairef-FR0000064164-comptes.html)
+- Société EXACOMPTA CLAIREFONTAINE : Chiffre d'affaires ... : Jan 6, 2022 · EXACOMPTA CLAIREFONTAINE à ETIVAL-CLAIREFONTAINE (88480) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/exacompta-clairefontaine-505780296)
+- EXERCICE 2025 - exacomptaclairefontaine.fr : Endettement Au 31 décembre 2025, pour un chiffre d’affaires de 802 450 K€, l’endettement financier brut du Groupe s’élève à 182 335 K€ dont 34 060 K€ de dette financière induite par l’activation des contrats de location (IFRS 16). Les capitaux propre (https://www.exacomptaclairefontaine.fr/wp-content/uploads/2026/05/Rapport-Annuel-2025.pdf)
+- Exacompta Clairefontaine : chiffre d'affaires en recul de 3,3 ... : Sep 18, 2026 · Alors que le chiffre d'affaires recule sur des marchés du papier et de la papeterie orientés à la baisse, le groupe affiche une progression de son résultat opérationnel et de son résultat net, portée en partie par la maîtrise des coûts (https://www.ideal-investisseur.fr/actions-b/exacompta-clairefontaine-chiffre-daffaires-en-recul-de-33-mais-resultat-net-a-10-m/25314.html)

@@ -1,6 +1,6 @@
 # Sabaf S.p.A. (SAB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 1,700
 - Devise : EUR
-- Capitalisation : 133,018,664
-- PER (prévu) : 11.009062
-- Cours / valeur comptable : 0.8957452
+- Capitalisation : 136,713,632
+- PER (prévu) : 11.31487
+- Cours / valeur comptable : 0.92062706
 - Marge nette : -0.3%
 - Marge opérationnelle : 5.6%
 - ROE : 0.5%
 - Dette / capitaux propres (%) : 88.663
 - Liquidité générale : 1.697
-- Rendement du dividende (%) : 5.47
+- Rendement du dividende (%) : 5.23
 - Bêta : 0.655
 - Plus haut 52 sem. : 14.6
 - Plus bas 52 sem. : 9.62
@@ -56,13 +56,22 @@ Ratios calculés :
 | ROE | 3.4% | 4.2% | 1.9% | 9.8% |
 | Croissance du CA | -2.4% | 19.8% | -6.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 71 | 74 | 70 | 66 |
+| Résultat opérationnel | 1 | 1 | 1 | 0 |
+| Résultat net | 2 | -2 | 1 | -2 |
+| Croissance du CA sur un an | 2.1% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 

@@ -1,6 +1,6 @@
 # Odfjell Technology Ltd. (OTL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : United Kingdom
 - Effectif : 2,418
 - Devise : NOK
-- Capitalisation : 2,486,223,616
-- PER (12 mois) : 8.267716
-- PER (prévu) : 6.0576925
-- Cours / valeur comptable : 1.8987342
+- Capitalisation : 2,498,062,848
+- PER (12 mois) : 8.307087
+- PER (prévu) : 6.086539
+- Cours / valeur comptable : 1.9077758
 - Marge nette : 5.5%
 - Marge opérationnelle : 8.6%
 - ROE : 24.1%
 - Dette / capitaux propres (%) : 151.871
 - Liquidité générale : 1.803
-- Rendement du dividende (%) : 10.13
+- Rendement du dividende (%) : 9.61
 - Bêta : 0.749
 - Plus haut 52 sem. : 75.4
 - Plus bas 52 sem. : 53.2
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 25.9% | 18.4% | 32.0% | 32.5% |
 | Croissance du CA | 2.0% | 8.1% | 29.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,401 | 1,394 | 1,374 | 1,396 |
+| Résultat opérationnel | 143 | 136 | 94 | 113 |
+| Résultat net | 107 | 84 | 49 | 66 |
+| Croissance du CA sur un an | -2.3% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-21 · GuruFocus.com · Odfjell Technology Ltd (ODTLF) (Q2 2026) Earnings Call Highlights: Record EBITDA and Strategic ...
@@ -66,14 +75,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Odfjell Technology Ltd, OTL:OSL profile - FT.com : 3 days ago · Odfjell Technology Ltd. is an integrated supplier of offshore operations, well services technology and engineering solutions. The Company’s businesses include Well Services, Operations and... (https://markets.ft.com/data/equities/tearsheet/profile?s=OTL:OSL)
 - Odfjell Technology Ltd. : Comparaison sectorielle par ... : Comparaison sectorielle Odfjell Technology Ltd. Forage de pétrole maritime (Energie) - Performances sectorielles ODTLF: (https://www.zonebourse.com/cours/action/ODFJELL-TECHNOLOGY-LTD-151443394/secteur-notations/)
-- Odfjell Technology Ltd, OTL:OSL profile - FT.com : 22 hours ago · Odfjell Technology Ltd (OTL:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OTL:OSL)
-- Share information - Odfjell TechnologyAction Odfjell Technology Ltd.  Cours OTL Bourse Oslo Bors ...Odfjell Technology - : Odfjell Technology Ltd is listed on the Oslo Stock Exchange, and have an obligation to keep an updated lists of primary insiders. A link for the primary insiders will be available shortly after Odfjell Technology is listed for trading on the main lis (https://www.odfjelltechnology.com/investor/share-information/)
-- Action Odfjell Technology Ltd.  Cours OTL Bourse Oslo Bors ...Odfjell Technology - Performance Driven, Forward FocusedOd : Jun 3, 2022 · Odfjell Technology Ltd.: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Odfjell ... Combining 50 years of industry experience with the technology of tomorrow, (https://www.zonebourse.com/cours/action/ODFJELL-TECHNOLOGY-LTD-135706152/)
+- Share information - Odfjell TechnologyAction Odfjell Technology Ltd.  Cours OTL Bourse Oslo Bors ...Odfjell Technology ( : Odfjell Technology Ltd is listed on the Oslo Stock Exchange, and have an obligation to keep an updated lists of primary insiders. A link for the primary insiders will be available shortly after Odfjell Technology is listed for trading on the main lis (https://www.odfjelltechnology.com/investor/share-information/)
+- Action Odfjell Technology Ltd.  Cours OTL Bourse Oslo Bors ...Odfjell Technology (OSL:OTL) Company Profile & Description : Jun 3, 2022 · Odfjell Technology Ltd. est un fournisseur intégré de services d’exploitation offshore, de technologies de services de puits et de solutions d’ingénierie. Les activités de la société... 3 days ago · Odfjell Technology Ltd., together wit (https://www.zonebourse.com/cours/action/ODFJELL-TECHNOLOGY-LTD-135706152/)
 
 ## Recherche web : résultats et perspectives
 
-- Odfjell Technology 2026 filings — annual reports & disclosures : All 67 regulatory filings released by Odfjell Technology in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/odfjell-technology/2026/)
-- Odfjell Technology Annual Report 2025 - Odfjell Technology ... : Apr 21, 2026 · Odfjell Technology Ltd (the "Company") is the parent company of the Odfjell Technology Group (the "Group"), comprising of the Company and its subsidiaries. The Group provides offshore operations services, well services technology and p (https://financialfilings.com/filings/odfjell-technology/annual-report/2026/34696044/)
-- Odfjell Technology (OSL:OTL) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Odfjell Technology (OSL:OTL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/OTL/financials/)
-- Odfjell Technology (OSL:OTL) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Odfjell Technology Ltd. (OSL:OTL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OTL/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

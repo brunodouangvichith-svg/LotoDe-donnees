@@ -1,6 +1,6 @@
 # Sparebanken Møre (MORG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 412
 - Devise : NOK
-- Capitalisation : 5,607,430,656
-- PER (12 mois) : 11.623844
-- PER (prévu) : 11.283675
-- Cours / valeur comptable : 0.649761
+- Capitalisation : 5,601,481,216
+- PER (12 mois) : 11.611511
+- PER (prévu) : 11.271704
+- Cours / valeur comptable : 0.64907163
 - Marge nette : 44.2%
 - Marge opérationnelle : 57.9%
 - ROE : 11.3%
-- Rendement du dividende (%) : 6.39
+- Rendement du dividende (%) : 6.2
 - Bêta : 0.147
 - Plus haut 52 sem. : 123.66
 - Plus bas 52 sem. : 104.04
@@ -44,6 +44,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 11.0% | 12.0% | 12.2% | 9.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 262 | 275 | 211 | 297 |
+
+Prochaine publication de résultats : 2027-01-28
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-11 · Simply Wall St. · European Value Stocks Trading At Estimated Discounts
@@ -51,14 +59,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Sparebanken Møre Competitors  Companies like Sparebanken Møre : View Sparebanken Møre's top competitors like DNB, Eika, and Gjensidige. (https://rocketreach.co/sparebanken-more-competitors_b5c3b020f42e0f8e)
-- Sparebanken Møre : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Sparebanken Møre Banques - Autres (Services Financiers) - Performances sectorielles K5X: (https://www.zonebourse.com/cours/action/SPAREBANKEN-MORE-151293346/secteur-consensus/)
-- Sparebanken Møre : Performances sectorielles - Banques - Autres : Comparaison sectorielle Sparebanken Møre Banques - Autres (Services Financiers) - Performances sectorielles MORG: (https://www.zonebourse.com/cours/action/SPAREBANKEN-MORE-38988597/secteur/)
-- Sparebanken Møre : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Sparebanken Møre Banques - Autres (Services Financiers) - Performances sectorielles MORG: (https://ch.zonebourse.com/cours/action/SPAREBANKEN-MORE-38988597/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Sparebanken Møre : Annual reports and quarterly reports from Sparebanken Møre og Møre Boligkreditt. (https://www.sbm.no/en/about-us/in-english/reports-and-presentations/)
 - Sparebanken Møre - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports trimestriels Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/sparebanken-more/rapports-annuels/)
-- Sparebanken Møre - Annual Reports - CompaniesMarketCap.com : Sparebanken Møre Annual Reports from 2010 to 2025 (https://companiesmarketcap.com/sparebanken-more/annual-reports/)
+- Sparebanken Møre – Annual report 2025 - newsweb.oslobors.no : The General Meeting of Sparebanken Møre approved on 8 April 2026 the annual result for the 2025 financial year. The annual report is attached, including a zip file with XHTML/XBRL documents in accordance with the ESEF taxonomy. (https://newsweb.oslobors.no/message/670190)
 - Sparebanken Møre Investor Relations — Annual Reports ... : Sparebanken Møre investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sparebanken-mre/)

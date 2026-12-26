@@ -1,6 +1,6 @@
 # Expert.ai S.p.A. (EXAI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 250
 - Devise : EUR
-- Capitalisation : 171,890,208
-- PER (prévu) : 50.666668
-- Cours / valeur comptable : 4.2577033
+- Capitalisation : 169,402,320
+- PER (prévu) : 49.933334
+- Cours / valeur comptable : 4.196079
 - Marge nette : -5.7%
 - Marge opérationnelle : -1.3%
 - ROE : -8.0%
@@ -56,17 +56,24 @@ Ratios calculés :
 | ROE | -13.0% | -31.6% | -46.4% | -24.8% |
 | Croissance du CA | 47.6% | 2.2% | -1.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Expert.ai S.p.A. (EXSPF) Stock Competitors & Similar Stocks ...EXAI  Expert.AI S.p.A. Stock Overview (Italy: Milan)  Bar : Expert.ai S.p.A. (EXSPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 22 hours ago · Complete Expert.AI S.p.A. stock information by Barron's. View real-time (https://seekingalpha.com/symbol/EXSPF/peers/comparison)
-- EXAI  Expert.AI S.p.A. Stock Overview (Italy: Milan)  Barron's : 22 hours ago · Complete Expert.AI S.p.A. stock information by Barron's. View real-time EXAI stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/exai?countrycode=it)
 - Financial Reports - expert.ai : Sep 30, 2026 · Expert.ai Group Half Year Report 2026 – IFRS (Italian) (https://www.expert.ai/investors/financial-reports/)
-- EXPERT.AI SPA Company Profile  ROVERETO, TRENTO ... : Find company research, competitor information, contact details & financial data for EXPERT.AI SPA of ROVERETO, TRENTO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.expertai_spa.ec5fba8c44d02f4bea3f9fa77725e851.html)
+- EXPERT.AI SPA Company Profile  MODENA, MODENA  Competitors ... : Find company research, competitor information, contact details & financial data for EXPERT.AI SPA of MODENA, MODENA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.expertai_spa.009fafeb15dfaca002fe70dc10f7c247.html)
+- Top 10 Alternatives et concurrents de Stock Expert AI : Trouvez des applications gratuites et payantes de premier plan similaires à Stock Expert AI pour vos besoins en Logiciel de recherche financière. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/stock-expert-ai/competitors/alternatives)
+- Expert.AI S.p.A. Company & People  EXAI  Barron's : Expert.ai SpA engages in the development of semantic technology. The company was founded by Stefano Spaggiari, Marco Varone and Paolo Lombardi in 1989 and is headquartered in Modena, Italy. (https://www.barrons.com/market-data/stocks/exai/company-people?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports - expert.ai : Sep 30, 2026 · Expert.ai Group Half Year Report 2026 – IFRS (Italian) (https://www.expert.ai/investors/financial-reports/)
+- Financial Reports and Results  Expert.ai : Dec 31, 2024 · Expert.ai financial reports: annual and half-year IFRS reports of the group, including the 2026 half-year report, available to download since 2011. (https://www.expert.ai/en/investors/financial-reports)
+- Expert.Ai 2026 filings — annual reports & disclosures : All 45 regulatory filings released by Expert.Ai in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/expertai/2026/)
+- Expert.ai S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 12, 2026 · Expert.ai S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 39,62... (https://ch.zonebourse.com/actualite-bourse/expert-ai-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cdedf8ef426)
