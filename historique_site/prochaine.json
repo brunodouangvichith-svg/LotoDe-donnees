@@ -17,6 +17,15 @@
    "discipline": "trot attelé",
    "distance": 2700,
    "partants": 18
+  },
+  {
+   "date": "2026-12-28",
+   "heure": "13:55",
+   "lieu": "Pau",
+   "nom": "Prix Tekide (Prix Georges Pastre)",
+   "discipline": "obstacle",
+   "distance": 3500,
+   "partants": 18
   }
  ],
  "favoris": {
@@ -62,6 +71,51 @@
      "num": 3,
      "nom": "IASELMA",
      "cote": 22.0
+    }
+   ]
+  },
+  "2026-12-26": {
+   "releve": "26/12 à 13 h 46",
+   "chevaux": [
+    {
+     "num": 12,
+     "nom": "IRON DU GERS",
+     "cote": 3.4
+    },
+    {
+     "num": 8,
+     "nom": "ILEO PIERJI",
+     "cote": 6.0
+    },
+    {
+     "num": 14,
+     "nom": "HAMILTON DU HAM",
+     "cote": 8.0
+    },
+    {
+     "num": 9,
+     "nom": "IN RED",
+     "cote": 9.3
+    },
+    {
+     "num": 10,
+     "nom": "HEADSCOTT",
+     "cote": 9.5
+    },
+    {
+     "num": 2,
+     "nom": "I STILL LOVING YOU",
+     "cote": 12.0
+    },
+    {
+     "num": 3,
+     "nom": "HEUREUX DE FLEUR",
+     "cote": 13.0
+    },
+    {
+     "num": 7,
+     "nom": "ILLUSION JIPAD",
+     "cote": 14.0
     }
    ]
   }
