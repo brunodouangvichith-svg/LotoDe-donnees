@@ -1,6 +1,6 @@
 # Note comptable : Danieli & C. Officine Meccaniche S.p.A. (DAN.MI)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -31,3 +31,16 @@
 - chiffre d'affaires en baisse deux exercices de suite
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2026) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 9.5% | 5.7% | au-dessus de la médiane | 13e sur 33 | Specialty Industrial Machinery (industrie, 32 autres sociétés) |
+| Marge nette | 6.2% | 3.1% | au-dessus de la médiane | 14e sur 33 | Specialty Industrial Machinery (industrie, 32 autres sociétés) |
+| ROE | 7.7% | 6.2% | au-dessus de la médiane | 15e sur 35 | Specialty Industrial Machinery (industrie, 34 autres sociétés) |
+| Autonomie financière | 34.8% | 40.7% | en dessous de la médiane | 22e sur 35 | Specialty Industrial Machinery (industrie, 34 autres sociétés) |
+| Liquidité générale | 1.43 | 1.80 | en dessous de la médiane | 25e sur 35 | Specialty Industrial Machinery (industrie, 34 autres sociétés) |
+| Dette nette / EBITDA | -3.95 | 0.62 | en dessous de la médiane | 29e sur 31 | Specialty Industrial Machinery (industrie, 30 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

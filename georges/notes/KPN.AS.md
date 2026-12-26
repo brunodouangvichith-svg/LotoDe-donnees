@@ -1,6 +1,6 @@
 # Note comptable : Koninklijke KPN N.V. (KPN.AS)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -32,3 +32,16 @@
 - liquidité générale sous 1 (0.64)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 24.8% | 10.1% | au-dessus de la médiane | 3e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Marge nette | 14.7% | 2.2% | au-dessus de la médiane | 3e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| ROE | 24.3% | 8.8% | au-dessus de la médiane | 4e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Autonomie financière | 27.7% | 33.3% | en dessous de la médiane | 13e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Liquidité générale | 0.64 | 0.71 | en dessous de la médiane | 12e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Dette nette / EBITDA | 2.14 | 1.38 | au-dessus de la médiane | 6e sur 17 | Telecom Services (industrie, 16 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

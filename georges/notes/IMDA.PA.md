@@ -1,6 +1,6 @@
 # Note comptable : Immobiliere Dassault SA (IMDA.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -33,3 +33,16 @@
 - dette nette supérieure à 3 fois l'EBITDA (9.05)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 94.1% | 51.4% | au-dessus de la médiane | 1e sur 37 | Real Estate (secteur, 36 autres sociétés) |
+| Marge nette | 82.4% | 28.4% | au-dessus de la médiane | 7e sur 37 | Real Estate (secteur, 36 autres sociétés) |
+| ROE | 4.4% | 4.8% | en dessous de la médiane | 4e sur 7 | REIT - Diversified (industrie, 6 autres sociétés) |
+| Autonomie financière | 63.9% | 44.9% | au-dessus de la médiane | 1e sur 7 | REIT - Diversified (industrie, 6 autres sociétés) |
+| Liquidité générale | 0.13 | 1.04 | en dessous de la médiane | 7e sur 7 | REIT - Diversified (industrie, 6 autres sociétés) |
+| Dette nette / EBITDA | 9.05 | 8.67 | au-dessus de la médiane | 3e sur 6 | REIT - Diversified (industrie, 5 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

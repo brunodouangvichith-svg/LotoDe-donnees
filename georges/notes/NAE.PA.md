@@ -1,6 +1,6 @@
 # Note comptable : North Atlantic Energies (NAE.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : fragile**
 
@@ -36,3 +36,16 @@
 - free cash flow négatif au dernier exercice
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | -0.1% | 13.9% | en dessous de la médiane | 52e sur 60 | Energy (secteur, 59 autres sociétés) |
+| Marge nette | -0.8% | 7.3% | en dessous de la médiane | 48e sur 61 | Energy (secteur, 60 autres sociétés) |
+| ROE | -12.5% | 11.0% | en dessous de la médiane | 62e sur 68 | Energy (secteur, 67 autres sociétés) |
+| Autonomie financière | 25.0% | 42.3% | en dessous de la médiane | 53e sur 68 | Energy (secteur, 67 autres sociétés) |
+| Liquidité générale | 1.28 | 1.34 | en dessous de la médiane | 38e sur 67 | Energy (secteur, 66 autres sociétés) |
+| Dette nette / EBITDA | 1.63 | 0.83 | au-dessus de la médiane | 22e sur 63 | Energy (secteur, 62 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

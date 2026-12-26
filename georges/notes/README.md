@@ -1,6 +1,6 @@
-# Notes comptables : 2026-12-22
+# Notes comptables : 2026-12-26
 
-*Calculées sans IA à partir des dossiers. Règles et limites dans chaque note. Informatif, pas un conseil financier. 1287 valeurs.*
+*Calculées sans IA à partir des dossiers. Règles et limites dans chaque note. Informatif, pas un conseil financier. 1333 valeurs.*
 
 | Valeur | Solidité comptable | Alertes |
 |---|---|---|
@@ -66,6 +66,7 @@
 | [Belysse Group NV (BELYS.BR)](BELYS.BR.md) | fragile | 4 |
 | [Bénéteau S.A. (BEN.PA)](BEN.PA.md) | fragile | 4 |
 | [Belgrano (BGO.PA)](BGO.PA.md) | fragile | 7 |
+| [Biesse S.p.A. (BSS.MI)](BSS.MI.md) | fragile | 6 |
 | [BW Energy Limited (BWE.OL)](BWE.OL.md) | fragile | 4 |
 | [Caltagirone Editore SpA (CED.MI)](CED.MI.md) | fragile | 7 |
 | [Cloudberry Clean Energy ASA (CLOUD.OL)](CLOUD.OL.md) | fragile | 4 |
@@ -118,6 +119,7 @@
 | [Immsi S.p.A. (IMS.MI)](IMS.MI.md) | fragile | 6 |
 | [Inclusio SA (INCLU.BR)](INCLU.BR.md) | fragile | 4 |
 | [Induct AS (INDCT.OL)](INDCT.OL.md) | fragile | 4 |
+| [Interoil Exploration and Production ASA (IOX.OL)](IOX.OL.md) | fragile | 6 |
 | [Innate Pharma S.A. (IPH.PA)](IPH.PA.md) | fragile | 5 |
 | [Icelandic Salmon AS (ISLAX.OL)](ISLAX.OL.md) | fragile | 5 |
 | [Itera ASA (ITERA.OL)](ITERA.OL.md) | fragile | 4 |
@@ -133,6 +135,7 @@
 | [Landi Renzo S.p.A. (LNDR.MI)](LNDR.MI.md) | fragile | 6 |
 | [Solocal Group S.A. (LOCAL.PA)](LOCAL.PA.md) | fragile | 5 |
 | [Lectra SA (LSS.PA)](LSS.PA.md) | fragile | 4 |
+| [Martifer SGPS, S.A. (MAR.LS)](MAR.LS.md) | fragile | 4 |
 | [Mare Group S.p.A. (MARE.MI)](MARE.MI.md) | fragile | 6 |
 | [Marzocchi Pompe S.p.A. (MARP.MI)](MARP.MI.md) | fragile | 4 |
 | [Måsøval AS (MAS.OL)](MAS.OL.md) | fragile | 4 |
@@ -194,7 +197,6 @@
 | [Tessellis S.p.A. (TSL.MI)](TSL.MI.md) | fragile | 5 |
 | [TotalEnergies SE (TTE.PA)](TTE.PA.md) | fragile | 4 |
 | [Ubisoft Entertainment SA (UBI.PA)](UBI.PA.md) | fragile | 4 |
-| [Pierre et Vacances SA (VAC.PA)](VAC.PA.md) | fragile | 4 |
 | [Vivendi SE (VIV.PA)](VIV.PA.md) | fragile | 4 |
 | [Valneva SE (VLA.PA)](VLA.PA.md) | fragile | 4 |
 | [Voltalia SA (VLTSA.PA)](VLTSA.PA.md) | fragile | 4 |
@@ -278,7 +280,9 @@
 | [Alstom SA (ALO.PA)](ALO.PA.md) | à surveiller | 2 |
 | [Passat Société Anonyme (ALPAS.PA)](ALPAS.PA.md) | à surveiller | 2 |
 | [Pet Service Holding N.V. (ALPET.PA)](ALPET.PA.md) | à surveiller | 3 |
+| [PREATONI Group (ALPG.PA)](ALPG.PA.md) | à surveiller | 2 |
 | [Prologue S.A. (ALPRG.PA)](ALPRG.PA.md) | à surveiller | 3 |
+| [Prismaflex International, S.A. (ALPRI.PA)](ALPRI.PA.md) | à surveiller | 2 |
 | [Plastiques du Val de Loire (ALPVL.PA)](ALPVL.PA.md) | à surveiller | 2 |
 | [Prodways Group SA (ALPWG.PA)](ALPWG.PA.md) | à surveiller | 3 |
 | [Racing Force S.P.A. (ALRFG.PA)](ALRFG.PA.md) | à surveiller | 3 |
@@ -324,12 +328,15 @@
 | [Bevest ASA (BINT.OL)](BINT.OL.md) | à surveiller | 2 |
 | [Byggma ASA (BMA.OL)](BMA.OL.md) | à surveiller | 2 |
 | [Danone S.A. (BN.PA)](BN.PA.md) | à surveiller | 3 |
+| [Banque nationale de Belgique SA (BNB.BR)](BNB.BR.md) | à surveiller | 2 |
+| [Delta Drone SA (BNBS.PA)](BNBS.PA.md) | à surveiller | 2 |
 | [Banijay Group N.V. (BNJ.AS)](BNJ.AS.md) | à surveiller | 2 |
 | [Borgosesia S.p.A. (BO.MI)](BO.MI.md) | à surveiller | 3 |
 | [Bohus ASA (BOHUS.OL)](BOHUS.OL.md) | à surveiller | 2 |
 | [Bolloré SE (BOL.PA)](BOL.PA.md) | à surveiller | 3 |
 | [Borr Drilling Limited (BORR.OL)](BORR.OL.md) | à surveiller | 2 |
 | [bpost NV/SA (BPOST.BR)](BPOST.BR.md) | à surveiller | 3 |
+| [Brembo N.V. (BRE.MI)](BRE.MI.md) | à surveiller | 2 |
 | [Brioschi Sviluppo Immobiliare S.p.A. (BRI.MI)](BRI.MI.md) | à surveiller | 3 |
 | [Brunel International N.V. (BRNL.AS)](BRNL.AS.md) | à surveiller | 2 |
 | [Biotalys NV (BTLS.BR)](BTLS.BR.md) | à surveiller | 2 |
@@ -343,8 +350,10 @@
 | [Carmila S.A. (CARM.PA)](CARM.PA.md) | à surveiller | 3 |
 | [Cavendish Hydrogen ASA (CAVEN.OL)](CAVEN.OL.md) | à surveiller | 2 |
 | [CBo Territoria SA (CBOT.PA)](CBOT.PA.md) | à surveiller | 2 |
+| [Crypto Blockchain Industries SA (CBSAB.PA)](CBSAB.PA.md) | à surveiller | 3 |
 | [Franklin ClearBridge US Smaller Companies UCITS ETF USD Acc (CBSM.PA)](CBSM.PA.md) | à surveiller | 2 |
 | [Coca-Cola Europacific Partners PLC (CCEP.AS)](CCEP.AS.md) | à surveiller | 2 |
+| [Christian Dior SE (CDI.PA)](CDI.PA.md) | à surveiller | 3 |
 | [Cadeler plc (CDLR.OL)](CDLR.OL.md) | à surveiller | 3 |
 | [Cellularline S.p.A. (CELL.MI)](CELL.MI.md) | à surveiller | 2 |
 | [Cofle S.p.A. (CFL.MI)](CFL.MI.md) | à surveiller | 3 |
@@ -361,6 +370,7 @@
 | [Care Property Invest NV (CPINV.BR)](CPINV.BR.md) | à surveiller | 2 |
 | [Crosswood SA (CROS.PA)](CROS.PA.md) | à surveiller | 3 |
 | [CSG N.V. (CSG.AS)](CSG.AS.md) | à surveiller | 3 |
+| [CSP International Fashion Group S.p.A. (CSP.MI)](CSP.MI.md) | à surveiller | 3 |
 | [Ctac N.V. (CTAC.AS)](CTAC.AS.md) | à surveiller | 2 |
 | [CTP N.V. (CTPNV.AS)](CTPNV.AS.md) | à surveiller | 3 |
 | [CTT - Correios De Portugal, S.A. (CTT.LS)](CTT.LS.md) | à surveiller | 3 |
@@ -417,6 +427,7 @@
 | [E.T.S. S.P.A. Engineering and Technical Services (ETS.MI)](ETS.MI.md) | à surveiller | 2 |
 | [Expert.ai S.p.A. (EXAI.MI)](EXAI.MI.md) | à surveiller | 2 |
 | [Exosens (EXENS.PA)](EXENS.PA.md) | à surveiller | 2 |
+| [Exmar NV (EXM.BR)](EXM.BR.md) | à surveiller | 3 |
 | [Exor N.V. (EXO.AS)](EXO.AS.md) | à surveiller | 2 |
 | [FAE Technology S.p.A. (FAE.MI)](FAE.MI.md) | à surveiller | 2 |
 | [Franchetti S.p.A. (FCH.MI)](FCH.MI.md) | à surveiller | 3 |
@@ -427,6 +438,7 @@
 | [Flowsparks NV (FLSP.BR)](FLSP.BR.md) | à surveiller | 2 |
 | [La Forestière Equatoriale SA (FORE.PA)](FORE.PA.md) | à surveiller | 2 |
 | [Valeo SE (FR.PA)](FR.PA.md) | à surveiller | 3 |
+| [Frontline plc (FRO.OL)](FRO.OL.md) | à surveiller | 2 |
 | [FSDV Société anonyme (FSDV.PA)](FSDV.PA.md) | à surveiller | 2 |
 | [Gaumont SA (GAM.PA)](GAM.PA.md) | à surveiller | 2 |
 | [Groupe Bruxelles Lambert SA (GBLB.BR)](GBLB.BR.md) | à surveiller | 2 |
@@ -452,6 +464,7 @@
 | [High Co. SA (HCO.PA)](HCO.PA.md) | à surveiller | 3 |
 | [Hydrogène de France Société anonyme (HDF.PA)](HDF.PA.md) | à surveiller | 2 |
 | [Huddly AS (HDLY.OL)](HDLY.OL.md) | à surveiller | 3 |
+| [Hexagon Composites ASA (HEX.OL)](HEX.OL.md) | à surveiller | 3 |
 | [Haiki+ S.p.a (HIK.MI)](HIK.MI.md) | à surveiller | 3 |
 | [Havila Kystruten AS (HKY.OL)](HKY.OL.md) | à surveiller | 3 |
 | [Helyx Industries S.p.A. (HLX.MI)](HLX.MI.md) | à surveiller | 3 |
@@ -525,6 +538,7 @@
 | [Montepino Logística, SOCIMI, S.A. (MLMTP.PA)](MLMTP.PA.md) | à surveiller | 3 |
 | [Octopus Biosafety SA (MLOCT.PA)](MLOCT.PA.md) | à surveiller | 2 |
 | [Odiot S.A. (MLODT.PA)](MLODT.PA.md) | à surveiller | 2 |
+| [Roth Mions S.A. (MLROT.PA)](MLROT.PA.md) | à surveiller | 2 |
 | [Foncière Vindi Société Anonyme (MLVIN.PA)](MLVIN.PA.md) | à surveiller | 2 |
 | [Lagardere SA (MMB.PA)](MMB.PA.md) | à surveiller | 2 |
 | [Métropole Télévision S.A. (MMT.PA)](MMT.PA.md) | à surveiller | 3 |
@@ -562,6 +576,7 @@
 | [The Navigator Company, S.A. (NVG.LS)](NVG.LS.md) | à surveiller | 2 |
 | [NX Filtration N.V. (NXFIL.AS)](NXFIL.AS.md) | à surveiller | 3 |
 | [Nykode Therapeutics AS (NYKD.OL)](NYKD.OL.md) | à surveiller | 3 |
+| [Nyrstar NV (NYR.BR)](NYR.BR.md) | à surveiller | 3 |
 | [Nyxoah SA (NYXH.BR)](NYXH.BR.md) | à surveiller | 2 |
 | [Orange Belgium S.A. (OBEL.BR)](OBEL.BR.md) | à surveiller | 2 |
 | [Ocean GeoLoop AS (OCEAN.OL)](OCEAN.OL.md) | à surveiller | 2 |
@@ -653,11 +668,11 @@
 | [SoftwareOne Holding AG (SWON.OL)](SWON.OL.md) | à surveiller | 3 |
 | [Societe de Tayninh SA (TBSO.PA)](TBSO.PA.md) | à surveiller | 3 |
 | [Tecno S.p.a. (TCG.MI)](TCG.MI.md) | à surveiller | 2 |
+| [Tonner Drones SA (TDBS.PA)](TDBS.PA.md) | à surveiller | 2 |
 | [Technip Energies N.V. (TE.PA)](TE.PA.md) | à surveiller | 2 |
 | [Tekna Holding ASA (TEKNA.OL)](TEKNA.OL.md) | à surveiller | 3 |
 | [Telenor ASA (TEL.OL)](TEL.OL.md) | à surveiller | 2 |
 | [Tenaris S.A. (TEN.MI)](TEN.MI.md) | à surveiller | 2 |
-| [Tetragon Financial Ord (TFG.AS)](TFG.AS.md) | à surveiller | 2 |
 | [TGS ASA (TGS.OL)](TGS.OL.md) | à surveiller | 3 |
 | [Telecom Italia S.p.A. (TIT.MI)](TIT.MI.md) | à surveiller | 2 |
 | [Transgene SA (TNG.PA)](TNG.PA.md) | à surveiller | 2 |
@@ -719,6 +734,7 @@
 | [Aegon Ltd. (AGN.AS)](AGN.AS.md) | solide | 0 |
 | [Altea Green Power S.p.A. (AGP.MI)](AGP.MI.md) | solide | 1 |
 | [ageas SA/NV (AGS.BR)](AGS.BR.md) | solide | 0 |
+| [AHTS Group Ltd. (AHTS.OL)](AHTS.OL.md) | solide | 1 |
 | [Airbus SE (AIR.PA)](AIR.PA.md) | solide | 1 |
 | [AFC Ajax NV (AJAX.AS)](AJAX.AS.md) | solide | 1 |
 | [Ajax Resources Plc (AJAXR.OL)](AJAXR.OL.md) | solide | 0 |
@@ -821,6 +837,7 @@
 | [Société Anonyme des Bains de Mer et du Cercle des Étrangers à Monaco (BAIN.PA)](BAIN.PA.md) | solide | 1 |
 | [Banco BPM S.p.A. (BAMI.MI)](BAMI.MI.md) | solide | 0 |
 | [Koninklijke BAM Groep nv (BAMNB.AS)](BAMNB.AS.md) | solide | 1 |
+| [Barco NV (BAR.BR)](BAR.BR.md) | solide | 0 |
 | [BASSAC Société anonyme (BASS.PA)](BASS.PA.md) | solide | 1 |
 | [Brunello Cucinelli S.p.A. (BC.MI)](BC.MI.md) | solide | 1 |
 | [Banco Comercial Português, S.A. (BCP.LS)](BCP.LS.md) | solide | 0 |
@@ -878,6 +895,7 @@
 | [COFACE SA (COFA.PA)](COFA.PA.md) | solide | 0 |
 | [Coheris SA (COH.PA)](COH.PA.md) | solide | 0 |
 | [Colruyt Group N.V. (COLR.BR)](COLR.BR.md) | solide | 1 |
+| [Colt CZ Group SE (COLT.AS)](COLT.AS.md) | solide | 0 |
 | [Compagnie du Bois Sauvage S.A. (COMB.BR)](COMB.BR.md) | solide | 1 |
 | [Constellation Oil Services Holding S.A. (COSH.OL)](COSH.OL.md) | solide | 1 |
 | [Davide Campari-Milano N.V. (CPR.MI)](CPR.MI.md) | solide | 1 |
@@ -921,6 +939,7 @@
 | [Edenred SE (EDEN.PA)](EDEN.PA.md) | solide | 1 |
 | [Electricité et Eaux de Madagascar Société Anonyme (EEM.PA)](EEM.PA.md) | solide | 0 |
 | [FBD Holdings plc (EG7.IR)](EG7.IR.md) | solide | 1 |
+| [Mota-Engil, SGPS, S.A. (EGL.LS)](EGL.LS.md) | solide | 0 |
 | [EssilorLuxottica Société anonyme (EL.PA)](EL.PA.md) | solide | 1 |
 | [Électricite de Strasbourg Société Anonyme (ELEC.PA)](ELEC.PA.md) | solide | 1 |
 | [EL.En. S.p.A. (ELN.MI)](ELN.MI.md) | solide | 1 |
@@ -931,6 +950,7 @@
 | [SED Energy Holdings Plc (ENH.OL)](ENH.OL.md) | solide | 0 |
 | [EnergyVision NV (ENRGY.BR)](ENRGY.BR.md) | solide | 1 |
 | [Enervit S.p.A. (ENV.MI)](ENV.MI.md) | solide | 0 |
+| [Euronext N.V. (ENX.PA)](ENX.PA.md) | solide | 0 |
 | [Equasens Société anonyme (EQS.PA)](EQS.PA.md) | solide | 1 |
 | [Equita Group S.p.A. (EQUI.MI)](EQUI.MI.md) | solide | 0 |
 | [Eurofins Scientific SE (ERF.PA)](ERF.PA.md) | solide | 1 |
@@ -975,6 +995,7 @@
 | [Generalfinance S.p.A. (GF.MI)](GF.MI.md) | solide | 0 |
 | [Garofalo Health Care S.p.A. (GHC.MI)](GHC.MI.md) | solide | 0 |
 | [Gimv NV (GIMB.BR)](GIMB.BR.md) | solide | 0 |
+| [Gjensidige Forsikring ASA (GJF.OL)](GJF.OL.md) | solide | 0 |
 | [Gulf Keystone Petroleum Limited (GKP.OL)](GKP.OL.md) | solide | 1 |
 | [Glanbia plc (GL9.IR)](GL9.IR.md) | solide | 0 |
 | [Société Générale Société anonyme (GLE.PA)](GLE.PA.md) | solide | 0 |
@@ -1026,6 +1047,7 @@
 | [Kendrion N.V. (KENDR.AS)](KENDR.AS.md) | solide | 1 |
 | [Kitron ASA (KIT.OL)](KIT.OL.md) | solide | 0 |
 | [Kruso Kapital S.p.A. (KK.MI)](KK.MI.md) | solide | 0 |
+| [Kongsberg Maritime ASA (KMAR.OL)](KMAR.OL.md) | solide | 1 |
 | [Kongsberg Automotive ASA (KOA.OL)](KOA.OL.md) | solide | 1 |
 | [Kaufman & Broad S.A. (KOF.PA)](KOF.PA.md) | solide | 0 |
 | [Kongsberg Gruppen ASA (KOG.OL)](KOG.OL.md) | solide | 0 |
@@ -1058,6 +1080,7 @@
 | [Malin Corporation plc (MLC.IR)](MLC.IR.md) | solide | 1 |
 | [Compagnie de Chemins de Fer Départementaux Société Anonyme (MLCFD.PA)](MLCFD.PA.md) | solide | 1 |
 | [Hoteles BESTPRICE, S.A. (MLHBP.PA)](MLHBP.PA.md) | solide | 1 |
+| [Nicolas Miguet et Associes SA (MLNMA.PA)](MLNMA.PA.md) | solide | 0 |
 | [Novatech Industries (MLNOV.PA)](MLNOV.PA.md) | solide | 1 |
 | [Reboost Blockchain Corp. (MLPTZ.PA)](MLPTZ.PA.md) | solide | 0 |
 | [Moncler S.p.A. (MONC.MI)](MONC.MI.md) | solide | 0 |
@@ -1188,6 +1211,7 @@
 | [Sonae, SGPS, S.A. (SON.LS)](SON.LS.md) | solide | 1 |
 | [Spadel SA (SPA.BR)](SPA.BR.md) | solide | 0 |
 | [Foncière Volta (SPEL.PA)](SPEL.PA.md) | solide | 1 |
+| [Saipem SpA (SPM.MI)](SPM.MI.md) | solide | 1 |
 | [Sparebanken Øst (SPOG.OL)](SPOG.OL.md) | solide | 0 |
 | [SpareBank 1 Østlandet (SPOL.OL)](SPOL.OL.md) | solide | 0 |
 | [Storebrand ASA (STB.OL)](STB.OL.md) | solide | 0 |
@@ -1200,6 +1224,7 @@
 | [Teleperformance SE (TEP.PA)](TEP.PA.md) | solide | 1 |
 | [Tesmec S.p.A. (TES.MI)](TES.MI.md) | solide | 1 |
 | [Texaf S.A. (TEXF.BR)](TEXF.BR.md) | solide | 0 |
+| [Tetragon Financial Group Limited (TFG.AS)](TFG.AS.md) | solide | 0 |
 | [TF1 SA (TFI.PA)](TFI.PA.md) | solide | 1 |
 | [Technogym S.p.A. (TGYM.MI)](TGYM.MI.md) | solide | 0 |
 | [Thermador Groupe SA (THEP.PA)](THEP.PA.md) | solide | 1 |
@@ -1210,7 +1235,6 @@
 | [Tikehau Capital (TKO.PA)](TKO.PA.md) | solide | 1 |
 | [Technoprobe S.p.A. (TPRO.MI)](TPRO.MI.md) | solide | 1 |
 | [Technical Publications Service S.p.A. (TPS.MI)](TPS.MI.md) | solide | 0 |
-| [Trigano S.A. (TRI.PA)](TRI.PA.md) | solide | 1 |
 | [Triodos Bank N.V. (TRIO.AS)](TRIO.AS.md) | solide | 1 |
 | [Trøndelag Sparebank (TRSB.OL)](TRSB.OL.md) | solide | 0 |
 | [TKH Group N.V. (TWEKA.AS)](TWEKA.AS.md) | solide | 1 |
@@ -1235,7 +1259,7 @@
 | [Van Lanschot Kempen NV (VLK.AS)](VLK.AS.md) | solide | 0 |
 | [Valsoia S.p.A. (VLS.MI)](VLS.MI.md) | solide | 1 |
 | [VNE S.p.A. (VNE.MI)](VNE.MI.md) | solide | 1 |
-| [Volta Finance Ord (VTA.AS)](VTA.AS.md) | solide | 1 |
+| [Volta Finance Limited (VTA.AS)](VTA.AS.md) | solide | 1 |
 | [Ventura Offshore Holding Ltd. (VTURA.OL)](VTURA.OL.md) | solide | 1 |
 | [Vusion S.A. (VU.PA)](VU.PA.md) | solide | 0 |
 | [Voss Veksel- og Landmandsbank ASA (VVL.OL)](VVL.OL.md) | solide | 0 |
@@ -1253,6 +1277,7 @@
 | [Zaptec ASA (ZAP.OL)](ZAP.OL.md) | solide | 0 |
 | [Immo-Zenobe Gramme SA (ZEN.BR)](ZEN.BR.md) | solide | 1 |
 | [AATECH S.p.A. Società Benefit (AAT.MI)](AAT.MI.md) | non évaluable (données insuffisantes) | 0 |
+| [ABG Sundal Collier ASA (ABGO.OL)](ABGO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [Azienda Bresciana Petroli Nocivelli S.p.A. (ABP.MI)](ABP.MI.md) | non évaluable (données insuffisantes) | 0 |
 | [Aedes Spa (AEDES.MI)](AEDES.MI.md) | non évaluable (données insuffisantes) | 0 |
 | [Biophytis S.A. (ALBPS.PA)](ALBPS.PA.md) | non évaluable (données insuffisantes) | 3 |
@@ -1260,34 +1285,55 @@
 | [Moulinvest S.A. (ALMOU.PA)](ALMOU.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Piscines Desjoyaux SA (ALPDX.PA)](ALPDX.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Pullup Entertainment Société anonyme (ALPUL.PA)](ALPUL.PA.md) | non évaluable (données insuffisantes) | 0 |
+| [Vantiva S.A. (ALVAN.PA)](ALVAN.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Aramis Group SAS (ARAMI.PA)](ARAMI.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Ascencio SA (ASCE.BR)](ASCE.BR.md) | non évaluable (données insuffisantes) | 0 |
 | [Banqup Group SA (BANQ.BR)](BANQ.BR.md) | non évaluable (données insuffisantes) | 0 |
+| [Bleecker Société Anonyme (BLEE.PA)](BLEE.PA.md) | non évaluable (données insuffisantes) | 0 |
+| [Bane NOR Eiendom AS 23/29 5.00p (BNORE28-PRO-ESG.OL)](BNORE28-PRO-ESG.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [Bitcoin USD (BTC-USD)](BTC-USD.md) | non évaluable (données insuffisantes) | 0 |
 | [Covivio Hotels (COVH.PA)](COVH.PA.md) | non évaluable (données insuffisantes) | 1 |
 | [Derichebourg SA (DBG.PA)](DBG.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Dominion Hosting Holding S.p.A. (DHH.MI)](DHH.MI.md) | non évaluable (données insuffisantes) | 0 |
 | [Immolease Trust NV (DIEG.BR)](DIEG.BR.md) | non évaluable (données insuffisantes) | 0 |
 | [Elior Group SA (ELIOR.PA)](ELIOR.PA.md) | non évaluable (données insuffisantes) | 0 |
+| [SED Energy Holding Plc (ENHO.OL)](ENHO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [Entra ASA (ENTRA.OL)](ENTRA.OL.md) | non évaluable (données insuffisantes) | 2 |
 | [CAC 40 (^FCHI)](FCHI.md) | non évaluable (données insuffisantes) | 0 |
 | [La Française de l'Energie S.A. (FDE.PA)](FDE.PA.md) | non évaluable (données insuffisantes) | 1 |
 | [Gold Road International p.l.c. (GOLDR.OL)](GOLDR.OL.md) | non évaluable (données insuffisantes) | 1 |
 | [HEDER BANK ASA (HEDER.OL)](HEDER.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Kempen Capital Management - Kempen Sustainable Global High Dividend Fund N.V. (KSGHD.AS)](KSGHD.AS.md) | non évaluable (données insuffisantes) | 0 |
 | [Immo Mechelen City Center Naamloze vennootschap (MCC.BR)](MCC.BR.md) | non évaluable (données insuffisantes) | 0 |
 | [Blue Shark Power System (MLBSP.PA)](MLBSP.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Compagnie Du Mont-Blanc (MLCMB.PA)](MLCMB.PA.md) | non évaluable (données insuffisantes) | 0 |
+| [Grande Armee Investissement SA (MLGAI.PA)](MLGAI.PA.md) | non évaluable (données insuffisantes) | 0 |
+| [SEK/INR (NAPAO.OL)](NAPAO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [Nord Gas Solutions ASA (NGS.OL)](NGS.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Nykode Therapeutics ASA (NYKDO.OL)](NYKDO.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Odfjell SE B (ODFBO.OL)](ODFBO.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Odfjell SE A (ODFO.OL)](ODFO.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Odfjell Drilling Ltd (ODLO.OL)](ODLO.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Okeanis Eco Tankers Corp (OETO.OL)](OETO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [OMC Tankers Ltd. (OMC.OL)](OMC.OL.md) | non évaluable (données insuffisantes) | 0 |
-| [Pelican Aqua Holding Plc (PLCAN.OL)](PLCAN.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Odfjell Technology Ltd (OTLO.OL)](OTLO.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Pelican Aqua Holding Plc (PLCAN.OL)](PLCAN.OL.md) | non évaluable (données insuffisantes) | 1 |
 | [Pelagic Credit Plc (PLGC.OL)](PLGC.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [Planetel S.p.A. (PLN.MI)](PLN.MI.md) | non évaluable (données insuffisantes) | 0 |
+| [Paratus Energy Services Ltd (PLSVO.OL)](PLSVO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [PiùMedical S.p.A. (PMED.MI)](PMED.MI.md) | non évaluable (données insuffisantes) | 0 |
+| [Pioneer Property Group ASA (PPG.OL)](PPG.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [PPI Public Property Invest AB (PUBLIO.OL)](PUBLIO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [Qrf Comm. VA (QRF.BR)](QRF.BR.md) | non évaluable (données insuffisantes) | 0 |
 | [Redelfi S.p.A. (RDF.MI)](RDF.MI.md) | non évaluable (données insuffisantes) | 0 |
+| [Stolt-Nielsen Ltd. (SNIO.OL)](SNIO.OL.md) | non évaluable (données insuffisantes) | 0 |
 | [SOL S.p.A. (SOL.MI)](SOL.MI.md) | non évaluable (données insuffisantes) | 0 |
 | [S.S. Lazio S.p.A. (SSL.MI)](SSL.MI.md) | non évaluable (données insuffisantes) | 0 |
 | [TERNIENERGIA PROGETTI (TER.MI)](TER.MI.md) | non évaluable (données insuffisantes) | 0 |
 | [Theon International Plc (THEON.AS)](THEON.AS.md) | non évaluable (données insuffisantes) | 0 |
+| [BNP Paribas SA IDX/LKD SNR BDS PERP EUR152.45 (TPB.PA)](TPB.PA.md) | non évaluable (données insuffisantes) | 0 |
+| [Trigano S.A. (TRI.PA)](TRI.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Terna S.p.A. (TRN.MI)](TRN.MI.md) | non évaluable (données insuffisantes) | 0 |
+| [Pierre et Vacances SA (VAC.PA)](VAC.PA.md) | non évaluable (données insuffisantes) | 0 |
 | [Volare Shipping Ltd. (VLCC.OL)](VLCC.OL.md) | non évaluable (données insuffisantes) | 0 |
+| [Wilh. Wilhelmsen Holding ASA A (WWIO.OL)](WWIO.OL.md) | non évaluable (données insuffisantes) | 0 |

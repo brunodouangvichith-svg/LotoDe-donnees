@@ -1,6 +1,6 @@
 # Note comptable : Hafnia Limited (HAFNI.OL)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -34,3 +34,16 @@
 - dette nette en hausse de 149% sur un an
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 15.6% | 14.3% | au-dessus de la médiane | 10e sur 19 | Marine Shipping (industrie, 18 autres sociétés) |
+| Marge nette | 14.9% | 13.9% | au-dessus de la médiane | 9e sur 19 | Marine Shipping (industrie, 18 autres sociétés) |
+| ROE | 14.6% | 12.2% | au-dessus de la médiane | 10e sur 21 | Marine Shipping (industrie, 20 autres sociétés) |
+| Autonomie financière | 61.1% | 51.7% | au-dessus de la médiane | 7e sur 21 | Marine Shipping (industrie, 20 autres sociétés) |
+| Liquidité générale | 1.48 | 1.29 | au-dessus de la médiane | 9e sur 21 | Marine Shipping (industrie, 20 autres sociétés) |
+| Dette nette / EBITDA | 1.62 | 1.47 | au-dessus de la médiane | 9e sur 19 | Marine Shipping (industrie, 18 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

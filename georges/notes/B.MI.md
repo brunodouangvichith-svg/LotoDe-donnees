@@ -1,6 +1,6 @@
 # Note comptable : Bastogi S.p.A. (B.MI)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -32,3 +32,15 @@
 - aucune alerte sur les règles appliquées
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 20.0% | 5.9% | au-dessus de la médiane | 4e sur 16 | Specialty Business Services (industrie, 15 autres sociétés) |
+| Marge nette | 25.0% | 1.8% | au-dessus de la médiane | 1e sur 16 | Specialty Business Services (industrie, 15 autres sociétés) |
+| ROE | 30.0% | 8.9% | au-dessus de la médiane | 4e sur 19 | Specialty Business Services (industrie, 18 autres sociétés) |
+| Liquidité générale | 1.85 | 1.03 | au-dessus de la médiane | 3e sur 19 | Specialty Business Services (industrie, 18 autres sociétés) |
+| Dette nette / EBITDA | 1.81 | 1.61 | au-dessus de la médiane | 6e sur 17 | Specialty Business Services (industrie, 16 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

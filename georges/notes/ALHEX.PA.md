@@ -1,6 +1,6 @@
 # Note comptable : Hexaom S.A. (ALHEX.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -31,3 +31,16 @@
 - chiffre d'affaires en baisse deux exercices de suite
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 4.1% | 6.7% | en dessous de la médiane | 81e sur 116 | Consumer Cyclical (secteur, 115 autres sociétés) |
+| Marge nette | 2.3% | 2.4% | en dessous de la médiane | 59e sur 115 | Consumer Cyclical (secteur, 114 autres sociétés) |
+| ROE | 5.9% | 5.5% | au-dessus de la médiane | 65e sur 131 | Consumer Cyclical (secteur, 130 autres sociétés) |
+| Autonomie financière | 39.7% | 36.0% | au-dessus de la médiane | 56e sur 133 | Consumer Cyclical (secteur, 132 autres sociétés) |
+| Liquidité générale | 1.36 | 1.35 | au-dessus de la médiane | 66e sur 132 | Consumer Cyclical (secteur, 131 autres sociétés) |
+| Dette nette / EBITDA | -0.97 | 1.15 | en dessous de la médiane | 112e sur 120 | Consumer Cyclical (secteur, 119 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

@@ -1,6 +1,6 @@
 # Note comptable : Seco S.p.A. (IOT.MI)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -32,3 +32,14 @@
 - goodwill supérieur à la moitié des capitaux propres (58%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| ROE | -1.1% | 1.8% | en dessous de la médiane | 11e sur 16 | Computer Hardware (industrie, 15 autres sociétés) |
+| Autonomie financière | 56.2% | 53.8% | au-dessus de la médiane | 7e sur 15 | Computer Hardware (industrie, 14 autres sociétés) |
+| Liquidité générale | 2.85 | 1.77 | au-dessus de la médiane | 4e sur 16 | Computer Hardware (industrie, 15 autres sociétés) |
+| Dette nette / EBITDA | 1.17 | -0.25 | au-dessus de la médiane | 4e sur 12 | Computer Hardware (industrie, 11 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

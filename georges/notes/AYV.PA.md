@@ -1,6 +1,6 @@
 # Note comptable : Ayvens (AYV.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -32,3 +32,14 @@
 - dette nette supérieure à 3 fois l'EBITDA (3.15)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| ROE | 9.0% | 8.8% | au-dessus de la médiane | 131e sur 264 | Industrials (secteur, 263 autres sociétés) |
+| Autonomie financière | 15.5% | 39.7% | en dessous de la médiane | 231e sur 262 | Industrials (secteur, 261 autres sociétés) |
+| Liquidité générale | 0.60 | 1.39 | en dessous de la médiane | 252e sur 262 | Industrials (secteur, 261 autres sociétés) |
+| Dette nette / EBITDA | 3.15 | 0.98 | au-dessus de la médiane | 33e sur 234 | Industrials (secteur, 233 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

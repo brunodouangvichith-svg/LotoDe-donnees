@@ -1,6 +1,6 @@
-# Dossiers Georges : 2026-12-22
+# Dossiers Georges : 2026-12-26
 
-*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. 1287 valeurs.*
+*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. 1333 valeurs.*
 
 | Valeur | Société | Secteur |
 |---|---|---|
@@ -18,6 +18,7 @@
 | [ABCA.PA](ABCA.PA.md) | ABC arbitrage SA | Financial Services |
 | [ABEO.PA](ABEO.PA.md) | Abéo SA | Consumer Cyclical |
 | [ABG.OL](ABG.OL.md) | ABG Sundal Collier Holding ASA | Financial Services |
+| [ABGO.OL](ABGO.OL.md) | ABG Sundal Collier ASA |  |
 | [ABI.BR](ABI.BR.md) | Anheuser-Busch InBev SA/NV | Consumer Defensive |
 | [ABLD.PA](ABLD.PA.md) | ABL Texcell Diagnostics SA | Healthcare |
 | [ABN.AS](ABN.AS.md) | ABN AMRO Bank N.V. | Financial Services |
@@ -56,6 +57,7 @@
 | [AGN.AS](AGN.AS.md) | Aegon Ltd. | Financial Services |
 | [AGP.MI](AGP.MI.md) | Altea Green Power S.p.A. | Technology |
 | [AGS.BR](AGS.BR.md) | ageas SA/NV | Financial Services |
+| [AHTS.OL](AHTS.OL.md) | AHTS Group Ltd. |  |
 | [AI.PA](AI.PA.md) | L'Air Liquide S.A. | Basic Materials |
 | [AIR.PA](AIR.PA.md) | Airbus SE | Industrials |
 | [AIX.OL](AIX.OL.md) | Ayfie International AS | Technology |
@@ -196,10 +198,12 @@
 | [ALPDX.PA](ALPDX.PA.md) | Piscines Desjoyaux SA | Consumer Cyclical |
 | [ALPER.PA](ALPER.PA.md) | Gérard Perrier Industrie S.A. | Industrials |
 | [ALPET.PA](ALPET.PA.md) | Pet Service Holding N.V. | Consumer Cyclical |
+| [ALPG.PA](ALPG.PA.md) | PREATONI Group | Consumer Cyclical |
 | [ALPHI.PA](ALPHI.PA.md) | Facephi Biometria, S.A. | Technology |
 | [ALPJT.PA](ALPJT.PA.md) | Poujoulat SA | Industrials |
 | [ALPM.PA](ALPM.PA.md) | Precia S.A. | Industrials |
 | [ALPRG.PA](ALPRG.PA.md) | Prologue S.A. | Technology |
+| [ALPRI.PA](ALPRI.PA.md) | Prismaflex International, S.A. | Communication Services |
 | [ALPUL.PA](ALPUL.PA.md) | Pullup Entertainment Société anonyme | Communication Services |
 | [ALPVL.PA](ALPVL.PA.md) | Plastiques du Val de Loire | Consumer Cyclical |
 | [ALPWG.PA](ALPWG.PA.md) | Prodways Group SA | Technology |
@@ -232,6 +236,7 @@
 | [ALUAV.PA](ALUAV.PA.md) | Embention Sistemas Inteligentes, S.A. | Technology |
 | [ALUNI.PA](ALUNI.PA.md) | Unify Group SA | Communication Services |
 | [ALVAL.PA](ALVAL.PA.md) | Valbiotis SA | Consumer Defensive |
+| [ALVAN.PA](ALVAN.PA.md) | Vantiva S.A. |  |
 | [ALVAZ.PA](ALVAZ.PA.md) | Vaziva Société anonyme | Financial Services |
 | [ALVGO.PA](ALVGO.PA.md) | Vogo SA | Technology |
 | [ALVIN.PA](ALVIN.PA.md) | Vinpai SAS | Basic Materials |
@@ -306,6 +311,7 @@
 | [BAN.MI](BAN.MI.md) | BasicNet S.p.A. | Consumer Cyclical |
 | [BANI.BR](BANI.BR.md) | Banimmo SA | Real Estate |
 | [BANQ.BR](BANQ.BR.md) | Banqup Group SA | Technology |
+| [BAR.BR](BAR.BR.md) | Barco NV | Technology |
 | [BARRA.OL](BARRA.OL.md) | Barramundi Group Ltd. | Consumer Defensive |
 | [BASS.PA](BASS.PA.md) | BASSAC Société anonyme | Real Estate |
 | [BB.PA](BB.PA.md) | Société BIC SA | Consumer Defensive |
@@ -330,12 +336,16 @@
 | [BINT.OL](BINT.OL.md) | Bevest ASA | Financial Services |
 | [BIRG.IR](BIRG.IR.md) | Bank of Ireland Group plc | Financial Services |
 | [BLC.PA](BLC.PA.md) | Bastide Le Confort Médical SA | Healthcare |
+| [BLEE.PA](BLEE.PA.md) | Bleecker Société Anonyme | Real Estate |
 | [BMA.OL](BMA.OL.md) | Byggma ASA | Industrials |
 | [BMED.MI](BMED.MI.md) | Banca Mediolanum S.p.A. | Financial Services |
 | [BMPS.MI](BMPS.MI.md) | Banca Monte dei Paschi di Siena S.p.A. | Financial Services |
 | [BN.PA](BN.PA.md) | Danone S.A. | Consumer Defensive |
+| [BNB.BR](BNB.BR.md) | Banque nationale de Belgique SA | Financial Services |
+| [BNBS.PA](BNBS.PA.md) | Delta Drone SA |  |
 | [BNJ.AS](BNJ.AS.md) | Banijay Group N.V. | Communication Services |
 | [BNOR.OL](BNOR.OL.md) | BlueNord ASA | Energy |
+| [BNORE28-PRO-ESG.OL](BNORE28-PRO-ESG.OL.md) | Bane NOR Eiendom AS 23/29 5.00p |  |
 | [BNP.PA](BNP.PA.md) | BNP Paribas SA | Financial Services |
 | [BO.MI](BO.MI.md) | Borgosesia S.p.A. | Consumer Cyclical |
 | [BOHUS.OL](BOHUS.OL.md) | Bohus ASA | Consumer Cyclical |
@@ -348,11 +358,13 @@
 | [BOUV.OL](BOUV.OL.md) | Bouvet ASA | Technology |
 | [BPE.MI](BPE.MI.md) | BPER Banca SpA | Financial Services |
 | [BPOST.BR](BPOST.BR.md) | bpost NV/SA | Industrials |
+| [BRE.MI](BRE.MI.md) | Brembo N.V. | Consumer Cyclical |
 | [BREB.BR](BREB.BR.md) | Brederode SA | Financial Services |
 | [BRG.OL](BRG.OL.md) | Borregaard ASA | Basic Materials |
 | [BRI.MI](BRI.MI.md) | Brioschi Sviluppo Immobiliare S.p.A. | Real Estate |
 | [BRNL.AS](BRNL.AS.md) | Brunel International N.V. | Industrials |
 | [BSD.PA](BSD.PA.md) | Bourse Direct SA | Financial Services |
+| [BSS.MI](BSS.MI.md) | Biesse S.p.A. | Industrials |
 | [BST.MI](BST.MI.md) | Banca Sistema S.p.A. | Financial Services |
 | [BTC-USD](BTC-USD.md) | Bitcoin USD |  |
 | [BTLS.BR](BTLS.BR.md) | Biotalys NV | Basic Materials |
@@ -379,11 +391,13 @@
 | [CBDG.PA](CBDG.PA.md) | Compagnie du Cambodge | Financial Services |
 | [CBE.PA](CBE.PA.md) | Robertet SA | Basic Materials |
 | [CBOT.PA](CBOT.PA.md) | CBo Territoria SA | Real Estate |
+| [CBSAB.PA](CBSAB.PA.md) | Crypto Blockchain Industries SA |  |
 | [CBSM.PA](CBSM.PA.md) | Franklin ClearBridge US Smaller Companies UCITS ETF USD Acc |  |
 | [CCEP.AS](CCEP.AS.md) | Coca-Cola Europacific Partners PLC | Consumer Defensive |
 | [CCN.PA](CCN.PA.md) | Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine Société coopérativ | Financial Services |
 | [CDA.PA](CDA.PA.md) | Compagnie des Alpes SA | Consumer Cyclical |
 | [CDG.MI](CDG.MI.md) | Casta Diva Group S.p.A. | Communication Services |
+| [CDI.PA](CDI.PA.md) | Christian Dior SE | Consumer Cyclical |
 | [CDLR.OL](CDLR.OL.md) | Cadeler plc | Industrials |
 | [CE.MI](CE.MI.md) | Credito Emiliano S.p.A. | Financial Services |
 | [CED.MI](CED.MI.md) | Caltagirone Editore SpA | Communication Services |
@@ -416,6 +430,7 @@
 | [COFA.PA](COFA.PA.md) | COFACE SA | Financial Services |
 | [COH.PA](COH.PA.md) | Coheris SA | Technology |
 | [COLR.BR](COLR.BR.md) | Colruyt Group N.V. | Consumer Defensive |
+| [COLT.AS](COLT.AS.md) | Colt CZ Group SE | Industrials |
 | [COM.MI](COM.MI.md) | Comer Industries S.p.A. | Industrials |
 | [COMB.BR](COMB.BR.md) | Compagnie du Bois Sauvage S.A. | Consumer Defensive |
 | [CONTX.OL](CONTX.OL.md) | ContextVision AB (publ) | Healthcare |
@@ -441,6 +456,7 @@
 | [CRTO.PA](CRTO.PA.md) | Caisse Régionale de Crédit Agricole Mutuel de la Touraine et du Poitou Société C | Financial Services |
 | [CS.PA](CS.PA.md) | AXA SA | Financial Services |
 | [CSG.AS](CSG.AS.md) | CSG N.V. | Industrials |
+| [CSP.MI](CSP.MI.md) | CSP International Fashion Group S.p.A. | Consumer Cyclical |
 | [CTAC.AS](CTAC.AS.md) | Ctac N.V. | Technology |
 | [CTPNV.AS](CTPNV.AS.md) | CTP N.V. | Real Estate |
 | [CTT.LS](CTT.LS.md) | CTT - Correios De Portugal, S.A. | Industrials |
@@ -513,6 +529,7 @@
 | [EDPR.LS](EDPR.LS.md) | EDP Renewables, S.A. | Utilities |
 | [EEM.PA](EEM.PA.md) | Electricité et Eaux de Madagascar Société Anonyme | Financial Services |
 | [EG7.IR](EG7.IR.md) | FBD Holdings plc | Financial Services |
+| [EGL.LS](EGL.LS.md) | Mota-Engil, SGPS, S.A. | Industrials |
 | [EGLA.MI](EGLA.MI.md) | EuroGroup Laminations S.p.A. | Consumer Cyclical |
 | [EIOF.OL](EIOF.OL.md) | Eidesvik Offshore ASA | Energy |
 | [EKI.PA](EKI.PA.md) | EKINOPS S.A. | Technology |
@@ -537,6 +554,7 @@
 | [ENERG.OL](ENERG.OL.md) | Energeia AS | Technology |
 | [ENGI.PA](ENGI.PA.md) | Engie SA | Utilities |
 | [ENH.OL](ENH.OL.md) | SED Energy Holdings Plc | Energy |
+| [ENHO.OL](ENHO.OL.md) | SED Energy Holding Plc |  |
 | [ENI.MI](ENI.MI.md) | Eni S.p.A. | Energy |
 | [ENRGY.BR](ENRGY.BR.md) | EnergyVision NV | Utilities |
 | [ENSU.OL](ENSU.OL.md) | Ensurge Micropower ASA | Technology |
@@ -544,6 +562,7 @@
 | [ENV.MI](ENV.MI.md) | Enervit S.p.A. | Consumer Defensive |
 | [ENVI.AS](ENVI.AS.md) | Envipco Holding N.V. | Industrials |
 | [ENVIP.OL](ENVIP.OL.md) | Envipco Holding N.V. | Industrials |
+| [ENX.PA](ENX.PA.md) | Euronext N.V. | Financial Services |
 | [ENY.MI](ENY.MI.md) | Energy S.p.A. | Industrials |
 | [EPR.OL](EPR.OL.md) | Europris ASA | Consumer Defensive |
 | [EQNR.OL](EQNR.OL.md) | Equinor ASA | Energy |
@@ -570,6 +589,7 @@
 | [EXAI.MI](EXAI.MI.md) | Expert.ai S.p.A. | Technology |
 | [EXE.PA](EXE.PA.md) | EXEL Industries SA | Industrials |
 | [EXENS.PA](EXENS.PA.md) | Exosens | Industrials |
+| [EXM.BR](EXM.BR.md) | Exmar NV | Energy |
 | [EXO.AS](EXO.AS.md) | Exor N.V. | Financial Services |
 | [EXPL.PA](EXPL.PA.md) | EPC Groupe | Basic Materials |
 | [FAE.MI](FAE.MI.md) | FAE Technology S.p.A. | Technology |
@@ -608,6 +628,7 @@
 | [FR.PA](FR.PA.md) | Valeo SE | Consumer Cyclical |
 | [FRE.MI](FRE.MI.md) | Frendy Energy S.p.A. | Utilities |
 | [FREY.PA](FREY.PA.md) | Frey SA | Real Estate |
+| [FRO.OL](FRO.OL.md) | Frontline plc | Energy |
 | [FRVIA.PA](FRVIA.PA.md) | Forvia SE | Consumer Cyclical |
 | [FSDV.PA](FSDV.PA.md) | FSDV Société anonyme | Real Estate |
 | [FUM.MI](FUM.MI.md) | Franchi Umberto Marmi S.p.A. | Industrials |
@@ -633,6 +654,7 @@
 | [GHC.MI](GHC.MI.md) | Garofalo Health Care S.p.A. | Healthcare |
 | [GIGA.OL](GIGA.OL.md) | Gigante Salmon AS | Consumer Defensive |
 | [GIMB.BR](GIMB.BR.md) | Gimv NV | Financial Services |
+| [GJF.OL](GJF.OL.md) | Gjensidige Forsikring ASA | Financial Services |
 | [GKP.OL](GKP.OL.md) | Gulf Keystone Petroleum Limited | Energy |
 | [GL9.IR](GL9.IR.md) | Glanbia plc | Consumer Defensive |
 | [GLE.PA](GLE.PA.md) | Société Générale Société anonyme | Financial Services |
@@ -676,6 +698,7 @@
 | [HELG.OL](HELG.OL.md) | SpareBank 1 Helgeland | Financial Services |
 | [HER.MI](HER.MI.md) | Hera S.p.A. | Utilities |
 | [HERMA.OL](HERMA.OL.md) | Hermana Holding ASA | Financial Services |
+| [HEX.OL](HEX.OL.md) | Hexagon Composites ASA | Consumer Cyclical |
 | [HGSB.OL](HGSB.OL.md) | Haugesund Sparebank | Financial Services |
 | [HIK.MI](HIK.MI.md) | Haiki+ S.p.a | Industrials |
 | [HKY.OL](HKY.OL.md) | Havila Kystruten AS | Consumer Cyclical |
@@ -726,6 +749,7 @@
 | [INSTA.OL](INSTA.OL.md) | Instabank ASA | Financial Services |
 | [INW.MI](INW.MI.md) | Infrastrutture Wireless Italiane S.p.A. | Real Estate |
 | [IOT.MI](IOT.MI.md) | Seco S.p.A. | Technology |
+| [IOX.OL](IOX.OL.md) | Interoil Exploration and Production ASA | Energy |
 | [IP.MI](IP.MI.md) | Interpump Group S.p.A. | Industrials |
 | [IPH.PA](IPH.PA.md) | Innate Pharma S.A. | Healthcare |
 | [IPN.PA](IPN.PA.md) | Ipsen S.A. | Healthcare |
@@ -763,6 +787,7 @@
 | [KK.MI](KK.MI.md) | Kruso Kapital S.p.A. | Financial Services |
 | [KLDVK.OL](KLDVK.OL.md) | Kaldvik AS | Consumer Defensive |
 | [KLN.MI](KLN.MI.md) | Kaleon S.p.A. | Consumer Cyclical |
+| [KMAR.OL](KMAR.OL.md) | Kongsberg Maritime ASA | Industrials |
 | [KME.MI](KME.MI.md) | KME Group S.p.A. | Basic Materials |
 | [KMER.MI](KMER.MI.md) | KME Group S.p.A. | Basic Materials |
 | [KMR.IR](KMR.IR.md) | Kenmare Resources plc | Basic Materials |
@@ -774,6 +799,7 @@
 | [KRAB.OL](KRAB.OL.md) | Kraft Bank ASA | Financial Services |
 | [KRX.IR](KRX.IR.md) | Kingspan Group plc | Industrials |
 | [KRZ.IR](KRZ.IR.md) | Kerry Group plc | Consumer Defensive |
+| [KSGHD.AS](KSGHD.AS.md) | Kempen Capital Management - Kempen Sustainable Global High Dividend Fund N.V. |  |
 | [LACR.PA](LACR.PA.md) | LACROIX Group SA | Technology |
 | [LAES.PA](LAES.PA.md) | SEALSQ CORP | Technology |
 | [LAT.PA](LAT.PA.md) | Latécoère S.A. | Industrials |
@@ -808,6 +834,7 @@
 | [MAIRE.MI](MAIRE.MI.md) | Maire S.p.A. | Industrials |
 | [MALT.PA](MALT.PA.md) | Malteries Franco-Belges Société Anonyme | Consumer Defensive |
 | [MAPS.MI](MAPS.MI.md) | Maps S.p.A. | Technology |
+| [MAR.LS](MAR.LS.md) | Martifer SGPS, S.A. | Industrials |
 | [MARE.MI](MARE.MI.md) | Mare Group S.p.A. | Industrials |
 | [MARK.MI](MARK.MI.md) | Markbass S.p.A. | Consumer Cyclical |
 | [MARP.MI](MARP.MI.md) | Marzocchi Pompe S.p.A. | Industrials |
@@ -844,13 +871,16 @@
 | [MLC.IR](MLC.IR.md) | Malin Corporation plc | Healthcare |
 | [MLCFD.PA](MLCFD.PA.md) | Compagnie de Chemins de Fer Départementaux Société Anonyme | Industrials |
 | [MLCMB.PA](MLCMB.PA.md) | Compagnie Du Mont-Blanc | Consumer Cyclical |
+| [MLGAI.PA](MLGAI.PA.md) | Grande Armee Investissement SA | Industrials |
 | [MLHBP.PA](MLHBP.PA.md) | Hoteles BESTPRICE, S.A. | Consumer Cyclical |
 | [MLHK.PA](MLHK.PA.md) | H&K AG | Industrials |
 | [MLMTP.PA](MLMTP.PA.md) | Montepino Logística, SOCIMI, S.A. | Real Estate |
+| [MLNMA.PA](MLNMA.PA.md) | Nicolas Miguet et Associes SA | Financial Services |
 | [MLNOV.PA](MLNOV.PA.md) | Novatech Industries | Technology |
 | [MLOCT.PA](MLOCT.PA.md) | Octopus Biosafety SA | Technology |
 | [MLODT.PA](MLODT.PA.md) | Odiot S.A. | Consumer Cyclical |
 | [MLPTZ.PA](MLPTZ.PA.md) | Reboost Blockchain Corp. | Financial Services |
+| [MLROT.PA](MLROT.PA.md) | Roth Mions S.A. | Industrials |
 | [MLVIN.PA](MLVIN.PA.md) | Foncière Vindi Société Anonyme | Real Estate |
 | [MLZAM.PA](MLZAM.PA.md) | ZCCM Investments Holdings Plc | Basic Materials |
 | [MMB.PA](MMB.PA.md) | Lagardere SA | Consumer Cyclical |
@@ -883,6 +913,7 @@
 | [NAI.AS](NAI.AS.md) | New Amsterdam Invest N.V. | Real Estate |
 | [NANO.PA](NANO.PA.md) | Nanobiotix S.A. | Healthcare |
 | [NAPA.OL](NAPA.OL.md) | Napatech A/S | Technology |
+| [NAPAO.OL](NAPAO.OL.md) | SEK/INR |  |
 | [NAS.OL](NAS.OL.md) | Norwegian Air Shuttle ASA | Industrials |
 | [NAVA.OL](NAVA.OL.md) | Navamedic ASA | Healthcare |
 | [NBA.LS](NBA.LS.md) | Novabase S.G.P.S., S.A. | Technology |
@@ -934,6 +965,8 @@
 | [NXI.PA](NXI.PA.md) | Nexity SA | Real Estate |
 | [NXT.MI](NXT.MI.md) | Next Geosolutions Europe SpA | Energy |
 | [NYKD.OL](NYKD.OL.md) | Nykode Therapeutics AS | Healthcare |
+| [NYKDO.OL](NYKDO.OL.md) | Nykode Therapeutics ASA |  |
+| [NYR.BR](NYR.BR.md) | Nyrstar NV | Basic Materials |
 | [NYXH.BR](NYXH.BR.md) | Nyxoah SA | Healthcare |
 | [OBEL.BR](OBEL.BR.md) | Orange Belgium S.A. | Communication Services |
 | [OBSRV.OL](OBSRV.OL.md) | Observe Medical ASA | Healthcare |
@@ -941,8 +974,12 @@
 | [ODET.PA](ODET.PA.md) | Compagnie de l'Odet | Energy |
 | [ODF.OL](ODF.OL.md) | Odfjell SE | Industrials |
 | [ODFB.OL](ODFB.OL.md) | Odfjell SE | Industrials |
+| [ODFBO.OL](ODFBO.OL.md) | Odfjell SE B |  |
+| [ODFO.OL](ODFO.OL.md) | Odfjell SE A |  |
 | [ODL.OL](ODL.OL.md) | Odfjell Drilling Ltd. | Energy |
+| [ODLO.OL](ODLO.OL.md) | Odfjell Drilling Ltd |  |
 | [OET.OL](OET.OL.md) | Okeanis Eco Tankers Corp. | Industrials |
+| [OETO.OL](OETO.OL.md) | Okeanis Eco Tankers Corp |  |
 | [OIZ.IR](OIZ.IR.md) | Origin Enterprises plc | Basic Materials |
 | [OKEA.OL](OKEA.OL.md) | OKEA ASA | Energy |
 | [OLG.PA](OLG.PA.md) | Olympique Lyonnais Groupe Société Anonyme | Communication Services |
@@ -967,6 +1004,7 @@
 | [OSUN.OL](OSUN.OL.md) | Ocean Sun AS | Utilities |
 | [OTEC.OL](OTEC.OL.md) | Otello Corporation ASA | Communication Services |
 | [OTL.OL](OTL.OL.md) | Odfjell Technology Ltd. | Energy |
+| [OTLO.OL](OTLO.OL.md) | Odfjell Technology Ltd |  |
 | [OTO.MI](OTO.MI.md) | Otofarma S.P.A. | Healthcare |
 | [OTOVO.OL](OTOVO.OL.md) | Otovo ASA | Technology |
 | [OUTLT.OL](OUTLT.OL.md) | OUTLET GROUP HOLDING ASA | Consumer Cyclical |
@@ -998,6 +1036,7 @@
 | [PLN.MI](PLN.MI.md) | Planetel S.p.A. | Communication Services |
 | [PLNW.PA](PLNW.PA.md) | Planisware SAS | Technology |
 | [PLSV.OL](PLSV.OL.md) | Paratus Energy Services Ltd. | Energy |
+| [PLSVO.OL](PLSVO.OL.md) | Paratus Energy Services Ltd |  |
 | [PLT.OL](PLT.OL.md) | poLight ASA | Technology |
 | [PLX.PA](PLX.PA.md) | Pluxee N.V. | Industrials |
 | [PMED.MI](PMED.MI.md) | PiùMedical S.p.A. | Healthcare |
@@ -1010,6 +1049,7 @@
 | [POPR.MI](POPR.MI.md) | Poligrafici Printing S.p.A. | Communication Services |
 | [PORF.AS](PORF.AS.md) | B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653" | Consumer Defensive |
 | [POZ.MI](POZ.MI.md) | Pozzi Milano S.p.A. | Consumer Cyclical |
+| [PPG.OL](PPG.OL.md) | Pioneer Property Group ASA | Real Estate |
 | [PQ.MI](PQ.MI.md) | Piquadro S.p.A. | Consumer Cyclical |
 | [PRC.PA](PRC.PA.md) | Artmarket.com | Communication Services |
 | [PRO.MI](PRO.MI.md) | Banca Profilo S.p.A. | Financial Services |
@@ -1027,6 +1067,7 @@
 | [PTSB.IR](PTSB.IR.md) | Permanent TSB Group Holdings plc | Financial Services |
 | [PUB.PA](PUB.PA.md) | Publicis Groupe S.A. | Communication Services |
 | [PUBLI.OL](PUBLI.OL.md) | PPI Public Property Invest AB (publ) | Real Estate |
+| [PUBLIO.OL](PUBLIO.OL.md) | PPI Public Property Invest AB |  |
 | [PWS.MI](PWS.MI.md) | Powersoft S.p.A. | Technology |
 | [PYRUM.OL](PYRUM.OL.md) | Pyrum Innovations AG | Industrials |
 | [QDT.PA](QDT.PA.md) | Quadient S.A. | Technology |
@@ -1127,6 +1168,7 @@
 | [SMCP.PA](SMCP.PA.md) | SMCP S.A. | Consumer Cyclical |
 | [SMOP.OL](SMOP.OL.md) | Smartoptics Group ASA | Technology |
 | [SNC.LS](SNC.LS.md) | Sonaecom, SGPS, S.A. | Communication Services |
+| [SNIO.OL](SNIO.OL.md) | Stolt-Nielsen Ltd. |  |
 | [SNM.OL](SNM.OL.md) | ShaMaran Petroleum Ltd. | Energy |
 | [SNOR.OL](SNOR.OL.md) | SpareBank 1 Nordmøre | Financial Services |
 | [SNTIA.OL](SNTIA.OL.md) | Sentia ASA | Industrials |
@@ -1146,6 +1188,7 @@
 | [SPA.BR](SPA.BR.md) | Spadel SA | Consumer Defensive |
 | [SPEL.PA](SPEL.PA.md) | Foncière Volta | Real Estate |
 | [SPIE.PA](SPIE.PA.md) | SPIE SA | Industrials |
+| [SPM.MI](SPM.MI.md) | Saipem SpA | Energy |
 | [SPOG.OL](SPOG.OL.md) | Sparebanken Øst | Financial Services |
 | [SPOL.OL](SPOL.OL.md) | SpareBank 1 Østlandet | Financial Services |
 | [SRG.MI](SRG.MI.md) | Snam S.p.A. | Utilities |
@@ -1171,6 +1214,7 @@
 | [SYS.MI](SYS.MI.md) | SYS-DAT S.p.A. | Technology |
 | [TBSO.PA](TBSO.PA.md) | Societe de Tayninh SA | Financial Services |
 | [TCG.MI](TCG.MI.md) | Tecno S.p.a. | Industrials |
+| [TDBS.PA](TDBS.PA.md) | Tonner Drones SA |  |
 | [TDSA.LS](TDSA.LS.md) | Teixeira Duarte, S.A. | Industrials |
 | [TE.PA](TE.PA.md) | Technip Energies N.V. | Energy |
 | [TECH.OL](TECH.OL.md) | Techstep ASA | Technology |
@@ -1183,7 +1227,7 @@
 | [TESB.BR](TESB.BR.md) | Tessenderlo Group NV | Basic Materials |
 | [TEXF.BR](TEXF.BR.md) | Texaf S.A. | Real Estate |
 | [TFF.PA](TFF.PA.md) | TFF Group | Consumer Cyclical |
-| [TFG.AS](TFG.AS.md) | Tetragon Financial Ord |  |
+| [TFG.AS](TFG.AS.md) | Tetragon Financial Group Limited | Financial Services |
 | [TFI.PA](TFI.PA.md) | TF1 SA | Communication Services |
 | [TGS.OL](TGS.OL.md) | TGS ASA | Energy |
 | [TGYM.MI](TGYM.MI.md) | Technogym S.p.A. | Consumer Cyclical |
@@ -1198,6 +1242,7 @@
 | [TNG.PA](TNG.PA.md) | Transgene SA | Healthcare |
 | [TOM.OL](TOM.OL.md) | Tomra Systems ASA | Industrials |
 | [TOM2.AS](TOM2.AS.md) | TomTom N.V. | Technology |
+| [TPB.PA](TPB.PA.md) | BNP Paribas SA IDX/LKD SNR BDS PERP EUR152.45 |  |
 | [TPRO.MI](TPRO.MI.md) | Technoprobe S.p.A. | Technology |
 | [TPS.MI](TPS.MI.md) | Technical Publications Service S.p.A. | Industrials |
 | [TRI.PA](TRI.PA.md) | Trigano S.A. | Consumer Cyclical |
@@ -1255,7 +1300,7 @@
 | [VOW.OL](VOW.OL.md) | Vow ASA | Industrials |
 | [VPK.AS](VPK.AS.md) | Koninklijke Vopak N.V. | Energy |
 | [VRLA.PA](VRLA.PA.md) | Verallia Société Anonyme | Consumer Cyclical |
-| [VTA.AS](VTA.AS.md) | Volta Finance Ord |  |
+| [VTA.AS](VTA.AS.md) | Volta Finance Limited | Financial Services |
 | [VTR.PA](VTR.PA.md) | Vitura SA | Real Estate |
 | [VTURA.OL](VTURA.OL.md) | Ventura Offshore Holding Ltd. | Energy |
 | [VU.PA](VU.PA.md) | Vusion S.A. | Technology |
@@ -1278,6 +1323,7 @@
 | [WSTEP.OL](WSTEP.OL.md) | Webstep ASA | Technology |
 | [WWI.OL](WWI.OL.md) | Wilh. Wilhelmsen Holding ASA | Industrials |
 | [WWIB.OL](WWIB.OL.md) | Wilh. Wilhelmsen Holding ASA | Industrials |
+| [WWIO.OL](WWIO.OL.md) | Wilh. Wilhelmsen Holding ASA A |  |
 | [XFAB.PA](XFAB.PA.md) | X-FAB Silicon Foundries SE | Technology |
 | [XIOR.BR](XIOR.BR.md) | Xior Student Housing NV | Real Estate |
 | [XPLRA.OL](XPLRA.OL.md) | Xplora Technologies AS | Consumer Cyclical |

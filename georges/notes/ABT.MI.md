@@ -35,3 +35,16 @@
 - dette nette supérieure à 3 fois l'EBITDA (15.00)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 9.5% | 4.5% | au-dessus de la médiane | 4e sur 9 | Real Estate - Development (industrie, 8 autres sociétés) |
+| Marge nette | 0.0% | 10.2% | en dessous de la médiane | 6e sur 9 | Real Estate - Development (industrie, 8 autres sociétés) |
+| ROE | 0.0% | 4.5% | en dessous de la médiane | 8e sur 12 | Real Estate - Development (industrie, 11 autres sociétés) |
+| Autonomie financière | 29.3% | 31.4% | en dessous de la médiane | 8e sur 12 | Real Estate - Development (industrie, 11 autres sociétés) |
+| Liquidité générale | 2.78 | 1.33 | au-dessus de la médiane | 1e sur 12 | Real Estate - Development (industrie, 11 autres sociétés) |
+| Dette nette / EBITDA | 15.00 | 6.33 | au-dessus de la médiane | 4e sur 10 | Real Estate - Development (industrie, 9 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

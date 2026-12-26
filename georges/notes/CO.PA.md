@@ -1,6 +1,6 @@
 # Note comptable : Casino, Guichard-Perrachon S.A. (CO.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : fragile**
 
@@ -38,3 +38,16 @@
 - goodwill supérieur à la moitié des capitaux propres (134%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2024) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | -1.5% | 6.1% | en dessous de la médiane | 71e sur 88 | Consumer Defensive (secteur, 87 autres sociétés) |
+| Marge nette | -3.4% | 3.9% | en dessous de la médiane | 70e sur 88 | Consumer Defensive (secteur, 87 autres sociétés) |
+| ROE | -24.7% | 7.0% | en dessous de la médiane | 84e sur 93 | Consumer Defensive (secteur, 92 autres sociétés) |
+| Autonomie financière | 14.5% | 42.8% | en dessous de la médiane | 89e sur 93 | Consumer Defensive (secteur, 92 autres sociétés) |
+| Liquidité générale | 0.82 | 1.43 | en dessous de la médiane | 79e sur 92 | Consumer Defensive (secteur, 91 autres sociétés) |
+| Dette nette / EBITDA | 49.12 | 1.48 | au-dessus de la médiane | 2e sur 79 | Consumer Defensive (secteur, 78 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

@@ -1,15 +1,14 @@
-# Note comptable : Tetragon Financial Ord (TFG.AS)
+# Note comptable : Tetragon Financial Group Limited (TFG.AS)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
-**Solidité comptable : à surveiller**
+**Solidité comptable : solide**
 
 ## Repères
 
+- Secteur : Financial Services, industrie : Asset Management, pays : United States.
 - Chiffre d'affaires 2025 : 1 027 millions (+97,1% sur un an).
 - Résultat net 2025 : 730 millions (+107,4% sur un an).
-- Dette nette 2025 : 323 millions (+19,6% sur un an).
-- Free cash flow 2025 : -1 millions (-102,1% sur un an).
 
 ## Ratios (calculés par programme, sans IA)
 
@@ -18,16 +17,20 @@
 | Marge opérationnelle | n/d | n/d | n/d | n/d |
 | Marge nette | 71.1% | 67.6% | n/d | n/d |
 | ROE | 18.8% | 11.1% | 5.0% | -1.2% |
-| Autonomie financière (capitaux propres / actif) | 91.4% | 89.0% | 91.0% | 92.7% |
-| Conversion (flux d'exploitation / résultat net) | -0.00 | 0.13 | -0.18 | 3.47 |
-| Free cash flow / résultat net | -0.00 | 0.13 | -0.18 | 3.47 |
-| Liquidité générale | n/d | n/d | n/d | n/d |
-| Dette nette / EBITDA | n/d | n/d | n/d | n/d |
-| Goodwill / capitaux propres | n/d | n/d | n/d | n/d |
+
+Autonomie financière, trésorerie, liquidité, endettement et goodwill ne sont pas évalués : ils n'ont pas le même sens pour un établissement financier.
 
 ## Alertes comptables
 
-- free cash flow négatif au dernier exercice
-- flux d'exploitation inférieur à 80 % du résultat net deux exercices de suite
+- aucune alerte sur les règles appliquées
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge nette | 71.1% | 9.0% | au-dessus de la médiane | 6e sur 23 | Asset Management (industrie, 22 autres sociétés) |
+| ROE | 18.8% | 2.2% | au-dessus de la médiane | 8e sur 47 | Asset Management (industrie, 46 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

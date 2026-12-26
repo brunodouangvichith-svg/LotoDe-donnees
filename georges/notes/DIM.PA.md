@@ -1,6 +1,6 @@
 # Note comptable : Sartorius Stedim Biotech S.A. (DIM.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -33,3 +33,16 @@
 - goodwill supérieur à la moitié des capitaux propres (71%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 18.2% | 2.7% | au-dessus de la médiane | 12e sur 86 | Healthcare (secteur, 85 autres sociétés) |
+| Marge nette | 9.0% | -0.0% | au-dessus de la médiane | 20e sur 86 | Healthcare (secteur, 85 autres sociétés) |
+| ROE | 6.5% | 3.3% | au-dessus de la médiane | 49e sur 110 | Healthcare (secteur, 109 autres sociétés) |
+| Autonomie financière | 51.2% | 49.6% | au-dessus de la médiane | 55e sur 113 | Healthcare (secteur, 112 autres sociétés) |
+| Liquidité générale | 1.02 | 1.82 | en dessous de la médiane | 87e sur 114 | Healthcare (secteur, 113 autres sociétés) |
+| Dette nette / EBITDA | 2.36 | 0.47 | au-dessus de la médiane | 13e sur 65 | Healthcare (secteur, 64 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

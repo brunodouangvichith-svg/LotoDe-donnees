@@ -1,6 +1,6 @@
 # Note comptable : Safilo Group S.p.A. (SFL.MI)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -32,3 +32,16 @@
 - chiffre d'affaires en baisse deux exercices de suite
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 4.8% | 2.7% | au-dessus de la médiane | 37e sur 86 | Healthcare (secteur, 85 autres sociétés) |
+| Marge nette | 5.0% | -0.0% | au-dessus de la médiane | 29e sur 86 | Healthcare (secteur, 85 autres sociétés) |
+| ROE | 12.5% | 3.3% | au-dessus de la médiane | 28e sur 110 | Healthcare (secteur, 109 autres sociétés) |
+| Autonomie financière | 51.6% | 49.6% | au-dessus de la médiane | 54e sur 113 | Healthcare (secteur, 112 autres sociétés) |
+| Liquidité générale | 1.71 | 1.82 | en dessous de la médiane | 59e sur 114 | Healthcare (secteur, 113 autres sociétés) |
+| Dette nette / EBITDA | 0.07 | 0.58 | en dessous de la médiane | 37e sur 65 | Healthcare (secteur, 64 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

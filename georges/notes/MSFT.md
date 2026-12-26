@@ -1,6 +1,6 @@
 # Note comptable : Microsoft Corporation (MSFT)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -32,3 +32,16 @@
 - aucune alerte sur les règles appliquées
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2026) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 46.8% | 3.5% | au-dessus de la médiane | 1e sur 17 | Software - Infrastructure (industrie, 16 autres sociétés) |
+| Marge nette | 40.3% | -1.2% | au-dessus de la médiane | 1e sur 17 | Software - Infrastructure (industrie, 16 autres sociétés) |
+| ROE | 30.2% | -8.1% | au-dessus de la médiane | 2e sur 19 | Software - Infrastructure (industrie, 18 autres sociétés) |
+| Autonomie financière | 58.3% | 38.0% | au-dessus de la médiane | 5e sur 19 | Software - Infrastructure (industrie, 18 autres sociétés) |
+| Liquidité générale | 1.23 | 1.26 | en dessous de la médiane | 11e sur 19 | Software - Infrastructure (industrie, 18 autres sociétés) |
+| Dette nette / EBITDA | 0.10 | 1.00 | en dessous de la médiane | 8e sur 12 | Software - Infrastructure (industrie, 11 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

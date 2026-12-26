@@ -1,6 +1,6 @@
 # Note comptable : Verallia Société Anonyme (VRLA.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : fragile**
 
@@ -35,3 +35,16 @@
 - goodwill supérieur à la moitié des capitaux propres (83%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 9.4% | 6.1% | au-dessus de la médiane | 1e sur 10 | Packaging & Containers (industrie, 9 autres sociétés) |
+| Marge nette | 2.7% | 2.9% | en dessous de la médiane | 6e sur 10 | Packaging & Containers (industrie, 9 autres sociétés) |
+| ROE | 10.4% | 3.6% | au-dessus de la médiane | 2e sur 10 | Packaging & Containers (industrie, 9 autres sociétés) |
+| Autonomie financière | 19.7% | 40.0% | en dessous de la médiane | 10e sur 10 | Packaging & Containers (industrie, 9 autres sociétés) |
+| Liquidité générale | 1.01 | 1.69 | en dessous de la médiane | 9e sur 9 | Packaging & Containers (industrie, 8 autres sociétés) |
+| Dette nette / EBITDA | 2.53 | 2.14 | au-dessus de la médiane | 5e sur 9 | Packaging & Containers (industrie, 8 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

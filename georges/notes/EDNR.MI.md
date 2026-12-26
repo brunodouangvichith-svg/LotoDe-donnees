@@ -1,6 +1,6 @@
 # Note comptable : Edison S.p.A. (EDNR.MI)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -16,7 +16,7 @@
 
 | Ratio | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
-| Marge opérationnelle | 4.6% | 8.0% | 8.2% | 2.8% |
+| Marge opérationnelle | n/d | n/d | 8.2% | 2.8% |
 | Marge nette | 1.3% | 2.6% | 2.8% | 0.5% |
 | ROE | 3.7% | 6.2% | 8.0% | 2.7% |
 | Autonomie financière (capitaux propres / actif) | 50.4% | 48.8% | 47.4% | 32.6% |
@@ -32,3 +32,15 @@
 - free cash flow négatif au dernier exercice
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge nette | 1.3% | 7.3% | en dessous de la médiane | 45e sur 61 | Energy (secteur, 60 autres sociétés) |
+| ROE | 3.7% | 11.4% | en dessous de la médiane | 6e sur 6 | Oil & Gas Integrated (industrie, 5 autres sociétés) |
+| Autonomie financière | 50.4% | 35.0% | au-dessus de la médiane | 1e sur 6 | Oil & Gas Integrated (industrie, 5 autres sociétés) |
+| Liquidité générale | 1.36 | 1.30 | au-dessus de la médiane | 2e sur 6 | Oil & Gas Integrated (industrie, 5 autres sociétés) |
+| Dette nette / EBITDA | -0.17 | 0.60 | en dessous de la médiane | 6e sur 6 | Oil & Gas Integrated (industrie, 5 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

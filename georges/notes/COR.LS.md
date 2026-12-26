@@ -1,6 +1,6 @@
 # Note comptable : Corticeira Amorim, S.G.P.S., S.A. (COR.LS)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -33,3 +33,16 @@
 - résultat net en baisse de 20% sur un an
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 9.6% | 5.6% | au-dessus de la médiane | 17e sur 59 | Basic Materials (secteur, 58 autres sociétés) |
+| Marge nette | 6.5% | 1.8% | au-dessus de la médiane | 15e sur 59 | Basic Materials (secteur, 58 autres sociétés) |
+| ROE | 7.5% | 4.5% | au-dessus de la médiane | 28e sur 73 | Basic Materials (secteur, 72 autres sociétés) |
+| Autonomie financière | 62.0% | 50.4% | au-dessus de la médiane | 22e sur 73 | Basic Materials (secteur, 72 autres sociétés) |
+| Liquidité générale | 3.09 | 1.86 | au-dessus de la médiane | 12e sur 72 | Basic Materials (secteur, 71 autres sociétés) |
+| Dette nette / EBITDA | 0.49 | 1.29 | en dessous de la médiane | 36e sur 50 | Basic Materials (secteur, 49 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

@@ -1,6 +1,6 @@
 # Note comptable : Société Industrielle et Financière de l'Artois Société anonyme (ARTO.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : fragile**
 
@@ -34,3 +34,16 @@
 - flux d'exploitation inférieur à 80 % du résultat net deux exercices de suite
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | -9.5% | 2.6% | en dessous de la médiane | 10e sur 12 | Computer Hardware (industrie, 11 autres sociétés) |
+| Marge nette | 5.8% | 2.6% | au-dessus de la médiane | 5e sur 12 | Computer Hardware (industrie, 11 autres sociétés) |
+| ROE | 0.4% | 1.8% | en dessous de la médiane | 9e sur 16 | Computer Hardware (industrie, 15 autres sociétés) |
+| Autonomie financière | 95.1% | 53.8% | au-dessus de la médiane | 1e sur 15 | Computer Hardware (industrie, 14 autres sociétés) |
+| Liquidité générale | 6.61 | 1.77 | au-dessus de la médiane | 2e sur 16 | Computer Hardware (industrie, 15 autres sociétés) |
+| Dette nette / EBITDA | -203.67 | 0.09 | en dessous de la médiane | 12e sur 12 | Computer Hardware (industrie, 11 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

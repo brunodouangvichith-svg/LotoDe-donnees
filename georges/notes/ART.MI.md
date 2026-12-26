@@ -32,3 +32,13 @@
 - free cash flow négatif au dernier exercice
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| ROE | -25.0% | 8.1% | en dessous de la médiane | 10e sur 10 | Leisure (industrie, 9 autres sociétés) |
+| Autonomie financière | 44.4% | 37.8% | au-dessus de la médiane | 4e sur 10 | Leisure (industrie, 9 autres sociétés) |
+| Liquidité générale | 2.67 | 1.02 | au-dessus de la médiane | 1e sur 10 | Leisure (industrie, 9 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

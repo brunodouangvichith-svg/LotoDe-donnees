@@ -1,6 +1,6 @@
 # Note comptable : SPIE SA (SPIE.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -34,3 +34,16 @@
 - goodwill supérieur à la moitié des capitaux propres (200%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 5.5% | 5.8% | en dessous de la médiane | 20e sur 38 | Engineering & Construction (industrie, 37 autres sociétés) |
+| Marge nette | 1.7% | 3.7% | en dessous de la médiane | 31e sur 38 | Engineering & Construction (industrie, 37 autres sociétés) |
+| ROE | 8.2% | 19.3% | en dessous de la médiane | 32e sur 41 | Engineering & Construction (industrie, 40 autres sociétés) |
+| Autonomie financière | 20.9% | 26.9% | en dessous de la médiane | 28e sur 41 | Engineering & Construction (industrie, 40 autres sociétés) |
+| Liquidité générale | 0.80 | 1.11 | en dessous de la médiane | 39e sur 41 | Engineering & Construction (industrie, 40 autres sociétés) |
+| Dette nette / EBITDA | 1.35 | 0.50 | au-dessus de la médiane | 13e sur 38 | Engineering & Construction (industrie, 37 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

@@ -1,6 +1,6 @@
 # Note comptable : Trilogiq S.A. (ALTRI.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -31,3 +31,16 @@
 - chiffre d'affaires en baisse deux exercices de suite
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2026) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 4.8% | 6.6% | en dessous de la médiane | 151e sur 240 | Industrials (secteur, 239 autres sociétés) |
+| Marge nette | 4.8% | 3.6% | au-dessus de la médiane | 107e sur 240 | Industrials (secteur, 239 autres sociétés) |
+| ROE | 2.6% | 9.0% | en dessous de la médiane | 190e sur 264 | Industrials (secteur, 263 autres sociétés) |
+| Autonomie financière | 90.7% | 39.4% | au-dessus de la médiane | 5e sur 262 | Industrials (secteur, 261 autres sociétés) |
+| Liquidité générale | 11.67 | 1.39 | au-dessus de la médiane | 4e sur 262 | Industrials (secteur, 261 autres sociétés) |
+| Dette nette / EBITDA | -2.00 | 0.98 | en dessous de la médiane | 221e sur 234 | Industrials (secteur, 233 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

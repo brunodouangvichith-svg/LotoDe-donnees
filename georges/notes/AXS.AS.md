@@ -1,6 +1,6 @@
 # Note comptable : Accsys Technologies PLC (AXS.AS)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : solide**
 
@@ -32,3 +32,16 @@
 - aucune alerte sur les règles appliquées
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2026) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 7.8% | 5.6% | au-dessus de la médiane | 21e sur 59 | Basic Materials (secteur, 58 autres sociétés) |
+| Marge nette | 3.9% | 1.8% | au-dessus de la médiane | 24e sur 59 | Basic Materials (secteur, 58 autres sociétés) |
+| ROE | 5.7% | 4.5% | au-dessus de la médiane | 34e sur 73 | Basic Materials (secteur, 72 autres sociétés) |
+| Autonomie financière | 54.1% | 50.4% | au-dessus de la médiane | 31e sur 73 | Basic Materials (secteur, 72 autres sociétés) |
+| Liquidité générale | 2.27 | 1.86 | au-dessus de la médiane | 23e sur 72 | Basic Materials (secteur, 71 autres sociétés) |
+| Dette nette / EBITDA | 3.00 | 1.29 | au-dessus de la médiane | 9e sur 50 | Basic Materials (secteur, 49 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

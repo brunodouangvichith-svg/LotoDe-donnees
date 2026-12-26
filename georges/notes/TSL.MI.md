@@ -36,3 +36,16 @@
 - dette nette supérieure à 3 fois l'EBITDA (4.37)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2024) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | -20.7% | 10.3% | en dessous de la médiane | 18e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Marge nette | -26.7% | 5.3% | en dessous de la médiane | 17e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| ROE | 414.3% | 8.8% | au-dessus de la médiane | 1e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Autonomie financière | -4.8% | 33.3% | en dessous de la médiane | 18e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Liquidité générale | 0.19 | 0.71 | en dessous de la médiane | 18e sur 18 | Telecom Services (industrie, 17 autres sociétés) |
+| Dette nette / EBITDA | 4.37 | 1.38 | au-dessus de la médiane | 1e sur 17 | Telecom Services (industrie, 16 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

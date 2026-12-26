@@ -1,6 +1,6 @@
 # Note comptable : Exosens (EXENS.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -32,3 +32,16 @@
 - goodwill supérieur à la moitié des capitaux propres (52%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 21.1% | 7.8% | au-dessus de la médiane | 2e sur 23 | Aerospace & Defense (industrie, 22 autres sociétés) |
+| Marge nette | 8.1% | 7.3% | au-dessus de la médiane | 10e sur 23 | Aerospace & Defense (industrie, 22 autres sociétés) |
+| ROE | 7.0% | 12.3% | en dessous de la médiane | 16e sur 26 | Aerospace & Defense (industrie, 25 autres sociétés) |
+| Autonomie financière | 50.7% | 27.4% | au-dessus de la médiane | 6e sur 26 | Aerospace & Defense (industrie, 25 autres sociétés) |
+| Liquidité générale | 2.46 | 1.47 | au-dessus de la médiane | 7e sur 26 | Aerospace & Defense (industrie, 25 autres sociétés) |
+| Dette nette / EBITDA | -0.43 | 0.47 | en dessous de la médiane | 18e sur 22 | Aerospace & Defense (industrie, 21 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

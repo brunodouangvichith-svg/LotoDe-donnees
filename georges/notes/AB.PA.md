@@ -1,6 +1,6 @@
 # Note comptable : AB Science S.A. (AB.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : fragile**
 
@@ -36,3 +36,16 @@
 - dette nette supérieure à 3 fois l'EBITDA (8.00)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 100.0% | 15.3% | au-dessus de la médiane | 1e sur 8 | Drug Manufacturers - Specialty & Generic (industrie, 7 autres sociétés) |
+| Marge nette | -200.0% | 10.8% | en dessous de la médiane | 8e sur 8 | Drug Manufacturers - Specialty & Generic (industrie, 7 autres sociétés) |
+| ROE | 11.8% | 9.6% | au-dessus de la médiane | 4e sur 10 | Drug Manufacturers - Specialty & Generic (industrie, 9 autres sociétés) |
+| Autonomie financière | -68.0% | 65.2% | en dessous de la médiane | 10e sur 10 | Drug Manufacturers - Specialty & Generic (industrie, 9 autres sociétés) |
+| Liquidité générale | 0.93 | 2.35 | en dessous de la médiane | 10e sur 10 | Drug Manufacturers - Specialty & Generic (industrie, 9 autres sociétés) |
+| Dette nette / EBITDA | 8.00 | -0.38 | au-dessus de la médiane | 1e sur 9 | Drug Manufacturers - Specialty & Generic (industrie, 8 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

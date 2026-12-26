@@ -1,6 +1,6 @@
 # Note comptable : AutoStore Holdings Ltd. (AUTO.OL)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : à surveiller**
 
@@ -33,3 +33,16 @@
 - goodwill supérieur à la moitié des capitaux propres (70%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 26.3% | 5.7% | au-dessus de la médiane | 2e sur 33 | Specialty Industrial Machinery (industrie, 32 autres sociétés) |
+| Marge nette | 15.2% | 3.1% | au-dessus de la médiane | 5e sur 33 | Specialty Industrial Machinery (industrie, 32 autres sociétés) |
+| ROE | 5.4% | 6.2% | en dessous de la médiane | 21e sur 35 | Specialty Industrial Machinery (industrie, 34 autres sociétés) |
+| Autonomie financière | 76.6% | 40.0% | au-dessus de la médiane | 3e sur 35 | Specialty Industrial Machinery (industrie, 34 autres sociétés) |
+| Liquidité générale | 2.56 | 1.78 | au-dessus de la médiane | 9e sur 35 | Specialty Industrial Machinery (industrie, 34 autres sociétés) |
+| Dette nette / EBITDA | 0.64 | 0.55 | au-dessus de la médiane | 15e sur 31 | Specialty Industrial Machinery (industrie, 30 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

@@ -34,3 +34,16 @@
 - free cash flow négatif au dernier exercice
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2025) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 16.2% | -0.0% | au-dessus de la médiane | 2e sur 14 | Entertainment (industrie, 13 autres sociétés) |
+| Marge nette | 5.4% | 3.7% | au-dessus de la médiane | 6e sur 14 | Entertainment (industrie, 13 autres sociétés) |
+| ROE | 3.8% | 12.5% | en dessous de la médiane | 12e sur 20 | Entertainment (industrie, 19 autres sociétés) |
+| Autonomie financière | 54.1% | 21.0% | au-dessus de la médiane | 3e sur 20 | Entertainment (industrie, 19 autres sociétés) |
+| Liquidité générale | 3.33 | 0.94 | au-dessus de la médiane | 3e sur 20 | Entertainment (industrie, 19 autres sociétés) |
+| Dette nette / EBITDA | 1.00 | 1.10 | en dessous de la médiane | 9e sur 16 | Entertainment (industrie, 15 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.

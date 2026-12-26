@@ -1,6 +1,6 @@
 # Note comptable : Obiz S.A. (ALBIZ.PA)
 
-*Calculée par programme, sans IA, à partir du dossier du 22/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
+*Calculée par programme, sans IA, à partir du dossier du 26/12/2026. Informatif, pas un conseil financier. Données Yahoo Finance non auditées, en devise locale.*
 
 **Solidité comptable : fragile**
 
@@ -36,3 +36,16 @@
 - goodwill supérieur à la moitié des capitaux propres (100%)
 
 Règles : CA en baisse 2 ans, résultat net en baisse de plus de 15 % ou dette nette en hausse de plus de 50 % sur un an, marge opérationnelle en recul de plus de 3 points, résultat net ou free cash flow négatif, capitaux propres négatifs, conversion en trésorerie sous 80 %, liquidité sous 1, dette nette au-delà de 3 EBITDA, goodwill au-delà de 50 % des capitaux propres. Seuils usuels, non validés par backtest.
+
+## Comparaison au secteur (calculée par programme, sans IA)
+
+| Ratio (2024) | Société | Médiane du groupe | Position | Rang (1 = plus élevé) | Groupe de comparaison |
+|---|---|---|---|---|---|
+| Marge opérationnelle | 0.0% | 6.5% | en dessous de la médiane | 13e sur 16 | Advertising Agencies (industrie, 15 autres sociétés) |
+| Marge nette | -2.4% | 4.3% | en dessous de la médiane | 15e sur 16 | Advertising Agencies (industrie, 15 autres sociétés) |
+| ROE | -25.0% | 7.5% | en dessous de la médiane | 15e sur 18 | Advertising Agencies (industrie, 17 autres sociétés) |
+| Autonomie financière | 21.8% | 27.5% | en dessous de la médiane | 11e sur 18 | Advertising Agencies (industrie, 17 autres sociétés) |
+| Liquidité générale | 2.25 | 1.12 | au-dessus de la médiane | 1e sur 17 | Advertising Agencies (industrie, 16 autres sociétés) |
+| Dette nette / EBITDA | 9.50 | 0.67 | au-dessus de la médiane | 1e sur 18 | Advertising Agencies (industrie, 17 autres sociétés) |
+
+Médianes calculées sur les dossiers GitHub d'autres sociétés cotées sur Euronext : normes comptables et dates d'exercice non harmonisées, groupes parfois petits. Informatif, pas un conseil financier.
