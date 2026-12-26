@@ -1,6 +1,6 @@
 # Kruso Kapital S.p.A. (KK.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 158
 - Devise : EUR
-- Capitalisation : 54,022,976
-- PER (prévu) : 6.746988
-- Cours / valeur comptable : 0.8615384
+- Capitalisation : 54,505,328
+- PER (prévu) : 6.8072295
+- Cours / valeur comptable : 0.8692308
 - Marge nette : 20.3%
 - Marge opérationnelle : 37.2%
 - ROE : 12.4%
@@ -44,6 +44,10 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 15.1% | 9.1% | 6.8% | 4.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -51,10 +55,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Kruso Kapital SpA Compare against Competitors - Investing.com : Compare Kruso Kapital SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:KK/compare)
-- Kruso Kapital SpA, KK:MIL profile - FT.com - Financial Times : 1 day ago · Kruso Kapital SpA (KK:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=KK:MIL)
-- Kruso Kapital Competitors  Companies like Kruso Kapital : View Kruso Kapital's top competitors like BlackRock, Fidelity Investments, and Invesco Ltd.. (https://rocketreach.co/kruso-kapital-competitors_b79b268cc54c1a1b)
 - Kruso Kapital SPA (KK) Peers & Similar Stocks Comparison  ADVFN : Kruso Kapital SPA (KK) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/KK/peers-comparison)
+- Kruso Kapital S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Kruso Kapital S.p.A. Prêts à la consommation - Autres (Services Financiers) - Performances sectorielles KK:BIT (https://www.zonebourse.com/cours/action/KRUSO-KAPITAL-S-P-A-164638811/secteur-notations/)
+- Kruso Kapital SpA, KK:MIL profile - FT.com - Financial Times : 3 days ago · Kruso Kapital SpA (KK:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=KK:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results & Reports  Kruso Kapital : Access Kruso Kapital quarterly, half-year and annual results, consolidated financial statements and financial results press releases. (https://www.krusokapital.com/en/investor/results-and-presentations/results)
+- Risultati finanziari e bilanci  Kruso Kapital : Consulta risultati trimestrali, semestrali e annuali di Kruso Kapital, bilanci consolidati e comunicati sui risultati finanziari. (https://www.krusokapital.com/investor/risultati-e-presentazioni/risultati)
+- Kruso Kapital 2026 filings — annual reports & disclosures : All 68 regulatory filings released by Kruso Kapital in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kruso-kapital/2026/)
+- Kruso Kapital 2025 filings — annual reports & disclosures : All 16 regulatory filings released by Kruso Kapital in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/kruso-kapital/2025/)

@@ -1,6 +1,6 @@
 # Eurofins-Cerep SA (ALECR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -51,6 +51,10 @@ Ratios calculés :
 | ROE | 6.3% | 10.0% | 11.8% | 20.2% |
 | Croissance du CA | 1.3% | -8.2% | -7.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -58,13 +62,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Eurofins-Cerep – Competitor List & Expansion Signals – 2026 : Operating in Pharmaceuticals from CELLE L'EVESCAULT, France, Eurofins-Cerep reports $41M revenue and 200+ employees; no disclosed funding and no named competitors are currently listed. (https://compworth.com/company/eurofins-cerep)
-- Eurofins Cerep SA : Sep 22, 2026 · Eurofins Cerep specialises in evaluating the biological activity of chemical or biological compounds across a wide panel of targets (receptors, enzymes, ion channels, etc.) to help pharmaceutical and biotechnology companies identify an (https://location.eurofins.com/en/ele/eurofins-cerep-sa)
 - Les marques concurrente de Eurofins Scientific : Créée en 1987 (France), Eurofins Scientific possède 90 marques sœurs et 2409 marques concurrentes. Eurofins Scientific appartient à EUROFINS SCIENTIFIC SE, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-eurofins-scientific-40000030444-fr0014000mr3/marques-concurrentes/)
+- Top Eurofins Competitors and Alternatives  Craft.co : Eurofins's main competitors include Assembly Biosciences, Vanda Pharmaceuticals, ChemPartner and Altogen Biosystems. Compare Eurofins to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/eurofins/competitors)
 - Eurofins-Cerep: Revenue, Competitors, Alternatives - Growjo : Eurofins-Cerep top competitors are DELPHARM HUNINGUE, DELPHARM DIJON and Organon France and they have annual revenue of $41M and 204 employees. (https://growjo.com/company/Eurofins-Cerep)
 
 ## Recherche web : résultats et perspectives
 
-- Eurofins Cerep : chiffre d'affaires, santé financière, bilans : Dec 4, 2026 · Analyse financière et comptes expliqués d'Eurofins Cerep Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2025, et ce qui a changé de (https://www.lescomptes.com/entreprise/eurofins-cerep-353189848)
-- Comptes et résultats Eurofins Cerep : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Eurofins Cerep : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurofins-cerep-FR0013256518-comptes.html)
-- Société EUROFINS CEREP : Chiffre d'affaires, statuts, extrait ... : EUROFINS CEREP à CELLE-LEVESCAULT (86600) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/eurofins-cerep-353189848)
-- Eurofins  Reports : Apr 22, 2026 · Latest Annual Report Read Eurofins' full year report for 2025 or see below for other financial reports, presentations and documents. (https://www.eurofins.com/en/investors/reports-and-presentations/)
+- Société Actions Eurofins-Cerep - ALECR FR0013256518 - Investir : January 29, 2025 - Profil société de l’action Eurofins-Cerep SA - ALECR - FR0013256518 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués financiers… 
+- Eurofins Cerep annonce ses résultats 2024 : April 3, 2025 - Le chiffre d’affaires 2024 s’est élevé à 40,457 millions d’euros, en diminution de 8,20 % par rapport au 
+- Eurofins Cerep : comptes, chiffre d'affaires, résultat net et bilan : May 14, 2026 - Le chiffre d'affaires recule de 8,2 %, à 40 M€ contre 44 M€ sur l'exercice précédent. Le résultat net s'établit à 7 M€ (-6,4 % vs 2023). 
+- Cerep Informations financières - Eurofins France : Résultats annuels définitifs 2025 · 10 avril 2026 

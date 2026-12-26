@@ -1,6 +1,6 @@
 # Scana ASA (SCANA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 549
 - Devise : NOK
-- Capitalisation : 648,950,400
-- PER (12 mois) : 17.5625
-- PER (prévu) : 6.3863635
-- Cours / valeur comptable : 1.0453869
+- Capitalisation : 658,188,160
+- PER (12 mois) : 17.8125
+- PER (prévu) : 6.4772725
+- Cours / valeur comptable : 1.0602678
 - Marge nette : 2.4%
 - Marge opérationnelle : 5.4%
 - ROE : 6.0%
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | -5.8% | 12.5% | 12.3% | -9.0% |
 | Croissance du CA | -19.0% | 22.7% | 76.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 347 | 388 | 417 | 450 |
+| Résultat opérationnel | 10 | 16 | 19 | 40 |
+| Résultat net | 5 | 4 | 11 | 18 |
+| Croissance du CA sur un an | -9.4% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Action Scana ASA  Cours SCANA Bourse Oslo Bors - ZonebourseScana ASA : Performances sectorielles - Fraisage & fonte de . : 6 days ago · SCANA ASA est une société basée en Norvège, qui est la société mère d'un groupe maritime norvégien. La société se concentre sur la fourniture de produits et de services au secteur ... Comparaison sectorielle Scana ASA Fraisage & fonte de (https://www.zonebourse.com/cours/action/SCANA-ASA-1413270/)
-- Scana ASA : Performances sectorielles - Fraisage & fonte de ... : Comparaison sectorielle Scana ASA Fraisage & fonte de fer, acier (Matériaux de base) - Performances sectorielles SCANA: (https://www.zonebourse.com/cours/action/SCANA-ASA-1413270/secteur/)
-- Scana ASA Company Profile  PARADIS, VESTLAND  Competitors ...Industrial History – Solutions for Tomorrow - ScanaProfil d : Find company research, competitor information, contact details & financial data for Scana ASA of PARADIS, VESTLAND. Get the latest business insights from Dun & Bradstreet. Industrial History – Solutions for Tomorrow Scana delivered resilient profitab (https://www.dnb.com/business-directory/company-profiles.scana_asa.1149f2f5aa5e0821dfba7286d5ebc898.html)
-- Industrial History – Solutions for Tomorrow - Scana : Industrial History – Solutions for Tomorrow Scana delivered resilient profitability in the third quarter, despite lower activity levels. The results reflect continued cost discipline and solid operational performance. (https://scana.no/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Scana : News & Media Contact Anette Netteland Dybvik (on parental leave) Head of Communication & Sustainability anette.dybvik@scana.no (https://scana.no/investors/annual-reports/)
-- Scana ASA - Annual report 2025 : Apr 23, 2026 · April 23, 2026 Scana ASA – Annual report 2025 The Board of Directors in Scana ASA has approved the 2025 annual report. The annual report is attached, including the annual report in European Single Electronic Format (ESEF). (https://scana.no/news/scana-asa-annual-report-2025/)
-- Scana ASA (OSL:SCANA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Scana ASA (OSL:SCANA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SCANA/revenue/)
 - Scana ASA Chiffre d'affaires - Investing.com : Dec 4, 2026 · Le chiffre d'affaires de Scana pour les douze derniers mois est de 1,603 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Scana ASA et plus. (https://fr.investing.com/pro/XOSL:SCANA/explorer/total_rev)
+- Scana ASA (OSL:SCANA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Scana ASA (OSL:SCANA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SCANA/revenue/)
+- Category: Annual Reports - Scana : Nov 12, 2026 · Second quarter results 2026 – Stable revenue & solid profitab... (https://scana.no/download-category/annual-reports/)

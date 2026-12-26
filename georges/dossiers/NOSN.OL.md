@@ -1,6 +1,6 @@
 # NOS Nova AS (NOSN.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 21
 - Devise : NOK
-- Capitalisation : 44,486,960
-- Cours / valeur comptable : 0.92982453
+- Capitalisation : 42,598,364
+- Cours / valeur comptable : 0.8903509
 - Marge nette : -41.6%
 - Marge opérationnelle : -42.9%
 - ROE : -38.8%
@@ -54,20 +54,21 @@ Ratios calculés :
 | ROE | -99.3% | -134.1% | -100.8% | -34.9% |
 | Croissance du CA | 106.2% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Part de marché — Wikipédia : La part de marché d'un produit, d'un service, ou d'une entreprise d'un marché donné est le pourcentage de ses ventes sur ce marché par rapport au total des ventes de ce produit faites par ses concurrents et elle-même. Le marché d'un produit donné est (https://fr.wikipedia.org/wiki/Part_de_marché)
-- Part de marché : définition, calcul et interprétation : Découvrez comment calculer, interpréter, et augmenter votre part de marché efficacement (PDM globale et relative). (https://www.legalstart.fr/fiches-pratiques/business-plan/part-de-marche/)
-- Novo Nordisk A/S (NVO) Stock Competitors & Similar Stocks ...Analyse SWOT : définition, étapes et exemples 2026 • AsanaT : Novo Nordisk A/S (NVO) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. L’analyse SWOT est une technique utilisée pour identifier les forces, les faiblesses, le (https://seekingalpha.com/symbol/NVO/peers/comparison)
-- Analyse SWOT : définition, étapes et exemples 2026 • AsanaTop NOV (NOV) Competitors 2026  MarketBeat $NOVPart de marché  : L’analyse SWOT est une technique utilisée pour identifier les forces, les faiblesses, les opportunités et les menaces qui entourent votre entreprise, mais elle peut tout aussi bien s’appliquer à un projet unique. Par ailleurs, bien qu’elle soit major (https://asana.com/fr/resources/swot-analysis)
+- Part de marché : définition, calcul et interprétation : Une part de marché (PDM), par définition, est un indicateur qui permet d’évaluer la position d'une entreprise par rapport à ses concurrents sur un marché spécifique. Elle peut être calculée : soit en valeur, en considérant le chiffre d'affaires génér (https://www.legalstart.fr/fiches-pratiques/business-plan/part-de-marche/)
+- Analyse de marché en Suisse  Novaia : Nous rassemblons les données publiques de votre marché, analysons vos concurrents et croisons le tout avec des méthodes d'analyse stratégique éprouvées. Vous recevez un rapport clair avec des recommandations classées par priorité, présenté en direct  (https://www.nova-ia.ch/services/strategie-analyses/analyse-de-marche)
+- Radio Nova franchit un palier : 2,1 millions d’auditeurs et ... : Jul 11, 2026 · En un an, Radio Nova a vu son audience moyenne doubler puis plus encore, atteignant désormais 2,1 millions d’auditeurs. Ce bond soulève des questions sur l’origine du succès et ses conséquences pour les concurrents et les régies public (https://renseignementeconomique.fr/radio-nova-franchit-un-palier-2-1-millions-d-auditeurs-et-un-marche-radio-bouscule)
+- Parts de marche - actualité du numérique et de la data dans ... : Sep 3, 2026 · Avec 8,9 milliards d’euros de dépenses et une part de marché dans l’alimentaire qui atteint désormais 8,4 %, la proximité confirme son dynamisme. Si le circuit séduit de nouveaux consommateurs,... (https://www.lsa-conso.fr/data/parts-de-marche/)
 
 ## Recherche web : résultats et perspectives
 
-- NOS Nova AS publie ses résultats annuels pour l'exercice clos ... : Apr 22, 2026 · NOS Nova AS a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 8,15 ... (https://www.zonebourse.com/actualite-bourse/nos-nova-as-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59dfd18df420)
-- NOS Nova Annual Report 2025 - 21.04.2026 v kl 23 : Despite active engagements and demonstrated interest, NOS Nova was unable to secure additional funding. NOS Nova’s gas purchase and ammonia offtake negotiations progressed through winter and spring, and in February a non-binding term-sheet for gas su (https://nosnova.com/wp-content/uploads/2026/04/Annual-report-NOS-Nova-21.04.2026-Signed.pdf)
-- Rapports annuels - Novabus : Ressources Portail client Portail fournisseur Transport et livraison Certification ISO Diversité des fournisseurs Rapports annuels Nova Bus Notre équipe À propos de Nova Bus Nouvelles Carrière Contactez-nous Contactez-nous (https://novabus.com/rapports_annuels/)
-- Résultats annuels : Les résultats réels peuvent être très différents des déclarations prospectives en raison d'un certain nombre de risques et d'incertitudes, dont la plupart sont hors du contrôle de Claranova, et notamment les risques décrits dans le document d'enregis (https://www.claranova.com/wp-content/uploads/2026/10/Claranova_RA_SFAF_22_10_2026.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

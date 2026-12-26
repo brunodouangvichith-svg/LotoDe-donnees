@@ -1,6 +1,6 @@
 # Nel ASA (NEL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 309
 - Devise : NOK
-- Capitalisation : 3,190,836,992
-- PER (prévu) : -7.9067225
-- Cours / valeur comptable : 0.9273504
+- Capitalisation : 3,253,330,432
+- PER (prévu) : -8.061578
+- Cours / valeur comptable : 0.94551283
 - Marge nette : -180.6%
 - Marge opérationnelle : -86.1%
 - ROE : -32.6%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | -32.2% | -4.9% | -13.8% | -21.5% |
 | Croissance du CA | -30.7% | 3.0% | 47.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 112 | 153 | 148 | 330 |
+| Résultat opérationnel | -170 | -234 | -154 | -950 |
+| Résultat net | -141 | -189 | -144 | -870 |
+| Croissance du CA sur un an | -63.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · Caught Out By Nel's Fall? Here's What Bears Saw
@@ -65,14 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nel ASA - Wikipedia : Nel ASA is a Norwegian company founded in 1927 and based in Oslo. 1 Nel is a global company providing solutions buzzword  for the production, storage and distribution of hydrogen from renewable energy sources. (https://en.wikipedia.org/wiki/Nel_ASA)
+- Nel ASA - Wikipedia : Nel is a global company providing solutions buzzword  for the production, storage and distribution of hydrogen from renewable energy sources. Nel is listed in the OBX Index of the Oslo Stock Exchange. As of March 2020, the largest shareholder is Clea (https://en.wikipedia.org/wiki/Nel_ASA)
 - Les marques concurrente de Nel ASA : La marque Nel ASA, fondée en 2000 (Norvège), a 10251 marques concurrentes. Nel ASA appartient à Nel ASA, cotée à la bourse de XOSL. Le code ISIN de Nel ASA (numéro mondial de société cotée) est NO0010081235. Nel ASA appartient au secteur d’activité P (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-nel-asa-40000014625-no0010081235/marques-concurrentes/)
-- Nel ASA : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle Nel ASA Energie renouvelable - Equipements et services - Autres (Energie) - Performances sectorielles NELo: (https://www.zonebourse.com/cours/action/NEL-ASA-111964092/secteur-notations/)
-- Nel ASA : Comparaison Sectorielle (Energie renouvelable ... : Comparaison sectorielle Nel ASA Energie renouvelable - Equipements et services - Autres (Energie) - Performances sectorielles NELo: (https://www.zonebourse.com/cours/action/NEL-ASA-111964092/secteur-revisions/)
+- Nel ASA: Prévisions et Estimations des Analystes  NEL ... : 3 days ago · Nel ASA : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la valeur Nel ASA (Bourse de... (https://www.zonebourse.com/cours/action/NEL-ASA-1413121/finances/)
+- Similar Stocks to Nel ASA  Competitors & Alternatives  Obermatt : Similar Stocks: Nel ASA Don't invest in isolation. Our peer-based algorithms show you where Nel ASA stands compared with alternatives in the same or similar industry sectors. See if there are competitors that offer better upside potential. (https://www.obermatt.com/en/stocks/nel-asa-ob-nel/similar-stocks.html)
 
 ## Recherche web : résultats et perspectives
 
-- Nel ASA Annual Report 2025 : Nel ASA  Annual Report 2025 We enter the coming year with discipline, excitement, momentum, and determination. Our mission remains unchanged: to enable a cost competitive, large-scale transition to renewable hydrogen. (https://nelhydrogen.com/wp-content/uploads/2026/02/Annual-Report-2025.pdf)
-- Nel ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Nel ASA de 2014 à 2025 (https://companiesmarketcap.com/fr/nel-asa/rapports-annuels/)
-- Nel ASA (OSL:NEL) Financials Overview - Stock Analysis : 6 hours ago · Financials overview for Nel ASA (OSL:NEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NEL/financials/)
-- Résultats entreprise NEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NEL NLLSF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kNLLSF/)
+- Nel ASA (NEL.OL) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 346 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de Nel ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître com (https://companiesmarketcap.com/fr/nel-asa/apercu/)
+- Reports and Presentations - Nel Hydrogen : On this page you will find Nel’s quarterly reports and executive presentations, which provide a comprehensive overview of our business activities, milestones, and strategic outlook. (https://nelhydrogen.com/reports-and-presentations/)
+- Nel ASA Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Nel pour les douze derniers mois est de 935,4 millions. Consulter tendances, graphiques du Chiffre d'affaires de Nel ASA et plus. (https://fr.investing.com/pro/OB:NEL/explorer/total_rev)
+- Nel ASA (OSL:NEL) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Nel ASA (OSL:NEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NEL/financials/)

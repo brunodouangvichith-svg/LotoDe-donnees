@@ -1,6 +1,6 @@
 # ATEME SA (ATEME.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 550
 - Devise : EUR
-- Capitalisation : 179,963,632
-- PER (12 mois) : 191.87502
-- PER (prévu) : 11.717558
-- Cours / valeur comptable : 4.56302
+- Capitalisation : 181,136,032
+- PER (12 mois) : 193.125
+- PER (prévu) : 11.793894
+- Cours / valeur comptable : 4.5927467
 - Marge nette : 6.9%
 - Marge opérationnelle : 8.3%
 - ROE : 20.5%
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 2.7% | -16.0% | -10.5% | -0.1% |
 | Croissance du CA | 2.2% | -6.5% | 10.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-03-11 · Simply Wall St. · Netflix Expands Games And Live Streaming As Valuation Signals Mixed Picture
@@ -64,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Ateme (ATEME) Publicly Disclosed Competitors Comparison  ADVFN : Ateme (ATEME) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ATEME/competitors)
-- Documents financiers - Ateme : Recevez gratuitement par email toute l'information financière d'ATEME en vous inscrivant ici. (https://www.ateme.com/fr/documents-financiers/)
+- Investisseur - Ateme : Pour compléter notre technologie de pointe, ATEME est partenaire de fleurons technologiques comme Intel, Apple et Microsoft dans le but de créer les meilleures solutions de diffusion vidéo. ATEME est un membre actif de groupes et organisations comme  (https://www.ateme.com/fr/investisseurs/)
 - Financial Documents - Ateme : Financial Documents of Ateme. If you would like to receive free financial information about ATEME, register here. (https://www.ateme.com/investor/financial-documents/)
-- Ateme : Performances sectorielles - Communications et réseaux ... : Comparaison sectorielle Ateme Communications et réseaux - Autres (Technologie) - Performances sectorielles ATEME:EPA (https://www.zonebourse.com/cours/action/ATEME-16917716/secteur/)
+- Ateme : Comparaison Sectorielle (Communications et réseaux ... : Comparaison sectorielle Ateme Communications et réseaux - Autres (Technologie) - Performances sectorielles ATEME:EPA (https://www.zonebourse.com/cours/action/ATEME-16917716/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Documents financiers - Ateme : Recevez gratuitement par email toute l'information financière d'ATEME en vous inscrivant ici. (https://www.ateme.com/fr/documents-financiers/)
 - Financial Documents - Ateme : Financial Documents of Ateme. If you would like to receive free financial information about ATEME, register here. (https://www.ateme.com/investor/financial-documents/)
-- Ateme : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Les comptes 2025 d'Ateme marquent un retour à la profitabilité après un exercice déficitaire. Le chiffre d'affaires progresse de 2,2 %, à 96 M€ contre 94 M€ sur l'exercice précédent. Retour à un résultat net part du Groupe positif de 950  (https://www.ideal-investisseur.fr/actions/ateme-FR0011992700-comptes.html)
+- Ateme : comptes, chiffre d'affaires, résultat net et bilan : 3 days ago · Les comptes 2025 d'Ateme marquent un retour à la profitabilité après un exercice déficitaire. Le chiffre d'affaires progresse de 2,2 %, à 96 M€ contre 94 M€ sur l'exercice précédent. Retour à un résultat net part du Groupe positif de 950 (https://www.ideal-investisseur.fr/actions/ateme-FR0011992700-comptes.html)
+- Documents financiers - Ateme : Recevez gratuitement par email toute l'information financière d'ATEME en vous inscrivant ici. (https://www.ateme.com/fr/documents-financiers/)
 - ATEME Annual Report 2025 (Apr 15, 2026) - financialfilings.com : Apr 15, 2026 · Grâce à cette dynamique, Ateme génère chaque année environ 100 % de son chiffre d'affaires de l'année précédente avec sa base de clients existants, tandis que la croissance provient de nouveaux clients. (https://financialfilings.com/filings/ateme/annual-report/2026/34587072/)

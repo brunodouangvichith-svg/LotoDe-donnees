@@ -1,6 +1,6 @@
 # Charwood Energy SA (ALCWE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,20 +55,21 @@ Ratios calculés :
 | ROE | -68.2% | -68.7% | -18.1% | -5.3% |
 | Croissance du CA | 83.9% | 23.6% | -15.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Charwood Energy : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALCWEp)
-- CHARWOOD ENERGY GROUP - Energy solutions : An integrated and independent French player offering industrials, communities and agriculturalists tailor-made, decarbonised energy solutions from biomass recovery. (https://charwood.energy/en/)
-- Investors - CHARWOOD ENERGY : By the end of 2021, Charwood Energy had already completed more than a hundred projects for third parties, representing a cumulative installed capacity of more than 54 MW and over 26 km of heating networks for several prestigious industrial companies  (https://charwood.energy/en/investors/)
-- CHARWOOD ENERGY Cours Action ALCWE, Cotation ... - Boursorama : Le cours de l'action CHARWOOD ENERGY ALCWE en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALCWE/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Communiqué de presse Charwood Energy publie des résultats ... : Croissance du chiffre d'affaires de +86% Charwood Energy enregistre un chiffre d'affaires consolidé de 9,3 M€ pour l'exercice 2025, en progression de + 86% par rapport à 2024. (https://charwood.energy/wp-content/uploads/2026/04/20260427_CP_Charwood-Energy_RA-2025.pdf)
 - Charwood Energy : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Charwood Energy : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/charwood-energy-FR001400AJ60-comptes.html)
+- Charwood Energy S.A. 2026 filings — annual reports ... : All 62 regulatory filings released by Charwood Energy S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/charwood-energy-sa/2026/)
 - Société CHARWOOD ENERGY : Chiffre d'affaires, statuts ... : CHARWOOD ENERGY à SAINT-NOLFF (56250) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/charwood-energy-751660341)
-- Charwood Energy S.A. 2026 filings — annual reports ... : All 51 regulatory filings released by Charwood Energy S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/charwood-energy-sa/2026/)

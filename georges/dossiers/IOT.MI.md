@@ -1,6 +1,6 @@
 # Seco S.p.A. (IOT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 830
 - Devise : EUR
-- Capitalisation : 591,624,640
-- PER (12 mois) : 223.25002
-- PER (prévu) : 20.940813
-- Cours / valeur comptable : 2.1695821
+- Capitalisation : 614,812,608
+- PER (12 mois) : 232.0
+- PER (prévu) : 23.606024
+- Cours / valeur comptable : 2.254616
 - Marge nette : -0.2%
 - Marge opérationnelle : 5.7%
 - ROE : 1.1%
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | -1.0% | -7.7% | 4.1% | 5.1% |
 | Croissance du CA | n/d | n/d | 4.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 61 | 50 | 49 | n/d |
+| Résultat opérationnel | 8 | 2 | 2 | 1 |
+| Résultat net | 4 | -0 | -0 | -5 |
+| Croissance du CA sur un an | 21.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-17 · Investing.com · Seco shares plummet 11% after Olivetti sells full stake at steep discount
@@ -65,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SECO spa Competitors  Companies like SECO spa - RocketReach : View SECO spa's top competitors like Analog Devices, Infineon Technologies, and Maxim Integrated. We anticipate tomorrow’s needs—navigating a changing world by bringing together technology's brightest minds to build game-changing solutions that prope (https://rocketreach.co/seco-spa-competitors_b5ded8b9f42e4efb)
+- Top SECO Competitors and Alternatives  Craft.co : SECO's main competitors include i3 Electronics, ADLINK Technology, Viomi and Pycom. Compare SECO to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/seco-italy/competitors)
+- Top SECO Alternatives, Competitors - CB Insights : SECO 's top competitors include Barbara, Logbot, and Plantformance. Barbara is a company that works with edge AI technology, focusing on helping industrial organizations to deploy and manage AI models and applications at the edge. The c… (https://www.cbinsights.com/company/seco-2/alternatives-competitors)
+- SECO Competitors and Alternatives - Owler : SECO 's top competitors include Kontron, ADLINK and AAEON. See the full list of SECO alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/seco/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SECO : prévision de chiffre… pour l’exercice 2027  SECO : Dec 16, 2026 · SECO S.p.A. (« SECO » ou la « Société »), leader des solutions technologiques de bout en bout pour l’Edge et la Physical AI, annonce aujourd’hui ses prévisions de chiffre d’affaires pour l’exercice 2027. (https://www.seco.com/fr/news/seco-fy-2027-revenue-guidance-of-300-million)
+- Seco S.p.A. - Rapports annuels - CompaniesMarketCap.com : SECO S.p.A. est une entreprise italienne d'électronique industrielle basée à Arezzo. Elle fabrique du matériel d'edge computing, comme des modules, des cartes embarquées et des interfaces homme-machine. (https://companiesmarketcap.com/fr/seco-spa/rapports-annuels/)
+- Résultats consolidés préliminaires… au 30 juin 2026  SECO : Jul 15, 2026 · Fort de cet élan, nous observons une forte progression de notre chiffre d’affaires et nous prévoyons un chiffre d’affaires record au troisième trimestre, d’environ 60 M€. (https://www.seco.com/fr/news/consolidated-pre-closing-results-as-of-june-30-2026)
+- Investor Relations - SECOSociété SECO (538449356) : Chiffre d'affaires, statuts ...Société SECO SAS : Chiffre d'affaires : 3 days ago · SECO delivers integrated Edge AI infrastructure and Physical AI systems that bring intelligence directly into industrial devices — combining modular hardware with Clea, its proprietary agentic Edge AI framework. Dec 5, 2011 · SECO à LESQ (https://corporate.seco.com/investors/en/)

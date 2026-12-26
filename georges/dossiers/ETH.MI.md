@@ -1,6 +1,6 @@
 # Eurotech S.p.A. (ETH.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 295
 - Devise : EUR
-- Capitalisation : 70,421,816
-- PER (prévu) : -532.99994
-- Cours / valeur comptable : 1.0888662
+- Capitalisation : 70,025,448
+- PER (prévu) : -529.99994
+- Cours / valeur comptable : 1.0827374
 - Marge nette : -12.5%
 - Marge opérationnelle : -4.2%
 - ROE : -12.6%
@@ -51,17 +51,29 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -17.6% | -59.6% | -3.3% | -1.5% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 37 | n/d | 11 | n/d |
+| Résultat opérationnel | -2 | -1 | -3 | 1 |
+| Résultat net | -2 | -2 | -3 | -0 |
+| Croissance du CA sur un an | 166.7% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eurotech (company) - Wikipedia : On 30 September 2026, as part of its "Eurotech neXt" industrial plan, Eurotech signed a binding agreement to acquire the business unit of Vem Solutions in Venaria Reale, which engineers and manufactures electronic boards and systems. (https://en.wikipedia.org/wiki/Eurotech_(company))
+- Eurotech SpA (ETH) Publicly Disclosed Competitors ... - ADVFN : Eurotech SpA (ETH) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ETH/competitors)
+- Eurotech Spa competitors and similar companies  Seedtable : Eurotech Spa: the 50 companies most like it. Closest matches to Eurotech Spa, ranked on shared categories and backers, then on how comparable the company is in stage, size and location. Find more like this (https://seedtable.com/companies/eurotech-spa/competitors)
+- Eurotech S.p.A. : Comparaison Sectorielle (Ordinateurs ... : Comparaison sectorielle Eurotech S.p.A. Ordinateurs portables et de bureaux (Technologie) - Performances sectorielles E5T: (https://www.zonebourse.com/cours/action/EUROTECH-S-P-A-131149924/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports & presentations - Eurotech : Euronext STAR Conference 2026 - 25 March 2026 Earnings Call - FY 2025 10th Annual Polytems HIR Italian Day in Frankfurt - 22 January 2026 Eurotech neXt - 27 January 2026 (https://www.eurotech.com/investors/financial-reports-presentations/)
 - Eurotech S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 16, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 55,38 millions d'euros, contre 59,13 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/eurotech-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edbdc81f022)
-- eurotech annual report 2024 : Eurotech is a global company which designs, manufactures and distributes edge computing technology, through an integrated hardware and software offering. We operate in four vertical markets worldwide: industrial automation, transportation & offroad,  (https://www.eurotech.com/wp-content/uploads/2025/04/2024_ETH_Annual_Report.pdf)
+- Investor resources - EurotechSociété EUROTECH SPA : Chiffre d'affaires, statuts, extrait d ...Eurotech Annual Report 202 : The calendar lists the dates of the Board of Directors’ Meetings and the Shareholders Meeting to be held during the year in order to approve the Company’s financial results. See full list on eurotech.com Intesa Sanpaolo* – Alberto Francese – +39 02 7 (https://www.eurotech.com/investors/investor-resources/)
 - Société EUROTECH SPA : Chiffre d'affaires, statuts, extrait d ... : Jan 25, 2024 · EUROTECH SPA à 33020 AMARO (UD) () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/eurotech-spa-908505787)

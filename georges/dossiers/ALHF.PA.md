@@ -1,6 +1,6 @@
 # HF Company SA (ALHF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,7 +17,7 @@
 - Marge opérationnelle : -350.4%
 - ROE : 4.7%
 - Liquidité générale : 45.317
-- Rendement du dividende (%) : 14.59
+- Rendement du dividende (%) : 14.44
 - Bêta : 0.348
 - Plus haut 52 sem. : 5.32
 - Plus bas 52 sem. : 3.65
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 5.4% | -7.9% | -9.7% | 1.9% |
 | Croissance du CA | -88.4% | -41.8% | -14.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-03 · Simply Wall St. · European Penny Stocks To Consider In June 2026
@@ -62,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Action Hf company - Guide bourse complet : La société Hf company est spécialisée dans la prestation de services de télécommunications par satellite. 
+- Les marques concurrente de HF COMPANY : Visualisez les marques concurrentes de HF COMPANY en 1 clic 
+- Hf Company : chiffres clés, résultats et profil de la société  ABC Bourse : Secteur d'activité; Informations: Electricité Electronique 
+- HF Company: Actionnaires Dirigeants et Profil Société  ALHF  FR0000038531  Zonebourse : HF Company est spécialisé dans la conception et la commercialisation de matériels de réception, de traitement et de transmission de signaux… 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes annuels 2025 - HF company - Intégrateur de solutions ... : Résultats 2025 A périmètre comparable, le chiffre d’affaires est en retrait de 58 % par rapport à l’exercice 2024, s’établissant à 369 k€ contre 870 k€ l’année précédente. (https://www.hfcompany.com/actualites/comptes-annuels-2025/)
+- Comptes et résultats HF Company : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'HF Company : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hf-company-FR0000038531-comptes.html)
+- HF COMPANY : Résultats annuels 2025 : HF COMPANY : Résultats annuels 2025 - HF company - Intégrateur de solutions technologiques HF COMPANY : Résultats annuels 2025 (https://www.hfcompany.com/communiqu/hf-company-resultats-annuels-2025/)
+- Résultats entreprise HF COMPANY, chiffre d'affaires (CA) et ... : Consultez les données financières de HF COMPANY ALHF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALHF/)

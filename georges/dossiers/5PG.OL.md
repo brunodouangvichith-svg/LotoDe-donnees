@@ -1,6 +1,6 @@
 # 5th Planet Games A/S (5PG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Denmark
 - Effectif : 2
 - Devise : NOK
-- Capitalisation : 130,003,168
-- Cours / valeur comptable : 1.7328755
+- Capitalisation : 131,131,176
+- Cours / valeur comptable : 1.7479113
 - Marge nette : 0.0%
 - Marge opérationnelle : -111.1%
 - ROE : -32.3%
@@ -52,20 +52,29 @@ Ratios calculés :
 | ROE | -1.8% | 4.4% | 32.7% | -116.7% |
 | Croissance du CA | -71.6% | 20.0% | -7.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 1 | 1 | 2 |
+| Résultat opérationnel | n/d | -2 | -1 | -1 |
+| Résultat net | n/d | -9 | 1 | -6 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- 5th Planet Games A/S Business Model & Cyborg Score 3/10 (2026)  AskCyborg : Asobo Studio, Pixonic, Arkadium, Spyr Apps, and Space Ape Games are some of the 14 competitors of 5th Planet Games. 
-- 5th Planet Games (DB:2HG1) - Stock Analysis - Simply Wall St : September 15, 2026 - Engages in financing and publishing of video games worldwide. More details 
-- 5th Planet Games (OB:5PG) - Stock Analysis - Simply Wall St : April 1, 2026 - Research 5th Planet Games' (OB:5PG) fundamentals, past performance, valuation, dividends and more. 
-- 5th Planet Games: Revenue, Competitors, Alternatives : 5th Planet Games top competitors are Thirdverse, Agni Interactive and FunPlus and they have annual revenue of $696.9k and 15 employees. 
+- 5th Planet Games: Financing, Publishing World Class Entertainment : What began in video games has evolved into worldwide publishing and distribution capabilities, reaching across film, television, audio content, merchandise and more. At 5th Planet Games we make video games that engage and delight players around the w (https://www.5thplanetgames.com/)
+- 5th Planet Games A/S, 5PG:OSL profile - FT.com - Financial Times : 4 days ago · 5Th Planet Games A/S, formerly Hugo Games A/S is a Denmark-based game development company that creates, develops and publishes online and offline mobile games globally. The Company... (https://markets.ft.com/data/equities/tearsheet/profile?s=5PG:OSL)
+- 5th Planet Games A/S (5PG.OL) Stock Price, News, Quote ... : Find the latest 5th Planet Games A/S (5PG.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/5PG.OL/?fr=sycsrp_catchall)
+- Secteur 5Th Planet Games A/S Nasdaq Stockholm : Comparaison sectorielle 5Th Planet Games A/S Logiciel d'application mobile (Technologie) - Performances sectorielles ZB_39436181:STO (https://www.zonebourse.com/cours/action/5TH-PLANET-GAMES-A-S-39436181/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- 5th Planet Games A/S ANNUAL REPORT 2024 5th Planet Games A/S - Gothersgade 11, : 5th Planet Games is an international, publicly traded company founded in 2011 and focused on financing and publishing video games entertainment. 
-- 5th Planet Games (DB:2HG1) - Earnings & Revenue Performance - Simply Wall St : 5th Planet Games has been growing earnings at an average annual rate of 35.3%, while the Entertainment industry saw earnings growing at 12.2% annually. 
-- 5thplanetgames : May 5, 2026 - 5th Planet Games A/S - Gothersgade 11, 1123 Copenhagen, Denmark - CVR No.: 3359 7142 · 5th Planet Games A/S 
-- 5Th Planet Games Income Statement - Investing.com : At the end of the last reported fiscal year, 5Th Planet Games (5PG) recorded total revenue of 3.576 million DKK. 
+- 5th Planet Games A/S ANNUAL : We fully expect to see further significant growth in revenue and profit in 2026 driven by the new games and will provide further guidance on that in due course. (https://www.5thplanetgames.com/wp-content/uploads/2026/05/5th-Planet-Games-Annual-Report-2025.pdf)
+- 5th Planet Games Annual Report 2025 - 5th Planet Games : 5th Planet Games A/S Gothersgade 11 1123 Copenhagen K Denmark info@5thplanetgames.com Site Map About Us Our Games Meet the Team Contact Investors Announcements Meet the Team Financial Calendar Investor Documents Shareholders and Key Figures Website:  (https://www.5thplanetgames.com/investors/documents/5th-planet-games-annual-report-2025/)
+- 5th Planet Games A/S 2026 filings — annual reports ... : All 140 regulatory filings released by 5th Planet Games A/S in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/5th-planet-games-as/2026/)
+- 5th Planet Games - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers (https://companiesmarketcap.com/fr/5th-planet-games/rapports-annuels/)

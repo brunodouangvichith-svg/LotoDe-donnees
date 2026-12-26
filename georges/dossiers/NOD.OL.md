@@ -1,6 +1,6 @@
 # Nordic Semiconductor ASA (NOD.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,506
 - Devise : NOK
-- Capitalisation : 37,679,980,544
-- PER (12 mois) : 68.03571
-- PER (prévu) : 41.08056
-- Cours / valeur comptable : 5.4909153
+- Capitalisation : 38,214,025,216
+- PER (12 mois) : 69.0
+- PER (prévu) : 41.662804
+- Cours / valeur comptable : 5.5687394
 - Marge nette : 7.1%
 - Marge opérationnelle : 7.8%
 - ROE : 8.3%
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 2.4% | -6.8% | 1.3% | 21.0% |
 | Croissance du CA | 30.5% | -5.8% | -30.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 235 | 219 | 192 | 170 |
+| Résultat opérationnel | 27 | 22 | 10 | 4 |
+| Résultat net | 27 | 16 | 11 | 4 |
+| Croissance du CA sur un an | 31.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-05
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · Nordic Semiconductor (OB:NOD) Stock Looks Reasonable Given Its Cash Flow Recovery Path
@@ -66,14 +77,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nordic Semiconductor - Wikipedia : Nordic Semiconductor ASA (formerly known as Nordic VLSI) was founded in 1983 and is a Norwegian fabless technology company with its headquarters in Trondheim, Norway. (https://en.wikipedia.org/wiki/Nordic_Semiconductor)
-- Nordic Semiconducctor ASA (PK) (NDCVF) Comparaison des ... : Nov 22, 2026 · Nordic Semiconducctor ASA (PK) (NDCVF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NDCVF/concurrents)
-- Nordic Semiconductor ASA (NDCVF) Stock Competitors & Similar ...Nordic Semiconductor ASA : Comparaison Sectorielle (Circ : Nordic Semiconductor ASA (NDCVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... 23/09 SB1 réitère sa recommandation d’achat sur Nordic Semiconductor, vise un T3 au- (https://seekingalpha.com/symbol/NDCVF/peers/comparison)
-- Nordic Semiconductor ASA : Comparaison Sectorielle (Circuits ... : 23/09 SB1 réitère sa recommandation d’achat sur Nordic Semiconductor, vise un T3 au-dessus du consensus FW ... (https://www.zonebourse.com/cours/action/NORDIC-SEMICONDUCTOR-ASA-122419419/secteur-consensus/)
+- Nordic Semiconductor - Wikipedia : Nordic Semiconductor designs and produces SoC, SiP, and connectivity solutions for the ISM bands at 5 GHz, 2.4 GHz and 868/915 MHz bands. The products operate on low power, enabling wireless and IoT applications to use little battery and run on harve (https://en.wikipedia.org/wiki/Nordic_Semiconductor)
+- Nordic Semiconducctor ASA (PK) (NDCVF) Comparaison des ... : Nov 22, 2026 · La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités... (https://fr.advfn.com/bourses/USOTC/NDCVF/concurrents)
+- Nordic Semiconductor ASA (NDCVF) Stock Competitors & Similar ...Nordic Semiconductor competitors — 23 rivals in Edge & I : Nordic Semiconductor ASA (NDCVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Nordic Semiconductor competitors (2026-12-26): ASPEED Technology, Espressif Sy (https://seekingalpha.com/symbol/NDCVF/peers/comparison)
+- Nordic Semiconductor competitors — 23 rivals in Edge & IoT ... : Nordic Semiconductor competitors (2026-12-26): ASPEED Technology, Espressif Systems and Microchip Technology and 20 more Edge & IoT SoC rivals — market position, country, market cap, revenue, and shared suppliers. (https://wafergraph.com/competitors/nordic_semiconductor)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Reports - nordicsemi.com : Discover annual reports for Nordic Semiconductor. (https://www.nordicsemi.com/Investor-Relations/Reports/Annual)
-- Reports from Nordic Semiconductor - nordicsemi.com : Reports from Nordic Semiconductor Select and download PDF Quarterly Reports Annual Reports Capital Markets Day Credit Investor Presentation Remuneration Report 2025 Environmental, Social and Governance Financial outlook, strategies and objectives (up (https://www.nordicsemi.com/Investor-Relations/Reports)
-- Nordic Semiconductor ASA (OSL:NOD) Revenue - Stock Analysis : 14 hours ago · Current and historical revenue information for Nordic Semiconductor ASA (OSL:NOD) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NOD/revenue/)
-- Nordic Semiconductor ASA (OSL:NOD) Revenue by Segment & Geography : 4 days ago · Detailed annual and quarterly revenue breakdowns for Nordic Semiconductor ASA (OSL:NOD), including sales by segment and geography. (https://stockanalysis.com/quote/osl/NOD/financials/metrics/)
+- Reports from Nordic Semiconductor - nordicsemi.com : Investor relations policy Historical financial figures and APM spreadsheet (updated October 2026) Our Story - Nordic Semiconductor Remuneration Guidelines and Policy for Remuneration of Senior Executives (https://www.nordicsemi.com/Investor-Relations/Reports)
+- NOD  Nordic Semiconductor ASA Annual Income Statement ... : Nordic Semiconductor ASA Annual stock financials by MarketWatch. View the latest NOD financial statements, income statements and financial ratios. (https://www.marketwatch.com/investing/stock/nod/financials?countrycode=no)
+- NOD.NO  Nordic Semiconductor ASA Financial Statements - WSJNordic Semiconductor ASA (OSL:NOD) Revenue - Stock AnalysisNo : Dec 23, 2019 · Nordic Semiconductor ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NOD.NO financial statements in full. 3 days ago · Current and historical revenue information for Nordic Semiconductor AS (https://www.wsj.com/market-data/quotes/NO/NOD/financials)

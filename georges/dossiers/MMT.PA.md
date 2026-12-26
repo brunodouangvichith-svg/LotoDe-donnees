@@ -1,6 +1,6 @@
 # Métropole Télévision S.A. (MMT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 1,827
 - Devise : EUR
-- Capitalisation : 1,562,821,504
-- PER (12 mois) : 15.499999
-- PER (prévu) : 10.035204
-- Cours / valeur comptable : 1.3321874
+- Capitalisation : 1,582,987,136
+- PER (12 mois) : 15.700001
+- PER (prévu) : 10.164692
+- Cours / valeur comptable : 1.349377
 - Marge nette : 7.9%
 - Marge opérationnelle : 11.2%
 - ROE : 6.9%
 - Dette / capitaux propres (%) : 8.288
 - Liquidité générale : 1.597
-- Rendement du dividende (%) : 10.33
+- Rendement du dividende (%) : 9.95
 - Bêta : 0.587
 - Plus haut 52 sem. : 14.0
 - Plus bas 52 sem. : 9.76
@@ -56,24 +56,24 @@ Ratios calculés :
 | ROE | 9.6% | 13.1% | 17.9% | 13.5% |
 | Croissance du CA | -4.2% | -0.3% | -4.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- M6 Metropole Television (MMT) Comparaison des Concurrents ... : M6 Metropole Television (MMT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/m6-metropole-television-MMT/concurrents)
-- Métropole Télévision S.A. (MTPVY) Stock Competitors & Similar ... : Métropole Télévision S.A. (MTPVY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/MTPVY/peers/comparison)
-- M6 Métropole Télévision : Comparaison sectorielle par ... : Comparaison sectorielle M6 Métropole Télévision Télédiffusion (Consommation cyclique) - Performances sectorielles MMT:EPA (https://www.zonebourse.com/cours/action/M6-METROPOLE-TELEVISION-4670/secteur-notations/)
-- Share information - Groupe M6 : Share information Share data Company Name : Métropole Télévision ISIN code : FR0000053225 Reuters code : MMTP.PA Bloomberg code : MMT: FP Share capital : € 50,565,699.20 comprising 126,414,248 same class and fully subscribed and paid-up shares with a (https://www.groupem6.fr/en/share-information/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Métropole Télévision : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Métropole Télévision : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/metropole-tv-FR0000053225-comptes.html)
-- Société M6 METROPOLE TELEVISION : Chiffre d'affaires, statuts ... : M6 METROPOLE TELEVISION à NEUILLY-SUR-SEINE (92200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/m6-metropole-television-339012452)
-- Métropole Télévision Investor Relations — Annual Reports ... : Dec 31, 2025 · Métropole Télévision Métropole Télévision SA, operating as Groupe M6, is a media holding company with multifaceted operations in content creation, broadcasting, and distribution. (https://financialfilings.com/companies/metropole-television/)
-- Résultats entreprise M6 METROPOLE TELE., chiffre d'affaires ... : Consultez les données financières de M6 METROPOLE TELE. MMT Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPMMT/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

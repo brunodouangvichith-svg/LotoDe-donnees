@@ -1,6 +1,6 @@
 # Pyrum Innovations AG (PYRUM.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Germany
 - Effectif : 100
 - Devise : NOK
-- Capitalisation : 1,197,558,400
-- PER (prévu) : -13.012141
-- Cours / valeur comptable : 3.554522
+- Capitalisation : 1,148,587,648
+- PER (prévu) : -12.480046
+- Cours / valeur comptable : 3.40917
 - Marge nette : -221.4%
 - Marge opérationnelle : -190.5%
 - ROE : -57.8%
@@ -19,8 +19,8 @@
 - Liquidité générale : 0.905
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.353
-- Plus haut 52 sem. : 382.0
-- Plus bas 52 sem. : 260.0
+- Plus haut 52 sem. : 370.0
+- Plus bas 52 sem. : 258.0
 
 ## Activité (Yahoo Finance)
 
@@ -55,20 +55,26 @@ Ratios calculés :
 | ROE | -32.5% | -45.6% | -42.5% | -24.5% |
 | Croissance du CA | 103.1% | 76.3% | 16.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1 | 1 | 1 | 2 |
+| Résultat opérationnel | -3 | -3 | -3 | -1 |
+| Résultat net | -3 | -3 | -4 | -2 |
+| Croissance du CA sur un an | 144.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Investor Relations – Pyrum Innovations AG : Sep 30, 2021 · Investor Relations Pyrum combines a patented recycling technology with a scalable business model and growing industrial demand for circular raw materials. Strategic partnerships, new plant projects, and the expansion of our own capacit (https://www.pyrum.net/en/investor-relations/)
-- Pyrum Innovations AG : Comparaison Sectorielle (Gestion des ... : Comparaison sectorielle Pyrum Innovations AG Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles PYRIF: (https://www.zonebourse.com/cours/action/PYRUM-INNOVATIONS-AG-201433016/secteur-revisions/)
-- Pyrum Innovations AG, PYRUM:OSL profile - FT.com : 5 days ago · Pyrum Innovations AG (Pyrum), formerly Pyrum Innovations ESC GmbH, is a Germany-based recycling company. The Company develops, builds, and operates recycling systems using the thermolysis process to extract the raw materials from old tir (https://markets.ft.com/data/equities/tearsheet/profile?s=PYRUM:OSL)
-- Pyrum Innovations - Products, Competitors, Financials ... : Sep 23, 2020 · Pyrum Innovations AG is a company in the recycling and plant engineering sector, specializing in the development and operation of recycling facilities. Use the CB Insights Platform to explore Pyrum Innovations's full profile. (https://www.cbinsights.com/company/pyrum-innovations)
+- Pyrum Innovations AG (PYRIF) Stock Competitors & Similar ... : Pyrum Innovations AG (PYRIF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/PYRIF/peers/comparison)
+- Pyrum Innovations AG: Financial Data Forecasts Estimates and ... : Pyrum Innovations AG: Forcasts, revenue, earnings, analysts expectations, ratios for Pyrum Innovations AG Stock  PYRUM  DE000A2G8ZX8 (https://www.marketscreener.com/quote/stock/PYRUM-INNOVATIONS-AG-127579647/finances/)
+- Pyrum Innovations AG (ETR:PYR) Stock Price, Chart & NewsPyrum Innovations AG: Aktionäre Vorstände Geschäftsführer und .. : 5 days ago · Get the latest Pyrum Innovations AG (ETR:PYR) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · Die Pyrum Innovations AG (Pyrum), ehemals Pyrum Innovations ESC GmbH, ist ein in Deuts (https://stockanalysis.com/quote/etr/PYR/)
+- Pyrum Innovations AG: Aktionäre Vorstände Geschäftsführer und ... : 3 days ago · Die Pyrum Innovations AG (Pyrum), ehemals Pyrum Innovations ESC GmbH, ist ein in Deutschland ansässiges Recyclingunternehmen. Das Unternehmen entwickelt, baut und betreibt Recyclingsysteme, die mittels Thermolyse-Verfahren Rohstoffe aus  (https://de.marketscreener.com/kurs/aktie/PYRUM-INNOVATIONS-AG-127579647/unternehmen/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Publications - Pyrum : Sep 23, 2026 · Financial publications of Pyrum Innovations AG: annual reports, quarterly reports and investor presentations available for download. (https://www.pyrum.net/en/investor-relations/financial-publications/)
-- PYRUM INNOVATIONS AG - Annual Report 2025 : The structure of Pyrum Innovations AG’s Integrated Management System (IMS) is based on the three pillars of sustainability (economy, ecology, and social responsibility) and enables a flexible response to all requirements arising from the business env (https://www.pyrum.net/wp-content/uploads/2026/09/3-pyrum-agm-2026-consolidated-annual-report-on-the-2025-financial-year.pdf)
-- Société PYRUM INNOVATIONS : Chiffre d'affaires, statuts ... : Aug 25, 2025 · PYRUM INNOVATIONS à SEINGBOUSE (57455) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/pyrum-innovations-500155783)
-- Pyrum Innovations AG publie ses résultats annuels pour l ... : Mar 27, 2026 · Pyrum Innovations AG a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 10,26 ... (https://www.zonebourse.com/actualite-bourse/pyrum-innovations-ag-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8d981fe2d)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

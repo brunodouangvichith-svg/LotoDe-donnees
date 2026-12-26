@@ -1,6 +1,6 @@
 # Mare Group S.p.A. (MARE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 706
 - Devise : EUR
-- Capitalisation : 150,262,832
-- PER (prévu) : 11.359725
-- Cours / valeur comptable : 3.4339228
+- Capitalisation : 157,092,960
+- PER (prévu) : 13.076354
+- Cours / valeur comptable : 3.5900104
 - Marge nette : -7.0%
 - Marge opérationnelle : 1.6%
 - ROE : -11.7%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -19.0% | -1.1% | 12.7% | 20.9% |
 | Croissance du CA | 45.1% | 48.5% | 8.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-19 · Simply Wall St. · 3 European Stocks That May Be Trading Below Their Estimated Value
@@ -66,10 +70,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Mare Group S.p.A. : Comparaison Sectorielle de la ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Valorisations sectorielles (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-valorisation/)
 - Mare Group S.p.A. : Comparaison Sectorielle (Services et ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Consensus sectoriel (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-consensus/)
-- Mare Group — High-technology engineering : Founded in 2001, Mare Group is a high-technology engineering company active in sectors that are strategic for business competitiveness, national security and technological sovereignty: Aerospace & Defence, Industry & Transportation, Infrastructure &  (https://www.maregroup.it/en/)
-- Investor Relations - Mare Group : 4 days ago · In 2001 he was among the founding partners of Mare Group S.p.A., a company providing innovative technologies and services to small, medium and large enterprises and to the public administration. (https://www.maregroup.it/en/investor-relations)
+- Mare Group S.p.A. : Comparaison Sectorielle de la ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Valorisations sectorielles (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-valorisation/)
+- Mare Engineering Group SpA, MARE:MIL profile - FT.com : 3 days ago · Mare Engineering Group SpA is an Italy-based company. The Company is engaged in design and implement technological innovation for Industry, SMEs and Public Administration. (https://markets.ft.com/data/equities/tearsheet/profile?s=MARE:MIL)
+- Mare Group S.p.A.: Financial Data Forecasts Estimates and ... : Mar 27, 2025 · Mare Group S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Mare Group S.p.A. Stock  MARE  IT0005588626 (https://www.marketscreener.com/quote/stock/MARE-GROUP-S-P-A-170520600/finances/)
 
 ## Recherche web : résultats et perspectives
 

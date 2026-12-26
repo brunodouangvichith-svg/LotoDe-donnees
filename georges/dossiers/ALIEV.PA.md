@@ -1,6 +1,6 @@
 # IEVA Group S.A. (ALIEV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 260
 - Devise : EUR
-- Capitalisation : 66,857,092
-- Cours / valeur comptable : 4.3129773
+- Capitalisation : 67,054,312
+- Cours / valeur comptable : 4.3257
 - Marge nette : -8.1%
 - Marge opérationnelle : -3.1%
 - ROE : -27.6%
@@ -53,20 +53,24 @@ Ratios calculés :
 | ROE | -83.3% | -32.0% | -18.8% |
 | Croissance du CA | 123.3% | -12.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Ieva Group : secteur d’activité, comparables et performances ... : Ieva Group et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Ieva Group fait partie du secteur Soins personnels, drogueries et épiceries , qui regroupe 18 sociétés cotées suivies par ABC  (https://www.abcbourse.com/marches/secteur/ALIEVp)
-- Société IEVA GROUP : Chiffre d'affaires, statuts, extrait d ... : Description : IEVA GROUP Société anonyme à Conseil d'administration au capital de 246.523,20 euros Siège social : 87, rue Réaumur - 75002 Paris 881 983 589 R.C.S. Paris Aux termes des décisions du Président Directeur Général en date du 06/11/2026 il  (https://www.pappers.fr/entreprise/ieva-group-881983589)
-- IEVA Group : Point mort presque atteint  InvestingPro : Oct 16, 2026 · IEVA Group se rapproche du point mort après un premier semestre marqué par une forte amélioration de ses comptes. Le chiffre d’affaires atteint 21,8 millions d’euros, en hausse de 145,4 %. Cette progression est toutefois largement liée (https://investingpro.fr/actualites/ieva-group-point-mort-presque-atteint-euroland-corporate)
+- Ieva Group : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALIEVp)
+- Société IEVA GROUP : Chiffre d'affaires, statuts, extrait d ... : La prise d'intérêts, de participations ou de contrôle en France et à l'étranger de toutes sociétés, groupements d'intérêts économiques, entreprises commerciales, industrielles, mobilières, immobilières ou financières constituées ou à constituer. (https://www.pappers.fr/entreprise/ieva-group-881983589)
 - Investisseurs Ieva Group : résultats et publications : Informations investisseurs Ieva Group : résultats, publications, gouvernance et action. Cotée sur Euronext Growth Paris. (https://ievagroup.com/investisseurs/)
+- IEVA Group : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle IEVA Group Magasins de produits de beauté (Consommation cyclique) - Performances sectorielles ALIEV:EPA (https://www.zonebourse.com/cours/action/IEVA-GROUP-205825967/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers Ieva Group : résultats et publications : Apr 29, 2026 · Consultez les rapports financiers d’Ieva Group : résultats, publications et documents officiels. Société cotée sur Euronext Growth Paris. (https://ievagroup.com/rapports-financiers/)
 - Investisseurs Ieva Group : résultats et publications : Informations investisseurs Ieva Group : résultats, publications, gouvernance et action. Cotée sur Euronext Growth Paris. (https://ievagroup.com/investisseurs/)
 - Société IEVA GROUP : Chiffre d'affaires, statuts, extrait d ... : IEVA GROUP à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/ieva-group-881983589)
-- Iéva : comptes, chiffre d'affaires, résultat net et bilan : 4 days ago · Retrouvez les comptes consolidés IFRS d'Iéva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ieva-group-FR0014015ND9-comptes.html)
+- Iéva : comptes, chiffre d'affaires, résultat net et bilan : 3 days ago · Retrouvez les comptes consolidés IFRS d'Iéva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ieva-group-FR0014015ND9-comptes.html)

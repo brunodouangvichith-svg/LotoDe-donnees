@@ -1,6 +1,6 @@
 # Accor SA (AC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 17,337
 - Devise : EUR
-- Capitalisation : 11,157,478,400
-- PER (12 mois) : 43.201756
-- PER (prévu) : 18.683115
-- Cours / valeur comptable : 3.7644272
+- Capitalisation : 11,436,132,352
+- PER (12 mois) : 44.2807
+- PER (prévu) : 19.110716
+- Cours / valeur comptable : 3.858442
 - Marge nette : 5.8%
 - Marge opérationnelle : 15.6%
 - ROE : 8.0%
 - Dette / capitaux propres (%) : 106.677
 - Liquidité générale : 1.29
-- Rendement du dividende (%) : 2.72
+- Rendement du dividende (%) : 2.67
 - Bêta : 0.806
 - Plus haut 52 sem. : 53.04
 - Plus bas 52 sem. : 37.54
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 10.5% | 12.1% | 12.8% | 7.9% |
 | Croissance du CA | 0.6% | 10.9% | 19.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · Hotel Management Network · Accor signs deal for first TRIBE hotel in India
@@ -67,8 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Accor — Wikipédia : Il possède un portefeuille de quarante-cinq marques dans les segments luxe (Raffles, Fairmont, Sofitel …), premium (Adagio Premium, MGallery, Pullman, Swissôtel …), milieu de gamme (Novotel, Mercure, Adagio Original …) et économique (Ibis, hôtel F1,  (https://fr.wikipedia.org/wiki/Accor)
+- Le groupe hôtelier AccorHotels face à la concurrence mondiale ... : C’est cette culture du numérique partagée qui permettra à notre groupe de se positionner comme un leader du digital auprès de ses clients, de ses collaborateurs et de ses partenaires, et de s’imposer comme un acteur incontournable du secteur hôtelier (https://shs.cairn.info/revue-realites-industrielles-2015-3-page-68?lang=fr)
+- Qui sont les concurrents de la chaine Accor ? - Voyage aux ... : Oct 9, 2026 · Découvrez les principaux concurrents de la chaîne Accor, notamment Global Hyatt, Hilton et Marriott, et leur impact sur le secteur hôtelier mondial. (https://www.voyageaupaysdesmerveilles.com/qui-sont-les-concurrents-de-la-chaine-accor/)
+- Top Accor Competitors and Alternatives  Craft.co : Accor's main competitors include Hilton Grand Vacations, Hilton, Hyatt Hotels, Pierre Vacances and Marriott International. Compare Accor to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/accor/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Résultats financiers - Finance  Groupe Accor : Mar 8, 2019 · Découvrez les résultats financiers de Accor : rapports trimestriels, annuels et indicateurs clés. (https://group.accor.com/fr/finance/financial-results)
+- Financial result - Finance  Accor Group : Discover Accor's financial results: quarterly and annual reports, key performance indicators and press releases. (https://group.accor.com/en/finance/financial-results)
+- Accor : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Accor : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/accor-FR0000120404-comptes.html)
+- Résultats Annuels 2025 Des résultats supérieurs aux objectifs ... : Feb 19, 2026 · Pour l'exercice 2025, le Groupe enregistre un chiffre d'affaires de 5 639 millions d'euros en hausse de 4,5% à taux de change constant par rapport à l'exercice 2024. (https://press.accor.com/des-resultats-superieurs-aux-objectifs-2025/?lang=fra)

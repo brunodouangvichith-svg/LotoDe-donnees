@@ -1,6 +1,6 @@
 # NVIDIA Corporation (NVDA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : United States
 - Effectif : 42,000
 - Devise : USD
-- Capitalisation : 3,238,319,882,240
-- PER (12 mois) : 14.493017
-- PER (prévu) : 8.117344
-- Cours / valeur comptable : 12.1756
+- Capitalisation : 3,403,919,917,056
+- PER (12 mois) : 15.234157
+- PER (prévu) : 8.523114
+- Cours / valeur comptable : 12.798232
 - Marge nette : 62.5%
 - Marge opérationnelle : 66.1%
 - ROE : 117.4%
 - Dette / capitaux propres (%) : 14.517
 - Liquidité générale : 4.084
-- Rendement du dividende (%) : 0.73
+- Rendement du dividende (%) : 0.71
 - Bêta : 2.318
 - Plus haut 52 sem. : 243.37
 - Plus bas 52 sem. : 118.25
@@ -57,24 +57,32 @@ Ratios calculés :
 | ROE | 76.3% | 91.9% | 69.2% | 19.8% |
 | Croissance du CA | 65.5% | 114.2% | 125.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 10/2026 | 07/2026 | 04/2026 | 01/2026 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 115,844 | 96,221 | 81,615 | 68,127 |
+| Résultat opérationnel | n/d | 63,734 | 53,536 | 44,299 |
+| Résultat net | n/d | 59,688 | 58,321 | 42,960 |
+| Croissance du CA sur un an | 103.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · Yahoo Finance Video · Wall Street weighs the fallout from new AI chip restrictions
-- 2026-12-22 · Yahoo Finance · Nvidia stock sinks 4% as S&P cuts chip giant's credit rating
-- 2026-12-22 · Yahoo Finance · 2026 laid bare the race between the US and China for AI dominance
-- 2026-12-22 · Yahoo Finance Video · Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys
-- 2026-12-22 · Yahoo Finance · Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight
+- 2026-12-26 · Motley Fool · Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead
+- 2026-12-26 · Motley Fool · Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.
+- 2026-12-26 · Motley Fool · SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.
+- 2026-12-26 · Motley Fool · Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.
+- 2026-12-26 · Motley Fool · Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?
 
 ## Recherche web : secteur et parts de marché
 
 - Nvidia — Wikipédia : À l'origine axée sur les GPU pour le jeu vidéo, Nvidia a élargi leur utilisation sur d'autres marchés, y compris l' intelligence artificielle (IA), les centres de données et les supercalculateurs. (https://fr.wikipedia.org/wiki/Nvidia)
-- NVIDIA Corporation: Industry and Sector Chart  NVDA ... : 13 hours ago · NVIDIA Corporation provides industry and sector chart comparisons for Semiconductors & Semiconductor Equipment, offering insights into stock performance on Nasdaq. (https://www.marketscreener.com/quote/stock/NVIDIA-CORPORATION-57355629/graphics-sector/)
-- Analyse de NVIDIA par rapport à ses concurrents dans l ... : Aug 21, 2026 · Dans cet article, nous effectuerons une comparaison approfondie de l’industrie en évaluant NVIDIA (NASDAQ: NVDA) par rapport à ses principaux concurrents dans l’industrie des semi-conducteurs... (https://fr.benzinga.com/latest-news/analyse-de-nvidia-par-rapport-a-ses-concurrents-dans-lindustrie-des-semi-conducteurs-et-des-equipements-de-semi-conducteurs/)
 - NVIDIA Corporation (NVDA) Comparaison des Concurrents ... : NVIDIA Corporation (NVDA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/NVDA/concurrents)
+- Analyse du marché : NVIDIA et ses concurrents dans l ... : Aug 10, 2026 · Dans cet article, nous réaliserons une comparaison approfondie dans l’industrie, en évaluant NVIDIA (NASDAQ: NVDA) aux côtés de ses principaux concurrents dans l’industrie des... (https://fr.benzinga.com/latest-news/analyse-du-marche-nvidia-et-ses-concurrents-dans-lindustrie-des-semi-conducteurs-et-de-lequipement-de-semi-conducteurs/)
+- Analyse de NVIDIA par rapport à ses concurrents dans l ... : Mar 25, 2026 · Dans cet article, nous entreprendrons une comparaison industrielle complète, en évaluant NVIDIA (NASDAQ: NVDA) et ses principaux concurrents dans l’industrie des semi-conducteurs et des... (https://fr.benzinga.com/latest-news/analyse-de-nvidia-par-rapport-a-ses-concurrents-dans-lindustrie-des-semi-conducteurs-et-des-equipements-semi-conducteurs/)
 
 ## Recherche web : résultats et perspectives
 
-- NVIDIA Corporation - Financial Reports : NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. (https://investor.nvidia.com/financial-info/financial-reports/)
-- Chiffre d'affaires et résultat Nvidia, comptes détaillés ... : Consultez les comptes détaillés de la société Nvidia. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/nvidia-US67066G1040,US.html)
-- Résultats entreprise NVIDIA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NVIDIA NVDA NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/NVDA/)
-- NVIDIA (NVDA) : chiffre d’affaires et résultats 2017–2026 : Nov 8, 2026 · Chiffre d’affaires, résultats et flux de trésorerie de NVIDIA sur les exercices 2017–2026 : les comptes de ses rapports annuels (10-K), tels que déposés auprès de la SEC, le régulateur boursier américain. (https://www.getinvestiq.com/fr/companies/nvda)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

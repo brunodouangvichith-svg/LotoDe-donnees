@@ -1,6 +1,6 @@
 # bpost NV/SA (BPOST.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 34,193
 - Devise : EUR
-- Capitalisation : 159,000,752
-- PER (prévu) : 2.3382354
-- Cours / valeur comptable : 0.22463973
+- Capitalisation : 160,000,752
+- PER (prévu) : 2.3529413
+- Cours / valeur comptable : 0.22605255
 - Marge nette : -1.2%
 - Marge opérationnelle : 0.5%
 - ROE : -7.4%
@@ -56,20 +56,31 @@ Ratios calculés :
 | ROE | -5.7% | -23.9% | 6.4% | 21.8% |
 | Croissance du CA | 3.2% | 1.7% | -2.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,003 | 1,044 | 1,058 | 1,237 |
+| Résultat opérationnel | -30 | 20 | 24 | 10 |
+| Résultat net | -49 | -2 | -0 | -0 |
+| Croissance du CA sur un an | -2.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-05
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-03-06 · GuruFocus.com · Bpost SA de Droit Public (BPOSY) Q4 2025 Earnings Call Highlights: Navigating Challenges with ...
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Bpost  Similarweb : Voir les performances de Bpost en juin 2026, analyser l'état des actions et la situation financière de Bpost, découvrir les principaux concurrents de Bpost, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/bpost.be/)
-- bpost NV/SA (EBR:BPOST) Stock Price, Chart & Newsbpost NV/SA (BPOSF) Stock Competitors & Similar Stocks ...bpost SA/NV:  : 4 days ago · Get the latest bpost NV/SA (EBR:BPOST) stock price quote with financials, statistics, dividends, charts, historical data and more. bpost NV/SA (BPOSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profita (https://stockanalysis.com/quote/ebr/BPOST/)
-- bpost NV/SA (BPOSF) Stock Competitors & Similar Stocks ...bpost SA/NV: Industry and Sector Chart  BPOST  BE0974268972 .. : bpost NV/SA (BPOSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Dec 20, 2025 · All 12/20/2025 → 12/20/2026 1y bpost SA/NV United Parcel Service, Inc. FedEx (https://seekingalpha.com/symbol/BPOSF/peers/comparison)
-- bpost SA/NV: Industry and Sector Chart  BPOST  BE0974268972 ... : Dec 20, 2025 · All 12/20/2025 → 12/20/2026 1y bpost SA/NV United Parcel Service, Inc. FedEx Corporation DHL Group Expeditors International of Washington Inc. J&T Global Express Limited Jan 2026 Feb 2026 Mar 2026 Apr 2026 May 2026 Jun 2026 Jul 2026 Au (https://www.marketscreener.com/quote/stock/BPOST-SA-NV-16193932/graphics-sector/)
+- bpost SA/NV: Industry and Sector Chart  BPOST  BE0974268972  MarketScreener : bpost SA/NV: Industry and sector chart comparison Freight & Logistics Services Stock bpost SA/NV  BPOST  BE0974268972  Euronext Bruxelles 
+- bpost SA/NV Peers & Key Competitors - GlobalData : bpost SA/NV peers and key competitor information including headquarters, annual revenue and number of employees. 
+- Données boursières BPost: equity research, derniers conseils des analystes  Bourse24.be : Année: 2023; Chiffre d'affaires: 4,258; Total du secteur: 1,059,843; Part de marché: 0.40 % 
+- bpost SA/NV : Actionnaires, composition de l'Actionnariat - Zonebourse : Retrouvez la répartition par types d'actionnaires de bpost SA/NV cotée à la bourse de Euronext Bruxelles. 
 
 ## Recherche web : résultats et perspectives
 
-- bpost : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Retrouvez les comptes consolidés IFRS de bpost : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bpost-BE0974268972-comptes.html)
-- Bpost NV/SA publie ses résultats annuels pour l'exercice clos ... : Mar 6, 2026 · bpost NV/SA a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 4 482,3 millions ... (https://www.zonebourse.com/actualite-bourse/bpost-nv-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd9db8ffe20)
-- Rapport annuel 2024 - bpostgroup.com : Sous sa direction, bpostgroup a remis l'accent sur l'innovation et la numérisation. La rapidité avec laquelle il teste et déploie de nouvelles idées a déjà permis de moderniser des produits clés, tels que le courrier recommandé, et d'autres services  (https://bpostgroup.com/sites/default/files/2025-03/24099_BPOST_jaarverslag_2024_FR.pdf)
-- bpost NV/SA (EBR:BPOST) Financials Overview - Stock Analysis : 12 hours ago · Financials overview for bpost NV/SA (EBR:BPOST) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/BPOST/financials/)
+- bpost SA/NV: Prévisions et Estimations des Analystes  BPOST  Zonebourse : Chiffre d'affaires · 1 020 · 1 038 · 977,6 · 1 300 · 1 038 · 1 036 · 1 022 · 1 302 · 1 049 · 1 028 · 978,5 · 1 217 · 993 
+- bpost SA/NV: Agenda Calendrier Financier et Publications de Résultats  BPOST  BE0974268972  Zonebourse : Période Fiscale: Chiffre d'affairesMillions EUR; Juin: PubliéPrévisionEcart; 2024 Q4: 1 3351 365-2.2%; 2025 Q3: 
+- Données financières bpost NV/SA (BPOST.BR) : Le chiffre d'affaires 2025 de la société bpost NV/SA est de 4.47 Mrd (EUR), en augmentation de 3.22%. 
+- bpost NV/SA : Compte de Résultat publiés (10 ans) - Données financières BPOS Bourse Wiener Boerse  Zonebourse : Total Chiffre d'affaires · 4,29 Md · 4,37 Md · 4,26 Md · 4,33 Md · 4,47 Md · Retrouvez le Compte de résultats de bpost NV/SA sur 10 ans. 

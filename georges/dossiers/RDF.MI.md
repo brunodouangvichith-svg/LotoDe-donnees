@@ -1,6 +1,6 @@
 # Redelfi S.p.A. (RDF.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Utilities - Renewable
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 119,699,168
-- PER (12 mois) : 15.81818
-- PER (prévu) : 11.227979
-- Cours / valeur comptable : 5.9555044
+- Capitalisation : 124,973,272
+- PER (12 mois) : 16.51515
+- PER (prévu) : 11.845895
+- Cours / valeur comptable : 6.2179117
 - Marge nette : 470.3%
 - Marge opérationnelle : 932.0%
 - ROE : 17.8%
@@ -56,17 +56,24 @@ Ratios calculés :
 | ROE | n/d | 15.8% | 20.1% | 3.0% |
 | Croissance du CA | -54.1% | 8.8% | -6.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Redelfi SpA (RDF) Peers & Similar Stocks Comparison  ADVFN : Redelfi SpA (RDF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/RDF/peers-comparison)
+- Redelfi SpA (RDF) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Redelfi SpA (RDF)? The main peers of Redelfi SpA (RDF) are Wrkr Ltd, SharonAI Holdings Inc., Tialis Essential IT PLC, Cloudia Research S.p.A. and... (https://www.advfn.com/stock-market/BIT/RDF/peers-comparison)
 - Redelfi S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z: (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-203230104/secteur-notations/)
 - Redelfi S.p.A. : Comparaison Sectorielle (Services de ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z:FRA (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-139374437/secteur-consensus/)
-- Redelfi SpA (RDF) Comparaison des Pairs et Actions Similaires ... : Redelfi SpA (RDF) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/RDF/comparaison-des-pairs)
+- Investor Relations - Redelfi : Redelfi Investor Relations: financial statements, press releases, corporate documents, and financial calendar for investors and shareholders (https://redelfi.com/en/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements & Reports  Redelfi : Access Redelfi's financial statements and reports, including annual and consolidated financial statements and financial documents. (https://redelfi.com/en/financial-statements-reports/)
+- Bilanci  Redelfi : Jun 30, 2026 · Consulta i Bilanci e le Relazioni Finanziarie di Redelfi: bilanci d'esercizio, bilanci consolidati, e documenti finanziari. (https://redelfi.com/bilanci-relazioni-finanziari/)
+- Redelfi 2026 filings — annual reports & disclosures : All 64 regulatory filings released by Redelfi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/redelfi/2026/)
+- Résultats entreprise REDELFI, chiffre d'affaires (CA) et ... : Consultez les données financières de REDELFI RDF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRDF/)

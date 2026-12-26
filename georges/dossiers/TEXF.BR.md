@@ -1,6 +1,6 @@
 # Texaf S.A. (TEXF.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 212
 - Devise : EUR
-- Capitalisation : 134,195,984
-- PER (12 mois) : 16.052631
-- PER (prévu) : 18.865978
-- Cours / valeur comptable : 1.1913286
+- Capitalisation : 135,662,608
+- PER (12 mois) : 16.228071
+- PER (prévu) : 19.072165
+- Cours / valeur comptable : 1.2043487
 - Marge nette : 24.2%
 - Marge opérationnelle : 10.9%
 - ROE : 7.4%
 - Dette / capitaux propres (%) : 25.678
 - Liquidité générale : 1.015
-- Rendement du dividende (%) : 5.15
+- Rendement du dividende (%) : 5.1
 - Bêta : 0.176
 - Plus haut 52 sem. : 45.0
 - Plus bas 52 sem. : 34.6
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 7.8% | 6.6% | 10.4% | 7.9% |
 | Croissance du CA | 8.4% | 10.2% | 6.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-12 · Simply Wall St. · Top European Dividend Stocks To Consider In June 2026
@@ -63,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- TEXAF - Wikipedia : TEXAF restructured in the 1930s, spinning off subsidiaries such as Usines Textiles de Léopoldville (UTEXLÉO, textiles), Société Immobilière, Agricole et Forestière du Congo (IMAFOR, real estate and agriculture), and transferring its maritime and hydr (https://en.wikipedia.org/wiki/TEXAF)
+- Texaf S.A.: Actionnaires Dirigeants et Profil Société  TEXF ... : Jun 30, 2026 · A fin 2025, le patrimoine immobilier s'élève en valeur de marché à 135,5 MEUR ; - production de concassés de grès (11,7%) ; - investissement dans le secteur des technologies numériques (3,1%). (https://www.zonebourse.com/cours/action/TEXAF-S-A-10015067/societe/)
+- Texaf S.A.: Shareholders Board Members Managers and Company ... : Texaf S.A. is a holding company organized around 3 areas of activity: - ownership and leasing of real estate assets (85.2% of net sales): residential and business properties located in Kinshasa. (https://www.marketscreener.com/quote/stock/TEXAF-S-A-10015067/company/)
+- Analyse & Aperçu des parts de marché de TEXA  Similarweb : Voir les performances de TEXA en avril 2026, analyser l'état des actions et la situation financière de TEXA, découvrir les principaux concurrents de TEXA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/texa.com/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial publications - Texaf : Apr 11, 2025 · Our press releases Stay up to date and be the first to receive our press releases straight to your inbox Leave this field blank © Texaf, 2011-2026 Privacy policy website by Astrix (https://www.texaf.be/en/for-the-investors/financial-publications)
+- Texaf : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Texaf : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/texaf-BE0974263924-comptes.html)
+- Bilans de TEXAF 2020–2025 – BCE 0403.218.607 : Comptes annuels de TEXAF (BCE 0403.218.607) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 4,6 M€ en 2025. (https://be.welipro.com/c/texaf-texaf-38550803/comptes)
+- Texaf S.A. Annual Report 2025 - Rapport financier annuel… : Apr 10, 2026 · Le chiffre d'affaires du groupe augmente de 8 % à 35 014 kEUR, traduisant une hausse dans l'immobilier et d'une baisse sensible dans la carrière. La progression des autres produits opérationnels récurrents (+37 %), combinée avec l'augm (https://financialfilings.com/filings/texaf-sa/annual-report/2026/33976927/)

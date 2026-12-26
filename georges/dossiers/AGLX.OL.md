@@ -1,6 +1,6 @@
 # Agilyx ASA (AGLX.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 25
 - Devise : NOK
-- Capitalisation : 1,605,907,840
-- PER (prévu) : -22.072779
-- Cours / valeur comptable : 5.4580293
+- Capitalisation : 1,637,396,224
+- PER (prévu) : -22.505579
+- Cours / valeur comptable : 5.565049
 - Marge nette : -131.8%
 - Marge opérationnelle : -14.2%
 - ROE : -108.0%
@@ -55,14 +55,26 @@ Ratios calculés :
 | ROE | -658.1% | -15.8% | 78.6% | -345.9% |
 | Croissance du CA | 15.4% | -82.9% | -22.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-29
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-29 · GuruFocus.com · Agilyx ASA (AGXXF) (H1 2026) Earnings Call Highlights: Strategic Pivot Drives Revenue Surge to ...
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Agilyx ASA (AGYXY) Stock Competitors & Similar Stocks ... : Agilyx ASA (AGYXY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/AGYXY/peers/comparison)
+- Agilyx ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Agilyx ASA Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles AGYXY: (https://www.zonebourse.com/cours/action/AGILYX-ASA-214788469/secteur-notations/)
+- Financials  Agilyx ASA : These analysts follow Agilyx and monitor our performance. Agilyx ASA's financial reports and presentations: annual and half-year results, corporate presentations, the financial calendar and analyst coverage. (https://www.agilyx.com/financials)
+- Agilyx ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Gestion des déchets, services de recyclage et d'élimination des déchets Bourse Actions (https://www.zonebourse.com/cours/action/AGILYX-ASA-113170532/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Financials  Agilyx ASA : Agilyx ASA's financial reports and presentations: annual and half-year results, corporate presentations, the financial calendar and analyst coverage. (https://www.agilyx.com/financials)
+- Report Archive  Agilyx ASA : Agilyx ASA's document archive: annual reports from 2020 to 2025, half-year reports, corporate presentations, prospectuses and bond offering materials. (https://www.agilyx.com/report-archive)
+- Agilyx ASA (OSL:AGLX) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Agilyx ASA (OSL:AGLX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AGLX/revenue/)
+- Agilyx ASA (OSL:AGLX) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Agilyx ASA (OSL:AGLX) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/AGLX/financials/)

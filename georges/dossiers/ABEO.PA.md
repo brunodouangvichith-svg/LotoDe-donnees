@@ -1,24 +1,25 @@
 # Abéo SA (ABEO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Secteur : Consumer Cyclical
 - Industrie : Leisure
 - Pays : France
-- Effectif : 1,700
+- Effectif : 1,689
 - Devise : EUR
-- Capitalisation : 48,819,252
-- PER (12 mois) : 5.615385
-- PER (prévu) : 5.325309
-- Cours / valeur comptable : 0.38626894
+- Capitalisation : 45,809,848
+- PER (12 mois) : 5.269231
+- PER (prévu) : 4.9970365
+- Cours / valeur comptable : 0.3624578
 - Marge nette : 0.5%
 - Marge opérationnelle : 3.6%
 - ROE : 1.0%
 - Dette / capitaux propres (%) : 140.307
 - Liquidité générale : 0.959
-- Rendement du dividende (%) : 6.02
+- Rendement du dividende (%) : 5.84
+- Bêta : 0.39
 - Plus haut 52 sem. : 10.5
 - Plus bas 52 sem. : 5.22
 
@@ -56,20 +57,24 @@ Ratios calculés :
 | ROE | 5.6% | 1.5% | 6.0% | 6.8% |
 | Croissance du CA | 0.1% | 4.2% | 16.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Abéo S.A. (ABEO.PA) : cours, analyse et score  Investlytic : November 12, 2026 - Secteur : médiane des sociétés du même secteur cotées sur la même place, relevée le 09/11/2026. Concurrents : sociétés comparables désignées par le fournisseur de données. 
-- Abéo (ENXTPA:ABEO) - Stock Analysis - Simply Wall St : June 16, 2026 - Even though Abéo SA's ( EPA:ABEO ) recent earnings release was robust, the market didn't seem to notice. Our analysis... 
-- Quels sont les impacts de l'action Abéo sur le marché ? - LE OFF Avignon : September 10, 2026 - …avec d’autres grandes marques comme Puma, Reebok, et Under Armour, garantissent à Abéo une avance technologique sur ses concurrents. 
-- Abéo — Wikipédia : November 11, 2026 - Abéo est une entreprise française du secteur des équipements sportifs et de loisirs. 
+- Abéo — Wikipédia : Cette nouvelle société est chargée de la commercialisation exclusive sur le territoire de la Chine continentale des équipements sportifs et de loisirs d'Abéo, couvrant dix marques du groupe 23. (https://fr.wikipedia.org/wiki/Abéo)
+- Le Groupe - ABEOChiffres clés - ABEOA propos d'ABEO - ABEOAbéo SA (EPA:ABEO) Stock Price, Chart & NewsAbeo : chiffres cl : ABEO est un acteur de référence sur le marché professionnel des équipements destinés à la pratique des sports et des loisirs, estimé à 5 milliards d'euros dans le monde1. Sur ce marché, le Groupe est un acteur global unique : son activité principale  (https://www.abeo-bourse.com/le-groupe/en-bref.html)
+- Abéo SA (EPA:ABEO) Stock Price, Chart & News : 5 days ago · Get the latest Abéo SA (EPA:ABEO) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/epa/ABEO/)
+- A propos d'ABEO - ABEO : Ses filiales sont réparties dans cinq Divisions : Sport, Sports Urbains, SporTech, Sportainment & Escalade, Vestiaires. ABEO a toujours été animé par une vision : être un leader mondial du sport et des loisirs grâce à des sociétés expertes. (https://www.groupe-abeo.com/le-groupe/a-propos-de-nous)
 
 ## Recherche web : résultats et perspectives
 
-- Abeo Sa : ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue et deux : June 3, 2025 - À l'issue de l'exercice 2024/25, ABEO enregistre un chiffre d'affaires consolidé stable de 248,7 M€, illustrant sa capacité de… 
-- ABEO : ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue et deux ac : June 3, 2025 - Chiffre d'affaires stable à 248,7 M€, la croissance internationale compensant le repli du marché français 
-- ABEO (EPA:ABEO)  ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue  : June 3, 2025 - ABEO publie ses résultats annuels 2024/25 : chiffre d'affaires stable à 248,7 M€, EBITDA à 27,1 M€, résultat net en hausse. 
-- ABEO - ABEO : Résultats 2024/25 solides et perspectives renforcées grâce à une dynamique commerciale soutenue et deux ac : June 3, 2025 - À l'issue de l'exercice 2024/25, ABEO enregistre un chiffre d'affaires consolidé stable de 248,7 M€, illustrant sa capacité de… 
+- Comptes et résultats Abeo : chiffre d'affaires, résultat net ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Abeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/abeo-FR0013185857-comptes.html)
+- ABEO : chiffre d'affaires de 280 M€ en 2025/26, mais ... : May 13, 2026 · ABEO, un des leaders mondiaux d'équipements de sport et de loisirs, a réalisé un chiffre d'affaires de 280,0 millions d'euros, en progression de 12,6% par rapport aux 248,7 millions d'euros de 2024/25. (https://www.ideal-investisseur.fr/actions-b/abeo-chiffre-daffaires-de-280-m-en-202526-mais-croissance-organique-limitee-a-31/19133.html)
+- Chiffres clés - ABEO : Mar 31, 2024 · Exercice clos au 31 mars 2023. **EBITDA courant = Résultat opérationnel courant + Dotations aux amortissements. (https://www.abeo-bourse.com/le-groupe/chiffres-cles.html)
+- Abeo Sa : ABEO : chiffre d’affaires semestriel 2026/27 stable ... : Dec 8, 2026 · ABEO SA détient un portefeuille de marques partenaires des fédérations sportives et présentes sur les grands événements sportifs, dont les Jeux Olympiques. (https://www.zonebourse.com/actualite-bourse/abeo-sa-abeo-chiffre-d-affaires-semestriel-2026-27-stable-resultats-en-repli-et-mise-en-oeu-ce7850dadd89fe27)

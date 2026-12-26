@@ -1,6 +1,6 @@
 # Jensen-Group NV (JEN.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Belgium
 - Effectif : 2,407
 - Devise : EUR
-- Capitalisation : 684,269,504
-- PER (12 mois) : 12.307692
-- PER (prévu) : 10.919882
-- Cours / valeur comptable : 2.0981214
+- Capitalisation : 710,301,504
+- PER (12 mois) : 12.77592
+- PER (prévu) : 11.335312
+- Cours / valeur comptable : 2.1779413
 - Marge nette : 9.3%
 - Marge opérationnelle : 11.8%
 - ROE : 18.4%
 - Dette / capitaux propres (%) : 26.509
 - Liquidité générale : 1.781
-- Rendement du dividende (%) : 2.08
+- Rendement du dividende (%) : 1.96
 - Bêta : 0.574
 - Plus haut 52 sem. : 89.8
-- Plus bas 52 sem. : 56.6
+- Plus bas 52 sem. : 57.6
 
 ## Activité (Yahoo Finance)
 
@@ -57,21 +57,28 @@ Ratios calculés :
 | ROE | 19.3% | 14.6% | 11.9% | 9.7% |
 | Croissance du CA | 19.3% | 13.3% | 17.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Jensen-Group NV - Wikipedia : Jensen-Group NV started as a repair shop for dairy equipment in 1937, when it was founded by Ejnar Jensen on the island of Bornholm in the Baltic Sea, Denmark. 2 (https://en.wikipedia.org/wiki/Jensen-Group_NV)
+- JENSEN-GROUP Competitors  Companies like JENSEN-GROUP : View JENSEN-GROUP's top competitors like Alliance Pressure Washing and Striping, Diversey Nederland, and Ecolab. (https://rocketreach.co/jensen-group-competitors_b5cfca83f42e0a64)
+- Top Jensen Group Competitors and Alternatives  Craft.co : Jensen Group's main competitors include Bailey Pottery Equipment, Systems & Space, Inada USA and Delta Plus Group. Compare Jensen Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/jensen-group/competitors)
+- Jensen-Group’s Competitors, Revenue, Number of Employees ... : Jensen-Group is a Switzerland-based holding company that operates businesses offering automated laundry technology solutions for the commercial sector across the globe. Jensen-Group’s primary competitors include Pellerin Milnor, Alliance Laundry Syst (https://www.owler.com/company/jensen-group)
 
 ## Recherche web : résultats et perspectives
 
-- Financial information - JENSEN-GROUP : Explore JENSEN-GROUP's financial transparency and insights for informed investment decisions. (https://www.jensen-group.com/investor-relations/financial-information)
+- Financial information - JENSEN-GROUP : JENSEN-GROUP Partners History Segments Washroom Flatwork Garment Mats Service & Support Installation Aftermarket Products & Services Contact Competences Spare parts webshop Industrial Washing Machines Industrial Laundry Dryer Laundry Automation Indus (https://www.jensen-group.com/investor-relations/financial-information)
+- Annual results 2025 - jensen-group.com : JENSEN-GROUP reports historic results and strengthens its global footprint in 2025. Please find our full Annual Report of 2025 in the above links, giving more content about this achievement. (https://www.jensen-group.com/investor-relations/financial-information/2025/annual-results-2025)
 - Comptes et résultats Jensen Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Jensen Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/jensen-group-BE0003858751-comptes.html)
-- JENSEN-GROUP N.V. 2025 filings — annual reports & disclosures : All 104 regulatory filings released by JENSEN-GROUP N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/jensen-group-nv/2025/)
 - JENSEN-GROUP N.V. Investor Relations — Annual Reports ... : Dec 31, 2025 · JENSEN-GROUP N.V. is a supplier of automated technology and integrated solutions for the heavy-duty laundry sector. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from t (https://financialfilings.com/companies/jensen-group-nv/)

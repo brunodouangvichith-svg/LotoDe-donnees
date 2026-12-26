@@ -1,6 +1,6 @@
 # Hydrogène de France Société anonyme (HDF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 121
 - Devise : EUR
-- Capitalisation : 23,297,672
-- PER (prévu) : -1.9634147
-- Cours / valeur comptable : 0.29936782
+- Capitalisation : 22,950,376
+- PER (prévu) : -1.9341463
+- Cours / valeur comptable : 0.2949052
 - Marge nette : -272.8%
 - Marge opérationnelle : 210.2%
 - ROE : -3.8%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.382
 - Plus haut 52 sem. : 4.2
-- Plus bas 52 sem. : 1.598
+- Plus bas 52 sem. : 1.578
 
 ## Activité (Yahoo Finance)
 
@@ -55,20 +55,21 @@ Ratios calculés :
 | ROE | -6.9% | -12.1% | -7.8% | -3.1% |
 | Croissance du CA | 59.7% | 171.8% | 6.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Hydrogène vert en France : comparatif des acteurs 2026 : Aug 29, 2026 · Lhyfe, McPhy, Genvia, HDF Energy : comparatif des producteurs français d'hydrogène vert, technologies, projets et réseau de stations à jour. (https://www.eelink.net/innovations-vertes/hydrogene-vert-france-comparatif-acteurs/)
+- Hydrogène vert en France : comparatif des acteurs 2026 : Aug 29, 2026 · Voici un comparatif à jour (données vérifiées fin août 2026) des entreprises françaises qui portent aujourd’hui la production d’hydrogène renouvelable, et de ce qui les distingue vraiment. (https://www.eelink.net/innovations-vertes/hydrogene-vert-france-comparatif-acteurs/)
 - Hydrogene De France (HDF) Peers & Similar Stocks Comparison ... : The main peers of Hydrogene De France (HDF) are Lhyfe SA, Hydro-Exploitations Societe Anonyme, Forsee Power S.A., Pullup Entertainment Société anonyme and Kalina Power Limited. (https://www.advfn.com/stock-market/EURONEXT/HDF/peers-comparison)
-- Panorama des solutions hydrogène - france-hydrogene.org : les dates de commercialisation ainsi que les engagements des constructeurs évoluent rapidement. Les informations sont donc non contractuelles et ne se seule détentrice d’informations les plus à jour. Le panorama des solutions hydrogène mettre en lumi (https://www.france-hydrogene.org/app/uploads/sites/4/2025/01/France-Hydrogene_panorama-des-solutions-H2_012025.pdf)
 - Hydrogène de France : Comparaison sectorielle par Notation ... : Comparaison sectorielle Hydrogène de France Construction d'infrastructures éléctriques (Valeurs industrielles) - Performances sectorielles HDF:EPA (https://www.zonebourse.com/cours/action/HYDROGENE-DE-FRANCE-124047110/secteur-notations/)
+- Panorama des solutions hydrogène - france-hydrogene.org : En conclusion, ces électro-carburant sont des relais importants pour la croissance du secteur hydrogène, qu’il s’agisse de faciliter transport longue distance de l’hydrogène, ou bien d’adresser de nouveaux marchés d’usages pour la décarbonation des c (https://www.france-hydrogene.org/app/uploads/sites/4/2025/01/France-Hydrogene_panorama-des-solutions-H2_012025.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- Documents  HDF  L'hydrogène, la solution pour décarboner ... : Apr 9, 2025 · Investisseurs Documents Recevez gratuitement par email toute l'information financière de la société HYDROGENE DE FRANCE en vous inscrivant ici. (https://www.hdf-energy.com/fr/investors/documents/)
-- Société HDF HYDROGENE DE FRANCE : Chiffre d'affaires, statuts ... : HDF HYDROGENE DE FRANCE à BLANQUEFORT (33290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... (https://www.pappers.fr/entreprise/hdf-hydrogene-de-france-789595956)
-- Société HYDROGENE DE FRANCE à BLANQUEFORT (33290). Chiffre d ... : HYDROGENE DE FRANCE à BLANQUEFORT (33290). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 789595956 (https://www.societe.com/societe/hydrogene-de-france-789595956.html)
-- Hydrogène de France Société anonyme publie ses résultats pour ... : Mar 26, 2026 · Hydrogène de France Société anonyme a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d ... (https://www.zonebourse.com/actualite-bourse/hydrogene-de-france-societe-anonyme-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8df8cf123)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

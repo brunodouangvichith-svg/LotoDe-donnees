@@ -1,6 +1,6 @@
 # Intesa Sanpaolo S.p.A. (ISP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 89,335
 - Devise : EUR
-- Capitalisation : 98,703,163,392
-- PER (12 mois) : 10.008772
-- PER (prévu) : 8.734193
-- Cours / valeur comptable : 1.452393
+- Capitalisation : 100,087,250,944
+- PER (12 mois) : 10.149122
+- PER (prévu) : 8.85667
+- Cours / valeur comptable : 1.4727596
 - Marge nette : 37.5%
 - Marge opérationnelle : 60.2%
 - ROE : 14.7%
-- Rendement du dividende (%) : 7.94
+- Rendement du dividende (%) : 7.61
 - Bêta : 0.832
 - Plus haut 52 sem. : 6.937
 - Plus bas 52 sem. : 4.8135
@@ -45,6 +45,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 14.3% | 13.3% | 12.1% | 7.2% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 2,645 | 2,793 | 2,761 | 1,733 |
+
+Prochaine publication de résultats : 2027-02-08
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-21 · Investing.com · Technoprobe launches buyback program, shares jump
@@ -55,14 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Intesa Sanpaolo de la part de marché pour juin 2026 : Consultez les performances de Intesa Sanpaolo pendant juin 2026, analysez l'état des actions Intesa Sanpaolo et la situation financière, découvrez les principaux concurrents de Intesa Sanpaolo, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/intesasanpaolobank.si/)
+- Intesa Sanpaolo Competitors and Alternatives (2026) : 2 days ago · Intesa Sanpaolo competitors by business: UniCredit, Banco BPM and BPER in Italy, Mediolanum and Fineco in advice, Generali, Revolut and Satispay. (https://www.bankingnewsai.com/banks/intesa-sanpaolo/competitors)
+- Intesa Sanpaolo S.p.A. (IITSF) Stock Competitors & Similar ...Intesa Sanpaolo SPA (ID) (IITSF) Comparaison des Concurren : Intesa Sanpaolo S.p.A. (IITSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Intesa Sanpaolo SPA (ID) (IITSF) comparaison des indicateurs - comparez les conc (https://seekingalpha.com/symbol/IITSF/peers/comparison)
 - Intesa Sanpaolo SPA (ID) (IITSF) Comparaison des Concurrents ... : Intesa Sanpaolo SPA (ID) (IITSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/IITSF/concurrents)
 - Top Intesa Sanpaolo Competitors and Alternatives  Craft.co : Intesa Sanpaolo's main competitors include Credito Emiliano, Azimut, Odeabank and Money Dashboard. Compare Intesa Sanpaolo to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/intesa-sanpaolo/competitors)
-- Intesa Sanpaolo SpA : secteur d’activité, comparables et ... : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ISPi)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - Intesa Sanpaolo : 22 hours ago · This section contains the annual and interim reports of Intesa Sanpaolo and its Subsidiaries, published after 1 January 2007, that is the date when the merger between Banca Intesa and Sanpaolo IMI took effect. (https://group.intesasanpaolo.com/en/investor-relations/financial-reports)
-- Résultats entreprise INTESA SANPAOLO, chiffre d'affaires (CA ... : Consultez les données financières de INTESA SANPAOLO ISP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gISP/)
+- Financial reports - Intesa Sanpaolo : 4 days ago · This section contains the annual and interim reports of Intesa Sanpaolo and its Subsidiaries, published after 1 January 2007, that is the date when the merger between Banca Intesa and Sanpaolo IMI took effect. (https://group.intesasanpaolo.com/en/investor-relations/financial-reports)
 - Société INTESA SANPAOLO SPA : Chiffre d'affaires, statuts ... : INTESA SANPAOLO SPA à TURIN () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/intesa-sanpaolo-spa-478952955)
+- Résultats entreprise INTESA SANPAOLO, chiffre d'affaires (CA ... : Consultez les données financières de INTESA SANPAOLO ISP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gISP/)
 - Résultats entreprise INTESA SANPAOLO, chiffre d'affaires (CA ... : Consultez les données financières de INTESA SANPAOLO IES Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTIES/)

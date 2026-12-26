@@ -1,6 +1,6 @@
 # North Atlantic Energies (NAE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 1,056
 - Devise : EUR
-- Capitalisation : 965,378,880
-- Cours / valeur comptable : 1.3335701
+- Capitalisation : 964,736,192
+- Cours / valeur comptable : 1.3326824
 - Marge nette : -0.3%
 - Marge opérationnelle : 3.4%
 - ROE : -3.5%
@@ -54,6 +54,10 @@ Ratios calculés :
 | ROE | -12.4% | 4.7% | 28.9% | 40.5% |
 | Croissance du CA | -36.4% | -6.7% | -22.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · North Atlantic Energies (ENXTPA:NAE) Stock May Still Look Like A Bargain On Sales
@@ -66,12 +70,12 @@ Ratios calculés :
 
 - North Atlantic Energies (NAE) Comparaison des Concurrents ... : North Atlantic Energies (NAE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/north-atlantic-energies-NAE/concurrents)
 - North Atlantic Energies (NAE) Publicly Disclosed Competitors ... : North Atlantic Energies (NAE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NAE/competitors)
-- North Atlantic Energies : secteur d’activité, comparables et ...Secteur North Atlantic Energies - Zonebourse.comNorth At : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comparaison sectorielle North Atlantic Energies Raffinage de (https://www.abcbourse.com/marches/secteur/NAEp)
-- Secteur North Atlantic Energies - Zonebourse.com : Comparaison sectorielle North Atlantic Energies Raffinage de pétrole (Energie) - Performances sectorielles NAE:EPA (https://www.zonebourse.com/cours/action/NORTH-ATLANTIC-ENERGIES-5222/secteur/)
+- North Atlantic Energies (0N9V) Comparaison des Concurrents ... : North Atlantic Energies (0N9V) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0N9V/concurrents)
+- North Atlantic Energies : Comparaison sectorielle par ... : Comparaison sectorielle North Atlantic Energies Raffinage de pétrole (Energie) - Performances sectorielles NAE:EPA (https://www.zonebourse.com/cours/action/NORTH-ATLANTIC-ENERGIES-5222/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Communiqués et informations financières - Northatlantic : Vous y trouverez nos résultats financiers, nos informations réglementées, nos présentations aux analystes et nos rapports financiers annuels. Notre engagement : une communication transparente, fiable et accessible à tous. (https://northatlantic.fr/actionnaires/communiques-et-informations-financieres/)
-- North Atlantic Energies : comptes, chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de North Atlantic Energies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/esso-FR0000120669-comptes.html)
-- Résultats entreprise NORTH ATLANTIC ENERGIES, chiffre d ... : Consultez les données financières de NORTH ATLANTIC ENERGIES NAE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années,... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNAE/)
+- North Atlantic Energies : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de North Atlantic Energies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/esso-FR0000120669-comptes.html)
+- North Atlantic Energies : Rapport annuels (Rapport Financier ... : Apr 30, 2026 · RAPPORT FINANCIER ANNUEL 2025 Ce document inclut le rapport financier annuel, le rapport sur le gouvernement d'entreprise, ainsi que l'état de durabilité de North Atlantic Energies. (https://www.zonebourse.com/actualite-bourse/north-atlantic-energies-rapport-annuels-rapport-financier-annuel-2025-ce7f58dad18bf427)
 - Chiffre d'affaires et résultat North Atlantic Energies (ex ... : Consultez les comptes détaillés de la société North Atlantic Energies (ex-Esso). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/north-atlantic-energies-ex-esso-FR0000120669,FR.html)

@@ -1,6 +1,6 @@
 # Vistin Pharma ASA (VISTN.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 74
 - Devise : NOK
-- Capitalisation : 815,940,480
-- PER (12 mois) : 13.049645
-- Cours / valeur comptable : 2.464836
+- Capitalisation : 818,157,760
+- PER (12 mois) : 13.085107
+- Cours / valeur comptable : 2.4715338
 - Marge nette : 14.5%
 - Marge opérationnelle : 16.5%
 - ROE : 19.5%
 - Dette / capitaux propres (%) : 0.008
 - Liquidité générale : 3.519
-- Rendement du dividende (%) : 5.49
+- Rendement du dividende (%) : 5.42
 - Bêta : 0.549
 - Plus haut 52 sem. : 23.5
 - Plus bas 52 sem. : 17.7
@@ -55,13 +55,27 @@ Ratios calculés :
 | ROE | 22.7% | 20.3% | 14.1% | -1.7% |
 | Croissance du CA | 5.4% | -1.4% | 51.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 108 | 100 | 112 | 111 |
+| Résultat opérationnel | 13 | 16 | 22 | 21 |
+| Résultat net | 11 | 14 | 21 | 16 |
+| Croissance du CA sur un an | -0.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-20 · GuruFocus.com · Vistin Pharma ASA (STU:VP4) (Q2 2026) Earnings Call Highlights: Strategic Resilience Amid ...
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vistin Pharma ASA: Actionnaires Dirigeants et Profil Société ... : Oct 29, 2026 · Vistin Pharma propose les produits suivants Metformine HCl (API) ; Metformine DC (granulés compressibles directs) ; Distribution personnalisée des particules (PSD) et Premix (Metformine + MgSt,... (https://www.zonebourse.com/cours/action/VISTIN-PHARMA-ASA-22400915/societe/)
+- Vistin Pharma ASA (OSL:VISTN) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Vistin Pharma ASA (OSL:VISTN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VISTN/revenue/)
+- Vistin Pharma ASA : Performances sectorielles - Pharmacies ... : Comparaison sectorielle Vistin Pharma ASA Pharmacies génériques (Santé) - Performances sectorielles VISTN: (https://www.zonebourse.com/cours/action/VISTIN-PHARMA-ASA-22400915/secteur/)
+- Investors - Vistin Pharma : Vistin Pharma is strongly committed to maintaining an open dialogue with our shareholders, potential investors, analysts, investment banks and the financial markets. (https://www.vistin.com/investors)
 
 ## Recherche web : résultats et perspectives
 

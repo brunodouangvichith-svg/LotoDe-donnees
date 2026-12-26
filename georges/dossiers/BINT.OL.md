@@ -1,6 +1,6 @@
 # Bevest ASA (BINT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 3,208
 - Devise : NOK
-- Capitalisation : 1,991,954,048
-- Cours / valeur comptable : 0.10340984
+- Capitalisation : 2,002,275,072
+- Cours / valeur comptable : 0.10394564
 - Marge nette : -3.2%
 - Marge opérationnelle : 2.8%
 - ROE : -4.5%
@@ -55,17 +55,31 @@ Ratios calculés :
 | ROE | -2.3% | 0.0% | -2.8% | 6.9% |
 | Croissance du CA | 3.0% | 2186.7% | 50.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2,549 | 2,702 | 2,455 | 2,395 |
+| Résultat opérationnel | n/d | 159 | -6 | -36 |
+| Résultat net | n/d | -17 | -88 | -164 |
+| Croissance du CA sur un an | 3.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bevest ASA, BINT:OSL profile - FT.com - Financial Times : 4 days ago · Bevest ASA (BINT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BINT:OSL)
+- Bevest ASA (OSL:BINT) Company Profile & Description : 3 days ago · Bevest ASA operates as an investment firm, primarily investing in companies within industrial production, seafood, and property sectors. (https://stockanalysis.com/quote/osl/BINT/company/)
+- Bevest ASA (OSL:BINT) Statistics & Valuation Metrics : 5 days ago · Detailed statistics for Bevest ASA (OSL:BINT) stock, including valuation metrics, financial numbers, share information and more. (https://stockanalysis.com/quote/osl/BINT/statistics/)
+- Bevest ASA : Performances sectorielles - Développement de l ... : Jun 26, 2026 · Comparaison sectorielle Bevest ASA Développement de l'immobilier de bureau (Immobilier) - Performances sectorielles BINT: (https://www.zonebourse.com/cours/action/BEVEST-ASA-6368884/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- BEVEST à Quint-fonsegrives  Chiffre d'Affaires, Statuts : Pierre Brisebois est Président de SAS de la société BEVEST. Chiffre d'affaires 79.25 K € 2024 · Effectif NC - Marge brute -56.61 K € 2024 
-- Action Bevest ASA  Cours BINT Bourse Oslo Bors - Zonebourse Suisse : Bevest ASA est une société d'investissement et de portefeuille industrielle basée en Norvège, qui privilégie une approche axée sur la détention à long… 
-- Bevest ASA (LON:0N0L) Stock Price & Overview : Get the latest Bevest ASA (LON:0N0L) stock price quote with financials, statistics, dividends, charts, historical data and more. 
-- Bouvet ASA: Prévisions et Estimations des Analystes  BOUV  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 695; 2022: 3 085; 2023: 3 526; 2024: 3 921; 2025: 3 912; 2026: 3 970; 2027: 4 278; 2028: 4… 
+- Reports and presentations - ir.bevest.com : Creating value for society and owners BEVEST is a committed and responsible owner with a long-term perspective. We invest in companies operating in the industrial manufacturing, seafood and real estate sectors. (https://ir.bevest.com/reports-and-presentations)
+- Bevest ASA (OSL:BINT) Revenue - Stock Analysis : Dec 4, 2026 · Current and historical revenue information for Bevest ASA (OSL:BINT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BINT/revenue/)
+- Bevest ASA (BINT) Chiffre d'affaires - Investing.com : La performance de Bevest en termes de chiffre d'affaires a baissé en 2023 (9,712 milliards, -10,4%) et 2024 (9,353 milliards, -3,7%) et a augmenté en 2022 (10,844 milliards, +41,2%). (https://fr.investing.com/pro/OB:BINT/explorer/total_rev)
+- Bevest ASA (OSL:BINT) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Bevest ASA (OSL:BINT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BINT/financials/)

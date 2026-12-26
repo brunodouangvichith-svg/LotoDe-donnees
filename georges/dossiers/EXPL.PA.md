@@ -1,6 +1,6 @@
 # EPC Groupe (EXPL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 3,000
 - Devise : EUR
 - Capitalisation : 631,861,376
-- PER (12 mois) : 21.207764
+- PER (12 mois) : 21.707138
 - PER (prévu) : 15.340614
 - Cours / valeur comptable : 3.1715655
 - Marge nette : 5.0%
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 15.2% | 14.0% | 15.3% | 14.5% |
 | Croissance du CA | 10.0% | 1.6% | 3.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-11 · Simply Wall St. · Next Geosolutions Europe And 2 Promising Small Caps To Enhance Your Portfolio
@@ -64,14 +68,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- EPC Market Size, Share and Forecast 2025 to 2034Top 10 des entreprises du marché EPC de pétrole et de gaz en 2026Top EPC : Oct 11, 2026 · The global EPC market is worth USD 895 billion in 2025 and reaches USD 1,461.5 billion by 2034 at a 5.6% CAGR, led by power, LNG and grid projects. Nov 23, 2026 · Les dix principaux acteurs en bref Le marché de l’EPC de pétrole et de g (https://growthmarketreports.com/report/epc-market-global-industry-analysis)
-- Top 10 des entreprises du marché EPC de pétrole et de gaz en 2026 : Nov 23, 2026 · Les dix principaux acteurs en bref Le marché de l’EPC de pétrole et de gaz est dominé par un ensemble d’acteurs mondiaux aux compétences complémentaires. WorleyParsons, d’origine australienne, excelle dans l’ingénierie et la gestion de (https://fr.linkedin.com/pulse/top-10-des-entreprises-du-marché-epc-de-pétrole-et-jdubf)
 - Top EPC Groupe Competitors and Alternatives  Craft.co : EPC Groupe's main competitors include EURENCO, Conneely, Alpha Testing and Scon. Compare EPC Groupe to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/epc-groupe/competitors)
-- Taille et Part du Marché de l'EPC Pétrole et Gaz - Analyse de ... : Le marché de l'EPC Pétrole et Gaz était estimé à 478,66 milliards USD en 2025 et devrait croître à un CAGR de 4,76 % pour atteindre 603,95 milliards USD d'ici 2030. Saipem SpA, TechnipFMC PLC, Fluor Corporation, Bechtel Corporation et Petrofac Emirat (https://www.mordorintelligence.com/fr/industry-reports/oil-and-gas-epc-market)
+- Taille et Part du Marché de l'EPC Pétrole et Gaz - Analyse de ... : Taille et Part du Marché de l'EPC Pétrole et Gaz - Analyse de Croissance et Prévisions (2025 - 2030) Le rapport couvre la taille et la part du marché de l'EPC Pétrole et Gaz. Il est segmenté par secteur (amont, intermédiaire et plus), géographie (Amé (https://www.mordorintelligence.com/fr/industry-reports/oil-and-gas-epc-market)
+- EPC Market Size, Share and Forecast 2025 to 2034Taille du marché EPC Pétrole et Gaz, Part de marché ...Top 50 EPC Compan : Oct 11, 2026 · The EPC market covers contractor revenue from engineering, procurement and construction contracts for energy and industrial facilities, in which one contractor takes responsibility for design, equipment purchasing, site construction an (https://growthmarketreports.com/report/epc-market-global-industry-analysis)
+- Taille du marché EPC Pétrole et Gaz, Part de marché ... : Sep 17, 2026 · Le marché EPC Pétrole et Gaz devrait atteindre 2853,67 milliards USD, avec un TCAC de 3,34 % en raison de la taille de l'industrie, de la part de marché, de l'analyse des principales entreprises, de la recherche sur les segments, des t (https://www.marketresearchfuture.com/fr/reports/oil-gas-epc-market-36677)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 - EPC Groupe : Mar 30, 2026 · Résultats annuels 2025 - Forte progression des résultats 2025 et renforcement de la situation financière. (https://www.epc-groupe.com/actualites/resultats-annuels-2025)
+- Résultats annuels 2025 - EPC Groupe : Mar 30, 2026 · Les résultats annuels 2025 confirment une trajectoire de croissance rentable, portée par l’amélioration continue de notre performance opérationnelle, de notre marge nette et de notre solidité financière. (https://www.epc-groupe.com/actualites/resultats-annuels-2025)
+- EPC Groupe affiche une croissance de 6% de son activité ... : Feb 26, 2026 · Le leader mondial des explosifs civils EPC Groupe a porté son chiffre d'affaires consolidé à 591,9 millions d'euros en 2025, en hausse de 6% par rapport à l'année précédente. (https://www.ideal-investisseur.fr/actions-b/epc-groupe-affiche-une-croissance-de-6-de-son-activit-consolide-5919-millions-deuros-en-2025/14650.html)
 - Forte progression des résultats 2025 et renforcement de la ... : Olivier Obst, Président-Directeur général de EPC Groupe, déclare : « Les résultats annuels 2025 confirment une trajectoire de croissance rentable, portée par l'amélioration continue de notre performance opérationnelle, de notre marge nette et de notr (https://cms.epc-groupe.com/uploads/EPC_Groupe_CP_RA_2025_30032026_FR_VDEF_91d4331d76.pdf)
-- Forte amélioration des résultats, situation financière saine ... : EPC Groupe (Euronext - EXPL) est un leader de la fabrication, le stockage et la distribution d'explosifs avec un chiffre d'affaires de plus de 500 millions d'euros en 2023 et près de 2 500 collaborateurs répartis au sein de ses 44 filiales présentes  (https://cms.epc-groupe.com/uploads/EPC_RA_2023_vdef_f6a33fddc6.pdf)
-- EPC Groupe affiche une croissance de 6% de son activité ... : Feb 26, 2026 · Le leader mondial des explosifs civils EPC Groupe a porté son chiffre d'affaires consolidé à 591,9 millions d'euros en 2025, en hausse de 6% par rapport à l'année précédente. Cette progression s'appuie sur une dynamique inégale selon l (https://www.ideal-investisseur.fr/actions-b/epc-groupe-affiche-une-croissance-de-6-de-son-activit-consolide-5919-millions-deuros-en-2025/14650.html)
+- EPC Groupe publie ses résultats annuels pour l'exercice clos ... : Mar 30, 2026 · EPC Groupe a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 539,21 millions d'euros... (https://www.zonebourse.com/actualite-bourse/epc-groupe-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dedd8ff125)

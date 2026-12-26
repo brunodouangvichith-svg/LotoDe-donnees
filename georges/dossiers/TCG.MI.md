@@ -1,6 +1,6 @@
 # Tecno S.p.a. (TCG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,13 +8,13 @@
 - Industrie : Consulting Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 65,232,728
-- PER (12 mois) : 75.0
-- PER (prévu) : 33.333332
+- Capitalisation : 61,463,724
+- PER (12 mois) : 70.666664
+- PER (prévu) : 31.407404
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Dette / capitaux propres (%) : 56.496
-- Rendement du dividende (%) : 0.38
+- Rendement du dividende (%) : 0.4
 - Plus haut 52 sem. : 6.25
 - Plus bas 52 sem. : 2.72
 
@@ -51,6 +51,10 @@ Ratios calculés :
 | ROE | 6.5% | 1.5% |
 | Croissance du CA | 50.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -58,13 +62,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Tecno Spa  Similarweb : Voir les performances de Tecno Spa en juin 2026, analyser l'état des actions et la situation financière de Tecno Spa, découvrir les principaux concurrents de Tecno Spa, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tecnospa.com/)
-- Analyse & Aperçu des parts de marché de Tecno  Similarweb : Voir les performances de Tecno en mars 2024, analyser l'état des actions et la situation financière de Tecno, découvrir les principaux concurrents de Tecno, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tecno.com.sg/)
 - Tecno S.p.a. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Tecno S.p.a. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles TCG:BIT (https://www.zonebourse.com/cours/action/TECNO-S-P-A-191494906/secteur-notations/)
+- Analyse & Aperçu des parts de marché de Tecno  Similarweb : Voir les performances de Tecno en mars 2024, analyser l'état des actions et la situation financière de Tecno, découvrir les principaux concurrents de Tecno, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tecno.com.sg/)
 - Tecno S.p.a. : Comparaison Sectorielle (Sociétés holdings ... : Comparaison sectorielle Tecno S.p.a. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles TCG:BIT (https://www.zonebourse.com/cours/action/TECNO-S-P-A-191494906/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Tecno S.p.A. S.B. Investor Relations — Annual Reports ... : Dec 31, 2025 · Tecno S.p.A. S.B. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/tecno-spa-sb/)
-- Société TECNO FRANCE : Chiffre d'affaires, statuts, extrait d ... : Dec 25, 2025 · TECNO FRANCE à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/tecno-france-304293061)
-- Tecno S.p.a.: Financial Data Forecasts Estimates and ... : 1 day ago · Tecno S.p.a.: Forcasts, revenue, earnings, analysts expectations, ratios for Tecno S.p.a. Stock  TCG  IT0005658841 (https://www.marketscreener.com/quote/stock/TECNO-S-P-A-191494906/finances/)
-- Tecno S.p.a. Societa Benefit, TCG:MIL profile - FT.com : 1 day ago · Tecno S.p.A. S.B. is an Italy-based company active in the consulting sector. The Company's main activities involve implementing solutions for integrating sustainability, digitalization, and business performance for other companies. (https://markets.ft.com/data/equities/tearsheet/profile?s=TCG:MIL)
+- Tecno S.p.a. Societa Benefit, TCG:MIL profile - FT.com : 3 days ago · Tecno S.p.a. Societa Benefit (TCG:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TCG:MIL)
+- Tecno S.p.a.: Financial Data Forecasts Estimates and ... : 3 days ago · Tecno S.p.a.: Forcasts, revenue, earnings, analysts expectations, ratios for Tecno S.p.a. Stock  TCG  IT0005658841 (https://www.marketscreener.com/quote/stock/TECNO-S-P-A-191494906/finances/)
+- Tecno Income Statement - Investing.com : Explore the detailed Tecno Spa Societa Benefit income statement, offering a comprehensive view of the company’s financial performance. Review essential metrics such as revenue, gross profit,... (https://www.investing.com/equities/tecno-income-statement)

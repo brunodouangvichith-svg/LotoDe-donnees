@@ -1,6 +1,6 @@
 # Aker ASA (AKER.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Norway
 - Effectif : 2,799
 - Devise : NOK
-- Capitalisation : 74,756,423,680
-- PER (12 mois) : 2.6362312
-- PER (prévu) : 38.62857
-- Cours / valeur comptable : 1.113367
+- Capitalisation : 75,474,124,800
+- PER (12 mois) : 2.6813755
+- PER (prévu) : 38.70476
+- Cours / valeur comptable : 1.1155629
 - Marge nette : 69.3%
 - Marge opérationnelle : 68.2%
 - ROE : 45.1%
 - Dette / capitaux propres (%) : 63.644
 - Liquidité générale : 1.725
-- Rendement du dividende (%) : 5.8
+- Rendement du dividende (%) : 5.71
 - Bêta : 0.431
 - Plus haut 52 sem. : 1638.0
-- Plus bas 52 sem. : 740.0
+- Plus bas 52 sem. : 744.0
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 8.4% | 13.7% | 7.2% | 32.4% |
 | Croissance du CA | 42.5% | 92.0% | -74.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Reuters · European shares slides lower after hawkish Fed; tech, chemicals weigh
@@ -68,13 +74,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Aker ASA - Wikipedia : Aker ASA is a Norwegian industrial investment company with ownership interests concentrated in oil and gas, renewable energy and green technologies, industrial software, seafood and marine biotechnology sectors. The company is listed on Oslo Stock Ex (https://en.wikipedia.org/wiki/Aker_ASA)
-- Aker (entreprise) — Wikipédia : Aker ASA est une société holding norvégienne regroupant des activités dans les domaines de la pêche, la construction navale et l' ingénierie. La compagnie est cotée à la bourse d'Oslo. (https://fr.wikipedia.org/wiki/Aker_(entreprise))
-- Aker ASA : Performances sectorielles - Pétrole - exploration ... : 5 days ago · Comparaison sectorielle Aker ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles AKER: (https://www.zonebourse.com/cours/action/AKER-ASA-1413076/secteur/)
-- Aker ASA : Combining industrial expertise with global megatrends, Aker invests in market-leading companies with growth potential. Proven track record and positioned for continued growth. (https://www.akerasa.com/)
+- Aker ASA : Performances sectorielles - Pétrole - exploration ... : Dec 17, 2026 · Comparaison sectorielle Aker ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles AKER: (https://www.zonebourse.com/cours/action/AKER-ASA-1413076/secteur/)
+- Aker ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Aker ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles AKER: (https://www.zonebourse.com/cours/action/AKER-ASA-1413076/secteur-notations/)
+- Aker ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Aker ASA key competitors and market peers. (https://www.globaldata.com/company-profile/aker-asa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- 20 Annual 25 Report - akerasa.com : Aker ASA’s overall objective is to create value for shareholders through an attractive total return in the form of dividend payments and growth in share value over time. (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)
+- 20 Annual 25 Report - akerasa.com : Aker ASA’s overall objective is to create value for shareholders through an attractive total return in the form of dividend payments and growth in share value over time. (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker+ASA+Annual+Report+2025.pdf)
 - Aker ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏙 Conglomérats Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/aker-asa/rapports-annuels/)
-- Résultats entreprise AKER -A-, chiffre d'affaires (CA) et ... : Consultez les données financières de AKER -A- 0MJX LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/2u0MJX.LQ/)
+- Reports & Presentations – Aker ASA : Access Aker ASA's financial reports and presentations for detailed insights into the company's performance and strategic initiatives. (https://aker-corp.dev.cd.invdcloud-is.co.uk/investors/report-and-presentations?page=/en/report/aker-asa-reports-third-quarter-results-2026)
 - Aker ASA : Combining industrial expertise with global megatrends, Aker invests in market-leading companies with growth potential. Proven track record and positioned for continued growth. (https://www.akerasa.com/)

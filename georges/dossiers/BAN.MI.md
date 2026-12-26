@@ -1,6 +1,6 @@
 # BasicNet S.p.A. (BAN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 1,809
 - Devise : EUR
-- Capitalisation : 195,990,272
-- PER (prévu) : 14.999999
-- Cours / valeur comptable : 0.6751326
+- Capitalisation : 208,123,008
+- PER (prévu) : 15.928572
+- Cours / valeur comptable : 0.7169265
 - Marge nette : -2.9%
 - Marge opérationnelle : -0.7%
 - ROE : -3.0%
 - Dette / capitaux propres (%) : 121.325
 - Liquidité générale : 1.12
-- Rendement du dividende (%) : 3.57
+- Rendement du dividende (%) : 3.59
 - Bêta : 0.136
 - Plus haut 52 sem. : 7.74
 - Plus bas 52 sem. : 4.14
@@ -56,24 +56,28 @@ Ratios calculés :
 | ROE | -3.8% | 14.8% | 14.8% | 20.1% |
 | Croissance du CA | 0.4% | 4.2% | 6.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - BasicNet S.p.A. (BAN.MI) Stock Price, News, Quote & History ... : BasicNet S.p.A., together with its subsidiaries, operates in the sports and casual clothing, footwear, and accessories sectors in Europe, the Americas, Asia, Oceania, the Middle East, and... (https://finance.yahoo.com/quote/BAN.MI/?fr=sycsrp_catchall)
 - BasicNet S.p.A.: Actionnaires Dirigeants et Profil Société ... : Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/societe/)
 - BasicNet SpA Competitors  Companies like BasicNet SpA : Top BasicNet SpA Employees Alessandro Boglione Chief Executive Officer at BasicNet SpA Turin, IT View (https://rocketreach.co/basicnet-spa-competitors_b5c6faf2f42e0cd0)
-- Action BasicNet S.p.A.  Cours BAN Bourse Borsa Italiana ... : Apr 17, 2025 · Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/)
+- BasicNet S.p.A.: Shareholders Board Members Managers and ... : Basic Net SpA is a parent of the BasicNet Group and together with its subsidiaries focuses on distribution and development of branded leisurewear, sportswear, footwear and accessories under various trademarks, including Kappa, Robe di Kappa, Jesus Je (https://www.marketscreener.com/quote/stock/BASICNET-S-P-A-70958/company/)
 
 ## Recherche web : résultats et perspectives
 
+- Revenues BasicNet 2026  Statista : Jul 13, 2026 · Thanks to the acquisition of several brands over the course of the year, BasicNet Group was able to expand its revenues and registered increasing net profits during the period from 2013 to... (https://www.statista.com/statistics/679740/revenues-of-italian-group-basicnet-by-leading-brand/)
+- BAN.IT  BasicNet S.p.A. Financial Statements - WSJRésultats entreprise BASICNET, chiffre d'affaires (CA) et ...BasicNet  : BasicNet S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BAN.IT financial statements in full. Consultez les données financières de BASICNET BAN MIL : compte de résultat, bilan, ratios financiers, CA an (https://www.wsj.com/market-data/quotes/IT/BAN/financials)
 - Résultats entreprise BASICNET, chiffre d'affaires (CA) et ... : Consultez les données financières de BASICNET BAN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gBAN/)
-- Revenues BasicNet 2026  Statista : Jul 13, 2026 · Thanks to the acquisition of several brands over the course of the year, BasicNet Group was able to expand its revenues and registered increasing net profits during the period from 2013 to 2023... (https://www.statista.com/statistics/679740/revenues-of-italian-group-basicnet-by-leading-brand/)
-- Résultats entreprise BASICNET, chiffre d'affaires (CA) et ... : Consultez les données financières de BASICNET IT0001033700 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0001033700/)
 - BasicNet S.p.A. (0N6O) Chiffre d'affaires - Investing.com : La performance de BasicNet en termes de chiffre d'affaires a baissé en 2020 (213,8 millions, -14,5%) et a augmenté en 2019 (250,1 millions, +60,7%), 2021 (241,6 millions, +13,0%), 2022... (https://fr.investing.com/pro/LSE:0N6O/explorer/total_rev)

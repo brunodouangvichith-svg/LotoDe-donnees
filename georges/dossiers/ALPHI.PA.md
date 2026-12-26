@@ -1,6 +1,6 @@
 # Facephi Biometria, S.A. (ALPHI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,14 +54,24 @@ Ratios calculés :
 | ROE | 1.7% | -46.3% | -21.5% | 7.3% |
 | Croissance du CA | 24.6% | 14.8% | 12.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Best FacePhi Biometría Alternatives & Competitors (2026) : FacePhi Biometría operates in tech services and serves businesses in Alicante, Spain. Below is a curated list of companies that buyers most often evaluate alongside FacePhi Biometría, with quick access to revenue, team size, location and links to det (https://compworth.com/company/facephi-biometria/alternatives)
+- FacePhi Biometría, S.A. : Comparaison sectorielle par ... : Comparaison sectorielle FacePhi Biometría, S.A. Produits biométriques (Technologie) - Performances sectorielles ALPHI:EPA (https://www.zonebourse.com/cours/action/FACEPHI-BIOMETR-A-S-A-103509362/secteur-notations/)
+- Facephi Biometría (FACE / ALPHI) : Facephi est une société technologique espagnole (Alicante) spécialisée dans la vérification d’identité numérique, la biométrie et la lutte anti-fraude, avec un cœur de clientèle bancaire en Amérique latine. (https://www.aktior.com/documents/theses/facephi-2026-07.pdf)
+- Facephi Biometria : secteur d’activité, comparables et ... : Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de leur secteur ou sous-secteur d'activité. (https://www.abcbourse.com/marches/secteur/ALPHIp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Information  Facephi Investor Relations : Facephi financial information for investors: results, reports and key figures for shareholders and analysts. (https://facephi.com/investors/invest-on-facephi/financial-information/)
+- Facephi Investor Relations  Stock & Financials : Facephi investor relations: financial results, stock information, corporate governance and key facts for shareholders and analysts. (https://facephi.com/investors/)
+- Comptes et résultats Facephi : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Facephi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/facephi-ES0105029005-comptes.html)
+- FacePhi Biometria S.A. 2026 filings — annual reports ... : All 36 regulatory filings released by FacePhi Biometria S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/facephi-biometra-sa/2026/)

@@ -1,6 +1,6 @@
 # Gigante Salmon AS (GIGA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 22
 - Devise : NOK
-- Capitalisation : 505,343,104
-- PER (prévu) : -19.69193
-- Cours / valeur comptable : 0.47199494
+- Capitalisation : 503,097,120
+- PER (prévu) : -19.60441
+- Cours / valeur comptable : 0.46989718
 - Marge nette : -20.1%
 - Marge opérationnelle : -2.3%
 - ROE : -3.2%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.163
 - Plus haut 52 sem. : 11.0
-- Plus bas 52 sem. : 2.25
+- Plus bas 52 sem. : 2.24
 
 ## Activité (Yahoo Finance)
 
@@ -55,20 +55,29 @@ Ratios calculés :
 | ROE | -0.1% | -0.3% | 0.2% | 2.0% |
 | Croissance du CA | n/d | n/d | -60.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 41 | 73 | 27 |
+| Résultat opérationnel | 10 | -8 | 4 | 7 |
+| Résultat net | -1 | -11 | -18 | 3 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-21 · Simply Wall St. · Gigante Salmon (OB:GIGA) Stock Faces Zero Revenue In Q3 Results
 
 ## Recherche web : secteur et parts de marché
 
-- Gigante Salmon AS, GIGA:OSL profile - FT.com : Gigante Salmon AS (GIGA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. 
-- Gigante Salmon AS (GIGA.OL) Stock Price, News, Quote & History - Yahoo Finance : Farm Products · Find the latest Gigante Salmon AS (GIGA.OL) stock quote, history, news and other vital information to help you with your… 
-- Gigante Salmon AS (GIGA.OL) Company Profile & Facts - Yahoo Finance : See the company profile for Gigante Salmon AS (GIGA.OL) including business summary, industry/sector information, number of employees… 
-- Salmon Market Size, Competitors, Trends & Forecast Report : Salmon Market Size, Share, Trends and Forecast by Type, Species, End Product Type, Distribution Chanel and Region, 2026-2034 
+- Top Gigante Salmon Alternatives, Competitors - CB Insights : Gigante Salmon 's top competitors include Froy, Andfjord Salmon, and AquaMaof Aquaculture Technologies. Froy specializes in maritime services for the aquaculture industry. The company offers a range of services including wellboat transport, sea freig (https://www.cbinsights.com/company/gigante-salmon/alternatives-competitors)
+- Marché du saumon : taille, part de marché, rapport du secteur ... : Le segment Atlantique devrait détenir une part importante du marché mondial. Le saumon de l'Atlantique est l'espèce de saumon la plus élevée commercialement. (https://www.fortunebusinessinsights.com/fr/salmon-fish-market-109137)
+- Analyse comparative pour Gigante Salmon AS. Comparez la ... : Comprenez rapidement comment les performances financières de Gigante Salmon AS se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges,... (https://fr.investing.com/pro/OB:GIGA/compare/OB:NOHAL,OB:ANDF,OB:PROXI,OB:GSF,OB:MAS,OB:NOAP)
+- Part de marché du saumon en conserve d'ici 2034 : Sep 10, 2026 · La concurrence s'intensifie entre les entreprises mondiales du secteur des produits de la mer, qui cherchent à améliorer leurs processus de production, à explorer de nouveaux marchés et à investir dans des produits de qualité. (https://www.theinsightpartners.com/fr/reports/canned-salmon-market)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Gigante Salmon : Jan 8, 2026 · Gigante Salmon AS builds and operates land-based aquaculture facilities. Our headquarters are in Bodø, Norway, and we are listed on the Euronext Growth exchange. (https://gigantesalmon.no/en/investor-2/rapporter-og-presentasjoner2/)
-- Gigante Salmon AS 2026 filings — annual reports & disclosures : All 95 regulatory filings released by Gigante Salmon AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gigante-salmon-as/2026/)
-- Investor - Gigante Salmon : 5 days ago · Bodø, Norway, 29 November 2026 - Gigante Salmon AS (OSE: GIGA, the "Company") announces a new strategy for post-smolt sales to increase capacity utilisation at the facility, together with measures to address mortality in the 2026 generat (https://gigantesalmon.no/investor-2/)
-- Gigante Salmon AS (GIGA) Chiffre d'affaires - Investing.com : Le maximum en termes de chiffre d'affaires pour Gigante Salmon sur les 5 dernières années a été atteint en décembre 2021 à 1,902 millions. La performance de Gigante Salmon en termes de... (https://fr.investing.com/pro/OB:GIGA/explorer/total_rev)
+- Gigante Salmon AS 2026 filings — annual reports & disclosures : All 102 regulatory filings released by Gigante Salmon AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gigante-salmon-as/2026/)
+- Gigante Salmon AS Annual Report 2025 - financialfilings.com : Mar 4, 2026 · Gigante Salmon seeks long-term profitability and sustainable growth through land-based salmon farming and places significant emphasis on acting as a responsible stakeholder in the communities in which it operates. (https://financialfilings.com/filings/gigante-salmon-as/annual-report/2026/32874568/)
+- Gigante Salmon AS - Org.nr. 983 478 638 - Bodø - Proff : Se selskapsinformasjon for Gigante Salmon AS. Oversikt med kontaktinfo, regnskapstall, ledelse, styre, eiere og kunngjøringer. (https://www.proff.no/selskap/gigante-salmon-as/bodø/akvakultur/IG9JCZ2000M)

@@ -1,6 +1,6 @@
 # Bureau Veritas SA (BVI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 78,849
 - Devise : EUR
-- Capitalisation : 14,356,772,864
-- PER (12 mois) : 28.982141
-- PER (prévu) : 20.196112
-- Cours / valeur comptable : 8.695419
+- Capitalisation : 14,502,729,728
+- PER (12 mois) : 29.276787
+- PER (prévu) : 20.432453
+- Cours / valeur comptable : 8.78382
 - Marge nette : 7.5%
 - Marge opérationnelle : 15.6%
 - ROE : 32.9%
 - Dette / capitaux propres (%) : 178.527
 - Liquidité générale : 1.286
-- Rendement du dividende (%) : 2.85
+- Rendement du dividende (%) : 2.81
 - Bêta : 0.696
 - Plus haut 52 sem. : 33.31
 - Plus bas 52 sem. : 24.58
@@ -57,21 +57,30 @@ Ratios calculés :
 | ROE | 34.4% | 28.9% | 26.0% | 25.1% |
 | Croissance du CA | 3.6% | 6.4% | 3.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Investing.com · BofA’s Top Picks for 2027 have Growth, Deal Firepower and a Dash of Takeover Buzz
 - 2026-12-09 · Sourcing Journal · Texbase Doubles Down on Testing as Product Compliance Goes Digital
 - 2026-12-02 · Simply Wall St. · Bureau Veritas (ENXTPA:BVI) Stock Looks Reasonable As Its 63% Run Continues
 - 2026-11-25 · Investing.com · Bureau Veritas hits record high after report Advent weighs takeover bid
 - 2026-10-23 · Simply Wall St. · Bureau Veritas (ENXTPA:BVI) Stock Could Be Reasonable On A 52% Three Year Run
-- 2026-10-21 · Investing.com · Bureau Veritas tops Q3 revenue estimates on strong organic growth, keeps guidance
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Bureau Veritas ... : Voir les performances de Bureau Veritas en novembre 2026, analyser l'état des actions et la situation financière de Bureau Veritas, découvrir les principaux concurrents de Bureau Veritas, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/bureauveritas.com/)
-- Bureau Veritas SA (BVRDF) Stock Competitors & Similar Stocks ...Bureau Veritas SA Peers & Key Competitors - GlobalDataTo : Bureau Veritas SA (BVRDF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Bureau Veritas SA's key competitors and mar (https://seekingalpha.com/symbol/BVRDF/peers/comparison)
-- Bureau Veritas SA Peers & Key Competitors - GlobalData : Discover information and data insights on Bureau Veritas SA's key competitors and market peers. (https://www.globaldata.com/company-profile/bureau-veritas-sa/competitors/)
-- Top 10 Alternatives et concurrents de Bureau Veritas : Parcourez les meilleures options ci-dessous. Basé sur les données d'évaluation de G2, Bureau Veritas est le plus couramment utilisé dans des industries comme Fournisseurs de services d'évaluation de la vulnérabilité, Services de conseil en cybersécur (https://www.g2.com/fr/products/bureau-veritas/competitors/alternatives)
+- What is Competitive Landscape of Bureau Veritas Company? – MatrixBCG.com : April 16, 2026 - SGS remains the largest TIC provider by revenue at over 7 billion CHF, outcompeting Bureau Veritas in minerals and life sciences testing… 
+- Bureau Veritas - Market Share, Competitor Insights in Other Vertical Tech : The top three of Bureau Veritas’s competitors in the Other Vertical Tech category are LabVIEW with 49.80%, National Instruments with 8.90%, Protege… 
+- Bureau Veritas SA Peers & Key Competitors - GlobalData : Bureau Veritas SA peers and key competitor information including headquarters, annual revenue and number of employees. 
+- Bureau Veritas Competitors and Alternatives - Owler : Bureau Veritas's top 3 competitors are SGS, Intertek, ALS. Are Bureau Veritas and SGS competitors? Yes, SGS is one of Bureau Veritas’s top competitors. 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Chiffres clés  Bureau Veritas : Chiffres clés Principaux éléments consolidés ... information sur le titre Bureau Veritas ... * Division par 4 de la valeur nominale des actions de la Société intervenue le 21 juin 2013. Chiffre d'affaires par division ... Résultat opérationnel ajusté (https://group.bureauveritas.com/fr/investisseurs/notre-profil/chiffres-cles)
+- Comptes et résultats Bureau Veritas : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Bureau Veritas : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bureau-veritas-FR0006174348-comptes.html)
+- La stratégie LEAP  28 de Bureau Veritas affiche des ... : Feb 25, 2025 · Dès sa première année, nous avons obtenu des résultats tangibles, conformément à notre engagement de franchir une nouvelle étape en matière de croissance et de rendement. (https://www.bureauveritas.fr/newsroom/la-strategie-leap-28-de-bureau-veritas-affiche-des-resultats-remarquables-en-2024)
+- Bureau Veritas revoit à la hausse ses perspectives pour 2026 : Jul 29, 2026 · Avec un chiffre d'affaires en progression et sa stratégie de recentrage, Bureau Veritas revoit ses ambitions à la hausse pour 2026. (https://www.lesechos.fr/industrie-services/services-conseils/bureau-veritas-revoit-a-la-hausse-ses-perspectives-pour-2026-2245002)

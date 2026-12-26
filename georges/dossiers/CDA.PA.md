@@ -1,6 +1,6 @@
 # Compagnie des Alpes SA (CDA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,13 +8,13 @@
 - Industrie : Leisure
 - Pays : France
 - Devise : EUR
-- Capitalisation : 968,531,968
-- PER (12 mois) : 8.286957
-- PER (prévu) : 8.76209
-- Cours / valeur comptable : 0.81571513
+- Capitalisation : 972,597,184
+- PER (12 mois) : 8.321739
+- PER (prévu) : 8.798866
+- Cours / valeur comptable : 0.81913894
 - Marge nette : 8.0%
 - Marge opérationnelle : 15.4%
-- Rendement du dividende (%) : 5.93
+- Rendement du dividende (%) : 5.75
 - Bêta : 0.878
 - Plus haut 52 sem. : 29.0
 - Plus bas 52 sem. : 16.2
@@ -53,6 +53,10 @@ Ratios calculés :
 | ROE | 9.8% | 8.9% | 8.9% | 11.8% |
 | Croissance du CA | 12.8% | 10.1% | 17.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · Learn Why The Bull Case For Compagnie des Alpes (ENXTPA:CDA) Could Change Following Stable Dividend Proposal
@@ -61,8 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025-2026 – Compagnie des Alpes : Dec 1, 2026 · La Compagnie des Alpes a enregistré au cours de l'exercice 2025/26 un chiffre d'affaires consolidé de 1 433 M€, en hausse de 2,6% par rapport à l'exercice 2024/25. (https://news.compagniedesalpes.com/resultats-annuels-2025-2026/)
+- Finance - Compagnie des Alpes : Jul 28, 2026 · La Compagnie des Alpes a présenté, ce mardi 1er décembre 2026, ses Résultats annuels pour l’exercice 2025-2026. Nouvelle... Au cours de l’exercice 2025/26, la CDA a enregistré un chiffre d’affaires de 1 433,2 M€, en progression de 2,6% (https://www.compagniedesalpes.com/finance)
+- Chiffre d'affaires de l'exercice 2025-2026 - Compagnie des Alpes : Oct 27, 2026 · Au cours de l’exercice 2025/26, la CDA a enregistré un chiffre d’affaires de 1 433,2 M€, en progression de 2,6% par rapport à 2024/25 qui était déjà un exercice record. A périmètre comparable, la croissance atteint 2,2%. (https://news.compagniedesalpes.com/chiffre-affaires-2025-2026/)
+- PUBLICATIONS ET COMMUNIQUÉS - Compagnie des Alpes : Accédez aux publications, résultats et événements financiers de la Compagnie des Alpes. (https://www.compagniedesalpes.com/publications-et-communiques)

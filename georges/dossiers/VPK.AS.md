@@ -1,6 +1,6 @@
 # Koninklijke Vopak N.V. (VPK.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,17 +9,17 @@
 - Pays : Netherlands
 - Effectif : 4,794
 - Devise : EUR
-- Capitalisation : 6,950,989,824
-- PER (12 mois) : 14.720875
-- PER (prévu) : 14.910732
-- Cours / valeur comptable : 2.1065612
+- Capitalisation : 6,906,049,024
+- PER (12 mois) : 14.708738
+- PER (prévu) : 14.898438
+- Cours / valeur comptable : 2.1048243
 - Marge nette : 38.5%
 - Marge opérationnelle : 28.7%
 - Dette / capitaux propres (%) : 86.286
-- Rendement du dividende (%) : 4.33
+- Rendement du dividende (%) : 4.16
 - Bêta : 0.695
-- Plus haut 52 sem. : 60.9
-- Plus bas 52 sem. : 37.24
+- Plus haut 52 sem. : 61.05
+- Plus bas 52 sem. : 37.48
 
 ## Activité (Yahoo Finance)
 
@@ -55,18 +55,30 @@ Ratios calculés :
 | ROE | 18.5% | 12.1% | 14.1% | -5.6% |
 | Croissance du CA | -1.3% | -7.7% | 4.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Koninklijke Vopak NV Rotterdam (PK) (VOPKF) Comparaison des ... : Dec 13, 2026 · Koninklijke Vopak NV Rotterdam (PK) (VOPKF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/VOPKF/concurrents)
+- Koninklijke Vopak N.V. (VOPKY) Stock Competitors & Similar ...Koninklijke Vopak (VPK) Publicly Disclosed Competitors ... : Koninklijke Vopak N.V. (VOPKY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Koninklijke Vopak (VPK) key stats comparison - compare competitors  (https://seekingalpha.com/symbol/VOPKY/peers/comparison)
+- Koninklijke Vopak (VPK) Publicly Disclosed Competitors ... : 2 days ago · Koninklijke Vopak (VPK) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/VPK/competitors)
+- Koninklijke Vopak (VPK) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Koninklijke Vopak (VPK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/koninklijke-vopak-VPK/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Company Reports  Royal Vopak : Apr 11, 2026 · Explore Royal Vopak's company reports, offering insights into their financial performance and strategic initiatives. (https://www.vopak.com/investors/reports-and-presentations/company-reports?language_content_entity=en)
+- Comptes et résultats Vopak : chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Vopak : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vopak-NL0009432491-comptes.html)
+- Koninklijke Vopak N.V. 2025 filings — annual reports ... : All 62 regulatory filings released by Koninklijke Vopak N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/royal-vopak-nv/2025/)
+- Résultats entreprise KON.VOPAK NV, chiffre d'affaires (CA) et ... : Consultez les données financières de KON.VOPAK NV VPK Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAVPK/)

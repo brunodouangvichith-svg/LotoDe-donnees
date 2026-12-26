@@ -1,6 +1,6 @@
 # Valbiotis SA (ALVAL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 50
 - Devise : EUR
-- Capitalisation : 21,293,370
-- PER (prévu) : -3.3333333
-- Cours / valeur comptable : 1.6997168
+- Capitalisation : 21,470,814
+- PER (prévu) : -3.3611112
+- Cours / valeur comptable : 1.7138811
 - Marge nette : 0.0%
 - Marge opérationnelle : -597.5%
 - ROE : -67.5%
@@ -54,13 +54,20 @@ Ratios calculés :
 | ROE | -135.3% | -96.7% | -37.6% | -92.2% |
 | Croissance du CA | -77.5% | -31.8% | 142.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Analyse & Aperçu des parts de marché de VALBIOTIS  Similarweb : Voir les performances de VALBIOTIS en avril 2026, analyser l'état des actions et la situation financière de VALBIOTIS, découvrir les principaux concurrents de VALBIOTIS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/valbiotis.com/)
+- Les marques concurrente de Valbiotis : La marque Valbiotis, fondée en 2014 (France), fait partie de notre Top 50 Croissance Web Biotechnologie, a 1738 marques concurrentes. Valbiotis est une marque de la société VALBIOTIS, cotée à la bourse de Paris. Le code ISIN de VALBIOTIS (numéro mond (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-valbiotis-40000008877-fr0013254851/marques-concurrentes/)
+- Valbiotis : secteur d’activité, comparables et performances ...Valbiotis SA (ALVAL) Peers & Similar Stocks Comparison  A : Valbiotis évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché (https://www.abcbourse.com/marches/secteur/ALVALp)
+- Valbiotis SA (ALVAL) Peers & Similar Stocks Comparison  ADVFN : Sep 21, 2026 · Valbiotis SA (ALVAL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALVAL/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 

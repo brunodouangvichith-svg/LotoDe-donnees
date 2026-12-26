@@ -1,6 +1,6 @@
 # EL.En. S.p.A. (ELN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 1,459
 - Devise : EUR
-- Capitalisation : 1,470,955,776
-- PER (12 mois) : 22.62963
-- PER (prévu) : 20.785141
-- Cours / valeur comptable : 3.4987595
+- Capitalisation : 1,464,535,936
+- PER (12 mois) : 22.530865
+- PER (prévu) : 20.694426
+- Cours / valeur comptable : 3.4834893
 - Marge nette : 10.2%
 - Marge opérationnelle : 14.7%
 - Dette / capitaux propres (%) : 2.512
-- Rendement du dividende (%) : 1.38
+- Rendement du dividende (%) : 1.37
 - Bêta : 0.974
 - Plus haut 52 sem. : 18.65
 - Plus bas 52 sem. : 11.12
@@ -54,6 +54,17 @@ Ratios calculés :
 | ROE | 10.5% | 13.4% | 13.9% | 17.6% |
 | Croissance du CA | 4.4% | -1.8% | -14.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 117 | 101 | 146 | 253 |
+| Résultat opérationnel | 24 | 23 | 20 | 17 |
+| Résultat net | 25 | 6 | 20 | -9 |
+| Croissance du CA sur un an | 4.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-15
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · EL.En (BIT:ELN) Stock Looks Fully Priced On Future Cash Flow
@@ -63,8 +74,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- EL.En. S.p.A. (Elen Group) - Rapports annuels : El.En. S.p.A. est un fabricant italien de systèmes laser basé à Calenzano. Il est surtout connu pour ses lasers médicaux et esthétiques vendus sous des marques comme Deka, Quanta System et Asclepion. Il fabrique aussi des lasers industriels pour la d (https://companiesmarketcap.com/fr/elen-group/rapports-annuels/)
+- Reports and financial statements - El.En Group : Learn about the group's financial activities: reports and financial statements. Clear and comprehensive insights into financial performance. (https://elengroup.com/en/reports-financial-statements/)
+- Enel Financial Reports, Results & Key Data  Enel Group ... : Discover all updated financial data and information for Enel Group: reports, results, ratios and key indicators for investors. (https://www.enel.com/investors/financials)
+- Investor kit - El.En. Group : Sep 30, 2025 · In this section El.En. Group makes available an extract of useful documents for investors, such as statements, reports or presentation of results (https://elengroup.com/en/investor-kit/)

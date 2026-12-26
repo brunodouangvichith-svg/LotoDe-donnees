@@ -1,6 +1,6 @@
 # Eni S.p.A. (ENI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 32,349
 - Devise : EUR
-- Capitalisation : 69,665,243,136
-- PER (12 mois) : 16.80137
-- PER (prévu) : 8.3221655
-- Cours / valeur comptable : 1.2989832
+- Capitalisation : 69,494,833,152
+- PER (12 mois) : 16.760273
+- PER (prévu) : 8.301809
+- Cours / valeur comptable : 1.2958059
 - Marge nette : 7.9%
 - Marge opérationnelle : 8.5%
 - ROE : 13.1%
 - Dette / capitaux propres (%) : 69.219
 - Liquidité générale : 1.214
-- Rendement du dividende (%) : 4.83
+- Rendement du dividende (%) : 4.58
 - Bêta : 0.246
 - Plus haut 52 sem. : 27.76
 - Plus bas 52 sem. : 15.664
@@ -57,24 +57,32 @@ Ratios calculés :
 | ROE | 5.4% | 5.0% | 9.0% | 25.4% |
 | Croissance du CA | -7.5% | -5.2% | -29.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 26,035 | 22,668 | 20,061 | 27,066 |
+| Résultat opérationnel | 1,646 | 2,595 | 629 | -199 |
+| Résultat net | 3,205 | 3,319 | 1,071 | 90 |
+| Croissance du CA sur un an | 39.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-22 · MT Newswires · European Equities Rise in Tuesday Trading; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion
 - 2026-12-22 · CanadianMarkets.news · Fusion Energy Sector Sees Direct Public Investment Opportunities Emerge in 2026
 - 2026-12-21 · MT Newswires · Sector Update: Energy Stocks Gain Monday
 - 2026-12-21 · Simply Wall St. · Is Eni (BIT:ENI) Trading At A Discount As LNG Projects Expand?
-- 2026-12-21 · MT Newswires · Sector Update: Energy Stocks Gain Monday Afternoon
 
 ## Recherche web : secteur et parts de marché
 
-- Eni Spa Market share relative to its competitors, as of Q4 ... : 5 days ago · Market share of Eni Spa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships  (https://csimarket.com/stocks/competitionSEG2.php?code=E)
-- Eni Spa Competitors: Market Share & Financial Comparison ... : 3 days ago · Eni Spa's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/E-Competitors)
-- Market Share - Eni : Eni’s management intends to maintain the company’s market share in both the wholesale and retail segments, increasing the value of its customer base by developing innovative products, introducing integrated services and optimising its commercial and  (https://www.eni.com/en-IT/company/market-share.html)
-- ENI S.p.A. Competitors - Comparably : ENI S.p.A. competitors include Saipem, Engie, Chiyoda Corporation and Poste Italiane. ENI S.p.A. ranks 1st in CEO Score on Comparably vs its competitors. See below how ENI S.p.A. compares to its competitors with CEO Rankings, Overall Culture Score, e (https://www.comparably.com/companies/en/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results and Reports - Eni : Financial Results and Reports Presentations made by Eni's Top Management to institutional investors and financial analysts. (https://www.eni.com/en-IT/investors/our-reports/financial-results.html)
 - Financial Statements  Eni : We have strengthened our portfolio and applied rigorous investment discipline, making Eni even more resilient to market volatility through a solid capital structure and low leverage. At the same time, we have increased shareholder remuneration delive (https://www.eni.com/en-IT/investors/our-reports.html)
 - Résultats entreprise ENI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENI ENI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENI/)
-- Résultats entreprise ENI S.P.A. EO 1, chiffre d'affaires (CA ... : Consultez les données financières de ENI S.P.A. EO 1 ENI XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1zENI/)
+- ENI.IT  ENI S.p.A. Annual Income Statement - WSJ : ENI S.p.A. annual income statement. View ENI.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/ENI/financials/annual/income-statement)

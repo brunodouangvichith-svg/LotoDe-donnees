@@ -1,6 +1,6 @@
 # Equita Group S.p.A. (EQUI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 209
 - Devise : EUR
-- Capitalisation : 371,346,432
-- PER (12 mois) : 12.957447
-- PER (prévu) : 13.25873
-- Cours / valeur comptable : 2.4928367
+- Capitalisation : 379,883,136
+- PER (12 mois) : 13.25532
+- PER (prévu) : 12.863928
+- Cours / valeur comptable : 2.5501432
 - Marge nette : 19.7%
 - Marge opérationnelle : 27.2%
 - ROE : 20.4%
 - Dette / capitaux propres (%) : 156.019
 - Liquidité générale : 4.851
-- Rendement du dividende (%) : 6.75
+- Rendement du dividende (%) : 6.42
 - Bêta : 0.387
 - Plus haut 52 sem. : 6.45
 - Plus bas 52 sem. : 5.15
@@ -51,6 +51,13 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 21.0% | 13.4% | 15.2% | 14.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | 13 | 14 | 11 | 7 |
+| Résultat net | 6 | 8 | 5 | 6 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -58,9 +65,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Equita Group SpA (EQUI) Publicly Disclosed Competitors ... : Equita Group SpA (EQUI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/EQUI/competitors)
-- Investor Relations - EQUITA : EQUITA is the leading independent investment bank in Italy and the go-to partner for investors, listed companies, corporates and financial institutions. Over the years the Group has diversified significantly its revenue stream by growing in all areas (https://www.equita.eu/en/investor.html)
-- IR EQUITA - Latest financial results - EQUITA : Sep 30, 2026 · Publication of the latest financial results of the EQUITA Group and results' archive (https://www.equita.eu/en/investor-relations/financial-results-presentations-and-calendar.html)
-- Equita Group S.p.A. Research & Ratings  EQUI  Barron's : Equita Group SpA engages in the business of financial markets activities. It focuses on global markets, investment banking, and alternative asset management areas. (https://www.barrons.com/market-data/stocks/equi/research-ratings?countrycode=it)
+- Equita Group S.p.A. : Comparaison Sectorielle (Services de ... : Principaux concurrents ... Services de banque d'investissement et de courtage - Autres Bourse Actions (https://www.zonebourse.com/cours/action/EQUITA-GROUP-S-P-A-111967645/secteur-consensus/)
+- Equita Group SpA, EQUI:MIL profile - FT.com - Financial Times : 3 days ago · Equita Group SpA (EQUI:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EQUI:MIL)
+- Equita Group SpA (0DEY) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Equita Group SpA (0DEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0DEY/concurrents)
 
 ## Recherche web : résultats et perspectives
 

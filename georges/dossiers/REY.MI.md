@@ -1,6 +1,6 @@
 # Reply S.p.A. (REY.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 16,429
 - Devise : EUR
-- Capitalisation : 5,154,976,256
-- PER (12 mois) : 18.970587
-- PER (prévu) : 16.669722
-- Cours / valeur comptable : 3.4270396
+- Capitalisation : 5,202,203,136
+- PER (12 mois) : 19.144384
+- PER (prévu) : 16.82244
+- Cours / valeur comptable : 3.458436
 - Marge nette : 12.5%
 - Marge opérationnelle : 15.0%
 - Dette / capitaux propres (%) : 11.87
-- Rendement du dividende (%) : 0.97
+- Rendement du dividende (%) : 0.94
 - Plus haut 52 sem. : 144.9
 - Plus bas 52 sem. : 76.65
 
@@ -53,6 +53,17 @@ Ratios calculés :
 | ROE | 16.9% | 16.2% | 16.7% | 19.7% |
 | Croissance du CA | 6.7% | 8.4% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 676 | 651 | 645 | 630 |
+| Résultat opérationnel | 102 | 102 | 95 | 58 |
+| Résultat net | 97 | 32 | 100 | -17 |
+| Croissance du CA sur un an | 12.9% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-19 · Simply Wall St. · Reply (BIT:REY) Stock Looks Fully Priced Following Its 25% Three Year Run
@@ -63,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reply (company) - Wikipedia : Reply was founded in Turin in 1996. 4 The company uses a network model made up of dozens of companies, controlled by a parent company and each focused on a specific business, operating in areas such as big data, cloud computing, digital media and the (https://en.wikipedia.org/wiki/Reply_(company))
+- Reply S.p.A. : Comparaison Sectorielle (Conseil en ... : Comparaison sectorielle Reply S.p.A. Conseil en technologie et services d'externalisation (Technologie) - Performances sectorielles REJA: (https://www.zonebourse.com/cours/action/REPLY-S-P-A-68970730/secteur-consensus/)
+- Reply S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Reply S.p.A. Conseil en technologie et services d'externalisation (Technologie) - Performances sectorielles REJA: (https://www.zonebourse.com/cours/action/REPLY-S-P-A-68970730/secteur-valorisation/)
+- Investors - Reply : Mar 31, 2023 · Made up of a network of highly-specialised companies in different areas of expertise, Reply's defining characteristics are its knowledge, flexible structure, and commitment to technological innovation, which enable it to anticipate mar (https://www.reply.com/en/investors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports  Reply : Mar 31, 2023 · Discover all of Reply's financial reports directly from the official website. (https://www.reply.com/en/investors/financial-reports)
+- Relazioni finanziarie  Reply : Financial Reports: scopri tutte le relazioni finanziarie di Reply direttamente dal sito ufficiale. (https://www.reply.com/it/investors/financial-reports)
+- Reply S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 2.449,99 millions d'euros, contre 2.295,94 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/reply-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dfd98ffe2c)
+- Reply France (Paris 9e) : chiffre d'affaires, santé ... : Présidée par la société Reply S.p.A., elle fait vraisemblablement partie d'un groupe, ce que confirme l'Insee : ses comptes dépendent en partie des décisions du groupe (frais refacturés entre sociétés, trésorerie placée ou avancée, dividendes remonté (https://www.lescomptes.com/entreprise/reply-france-802136671)

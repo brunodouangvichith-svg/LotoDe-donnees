@@ -1,6 +1,6 @@
 # Xilam Animation (ALXIL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 158
 - Devise : EUR
-- Capitalisation : 23,507,296
-- PER (prévu) : 18.636364
-- Cours / valeur comptable : 0.5276026
+- Capitalisation : 22,933,948
+- PER (prévu) : 18.181818
+- Cours / valeur comptable : 0.51473427
 - Marge nette : -15.8%
 - Marge opérationnelle : -13.4%
 - ROE : -6.0%
@@ -56,17 +56,24 @@ Ratios calculés :
 | ROE | -9.0% | -51.4% | 7.3% | 2.2% |
 | Croissance du CA | -55.8% | -40.9% | 11.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Les marques concurrente de XILAM : La marque XILAM, fondée en 1995 (France), a 15 marques sœurs et 3043 marques concurrentes. XILAM est une marque de la société Xilam Animation, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0004034072. XILAM fait partie du sec (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-xilam-40000000943-fr0004034072/marques-concurrentes/)
+- Reports – Xilam animation : FY Financial Report L’admission des actions ordinaires de la société XILAM ANIMATION sur le marché Euronext Growth 17 September 2025 Half Year Financial Report First-half financial report 2025 15 October 2025 Financial presentations (https://xilam.com/en/reports/)
+- Xilam Animation : secteur d’activité, comparables et ... : Xilam Animation et son secteur Médias : comparaison avec 55 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ALXILp)
+- Xilam Animation : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Production et distribution de films et téléfilms Bourse Actions (https://www.zonebourse.com/cours/action/XILAM-ANIMATION-5124/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués financiers – Xilam animation : Xilam Animation conclut un contrat avec Disney pour la production d’une série d’animation Chip ‘n’ Dale, d’après les deux célèbres personnages du catalogue Disney. Cette série est destinée à sa nouvelle plateforme Disney+. (https://xilam.com/communiques-financiers/)
-- Reports – Xilam animation : FY Financial Report L’admission des actions ordinaires de la société XILAM ANIMATION sur le marché Euronext Growth 17 September 2025 Half Year Financial Report First-half financial report 2025 15 October 2025 Financial presentations (https://xilam.com/en/reports/)
-- Xilam Animation : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Xilam Animation : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/xilam-animation-FR0004034072-comptes.html)
-- Chiffre d'affaires et résultat Xilam Animation, comptes ... : Consultez les comptes détaillés de la société Xilam Animation. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/xilam-animation-FR0004034072,FR.html)
+- 1 Communiqué de presse Paris, 27 mars 2025 Résultats annuels 2024 : March 27, 2025 - Le chiffre d’affaires 2024 ressort à 23,5 M€ (-41%) et traduit, comme annoncé, la contraction des 
+- Xilam Animation : Résultats annuels 2024 : March 27, 2025 - Le chiffre d’affaires 2024 ressort à 23,5 M€ (-41%) et traduit, comme annoncé, la contraction des commandes des plateformes… 
+- Xilam Animation : Résultats annuels 2025 : April 2, 2026 - Le chiffre d'affaires catalogue s'élève à 4,1 M€, doublement pénalisé par un marché atone et par un effet de cycle sur les… 
+- Xilam Animation : Résultats annuels 2025 : April 2, 2026 - Le chiffre d’affaires 2025 ressort à 10,4 M€ et traduit le basculement de l’activité, orientée ces dernières années autour de la prestation, vers le segment de la production propriétaire. 

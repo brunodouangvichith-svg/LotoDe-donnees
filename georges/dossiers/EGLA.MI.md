@@ -1,6 +1,6 @@
 # EuroGroup Laminations S.p.A. (EGLA.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 3,100
 - Devise : EUR
-- Capitalisation : 119,475,640
-- PER (prévu) : 36.46971
-- Cours / valeur comptable : 0.308873
+- Capitalisation : 122,322,232
+- PER (prévu) : 37.33863
+- Cours / valeur comptable : 0.31623212
 - Marge nette : -2.8%
 - Marge opérationnelle : 0.1%
 - ROE : -4.8%
@@ -51,17 +51,21 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -0.4% | 7.0% | 8.0% | 24.0% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-19 · Simply Wall St. · European Industrial Stocks Facing China Shock 2.0 Before Any Tariff Reset
 
 ## Recherche web : secteur et parts de marché
 
-- Eurogroup Laminations SpA, EGLA:MIL profile - FT.com : 22 hours ago · Eurogroup Laminations SpA, formerly Euro Group SpA, is an Italy-based holding company. The Company, through its subsidiaries, is engaged in the design, production and distribution of... (https://markets.ft.com/data/equities/tearsheet/profile?s=EGLA:MIL)
-- EuroGroup Laminations S.p.A.: Shareholders Board Members ... : Jan 28, 2008 · Eurogroup Laminations SpA, formerly Euro Group SpA, is an Italy-based holding company. The Company, through its subsidiaries, is engaged in the design, production and distribution of stators and rotors for electric motors and generator (https://www.marketscreener.com/quote/stock/EUROGROUP-LAMINATIONS-S-P-150653353/company/)
-- EuroGroup Laminations - Share Informations for investors : EuroGroup Laminations is the leading developer and producer of the motor core and the first buyer of electrical steel globally by volume. (https://www.eglagroup.com/share-information)
-- EuroGroup Laminations S.p.A. Analysis & Market Share Overview ... : See EuroGroup Laminations S.p.A.s performance during December 2025, analyze EuroGroup Laminations S.p.A. stock status and financial standing, discover EuroGroup Laminations S.p.A.s main competitors, digital footprints and more - Click here (https://www.similarweb.com/company/euro-group.it/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- EuroGroup Laminations - Financial Informations for investors : EuroGroup Laminations is the leading developer and producer of the motor core and the first buyer of electrical steel globally by volume. (https://www.eglagroup.com/financial-information)
+- EuroGroup Laminations S.p.A. 2026 filings — annual reports ... : All 64 regulatory filings released by EuroGroup Laminations S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eurogroup-lam/2026/)
+- EuroGroup Laminations S.p.A. -Annual Report 2025 : Apr 11, 2026 · We hereby submit for your attention the Integrated Annual Report, including the Sustainability Disclosure, of EuroGroup Laminations S.p.A. ("EGLA") as at December 31, 2025. (https://financialfilings.com/filings/eurogroup-lam/annual-report/2026/34097312/)
+- Eurogroup Laminations SpA, EGLA:MIL profile - FT.com : 3 days ago · Eurogroup Laminations SpA (EGLA:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EGLA:MIL)

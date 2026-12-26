@@ -1,6 +1,6 @@
 # Zignago Vetro S.p.A. (ZV.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 2,793
 - Devise : EUR
-- Capitalisation : 570,193,792
-- PER (12 mois) : 16.564104
-- PER (prévu) : 13.767529
-- Cours / valeur comptable : 1.5683419
+- Capitalisation : 571,959,040
+- PER (12 mois) : 16.615385
+- PER (prévu) : 13.810153
+- Cours / valeur comptable : 1.5731974
 - Marge nette : 7.7%
 - Marge opérationnelle : 8.4%
 - ROE : 9.6%
 - Dette / capitaux propres (%) : 65.55
 - Liquidité générale : 1.6
-- Rendement du dividende (%) : 3.44
+- Rendement du dividende (%) : 3.4
 - Bêta : 0.928
 - Plus haut 52 sem. : 8.15
 - Plus bas 52 sem. : 6.03
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 7.6% | 14.0% | 31.5% | 27.2% |
 | Croissance du CA | -2.1% | -12.6% | 10.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 113 | 114 | 109 | 108 |
+| Résultat opérationnel | 6 | 10 | 6 | 15 |
+| Résultat net | 4 | 10 | 6 | 14 |
+| Croissance du CA sur un an | 3.8% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-28 · Simply Wall St. · European Stocks That May Be Trading Below Estimated Value
@@ -66,14 +75,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Zignago Vetro S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Zignago Vetro S.p.A. Conteneurs et emballages en verre (Matériaux de base) - Performances sectorielles ZVB: (https://www.zonebourse.com/cours/action/ZIGNAGO-VETRO-S-P-A-50915765/secteur-valorisation/)
+- Concurrents de ZIGNAGO VETRO SPA - FranceBeauté : Découvrez les entreprises qui peuvent aussi proposer des prestations de Flacon verre, similaires à ZIGNAGO VETRO SPA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.francebeaute.fr/entreprise/zignago-vetro-spa--italie-200074849/concurrents)
+- Zignago Vetro S.p.A. : Comparaison Sectorielle (Conteneurs et ... : Comparaison sectorielle Zignago Vetro S.p.A. Conteneurs et emballages en verre (Matériaux de base) - Performances sectorielles ZV:BIT (https://www.zonebourse.com/cours/action/ZIGNAGO-VETRO-S-P-A-265671/secteur-revisions/)
 - Zignago Vetro S.p.A. : Comparaison Sectorielle (Conteneurs et ... : Comparaison sectorielle Zignago Vetro S.p.A. Conteneurs et emballages en verre (Matériaux de base) - Performances sectorielles ZVB: (https://www.zonebourse.com/cours/action/ZIGNAGO-VETRO-S-P-A-191331021/secteur-consensus/)
-- Concurrents de ZIGNAGO VETRO SPA - FranceBeauté : Concurrents de la société ZIGNAGO VETRO SPA. Contactez-les directement ou demandez-leur un devis. (https://www.francebeaute.fr/entreprise/zignago-vetro-spa--italie-200074849/concurrents)
-- Zignago Vetro S.p.A.: Shareholders Board Members Managers and ... : Mar 21, 2007 · Zignago Vetro SpA is an Italy-based company. The Company operates as a manufacturer and supplier of hallow glass containers. It is engaged in producing glass containers for cosmetics and perfumery, food &beverage, luxury perfumery and  (https://www.marketscreener.com/quote/stock/ZIGNAGO-VETRO-S-P-A-265671/company/)
+- Zignago Vetro - Home : Traded on the Italian Stock Exchange in Milan, in the STAR segment, Zignago Vetro has been at the forefront in the national and international packaging market since the 1950s for its high-quality glass. (https://zignagovetro.com/en/)
 
 ## Recherche web : résultats et perspectives
 
-- Zignago Vetro France : chiffre d'affaires, santé financière ... : 6 days ago · Zignago Vetro France : entreprise de matériaux (verre, céramique, béton), 50,5 M€ de chiffre d'affaires en 2025, en perte (2,18 M€). Bilans 2016-2025. (https://www.lescomptes.com/entreprise/zignago-vetro-france-sas-440797835)
+- Zignago Vetro France : chiffre d'affaires, santé financière ... : Dec 16, 2026 · En bref Une entreprise de matériaux (verre, céramique, béton) en perte et en recul : 50,5 M€ de ventes (−21 %) pour une perte de 2,18 M€. Elle est modérément endettée. Son chiffre d'affaires a reculé de 32 % depuis 2023 (73,9 M€). (https://www.lescomptes.com/entreprise/zignago-vetro-france-sas-440797835)
 - Résultats entreprise ZIGNAGO VETRO, chiffre d'affaires (CA ... : Consultez les données financières de ZIGNAGO VETRO ZV MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gZV/)
-- Zignago Vetro 2026 filings — annual reports & disclosures : All 79 regulatory filings released by Zignago Vetro in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/zignago-vetro/2026/)
-- Société ZIGNAGO VETRO FRANCE SAS : Chiffre d'affaires ... : ZIGNAGO VETRO FRANCE SAS à VIEUX-ROUEN-SUR-BRESLE (76390) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE ... (https://www.pappers.fr/entreprise/zignago-vetro-france-sas-440797835)
+- ZV.IT  Zignago Vetro S.p.A. Financial Statements - WSJSociété ZIGNAGO VETRO FRANCE SAS : Chiffre d'affaires ...Zignago V : Zignago Vetro S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ZV.IT financial statements in full. ZIGNAGO VETRO FRANCE SAS à VIEUX-ROUEN-SUR-BRESLE (76390) : Bilans, statuts, chiffre d'affaires, dirige (https://www.wsj.com/market-data/quotes/IT/XMIL/ZV/financials)
+- Société ZIGNAGO VETRO FRANCE SAS : Chiffre d'affaires ... : ZIGNAGO VETRO FRANCE SAS à VIEUX-ROUEN-SUR-BRESLE (76390) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/zignago-vetro-france-sas-440797835)

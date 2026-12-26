@@ -1,6 +1,6 @@
 # Trøndelag Sparebank (TRSB.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -16,7 +16,7 @@
 - Marge nette : 11.3%
 - Marge opérationnelle : 14.3%
 - ROE : 3.1%
-- Rendement du dividende (%) : 4.76
+- Rendement du dividende (%) : 4.77
 - Bêta : 0.202
 - Plus haut 52 sem. : 119.0
 - Plus bas 52 sem. : 101.0
@@ -45,20 +45,23 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 6.0% | 6.1% | 7.4% | 6.1% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 1 | 24 | 2 | 9 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Trøndelag Sparebank : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Trøndelag Sparebank Banques - Autres (Services Financiers) - Performances sectorielles TRSB: (https://www.zonebourse.com/cours/action/TRONDELAG-SPAREBANK-180244275/secteur-consensus/)
-- Trøndelag Sparebank : Comparaison sectorielle de la santé ... : Comparaison sectorielle Trøndelag Sparebank Banques - Autres (Services Financiers) - Performances sectorielles TRSB: (https://www.zonebourse.com/cours/action/TRONDELAG-SPAREBANK-180244275/secteur-finances/)
-- Trøndelag Sparebank - 2026 Company Profile - Tracxn : Feb 21, 2026 · Trøndelag Sparebank is a public company based in Kyrksaeterora (Norway), founded in 1864. It operates as a Savings bank offering a range of financial services, including personal banking, mortgage lending, and insurance solutions to in (https://tracxn.com/d/companies/trøndelagsparebank/__RslemQpax_DCEdhF6QzIbDjeaYup2UTG5zbVHOTW8Oo)
-- Trøndelag Sparebank: Sectoral Comparison of Valuation (Other ... : Sector comparison Trøndelag Sparebank Other Banks (Financials) - Sector performance TRSB. (https://www.marketscreener.com/quote/stock/TRONDELAG-SPAREBANK-180244275/sector-valuation/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Trøndelag Sparebank 2026 filings — annual reports ... : Jun 6, 2026 · All 162 regulatory filings released by Trøndelag Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/trndelag-sparebank/2026/)
-- Trøndelag Sparebank (OSL:TRSB) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Trøndelag Sparebank (OSL:TRSB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TRSB/revenue/)
 - Trøndelag Sparebank Investor Relations — Annual Reports ... : Dec 31, 2024 · Trøndelag Sparebank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/trndelag-sparebank/)
-- Trøndelag Sparebank: Financial Data Forecasts Estimates and ... : Trøndelag Sparebank: Forcasts, revenue, earnings, analysts expectations, ratios for Trøndelag Sparebank Stock  TRSB  NO0010788268 (https://www.marketscreener.com/quote/stock/TRONDELAG-SPAREBANK-180244275/finances/)
+- TRØNDELAG SPAREBANK financials: NOK annual revenue, profit ... : Full annual financial statements for TRØNDELAG SPAREBANK from its European Single Electronic Format (ESEF) NOK filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history. (https://tools.theinvestlog.com/financials/intl/trondelag-sparebank/)
+- Trøndelag Sparebank (OSL:TRSB) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Trøndelag Sparebank (OSL:TRSB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TRSB/revenue/)

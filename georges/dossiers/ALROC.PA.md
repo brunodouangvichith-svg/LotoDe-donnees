@@ -1,6 +1,6 @@
 # RocTool S.A. (ALROC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 45
 - Devise : EUR
-- Capitalisation : 12,579,801
-- PER (12 mois) : 50.75
-- Cours / valeur comptable : 8.75
+- Capitalisation : 13,509,344
+- PER (12 mois) : 54.500004
+- Cours / valeur comptable : 9.396552
 - Marge nette : -18.8%
 - Marge opérationnelle : -24.6%
 - ROE : -102.8%
@@ -55,16 +55,20 @@ Ratios calculés :
 | ROE | -189.2% | -112.8% | -56.8% | -13.5% |
 | Croissance du CA | -27.8% | -30.6% | -9.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Roctool SA, ALROC:PAR profile - FT.com - Financial Times : Dec 9, 2026 · Roctool SA (ALROC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALROC:PAR)
-- Roctool S.A.: Actionnaires Dirigeants et Profil Société ... : 4 days ago · Le CA par marché se répartit comme suit : automobile (62%), produits de grande consommation (13%), industrie (11%), aéronautique et spatial (7%), produits de beauté (5%), électronique (1%) et ... (https://www.zonebourse.com/cours/action/ROCTOOL-S-A-14912735/societe/)
-- Action Roctool S.A.  Cours ALROC Bourse Euronext Paris ... : Dec 11, 2026 · Le CA par marché se répartit comme suit : automobile (62%), produits de grande consommation (13%), industrie (11%), aéronautique et spatial (7%), produits de beauté (5%), électronique (1%) et... (https://www.zonebourse.com/cours/action/ROCTOOL-S-A-14912735/)
-- Roctool S.A. Research & Ratings  ALROC  Barron's : 4 days ago · Roctool S.A. research and ratings by Barron's. View ALROC revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/alroc/research-ratings?countrycode=fr)
+- Roctool SA, ALROC:PAR profile - FT.com - Financial Times : 2 days ago · Roctool SA (ALROC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALROC:PAR)
+- Action Roctool S.A.  Cours ALROC Bourse Euronext Paris ... : 2 days ago · Le CA par marché se répartit comme suit : automobile (62%), produits de grande consommation (13%), industrie (11%), aéronautique et spatial (7%), produits de beauté (5%), électronique (1%) et... (https://www.zonebourse.com/cours/action/ROCTOOL-S-A-14912735/)
+- Roctool S.A. : Performances sectorielles - Moules industriels : Oct 14, 2026 · Comparaison sectorielle Roctool S.A. Moules industriels (Valeurs industrielles) - Performances sectorielles ALROC:EPA (https://www.zonebourse.com/cours/action/ROCTOOL-S-A-14912735/secteur/)
+- Roctool SA, ALROC:PAR summary - FT.com - Financial TimesRoctool : secteur d’activité, comparables et performances ...Roc : 2 days ago · Latest Roctool SA (ALROC:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Roctool et son secteur Génie industriel : comparaison avec 28 sociétés comparables, perform (https://markets.ft.com/data/equities/tearsheet/summary?s=ALROC:PAR)
 
 ## Recherche web : résultats et perspectives
 
