@@ -47,6 +47,7 @@ jobs:
 
   dossiers:
     needs: liste
+    if: ${{ !cancelled() }}  # une liste en échec ne bloque pas les dossiers : l'ancienne euronext.json reste en place
     runs-on: ubuntu-latest
     timeout-minutes: 45  # le script s'arrête de lui-même après 32 minutes (BUDGET_MIN) pour publier ce qu'il a fait
     strategy:

@@ -27,7 +27,8 @@ if __name__ == "__main__":
     for ex, nom in L.BOURSES.items():
         y, k = total_yahoo(ex), liste["par_bourse"].get(nom, 0)
         md.append(f"| {nom} | {y if y is not None else 'n/d'} | {k} | {f'{k / y:.0%}' if y else 'n/d'} |")
-    md += ["", f"Total retenu : {len(liste['tickers'])} valeurs (liste du {liste['date']}). Euronext annonce environ 1 800 à 1 900 émetteurs, sans détail par place : la liste officielle est la seule référence exacte."]
+    md += ["", "Milan : Yahoo y range des milliers de certificats et produits structurés parmi les « actions », d'où une part très faible ; la liste lit les 2 000 premières lignes par place, triées par capitalisation.",
+           "", f"Total retenu : {len(liste['tickers'])} valeurs (liste du {liste['date']}). Euronext annonce environ 1 800 à 1 900 émetteurs, sans détail par place : la liste officielle est la seule référence exacte."]
     off = officiel()
     if off:
         racines = {t.split(".")[0].upper() for t in liste["tickers"]}
