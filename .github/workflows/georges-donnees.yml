@@ -36,15 +36,18 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r georges/requirements.txt
       - run: python -X utf8 georges/liste_euronext.py
+      - name: Contrôle de couverture (étape 1)
+        run: python -X utf8 georges/couverture_ci.py
       - name: Enregistrer la liste
         env: { BRANCHE: "${{ github.ref_name }}", MESSAGE: "Liste des actions Euronext" }
         run: |
-          git add georges/euronext.json
+          git add georges/euronext.json georges/data/couverture.md
           if git diff --cached --quiet; then echo "Liste inchangée."; exit 0; fi
           eval "$PUBLIER"
 
   dossiers:
     needs: liste
+    if: ${{ !cancelled() }}  # une liste en échec ne bloque pas les dossiers : l'ancienne euronext.json reste en place
     runs-on: ubuntu-latest
     timeout-minutes: 45  # le script s'arrête de lui-même après 32 minutes (BUDGET_MIN) pour publier ce qu'il a fait
     strategy:

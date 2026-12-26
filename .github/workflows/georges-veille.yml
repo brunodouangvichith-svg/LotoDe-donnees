@@ -1,4 +1,4 @@
-name: Georges, tri quotidien du panier
+name: Georges, tri quotidien de toutes les valeurs
 
 # Jours de semaine avant l'ouverture d'Euronext (6 h 30 UTC), et lancement manuel possible.
 on:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   tri:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,6 +24,8 @@ jobs:
       - run: pip install -r georges/requirements.txt
       - name: Tri du panier
         run: python -X utf8 georges/scan_ci.py
+      - name: Pré-signal à règles, toutes les valeurs
+        run: python -X utf8 georges/signaux_ci.py
       - name: Enregistrer le résultat
         run: |
           git add georges/data

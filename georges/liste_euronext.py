@@ -5,6 +5,7 @@ import yfinance as yf
 from yfinance import EquityQuery as Q
 
 BOURSES = {"PAR": "Paris", "AMS": "Amsterdam", "BRU": "Bruxelles", "LIS": "Lisbonne", "MIL": "Milan", "OSL": "Oslo", "ISE": "Dublin"}
+PAGES_MAX = 8  # 2 000 lignes par place : Paris en compte 964, Oslo 460 ; trié par capitalisation décroissante, les sociétés viennent avant les certificats
 CAP_MIN = 10_000_000  # devise locale : écarte les micro-capitalisations, warrants et coquilles
 # Yahoo range dans « actions » des obligations (OLO, FRN, ISIN) et des ETP, et laisse la capitalisation vide à de vraies sociétés (Gjensidige, ageas, Euronext N.V.) :
 DETTE = re.compile(r"%|\bFRN\b|\bOLO\b|PERPETUAL|\bCALL\b|COVERED|\bZC\b|\bSUB\b|\bFX\b|\bMC\b|\d{4}-\d{2}", re.I)
@@ -44,7 +45,7 @@ def liste():
     par = {}
     for ex, nom in BOURSES.items():
         quotes, off = [], 0
-        while True:  # jusqu'au bout : les lignes à capitalisation vide sont à la fin du tri
+        while off < PAGES_MAX * 250:  # jusqu'au bout, mais Milan range ~28 000 certificats dans « actions » : on s'arrête à 2 000 lignes par place
             q = page(ex, off)
             quotes += [x for x in q if garde(x)]
             if len(q) < 250:
