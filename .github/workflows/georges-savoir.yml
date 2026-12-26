@@ -1,0 +1,33 @@
+name: Georges, veille de savoir de Jane
+
+# Chaque dimanche à 7 h UTC : publications récentes sur l'analyse technique et financière, les normes et la réglementation. Lancement manuel possible.
+on:
+  schedule:
+    - cron: "0 7 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georges
+
+jobs:
+  savoir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r georges/requirements.txt
+      - name: Veille de savoir
+        run: python -X utf8 georges/veille_savoir_ci.py
+      - name: Enregistrer la veille
+        run: |
+          git add georges/data/veille_savoir.json georges/data/veille_savoir.md
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Veille de savoir de Jane du $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 12 + 3)); done
