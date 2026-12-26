@@ -1,6 +1,6 @@
 # Orange S.A. (ORA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 121,242
 - Devise : EUR
-- Capitalisation : 45,166,964,736
-- PER (12 mois) : 4.154878
-- PER (prévu) : 15.190156
-- Cours / valeur comptable : 1.4226657
+- Capitalisation : 45,750,276,096
+- PER (12 mois) : 4.25
+- PER (prévu) : 15.386331
+- Cours / valeur comptable : 1.4410388
 - Marge nette : 10.0%
 - Marge opérationnelle : 14.3%
 - ROE : 14.2%
 - Dette / capitaux propres (%) : 161.477
 - Liquidité générale : 0.867
-- Rendement du dividende (%) : 4.49
+- Rendement du dividende (%) : 4.35
 - Bêta : 0.248
 - Plus haut 52 sem. : 18.805
 - Plus bas 52 sem. : 13.515
@@ -57,24 +57,32 @@ Ratios calculés :
 | ROE | 1.8% | 7.4% | 7.7% | 6.8% |
 | Croissance du CA | 0.3% | 1.5% | 1.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 12,191 | 10,853 | 10,095 | 10,550 |
+| Résultat opérationnel | 4,164 | n/d | n/d | n/d |
+| Résultat net | 4,161 | n/d | n/d | n/d |
+| Croissance du CA sur un an | 22.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Investing.com · Orange, Morrison sign final agreements for French data center joint venture
 - 2026-12-18 · Simply Wall St. · How Investors Are Reacting To Orange (ENXTPA:ORA) Branded Calling Deal
 - 2026-11-21 · Simply Wall St. · Orange (ENXTPA:ORA) Stock Still Looks Reasonable Despite New AI Security Launch
 - 2026-10-21 · Barchart · AST SpaceMobile Stock Gets a New Catalyst. Wall Street Sees 93% Upside.
 - 2026-10-19 · TIKR · AST SpaceMobile Gains 5% as Joint European Satellite Spectrum Bid Comes Into Focus
-- 2026-10-18 · Simply Wall St. · Orange (ENXTPA:ORA) Stock May Still Look Cheap Given Its Earnings
 
 ## Recherche web : secteur et parts de marché
 
-- Orange (entreprise) — Wikipédia : Orange est une entreprise française de télécommunications présente dans vingt-six pays. Orange est à l'origine une entreprise de télécommunications britannique devenue en 1999 la filiale de Mannesmann. En 2000, elle est rachetée par France Télécom, e (https://fr.wikipedia.org/wiki/Orange_(entreprise))
-- Orange : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Orange – Analyse du groupe et chiffres clés L'organisation du groupe et les caractéristiques de ses principales divisions L'analyse du marché mondial et sa segmentation Les forces et faiblesses du groupe par rapport à ses principaux co (https://www.xerfi.com/presentationetude/orange-etude-groupe_ent30)
+- Orange (entreprise) — Wikipédia : Revente en gros de services de communications électroniques fixes ou mobiles à des clients opérateurs qualifiés d’opérateurs alternatifs (via l'entité Orange Wholesale France). Orange est une entreprise française de télécommunications présente dans v (https://fr.wikipedia.org/wiki/Orange_(entreprise))
 - Orange Competitors: Market Share & Financial Comparison ... : Nov 30, 2026 · Orange's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Orange (ORAN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each peer' (https://csimarket.com/stocks/ORAN-Competitors)
 - Top Orange Competitors and Alternatives  Craft.co : Orange's main competitors include Verizon, Verizon Wireless, Vodafone, Telefonica, Deutsche Telekom and BT Group. Compare Orange to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/orange/competitors)
+- Orange (ORA) Comparaison des Concurrents Déclarés ... : Orange (ORA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/orange-ORA/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Information financière et extra-financière  Orange : Sep 30, 2026 · Consultez l'Information Financière Orange : téléchargez rapports annuels, résultats trimestriels, performance ESG et publications réglementaires. (https://www.orange.com/fr/finance/information-financiere-et-extra-financiere)
-- Comptes et résultats Orange : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Orange : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/orange-FR0000133308-comptes.html)
-- Résultats annuels 2025  Orange : Feb 18, 2026 · Accédez aux Résultats Annuels Orange 2025 : performances financières, réalisations stratégiques et perspectives. Rejoignez investisseurs et analystes. (https://www.orange.com/fr/evenements/resultats-annuels-2025)
-- Résultats entreprise ORANGE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ORANGE ORA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPORA/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

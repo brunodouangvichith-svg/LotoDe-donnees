@@ -1,6 +1,6 @@
 # VNE S.p.A. (VNE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -51,20 +51,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 3.9% | 1.9% | -7.1% | 0.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- VNE SpA (VNE) Comparaison des Pairs et Actions Similaires  ADVFN : Sep 27, 2026 · VNE SpA (VNE) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/VNE/comparaison-des-pairs)
 - VNE S.p.A. : Comparaison Sectorielle (Paiements et ... : Comparaison sectorielle VNE S.p.A. Paiements et transactions (Valeurs industrielles) - Performances sectorielles VNE:BIT (https://www.zonebourse.com/cours/action/VNE-S-P-A-157568608/secteur-consensus/)
-- VNE S.p.A. : Performances sectorielles - Paiements et ... : Agenda Secteur Dérivés Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Notations sectorielles Consensus sectoriel Révisions sectorielles ... (https://www.zonebourse.com/cours/action/VNE-S-P-A-157568608/secteur/)
-- VNE SPA Company Profile  SERAVEZZA, LUCCA, Italy ... : Find company research, competitor information, contact details & financial data for VNE SPA of SERAVEZZA, LUCCA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.vne_spa.19a16363f42eef281b2c43270382ff69.html)
+- VNE SpA (VNE) Comparaison des Pairs et Actions Similaires  ADVFN : Sep 27, 2026 · VNE SpA (VNE) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/VNE/comparaison-des-pairs)
+- VNE S.p.A. : Performances sectorielles - Paiements et ... : Comparaison sectorielle VNE S.p.A. Paiements et transactions (Valeurs industrielles) - Performances sectorielles VNE:BIT (https://www.zonebourse.com/cours/action/VNE-S-P-A-157568608/secteur/)
+- VNE S.p.A.: Financial Data Forecasts Estimates and ... : Dec 11, 2026 · VNE S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for VNE S.p.A. Stock  VNE  IT0005556110 (https://www.marketscreener.com/quote/stock/VNE-S-P-A-157568608/finances/)
 
 ## Recherche web : résultats et perspectives
 
 - VNE S.p.A. publie ses résultats annuels pour l'exercice clos ... : May 15, 2026 · Le chiffre d'affaires s'est établi à 19,88 millions d'euros, comparativement aux 15,45 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/vne-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adddc88f622)
-- Résultats entreprise VNE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VNE VNE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gVNE/)
-- VNE S.p.A.: Financial Data Forecasts Estimates and ... : Dec 11, 2026 · VNE S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for VNE S.p.A. Stock  VNE  IT0005556110 (https://www.marketscreener.com/quote/stock/VNE-S-P-A-157568608/finances/)
+- Investor - VNE S.p.A. : Il raggiungimento o il superamento delle soglie del 5%, 10%, 15%, 20%, 25%, 30%, 50%, 66,6% e 90% del capitale sociale, nonché la riduzione al di sotto delle soglie anzidette, costituiscono, ai sensi del Regolamento Emittenti Euronext Growth Milan, u (https://www.vne.it/investor/)
 - Investitori  Informazioni Finanziarie e Governance VNE : Scopri l’area Investitori di VNE: dati economici, bilanci e informazioni sulla governance aziendale. Trasparenza e affidabilità per gli stakeholder. (https://www.vne.it/it/investitori/)
+- VNE - TSSE VNE (VOS NUITS ETOILEES) - TSSE (TECHNIQUE ... : Mar 1, 2012 · Les déclarations de comptes de VNE - TSSE VNE (VOS NUITS ETOILEES) - TSSE (TECHNIQUE SECURITE SPECTACLES EVENEMENTIEL) nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à  (https://www.pappers.fr/entreprise/vne-tsse-vne-vos-nuits-etoilees-tsse-technique-securite-spectacles-evenementiel-750349508)

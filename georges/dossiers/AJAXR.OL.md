@@ -1,6 +1,6 @@
 # Ajax Resources Plc (AJAXR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -52,20 +52,24 @@ Ratios calculés :
 | ROE | -20.1% | -60.0% | n/d |
 | Croissance du CA | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Ajax Resources Plc (AQSE:AJAX) - Natural resources investment : Aug 10, 2026 · The Company targets projects with historical production, unexploited resources, and significant exploration upside in established mining jurisdictions including Argentina, Brazil, and Chile. (https://www.ajaxresources.com/)
-- Ajax Resources Plc (AJAXR) PER - Investing.com : Oct 31, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Ajax Resources Plc car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:AJAXR/explorer/pe_ltm)
-- Ajax Resources PLC (AJAX) - Aquis Stock Exchange : 21 hours ago · Ajax Resources PLC is a UK-listed natural resources investment and development company focused on building a diversified portfolio of precious, base and strategic metals assets across South America. (https://www.aquis.eu/companies/AJAX)
-- AFC Ajax NV (AJAX) Comparaison des Concurrents Déclarés ... : Sep 27, 2026 · AFC Ajax NV (AJAX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/afc-ajax-nv-AJAX/concurrents)
+- Ajax Resources — Second only to Achilles - Edison Group : April 29, 2026 - Although until recently a SPAC listed on the Main Market of the LSE, Ajax has wasted no time in becoming a natural resources… 
+- Ajax Resources Plc: Shareholders Board Members Managers and Company Profile  GB00BLNBD412  MarketScreener : Ajax Resources Plc is a United Kingdom-based natural resources investment company. 
+- Ajax Resources Plc (AQSE:AJAX) - Natural resources investment : October 15, 2026 - Ajax Resources Plc is a UK-listed natural resources investment company focused on building a portfolio of high-potential… 
+- Ajax Resources Plc - Edison Group : September 26, 2025 - Ajax Resources acquires and develops assets with historical production, unexploited reserves and exploration upside. 
 
 ## Recherche web : résultats et perspectives
 
-- Documents & Presentations - Ajax Resources plc : Oct 15, 2026 · Access shareholder documents for Ajax Resources Plc, including our financial results, reports, constitutional documents and circulars. (https://www.ajaxresources.com/investors/documents-presentations/)
-- AJAX RESOURCES PLC ANNUAL REPORT AND CONSOLIDATED FINANCIAL ... : Jul 5, 2026 · Ajax Resources Plc is a natural resources company focused on the acquisition, exploration and development of high-quality base and precious metals projects, with a primary geographic focus on South America. (https://www.rns-pdf.londonstockexchange.com/rns/1316L_1-2026-7-5.pdf)
-- AJAX RESOURCES PLC 2026 filings — annual reports ... : All 88 regulatory filings released by AJAX RESOURCES PLC in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ajax-resources-plc/2026/)
-- Ajax Resources PLC - Final Results for the year to 28 ... : Jun 7, 2026 · Ajax AQSE: AJAX the natural resources investment company, is pleased to publish its audited financial statements and annual report for the year to 28 February 2026 (the "Annual Report"). A copy of the Annual Report will shortly be avail (https://www.aquis.eu/stock-exchange/announcements/5809712)
+- REG - Ajax Resources PLC - Final Results for the year to 28 February 2026 — TradingView News : July 6, 2026 - Ajax AQSE: AJAX the natural resources investment company, is pleased to publish its audited financial statements and annual report for… 
+- AJAX RESOURCES PLC 2026 filings — annual reports & disclosures  FinancialFilings : All 91 regulatory filings released by AJAX RESOURCES PLC in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices… 
+- Ajax Resources Plc (AJAX.AQ) Stock Price, News, Quote & History - Yahoo Finance : Find the latest Ajax Resources Plc (AJAX.AQ) stock quote, history, news and other vital information to help you with your stock trading and investing. 
+- Ajax Resources Income Statement (AJAXA) - Investing.com UK : January 13, 2026 - Review AJAXA diluted EPS and profitability over the last four annual or quarterly periods. 

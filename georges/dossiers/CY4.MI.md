@@ -1,6 +1,6 @@
 # Cy4gate S.p.A. (CY4.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 526
 - Devise : EUR
-- Capitalisation : 343,121,984
-- PER (prévu) : 80.72676
-- Cours / valeur comptable : 3.841574
+- Capitalisation : 358,844,576
+- PER (prévu) : 84.425835
+- Cours / valeur comptable : 4.017603
 - Marge nette : -2.8%
 - Marge opérationnelle : 3.8%
 - ROE : -0.1%
@@ -19,7 +19,7 @@
 - Liquidité générale : 1.239
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.646
-- Plus haut 52 sem. : 15.18
+- Plus haut 52 sem. : 15.56
 - Plus bas 52 sem. : 6.68
 
 ## Activité (Yahoo Finance)
@@ -56,14 +56,26 @@ Ratios calculés :
 | ROE | -11.2% | -7.5% | -8.2% | 2.0% |
 | Croissance du CA | n/d | n/d | 23.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 95 | n/d | 39 | n/d |
+| Résultat opérationnel | -7 | 9 | 2 | 6 |
+| Résultat net | -0 | -1 | -2 | -1 |
+| Croissance du CA sur un an | 46.5% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · DroneShield Stock And 2 Defense AI Plays Backed By Rising Military Software Demand
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements and Periodic Reports – Cy4gate : Jun 30, 2024 · Financial Statements and Periodic Reports Cy4gate  Investor Relations  Financial Statements and Periodic Reports (https://www.cy4gate.com/en/investor-relations/financial-statements-and-periodic-reports/)
+- Bilanci e relazioni periodiche – Cy4gate : Jun 30, 2024 · Bilanci e relazioni periodiche Cy4gate  Investor Relations  Bilanci e relazioni periodiche Anno 2026 (https://www.cy4gate.com/investor-relations/bilanci-e-relazioni-periodiche/)
+- CY4GATE S.p.A. 2026 filings — annual reports & disclosures : All 103 regulatory filings released by CY4GATE S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cy4gate-spa/2026/)
+- Cy4gate - Annual Reports - CompaniesMarketCap.com : CY4GATE S.p.A. is an Italian cyber intelligence and cybersecurity company. It makes software that helps armed forces, police and prosecutors gather and analyze intelligence. It also sells cybersecurity products and services to companies. (https://companiesmarketcap.com/cy4gate/annual-reports/)

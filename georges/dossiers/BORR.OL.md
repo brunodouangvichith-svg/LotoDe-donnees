@@ -1,6 +1,6 @@
 # Borr Drilling Limited (BORR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Bermuda
 - Effectif : 2,030
 - Devise : NOK
-- Capitalisation : 15,570,605,056
-- PER (prévu) : 14.512143
-- Cours / valeur comptable : 1.7823539
+- Capitalisation : 15,150,198,784
+- PER (prévu) : 14.120316
+- Cours / valeur comptable : 1.7342304
 - Marge nette : -31.0%
 - Marge opérationnelle : 14.8%
 - ROE : -30.0%
@@ -55,21 +55,35 @@ Ratios calculés :
 | ROE | 3.7% | 8.3% | 2.2% | -32.6% |
 | Croissance du CA | 1.0% | 31.0% | 73.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 263 | 232 | 247 | 259 |
+| Résultat opérationnel | 35 | 0 | 46 | 67 |
+| Résultat net | -39 | -241 | -29 | -1 |
+| Croissance du CA sur un an | -5.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Trefis · Can Transocean's Free Cash Flow Survive the Valaris Deal?
 - 2026-12-19 · Simply Wall St. · What Borr Drilling (BORR) Doubters Overlooked
 - 2026-12-13 · Insider Monkey · 5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick
 - 2026-12-11 · Simply Wall St. · Borr Drilling (BORR) Stock Still Looks Rich Despite Flat 2027 EBITDA Guidance
 - 2026-12-06 · Simply Wall St. · Should Rig Loss And Contract Wins Require Action From Borr Drilling (BORR) Investors?
-- 2026-12-05 · Motley Fool · Borr Drilling: 3 Key Takeaways for Long-Term Investors
 
 ## Recherche web : secteur et parts de marché
 
 - Borr Drilling — Wikipédia : Spécialisée dans les plates-formes de forage offshore, elle est côté à la bourse d'Oslo le 30 août 2017 et entre à la bourse de New-York le 31 juillet 2019 1. Elle dispose, en date du 30 juin 2026, de 29 plates-formes autoélévatrices modernes toutes  (https://fr.wikipedia.org/wiki/Borr_Drilling)
-- Top Borr Drilling (BORR) Competitors 2026  MarketBeat $BORR : 1 day ago · Borr Drilling's main competitors and comparable companies include Nabors Industries (NBR), Noble (NE), NOV (NOV), Transocean (RIG), and Seadrill (SDRL). Companies are selected based on similarities in market, industry, and size. These com (https://www.marketbeat.com/stocks/NYSE/BORR/competitors-and-alternatives/)
-- Borr Drilling Limited Market share relative to its ... : Nov 20, 2026 · Borr Drilling Limited's Q4 2025 quarter and 12 months market share, relative to the BORR's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=BORR)
-- Borr Drilling Limited, BORR:NYQ profile - FT.com : 22 hours ago · Borr Drilling Limited is a Bermuda-based international drilling contractor. The Company provides services focused on the shallow-water segment to the offshore oil and gas industry worldwide. (https://markets.ft.com/data/equities/tearsheet/profile?s=BORR:NYQ)
+- Borr Drilling Limited Competitors: Market Share & Financial ... : Dec 19, 2026 · A competitive positioning analysis and financial ratio benchmarking of Borr Drilling Limited (BORR) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each peer's market c (https://csimarket.com/stocks/BORR-Competitors)
+- Top Borr Drilling (BORR) Competitors 2026  MarketBeat $BORR : 2 days ago · BORR vs. NBR, NE, NOV, RIG, and SDRL Should you buy Borr Drilling stock or one of its competitors? Borr Drilling's main competitors and comparable companies include Nabors Industries (NBR), Noble (NE), NOV (NOV), Transocean (RIG), and Se (https://www.marketbeat.com/stocks/NYSE/BORR/competitors-and-alternatives/)
+- Borr Drilling Ltd - Competitors/Peers Analysis : 5 days ago · Borr Drilling Ltd quarterly results: revenue, profit, and P&L – 13 quarter history (https://us.trendlyne.com/us/fundamentals/peer-group/1403047/BORR/borr-drilling-ltd/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- États Financiers de BORR : Chiffre d’Affaires et Bénéfices… : Le chiffre d’affaires de Borr Drilling est passé de 100 k$ sur l’exercice 2017 à 1,0 Md$ sur l’exercice 2025, soit une croissance d’environ 217,0 % par an. Sur l’exercice 2025, le bénéfice net s’est établi à 45 M$, pour une marge nette de 4,4 % ; sa  (https://boursefaucon.com/actions/borr/etats-financiers/)
+- Résultats entreprise BORR DRILG, chiffre d'affaires (CA) et ... : Consultez les données financières de BORR DRILG BORR NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/BORR/)
+- Borr Drilling Ltd. (via Public) / Annual Report for Fiscal ... : Mar 25, 2025 · We are an offshore shallow-water drilling contractor providing worldwide offshore drilling services to the oil and gas industry. (https://ebs.publicnow.com/view/6C6A5FF8286AEC5E30251F49C8E9C5ABA6306CFE)
+- Borr Drilling Limited 20-F 2024 : The offshore drilling industry and jack-up drilling market historically has been highly cyclical, with periods of low demand and/or over-supply that could result in adverse effects on our business. (https://api.borrdrilling.com/wp-content/uploads/2025/03/Annual-report-2024.pdf)

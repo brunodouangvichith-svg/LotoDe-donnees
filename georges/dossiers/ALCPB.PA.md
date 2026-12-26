@@ -1,6 +1,6 @@
 # Capital B (ALCPB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 106
 - Devise : EUR
-- Capitalisation : 112,374,792
-- PER (prévu) : -24.166668
-- Cours / valeur comptable : 1.0041552
+- Capitalisation : 123,166,640
+- PER (prévu) : -26.4875
+- Cours / valeur comptable : 1.1005886
 - Marge nette : 0.0%
 - Marge opérationnelle : -80.0%
 - ROE : -186.5%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -56.9% | 11.1% | -285.3% | -18.8% |
 | Croissance du CA | -19.2% | -32.1% | -4.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-28 · BeInCrypto · Capital B Just Bought More Bitcoin Below Cost. Its Treasury Is Still €50.8 Million Underwater
@@ -67,13 +71,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Capital B (ALCPB) Comparaison des Concurrents Déclarés ... : Capital B (ALCPB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/capital-b-ALCPB/concurrents)
-- Capital B : secteur d’activité, comparables et performances ...Capital B (ALCPB.PA) Stock Price, News, Quote & History . : Capital B et son secteur Médias : comparaison avec 54 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Find the latest Capital B (ALCPB.PA) stock quote, history, news and other vital information to help yo (https://www.abcbourse.com/marches/secteur/ALCPBp)
-- Capital B (ALCPB.PA) Stock Price, News, Quote & History ... : Find the latest Capital B (ALCPB.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALCPB.PA/?fr=sycsrp_catchall)
-- Action Capital B  Cours ALCPB Bourse Euronext Paris - Zonebourse : 4 days ago · Capital B: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Capital B  ALCPB  FR0014019Y19  Euronext Paris (https://www.zonebourse.com/cours/action/CAPITAL-B-8165306/)
+- Capital B : secteur d’activité, comparables et performances ...Les principaux concurrents de BNP Paribas - Capitalmaison : Capital B et son secteur Médias : comparaison avec 55 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Aug 24, 2026 · La stratégie bancaire des principaux concurrents de BNP Paribas s’articule autour de pl (https://www.abcbourse.com/marches/secteur/ALCPBp)
+- Les principaux concurrents de BNP Paribas - Capitalmaison : Aug 24, 2026 · La stratégie bancaire des principaux concurrents de BNP Paribas s’articule autour de plusieurs axes pour renforcer leur positionnement sur le marché et accroître leur compétitivité. (https://capitalmaison.fr/archives/2113)
+- Capital B (FR0014019Y19) : cours, analyse, consensus des ... : 2 days ago · Cours de l'action Capital B (FR0014019Y19), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/capital-b-FR0014019Y19.html)
 
 ## Recherche web : résultats et perspectives
 
 - Capital B : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Capital B : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/capital-b-FR0014019Y19-comptes.html)
-- Capital B - Rapports annuels - CompaniesMarketCap.com : Capital B S.A. est une société française basée à Puteaux, près de Paris, dont le bitcoin est le principal actif de trésorerie. Elle l'achète avec des fonds levés en actions et en obligations. (https://companiesmarketcap.com/fr/capital-b/rapports-annuels/)
 - CAPITAL B : Capital B publie ses résultats annuels 2025 : Apr 30, 2026 · Le total du chiffre d'affaires (CA) consolidé du Groupe s'élève à 11,2 m€ contre 13,9 m€ au titre de l'exercice précédent sur la même période, soit une diminution de 19 % par rapport à 2024,... (https://www.boursorama.com/bourse/actualites/capital-b-capital-b-publie-ses-resultats-annuels-2025-d4df5508168ee93f09e5df33ba4a5117)
-- Résultats entreprise CAPITAL B, chiffre d'affaires (CA) et ... : Consultez les données financières de CAPITAL B BC70 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTBC70/)
+- Capital B - Rapports annuels - CompaniesMarketCap.com : Capital B S.A. est une société française basée à Puteaux, près de Paris, dont le bitcoin est le principal actif de trésorerie. Elle l'achète avec des fonds levés en actions et en obligations. (https://companiesmarketcap.com/fr/capital-b/rapports-annuels/)
+- Capital B publie ses résultats pour le premier semestre 2026 : Le total du chiffre d’affaires (CA) consolidé du Groupe s’élève à 5,8 m€ contre 5,6 m€ au titre du premier semestre 2025, soit une augmentation de 3,5 % par rapport au premier semestre 2025. (https://cptlb.com/wp-content/uploads/2026/10/ODqEacklkp/20261015-Capital-B-CP-15-octobre-2026-FR-FINAL.pdf)

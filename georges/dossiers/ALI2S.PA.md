@@ -1,6 +1,6 @@
 # i2S SA (ALI2S.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,7 +17,7 @@
 - ROE : 6.5%
 - Dette / capitaux propres (%) : 8.84
 - Liquidité générale : 2.078
-- Rendement du dividende (%) : 1.76
+- Rendement du dividende (%) : 1.75
 - Bêta : 0.131
 - Plus haut 52 sem. : 7.0
 - Plus bas 52 sem. : 5.7
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 5.0% | 1.0% | 7.5% | 39.8% |
 | Croissance du CA | -7.3% | 4.7% | 4.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -65,7 +69,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats I2S : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'I2S : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/i2s-FR0005854700-comptes.html)
+- Comptes et résultats I2S : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'I2S : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/i2s-FR0005854700-comptes.html)
 - i2S 2026 filings — annual reports & disclosures : All 9 regulatory filings released by i2S in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/i2s/2026/)
-- Chiffre d’Affaires 2025 à 16,9 M€ (-6% vs 2024 ) Maintien ... : Au cours de l'exercice 2025, les ventes des produits commercialisés sous marque i2S (Digibook, Twiga, Orphie) ont représenté 83% du chiffre d'affaires du Groupe, contre 17% pour les produits sur mesure. (https://i2s.fr/wp-content/uploads/2026/01/01-i2S-CP-CA-2025-Final.pdf)
-- Résultats entreprise I2S, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de I2S ALI2S Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rEPALI2S/)
+- Société I2S (315387688) : Chiffre d'affaires, statuts ... : I2S à PESSAC (33600) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/i2s-315387688)
+- i2s.fr : Grâce à un deuxième trimestre au-delà des attentes (+22,5%), I2S Innovative Imaging Solutions clôture un premier semestre 2026 sur une dynamique prometteuse, avec une progression de +12% de son chiffre d’affaires global (+20% à l’Export). (https://i2s.fr/wp-content/uploads/2026/11/05-i2S-CP-Resultats-S1-2026-Final.pdf)

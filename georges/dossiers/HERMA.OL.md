@@ -1,6 +1,6 @@
 # Hermana Holding ASA (HERMA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,7 +8,7 @@
 - Industrie : Asset Management
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 206,147,760
+- Capitalisation : 222,639,584
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Rendement du dividende (%) : 0.0
@@ -47,20 +47,25 @@ Ratios calculés :
 | ROE | -12.0% | 1.4% | n/d | 86.6% |
 | Croissance du CA | -69.2% | -62.1% | -88.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 0 | 0 | 0 |
+| Résultat opérationnel | -2 | -1 | -1 | -1 |
+| Résultat net | -0 | -2 | -4 | -8 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Hermana Holding ASA : Performances sectorielles - Sociétés ... : Comparaison sectorielle Hermana Holding ASA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles HERMA: (https://www.zonebourse.com/cours/action/HERMANA-HOLDING-ASA-171239408/secteur/)
-- HERMANA HOLDING ASA (HERMA) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à HERMANA HOLDING ASA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de... (https://fr.investing.com/pro/XOSL:HERMA/explorer/marketcap)
-- Hermana Holding Asa (OB:HERMA) Market Cap - Investing.com : 22 hours ago · Hermana Holding Asa (OB:HERMA) Market Cap as of today is 204.6 M. Compare the current Market Cap against historical performance and benchmark the HERMA Market Cap against competitors. (https://www.investing.com/pro/OB:HERMA/explorer/marketcap)
-- Home - Hermana : Hermana Holding is a listed company with a pragmatic approach to investing in equity, royalties and other opportunities that generate a competitive financial return (https://hermanaholding.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Hermana : From 2026, financial reporting is half-yearly instead of quarterly. Hermana © 2024-2026. All Rights Reserved  Privacy Policy  Terms and Conditions. (https://hermanaholding.com/financial-reports/)
 - Hermana Holding 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Hermana Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hermana-holding/2026/)
 - The investment and royalty company Hermana Holding ASA ... : Feb 12, 2026 · Hermana Holding ASA (‘Hermana’) delivered strong cash flow in 2025, has a solid financial position and is evaluating further investments... (https://live.euronext.com/en/products/equities/company-news/2026-02-12-investment-and-royalty-company-hermana-holding-asa)
-- Hermana Holding 2025 filings — annual reports & disclosures : All 45 regulatory filings released by Hermana Holding in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/hermana-holding/2025/)
+- Annual Report 2025 – Hermana Holding ASA : Hermana Holding ASA (“Hermana”, “the Group”) is an investment and royalty company based in Oslo and listed on the Oslo Stock Exchange since June 2024. (https://hermana.wrep.it/annual-report-2025)

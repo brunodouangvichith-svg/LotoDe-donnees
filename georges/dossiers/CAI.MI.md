@@ -1,6 +1,6 @@
 # Cairo Communication S.p.A. (CAI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 3,652
 - Devise : EUR
-- Capitalisation : 265,547,904
-- PER (12 mois) : 8.84
-- PER (prévu) : 8.890141
-- Cours / valeur comptable : 0.47814798
+- Capitalisation : 270,354,208
+- PER (12 mois) : 9.0
+- PER (prévu) : 9.051047
+- Cours / valeur comptable : 0.48680222
 - Marge nette : 2.9%
 - Marge opérationnelle : 8.2%
 - ROE : 5.6%
 - Dette / capitaux propres (%) : 20.234
 - Liquidité générale : 1.197
-- Rendement du dividende (%) : 8.57
+- Rendement du dividende (%) : 8.0
 - Bêta : 0.656
 - Plus haut 52 sem. : 2.88
 - Plus bas 52 sem. : 2.01
@@ -57,24 +57,33 @@ Ratios calculés :
 | ROE | 7.0% | 7.9% | 7.0% | 6.1% |
 | Croissance du CA | n/d | n/d | -1.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 218 | 529 | n/d | n/d |
+| Résultat opérationnel | 8 | 28 | -3 | 57 |
+| Résultat net | -10 | 20 | -3 | 23 |
+| Croissance du CA sur un an | -7.5% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Cairo Communication - Wikipedia : In 2016 Cairo Communication acquired RCS MediaGroup by offering to buy the shares from the public market, which was more favor than the offer from the rival consortium. (https://en.wikipedia.org/wiki/Cairo_Communication)
-- Comunicati Stampa Investor Relations  cairocommunication.it : Mar 31, 2026 · For the storage and filing of Regulated Disclosures, Cairo Communication S.p.A. uses the centralized storage mechanism eMarket STORAGE (www.emarketstorage.com) run by Spafid Connect Spa headquartered in Milan, Foro Buonaparte 10. (https://www.cairocommunication.it/en/comunicati-stampa-investor)
-- Cairo Communication S.p.A. (CAI.MI) - Yahoo Finance : Cairo Communication S.p.A. operates as a communication company in Italy and Spain. The company operates through the Magazine Publishing Cairo Editore; Advertising; TV Publishing La7 and... (https://finance.yahoo.com/quote/CAI.MI/?fr=sycsrp_catchall)
-- Cairo Communication S.p.A. Capitalisation - Investing.com : Feb 25, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à Cairo Communication S.p.A. car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu... (https://fr.investing.com/pro/DB:CI1A/explorer/marketcap)
+- Cairo Communication S.p.A.: Shareholders Board Members Managers and Company Profile  IT0004329733  MarketScreener : Cairo Communication SpA is an Italy based company operating in the media, publishing, television, and advertising industries. 
+- Cairo Communication - 4341 Competitors and Alternatives - Tracxn : February 12, 2024 - Cairo Communication ranks 150th among 4924 competitors. Competitors include Primedia Group, Omnicom Group and Screenvision Media 
+- Cairo Communication SpA Fundamental Company Report Including Financial, SWOT, Competitors and Industry Analysis : This provides our Clients with a clear understanding of Cairo Communication SpA position in the Media Industry. 
+- Cairo Communication - 2026 Company Profile, Team & Competitors - Tracxn : September 1, 2026 - Its top competitors include companies like Sandbox, Entravision Communications and AutoWeb. 
 
 ## Recherche web : résultats et perspectives
 
 - Cairo Communication SpA (CAI.MI) Annual Report : Nov 20, 2026 · Cairo Communication SpA (CAI.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/cai-mi/annual-report/)
+- Données financières Cairo Communication S.p.A. (CAI.MI) : Consultez les données financières de Cairo Communication S.p.A. (CAI.MI) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/cai-cairo-communication/finances)
 - Résultats entreprise CAIRO COMMUNICAT, chiffre d'affaires (CA ... : Consultez les données financières de CAIRO COMMUNICAT CAI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gCAI/)
-- Cairo Communication - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports financiers Rapports de durabilité Rapports ESG (https://companiesmarketcap.com/fr/cairo-communication/rapports-annuels/)
-- Cairo Communication Investor Relations — Annual Reports ... : Dec 31, 2024 · Cairo Communication investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/cairo-communication/)
+- CAI.IT  Cairo Communication S.p.A. Financial Statements - WSJ : Cairo Communication S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CAI.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/CAI/financials)

@@ -1,6 +1,6 @@
 # PPI Public Property Invest AB (publ) (PUBLI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Sweden
 - Effectif : 28
 - Devise : NOK
-- Capitalisation : 17,706,409,984
-- PER (12 mois) : 46.0
-- PER (prévu) : 10.554513
-- Cours / valeur comptable : 0.8131877
+- Capitalisation : 18,187,563,008
+- PER (12 mois) : 47.25
+- PER (prévu) : 10.841321
+- Cours / valeur comptable : 0.83528525
 - Marge nette : 10.8%
 - Marge opérationnelle : 0.0%
 - ROE : 2.4%
 - Dette / capitaux propres (%) : 153.577
 - Liquidité générale : 0.584
-- Rendement du dividende (%) : 4.34
+- Rendement du dividende (%) : 4.2
 - Plus haut 52 sem. : 24.65
 - Plus bas 52 sem. : 15.2
 
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 2.4% | 0.2% | -31.6% | -16.6% |
 | Croissance du CA | n/d | n/d | 9.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | n/d | 363 |
+| Résultat opérationnel | 691 | 654 | 610 | 272 |
+| Résultat net | -4 | -59 | 291 | 70 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-28 · Simply Wall St. · PPI Public Property Invest (OM:PUBLI) Q3 Results Revive Cash Flow Questions
@@ -65,14 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- PPI Public Property Invest AB (publ) (XFRA:6SO) Market Cap : 1 day ago · PPI Public Property Invest AB (publ) (XFRA:6SO) Market Cap as of today is 1.61 B. Compare the current Market Cap against historical performance and benchmark the 6SO Market Cap against competitors. (https://www.investing.com/pro/XFRA:6SO/explorer/marketcap)
+- PPI Public Property Invest AB (publ) (XFRA:6SO) Market Cap : 1 day ago · We've identified the following companies as similar to PPI Public Property Invest AB (publ) because they operate in a related industry or sector. (https://www.investing.com/pro/XFRA:6SO/explorer/marketcap)
 - Q2 Interim report 2026 - public property invest : This is the first interim report prepared by PPI Public Property Invest AB (publ). All comparative figures have been restated into SEK, and restated historical figures are available on the Group's website. (https://www.publicproperty.se/en/wp-content/uploads/sites/2/2026/05/ppi-ab-q2-interim-report-2026.pdf)
-- Ppi Public Property Invest AB (PUBLI) Capitalisation : May 22, 2026 · Le Capitalisation actuel de Ppi Public Property Invest AB est de 18,441 B. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de PUBLI à ses concurrents. (https://fr.investing.com/pro/OM:PUBLI/explorer/marketcap)
-- Ppi Public Property Invest publ AB, PUBLI:STO profile - FT.com : 1 day ago · Ppi Public Property Invest publ AB (PUBLI:STO) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PUBLI:STO)
+- Ppi Public Property Invest AB (PUBLI) Capitalisation : May 22, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Ppi Public Property Invest AB car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/OM:PUBLI/explorer/marketcap)
+- Ppi Public Property Invest publ AB, PUBLI:OSL profile - FT.com : 3 days ago · Ppi Public Property Invest publ AB (PUBLI:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PUBLI:OSL)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report 2025 – Public Property Invest : Dec 31, 2025 · The board of directors of Public Property Invest ASA (the "Company") has adopted the annual accounts and annual report for 2025. The annual accounts and annual report for 2025 are attached to this release as PDF and European Single Ele (https://www.publicproperty.se/en/annual-report-2025/)
-- Ppi Public Property Invest AB (PUBLI) - Investing.com : Get the latest Ppi Public Property Invest AB earnings report, revenues and EPS as well as upcoming PUBLI earnings dates. (https://www.investing.com/equities/ppi-public-property-invest-ab-earnings)
-- For investors – Public Property Invest : Dec 2, 2026 · Change in number of shares and votes in PPI Public Property Invest AB (publ) November 27, 2026 · Non-regulatory (https://www.publicproperty.se/en/for-investors/)
+- Ppi Public Property Invest AB (PUBLI) - Investing.com : On this page, you can find detailed information about Ppi Public Property Invest AB earnings and financial performance, including the latest Ppi Public Property Invest AB... (https://www.investing.com/equities/ppi-public-property-invest-ab-earnings)
 - PUBLI.SE  PPI Public Property Invest AB Financial Statements ... : PPI Public Property Invest AB balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View PUBLI.SE financial statements in full. (https://www.wsj.com/market-data/quotes/SE/PUBLI/financials)
+- For investors – Public Property Invest : Dec 2, 2026 · Public Property Invest also aims to be a leading consolidator and to pursue an opportunistic growth strategy focused on value creating transactions. The Group has an experienced and professional organisation with expertise across the en (https://www.publicproperty.se/en/for-investors/)

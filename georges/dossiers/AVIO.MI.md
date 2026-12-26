@@ -1,6 +1,6 @@
 # Avio S.p.A. (AVIO.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 1,643
 - Devise : EUR
-- Capitalisation : 2,059,768,064
-- PER (12 mois) : 87.6875
-- PER (prévu) : 133.133
-- Cours / valeur comptable : 2.7701724
+- Capitalisation : 2,073,470,464
+- PER (12 mois) : 88.270836
+- PER (prévu) : 134.01866
+- Cours / valeur comptable : 2.7886007
 - Marge nette : 3.5%
 - Marge opérationnelle : 1.6%
 - ROE : 4.1%
 - Dette / capitaux propres (%) : 1.372
 - Liquidité générale : 1.249
-- Rendement du dividende (%) : 0.36
+- Rendement du dividende (%) : 0.35
 - Bêta : 0.776
 - Plus haut 52 sem. : 44.85
 - Plus bas 52 sem. : 26.04
@@ -56,6 +56,16 @@ Ratios calculés :
 | ROE | 1.5% | 2.0% | 2.2% | -0.1% |
 | Croissance du CA | 21.5% | 39.8% | -7.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 |
+|---|---|---|
+| Chiffre d'affaires | 207 | 116 |
+| Résultat opérationnel | 10 | n/d |
+| Résultat net | 10 | n/d |
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-21 · Simply Wall St. · 3 European Defence Stocks Riding The Missile Supply Chain Rebuild
@@ -69,11 +79,8 @@ Ratios calculés :
 - Avio (entreprise) — Wikipédia : En 2003, le groupe Fiat, aux prises avec la crise du secteur automobile, a vendu Fiat Avio S.p.A. à un consortium formé par le fonds américain The Carlyle Group (70 %) et Finmeccanica S.p.A. (30 %), qui a remporté la compétition face à la société fra (https://fr.wikipedia.org/wiki/Avio_(entreprise))
 - Analyse & Aperçu des parts de marché de Avio Aero  Similarweb : Voir les performances de Avio Aero en novembre 2026, analyser l'état des actions et la situation financière de Avio Aero, découvrir les principaux concurrents de Avio Aero, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/avioaero.com/)
 - Avio S.p.A. : Comparaison Sectorielle (Fabrication de pièces ... : Sep 17, 2026 · Comparaison sectorielle Avio S.p.A. Fabrication de pièces d'avions (Valeurs industrielles) - Performances sectorielles 2ZP: (https://www.zonebourse.com/cours/action/AVIO-S-P-A-185002641/secteur-consensus/)
-- Avio - 2026 Company Profile, Funding & Competitors - TracxnAvio SpA (FRA:2ZP) Competitors 2025 - GuruFocusAvio S.p.A. :  : Nov 27, 2026 · Explore Avio's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. Compare Avio SpA (FRA:2ZP) to competitors with price, technicals, performance, and fundamentals comparison. O (https://tracxn.com/d/companies/avio/__xWvBfhkPcm82Q9IAQH_lBcc7ciYlCksUa6ban1qSJlU)
+- Avio SpA (FRA:2ZP) Competitors 2025 - GuruFocus : Compare Avio SpA (FRA:2ZP) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:2ZP/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements and reports - Avio Investor Relations : Annual reports, half-year financial reports, and interim management statements approved by the Board of Directors of Avio S.p.A. and filed with the competent registries. (https://investors.avio.com/en/Financial-Documents/Statements-Reports/)
-- Presentations - Avio Investor Relations : Institutional and financial presentations for analysts, investors, and the financial community, featuring key results and the company's strategic outlook. Avio is an Italian Stock Exchange listed company on the STAR segment of Borsa Italiana. (https://investors.avio.com/en/Financial-Documents/Presentations/)
-- Société AVIO S.P.A. : Chiffre d'affaires, statuts, extrait d ... : Jul 30, 2024 · AVIO S.P.A. à ROME (99) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/avio-spa-932110331)
-- Avio S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 12, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 583,69 millions d'euros, contre 480,42 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/avio-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d88df524)
+- recherche indisponible (No results found.)

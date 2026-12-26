@@ -1,6 +1,6 @@
 # Ubisoft Entertainment SA (UBI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 15,486
 - Devise : EUR
-- Capitalisation : 583,963,456
-- PER (prévu) : -1049.7499
-- Cours / valeur comptable : 0.46910957
+- Capitalisation : 642,726,336
+- PER (prévu) : -1155.2499
+- Cours / valeur comptable : 0.51625514
 - Marge nette : -114.0%
 - Marge opérationnelle : -87.7%
 - ROE : -117.0%
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -100.5% | -14.2% | 8.4% | -33.4% |
 | Croissance du CA | -21.8% | -22.4% | 26.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-05-20
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · The Wall Street Journal · Ubisoft Shares Jump After Tencent Pledges Over $450 Million for Assassin’s Creed Maker
@@ -73,7 +79,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Ubisoft Entertainment : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ubisoft Entertainment : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ubisoft-entertain-FR0000054470-comptes.html)
-- Société UBISOFT ENTERTAINMENT : Chiffre d'affaires, statuts ... : Description : Ubisoft Entertainment Société anonyme au capital social de 10 . 772 . 199 , 38 € Siège social : 2, rue du Chêne Heleuc - 56910 Carentoir 335 186 094 RCS Vannes Les comptes annuels et consolidés de l ’ exercice clos le 31 mars 202 6 acco (https://www.pappers.fr/entreprise/ubisoft-entertainment-335186094)
-- Résultats entreprise UBISOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de UBISOFT UBI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPUBI/)
-- Investors  Ubisoft : Jul 23, 2026 · Chiffre d'affaires et Résultats du 1er semestre (début de la quiet period le 19-10-2026 au soir) 30 sept. 2026 (https://www.ubisoft.com/fr-fr/company/about-us/investors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

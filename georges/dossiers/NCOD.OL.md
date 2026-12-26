@@ -1,6 +1,6 @@
 # Norcod AS (NCOD.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 111
 - Devise : NOK
-- Capitalisation : 1,592,422,016
-- Cours / valeur comptable : 6.072508
+- Capitalisation : 1,584,499,456
+- Cours / valeur comptable : 6.0422964
 - Marge nette : -34.5%
 - Marge opérationnelle : 3.5%
 - ROE : -50.0%
@@ -55,14 +55,29 @@ Ratios calculés :
 | ROE | -101.1% | -150.6% | -109.5% | -168.2% |
 | Croissance du CA | 11.9% | 47.4% | 58.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 89 | 57 | 31 | 123 |
+| Résultat opérationnel | 23 | -20 | -12 | -47 |
+| Résultat net | 9 | -32 | -19 | -54 |
+| Croissance du CA sur un an | 143.1% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Norcod Alternatives, Competitors - CB Insights : See how Norcod compares to similar products. Norcod 's top competitors include Froy, Andfjord Salmon, and Nordic Oceanfruit. Froy specializes in maritime services for the aquaculture industry. The company offers a range of services including wellboat (https://www.cbinsights.com/company/norcod/alternatives-competitors)
+- Norcod : Performances sectorielles - Pêche et agriculture ... : Comparaison sectorielle Norcod Pêche et agriculture - Autres (Consommation non cyclique) - Performances sectorielles NCOD: (https://www.zonebourse.com/cours/action/NORCOD-113838417/secteur/)
+- Norcod AS (NCOD.OL) Stock Price, News, Quote & History ... : Find the latest Norcod AS (NCOD.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/NCOD.OL/?fr=sycsrp_catchall)
+- Home  Norcod : Norcod is a leading pioneer in sustainable, naturally raised cod. We take great pride in delivering a premium quality product through cultivation methods that are highly respectful of our shared ocean resources. Norcod proudly partners with Sirena Gr (https://www.norcod.com/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports & Presentations  Investor Relations  Norcod : Access Norcod’s Reports & Presentations, where our quarterly and annual reports, ESG evaluations, and other key documents are available. (https://www.norcod.com/investor-relations/reports-presentations)
+- Press release  Investor Relations  Norcod : Norcod has today published its Annual Report for 2025, including the ESG report. Financial and strategic highlights are summarised below. Revenue grew compared to 2024, from 397 MNOK to 444 MNOK, or 12 percent, supported by strong market conditions a (https://www.norcod.com/investor-relations/press-releases/press-release?slug=norcod-as-integrated-annual-report-2025)
+- Norcod AS - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🍴 Alimentation Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Rapports annuels Plus (https://companiesmarketcap.com/fr/norcod-as/rapports-annuels/)
+- Norcod AS (NCOD.OL) - Revenus (Chiffre d'Affaires) : Selon les derniers rapports financiers de Norcod AS, les revenus actuels de l'entreprise (TTM ) sont de 22.1 Millions d'euros. En 2025, l'entreprise a réalisé un revenu de 36.91 Millions d'euros une augmentation par rapport aux revenus de l'année 202 (https://companiesmarketcap.com/fr/norcod-as/revenu/)

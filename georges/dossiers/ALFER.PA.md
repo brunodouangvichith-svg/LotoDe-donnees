@@ -1,6 +1,6 @@
 # SergeFerrari Group SA (ALFER.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -18,7 +18,7 @@
 - ROE : 5.2%
 - Dette / capitaux propres (%) : 111.721
 - Liquidité générale : 1.89
-- Rendement du dividende (%) : 2.38
+- Rendement du dividende (%) : 2.39
 - Bêta : 1.157
 - Plus haut 52 sem. : 8.84
 - Plus bas 52 sem. : 5.28
@@ -57,20 +57,24 @@ Ratios calculés :
 | ROE | 5.0% | -14.7% | 4.0% | 12.9% |
 | Croissance du CA | 7.4% | -1.2% | -3.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- SergeFerrari Group: Actionnaires Dirigeants et Profil Société ... : 1 day ago · SergeFerrari Group est spécialisé dans la conception, la fabrication et la distribution de matériaux composites souples éco-responsables de haute technicité. Le groupe propose des matériaux ... (https://www.zonebourse.com/cours/action/SERGEFERRARI-GROUP-16617776/societe/)
-- Sergeferrari Group SA, ALFER:PAR profile - FT.com : 4 days ago · Sergeferrari Group SA (ALFER:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALFER:PAR)
-- À PROPOS DE SERGE FERRARI GROUP - Serge Ferrari : Serge Ferrari Group développe, produit et distribue des membranes composites et des solutions techniques à haute valeur ajoutée. (https://www.sergeferrari.com/fr/a-propos-de-serge-ferrari-group/)
-- Communiqués financiers - sergeferraribourse.com : Sep 9, 2026 · Transfert effectif des titres SergeFerrari Group sur Euronext Growth Paris et radiation de leur cotation sur le marché réglementé d’Euronext Paris (pdf 237.72kB) (https://sergeferraribourse.com/informations-financieres/communiques-financiers.html)
+- SergeFerrari Group: Actionnaires Dirigeants et Profil Société ... : 3 days ago · SergeFerrari Group est spécialisé dans la conception, la fabrication et la distribution de matériaux composites souples éco-responsables de haute technicité. Le groupe propose des matériaux ... (https://www.zonebourse.com/cours/action/SERGEFERRARI-GROUP-16617776/societe/)
+- Communiqués financiers - sergeferraribourse.com : Sep 9, 2026 · The Executive Board of SergeFerrari Group (the “Company”) has decided to implement the plan to transfer the listing of the Company’s shares to the Euronext Growth Paris market, as approved by the General Meeting of Shareholders held tod (https://sergeferraribourse.com/informations-financieres/communiques-financiers.html)
+- À PROPOS DE SERGE FERRARI GROUP - Serge Ferrari : Destinés à répondre aux enjeux mondiaux de la décarbonation, nos produits s’adressent principalement aux marchés de la construction durable, de l’équipement et de l’aménagement du bâtiment. (https://www.sergeferrari.com/fr/a-propos-de-serge-ferrari-group/)
+- Sergeferrari Group : chiffres clés, résultats et profil de la ... : Il se distingue par une chaîne industrielle intégrée, de la filature à l’enduction, et par une spécialisation sur des membranes techniques à forte valeur ajoutée. Ses concurrents incluent notamment Sioen, Mehler Texnologies, Heytex, Dickson Constant  (https://www.abcbourse.com/analyses/chiffres/ALFERp)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués financiers - sergeferraribourse.com : Sep 9, 2026 · The Executive Board of SergeFerrari Group (the “Company”) has decided to implement the plan to transfer the listing of the Company’s shares to the Euronext Growth Paris market, as approved by the General Meeting of Shareholders held tod (https://sergeferraribourse.com/informations-financieres/communiques-financiers.html)
-- Résultats annuels 2024 - sergeferraribourse.com : Saint-Jean-de-Soudain, le 26 mars 2025, 17h45 CET – SergeFerrari Group (FR0011950682 - SEFER), l’un des leaders mondiaux dans les toiles composites innovantes, coté sur Euronext Paris – compartiment C, annonce aujourd’hui ses résultats annuels consol (https://sergeferraribourse.com/images/pdf/SergeFerrari_Group_CP_26032025_RA_2024_FR.pdf)
-- Comptes et résultats SergéFerrari : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de SergéFerrari : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sergeferrari-group-FR0011950682-comptes.html)
-- SergeFerrari Group publie un chiffre d’affaires annuel 2025 ... : Jan 26, 2026 · SergeFerrari Group (FR00l 1950682 - SEFER), l'un des leaders mondiaux dans les toiles composites innovantes, cote sur Euronext Paris – compartiment C, annonce aujourd'hui son chiffre d'affaires pour le 4 ème trimestre 2025 et sur 12 mo (https://live.euronext.com/fr/products/equities/company-news/2026-01-26-sergeferrari-group-publie-chiffre-daffaires-annuel-2025)
+- SergeFerrari Group publie un chiffre d’affaires annuel 2025 ... : Le Groupe a réalisé sur l'année 2025 un chiffre d'affaires de 347,5 M€, soit une hausse de +7,4% à périmètre et change courants et de +7,9% à périmètre et change constants, en comparaison de l'exercice précédent. (https://sergeferraribourse.com/images/pdf/SergeFerrari_Group_CP_CA_2025___FR_.pdf)
+- Comptes et résultats SergéFerrari : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de SergéFerrari : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sergeferrari-group-FR0011950682-comptes.html)
+- SergeFerrari Group publie un chiffre d’affaires annuel 2025 ... : Jan 26, 2026 · Le Groupe SergeFerrari a réalisé sur l'année 2025 un chiffre d'affaires de 347,5 millions d'euros, soit une hausse de +7,4% à périmètre et change courants et de +7,9% à périmètre et change constants, en comparaison de l'exercice précéd (https://www.verreetprotections.com/sergeferrari-group-publie-un-chiffre-daffaires-annuel-2025-de-3475-millions-deuros/)
+- SergeFerrari Group SA publie ses résultats annuels pour l ... : Mar 23, 2026 · SergeFerrari Group SA a communiqué ses résultats financiers pour l'ensemble de l'exercice 2025. Sur la période, la société a enregistré un chiffre d'affaires de 347,53 millions... (https://www.zonebourse.com/actualite-bourse/sergeferrari-group-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dbdb8ff025)

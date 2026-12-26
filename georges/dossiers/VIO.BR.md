@@ -1,6 +1,6 @@
 # Viohalco S.A. (VIO.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : Belgium
 - Effectif : 12,436
 - Devise : EUR
-- Capitalisation : 3,602,737,664
-- PER (12 mois) : 11.300813
-- Cours / valeur comptable : 1.5005938
+- Capitalisation : 3,550,899,712
+- PER (12 mois) : 11.138211
+- Cours / valeur comptable : 1.4790026
 - Marge nette : 4.0%
 - Marge opérationnelle : 8.1%
 - Dette / capitaux propres (%) : 73.947
-- Rendement du dividende (%) : 2.01
+- Rendement du dividende (%) : 1.97
 - Bêta : 1.153
 - Plus haut 52 sem. : 22.8
 - Plus bas 52 sem. : 11.38
@@ -54,6 +54,12 @@ Ratios calculés :
 | ROE | 11.1% | 8.5% | 2.9% | 15.8% |
 | Croissance du CA | 9.1% | 5.2% | -9.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-06 · Simply Wall St. · Viohalco (ENXTBR:VIO) Stock Trades At A Discount To Fair Value
@@ -62,14 +68,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Viohalco Competitors and Alternatives  Craft.co : Viohalco's main competitors include Rye Electric, Thorpe, Abelv Engenharia and Links Middle East. Compare Viohalco to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/viohalco/competitors)
 - Viohalco SA (ATH:VIO) Competitors 2025 - GuruFocus : Compare Viohalco SA (ATH:VIO) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/ATH:VIO/analysis)
-- Viohalco S.A. : Comparaison Sectorielle (Métaux non ferreux ... : Oct 7, 2026 · Secteur: Matériaux de base Ressources minérales Métallurgie / Extraction Exploitations minières et métallurgie Métaux non ferreux - Autres (https://www.zonebourse.com/cours/action/VIOHALCO-S-A-14884962/secteur-consensus/)
-- Viohalco : Overview Viohalco S.A. is a holding company of leading metal processing companies in Europe. Based in Belgium is listed on Euronext Brussels (November 2013) and the Euronext Athens (February 2014). Viohalco companies generate a consolidated annual re (https://www.viohalco.com/)
+- Viohalco S.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Viohalco S.A. (0QI2). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/VIOHALCO-S-A-15061771/finances-segments/)
+- Viohalco S.A. : Comparaison Sectorielle (Métaux non ferreux ... : Oct 7, 2026 · Comparaison sectorielle Viohalco S.A. Métaux non ferreux - Autres (Matériaux de base) - Performances sectorielles VIO:EBR (https://www.zonebourse.com/cours/action/VIOHALCO-S-A-14884962/secteur-consensus/)
+- Viohalco Competitors and Market Position Explained : Sep 1, 2026 · Viohalco shifts from commodity metals to high-value infrastructure, targeting offshore wind and grid projects. Its 2025 a-EBITDA of 727 million EUR signals improved margins versus peers, so rivalry centers on scale, specialization, and  (https://swot-analysis-template.com/blogs/company-who-it-competes-with/viohalco)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Viohalco : 100 years history en gr Viohalco Segments Markets Investors Sustainability Technology Media Contact (https://www.viohalco.com/676/en/Annual-reports/)
-- Rapport annuel 2025 - viohalco.com : dernières années. Le chiffre d’affaires a progressé, soutenu par des volumes de vente plus élevés et une meilleure tarification, tandis que la rentabilité a été encore renforcée par de solides performances opérationnelles, en particulier dans les seg (https://www.viohalco.com/Files/Documents/annual-report-2025-fr.pdf)
-- Comptes et résultats Viohalco : chiffre d'affaires, résultat ... : Nov 20, 2026 · Retrouvez les comptes consolidés IFRS de Viohalco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/viohalco-BE0974271034-comptes.html)
-- Résultats entreprise VIOHALCO, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-VIO/)
+- Annual reports - Viohalco : Annual reports Consolidated Annual Report 2025 ... Copyright © 2026 Viohalco. All rights reserved (https://www.viohalco.com/676/en/Annual-reports/)
+- Rapport annuel 2025 - viohalco.com : Le chiffre d’affaires a atteint 7,2 milliards d’euros, en hausse de 9% par rapport à l’année précédente (2024 : 6,6 milliards d’euros), principalement grâce à l’augmentation des volumes de vente et des prix. (https://www.viohalco.com/Files/Documents/annual-report-2025-fr.pdf)
+- Comptes et résultats Viohalco : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Viohalco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/viohalco-BE0974271034-comptes.html)
+- Viohalco Annual Report 2025 - Annual financial report (HTML) : Apr 2, 2026 · Viohalco S.A. (‘Viohalco’) is the Belgium-based holding company of leading metal processing companies, which sustainably manufacture aluminium, copper, cables, steel and steel pipes products. (https://financialfilings.com/filings/viohalco-sa/annual-report/2026/33172026/)

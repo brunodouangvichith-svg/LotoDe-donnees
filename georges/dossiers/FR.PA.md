@@ -1,6 +1,6 @@
 # Valeo SE (FR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 86,226
 - Devise : EUR
-- Capitalisation : 2,840,951,296
-- PER (12 mois) : 13.904762
-- PER (prévu) : 6.4530034
-- Cours / valeur comptable : 0.82842755
+- Capitalisation : 2,890,813,952
+- PER (12 mois) : 14.493903
+- PER (prévu) : 6.257997
+- Cours / valeur comptable : 0.8429676
 - Marge nette : 1.0%
 - Marge opérationnelle : 5.9%
 - ROE : 6.6%
 - Dette / capitaux propres (%) : 165.275
 - Liquidité générale : 0.87
-- Rendement du dividende (%) : 4.03
+- Rendement du dividende (%) : 3.7
 - Bêta : 1.339
 - Plus haut 52 sem. : 17.325
 - Plus bas 52 sem. : 9.438
@@ -57,13 +57,19 @@ Ratios calculés :
 | ROE | 6.0% | 4.4% | 6.2% | 6.0% |
 | Croissance du CA | -2.7% | -2.5% | 10.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · Investing.com · OEM sector outlook: sentiment and stock pick
 - 2026-12-08 · Just Auto · Valeo plans to triple revenue from India by 2028 – report
 - 2026-11-24 · Simply Wall St. · Valeo (ENXTPA:FR) Stock Looks Below Fair Value As Shares Fell 48%
-- 2026-10-27 · Simply Wall St. · Did Confirmed 2026 Guidance Just Shift Valeo (ENXTPA:FR) Stock Narrative?
-- 2026-10-19 · Simply Wall St. · European EV Stocks With China Supply Links Investors Should Watch
+- 2026-11-08 · Simply Wall St. · BlackBerry (TSX:BB) Lands Valeo QNX Win, Is The Stock Already Pricey?
+- 2026-11-08 · Simply Wall St. · BlackBerry (TSX:BB) Secured Multiple Smart Camera Design Wins In China
 
 ## Recherche web : secteur et parts de marché
 
@@ -71,4 +77,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats et présentations  Valeo : May 7, 2024 · Les informations financières du Groupe Valeo sont disponibles sur cette page. Elles incluent les chiffres d’affaires trimestriels à 3 et 9 mois, ainsi que les résultats semestriels et annuels. (https://www.valeo.com/fr/resultats-et-presentations/)
+- Results and presentations  Valeo : May 7, 2024 · Results and presentations The Valeo Group’s financial information is available on this page. They include first-quarter and third-quarter sales, as well as half-yearly and annual results. (https://www.valeo.com/en/results-and-presentations/)
+- Valeo Electrification : chiffre d'affaires, santé financière ... : Dec 9, 2026 · En 2025, Valeo Electrification a dégagé un bénéfice de 89,3 M€, soit 5,4 % de son chiffre d'affaires. 4 de ses 11 exercices connus depuis 2015 ont été bénéficiaires. (https://www.lescomptes.com/entreprise/valeo-electrification-479162695)
+- Valeo : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Valeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valeo-FR0013176526-comptes.html)

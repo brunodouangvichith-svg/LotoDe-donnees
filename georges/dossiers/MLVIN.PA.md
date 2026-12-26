@@ -1,6 +1,6 @@
 # Foncière Vindi Société Anonyme (MLVIN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,7 +8,7 @@
 - Industrie : Real Estate Services
 - Pays : France
 - Devise : EUR
-- Capitalisation : 90,556,768
+- Capitalisation : 85,423,888
 - PER (12 mois) : 152.66667
 - Cours / valeur comptable : 2.7408736
 - Marge nette : 33.0%
@@ -51,6 +51,10 @@ Ratios calculés :
 | ROE | 1.4% | -1.2% | 2.9% | 2.7% |
 | Croissance du CA | -37.3% | -69.0% | 471.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -61,4 +65,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Foncière Vindi : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Foncière Vindi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-vindi-FR0011605617-comptes.html)
+- Société SA FONCIERE VINDI : Chiffre d'affaires, statuts ... : SA FONCIERE VINDI à PARIS (75116) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/sa-fonciere-vindi-438400723)
+- Société FONCIERE VINDI : Chiffre d'affaires, statuts, extrait ... : Aug 3, 2010 · FONCIERE VINDI à PARIS 8 (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/fonciere-vindi-439041260)
+- Société SA FONCIERE VINDI à PARIS (75008). Chiffre d'affaires ... : Feb 17, 2026 · Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entrepri (https://www.societe.com/societe/sa-fonciere-vindi-438400723.html)

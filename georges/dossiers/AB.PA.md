@@ -1,6 +1,6 @@
 # AB Science S.A. (AB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 33
 - Devise : EUR
-- Capitalisation : 47,831,004
-- PER (prévu) : -3.5392857
-- Cours / valeur comptable : -1.6911262
+- Capitalisation : 47,782,740
+- PER (prévu) : -3.5357144
+- Cours / valeur comptable : -1.6894197
 - Marge nette : 0.0%
 - Marge opérationnelle : -608.9%
 - Liquidité générale : 0.848
@@ -53,20 +53,21 @@ Ratios calculés :
 | ROE | 9.1% | 33.0% | 57.0% | 38.2% |
 | Croissance du CA | 9.5% | 10.5% | 1.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- AB Science SA, AB:PAR profile - FT.com - Financial Times : 1 day ago · AB Science SA (AB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AB:PAR)
-- AB SCIENCE Cours Action AB, Cotation Bourse Euronext Paris ... : Le cours de l'action AB SCIENCE AB en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPAB/)
-- Rapports Annuels - AB Science : Rapports financiers annuels pour AB Science depuis 2010 (https://www.ab-science.com/fr/investisseurs/informations-reglementees/rapports-annuels/)
-- AB Science S.A. (ABSCF) Stock Competitors & Similar Stocks ... : AB Science S.A. (ABSCF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ABSCF/peers/comparison)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports Annuels - AB Science : Rapports financiers annuels pour AB Science depuis 2010 (https://www.ab-science.com/fr/investisseurs/informations-reglementees/rapports-annuels/)
-- Annual reports - AB Science : Annual financial report of AB Science from 2010 (https://www.ab-science.com/investors/regulated-information/annual-financial-reports/)
-- Comptes et résultats AB Science : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'AB Science : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ab-science-FR0010557264-comptes.html)
-- Société AB SCIENCE : Chiffre d'affaires, statuts, extrait d ... : AB SCIENCE à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/ab-science-438479941)
+- AB SCIENCE S : Le chiffre d’affaires est en hausse de 10% par rapport au 31 décembre 2023 et s’élève à 1.072 milliers d’euros au 31 décembre 2024 contre 970 milliers d’euros au 31 décembre 2023 et 958… 
+- ABSCIENCES (EPA:AB)  AB Science annonce ses résultats financiers annuels arrêtés au 31 décembre 2025 et présente un poin : May 13, 2026 - Le chiffre d’affaires est en hausse de 10% par rapport au 31 décembre 2024 et s’élève à 1.174 milliers d’euros au 31 décembre 
+- AB Science annonce ses résultats financiers annuels arrêtés au 31 décembre 2025 et présente un point sur ses activités : May 13, 2026 - Le chiffre d’affaires est en hausse de 10% par rapport au 31 décembre 2024 et s’élève à 1.174 milliers d’euros au 31 décembre 2025 contre… 
+- AB SCIENCE – Rapport Financier Annuel 2024 RAPPORT FINANCIER ANNUEL 2024 : AB SCIENCE S.A. Société Anonyme au capital de 646 379,67 euros · Siège social : 3, avenue George V, 75008 PARIS 

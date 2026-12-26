@@ -1,6 +1,6 @@
 # EDP Renewables, S.A. (EDPR.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Spain
 - Effectif : 2,551
 - Devise : EUR
-- Capitalisation : 14,655,636,480
-- PER (12 mois) : 40.67647
-- PER (prévu) : 27.072525
-- Cours / valeur comptable : 1.3934509
+- Capitalisation : 14,888,770,560
+- PER (12 mois) : 41.32353
+- PER (prévu) : 27.533361
+- Cours / valeur comptable : 1.4156171
 - Marge nette : 24.8%
 - Marge opérationnelle : -2.3%
 - ROE : 5.7%
 - Dette / capitaux propres (%) : 80.286
-- Rendement du dividende (%) : 0.91
+- Rendement du dividende (%) : 0.88
 - Bêta : 0.689
 - Plus haut 52 sem. : 14.68
-- Plus bas 52 sem. : 11.66
+- Plus bas 52 sem. : 11.72
 
 ## Activité (Yahoo Finance)
 
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | 2.1% | -5.2% | 2.8% | 6.8% |
 | Croissance du CA | n/d | n/d | 858.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-04 · Investing.com · Citi Names Top Picks as European Utilities Enter a Year of Relative Winners
@@ -65,14 +71,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- EDP Renewables SA (DIEDU) Comparaison des Concurrents ... : EDP Renewables SA (DIEDU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/edp-renewables-DIEDU/concurrents)
-- EDP Renewables SA (DIEDU) Publicly Disclosed Competitors ... : EDP Renewables SA (DIEDU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/DIEDU/competitors)
-- EDP Renewables SA (EDPR) Publicly Disclosed Competitors ... : 1 day ago · What companies are the main competitors of EDP Renewables SA (EDPR)? The main competitors of EDP Renewables SA (EDPR) are Equinor ASA, Electricité de France S.A. and Enel SpA. (https://uk.advfn.com/stock-market/EURONEXT/EDPR/competitors)
-- EDP Renewables, S.A. : Comparaison Sectorielle (Producteurs ... : Comparaison sectorielle EDP Renewables, S.A. Producteurs indépendants dénergie renouvelable (Services aux collectivités) - Performances sectorielles EDRVF: (https://www.zonebourse.com/cours/action/EDP-RENEWABLES-S-A-120792457/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - edpr-investors.com : Reports and presentations Find out here how EDP Renewables is performing by accessing our reports, presentations and operating data (https://edpr-investors.com/en/investor-information/reports-and-presentations/reports-and-presentations)
-- EDP Renewables (ELI:EDPR) Revenue - Stock Analysis : 22 hours ago · Current and historical revenue information for EDP Renewables, S.A. (ELI:EDPR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/eli/EDPR/revenue/)
-- Comptes et résultats EDP : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'EDP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/edp-PTEDP0AM0009-comptes.html)
-- Résultats entreprise EDP RENEWABLES, chiffre d'affaires (CA ... : Consultez les données financières de EDP RENEWABLES EDPR Euronext Lisbonne : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rLEDPR/)
+- Comptes et résultats EDP : chiffre d'affaires, résultat net ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'EDP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/edp-PTEDP0AM0009-comptes.html)
+- Comptes et résultats EDP Renováveis : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'EDP Renováveis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/edp-renovaveis-ES0127797019-comptes.html)
+- Key data - edp.com : Find all the latest facts and figures on the EDP Group here, including the key performance indicators on its financial results and on power generation. (https://www.edp.com/en/investors/investor-information/key-data)

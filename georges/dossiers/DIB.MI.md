@@ -1,6 +1,6 @@
 # Digital Bros S.p.A. (DIB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 270
 - Devise : EUR
-- Capitalisation : 129,293,840
-- PER (prévu) : 5.63125
-- Cours / valeur comptable : 1.2468863
+- Capitalisation : 131,302,832
+- PER (prévu) : 5.7187495
+- Cours / valeur comptable : 1.2662607
 - Marge nette : -6.0%
 - Marge opérationnelle : 21.9%
 - ROE : -5.9%
 - Dette / capitaux propres (%) : 8.767
 - Liquidité générale : 1.09
-- Rendement du dividende (%) : 2.33
+- Rendement du dividende (%) : 2.3
 - Bêta : 0.586
 - Plus haut 52 sem. : 13.68
 - Plus bas 52 sem. : 8.37
@@ -55,20 +55,23 @@ Ratios calculés :
 | ROE | -6.3% | n/d | -1.7% | 6.8% |
 | Croissance du CA | 15.8% | -20.6% | 0.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 19 | 20 | 24 |
+| Résultat opérationnel | 0 | 5 | 4 | 2 |
+| Résultat net | 0 | -4 | -5 | -3 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Digital Bros - Wikipedia : Digital Bros S.p.A. is an Italian video game company that develops, publishes and distributes games. 1 It publishes games under its 505 Games subsidiary brand since 2007 and established video game development school, Digital Bros Game Academy, in 201 (https://en.wikipedia.org/wiki/Digital_Bros)
-- Documents and Results - Digital Bros : 27/10/2026 19:00 The Board of Directors of Digital Bros S.p.A. appoints the CEOs and the members of the Board Committees 27/10/2026 10:25 Ordinary and Extraordinary Shareholders’ Meeting – Approval of the Financial Statements at June 30, 2026 02/10/2 (https://digitalbros.com/investor-relation/documents-and-results/)
-- DIGITAL BROS SPA Company Profile  MILANO, MILANO ...Digital Bros S.p.A. : Comparaison sectorielle par Notation ...Digita : Find company research, competitor information, contact details & financial data for DIGITAL BROS SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. Comparaison sectorielle Digital Bros S.p.A. Logiciel d'application (Techno (https://www.dnb.com/business-directory/company-profiles.digital_bros_spa.e50c4507a2bda2fcca01b90703f0078d.html)
-- Digital Bros S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Digital Bros S.p.A. Logiciel d'application (Technologie) - Performances sectorielles DB7: (https://www.zonebourse.com/cours/action/DIGITAL-BROS-S-P-A-131086262/secteur-notations/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise DIGITAL BROS, chiffre d'affaires (CA) et ... : Consultez les données financières de DIGITAL BROS DIB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDIB/)
-- Digital Bros SpA (DIB.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Digital Bros SpA (DIB.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/dib-mi/annual-report/)
-- Digital Bros 2026 filings — annual reports & disclosures : All 128 regulatory filings released by Digital Bros in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/digital-bros/2026/)
-- DIGITAL BROS SPA financials: EUR annual revenue, profit ... : Jun 30, 2026 · Full annual financial statements for DIGITAL BROS SPA from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus computed margins. Sourced from public-doma (https://tools.theinvestlog.com/financials/intl/digital-bros-spa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

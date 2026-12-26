@@ -1,6 +1,6 @@
 # Arctic Fish Holding AS (AFISH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,20 +56,28 @@ Ratios calculés :
 | ROE | -25.5% | 3.0% | -15.0% | 5.9% |
 | Croissance du CA | 10.4% | -9.0% | 60.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 12/2025 | 06/2025 |
+|---|---|---|---|
+| Chiffre d'affaires | 32 | 26 | 13 |
+| Résultat opérationnel | -11 | 8 | -7 |
+| Résultat net | -11 | 1 | -9 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Q3 2026 Presentation - arcticfish.is : An extraordinary general meeting of Arctic Fish Holding AS (the "Company") was held today on the 11th of December 2026 at 13:00 hours (CET). (https://www.arcticfish.is/investor-relations/)
-- Arctic Fish Holding AS (AFISH.OL) Stock Price, News, Quote ... : Find the latest Arctic Fish Holding AS (AFISH.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/AFISH.OL/?fr=sycsrp_catchall)
-- Arctic Fish Holding AS (AFISH) Bêta (5 ans) - Investing.com : Le bêta (5 ans) de Arctic Fish est de -0,13. Consulter tendances, graphiques du Bêta (5 ans) de Arctic Fish Holding AS et plus. (https://fr.investing.com/pro/OB:AFISH/explorer/beta)
+- Q3 2026 Presentation - arcticfish.is : An extraordinary general meeting of Arctic Fish Holding AS (the "Company") was held today on the 11th of December 2026 at 13:00 hours (CET). Each year, we produce 15,000 tons of premium-quality salmon, ensuring a consistent supply for our global cons (https://www.arcticfish.is/investor-relations/)
+- Compare Arctic Fish Holding AS (AFISH) vs. Competitors - TipRanks : Find Arctic Fish Holding AS Stock competitors. Compare other Stocks that are similar to AFISH in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:afish/similar-stocks)
+- Arctic Fish Holding AS (OB:AFISH) Market Cap - Investing.com : Nov 30, 2026 · We've identified the following companies as similar to Arctic Fish Holding AS because they operate in a related industry or sector. (https://www.investing.com/pro/OB:AFISH/explorer/marketcap)
 - Arctic Fish Holding : Comparaison sectorielle de la santé ... : Comparaison sectorielle Arctic Fish Holding Aquaculture (Consommation non cyclique) - Performances sectorielles AFISH: (https://www.zonebourse.com/cours/action/ARCTIC-FISH-HOLDING-119203608/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Arctic Fish Holding AS (AFISH.OL) Analyst Ratings, Estimates & Forecasts - Yahoo Finance : Revenue 414.84M Earnings 43.66M · See Arctic Fish Holding AS (AFISH.OL) stock analyst estimates, including earnings and revenue, EPS, upgrades and… 
-- Arctic Fish Holding (AFISH) Annual Reports & Filings : Latest annual report Arctic Fish Annual Report 2025 - Attachment: Arctic Fish Annual Report 2025.pdf FY2025 · 2026-03-25 
-- Arctic Fish : Annual Report 2024 web  MarketScreener : March 25, 2025 - Apr. 20 · Arctic Fish reports Q1 harvest volume of 6,000 tonnes - operational EBIT at 2 million euros · FW 
-- Arctic-Fish-Annual-Report-2023.pdf : The Group’s business is to supply the market with healthy salmon of high quality. Arctic Fish Holding – notes to the financial statements… 
+- Arctic Fish Holding 2026 filings — annual reports & disclosures : All 39 regulatory filings released by Arctic Fish Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arctic-fish-holding/2026/)
+- Q3 2026 Presentation - arcticfish.is : An extraordinary general meeting of Arctic Fish Holding AS (the "Company") was held today on the 11th of December 2026 at 13:00 hours (CET). Each year, we produce 15,000 tons of premium-quality salmon, ensuring a consistent supply for our global cons (https://www.arcticfish.is/investor-relations/)
+- Annual Report 2025 - arcticfish.is : Since harvesting our first salmon in 2019, Arctic Fish has produced a total of 68,140 tonnes. In just over a decade, we have built one of the largest companies in the Westfjords of Iceland, making a meaningful contribution to regional development. (https://www.arcticfish.is/wp-content/uploads/bsk-pdf-manager/2026/03/Arctic-Fish-Annual-Report-2025.pdf)
+- Arctic Fish Holding (AFISH) Annual Reports & Filings : Arctic Fish Holding annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/arctic-fish-holding/)

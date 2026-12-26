@@ -1,6 +1,6 @@
 # Zenith Energy Ltd. (ZENA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Canada
 - Effectif : 8
 - Devise : NOK
-- Capitalisation : 454,958,688
-- Cours / valeur comptable : 0.6665008
+- Capitalisation : 464,419,104
+- Cours / valeur comptable : 0.6803601
 - Marge nette : 0.0%
 - Marge opérationnelle : -236.3%
 - ROE : -49.8%
@@ -54,6 +54,10 @@ Ratios calculés :
 | ROE | -54.8% | 1.7% | -84.8% | -14.0% |
 | Croissance du CA | 8.4% | 20.1% | -86.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Simply Wall St. · Zenith Energy And 2 British Nuclear Stocks To Watch
@@ -61,14 +65,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Zenith Energy Alternatives, Competitors - CB Insights : Zenith Energy 's top competitors include KCA Deutag, Well-Safe, and Nutech Energy Alliance. KCA Deutag is a drilling, engineering, and technology company operating in the energy sector. The company provides offshore and land drilling services, as wel (https://www.cbinsights.com/company/zenith-energy-4/alternatives-competitors)
-- Zenith Energy Ltd Competitors  Companies like ... - RocketReach : View Zenith Energy Ltd's top competitors like EPM Solutions Ltd, Green Technologies FZCO, and NIRAS Group UK Ltd (Structural & Marine). (https://rocketreach.co/zenith-energy-ltd-competitors_b5f35b20f42d3442)
-- Zenith Energy Ltd - Forward-looking international energy ... : Dec 4, 2025 · Zenith Energy is an established natural gas and electric producer in Italy since 2012. Since 2025, the Company has become a renewable energy producer and has a well-balanced solar energy project pipeline of approx. 50 MWp across Italy. (https://zenithenergy.ca/)
-- Top Zenith Energy Alternatives, Competitors - CB Insights : See how Zenith Energy compares to similar products. Zenith Energy 's top competitors include Vivo Energy, and GOIL. Vivo Energy operates as a pan-African retailer and distributor of fuels and lubricants, operating in the energy sector. The company pr (https://www.cbinsights.com/company/zenith-energy/alternatives-competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Statements - Zenith Energy Ltd : Read and download Zenith Energy's annual financial statements, audited reports and half year results in PDF format. (https://zenithenergy.ca/investors/financial-statements/)
-- Zenith Energy 2026 filings — annual reports & disclosures : All 212 regulatory filings released by Zenith Energy in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/zenith-energy/2026/)
+- Zenith Energy 2026 filings — annual reports & disclosures : All 223 regulatory filings released by Zenith Energy in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/zenith-energy/2026/)
+- Zenith Energy Ltd. (ZENAF) Financials - The Wall Street Journal : Dec 1, 2026 · View the latest Zenith Energy Ltd. (ZENAF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/zenaf/financials/income-statement/annual)
 - Résultats entreprise ZENITH ENERGY, chiffre d'affaires (CA ... : Consultez les données financières de ZENITH ENERGY ZEN LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1uZEN.L/)
-- Zenith Energy Investor Relations — Annual Reports & Filings ... : Mar 31, 2026 · Zenith Energy is an independent energy company with production and development assets mainly in Italy and Tunisia. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from th (https://financialfilings.com/companies/zenith-energy/)

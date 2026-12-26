@@ -1,6 +1,6 @@
 # Axactor ASA (ACR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 1,123
 - Devise : NOK
-- Capitalisation : 3,524,825,088
-- PER (prévu) : 7.6527405
-- Cours / valeur comptable : 1.2121673
+- Capitalisation : 3,645,676,288
+- PER (prévu) : 7.9151206
+- Cours / valeur comptable : 1.2537273
 - Marge nette : 0.0%
 - Marge opérationnelle : 261.6%
 - ROE : -80.2%
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 9.8% | -23.3% | 7.1% | 8.8% |
 | Croissance du CA | 102.0% | -50.1% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 57 | -258 | 53 | 68 |
+| Résultat opérationnel | 9 | -311 | 1 | 15 |
+| Résultat net | 1 | -315 | 1 | 9 |
+| Croissance du CA sur un an | -7.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · Caught Out By Axactor's Fall? Here's What The Bears Saw
@@ -70,7 +81,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Axactor Group : Reports and presentations Axactor's financial reports - interim reports, half-yearly reports, annual reports and investor presentations. (https://www.axactor.com/investor-relations/reports-and-presentations)
-- Axactor ASA: Annual report 2025 : Apr 10, 2026 · Annual Report Axactor ASA's Annual report for 2025, including the Sustainability statement and Remuneration report, is published today, 10 April 2026.  Ax (https://www.axactor.com/news/axactor-asa-annual-report-2025)
-- Axactor SE 2026 filings — annual reports & disclosures : All 107 regulatory filings released by Axactor SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/axactor-se/2026/)
-- Axactor ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Axactor ASA de 2015 à 2025 (https://companiesmarketcap.com/fr/axactor-asa/rapports-annuels/)
+- Reports and presentations - Axactor Group : Axactor's financial reports - interim reports, half-yearly reports, annual reports and investor presentations. (https://www.axactor.com/investor-relations/reports-and-presentations)
+- Axactor ASA: Annual report 2025 : Apr 10, 2026 · Axactor ASA's Annual report for 2025, including the Sustainability statement and Remuneration report, is published today, 10 April 2026.  Axactor Annual report 2025 (PDF) (https://www.axactor.com/news/axactor-asa-annual-report-2025)
+- Axactor ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💳 Services financiers Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/axactor-asa/rapports-annuels/)
+- Axactor SE Annual Report 2025 - Axactor ASA: Annual… (PDF) : Apr 11, 2026 · The report is prepared on a consolidated basis comprising of Axactor ASA and all entities controlled by Axactor ASA, equivalent to the Group's consolidated financial statements. (https://financialfilings.com/filings/axactor-se/annual-report/2026/34035383/)

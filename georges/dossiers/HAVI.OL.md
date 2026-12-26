@@ -1,6 +1,6 @@
 # Havila Shipping ASA (HAVI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 332
 - Devise : NOK
-- Capitalisation : 350,840,288
-- PER (prévu) : -0.6375
-- Cours / valeur comptable : 1.3873775
+- Capitalisation : 365,974,592
+- PER (prévu) : -0.665
+- Cours / valeur comptable : 1.4472252
 - Marge nette : -19.9%
 - Marge opérationnelle : -6.6%
 - ROE : -35.8%
@@ -55,6 +55,15 @@ Ratios calculés :
 | ROE | 3.0% | 3.2% | 577.9% | 120.5% |
 | Croissance du CA | 11.8% | -17.1% | 1.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 140 | 140 | 115 | 135 |
+| Résultat opérationnel | n/d | -6 | -35 | -7 |
+| Résultat net | n/d | -12 | -47 | -26 |
+| Croissance du CA sur un an | -6.4% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-29 · Simply Wall St. · What Is Danske Bank (CPSE:DANSKE) Facing In Norway's Top Court?
@@ -62,14 +71,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Havila Shipping - Wikipedia : Havila Shipping ASA is a Norwegian shipping company, trading on the Oslo stock exchange. 1 The company was established on 31 July 2003 and operates 22 vessels; platform supply vessel, anchor handling tug supply vessel, rescue- and recovery vessel and (https://en.wikipedia.org/wiki/Havila_Shipping)
-- Havila Shipping ASA (GM) (HVIPF) Comparaison des Concurrents ... : Dec 1, 2026 · Havila Shipping ASA (GM) (HVIPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/HVIPF/concurrents)
-- Havila Shipping ASA : Performances sectorielles - Fret et ... : Comparaison sectorielle Havila Shipping ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles HAVI: (https://www.zonebourse.com/cours/action/HAVILA-SHIPPING-ASA-1413165/secteur/)
-- Havila Shipping ASA, HAVI:OSL profile - FT.com : Dec 14, 2026 · Havila Shipping ASA is a Norway-based company engaged in the provision of offshore industry services. The Company owns and operates more than 20 vessels within subsea construction, anchor handling, platform supply vessels and multi-fie (https://markets.ft.com/data/equities/tearsheet/profile?s=HAVI:OSL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and Financial Information  Havila Shipping : Browse annual reports, quarterly reports, and financial disclosures from Havila Shipping ASA’s investor relations section (https://www.havilashipping.no/ir/reports)
 - Havila Shipping ASA 2026 filings — annual reports ... : All 32 regulatory filings released by Havila Shipping ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/havila-shipping-asa/2026/)
-- Résultats entreprise HAVILA SHIPPING, chiffre d'affaires (CA ... : Consultez les données financières de HAVILA SHIPPING 0LGI LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1u0LGI.L/)
-- Havila Shipping ASA (OSL:HAVI) Revenue - Stock Analysis : 9 hours ago · Current and historical revenue information for Havila Shipping ASA (OSL:HAVI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HAVI/revenue/)
+- Havila Shipping ASA (OSL:HAVI) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Havila Shipping ASA (OSL:HAVI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HAVI/revenue/)
+- Havila Shipping ASA Investor Relations — Annual Reports ... : Dec 31, 2024 · Havila Shipping ASA is a supplier of marine support services to the international offshore energy industry. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the repor (https://financialfilings.com/companies/havila-shipping-asa/)

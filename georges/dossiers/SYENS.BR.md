@@ -1,6 +1,6 @@
 # Syensqo SA/NV (SYENS.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Belgium
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 8,136,929,280
-- PER (prévu) : 18.99132
-- Cours / valeur comptable : 1.3125648
+- Capitalisation : 8,228,698,624
+- PER (prévu) : 19.205963
+- Cours / valeur comptable : 1.327368
 - Marge nette : 0.1%
 - Marge opérationnelle : 6.5%
 - ROE : -0.5%
 - Dette / capitaux propres (%) : 40.991
 - Liquidité générale : 1.784
-- Rendement du dividende (%) : 2.05
+- Rendement du dividende (%) : 2.01
 - Bêta : 0.485
 - Plus haut 52 sem. : 83.4
 - Plus bas 52 sem. : 41.76
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | -1.0% | -0.1% | 2.6% | 19.3% |
 | Croissance du CA | -7.4% | -8.8% | -13.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,624 | 1,611 | 1,461 | 1,384 |
+| Résultat opérationnel | n/d | 127 | 74 | 48 |
+| Résultat net | n/d | 24 | 62 | -148 |
+| Croissance du CA sur un an | 10.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-30 · Simply Wall St. · Syensqo (ENXTBR:SYENS) Stock May Be 47% Undervalued Despite Unit Sale Talks
@@ -67,10 +78,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Syensqo SA/NV : Comparaison Sectorielle de la Valorisation ... : Sep 23, 2026 · Comparaison sectorielle Syensqo SA/NV Produits chimiques de diversification (Matériaux de base) - Performances sectorielles ZB_163080236: (https://www.zonebourse.com/cours/action/SYENSQO-SA-NV-163080236/secteur-valorisation/)
+- Syensqo SA/NV : Comparaison Sectorielle (Produits chimiques ... : Comparaison sectorielle Syensqo SA/NV Produits chimiques de diversification (Matériaux de base) - Performances sectorielles 2NF:FRA (https://www.zonebourse.com/cours/action/SYENSQO-SA-NV-163020298/secteur-consensus/)
+- Financials - key figures, results and consensus  Syensqo : Explore Syensqo’s financial highlights, earnings, and key performance indicators. View consolidated statements, income reports, and key investor insights. (https://www.syensqo.com/en/investors/financials)
 - Analyse Syensqo SA de la part de marché pour juillet 2025 : Voir les performances de Syensqo SA en juillet 2025, analyser l'état des actions et la situation financière de Syensqo SA, découvrir les principaux concurrents de Syensqo SA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/syensqo.com/)
-- Syensqo SA/NV : Comparaison Sectorielle (Produits chimiques ... : Sep 25, 2026 · Comparaison sectorielle Syensqo SA/NV Produits chimiques de diversification (Matériaux de base) - Performances sectorielles ZB_163080236: (https://www.zonebourse.com/cours/action/SYENSQO-SA-NV-163080236/secteur-consensus/)
-- Concurrents de syensqo.com - Top sites comme syensqo.com ... : Les 10 sites les plus performants comme syensqo.com en avril 2025 sont classés par leur affinité avec syensqo.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/syensqo.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials - key figures, results and consensus  Syensqo : Explore Syensqo’s financial highlights, earnings, and key performance indicators. View consolidated statements, income reports, and key investor insights. (https://www.syensqo.com/en/investors/financials)
+- Annual reports: our latest annual report  Syensqo : 5 days ago · Download Syensqo’s annual integrated report covering financial results, corporate governance, and sustainability practices. (https://www.syensqo.com/en/investors/annual-reports)
+- Comptes et résultats Syensqo : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Syensqo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/syensqo-BE0974464977-comptes.html)
+- Syensqo SA/NV 2026 filings — annual reports & disclosures : All 109 regulatory filings released by Syensqo SA/NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/syensqo-sanv/2026/)

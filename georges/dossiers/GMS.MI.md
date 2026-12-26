@@ -1,6 +1,6 @@
 # Giocamondo Study S.p.A. (GMS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -18,7 +18,7 @@
 - ROE : 12.2%
 - Dette / capitaux propres (%) : 6.325
 - Liquidité générale : 8.588
-- Rendement du dividende (%) : 4.55
+- Rendement du dividende (%) : 4.48
 - Plus haut 52 sem. : 1.99
 - Plus bas 52 sem. : 1.2
 
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 57.3% | 52.8% |
 | Croissance du CA | 21.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Giocamondo Study S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Giocamondo Study S.p.A. Prestataires de services éducatifs divers (Services académiques et éducatifs) - Performances sectorielles GMS:BIT (https://www.zonebourse.com/cours/action/GIOCAMONDO-STUDY-S-P-A-189859308/secteur-valorisation/)
 - Secteur Giocamondo Study S.p.A. - Zonebourse.com : Comparaison sectorielle Giocamondo Study S.p.A. Prestataires de services éducatifs divers (Services académiques et éducatifs) - Performances sectorielles GMS:BIT (https://www.zonebourse.com/cours/action/GIOCAMONDO-STUDY-S-P-A-189859308/secteur/)
-- GMS  Giocamondo Study S.p.A. Stock Overview (Italy: Milan ... : 5 days ago · It offers training programs for teachers abroad, arranging study vacations, selling travel packages, and providing language courses and internships. (https://www.barrons.com/market-data/stocks/gms?countrycode=it)
-- Giocamondo Study S.p.A. (GMS.MI) Stock Price, News, Quote ... : Find the latest Giocamondo Study S.p.A. (GMS.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/GMS.MI/?fr=sycsrp_catchall)
+- Giocamondo Study S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Giocamondo Study S.p.A. Prestataires de services éducatifs divers (Services académiques et éducatifs) - Performances sectorielles GMS:BIT (https://www.zonebourse.com/cours/action/GIOCAMONDO-STUDY-S-P-A-189859308/secteur-valorisation/)
+- Compare Giocamondo Study S.P.A. (GMS) vs. Competitors - TipRanks : Find Giocamondo Study S.P.A. Stock competitors. Compare other Stocks that are similar to GMS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:gms/similar-stocks)
+- Giocamondo Study SpA (GMS) Peers & Similar Stocks ... - ADVFN : The main peers of Giocamondo Study SpA (GMS) are Porto Aviation Group S.p.A., Guidotti Ships S.R.L., Yakkyo S.p.A., Farmacosmo S.p.A. and Four Seasons Education (Cayman) Inc.. (https://www.advfn.com/stock-market/BIT/GMS/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Giocamondo Study Stocks Quotes: Company Profile - Borsa Italiana : June 6, 2025 - Millenium: Net sales; 2025: 26,080; 2024: 22,964; 2023: 18,975 · Giocamondo Study Stocks: Company Profile. Discover Giocamondo Study stock price, stock quotes, interactive… 
-- Giocamondo Study (BIT:GMS) Stock Forecast & Analyst Predictions - Simply Wall St : Giocamondo Study is forecast to grow earnings and revenue by 67% and 32.3% per annum respectively while EPS is expected to grow by 106.3% per annum. 
-- Giocamondo Study (BIT:GMS) Revenue : In the fiscal year ending September 30, 2025, Giocamondo Study had annual revenue of 26.08M with 13.16% growth. 
-- Giocamondo Study (BIT:GMS) - Earnings & Revenue Performance - Simply Wall St : Giocamondo Study's earnings have been declining at an average annual rate of -71.4%, while the Consumer Services industry saw earnings growing at… 
+- Giocamondo Study S.p.A. 2025 filings — annual reports ... : All 10 regulatory filings released by Giocamondo Study S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/giocamondo-study-spa/2025/)
+- Giocamondo Study S.p.A. Investor Relations — Annual Reports ... : Sep 30, 2025 · Giocamondo Study S.p.A. is an educational travel provider and tour operator specializing in study abroad programs. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from th (https://financialfilings.com/companies/giocamondo-study-spa/)
+- Giocamondo Study S.p.A.: Financial Data Forecasts Estimates ... : 3 days ago · Giocamondo Study S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Giocamondo Study S.p.A. Stock  GMS  IT0005652489 (https://www.marketscreener.com/quote/stock/GIOCAMONDO-STUDY-S-P-A-189859308/finances/)
+- Giocamondo Study : résultats, chiffre d'affaires et PER : Consultez les données financières de Giocamondo Study (BIT GMS) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/gms-giocamondo-study/finances)

@@ -1,6 +1,6 @@
 # Safran SA (SAF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 103,710
 - Devise : EUR
-- Capitalisation : 133,697,052,672
-- PER (12 mois) : 34.758324
-- PER (prévu) : 25.810713
-- Cours / valeur comptable : 9.244393
+- Capitalisation : 137,227,157,504
+- PER (12 mois) : 35.57465
+- PER (prévu) : 26.416899
+- Cours / valeur comptable : 9.461506
 - Marge nette : 11.6%
 - Marge opérationnelle : 13.9%
 - ROE : 27.5%
 - Dette / capitaux propres (%) : 33.745
 - Liquidité générale : 0.918
-- Rendement du dividende (%) : 1.08
+- Rendement du dividende (%) : 1.01
 - Bêta : 0.893
 - Plus haut 52 sem. : 366.5
 - Plus bas 52 sem. : 262.6
@@ -57,18 +57,30 @@ Ratios calculés :
 | ROE | 48.4% | -6.6% | 29.7% | -23.6% |
 | Croissance du CA | 12.5% | 17.2% | 21.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-09
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch
+- 2026-12-25 · Motley Fool · Safran Signs $570 Million Aquisition For Engine-Parts Maker
 - 2026-12-18 · Simply Wall St. · 3 French Defense Stocks With Export Backlogs Worth Watching
 - 2026-12-08 · Investing.com · Dassault hits highest since April on J.P. Morgan’s India Rafale deal optimism
 - 2026-12-07 · Simply Wall St. · Safran Stock And Europe’s Defense Push Put Reshoring Plays In Focus
-- 2026-12-04 · Simply Wall St. · Safran (ENXTPA:SAF) Could Be 17% Undervalued Following Theon Deal
-- 2026-12-03 · Simply Wall St. · Safran (ENXTPA:SAF) Stock Looks Near Fair Value On Cash Flow
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Safran SA (SAF) Comparaison des Concurrents Déclarés ... : Safran SA (SAF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/safran-SAF/concurrents)
+- Safran : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Safran est issu de la fusion en 2005 des groupes Sagem et Snecma. Le groupe est aujourd’hui l’un des principaux acteurs mondiaux dans les domaines de l’aéronautique, de l’espace et de la défense. (https://www.xerfi.com/presentationetude/safran-etude-groupe_ent62)
+- Les marques concurrente de SAFRAN : Créée en 2005 (France), SAFRAN fait partie du Top 50 Croissance Web Aérospatial et Défense, possède 258 marques sœurs et 2173 marques concurrentes. SAFRAN est une marque de la société SAFRAN, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-safran-20453520900-fr0000073272/marques-concurrentes/)
+- Top Safran Competitors and Alternatives  Craft.co : Safran's main competitors include BAE Systems, Boeing, Thales and RocketStar. Compare Safran to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/safran/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Safran publie ses résultats annuels 2024  Safran : Feb 14, 2025 · Le Conseil d'administration de Safran (Euronext Paris : SAF), présidé par Ross McInnes, lors de sa réunion tenue à Paris le 13 février 2025, a arrêté et autorisé la publication des comptes consolidés de Safran et celle du compte de rés (https://www.safran-group.com/fr/espace-presse/safran-publie-ses-resultats-annuels-2024-2025-02-14)
+- Publications et résultats  Safran : Découvrez l’ensemble des publications (document d’enregistrement universel, rapport intégré) ainsi que les présentations des résultats et présentations thématiques (conférences investisseurs, capital markets day et roadshows). (https://www.safran-group.com/fr/finance/publications-resultats)
+- Comptes et résultats Safran : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Safran : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/safran-FR0000073272-comptes.html)
+- Résultats entreprise SAFRAN, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SAFRAN SAF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSAF/)

@@ -1,6 +1,6 @@
 # Foncière Volta (SPEL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,24 +55,22 @@ Ratios calculés :
 | ROE | 7.7% | 5.6% | -5.2% | 1.8% |
 | Croissance du CA | 0.1% | 23.8% | 7.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Foncière Volta - Foncière Volta : Foncière Volta est une société foncière cotée sur Euronext à Paris (compartiment C), ayant bénéficié en mars 2008 de l'apport des Sociétés WGS, Criquet et Saint Martin. (https://www.foncierevolta.com/)
-- Foncière VOLTA: Actionnaires Dirigeants et Profil Société ... : 22 hours ago · Foncière VOLTA: Présentation de la société Foncière VOLTA, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées ... (https://www.zonebourse.com/cours/action/FONCIERE-VOLTA-5360/societe/)
-- Fonciere Volta SA, SPEL:PAR profile - FT.com : 5 days ago · Fonciere Volta SA (SPEL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SPEL:PAR)
-- Action - Foncière Volta : 5 days ago · Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/bourse/action.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Foncière Volta - Documents : Nov 13, 2026 · Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/information-financiere/documents.html)
-- Comptes et résultats Foncière Volta : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Foncière Volta : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-volta-FR0000053944-comptes.html)
-- Foncière Volta - Information Financière : Foncière Volta constitue un patrimoine immobilier assurant une trésorerie récurrente, un rendement élevé et la recherche de nouvelles opportunités d'investissem (https://www.foncierevolta.com/information-financiere/?annee=2025)
-- Société FONCIERE VOLTA : Chiffre d'affaires, statuts, extrait ... : FONCIERE VOLTA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fonciere-volta-338620834)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

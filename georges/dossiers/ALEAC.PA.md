@@ -1,6 +1,6 @@
 # EdiliziAcrobatica S.p.A. (ALEAC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Specialty Business Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 11,753,973
-- Cours / valeur comptable : 3.3412888
+- Capitalisation : 10,914,403
+- Cours / valeur comptable : 3.1026251
 - Marge nette : -13.4%
 - Marge opérationnelle : 0.7%
 - ROE : -156.3%
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | -212.3% | -10.4% | 21.1% | 43.3% |
 | Croissance du CA | 9.7% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse de la part de marché de Ediliziacrobatica SpA pour ... : Voir les performances de Ediliziacrobatica SpA en février 2024, analyser l'état des actions et la situation financière de Ediliziacrobatica SpA, découvrir les principaux concurrents de Ediliziacrobatica SpA, son empreinte numérique et bien plus encor (https://www.similarweb.com/fr/company/ediliziacrobatica.com/)
-- Ediliziacrobatica SpA (ALEAC) Publicly Disclosed Competitors ... : Ediliziacrobatica SpA (ALEAC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALEAC/competitors)
-- Les marques concurrente de EdiliziAcrobatica SpA : Créée en (Italie), EdiliziAcrobatica SpA possède 1034 marques concurrentes. EdiliziAcrobatica SpA appartient à EdiliziAcrobatica SpA, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est IT0005351504. Le secteur de EdiliziAcrobatica S (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-ediliziacrobatica-spa-40000033654-it0005351504/marques-concurrentes/)
-- Ediliziacrobatica SpA (ALEAC) Peers & Similar Stocks ... - ADVFN : Ediliziacrobatica SpA (ALEAC) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALEAC/peers-comparison)
+- 1 EDILIZIACROBATICA S.P.A. Siège social : Via Turati, 29 20121 Milano (MI) : 6.2.2.2. Concurrents dans le secteur des travaux sur cordes dans le bâtiment en Europe 
+- EdiliziAcrobatica S.p.A.: Actionnaires Dirigeants et Profil Société  ALEAC  IT0005351504  Zonebourse : August 5, 2022 - A. est la plus grande entreprise italienne dans son secteur et l'une des plus importantes d'Europe. 
+- EdiliziAcrobatica (EDAC) - Forum 100% Actions - Les Daubasses : Edilizi est dix fois plus grand que ses plus grands concurrents nationaux et plus de 30 fois plus grand que les 19 opérateurs suivants. 
+- Société EDILIZIACROB ALEAC Euronext Paris : Secteur d'activité, Actionnaire, PDG et Capitalisation - Boursorama : EdiliziAcrobatica S.p. A. est spécialisé dans les prestations de travaux sur cordes. 
 
 ## Recherche web : résultats et perspectives
 
-- Société EDILIZIACROBATICA FRANCE : Chiffre d'affaires ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. (https://www.pappers.fr/entreprise/ediliziacrobatica-france-848861175)
 - Financial statements and assessments - EdiliziAcrobatica : EdiliziAcrobatica S.P.A. Registered office: Via Turati 29 20121, Milan VAT no. 01438360990 REA: MI-1785877 Share capital: € 842,288.50 Contacts Operational headquarters General Management Viale Brigate Partigiane 18 16129 Genoa Tel. 800.826.969 info@ (https://ediliziacrobatica.com/en/financial-statements-and-assessments/)
+- Société EDILIZIACROBATICA FRANCE : Chiffre d'affaires ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. (https://www.pappers.fr/entreprise/ediliziacrobatica-france-848861175)
 - EdiliziAcrobatica S.p.A. publie ses résultats pour l'exercice ... : Aug 27, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 168,19 millions d'euros, contre 154,47 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/ediliziacrobatica-s-p-a-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7858dede8bf521)
-- EdiliziAcrobatica : résultats, chiffre d'affaires et PER : Consultez les données financières d'EdiliziAcrobatica (BIT EDAC, IT0005351504) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/edac-ediliziacrobatica/finances)
+- EdiliziAcrobatica S.p.A. publie ses résultats pour l'exercice ... : Mar 26, 2025 · Pour l'ensemble de l'année, la société a déclaré un chiffre d'affaires de 154,47 millions d'euros, contre 158,76 millions d'euros l'année précédente. (https://www.zonebourse.com/cours/action/EDILIZIACROBATICA-S-P-A-47214946/actualite/EdiliziAcrobatica-S-p-A-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2024-49475232/)

@@ -1,6 +1,6 @@
 # Arctic Bioscience AS (ABS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 19
 - Devise : NOK
-- Capitalisation : 60,921,140
-- PER (prévu) : -3.8305087
-- Cours / valeur comptable : 0.3918169
+- Capitalisation : 58,764,640
+- PER (prévu) : -3.6949155
+- Cours / valeur comptable : 0.3779473
 - Marge nette : -81.9%
 - Marge opérationnelle : -64.6%
 - ROE : -22.9%
@@ -19,7 +19,7 @@
 - Liquidité générale : 0.604
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.135
-- Plus haut 52 sem. : 3.68
+- Plus haut 52 sem. : 3.67
 - Plus bas 52 sem. : 2.0
 
 ## Activité (Yahoo Finance)
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -23.6% | -22.7% | -17.6% | -11.8% |
 | Croissance du CA | -7.8% | 28.8% | -1.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Top Arctic Bioscience Competitors and Alternatives  Craft.co : Arctic Bioscience's main competitors include Northeast Pharmaceutical Group, Servier, Libbs Farmaceutica and Merz North America. Compare Arctic Bioscience to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/arctic-bioscience/competitors)
-- BioArctic Competitors: Complete List & Market Landscape : The complete competitive landscape for BioArctic, including Eli Lilly and Company, Biogen, Clene, Roche, VectorY Therapeutics, Alzinova, and Neurimmune. (https://www.distillintelligence.com/competitors/bioarctic)
-- Arctic Bioscience : Comparaison sectorielle par Notation ... : Comparaison sectorielle Arctic Bioscience Pharmacies - Autres (Santé) - Performances sectorielles ABS. (https://www.zonebourse.com/cours/action/ARCTIC-BIOSCIENCE-119313662/secteur-notations/)
 - Arctic Bioscience : Performances sectorielles - Pharmacies ... : Comparaison sectorielle Arctic Bioscience Pharmacies - Autres (Santé) - Performances sectorielles 9TD:FRA (https://www.zonebourse.com/cours/action/ARCTIC-BIOSCIENCE-122370129/secteur/)
+- Arctic Bioscience : Comparaison Sectorielle de la ... : Comparaison sectorielle Arctic Bioscience Pharmacies - Autres (Santé) - Performances sectorielles ABS: (https://www.zonebourse.com/cours/action/ARCTIC-BIOSCIENCE-119313662/secteur-valorisation/)
+- Arctic Bioscience: Sector comparison by Surperformance© Rating : Sector comparison Arctic Bioscience Other Pharmaceuticals (Healthcare) - Sector performance 9TD: (https://www.marketscreener.com/quote/stock/ARCTIC-BIOSCIENCE-119537038/sector-ratings/)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2024 ARCTIC BIOSCIENCE : This is Arctic Bioscience · Board of Directors’ Report 
-- 1 Arctic Bioscience Presentation of financial results; : Other income increased with NOK 1,9 million · Improvement mainly due to increased activity in Arctic Algae 
-- Gross Profit - Arctic Bioscience AS (OSE:ABS) - Alpha Spread : Based on the financial report for Dec 31, 2025, Arctic Bioscience AS's Gross Profit amounts to 11m NOK. 
-- Arctic Bioscience AS, ABS:OSL profile - FT.com : Arctic Bioscience AS had net income fall 5.31% from a loss of 45.51m to a larger loss of 47.93m despite a 28.84% increase in revenues from 33.75m to 43.48m. 
+- Reports & Presentations - Arctic Bioscience : Dec 15, 2022 · Get the latest news and stock exchange notifications from Arctic Bioscience by subscribing to our newsletter. If you change your mind you can unsubscribe by following the link in the footer of any e-mail you receive from us. (https://www.arctic-bioscience.com/investors/reports-presentations/)
+- ANNUAL REPORT - arctic-bioscience.com : Building on the momentum from prior years, 2025 has been a year where Arctic Bioscience further strengthened its commer-cial platform, advanced its pharmaceutical pipeline, and improved its operational robust-ness in a measured and disciplined manner (https://www.arctic-bioscience.com/wp-content/uploads/2026/05/2025-Annual-Report-Arctic-Bioscience.pdf)
+- Arctic Bioscience 2026 filings — annual reports & disclosures : All 60 regulatory filings released by Arctic Bioscience in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arctic-bioscience/2026/)
+- Arctic Bioscience AS publie ses prévisions de chiffre d ... : Aug 27, 2026 · Arctic Bioscience AS a communiqué ses perspectives de revenus pour l'exercice 2026. (https://www.zonebourse.com/actualite-bourse/arctic-bioscience-as-publie-ses-previsions-de-chiffre-d-affaires-pour-l-exercice-2026-ce7858dfde88ff22)

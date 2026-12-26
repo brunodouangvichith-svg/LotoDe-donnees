@@ -1,6 +1,6 @@
 # Nekkar ASA (NKR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 174
 - Devise : NOK
-- Capitalisation : 2,345,846,528
-- PER (prévu) : 15.614484
-- Cours / valeur comptable : 7.795699
+- Capitalisation : 2,376,180,736
+- PER (prévu) : 15.816395
+- Cours / valeur comptable : 7.8965054
 - Marge nette : -6.3%
 - Marge opérationnelle : -2.7%
 - ROE : -8.2%
@@ -19,7 +19,7 @@
 - Liquidité générale : 1.067
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.332
-- Plus haut 52 sem. : 23.6
+- Plus haut 52 sem. : 23.9
 - Plus bas 52 sem. : 11.75
 
 ## Activité (Yahoo Finance)
@@ -55,13 +55,21 @@ Ratios calculés :
 | ROE | -13.8% | 19.8% | 20.1% | 9.6% |
 | Croissance du CA | -8.4% | 8.4% | 48.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 12/2025 | 06/2025 |
+|---|---|---|---|
+| Chiffre d'affaires | 129 | 197 | 139 |
+| Résultat opérationnel | -2 | 19 | -14 |
+| Résultat net | 1 | -14 | -9 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
@@ -69,4 +77,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nekkar ASA: Annual Integrated Report 2025 : Apr 30, 2026 · The report is attached to this release and is also available on the company’s website at www.nekkar.com. The annual financial statements have been prepared in European Single Electronic Format (ESEF) and are available as a separate att (https://www.nekkar.com/pressreleases/nekkar-asa-annual-integrated-report-2025-mol2r9e4)
+- Financials - nekkar.no : Nekkar aims to give shareholders a competitive long-term return that reflects the risk inherent in the company’s operations. Based on Nekkar’s capital structure and growth strategy, the shareholders’ return should be realized mainly through an increa (https://www.nekkar.com/financials)
+- Nekkar ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 jour) 110.71% Changement (1 an) Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/nekkar-asa/rapports-annuels/)
+- Nekkar ASA - Annual Reports - CompaniesMarketCap.com : Nekkar ASA Annual Reports from 2015 to 2025 (https://companiesmarketcap.com/nekkar-asa/annual-reports/)

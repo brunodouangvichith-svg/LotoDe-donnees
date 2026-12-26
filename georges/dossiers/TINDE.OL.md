@@ -1,6 +1,6 @@
 # Tinde Sparebank (TINDE.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -45,20 +45,28 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 3.9% | 7.4% | 7.2% | 6.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 96 | 119 | 101 | 113 |
+| Résultat net | 27 | 28 | 11 | 18 |
+| Croissance du CA sur un an | -13.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Tinde Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Tinde Sparebank Banques commerciales (Services Financiers) - Performances sectorielles TINDE: (https://www.zonebourse.com/cours/action/TINDE-SPAREBANK-106582452/secteur-valorisation/)
 - Tinde Sparebank : Performances sectorielles - Banques ... : Comparaison sectorielle Tinde Sparebank Banques commerciales (Services Financiers) - Performances sectorielles TINDE: (https://www.zonebourse.com/cours/action/TINDE-SPAREBANK-106582452/secteur/)
-- Tinde Sparebank (OSL:TINDE) Stock Price, Chart & NewsTinde Sparebank Capitalisation - Investing.comTinde Sparebank (TIND : 1 day ago · Get the latest Tinde Sparebank (OSL:TINDE) stock price quote with financials, statistics, dividends, charts, historical data and more. Le Capitalisation actuel de Tinde Sparebank est de 620,8 M. Comparez le Capitalisation actuel à la perf (https://stockanalysis.com/quote/osl/TINDE/)
-- Tinde Sparebank Capitalisation - Investing.com : Le Capitalisation actuel de Tinde Sparebank est de 620,8 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de TINDE à ses concurrents. (https://fr.investing.com/pro/OB:TINDE/explorer/marketcap)
+- Tinde Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Tinde Sparebank Banques commerciales (Services Financiers) - Performances sectorielles TINDE: (https://www.zonebourse.com/cours/action/TINDE-SPAREBANK-106582452/secteur-valorisation/)
+- Compare Tinde Sparebank (TINDE) vs. Competitors - TipRanks : Find Tinde Sparebank Stock competitors. Compare other Stocks that are similar to TINDE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:tinde/similar-stocks)
+- Tinde Sparebank Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Tinde Sparebank car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:TINDE/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Rapporter - Tinde Sparebank : Her finner du års- og kvartalsrapporter og Pilar 3-rapporter for Tinde Sparebank. (https://www.tinde.no/ombanken/Investorinformasjon/Rapporter)
-- Tinde Sparebank 2026 filings — annual reports & disclosures : Oct 21, 2026 · All 196 regulatory filings released by Tinde Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/romsdal-sparebank/2026/)
+- Tinde Sparebank 2026 filings — annual reports & disclosures : Oct 21, 2026 · All 200 regulatory filings released by Tinde Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/romsdal-sparebank/2026/)
 - Tinde Sparebank (OSL:TINDE) Financial Ratios - Stock Analysis : Dec 31, 2022 · Financial ratios for Tinde Sparebank (OSL:TINDE). Includes annual, quarterly and trailing numbers with history and charts. (https://stockanalysis.com/quote/osl/TINDE/financials/ratios/)
-- Tinde Sparebank (OSL:TINDE) Financials Overview - Stock Analysis : Dec 4, 2026 · Financials overview for Tinde Sparebank (OSL:TINDE) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/TINDE/financials/)
+- Tinde Sparebank (OSL:TINDE) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Tinde Sparebank (OSL:TINDE) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/TINDE/financials/)

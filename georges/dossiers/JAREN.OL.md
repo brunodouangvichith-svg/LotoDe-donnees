@@ -1,6 +1,6 @@
 # Jæren Sparebank (JAREN.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 103
 - Devise : NOK
-- Capitalisation : 1,814,912,896
-- PER (12 mois) : 10.918685
-- PER (prévu) : 10.265126
-- Cours / valeur comptable : 0.56544197
+- Capitalisation : 1,823,252,736
+- PER (12 mois) : 10.968859
+- PER (prévu) : 10.312297
+- Cours / valeur comptable : 0.56804025
 - Marge nette : 49.9%
 - Marge opérationnelle : 58.2%
 - ROE : 10.2%
-- Rendement du dividende (%) : 6.32
+- Rendement du dividende (%) : 6.31
 - Bêta : 0.162
 - Plus haut 52 sem. : 388.95
 - Plus bas 52 sem. : 310.05
@@ -44,20 +44,23 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.9% | 10.5% | 9.5% | 8.1% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 56 | 111 | 52 | 66 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Jæren Sparebank : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Jæren Sparebank Banques - Autres (Services Financiers) - Performances sectorielles JAREN: (https://www.zonebourse.com/cours/action/JAEREN-SPAREBANK-1413187/secteur-consensus/)
-- Jæren Sparebank : Performances sectorielles - Banques - Autres : Comparaison sectorielle Jæren Sparebank Banques - Autres (Services Financiers) - Performances sectorielles JAREN: (https://www.zonebourse.com/cours/action/JAEREN-SPAREBANK-1413187/secteur/)
-- Jæren Sparebank (JAREN) - List of Industry Peers and ... : See the industry peers and competitors for Jæren Sparebank (JAREN). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/OB-JAREN/industry/)
-- Jæren Sparebank: Sector comparison by Surperformance© Rating : Sector comparison Jæren Sparebank Other Banks (Financials) - Sector performance JAREN: (https://www.marketscreener.com/quote/stock/JAEREN-SPAREBANK-1413187/sector-ratings/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Jæren Sparebank 2026 filings — annual reports & disclosures : All 161 regulatory filings released by Jæren Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/jren-sparebank/2026/)
 - Investorinformasjon - Jæren Sparebank : Her finner du våre økonomiske rapporter, redegjørelser, vedtekter, presentasjoner og børsmeldinger samt informasjon om obligasjonslån, egenkapitalbevis og generalforsamlingen. Jæren Sparebank tilstreber å gi lik, tidsrettet og relevant informasjon ti (https://www.jaerensparebank.no/ombanken/Investorinformasjon)
-- Jæren Sparebank (OSL:JAREN) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Jæren Sparebank (OSL:JAREN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/JAREN/revenue/)
-- Jæren Sparebank (OSL:JAREN) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Jæren Sparebank (OSL:JAREN) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/JAREN/financials/)
+- Jæren Sparebank 2026 filings — annual reports & disclosures : All 161 regulatory filings released by Jæren Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/jren-sparebank/2026/)
+- Jæren Sparebank (OSL:JAREN) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Jæren Sparebank (OSL:JAREN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/JAREN/revenue/)
+- Jæren Sparebank (OSL:JAREN) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Jæren Sparebank (OSL:JAREN) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/JAREN/financials/)

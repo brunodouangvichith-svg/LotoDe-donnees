@@ -1,6 +1,6 @@
 # LVMH Moët Hennessy - Louis Vuitton, Société Européenne (MC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 196,647
 - Devise : EUR
-- Capitalisation : 180,306,591,744
-- PER (12 mois) : 16.750227
-- PER (prévu) : 15.737053
-- Cours / valeur comptable : 2.6611924
+- Capitalisation : 183,103,193,088
+- PER (12 mois) : 16.979073
+- PER (prévu) : 16.006643
+- Cours / valeur comptable : 2.7024682
 - Marge nette : 13.7%
 - Marge opérationnelle : 21.8%
 - ROE : 16.6%
 - Dette / capitaux propres (%) : 53.306
 - Liquidité générale : 1.631
-- Rendement du dividende (%) : 3.58
+- Rendement du dividende (%) : 3.48
 - Bêta : 0.874
 - Plus haut 52 sem. : 654.3
 - Plus bas 52 sem. : 357.15
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 16.1% | 18.6% | 24.9% | 25.6% |
 | Croissance du CA | -4.6% | -1.7% | 8.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-01-26
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Simply Wall St. · Has LVMH Moët Hennessy - Louis Vuitton Société Européenne (ENXTPA:MC) Fallen Too Far For Its Cash Flow?
+- 2026-12-23 · WWD · Arnault Family Proposes Tender Offer for Shares of Christian Dior
+- 2026-12-23 · Investing.com · Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks
 - 2026-12-21 · Yahoo Finance · Why Stacy London says the Birkin bag isn't the status symbol it used to be
 - 2026-12-22 · Investing.com · Jefferies cuts targets on luxury stocks amid weakening demand
-- 2026-12-17 · Investing.com · Bernstein downgrades 5 luxury stocks, sees a "bumpy ride" for the sector in 2027
-- 2026-12-16 · Associated Press · L’Oréal takes 10% stake in Giorgio Armani Group as part of succession plan
-- 2026-12-16 · The Telegraph · Zara overtakes Louis Vuitton owner as Europe’s most valuable retailer
 
 ## Recherche web : secteur et parts de marché
 
 - LVMH - Wikipedia : In addition to Louis Vuitton and Moët Hennessy, LVMH's portfolio includes Christian Dior SE, Givenchy, Fendi, Celine, Kenzo, Tiffany & Co., Bulgari, Loewe, TAG Heuer, Sephora and Loro Piana. (https://en.wikipedia.org/wiki/LVMH)
-- LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF ...Lvmh Moet Hennessy Louis Vuitton SE (MC) Comparaison de : LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Lvmh Moet Hennessy Louis Vuitton SE (MC) comparaison d (https://seekingalpha.com/symbol/LVMHF/peers/comparison)
-- Lvmh Moet Hennessy Louis Vuitton SE (MC) Comparaison des ... : Lvmh Moet Hennessy Louis Vuitton SE (MC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lvmh-moet-hennessy-louis-MC/concurrents)
+- LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF ...Bonne résistance de LVMH dans le contexte actuelChiffre : LVMH Moët Hennessy - Louis Vuitton, Société Européenne (LVMHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Oct 15, 2024 · L’annonce d’un partenariat mondial de 1 (https://seekingalpha.com/symbol/LVMHF/peers/comparison)
+- Bonne résistance de LVMH dans le contexte actuel : Oct 15, 2024 · L’annonce d’un partenariat mondial de 10 ans de LVMH avec la Formule 1 constitue un événement marquant ; plusieurs Maisons emblématiques de LVMH seront impliquées à partir de 2025 : Louis Vuitton, Moët Hennessy et TAG Heuer notamment. (https://www.lvmh.com/fr/publications/bonne-resistance-de-lvmh-dans-le-contexte-actuel)
 - Chiffres clés - LVMH : Leader mondial du luxe, LVMH fédère plus de 75 Maisons d’exception, réalisant 80,8 milliards d’euros de ventes en 2025 avec un réseau mondial de plus de 6 280 boutiques. (https://www.lvmh.com/fr/actionnaires/chiffres-cles)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - LVMH : LVMH, the world’s leading luxury products group, gathers 75 prestigious brands, with 84.7 billion euros revenue in 2024 and a retail network of over 6,3... (https://www.lvmh.com/en/investors)
-- Chiffres clés - LVMH : Leader mondial du luxe, LVMH fédère plus de 75 Maisons d’exception, réalisant 80,8 milliards d’euros de ventes en 2025 avec un réseau mondial de plus de 6 280 boutiques. (https://www.lvmh.com/fr/actionnaires/chiffres-cles)
+- Investors - LVMH : Apr 1, 2026 · LVMH, the world’s leading luxury products group, gathers 75 prestigious brands, with 84.7 billion euros revenue in 2024 and a retail network of over 6,3... (https://www.lvmh.com/en/investors)
+- Investors and analysts - LVMH : Dec 2, 2026 · You will find in this section all publications including press releases, presentations, annual and interim reports and reference documents. - LVMH. (https://www.lvmh.com/en/investors/investors-and-analysts)
 - LVMH – DEU 2025 : Le groupe LVMH a été créé en 1987 par la fusion de Moët Hennessy et Louis Vuitton. C’est en 1989 que Monsieur Arnault en devient l’actionnaire principal et le Président-directeur général avec l’ambition de faire de LVMH le leader mondial du luxe. (https://urd.lvmh.com/fr/2025)
-- LVMH Moet Hennessy Louis Vuitton : chiffre d'affaires et bilans : Nov 24, 2026 · LVMH Moet Hennessy Louis Vuitton (Paris) : société mère rentable (8,98 Md€ de bénéfice en 2025) et peu endettée. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/lvmh-moet-hennessy-louis-vuitton-775670417)
+- LVMH : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de LVMH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lvmh-FR0000121014-comptes.html)

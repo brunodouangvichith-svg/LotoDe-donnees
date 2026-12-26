@@ -1,6 +1,6 @@
 # Coheris SA (COH.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 65
 - Devise : EUR
-- Capitalisation : 44,347,488
-- PER (12 mois) : 16.25
-- PER (prévu) : 32.5
-- Cours / valeur comptable : 1.7947538
+- Capitalisation : 43,551,504
+- PER (12 mois) : 15.958333
+- PER (prévu) : 31.916666
+- Cours / valeur comptable : 1.7625401
 - Marge nette : 17.9%
 - Marge opérationnelle : 17.3%
 - ROE : 12.9%
 - Dette / capitaux propres (%) : 13.671
 - Liquidité générale : 1.94
-- Rendement du dividende (%) : 1.13
+- Rendement du dividende (%) : 1.04
 - Bêta : 0.434
 - Plus haut 52 sem. : 15.45
 - Plus bas 52 sem. : 6.54
@@ -57,21 +57,28 @@ Ratios calculés :
 | ROE | 13.1% | 16.6% | 17.2% | 30.0% |
 | Croissance du CA | 9.0% | 2.2% | 5.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Coheris SA, COH:PAR profile - FT.com - Financial Times : 22 hours ago · Coheris SA (COH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=COH:PAR)
-- Coheris SA, COH:PAR summary - FT.com - Financial TimesCoherent Market share relative to its competitors, as of Q3 ...Top : 4 days ago · Latest Coheris SA (COH:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 5 days ago · Coherent 's Q3 2026 quarter and 12 months market share, relative to the COHR's c (https://markets.ft.com/data/equities/tearsheet/summary?s=COH:PAR)
-- Coherent Corp. (COHR) Stock Competitors & Similar Stocks ...COHR Competitors for Coherent Corp Stock - Barchart.comCoher : Coherent Corp. (COHR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Competitors for Coherent Corp (COHR): view how companies in the same sector  (https://seekingalpha.com/symbol/COHR/peers/comparison)
-- Coheris Stock (COH) - Quote Euronext Paris- MarketScreener : Dec 31, 2025 · Coheris (COH:EPA): Stock quote, stock chart, quotes, analysis, advice, financials and news for Stock Coheris  Euronext Paris: COH  Euronext Paris (https://www.marketscreener.com/quote/stock/COHERIS-5187/)
+- Coheris SA, COH:PAR profile - FT.com - Financial Times : 2 days ago · Coheris SA (COH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=COH:PAR)
+- Meilleures alternatives et concurrents de 10 Coheris CRM ... - G2 : Trouvez des applications gratuites et payantes de premier plan similaires à Coheris CRM Suite pour vos besoins en Logiciel CRM. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/coheris-crm-suite/competitors/alternatives)
+- Coherent Corp. (COHR) Stock Competitors & Similar Stocks ...Coheris SA, COH:PAR forecasts - FT.com - Financial TimesCohe : Coherent Corp. (COHR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Coheris SA (COH:PAR) forecasts: consensus recommendations, research reports, (https://seekingalpha.com/symbol/COHR/peers/comparison)
+- Coheris SA, COH:PAR forecasts - FT.com - Financial Times : 4 days ago · Coheris SA (COH:PAR) forecasts: consensus recommendations, research reports, share price forecasts, dividends, and earning history and estimates. (https://markets.ft.com/data/equities/tearsheet/forecasts?s=COH:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Coheris : RÉSULTATS ANNUELS 2025 : Apr 29, 2026 · En 2025, COHERIS enregistre un chiffre d’affaires business 1 de 14,4 M€, en croissance de +6,9% par rapport à 2024, bénéficiant d’un second semestre en progression de +7,2%, après un premier semestre en hausse de 6,5%. (https://corporate.coheris.com/societe/communiques-financiers/coheris-resultats-annuels-2025/)
+- Coheris (Suresnes) : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Coheris est-elle rentable ? En 2025, Coheris a dégagé un bénéfice de 3,37 M€, soit 20,7 % de son chiffre d'affaires. 9 de ses 12 exercices connus depuis 2014 ont été bénéficiaires. (https://www.lescomptes.com/entreprise/coheris-399467927)
+- Comptes et résultats Coheris : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Coheris : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/coheris-FR0004031763-comptes.html)
+- Coheris Annual Report 2025 - financialfilings.com : Jun 1, 2026 · En 2025, COHERIS enregistre un chiffre d’affaires business de 14,4 M€, en croissance de 6,9% par rapport à 2024, bénéficiant d’un second semestre en progression de 7.2%, après un premier semestre en hausse de 6.5%. (https://financialfilings.com/filings/coheris/annual-report/2026/47922252/)

@@ -1,6 +1,6 @@
 # Inin Group AS (ININ.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 430
 - Devise : NOK
-- Capitalisation : 456,063,904
-- PER (prévu) : 35.0
-- Cours / valeur comptable : 1.1471648
+- Capitalisation : 479,518,656
+- PER (prévu) : 36.8
+- Cours / valeur comptable : 1.2061619
 - Marge nette : 30.2%
 - Marge opérationnelle : -2.9%
 - ROE : -21.5%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 1962.0% | -193.4% | -38.6% | -23.8% |
 | Croissance du CA | 6.6% | 29.5% | 921.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-15 · Simply Wall St. · Inin Group Leads These 3 Promising European Penny Stocks
@@ -63,11 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Inin Group AS Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Inin Group AS car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XOSL:ININ/explorer/marketcap)
+- Inin Group : Performances sectorielles - Construction de ... : Comparaison sectorielle Inin Group Construction de lignes de chemin de fer (Valeurs industrielles) - Performances sectorielles ININ: (https://www.zonebourse.com/cours/action/ININ-GROUP-109916918/secteur/)
+- Inin Group AS (72G) Capitalisation - Investing.com : Feb 8, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à Inin Group AS car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/DB:72G/explorer/marketcap)
+- Inin Group : Comparaison sectorielle par Notation ... : Comparaison sectorielle Inin Group Construction de lignes de chemin de fer (Valeurs industrielles) - Performances sectorielles ININ. (https://www.zonebourse.com/cours/action/ININ-GROUP-109916918/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Inin Group : H1 2022 presentation H2 2022 presentation Company presentations Inin Group Webcast presentation November 2022 Company presentation November 2022 Company and market update June 2022 Simplifai company presentation March 2022 (https://inin.no/reports-and-presentations/)
-- Annual report 2025 - inin.no : About Inin Group ININ Group is a listed investment company that pursues a vertical-focused buy-and-build strategy within infrastructure and industry services niches in the Nordics. pment initiatives. Inin Group combines private equity ownership and v (https://inin.no/wp-content/uploads/2026/05/ININ_2025-Arsrapport_inkl.-revisjonsberetning.pdf)
-- Inin Group AS 2025 filings — annual reports & disclosures : All 88 regulatory filings released by Inin Group AS in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/inin-group-as/2025/)
+- Reports and presentations - Inin Group : Company presentation November 2022 Company and market update June 2022 Simplifai company presentation March 2022 Inin Group operational update webcast (https://inin.no/reports-and-presentations/)
+- Inin Group AS publie ses résultats annuels pour l'exercice ... : May 8, 2026 · Inin Group AS a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/inin-group-as-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bd8d88df62c)
 - Inin Group AS 2026 filings — annual reports & disclosures : May 11, 2026 · All 73 regulatory filings released by Inin Group AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/inin-group-as/2026/)
+- Inin Group AS 2025 filings — annual reports & disclosures : All 88 regulatory filings released by Inin Group AS in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/inin-group-as/2025/)

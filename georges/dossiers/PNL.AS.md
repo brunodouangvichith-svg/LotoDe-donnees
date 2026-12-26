@@ -1,6 +1,6 @@
 # PostNL N.V. (PNL.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 31,531
 - Devise : EUR
-- Capitalisation : 417,671,104
-- PER (12 mois) : 20.2125
-- PER (prévu) : 12.800822
-- Cours / valeur comptable : 2.6595395
+- Capitalisation : 419,737,504
+- PER (12 mois) : 20.3125
+- PER (prévu) : 12.864154
+- Cours / valeur comptable : 2.6726975
 - Marge nette : 0.6%
 - Marge opérationnelle : 1.7%
 - ROE : 12.1%
 - Dette / capitaux propres (%) : 686.164
 - Liquidité générale : 1.061
-- Rendement du dividende (%) : 5.16
+- Rendement du dividende (%) : 4.92
 - Bêta : 0.638
 - Plus haut 52 sem. : 1.28
 - Plus bas 52 sem. : 0.758
@@ -57,24 +57,31 @@ Ratios calculés :
 | ROE | -9.1% | 8.4% | 27.8% | -561.0% |
 | Croissance du CA | 1.8% | 2.7% | 0.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 970 | 750 | 807 | 782 |
+| Résultat opérationnel | 110 | -17 | -34 | -16 |
+| Résultat net | 47 | -22 | -24 | -17 |
+
+Prochaine publication de résultats : 2027-02-22
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de PostNL  Similarweb : Voir les performances de PostNL en avril 2024, analyser l'état des actions et la situation financière de PostNL, découvrir les principaux concurrents de PostNL, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/postnl.nl/)
-- PostNL NV (PNL) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · PostNL NV (PNL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/postnl-nv-PNL/concurrents)
 - PostNL NV (PNL) Publicly Disclosed Competitors Comparison  ADVFN : PostNL NV (PNL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/PNL/competitors)
-- PostNL NV (PK) (PSTNY) Publicly Disclosed Competitors ... - ADVFN : PostNL NV (PK) (PSTNY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/PSTNY/competitors)
+- PostNL NV (PNL) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · PostNL NV (PNL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/postnl-nv-PNL/concurrents)
+- Analyse & Aperçu des parts de marché de PostNL  Similarweb : Voir les performances de PostNL en avril 2024, analyser l'état des actions et la situation financière de PostNL, découvrir les principaux concurrents de PostNL, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/postnl.nl/)
+- PostNL - Research and Markets : View market research reports for PostNL containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/postnl)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports: view online or download PDF version  PostNL : View PostNL annual reports online or download them in PDF. Annual reports of both PostNL and TNT can be found here. (https://www.postnl.nl/en/annual-reports/)
-- PostNL Annual Report 2025 : The ESEF package is available on https://annualreport.postnl.nl/2025/ and includes a human readable XHTML version of the Annual Report 2025. The PDF, online and printed versions of the Annual Report 2025 of PostNL are prepared for the ease of use. (https://annualreport.postnl.nl/app/uploads/2026/02/PostNL-Annual-Report-2025.pdf)
-- Comptes et résultats PostNL : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de PostNL : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/postnl-NL0009739416-comptes.html)
-- Financial Results  PostNL Newsroom : Quarterly results, trading updates and annual reports 2026 (https://newsroom.postnl.nl/en-NL/pages/financial-results/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

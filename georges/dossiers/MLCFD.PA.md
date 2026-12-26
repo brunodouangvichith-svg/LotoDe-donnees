@@ -1,6 +1,6 @@
 # Compagnie de Chemins de Fer Départementaux Société Anonyme (MLCFD.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -16,10 +16,10 @@
 - Marge opérationnelle : -92.9%
 - ROE : 5.1%
 - Liquidité générale : 17.271
-- Rendement du dividende (%) : 3.48
+- Rendement du dividende (%) : 3.39
 - Bêta : 0.037
 - Plus haut 52 sem. : 1190.0
-- Plus bas 52 sem. : 815.0
+- Plus bas 52 sem. : 900.0
 
 ## Activité (Yahoo Finance)
 
@@ -52,24 +52,25 @@ Ratios calculés :
 | ROE | 5.1% | 2.8% | 4.7% | 2.1% |
 | Croissance du CA | 12.3% | -50.5% | 97.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Liste de constructeurs ferroviaires — Wikipédia : Compagnie de chemins de fer départementaux (France) Construcciones y Auxiliar de Ferrocarriles - CAF (Espagne) Corifer (Italie) CRRC Corporation Limited (Chine) Colas Rail (France) Delachaux (France), (signalisation ferroviaire) Electro-Motive Diesel (https://fr.wikipedia.org/wiki/Liste_de_constructeurs_ferroviaires)
-- Compagnie de chemins de fer départementaux — Wikipédia : La Compagnie de chemins de fer départementaux (CFD) est une entreprise française historiquement spécialisée dans la construction de matériel ferroviaire. Elle a jadis travaillé à la construction et à l'exploitation de réseaux de lignes ferroviaires. (https://fr.wikipedia.org/wiki/Compagnie_de_chemins_de_fer_départementaux)
-- Le marché du transport ferroviaire : étude de marché - XerfiCFD Compagnie de Chemins de Fer Départementaux - PappersComp : LA SYNTHÈSE Cette synthèse attire l'attention du lecteur sur les conséquences de la modification de l'environnement économique, les tendances majeures du secteur, les évolutions prévisibles, en tirant parti des analyses sur les perspectives du marché (https://www.xerfi.com/presentationetude/le-marche-du-transport-ferroviaire_str07)
-- CFD Compagnie de Chemins de Fer Départementaux - Pappers : Description : COMPAGNIE DE CHEMINS DE FER DÉPARTEMENTAUX Société Anonyme au Capital de 1 million d’euros Siège Social : 29 Boulevard de Courcelles 75008 PARIS RCS PARIS B 542 100 086 - SIRET 542 100 086 00199 Avis d’annulation de L’AGO du 26 mars 202 (https://www.pappers.fr/entreprise/cfd-compagnie-de-chemins-de-fer-departementaux-542100086)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Chemins de Fer Départementaux : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Chemins de Fer Départementaux : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ch-fer-departement-FR0000037871-comptes.html)
-- Compagnie de Chemins de Fer Départementaux Société Anonyme ... : May 27, 2026 · Compagnie de Chemins de Fer Départementaux specializes in the design, construction and installation of railroad materials and equipment (locomotives, maneuvering and line locomotives, rail-road engines, rail cars, passenger cars, funic (https://www.marketscreener.com/news/compagnie-de-chemins-de-fer-departementaux-societe-anonyme-reports-earnings-results-for-the-full-yea-ce7f5cd9dc8df424)
-- Résultats entreprise CHEMIN FER DEPARTEMENTAUX, chiffre d ... : Consultez les données financières de CHEMIN FER DEPARTEMENTAUX MLCFD Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPMLCFD-OTC/)
-- Chiffre d'affaires et résultat Chemins de Fer Departementaux ... : Consultez les comptes détaillés de la société Chemins de Fer Departementaux. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/chemins-de-fer-departementaux-FR0000037871,FR.html)
+- Chemins de Fer Départementaux : comptes, chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Chemins de Fer Départementaux : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ch-fer-departement-FR0000037871-comptes.html)
+- Compagnie de Chemins de Fer Départementaux Société Anonyme ... : May 28, 2026 · La Compagnie de Chemins de Fer Départementaux Société Anonyme a communiqué ses résultats financiers pour l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/compagnie-de-chemins-de-fer-departementaux-societe-anonyme-publie-ses-resultats-pour-l-exercice-clos-ce7f5cd9dc8df424)
+- Compagnie de Chemins de Fer Départementaux Société Anonyme ... : Jun 24, 2024 · Compagnie de Chemins de Fer Départementaux Société Anonyme reported earnings results for the full year ended December 31, 2023. For the full year, the company reported sales was EUR 1.75 million compared to EUR 0.885285 million a year  (https://www.marketscreener.com/quote/stock/COMPAGNIE-DE-CHEMINS-DE-F-5444/news/Compagnie-de-Chemins-de-Fer-Departementaux-Societe-Anonyme-Reports-Earnings-Results-for-the-Full-47103051/)
+- Compagnie de Chemins de Fer Départementaux Société Anonyme ... : Dec 4, 2026 · Detailed annual and quarterly financials and income statement for Compagnie de Chemins de Fer Départementaux Société Anonyme (EPA:MLCFD). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/epa/MLCFD/financials/)

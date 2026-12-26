@@ -1,6 +1,6 @@
 # Engie SA (ENGI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : France
 - Effectif : 84,786
 - Devise : EUR
-- Capitalisation : 66,640,146,432
-- PER (12 mois) : 16.092024
-- PER (prévu) : 12.067537
-- Cours / valeur comptable : 1.9552739
+- Capitalisation : 67,605,581,824
+- PER (12 mois) : 16.325153
+- PER (prévu) : 12.242363
+- Cours / valeur comptable : 1.9836005
 - Marge nette : 6.0%
 - Marge opérationnelle : 12.7%
 - ROE : 12.2%
 - Dette / capitaux propres (%) : 143.77
 - Liquidité générale : 0.999
-- Rendement du dividende (%) : 5.24
+- Rendement du dividende (%) : 5.07
 - Bêta : 0.541
 - Plus haut 52 sem. : 29.89
-- Plus bas 52 sem. : 22.04
+- Plus bas 52 sem. : 22.12
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 11.6% | 11.9% | 7.3% | 0.6% |
 | Croissance du CA | -2.5% | -10.6% | -12.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Offshore Technology · Engie to sell 30% stake in Storengy France to Caisse des Dépôts
@@ -67,14 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents Engie : prix, notes et comparatif (2026) : Mar 8, 2019 · Les 8 principaux concurrents d'Engie en 2026 : EDF, TotalEnergies, Plenitude, Mint, Enercoop, Ekwateur, Ilek, OHM. Prix live, notes Selectra, taux de saisines ... (https://www.fournisseurs-electricite.com/fournisseurs/engie/concurrents)
-- Concurrents Engie : la liste complète pour l'électricité et ... : Jul 22, 2025 · Engie est le fournisseur historique de gaz en France. Depuis 2007, les consommateurs peuvent souscrire leur contrat d'électricité ou de gaz auprès d'un fournisseur alternatif. Qui sont les concurrents d'Engie et pourquoi changer d'offr (https://selectra.info/energie/fournisseurs/engie/concurrents)
+- Concurrents Engie : prix, notes et comparatif (2026) : Mar 8, 2019 · En 2026, Engie reste leader sur le gaz mais ses parts de marché s'érodent face à EDF, à des majors comme TotalEnergies, à des coopératives comme Enercoop, et à des acteurs verts comme Ilek ou Mint Énergie. (https://www.fournisseurs-electricite.com/fournisseurs/engie/concurrents)
+- Concurrents Engie : la liste pour l'électricité et le gaz : 4 days ago · Les concurrents d'Engie sont EDF, TotalEnergies, Plenitude et 16 autres fournisseurs de gaz et d'électricité. Notre liste complète des fournisseurs d'électricité et de gaz compare leurs offres sur un même logement : budget annuel au prix (https://selectra.info/energie/fournisseurs/engie/concurrents)
+- Engie : analyse du groupe et chiffres clés - Xerfi : Jul 31, 2026 · Il s’agit d’un acteur de premier plan du secteur de l’énergie, actif dans la distribution de gaz naturel et d’électricité. En 2025, le groupe se positionnait parmi les principaux acteurs européens, avec un chiffre d’affaires de 71,9 Md (https://www.xerfi.com/presentationetude/engie-etude-groupe_ent22)
 - Engie (ENGI) Comparaison des Concurrents Déclarés ... : Engie (ENGI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/engie-ENGI/concurrents)
-- Top ENGIE Competitors and Alternatives  Craft.co : ENGIE's main competitors include British Petroleum, Veolia, Vattenfall, TotalEnergies, Electricite de France and Exelon. Compare ENGIE to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/engie/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers annuels et rapports officiels - ENGIE : Découvrez les derniers résultats financiers d'ENGIE et suivez l'évolution de nos performances. Restez informé des actualités financières. (https://www.engie.com/investisseurs/publications-financieres/resultats-financiers/)
-- Publications Financières et Résultats Annuels - ENGIE : Sep 30, 2026 · Accédez aux publications financières d'ENGIE pour suivre la performance du Groupe et consulter les résultats annuels 2025. (https://www.engie.com/investisseurs/publications-financieres/)
-- Engie : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Engie : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/engie-FR0010208488-comptes.html)
-- Résultats d’ENGIE au 30 septembre 2026 - Newsroom Engie : Nov 5, 2026 · Résultats d’ENGIE au 30 septembre 2026 - Newsroom Engie Performance financière solide portée par une bonne exécution opérationnelle Résultats annuels 2026 attendus dans le haut de la fourchette de la guidance (https://newsroom.engie.com/actualites/resultats-d-engie-au-30-septembre-2026-3a3e8-ff316.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

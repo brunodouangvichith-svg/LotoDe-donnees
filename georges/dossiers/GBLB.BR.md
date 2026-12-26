@@ -1,6 +1,6 @@
 # Groupe Bruxelles Lambert SA (GBLB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,13 +8,13 @@
 - Industrie : Asset Management
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 9,734,195,200
-- PER (prévu) : 26.053043
-- Cours / valeur comptable : 0.93155575
+- Capitalisation : 9,827,458,048
+- PER (prévu) : 26.302654
+- Cours / valeur comptable : 0.9404808
 - Marge nette : -5.6%
 - Marge opérationnelle : 8.3%
 - Dette / capitaux propres (%) : 63.222
-- Rendement du dividende (%) : 6.31
+- Rendement du dividende (%) : 6.08
 - Bêta : 0.631
 - Plus haut 52 sem. : 85.65
 - Plus bas 52 sem. : 67.9
@@ -53,24 +53,32 @@ Ratios calculés :
 | ROE | -5.4% | 0.9% | 11.5% | -4.0% |
 | Croissance du CA | 2.7% | -1.3% | 9.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 12/2025 | 09/2025 | 06/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,758 | 1,522 | 1,548 | 1,582 |
+| Résultat opérationnel | 185 | -12 | n/d | 126 |
+| Résultat net | -25 | -416 | n/d | -50 |
+| Croissance du CA sur un an | 12.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe Bruxelles Lambert - Wikipedia : In 1976, CBLFI restructured and built up various participations in U.S. financial firms, including Lambert Brussels Witter (formerly the research boutique William D. Witter), to form Drexel Burnham Lambert, in which it was the largest shareholder wit (https://en.wikipedia.org/wiki/Groupe_Bruxelles_Lambert)
-- Groupe Bruxelles Lambert — Wikipédia : Ces dernières années, la société s'est désinvestie en grande partie du secteur de l'énergie, et notamment de Total et Engie. Elle a pour actionnaire majoritaire (à 50 %) la société de portefeuille suisse Pargesa, elle-même propriété de la société née (https://fr.wikipedia.org/wiki/Groupe_Bruxelles_Lambert)
-- Groupe Bruxelles Lambert SA: Objectif de Cours et Consensus ... : 22 hours ago · 09/11 La recommandation d’achat sur Groupe Bruxelles Lambert reconduite, Berenberg soulignant la croissance du portefeuille privé MT 06/11 GBL : bénéfice par action (BPA) abaissé (2026 : de ... (https://www.zonebourse.com/cours/action/GROUPE-BRUXELLES-LAMBERT--5953/consensus/)
-- Groep Brussel Lambert NV, GBLB:BRU profile - FT.com : 22 hours ago · Groep Brussel Lambert NV is a Belgium-based investment holding company. The Company has a diversified portfolio composed of global companies, such as Imerys, Adidas, Pernod Ricard, LafargeHolcim, Umicore and Ontex, among others. (https://markets.ft.com/data/equities/tearsheet/profile?s=GBLB:BRU)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Société GBL GROUPE BRUXELLES LAMBERT : Chiffre d'affaires ... : Sep 1, 2023 · Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que GBL GROUPE BRUXELLES LAMBERT applique soit différente. (https://www.pappers.fr/entreprise/gbl-groupe-bruxelles-lambert-978929958)
-- GBLB - Groupe Bruxelles Lambert SA Financials  Morningstar : 4 days ago · Review quarterly and annual revenue, net income, and cash flow for Groupe Bruxelles Lambert SA (GBLB:XBRU) stock through the last fiscal year. (https://www.morningstar.com/stocks/xbru/gblb/financials)
 - GROEP BRUSSEL LAMBERT (0407.040.209) : Chiffre d'affaires ... : GROEP BRUSSEL LAMBERT à Bruxelles (1000) : Bénéfice, perte, bilans, statuts, dirigeants, actionnaires, effectifs.. (https://www.pappers.be/fr/company/groupe-bruxelles-lambert-0407040209)
-- GROUPE BRUXELLES LAMBERT : Chiffre d'affaires, statuts ... : GROUPE BRUXELLES LAMBERT à 1000 BRUXELLES () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/groupe-bruxelles-lambert-892374083)
+- GBLB - Groupe Bruxelles Lambert SA Financials  Morningstar : 2 days ago · Review quarterly and annual revenue, net income, and cash flow for Groupe Bruxelles Lambert SA (GBLB:XBRU) stock through the last fiscal year. (https://www.morningstar.com/stocks/xbru/gblb/financials)
+- Groupe Bruxelles Lambert SA -Annual Report 2025 - Rapport ... : Apr 7, 2026 · Imediates a franchi plusieurs étapes majeures en 2025, notamment en réalisant un chiffre d'affaires record porté par une croissance à deux chiffres sur l'ensemble des marchés et des canaux, ainsi qu'une progression significative de ses  (https://financialfilings.com/filings/groupe-bruxelles-lambert-sa/annual-report/2026/33728812/)

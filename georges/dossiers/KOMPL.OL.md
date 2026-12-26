@@ -1,6 +1,6 @@
 # Komplett ASA (KOMPL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 848
 - Devise : NOK
-- Capitalisation : 1,201,126,016
-- PER (prévu) : 27.399435
-- Cours / valeur comptable : 0.7205514
+- Capitalisation : 1,159,347,712
+- PER (prévu) : 26.446411
+- Cours / valeur comptable : 0.6954887
 - Marge nette : -3.8%
 - Marge opérationnelle : 0.4%
 - ROE : -28.2%
@@ -56,20 +56,31 @@ Ratios calculés :
 | ROE | -32.0% | -7.4% | -38.1% | -0.9% |
 | Croissance du CA | 3.1% | -3.5% | 8.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,642 | 3,575 | 3,400 | 5,132 |
+| Résultat opérationnel | -21 | 11 | -32 | 98 |
+| Résultat net | -42 | -20 | -57 | -464 |
+| Croissance du CA sur un an | -5.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Komplett ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Komplett ASA Détaillants d'ordinateurs et d'électronique (Consommation cyclique) - Performances sectorielles KOMPL: (https://www.zonebourse.com/cours/action/KOMPLETT-ASA-124007890/secteur-valorisation/)
-- Komplett ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Komplett ASA Détaillants d'ordinateurs et d'électronique (Consommation cyclique) - Performances sectorielles GJ60:FRA (https://www.zonebourse.com/cours/action/KOMPLETT-ASA-124047167/secteur-valorisation/)
-- Komplett ASA (OSL:KOMPL) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Komplett ASA (OSL:KOMPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOMPL/revenue/)
-- Komplett ASA: Shareholders Board Members Managers and Company ... : Oct 26, 2026 · Komplett ASA is a Norway-based online retailer of electronic products in Scandinavia. The Company operates within three reporting segments: B2C, B2B and Distribution. (https://www.marketscreener.com/quote/stock/KOMPLETT-ASA-124007890/company/)
+- Komplett ASA (KOMPL) Chiffre d'affaires - Investing.com : Dec 15, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Komplett ASA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/XOSL:KOMPL/explorer/total_rev)
+- Komplett ASA : Comparaison Sectorielle (Détaillants d ... : Comparaison sectorielle Komplett ASA Détaillants d'ordinateurs et d'électronique (Consommation cyclique) - Performances sectorielles KOMPL: (https://www.zonebourse.com/cours/action/KOMPLETT-ASA-124007890/secteur-consensus/)
+- Komplett ASA, KOMPL:OSL profile - FT.com - Financial Times : 3 days ago · Komplett ASA is a Norway-based online retailer of electronic products in Scandinavia. The Company operates within three reporting segments: B2C, B2B and Distribution. (https://markets.ft.com/data/equities/tearsheet/profile?s=KOMPL:OSL)
+- Komplett ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Komplett ASA Détaillants d'ordinateurs et d'électronique (Consommation cyclique) - Performances sectorielles KOMPL O:STO (https://www.zonebourse.com/cours/action/KOMPLETT-ASA-124007891/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Komplett : Annual reports Komplett Group Investor Relations Financial information Annual Reports Financial information Quarterly Reports Annual Reports Presentations (https://www.komplettgroup.com/investor-relations/financial-information/annual-reports/)
 - Financial information - Komplett : Komplett Group's year over year financial information, annual or quarterly numbers. (https://www.komplettgroup.com/investor-relations/financial-information/)
 - Komplett ASA 2026 filings — annual reports & disclosures : Jun 10, 2026 · All 102 regulatory filings released by Komplett ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/komplett-asa/2026/)
-- Komplett ASA (OSL:KOMPL) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for Komplett ASA (OSL:KOMPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOMPL/revenue/)
+- Komplett ASA (KOMPL) Chiffre d'affaires - Investing.com : Dec 15, 2026 · En termes de chiffre d'affaires, Komplett a affiché une médiane de 14,932 milliards pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/XOSL:KOMPL/explorer/total_rev)

@@ -1,6 +1,6 @@
 # Distribuzione Elettrica Adriatica S.p.a. (DEA.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -42,20 +42,21 @@ Ratios calculés :
 | ROE | 7.5% | 7.1% | 3.4% | 3.1% |
 | Croissance du CA | 19.5% | 106.7% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Distribuzione Elettrica Adriatica SpA, DEA:MIL profile - FT.com : Dec 14, 2026 · Distribuzione Elettrica Adriatica SpA (DEA:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DEA:MIL)
-- Distribuzione Elettrica Adriatica S.p.a. (BIT:DEA) Revenue : 11 hours ago · In the year 2025, Distribuzione Elettrica Adriatica S.p.a. had annual revenue of 45.42M with 23.64% growth. That makes Distribuzione Elettrica Adriatica S.p.a. the 28,795th largest company in the world by revenue and 236th in Italy. (https://stockanalysis.com/quote/bit/DEA/revenue/)
-- DISTRIBUZIONE ELETTRICA ADRIATICA SPA Company Profile ... : Find company research, competitor information, contact details & financial data for DISTRIBUZIONE ELETTRICA ADRIATICA SPA of SANREMO, IMPERIA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.distribuzione_elettrica_adriatica_spa.998b2f7bbd3c26e5f31019432d02c955.html)
-- Distribuzione Elettrica Adriatica SpA (DEA) - ADVFN : Distribuzione Elettrica Adriatica SpA (DEA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/DEA/peers-comparison)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Distribuzione Elettrica Adriatica S.p.A.: 2026 filings : All 50 regulatory filings released by Distribuzione Elettrica Adriatica S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/distribuzione-elettrica-adriatica-spa/2026/)
 - Distribuzione Elettrica Adriatica S.p.A. — 2025 filings : All 17 regulatory filings released by Distribuzione Elettrica Adriatica S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/distribuzione-elettrica-adriatica-spa/2025/)
 - DEA.IT  Distribuzione Elettrica Adriatica S.p.A. Annual ... : Distribuzione Elettrica Adriatica S.p.A. annual income statement. View DEA.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/DEA/financials/annual/income-statement)
-- Distribuzione Elettrica Adriatica S.p.a. Reports Earnings ... : Apr 13, 2026 · Distribuzione Elettrica Adriatica SpA is an Italy-based company engaged in the electric utilities sector. The Company focuses primarily on distribution of electrical energy as well as on public lightning systems. (https://www.marketscreener.com/news/distribuzione-elettrica-adriatica-s-p-a-reports-earnings-results-for-the-full-year-ended-december-3-ce7e50dcd089f423)
+- Distribuzione Elettrica Adriatica S.p.a. Reports Earnings ... : Apr 13, 2026 · Distribuzione Elettrica Adriatica S.p.a. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 39.4 million compared to EUR 32.98 million a year ago. Revenue was EUR  (https://www.marketscreener.com/news/distribuzione-elettrica-adriatica-s-p-a-reports-earnings-results-for-the-full-year-ended-december-3-ce7e50dcd089f423)

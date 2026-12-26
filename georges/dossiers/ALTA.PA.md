@@ -1,6 +1,6 @@
 # Altarea SCA (ALTA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 1,594
 - Devise : EUR
-- Capitalisation : 1,852,323,456
-- PER (12 mois) : 49.933334
-- PER (prévu) : 8.082391
-- Cours / valeur comptable : 1.1589046
+- Capitalisation : 1,926,515,328
+- PER (12 mois) : 51.933334
+- PER (prévu) : 8.406118
+- Cours / valeur comptable : 1.2053226
 - Marge nette : 1.9%
 - Marge opérationnelle : 9.5%
 - ROE : 3.5%
 - Dette / capitaux propres (%) : 93.012
 - Liquidité générale : 1.06
-- Rendement du dividende (%) : 10.71
+- Rendement du dividende (%) : 10.27
 - Bêta : 0.779
 - Plus haut 52 sem. : 131.4
 - Plus bas 52 sem. : 68.9
@@ -52,24 +52,30 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 0.5% | 0.4% | -27.1% | 13.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - Altarea — Wikipédia : Altarea, anciennement Altarea Cogedim, est un promoteur immobilier français spécialisé dans le secteur du logement, de l'immobilier d'entreprise et du commerce. La société est également une foncière détenant principalement des centres commerciaux. Al (https://fr.wikipedia.org/wiki/Altarea)
 - Les marques concurrente de ALTAREA : La marque ALTAREA, fondée en 1999 (France), a 31 marques sœurs et 51 marques concurrentes. La marque ALTAREA est détenue par Altarea, société cotée à Paris. Le code ISIN de Altarea (numéro mondial de société cotée) est FR0000033219. ALTAREA appartien (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-altarea-20114824600-fr0000033219/marques-concurrentes/)
-- Altarea SCA, ALTA:PAR profile - FT.com - Financial Times : 5 days ago · Altarea SCA (ALTA:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALTA:PAR)
-- Groupe - Altarea : Leader de la transformation urbaine bas carbone, Altarea les accompagne dans leurs transitions écologique, sociale et sociétale en mobilisant toute la palette de ses expertises. (https://www.altarea.com/groupe/)
+- Altarea (ALTA) Publicly Disclosed Competitors Comparison  ADVFN : Altarea (ALTA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALTA/competitors)
+- Altarea SCA, ALTA:PAR summary - FT.com - Financial TimesAltareaActionnaires - AltareaAltarea SCA (ATRRF) Stock Price, Ch : 2 days ago · Latest Altarea SCA (ALTA:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Altarea est le leader français de la transformation urbaine bas carbone avec l’offre immobi (https://markets.ft.com/data/equities/tearsheet/summary?s=ALTA:PAR)
 
 ## Recherche web : résultats et perspectives
 
 - RÉSULTATS ANNUELS 2025 - altarea.com : Altarea continuera à s’appuyer sur sa structure bilantielle solide et maintiendra une liquidité forte et une politique financière compatible avec une notation investment grade (https://www.altarea.com/wp-content/uploads/2025/04/ALTAREA_Presentation-resultats-annuels-2025-1.pdf)
 - Résultats entreprise ALTAREA, chiffre d'affaires (CA) et ... : Consultez les données financières de ALTAREA ALTA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALTA/)
-- Comptes et résultats Altarea : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Altarea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/altarea-FR0000033219-comptes.html)
-- Résultats entreprise ALTAREA, chiffre d'affaires (CA) et ... : Consultez les données financières de ALTAREA FR0000033219 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPFR0000033219/)
+- Comptes et résultats Altarea : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Altarea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/altarea-FR0000033219-comptes.html)
+- Chiffre d'affaires et résultat Altarea, comptes détaillés ... : Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/altarea-FR0000033219,FR.html)

@@ -1,6 +1,6 @@
 # Cloudberry Clean Energy ASA (CLOUD.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 62
 - Devise : NOK
-- Capitalisation : 6,216,250,368
-- PER (12 mois) : 40.90909
-- PER (prévu) : 8.862223
-- Cours / valeur comptable : 0.7449509
+- Capitalisation : 6,262,297,088
+- PER (12 mois) : 40.0
+- PER (prévu) : 8.927869
+- Cours / valeur comptable : 0.7504691
 - Marge nette : 14.2%
 - Marge opérationnelle : 23.0%
 - ROE : 3.2%
@@ -57,18 +57,29 @@ Ratios calculés :
 | ROE | 1.4% | 2.3% | 6.9% | 3.2% |
 | Croissance du CA | 4.2% | -10.2% | 181.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 302 | 190 | 194 | 213 |
+| Résultat opérationnel | 87 | 39 | 40 | 43 |
+| Résultat net | 25 | 2 | 92 | -3 |
+| Croissance du CA sur un an | 132.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-04 · GuruFocus.com · Cloudberry Clean Energy ASA (STU:52K) (Q3 2026) Earnings Call Highlights: Record Revenues, ...
 - 2026-08-19 · GuruFocus.com · Cloudberry Clean Energy ASA (STU:52K) (Q2 2026) Earnings Call Highlights: EBITDA Nearly Doubles ...
 - 2026-05-12 · GuruFocus.com · Cloudberry Clean Energy ASA (STU:52K) Q1 2026 Earnings Call Highlights: Strategic Expansion and ...
-- 2026-03-16 · Power Technology · Cloudberry to acquire 50% stake in onshore wind farm in Finland
 - 2026-03-16 · Energy Monitor · Cloudberry to acquire 50% stake in onshore wind farm in Finland
+- 2026-03-16 · Power Technology · Cloudberry to acquire 50% stake in onshore wind farm in Finland
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

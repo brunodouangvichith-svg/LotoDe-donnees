@@ -1,11 +1,11 @@
 # Bitcoin USD (BTC-USD)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Devise : USD
-- Capitalisation : 964,215,832,576
+- Capitalisation : 993,398,161,408
 - Plus haut 52 sem. : 97860.6
 - Plus bas 52 sem. : 40863.93
 
@@ -13,24 +13,25 @@
 
 Non disponibles pour ce titre (indice, crypto ou société non couverte).
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · Yahoo Finance Video · Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?
-- 2026-12-22 · Yahoo Finance Video · Japan's Daiwa prepares to launch crypto trading in 2027
-- 2026-12-22 · MT Newswires · Sector Update: Financial Stocks Higher Late Afternoon
-- 2026-12-22 · TheStreet · Coinbase is down 58% this year and it's not even the worst crypto stock
-- 2026-12-22 · BeInCrypto · Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design
+- 2026-12-26 · BeInCrypto · 5 Bullish Developments for Hyperliquid Heading Into 2027
+- 2026-12-26 · TheStreet · China plans another drastic Bitcoin move after 5 years
+- 2026-12-26 · 24/7 Wall St. · Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?
+- 2026-12-26 · decrypt · The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+- 2026-12-26 · 24/7 Wall St. · Analysts See 69% Upside for Coinbase Stock by 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Bitcoin Market Size, Competitors, Trends & Forecast to 2032Quels sont les principaux concurrents du secteur des crypto . : Companies involved in international trade are also leveraging Bitcoin to bypass currency conversion fees and hedge against exchange rate volatility. As the global economy becomes more interconnected, the demand for efficient and cost-effective paymen (https://www.researchandmarkets.com/report/bitcoin)
-- Quels sont les principaux concurrents du secteur des crypto ... : Jan 21, 2026 · Ce guide complet analyse les principaux concurrents du secteur des cryptomonnaies en 2026, en s’intéressant à la hiérarchie des capitalisations, aux indicateurs de performance et aux tendances d’adoption des utilisateurs. Bitcoin et Et (https://www.gate.com/fr/crypto-wiki/article/what-are-the-top-crypto-competitors-and-how-do-their-market-cap-performance-and-user-adoption-compare-in-2026-20260121)
-- Marché des Technologies Bitcoin - Tendances, Croissance et ... : Par secteur d'utilisateur final, les services financiers dominaient avec une part de 41,75 % du marché des technologies Bitcoin en 2025 ; le secteur de la santé devrait croître à un CAGR de 12,29 % entre 2026 et 2031. (https://www.mordorintelligence.com/fr/industry-reports/global-bitcoin-technology-market-industry)
-- Quelle différence distingue les principaux concurrents en ... : Dec 28, 2025 · Comparez les principaux acteurs du secteur des cryptomonnaies en 2025 : Bitcoin, Ethereum et les nouvelles blockchains Layer-1. (https://www.gate.com/fr/crypto-wiki/article/what-is-the-difference-between-major-cryptocurrency-competitors-and-their-market-share-in-2025-20251228)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Bitcoin Returns by Year: Annual Returns Table (2013–2026 ... : 1 day ago · Table of Bitcoin (BTC-USD) annual returns for every calendar year from 2013, with each year's price path, a returns bar chart, annualized (CAGR) and best/worst years. (https://chartrow.com/bitcoin/returns)
-- Bitcoin USD : résultats, chiffre d'affaires et PER : Consultez les données financières de Bitcoin USD : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/bitcoin-btc-usd/finances)
-- Bitcoin Analytics: Price Dynamics, Quarterly Returns, and ... : Comprehensive analysis of Bitcoin price dynamics, quarterly returns, and annual trends in dollars. Our detailed research unveils dynamic interconnections between Bitcoin and the US dollar, providing valuable insights based on current data. (https://cryptorank.io/price/bitcoin/analytics)
-- Prix et rendement du Bitcoin par année : tableau 2011–2026 : Oct 16, 2026 · Prix du Bitcoin par année en dollars et euros, 2011–2026 : clôtures annuelles, rendements, plus hauts, plus bas, baisses, halvings, face au S&P 500 et à l'or. (https://www.simianx.ai/fr/stories/bitcoin-returns-by-year-every-year-2011-2026-table)
+- Bitcoin Group SE : Dernier bilan comptable publié 10 ans d'historiques  Zonebourse : Chiffre d’affaires, CAGR sur 3 ans · 30,85 · 9,83 · -19,81 · -28,27 · 6,39 · Retrouvez les derniers bilans comptables publiées par Bitcoin Group SE… 
+- Coinbase Global, Inc.: Agenda Calendrier Financier et Publications de Résultats  COIN  US19260Q1076  Zonebourse : Période Fiscale: Chiffre d'affairesMillions USD; Décembre: PubliéPrévisionEcart; 2023: 3 1082 9605.01%; 2024: 6 5646… 
+- American Bitcoin : 6 000 BTC en réserve malgré 153 millions de pertes  ActuCrypto .info : February 26, 2026 - Elle affiche 185,2 millions de dollars de chiffre d’affaires en 2025, avec une très forte marge brute de 50 %. 
+- JPMorgan Projects Bitcoin Annual Returns Between -11.2% and 16.6% Over a Decade  KuCoin : October 20, 2026 - JPMorgan's bull case projects annual Bitcoin returns of 16.6%. JPMorgan's bear case projects annual Bitcoin returns of -11.2%. 
