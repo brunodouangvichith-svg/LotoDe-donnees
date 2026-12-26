@@ -24,14 +24,11 @@ jobs:
       - run: pip install -r georges/requirements.txt
       - name: Prix quotidiens de toutes les valeurs
         run: python -X utf8 georges/prix_ci.py
-      - name: Réseau de neurones d'aide à l'analyse (entraînement et prévisions)
-        env: { GEORGES_PRIX: georges/prix, GEORGES_SORTIE: georges/data/neurones.json }
-        run: python -X utf8 georges/neurones.py
-      - name: Enregistrer les prix et le réseau
+      - name: Enregistrer les prix
         run: |
-          git add georges/prix georges/data/neurones.json
+          git add georges/prix
           if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "Prix quotidiens et réseau de neurones Georges du $(date -u +%Y-%m-%d)"
+          git commit -q -m "Prix quotidiens Georges du $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4 5 6; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 12 + 3)); done
