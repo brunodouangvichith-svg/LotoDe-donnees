@@ -1,6 +1,6 @@
 # Akzo Nobel N.V. (AKZA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 29,900
 - Devise : EUR
-- Capitalisation : 11,370,675,200
-- PER (12 mois) : 17.366491
-- PER (prévu) : 15.678174
-- Cours / valeur comptable : 2.3430104
+- Capitalisation : 11,476,943,872
+- PER (12 mois) : 17.667545
+- PER (prévu) : 15.850621
+- Cours / valeur comptable : 2.3649077
 - Marge nette : 6.6%
 - Marge opérationnelle : 7.6%
 - ROE : 14.9%
 - Dette / capitaux propres (%) : 129.548
 - Liquidité générale : 1.926
-- Rendement du dividende (%) : 3.02
+- Rendement du dividende (%) : 2.96
 - Bêta : 1.117
 - Plus haut 52 sem. : 68.18
 - Plus bas 52 sem. : 46.18
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 13.6% | 11.8% | 10.2% | 8.1% |
 | Croissance du CA | -5.2% | 0.4% | -1.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2,538 | 2,589 | 2,386 | 2,372 |
+| Résultat opérationnel | -73 | 251 | 177 | 787 |
+| Résultat net | -178 | 139 | 93 | 598 |
+| Croissance du CA sur un an | -0.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-03
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-18 · Investing.com · Goldman Sachs flags top U.S. chemicals stocks to watch in 2027
@@ -67,10 +78,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top AkzoNobel Competitors and Alternatives  Craft.co : AkzoNobel's main competitors include DSM, Sherwin-Williams, BASF Group, LANXESS and PPG Industries. Compare AkzoNobel to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/akzo-nobel/competitors)
-- Akzo Nobel N.V. (AKZOY) Stock Competitors & Similar Stocks ...Akzo Nobel N.V. (AKZOF) Stock Competitors & Similar Stocks : Akzo Nobel N.V. (AKZOY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Akzo Nobel N.V. (AKZOF) key stats comparison: compare with other stocks by metrics: val (https://seekingalpha.com/symbol/AKZOY/peers/comparison)
-- Akzo Nobel N.V. (AKZOF) Stock Competitors & Similar Stocks ...Akzo Nobel NV (AKZA) Publicly Disclosed Competitors ... -  : Akzo Nobel N.V. (AKZOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Akzo Nobel NV (AKZA) key stats comparison - compare competitors by market cap, revenue, (https://seekingalpha.com/symbol/AKZOF/peers/comparison)
-- Akzo Nobel NV (AKZA) Publicly Disclosed Competitors ... - ADVFN : Akzo Nobel NV (AKZA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AKZA/competitors)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

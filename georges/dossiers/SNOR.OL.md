@@ -1,6 +1,6 @@
 # SpareBank 1 Nordmøre (SNOR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 221
 - Devise : NOK
-- Capitalisation : 1,678,252,160
-- PER (12 mois) : 11.432098
-- PER (prévu) : 9.962345
-- Cours / valeur comptable : 0.38412717
+- Capitalisation : 1,667,378,048
+- PER (12 mois) : 11.358025
+- PER (prévu) : 9.897795
+- Cours / valeur comptable : 0.38163823
 - Marge nette : 44.1%
 - Marge opérationnelle : 53.3%
 - ROE : 9.9%
-- Rendement du dividende (%) : 5.91
+- Rendement du dividende (%) : 5.98
 - Bêta : 0.156
 - Plus haut 52 sem. : 211.9
 - Plus bas 52 sem. : 173.0
@@ -45,20 +45,20 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.9% | 11.7% | 8.4% | 9.3% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 84 | 173 | 82 | 120 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- SpareBank 1 Nordmøre: Revenue, Competitors, Alternatives : SpareBank 1 Nordmøre top competitors are Bank Norwegian, OBOS-banken and Bulder and they have annual revenue of $34.2M and 148 employees. (https://growjo.com/company/SpareBank_1_Nordmøre)
-- Rapporter  SpareBank 1 Nordmøre : SpareBank 1 Nordmøre presenterer alternative resultatmål (APM'er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standards) og er nødvendigvis ikke direkte sammenlignbare med an (https://www.sparebank1.no/nb/nordmore/om-oss/investor/finansiell-info/rapporter.html)
-- Analyse SpareBank 1 Markets de la part de marché pour octobre ... : Voir les performances de SpareBank 1 Markets en octobre 2026, analyser l'état des actions et la situation financière de SpareBank 1 Markets, découvrir les principaux concurrents de SpareBank 1 Markets, son empreinte numérique et bien plus encore - Cl (https://www.similarweb.com/fr/company/sb1markets.no/)
-- SpareBank 1 Nordmøre : Comparaison Sectorielle (Banques ... : Comparaison sectorielle SpareBank 1 Nordmøre Banques - Autres (Services Financiers) - Performances sectorielles MZ3: (https://www.zonebourse.com/cours/action/SPAREBANK-1-NORDMORE-151443383/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Rapporter  SpareBank 1 Nordmøre : SpareBank 1 Nordmøre presenterer alternative resultatmål (APM'er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standards) og er nødvendigvis ikke direkte sammenlignbare med an (https://www.sparebank1.no/nb/nordmore/om-oss/investor/finansiell-info/rapporter.html)
-- SpareBank 1 Nordmøre 2025 filings — annual reports ... : All 256 regulatory filings released by SpareBank 1 Nordmøre in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-nordmre/2025/)
-- SpareBank 1 Nordmøre (OSL:SNOR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for SpareBank 1 Nordmøre (OSL:SNOR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SNOR/revenue/)
-- SpareBank 1 Nordmøre (MZ3) Chiffre d'affaires - Investing.com : Dec 3, 2025 · Le chiffre d'affaires de SpareBank 1 Nordmøre pour les douze derniers mois est de 91,32 millions. Consulter tendances, graphiques du Chiffre d'affaires de SpareBank 1 Nordmøre et plus. (https://fr.investing.com/pro/BST:MZ3/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

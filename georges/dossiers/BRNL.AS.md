@@ -1,6 +1,6 @@
 # Brunel International N.V. (BRNL.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 10,556
 - Devise : EUR
-- Capitalisation : 335,216,960
-- PER (12 mois) : 44.399998
-- PER (prévu) : 11.78761
-- Cours / valeur comptable : 1.2817551
+- Capitalisation : 341,760,256
+- PER (12 mois) : 45.266666
+- PER (prévu) : 12.017699
+- Cours / valeur comptable : 1.3067744
 - Marge nette : 0.7%
 - Marge opérationnelle : 1.8%
 - ROE : 3.7%
 - Dette / capitaux propres (%) : 47.427
 - Liquidité générale : 2.422
-- Rendement du dividende (%) : 0.92
+- Rendement du dividende (%) : 0.88
 - Bêta : 0.412
 - Plus haut 52 sem. : 7.89
 - Plus bas 52 sem. : 6.13
@@ -57,20 +57,20 @@ Ratios calculés :
 | ROE | 1.1% | 9.5% | 10.5% | 9.6% |
 | Croissance du CA | -10.8% | 2.6% | 12.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-15 · Simply Wall St. · European Undervalued Small Caps With Insider Buying To Explore In April 2026
 
 ## Recherche web : secteur et parts de marché
 
-- Brunel International NV (BRNL) Comparaison des Concurrents ... : Brunel International NV (BRNL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/brunel-international-nv-BRNL/concurrents)
-- Brunel International NV (BRNL) Publicly Disclosed ... - ADVFN : Brunel International NV (BRNL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BRNL/competitors)
-- Compare Brunel International N.V. (BRNL) vs. Competitors : Find Brunel International N.V. Stock competitors. Compare other Stocks that are similar to BRNL in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:brnl/similar-stocks)
-- Brunel International N.V. : Comparaison Sectorielle de la ... : Sep 11, 2026 · Comparaison sectorielle Brunel International N.V. Services pour l'emploi - Autres (Valeurs industrielles) - Performances sectorielles BRNL: (https://www.zonebourse.com/cours/action/BRUNEL-INTERNATIONAL-N-V-111966818/secteur-valorisation/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Brunel International : comptes, chiffre d'affaires, résultat ... : 6 days ago · Retrouvez les comptes consolidés IFRS de Brunel International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/brunel-internat-NL0010776944-comptes.html)
-- Résultats entreprise BRUNEL INTL, chiffre d'affaires (CA) et ... : Consultez les données financières de BRUNEL INTL BRNL Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rABRNL/)
-- BRNL.NL  Brunel International N.V. Financial Statements - WSJBrunel International (BRNL.AS) - Aperçu financierBrunel Int : Brunel International N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BRNL.NL financial statements in full. Ces chiffres proviennent des rapports annuels et intermédiaires de Brunel International. Les val (https://www.wsj.com/market-data/quotes/NL/BRNL/financials)
-- Brunel International (BRNL.AS) - Aperçu financier : Ces chiffres proviennent des rapports annuels et intermédiaires de Brunel International. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre  (https://companiesmarketcap.com/fr/brunel-international/apercu/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

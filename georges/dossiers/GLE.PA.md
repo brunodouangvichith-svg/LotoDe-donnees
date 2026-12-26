@@ -1,6 +1,6 @@
 # Société Générale Société anonyme (GLE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : France
 - Effectif : 110,000
 - Devise : EUR
-- Capitalisation : 49,407,234,048
-- PER (12 mois) : 8.458897
-- PER (prévu) : 7.4124336
-- Cours / valeur comptable : 0.673479
+- Capitalisation : 50,152,570,880
+- PER (12 mois) : 8.586504
+- PER (prévu) : 7.5242543
+- Cours / valeur comptable : 0.6836388
 - Marge nette : 25.6%
 - Marge opérationnelle : 35.9%
 - ROE : 9.6%
-- Rendement du dividende (%) : 2.66
+- Rendement du dividende (%) : 2.5
 - Bêta : 0.966
 - Plus haut 52 sem. : 84.82
 - Plus bas 52 sem. : 58.59
@@ -43,6 +43,14 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 | ROE | 8.6% | 6.0% | 3.8% | 2.7% |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 1,888 | 1,791 | 1,696 | 1,420 |
+
+Prochaine publication de résultats : 2027-02-04
 
 ## Actualités récentes (Yahoo Finance)
 

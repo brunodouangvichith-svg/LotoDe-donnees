@@ -1,6 +1,6 @@
 # ASM International NV (ASM.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Netherlands
 - Effectif : 4,489
 - Devise : EUR
-- Capitalisation : 30,242,633,728
-- PER (12 mois) : 30.526834
-- PER (prévu) : 17.754797
-- Cours / valeur comptable : 6.4745193
+- Capitalisation : 30,398,724,096
+- PER (12 mois) : 30.684393
+- PER (prévu) : 17.846436
+- Cours / valeur comptable : 6.5079365
 - Marge nette : 26.8%
 - Marge opérationnelle : 31.2%
 - ROE : 23.5%
 - Dette / capitaux propres (%) : 2.009
 - Liquidité générale : 2.134
-- Rendement du dividende (%) : 0.5
+- Rendement du dividende (%) : 0.52
 - Bêta : 1.565
 - Plus haut 52 sem. : 1092.5
-- Plus bas 52 sem. : 509.8
+- Plus bas 52 sem. : 510.8
 
 ## Activité (Yahoo Finance)
 
@@ -56,20 +56,28 @@ Ratios calculés :
 | ROE | 18.1% | 18.3% | 23.3% | 14.2% |
 | Croissance du CA | 8.2% | 11.3% | 9.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,159 | 1,003 | 862 | 698 |
+| Résultat opérationnel | 379 | 323 | 278 | 170 |
+| Résultat net | 308 | 285 | 238 | 166 |
+| Croissance du CA sur un an | 44.9% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · Simply Wall St. · 3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten
 - 2026-12-22 · Investing.com · Global chip stocks tumble after U.S. House passes sweeping export-control bill
 - 2026-12-17 · Simply Wall St. · 3 European AI Stocks For Data Center Chip Demand
 - 2026-12-15 · Investing.com · Priced for pain or ready to rebound? 3 EU chip stocks BofA eyes for 2027
 - 2026-12-15 · Investing.com · Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick
-- 2026-12-14 · The Wall Street Journal · European Chip Stocks Rise as AI Sentiment Steadies — Market Talk
 
 ## Recherche web : secteur et parts de marché
 
-- ASM International NV (ASM) Comparaison des Concurrents ... : ASM International NV (ASM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/asm-international-nv-ASM/concurrents)
-- ASM International NV (ASM) Publicly Disclosed Competitors ... : ASM International NV (ASM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ASM/competitors)
-- ASM International NV (ASMIY) Stock Competitors & Similar ...ASM International N.V. : Comparaison Sectorielle de la ...AS : ASM International NV (ASMIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Oct 7, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machin (https://seekingalpha.com/symbol/ASMIY/peers/comparison)
-- ASM International N.V. : Comparaison Sectorielle de la ... : Oct 7, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machines avec semi-conducteurs (Technologie) - Performances sectorielles ASM:AMS (https://www.zonebourse.com/cours/action/ASM-INTERNATIONAL-N-V-6312/secteur-valorisation/)
+- recherche indisponible (DecodeError: DecodeError('error decoding response body  requ)
 
 ## Recherche web : résultats et perspectives
 

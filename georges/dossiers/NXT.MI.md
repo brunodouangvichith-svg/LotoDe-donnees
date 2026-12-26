@@ -1,6 +1,6 @@
 # Next Geosolutions Europe SpA (NXT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 375
 - Devise : EUR
-- Capitalisation : 772,800,000
-- PER (12 mois) : 16.597939
-- PER (prévu) : 10.3140335
-- Cours / valeur comptable : 3.719963
+- Capitalisation : 775,200,000
+- PER (12 mois) : 16.649483
+- PER (prévu) : 10.346065
+- Cours / valeur comptable : 3.7315156
 - Marge nette : 12.3%
 - Marge opérationnelle : 17.0%
 - ROE : 26.5%
 - Dette / capitaux propres (%) : 68.915
 - Liquidité générale : 1.452
-- Rendement du dividende (%) : 0.75
+- Rendement du dividende (%) : 0.74
 - Bêta : 0.889
 - Plus haut 52 sem. : 16.8
 - Plus bas 52 sem. : 10.75
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 25.3% | 30.3% | 59.4% | 36.9% |
 | Croissance du CA | -9.5% | 277.5% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-11 · Simply Wall St. · European Value Stocks Trading At Estimated Discounts
@@ -65,14 +69,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Next Geosolutions Europe SpA, NXT:MIL profile - FT.com : 22 hours ago · Next Geosolutions Europe SpA (NXT:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NXT:MIL)
-- Next Geosolutions Europe SpA (BIT:NXT) Company Profile ...Financial Statements and Periodic Reports  NextGeoNext Geosolu : 1 day ago · Company profile for Next Geosolutions Europe SpA (BIT:NXT) with a description, list of executives, contact details and other key facts. Jun 30, 2026 · Next Geosolutions annual and consolidated financial statements and half-year financial  (https://stockanalysis.com/quote/bit/NXT/company/)
-- Financial Statements and Periodic Reports  NextGeo : Jun 30, 2026 · Next Geosolutions annual and consolidated financial statements and half-year financial reports from 2021 onwards, available to download in PDF. (https://www.nextgeo.eu/en/investor/financial-statements-and-periodic-reports/)
-- Next Geosolutions Europe SpA (BIT:NXT) Revenue - Stock Analysis : 4 days ago · Next Geosolutions Europe SpA had revenue of 202.48M EUR in the half year ending June 30, 2026, with 101.46% growth. In the year 2025, Next Geosolutions Europe SpA had annual revenue of 264.42M with 32.60% growth. That makes Next Geosolut (https://stockanalysis.com/quote/bit/NXT/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Statements and Periodic Reports  NextGeo : Jun 30, 2026 · Next Geosolutions annual and consolidated financial statements and half-year financial reports from 2021 onwards, available to download in PDF. (https://www.nextgeo.eu/en/investor/financial-statements-and-periodic-reports/)
-- Financial Highlights - NextGeo : Next Geosolutions financial highlights: value of production, EBITDA, EBIT, net profit and net financial debt, with a year-on-year comparison. (https://www.nextgeo.eu/en/investor/financial-highlights/)
-- Next Geosolutions Europe 2026 filings — annual reports ... : All 44 regulatory filings released by Next Geosolutions Europe in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/next-geosolutions-europe/2026/)
-- Next Geosolutions Europe SpA (BIT:NXT) Financials Overview : 1 day ago · Financials overview for Next Geosolutions Europe SpA (BIT:NXT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/NXT/financials/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

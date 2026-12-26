@@ -1,6 +1,6 @@
 # Masi Agricola S.p.A. (MASI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 178
 - Devise : EUR
-- Capitalisation : 141,465,088
-- PER (prévu) : 119.53274
-- Cours / valeur comptable : 1.0476191
+- Capitalisation : 140,822,064
+- PER (prévu) : 118.98941
+- Cours / valeur comptable : 1.0428572
 - Marge nette : -4.5%
 - Marge opérationnelle : 0.6%
 - ROE : -2.0%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -1.2% | -0.9% | 0.5% | 3.3% |
 | Croissance du CA | -3.7% | 0.6% | -11.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-17 · Simply Wall St. · 3 European Stocks That Could Gain From India Tariff Cuts
@@ -66,7 +70,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial Statements  Masi : To access the Masi website, you must be of legal drinking age in your place of residence. If there is no legal drinking age, you must be at least 21 years old. (https://www.masi.it/en/investor-relations/financial-statements/)
-- Masi Agricola 2026 filings — annual reports & disclosures : All 24 regulatory filings released by Masi Agricola in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/masi-agricola/2026/)
-- Investor relations  Masi : A private part of the web dedicated to our shareholders and designed to let them experience the Masi world and its values close up. (https://www.masi.it/en/investor-relations/)
-- Masi Agricola Annual Report 2025 - Bilancio d'esercizio 2025 : Mar 25, 2026 · Masi Agricola (MASI · IT0004125677) Annual Report 2025, published March 25, 2026. "Bilancio d'esercizio 2025" (https://financialfilings.com/filings/masi-agricola/annual-report/2026/77446230/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Sodexo S.A. (SW.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 326,786
 - Devise : EUR
-- Capitalisation : 9,042,290,688
-- PER (12 mois) : 30.0
-- PER (prévu) : 15.098799
-- Cours / valeur comptable : 2.4052985
+- Capitalisation : 9,151,497,216
+- PER (12 mois) : 30.36232
+- PER (prévu) : 15.281152
+- Cours / valeur comptable : 2.434348
 - Marge nette : 1.3%
 - Marge opérationnelle : 3.0%
 - ROE : 8.0%
@@ -56,6 +56,12 @@ Ratios calculés :
 | Marge nette | 1.3% | n/d | 0.7% | 3.5% |
 | ROE | 8.1% | n/d | 4.4% | 17.5% |
 | Croissance du CA | -0.5% | 1.2% | 5.1% | n/d |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-02
 
 ## Actualités récentes (Yahoo Finance)
 

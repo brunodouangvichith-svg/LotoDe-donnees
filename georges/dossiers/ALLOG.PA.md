@@ -1,6 +1,6 @@
 # Logic Instrument S.A. (ALLOG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 102
 - Devise : EUR
-- Capitalisation : 18,968,790
-- PER (12 mois) : 57.466667
-- PER (prévu) : 7.4956517
-- Cours / valeur comptable : 1.6786758
+- Capitalisation : 18,924,778
+- PER (12 mois) : 57.333336
+- PER (prévu) : 7.478261
+- Cours / valeur comptable : 1.674781
 - Marge nette : 1.0%
 - Marge opérationnelle : -0.1%
 - ROE : 6.4%
@@ -57,18 +57,22 @@ Ratios calculés :
 | ROE | 11.3% | 19.3% | 12.2% | 0.5% |
 | Croissance du CA | 41.6% | 67.7% | 64.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

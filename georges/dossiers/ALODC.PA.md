@@ -1,6 +1,6 @@
 # Omer-Decugis & Cie SA (ALODC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -18,7 +18,7 @@
 - ROE : 14.0%
 - Dette / capitaux propres (%) : 52.441
 - Liquidité générale : 1.14
-- Rendement du dividende (%) : 3.19
+- Rendement du dividende (%) : 3.0
 - Bêta : 0.587
 - Plus haut 52 sem. : 10.25
 - Plus bas 52 sem. : 5.58
@@ -57,14 +57,18 @@ Ratios calculés :
 | ROE | 16.9% | 9.3% | 0.3% | -4.1% |
 | Croissance du CA | 15.3% | 19.7% | 9.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · 3 Agriculture Stocks With High Insider Ownership And Strong Balance Sheets
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

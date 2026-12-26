@@ -1,6 +1,6 @@
 # Amundi S.A. (AMUN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : France
 - Effectif : 5,400
 - Devise : EUR
-- Capitalisation : 19,977,613,312
-- PER (12 mois) : 15.015198
-- PER (prévu) : 11.979665
-- Cours / valeur comptable : 1.596226
+- Capitalisation : 20,220,256,256
+- PER (12 mois) : 15.197569
+- PER (prévu) : 12.125166
+- Cours / valeur comptable : 1.6156133
 - Marge nette : 24.9%
 - Marge opérationnelle : 25.5%
 - Dette / capitaux propres (%) : 156.093
-- Rendement du dividende (%) : 4.45
+- Rendement du dividende (%) : 4.25
 - Bêta : 1.059
 - Plus haut 52 sem. : 100.7
 - Plus bas 52 sem. : 69.35
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | 12.6% | 10.9% | 10.2% | 9.7% |
 | Croissance du CA | 3.4% | 98.3% | 2.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-02
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-06 · BeInCrypto · How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund
@@ -65,14 +71,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de AMUNDI : La marque AMUNDI, fondée en 2010 (France), a 49 marques sœurs et 1416 marques concurrentes. AMUNDI appartient à Amundi S.A., cotée à la bourse de Paris. Son code de société cotée dit ISIN est FR0004125920. AMUNDI appartient au secteur d’activité Gest (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-amundi-10102416000-fr0004125920/marques-concurrentes/)
-- Top Amundi Competitors and Alternatives  Craft.co : Amundi's main competitors include Tikehau Capital, Intrum, Northern Trust Global Services and Apollo Global Management. Compare Amundi to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/amundi/competitors)
-- Amundi S.A. (AMDUF) Stock Competitors & Similar Stocks ...Amundi : secteur d’activité, comparables et performances ...Co : Amundi S.A. (AMDUF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Amundi et son secteur Services de banque d'investissement et de courtage : comparaison avec (https://seekingalpha.com/symbol/AMDUF/peers/comparison)
-- Amundi : secteur d’activité, comparables et performances ...Concurrents de amundi.com - Top sites comme amundi.com ...To : Amundi et son secteur Services de banque d'investissement et de courtage : comparaison avec 29 sociétés comparables, performances depuis le 1er janvier, PER… Les 10 sites les plus performants comme amundi.com en Février 2023 sont classés par leur aff (https://www.abcbourse.com/marches/secteur/AMUNp)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Amundi Financial Results - Reports & Presentations  Amundi : Access Amundi's financial results, quarterly reports, presentations, replays and universal registration documents for investors and shareholders since 2015. (https://about.amundi.com/financial-results)
-- Amundi - Résultats financiers et communiqués de presse  Le ... : Découvrez les résultats financiers d'Amundi, incluant des communiqués de presse, des présentations et divers documents. Restez informé sur nos performances. (https://legroupe.amundi.com/resultats-financiers)
-- Comptes et résultats Amundi : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Amundi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/amundi-FR0004125920-comptes.html)
-- Résultats entreprise AMUNDI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de AMUNDI AMUN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPAMUN/)
+- recherche indisponible (No results found.)

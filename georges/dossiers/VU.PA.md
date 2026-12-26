@@ -1,6 +1,6 @@
 # Vusion S.A. (VU.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 1,200
 - Devise : EUR
-- Capitalisation : 2,739,351,808
-- PER (12 mois) : 10.271464
-- PER (prévu) : 14.471433
-- Cours / valeur comptable : 5.0151033
+- Capitalisation : 2,756,188,672
+- PER (12 mois) : 10.334596
+- PER (prévu) : 14.560378
+- Cours / valeur comptable : 5.045928
 - Marge nette : 17.0%
 - Marge opérationnelle : 10.0%
 - ROE : 76.7%
 - Dette / capitaux propres (%) : 9.753
 - Liquidité générale : 1.147
-- Rendement du dividende (%) : 0.59
+- Rendement du dividende (%) : 0.55
 - Bêta : 0.637
 - Plus haut 52 sem. : 212.4
 - Plus bas 52 sem. : 99.95
@@ -57,20 +57,23 @@ Ratios calculés :
 | ROE | 32.0% | -11.2% | 28.4% | 9.7% |
 | Croissance du CA | 54.2% | 19.0% | 29.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Simply Wall St. · Vusion (ENXTPA:VU) Stock Sees Modest Fair Value Lift After Analyst Target Increase
 - 2026-12-08 · Simply Wall St. · How Store Digitization Rollout At Vusion (ENXTPA:VU) Has Changed Its Investment Story
 - 2026-11-16 · Simply Wall St. · Vusion (ENXTPA:VU) Stock Could Be 37% Below Fair Value On Store Platform Expansion
 - 2026-11-02 · Investing.com · Citi initiates Vusion at buy, sees 84% upside on electronic shelf label growth
 - 2026-11-01 · Simply Wall St. · Vusion (ENXTPA:VU) Stock Could Trade At A Discount After A 120% Run
-- 2026-10-21 · Investing.com · VusionGroup shares jump 14% to 15-week high as Q3 sales surge
 
 ## Recherche web : secteur et parts de marché
 
-- Vusion — Wikipédia : Vusion (anciennement VusionGroup) 4 est une entreprise internationale cotée en bourse au SBF 120 spécialisée dans les solutions IoT et de données pour le commerce physique. (https://fr.wikipedia.org/wiki/Vusion)
-- VusionGroup - Wikipedia : In 2025, Vusion had sold 650 million Electronic Shelf Labels in 75,000 stores and has nearly 500 customers in more than 60 countries. Its main contracts are: Carrefour, Colruyt, Darty, Decathlon, Edeka, Fnac, Lidl, Jysk, Monoprix, Morrisson's, Spar,  (https://en.wikipedia.org/wiki/VusionGroup)
-- Vusion (VU) Comparaison des Concurrents Déclarés Publiquement ... : Vusion (VU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/vusion-VU/concurrents)
-- Vusion : secteur d’activité, comparables et performances ...Vusion — WikipédiaTop Vusion Alternatives, Competitors - CB  : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/VUp)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

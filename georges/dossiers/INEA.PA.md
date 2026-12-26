@@ -1,6 +1,6 @@
 # Fonciere Inea S.A. (INEA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,7 +17,7 @@
 - ROE : 0.5%
 - Dette / capitaux propres (%) : 121.077
 - Liquidité générale : 0.411
-- Rendement du dividende (%) : 8.57
+- Rendement du dividende (%) : 8.68
 - Bêta : 0.216
 - Plus haut 52 sem. : 36.9
 - Plus bas 52 sem. : 30.7
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 0.9% | -0.5% | 3.6% | 9.5% |
 | Croissance du CA | 4.5% | 15.5% | 15.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -65,7 +69,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Foncière Inea : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Foncière Inea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-inea-FR0010341032-comptes.html)
-- Résultats 2025 solides : croissance opérationnelle (RNR + 5,4 ... : Feb 17, 2026 · INEA (ISIN : FR0010341032), acteur de référence de l’immobilier tertiaire en Régions et leader du Green Building, présente ses résultats annuels consolidés au 31 décembre 2025 1 arrêtés par son Conseil d’administration réuni le 11 févr (https://fonciere-inea.com/resultats-2025-solides-croissance-operationnelle-rnr-54-et-resilience-patrimoniale/)
-- Résultats 2024 : une nouvelle année de très forte croissance : Feb 26, 2025 · INEA (ISIN : FR0010341032), spécialiste de l’immobilier tertiaire en Régions et leader du Green Building, présente ses résultats annuels consolidés au 31 décembre 2024 1 arrêtés par son Conseil d’administration réuni le 25 février 2025 (https://fonciere-inea.com/resultats-2024-une-nouvelle-annee-de-tres-forte-croissance/)
-- Foncière Inea S.A. publie ses résultats annuels pour l ... : Apr 2, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 81,5 millions d'euros, contre 78 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/fonciere-inea-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d2dd80f324)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

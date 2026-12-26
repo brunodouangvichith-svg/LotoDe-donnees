@@ -1,6 +1,6 @@
 # Yakkyo S.p.A. (YKY.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 27,899,676
 - PER (12 mois) : 30.0
-- PER (prévu) : 18.214285
+- PER (prévu) : 14.571428
 - Cours / valeur comptable : 5.691964
 - Marge nette : 4.4%
 - Marge opérationnelle : 6.8%
@@ -50,6 +50,10 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 | ROE | 18.0% | n/d | 12.3% | 2.3% |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
 
 ## Actualités récentes (Yahoo Finance)
 

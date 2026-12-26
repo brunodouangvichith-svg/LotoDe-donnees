@@ -1,6 +1,6 @@
 # ENAV S.p.A. (ENAV.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Italy
 - Effectif : 4,605
 - Devise : EUR
-- Capitalisation : 3,198,725,632
-- PER (12 mois) : 25.73913
-- PER (prévu) : 25.61329
-- Cours / valeur comptable : 2.9119527
+- Capitalisation : 3,255,459,584
+- PER (12 mois) : 26.195652
+- PER (prévu) : 26.067581
+- Cours / valeur comptable : 2.9636006
 - Marge nette : 11.2%
 - Marge opérationnelle : 14.8%
 - ROE : 10.5%
 - Dette / capitaux propres (%) : 52.064
 - Liquidité générale : 2.805
-- Rendement du dividende (%) : 4.99
+- Rendement du dividende (%) : 4.81
 - Bêta : 0.603
-- Plus haut 52 sem. : 6.0
+- Plus haut 52 sem. : 6.08
 - Plus bas 52 sem. : 4.604
 
 ## Activité (Yahoo Finance)
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 8.0% | 10.2% | 9.3% | 8.7% |
 | Croissance du CA | -0.7% | 3.7% | 6.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 324 | 293 | 196 | 293 |
+| Résultat opérationnel | 112 | 61 | -14 | 45 |
+| Résultat net | 71 | 43 | -23 | 26 |
+| Croissance du CA sur un an | 10.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-20 · Simply Wall St. · Top 3 Dividend Stocks To Watch In November 2026
@@ -67,14 +78,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Enav S.p.A., ENV:MUN profile - FT.com - Financial Times : 4 days ago · Enav S.p.A. (ENV:MUN) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENV:MUN)
-- Enav S.p.A., ENAV:MIL profile - FT.com - Financial Times : 1 day ago · Enav SpA is an Italy-based company active in the air traffic control (ATC) industry. It operates three sectors: Air Navigation Services, Maintenance Services and Other Services. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENAV:MIL)
-- ENAV S.p.A. (BIT:ENAV) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for ENAV S.p.A. (BIT:ENAV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/ENAV/revenue/)
-- ENAV S.p.A. (BIT:ENAV) Stock Price, Chart & NewsENAV Stock Price (XMIL) & Analyst Rating  MorningstarENAV.MI -  Stock Pr : 4 days ago · Get the latest ENAV S.p.A. (BIT:ENAV) stock price quote with financials, statistics, dividends, charts, historical data and more. 1 day ago · ENAV SpA is an Italy-based company engaged in providing air navigation and air traffic manageme (https://stockanalysis.com/quote/bit/ENAV/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- financial statements, presentations and reports  Enav : ENAV's financial and non-financial documentation downloadable in pdf format. (https://www.enav.it/en/investors/financial-statements-presentations-reports)
-- financial statements, presentations and reports  Enav : bilanci, presentazioni, altri documenti La documentazione finanziaria e non finanziaria di ENAV scaricabile in PDF Prospetto IPO Download (https://www.enav.it/investitori/bilanci-presentazioni-documenti)
-- ENAV S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 23, 2026 · ENAV S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/enav-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dadc8bf721)
-- Résultats entreprise ENAV, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENAV ENAV MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENAV/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

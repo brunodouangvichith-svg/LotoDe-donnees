@@ -1,6 +1,6 @@
 # NEPI Rockcastle N.V. (NRP.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 676
 - Devise : EUR
-- Capitalisation : 5,467,421,696
-- PER (12 mois) : 10.589041
-- PER (prévu) : 11.202899
-- Cours / valeur comptable : 1.0758525
+- Capitalisation : 5,623,027,712
+- PER (12 mois) : 10.89041
+- PER (prévu) : 11.521739
+- Cours / valeur comptable : 1.1064718
 - Marge nette : 54.5%
 - Marge opérationnelle : 61.6%
 - ROE : 10.3%
 - Dette / capitaux propres (%) : 65.874
 - Liquidité générale : 1.532
-- Rendement du dividende (%) : 7.46
+- Rendement du dividende (%) : 7.15
 - Bêta : 0.375
 - Plus haut 52 sem. : 8.24
 - Plus bas 52 sem. : 6.62
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 10.0% | 12.0% | 11.1% | 11.2% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-19 · GuruFocus.com · NEPI Rockcastle NV (STU:0A3) (H1 2026) Earnings Call Highlights: Raises Guidance on Record ...
@@ -69,7 +75,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- 2025 - nepirockcastle.com : This document is the PDF/printed version of the 2025 Annual Report of NEPI Rockcastle N.V. and has been prepared for ease of use. The 2025 Annual Report was made publicly available pursuant to section 5:25c of the Dutch Financial Supervision Act (Wet (https://nepirockcastle.com/wp-content/uploads/2026/03/NEPI_Rockcastle_Annual_Report_2025.pdf)
-- NEPI Rockcastle : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de NEPI Rockcastle : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nepi-rockcastle-NL0015000RT3-comptes.html)
-- NEPI Rockcastle N.V. Annual Report 2025 (Mar 18, 2026) : Mar 18, 2026 · PHOTO BENANDA ASSOCIATES ARKA NR NEPI Rockcastle N.V. Annual Report 2025 Company profile NEPI Rockcastle is the premier owner and operator of shopping centres in Central and Eastern Europe (CEE), with a presence in eight countries and  (https://financialfilings.com/filings/nepi-rockcastle-nv/annual-report/2026/32977586/)
-- NEPI Rockcastle N.V. Annual Report 2025 (Feb 24, 2026, 2) : Feb 24, 2026 · NEPI Rockcastle N.V. (NRP · NL0015000RT3) Annual Report 2025 (2), published Feb. 24, 2026. "Reviewed condensed consolidated financial results for the year ended 31 December 2025" (https://financialfilings.com/filings/nepi-rockcastle-nv/annual-report/2026/69178437/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

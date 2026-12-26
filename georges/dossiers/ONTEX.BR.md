@@ -1,6 +1,6 @@
 # Ontex Group NV (ONTEX.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 5,000
 - Devise : EUR
-- Capitalisation : 94,396,728
-- PER (prévu) : 2.2547915
-- Cours / valeur comptable : 0.11478599
+- Capitalisation : 97,916,608
+- PER (prévu) : 2.3388684
+- Cours / valeur comptable : 0.11906615
 - Marge nette : -11.6%
 - Marge opérationnelle : 4.7%
 - ROE : -13.8%
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -18.3% | 1.1% | 3.9% | -31.5% |
 | Croissance du CA | -5.3% | 3.7% | 7.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-07-30 · GuruFocus.com · Ontex Group NV (ONXXF) (H1 2026) Earnings Call Highlights: Focus to Value Program Targets ...
@@ -63,14 +69,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ontex Group NV Peers & Key Competitors - GlobalData : Discover information and data insights on Ontex Group NV's key competitors and market peers. (https://www.globaldata.com/company-profile/ontex-group-nv/competitors/)
-- Ontex Group NV (ONXYY) Stock Competitors & Similar Stocks ...Ontex Group NV (ONTEX) - List of Industry Peers & Competito : Ontex Group NV (ONXYY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. View the list of industry peers and competitors for Ontex Group NV (ONTEX). 22 hours ago (https://seekingalpha.com/symbol/ONXYY/peers/comparison)
-- Ontex Group NV (ONTEX) - List of Industry Peers & Competitors : View the list of industry peers and competitors for Ontex Group NV (ONTEX). (https://fiscal.ai/company/XBRU_ONTEX/industry/)
-- Ontex Group NV, ONTEX:BRU profile - FT.com : 22 hours ago · Ontex Group NV is a Belgium-based company, which operates in the manufacturing industry. The Company is a producer of disposable personal hygiene solutions for babies, women and adults. (https://markets.ft.com/data/equities/tearsheet/profile?s=ONTEX:BRU)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financials · Ontex : Explore Ontex's financial information including quarterly results & annual reports. Stay informed on corporate performance & investor updates. (https://ontex.com/investor-relations/financial-information/)
-- Annual Report 2025 · Ontex : Read the integrated annual report of Ontex, a leading international personal care company. (https://ontex.com/investor-relations/annual-report-2025/)
-- Ontex : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Ontex : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ontex-group-BE0974276082-comptes.html)
-- Ontex : chiffre d'affaires annuel de 1,762 milliard d'euros ... : Feb 12, 2026 · Ontex Group NV figure parmi les leaders mondiaux de la fabrication et de la commercialisation de produits d'hygiène jetables pour enfants et pour adultes. (https://www.zonebourse.com/actualite-bourse/ontex-chiffre-d-affaires-annuel-de-1-762-milliard-d-euros-et-perspectives-pour-2026-ce7e5ad2da8bf124)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Storebrand ASA (STB.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 2,490
 - Devise : NOK
-- Capitalisation : 85,104,312,320
-- PER (12 mois) : 19.522444
-- PER (prévu) : 15.03661
-- Cours / valeur comptable : 2.6172578
+- Capitalisation : 86,519,947,264
+- PER (12 mois) : 20.0
+- PER (prévu) : 15.28673
+- Cours / valeur comptable : 2.6607938
 - Marge nette : 4.6%
 - Marge opérationnelle : 82.8%
 - ROE : 13.7%
 - Dette / capitaux propres (%) : 186.937
 - Liquidité générale : 0.218
-- Rendement du dividende (%) : 2.69
+- Rendement du dividende (%) : 2.6
 - Bêta : 0.523
 - Plus haut 52 sem. : 208.8
 - Plus bas 52 sem. : 163.1
@@ -45,6 +45,14 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 | ROE | 15.2% | 17.4% | 11.4% | 8.0% |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 945 | 1,431 | 594 | 1,524 |
+
+Prochaine publication de résultats : 2027-02-10
 
 ## Actualités récentes (Yahoo Finance)
 

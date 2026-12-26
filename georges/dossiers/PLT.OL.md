@@ -1,6 +1,6 @@
 # poLight ASA (PLT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 27
 - Devise : NOK
-- Capitalisation : 2,996,611,328
-- Cours / valeur comptable : 11.050955
+- Capitalisation : 2,987,975,680
+- Cours / valeur comptable : 11.019108
 - Marge nette : 0.0%
 - Marge opérationnelle : -367.2%
 - ROE : -36.2%
@@ -53,16 +53,24 @@ Ratios calculés :
 | ROE | -34.9% | -43.9% | -42.8% | -45.0% |
 | Croissance du CA | 112.8% | -57.2% | 68.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 5 | 9 | 11 | 9 |
+| Résultat opérationnel | -30 | -35 | -24 | -35 |
+| Résultat net | -28 | -33 | -22 | -33 |
+| Croissance du CA sur un an | -2.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Polight ASA, PLT:OSL profile - FT.com - Financial Times : 4 days ago · Polight ASA (PLT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PLT:OSL)
-- poLight - 2025 Company Profile, Team, Funding, Competitors ...Polight ASA (PLT.OL)  Stock Price & Latest News  ReutersIn : Dec 27, 2025 · poLight is a series C company based in Horten (Norway), founded in 2005. It operates as a Developer of focus actuators for optical lenses. poLight has raised $58.2M in funding. The company has 19 active competitors, including 7 funded  (https://tracxn.com/d/companies/polight/__X5jx3WNyX7x-7aFizwzXJAhb1FMeEzq0naksgF7vSHo)
-- Investors - poLight : About poLight® poLight ASA was founded in 2005 and is a publicly-traded company (OSE: PLT) that offers a patented, proprietary tunable optics technology, starting with its first product TLens®, which replicates “the human eye” experience in autofocus (https://www.polight.com/investors/)
-- poLight ASA (OSL:PLT) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for poLight ASA (OSL:PLT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PLT/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

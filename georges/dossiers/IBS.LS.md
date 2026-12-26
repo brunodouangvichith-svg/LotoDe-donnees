@@ -1,6 +1,6 @@
 # Ibersol, S.G.P.S., S.A. (IBS.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Portugal
 - Effectif : 7,584
 - Devise : EUR
-- Capitalisation : 357,825,344
-- PER (12 mois) : 31.241383
-- PER (prévu) : 23.409645
-- Cours / valeur comptable : 1.2244898
+- Capitalisation : 360,984,928
+- PER (12 mois) : 31.517244
+- PER (prévu) : 23.616352
+- Cours / valeur comptable : 1.2353021
 - Marge nette : 2.1%
 - Marge opérationnelle : 6.2%
 - ROE : 3.8%
 - Dette / capitaux propres (%) : 165.86
 - Liquidité générale : 0.835
-- Rendement du dividende (%) : 7.85
+- Rendement du dividende (%) : 7.66
 - Bêta : 0.437
 - Plus haut 52 sem. : 12.52
 - Plus bas 52 sem. : 8.75
@@ -51,20 +51,26 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 4.8% | 4.0% | 4.4% | 41.7% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 412 | n/d | n/d | n/d |
+| Résultat opérationnel | n/d | 8 | n/d | n/d |
+| Résultat net | n/d | 2 | -3 | 3 |
+| Croissance du CA sur un an | 179.7% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Investor Relation  Grupo Ibersol : Representative To The Market Relations. General Contacts: Address: 4150- 146 Porto, Portugal. © 2025 Ibersol Restauração, S.A. All rights reserved. (https://www.ibersol.pt/en/investors/investor-relation/)
-- Ibersol, SGPS, S.A. : Comparaison sectorielle par Notation ... : Sep 29, 2026 · Comparaison sectorielle Ibersol, SGPS, S.A. Restauration rapide (Consommation cyclique) - Performances sectorielles IBSu: (https://www.zonebourse.com/cours/action/IBERSOL-SGPS-S-A-111965662/secteur-notations/)
-- Ibersol, S.G.P.S. (ELI:IBS) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Ibersol, S.G.P.S., S.A. (ELI:IBS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/eli/IBS/revenue/)
-- Ibersol, SGPS, S.A. : Comparaison Sectorielle (Restauration ... : Aug 25, 2026 · Comparaison sectorielle Ibersol, SGPS, S.A. Restauration rapide (Consommation cyclique) - Performances sectorielles IBSu: (https://www.zonebourse.com/cours/action/IBERSOL-SGPS-S-A-111965662/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

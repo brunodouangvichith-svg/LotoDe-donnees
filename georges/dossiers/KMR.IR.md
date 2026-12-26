@@ -1,6 +1,6 @@
 # Kenmare Resources plc (KMR.IR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Ireland
 - Effectif : 1,740
 - Devise : EUR
-- Capitalisation : 290,883,808
-- Cours / valeur comptable : 0.41821963
+- Capitalisation : 299,806,624
+- Cours / valeur comptable : 0.43104842
 - Marge nette : -85.5%
 - Marge opérationnelle : -13.7%
 - ROE : -28.9%
@@ -54,6 +54,12 @@ Ratios calculés :
 | ROE | -39.9% | 5.6% | 11.5% | 18.7% |
 | Croissance du CA | -20.8% | -9.5% | -12.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-24 · Mining Technology · IRH agrees to acquire Kenmare Resources for $461m
@@ -64,14 +70,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Kenmare Resources (KMR) Competitors 2026  MarketBeat : 1 day ago · Is Kenmare Resources (LON:KMR) the best stock in the Metals & Mining industry? Compare KMR to competitors like SOLG and GFM with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/KMR/competitors-and-alternatives/)
-- Kenmare Resources plc : Comparaison Sectorielle (Métaux non ... : Comparaison sectorielle Kenmare Resources plc Métaux non ferreux - Autres (Matériaux de base) - Performances sectorielles KMRPF: (https://www.zonebourse.com/cours/action/KENMARE-RESOURCES-PLC-120788986/secteur-revisions/)
-- Kenmare Resources Plc Peers & Key Competitors - GlobalData : Discover information and data insights on Kenmare Resources Plc key competitors and market peers. (https://www.globaldata.com/company-profile/kenmare-resources-plc/competitors/)
-- Kenmare Resources PLC (KMR) Analyse des actions : Secteur ... : Analysez et comparez les actions Kenmare Resources PLC (KMR) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/KMR/industry-analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial results • Kenmare Resources PLC : Aug 19, 2026 · Access Kenmare’s latest results, reports, and presentations for insights into financial performance, operations, and strategic updates. (https://www.kenmareresources.com/investors/financial-results/)
-- Reports, presentations and webcasts - Kenmare Resources PLC : Access Kenmare’s latest results, reports, and presentations for insights into financial performance, operations, and strategic updates. (https://www.kenmareresources.com/investors/reports-presentations-webcasts/)
-- Résultats entreprise KENMARE RES, chiffre d'affaires (CA) et ... : Consultez les données financières de KENMARE RES KMR LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uKMR.L/)
-- KMR - Kenmare Resources PLC Financials  Morningstar : Dec 11, 2026 · Review quarterly and annual revenue, net income, and cash flow for Kenmare Resources PLC (KMR:XLON) stock through the last fiscal year. (https://www.morningstar.com/stocks/xlon/kmr/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

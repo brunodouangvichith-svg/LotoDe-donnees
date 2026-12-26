@@ -1,6 +1,6 @@
 # TraWell Co S.p.A. (TWL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 202
 - Devise : EUR
-- Capitalisation : 11,082,324
-- PER (prévu) : 21.153847
-- Cours / valeur comptable : 1.929486
+- Capitalisation : 11,183,073
+- PER (prévu) : 21.346155
+- Cours / valeur comptable : 1.9470268
 - Marge nette : -4.7%
 - Marge opérationnelle : 10.3%
 - ROE : -2.8%
@@ -56,16 +56,17 @@ Ratios calculés :
 | ROE | -5.9% | 2.9% | 15.7% | -34.4% |
 | Croissance du CA | -4.0% | -1.0% | 15.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- TraWell Co SpA Compare against Competitors - Investing.com : Compare TraWell Co SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:TWL/compare/DB:N9Z1DB:83S2BIT:AUTMEBIT:ADBDB:XGR2)
-- TraWell Co S.p.A. (TRWAF) Stock Competitors & Similar Stocks ...Investors - TraWell CoTraWell Co (BIT:TWL) Revenue - Sto : TraWell Co S.p.A. (TRWAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 5 days ago · Pursuant to the AIM Italia Issuer Regulations, anyone party at least 5%  (https://seekingalpha.com/symbol/TRWAF/peers/comparison)
-- Investors - TraWell Co : 5 days ago · Pursuant to the AIM Italia Issuer Regulations, anyone party at least 5% of any category of financial instruments within Safe Bag S.p.A is a “Significant Shareholder”. (https://www.trawellco.com/investors/)
-- TraWell Co (BIT:TWL) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for TraWell Co S.p.A. (BIT:TWL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/TWL/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

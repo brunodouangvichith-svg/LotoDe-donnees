@@ -1,6 +1,6 @@
 # LU-VE S.p.A. (LUVE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 2,951
 - Devise : EUR
-- Capitalisation : 1,534,458,112
-- PER (12 mois) : 28.672197
-- PER (prévu) : 22.496271
-- Cours / valeur comptable : 5.5479727
+- Capitalisation : 1,545,561,216
+- PER (12 mois) : 28.879667
+- PER (prévu) : 22.659052
+- Cours / valeur comptable : 5.588117
 - Marge nette : 8.0%
 - Marge opérationnelle : 10.8%
 - ROE : 19.0%
 - Dette / capitaux propres (%) : 138.484
 - Liquidité générale : 1.905
-- Rendement du dividende (%) : 0.69
+- Rendement du dividende (%) : 0.68
 - Bêta : 0.821
 - Plus haut 52 sem. : 72.5
 - Plus bas 52 sem. : 34.55
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 13.8% | 13.8% | 13.3% | 23.1% |
 | Croissance du CA | 2.8% | -4.6% | -0.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 173 | 171 | 153 | 165 |
+| Résultat opérationnel | 22 | 20 | 13 | 15 |
+| Résultat net | 16 | 15 | 11 | 11 |
+| Croissance du CA sur un an | 19.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · LU-VE (BIT:LUVE) Stock Could Be 25% Overvalued On Cash Flow Hopes
@@ -65,10 +74,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- LU-VE S.p.A. (0RQV) Comparaison des Concurrents Déclarés ... : LU-VE S.p.A. (0RQV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0RQV/concurrents)
-- LU-VE SpA (LUVE) Capitalisation - Investing.com : Dec 8, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à LU-VE SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/XMIL:LUVE/explorer/marketcap)
-- LU-VE S.p.A.: Actionnaires Dirigeants et Profil Société ... : LU-VE SpA est une société basée en Italie et active dans le secteur des composants et équipements électriques. La société fournit principalement des produits de réfrigération et de... (https://www.zonebourse.com/cours/action/LU-VE-S-P-A-22619643/societe/)
-- Top LU-VE Group Alternatives, Competitors - CB Insights : LU-VE Group 's top competitors include Onda, Bambi Air Compressors, and FIC. Onda is a company specializing in the production of heat exchangers for industrial refrigeration and air conditioning applications. The company offers a range of produc… (https://www.cbinsights.com/company/lu-ve-group/alternatives-competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

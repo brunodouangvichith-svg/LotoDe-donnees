@@ -1,6 +1,6 @@
 # L'Air Liquide S.A. (AI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 65,000
 - Devise : EUR
-- Capitalisation : 116,577,673,216
-- PER (12 mois) : 33.163963
-- PER (prévu) : 25.705303
-- Cours / valeur comptable : 4.417829
+- Capitalisation : 117,806,415,872
+- PER (12 mois) : 33.51351
+- PER (prévu) : 25.976238
+- Cours / valeur comptable : 4.464393
 - Marge nette : 13.1%
 - Marge opérationnelle : 19.7%
 - ROE : 14.0%
 - Dette / capitaux propres (%) : 63.307
 - Liquidité générale : 0.875
-- Rendement du dividende (%) : 1.85
+- Rendement du dividende (%) : 1.81
 - Bêta : 0.591
 - Plus haut 52 sem. : 196.2
 - Plus bas 52 sem. : 140.78181
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 13.4% | 12.3% | 12.7% | 11.6% |
 | Croissance du CA | -0.4% | -2.0% | -7.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · Zacks · DOW vs. AIQUY: Which Stock Is the Better Value Option?
@@ -67,11 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Air Liquide : analyse du groupe et chiffres clés : May 18, 2026 - …PLC (fruit de la fusion entre Linde Group et Praxair intervenue en 2019) et de l’Américain Air Products, mais aussi régionale, à l’instar des Japonais Nippon Sanso Holdings et Air Water. 
+- Comparatif boursier 2025 : Air Liquide et ses rivaux internationaux : January 19, 2025 - Air Liquide se positionne comme un leader européen face à ses concurrents directs Linde, Air Products et Messer Group. 
+- Faut-il acheter l'action Air Liquide en décembre 2026 Mon Avis ? : June 5, 2026 - La société a une part de marché mondiale d’environ 20 %. 
+- Faut-il acheter l'action Air Liquide ? Mon avis ! • Finance Héros : May 21, 2025 - Le principal concurrent d’Air Liquide est Linde. Air Product est, quant à lui, l’un des outsiders du marché. 
 
 ## Recherche web : résultats et perspectives
 
-- Air Liquide résultats 2025 : bénéfice record, dividende +12% : February 21, 2026 - Le chiffre d'affaires du groupe s'élève à 26,94 milliards d'euros en 2025, en léger recul de 0,4 % en données publiées sous l'effet des… 
-- Action Air Liquide : est-ce le moment d’investir fin 2026 ? : November 5, 2026 - Le groupe réalise un chiffre d’affaires de 7,26 milliards d’euros, en progression de 10 % en données publiées et de 4,3 % hors effets de… 
-- L'Air Liquide : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société L'Air Liquide S.A. est de 26.94 Mrd (EUR), en diminution de -0.43%. 
-- Air Liquide : comptes, chiffre d'affaires, résultat net et bilan : November 3, 2026 - Le groupe Air Liquide a publié sur l'exercice 2025 un chiffre d'affaires de 26,94 Md€ (-0,4 % vs 2024). 
+- recherche indisponible (No results found.)

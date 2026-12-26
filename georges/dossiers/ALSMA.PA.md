@@ -1,6 +1,6 @@
 # S.M.A.I.O S.A. (ALSMA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 45
 - Devise : EUR
-- Capitalisation : 23,761,656
-- PER (prévu) : 95.75
-- Cours / valeur comptable : 2.8539493
+- Capitalisation : 23,885,738
+- PER (prévu) : 96.25
+- Cours / valeur comptable : 2.8688524
 - Marge nette : -29.6%
 - Marge opérationnelle : -36.3%
 - ROE : -35.1%
@@ -55,16 +55,17 @@ Ratios calculés :
 | ROE | -37.1% | -34.3% | -4.8% | 29.2% |
 | Croissance du CA | 66.7% | 2.1% | 66.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- SMAIO - Investisseurs : Ces réalisations témoignent de la pertinence de nos choix stratégiques axés sur, d’une part une focalisation sur le marché américain qui autorise les meilleures marges, et d’autre part sur une spécialisation marquée sur les chirurgies complexes réali (https://smaio-finance.com/index.php/fr/)
-- Société S.M.A.I.O (510142771) à SAINT-PRIEST (69800). : Jan 1, 2017 · Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entrepris (https://www.societe.com/societe/s-m-a-i-o-510142771.html)
-- SMAIO - LinkedIn : Sa plateforme logicielle, qui accompagne les chirurgiens de la planification au suivi post-opératoire, s'impose progressivement sur le marché américain, désormais à l'origine de près de 80 % de... (https://www.linkedin.com/company/smaio)
-- Market Analysis That Predicts - Competitive Market Mapping : AI-powered market intel to bet on the right markets, track competitors & source companies. Uncover market trends and opportunities. Track competitor moves. Execute strategy faster. Types: Private Market Funding, M&A and IPO Data, Patent Analytics, Va (https://www.bing.com/aclick?ld=e8XkipfokBbYA0CFd9oROayjVUCUyTM-aZeOWpkHh3zcYCnCfWrLMzTCbJNhtQtE2cs71znlHDYUrlOhq5H9lsL1pr0frPAf3Wrz16UCp26-VTWi2jkTcks4toOKu2Cis-pInrz7G9EAkpbqIw_SkTrqzRIGklwGuhQbfU4rWWqFPvVWoUP2qu81hnB70KLu-7cVA_IQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuY2JpbnNpZ2h0cy5jb20lMmZtYXJrZXQtaW50ZWxsaWdlbmNlJTJmJTNmY2FtcGFpZ25pZCUzZDQ1ODM3OTA1MSUyNmFkZ3JvdXBpZCUzZDEyNjQ0NDAwMjkwMjgwMDQlMjZhZGlkJTNkJTI2dXRtX3Rlcm0lM2RidXNpbmVzcyUyNTIwbWFya2V0JTI1MjBhbmFseXNpcyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFBBSURfQklOR19VTkJSQU5ERUQlMjZ1dG1fY29udGVudCUzZG1hcmtldC1pbnRlbGxpZ2VuY2UlMjZoc2FfdGd0JTNka3dkLTc5MDI4MDQzMTAxNjc3JTNhbG9jLTE5MCUyNmhzYV9ncnAlM2QxMjY0NDQwMDI5MDI4MDA0JTI2aHNhX3NyYyUzZG8lMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV9tdCUzZHAlMjZoc2FfdmVyJTNkMyUyNmhzYV9hZCUzZCUyNmhzYV9hY2MlM2Q1NzI4OTE4MzQwJTI2aHNhX2t3JTNkYnVzaW5lc3MlMjUyMG1hcmtldCUyNTIwYW5hbHlzaXMlMjZoc2FfY2FtJTNkMjE3MTg2MjAzODIlMjZtc2Nsa2lkJTNkM2JhMDhjOGNlYzhiMWNlNGIwZWNlN2E2MWVlZTVmOTQ&rlid=3ba08c8cec8b1ce4b0ece7a61eee5f94)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

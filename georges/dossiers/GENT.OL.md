@@ -1,6 +1,6 @@
 # Gentian Diagnostics ASA (GENT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 63
 - Devise : NOK
-- Capitalisation : 711,096,704
-- PER (prévu) : 17.692308
-- Cours / valeur comptable : 3.7256014
+- Capitalisation : 703,367,424
+- PER (prévu) : 17.5
+- Cours / valeur comptable : 3.6851056
 - Marge nette : -2.6%
 - Marge opérationnelle : 14.7%
 - ROE : -2.6%
 - Dette / capitaux propres (%) : 8.342
 - Liquidité générale : 6.937
-- Rendement du dividende (%) : 1.31
+- Rendement du dividende (%) : 1.32
 - Bêta : 0.502
 - Plus haut 52 sem. : 60.0
 - Plus bas 52 sem. : 33.5
@@ -54,6 +54,15 @@ Ratios calculés :
 | ROE | 6.5% | 23.3% | -7.3% | -15.3% |
 | Croissance du CA | 16.1% | 12.5% | 20.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 51 | 50 | 44 | 47 |
+| Résultat opérationnel | 11 | 6 | -28 | 8 |
+| Résultat net | 7 | 4 | -20 | 3 |
+| Croissance du CA sur un an | 22.1% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -64,7 +73,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- GDASA annual report 2025 - gentian.com : Gentian Diagnostics ASA is a medical diagnostics company listed on Euronext Oslo Børs, engaged in research and development (R&D), production, marketing, and distribution of immunoassays. (https://www.gentian.com/hubfs/GDASA+annual+report+2025.pdf)
-- Investor Relation - Reports and Presentations - gentian.com : Feb 9, 2024 · Gentian Diagnostics ASA - Reports and presentations Historical Look at our historical archive to find financial reports and data from 2016-2022. (https://www.gentian.com/investor-relation/reports-presentation)
-- Gentian Diagnostics ASA 2026 filings — annual reports ... : All 69 regulatory filings released by Gentian Diagnostics ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gentian-diagnostics-asa/2026/)
-- Gentian Diagnostics ASA 2025 filings — annual reports ... : All 64 regulatory filings released by Gentian Diagnostics ASA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/gentian-diagnostics-asa/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # ERG S.p.A. (ERG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 675
 - Devise : EUR
-- Capitalisation : 3,471,071,232
-- PER (12 mois) : 32.270267
-- PER (prévu) : 20.152918
-- Cours / valeur comptable : 1.9050658
+- Capitalisation : 3,523,399,168
+- PER (12 mois) : 33.20548
+- PER (prévu) : 20.456732
+- Cours / valeur comptable : 1.9337854
 - Marge nette : 9.5%
 - Marge opérationnelle : 30.6%
 - ROE : 5.3%
 - Dette / capitaux propres (%) : 113.905
-- Rendement du dividende (%) : 4.24
+- Rendement du dividende (%) : 4.13
 - Bêta : 0.632
 - Plus haut 52 sem. : 26.18
 - Plus bas 52 sem. : 20.4
@@ -56,13 +56,24 @@ Ratios calculés :
 | ROE | 3.3% | 8.7% | 8.4% | 18.5% |
 | Croissance du CA | 1.5% | -1.1% | 3.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 185 | 172 | 237 | 160 |
+| Résultat opérationnel | 46 | 53 | 95 | 43 |
+| Résultat net | 25 | 3 | 61 | -45 |
+| Croissance du CA sur un an | 2.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-10
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 

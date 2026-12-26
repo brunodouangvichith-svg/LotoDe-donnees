@@ -1,6 +1,6 @@
 # Vinci SA (DG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 292,101
 - Devise : EUR
-- Capitalisation : 62,803,083,264
-- PER (12 mois) : 12.674805
-- PER (prévu) : 12.183451
-- Cours / valeur comptable : 2.0687656
+- Capitalisation : 64,122,941,440
+- PER (12 mois) : 12.941176
+- PER (prévu) : 12.439496
+- Cours / valeur comptable : 2.1122422
 - Marge nette : 6.7%
 - Marge opérationnelle : 12.3%
 - ROE : 16.3%
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 15.9% | 16.2% | 16.7% | 16.4% |
 | Croissance du CA | 4.0% | 4.1% | 11.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · What Could Vinci (ENXTPA:DG) Gain From Its €382.9 Million Airport Rail Win?
@@ -67,10 +73,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Competitive position and Outlook - VINCI : Concessions Outlook Activity in VINCI Concessions’ business lines is expected to continue growing in 2026, thanks to unabated demand for mobility worldwide. VINCI Airports In the airport sector, traffic should continue growing slightly overall, track (https://www.vinci.com/en/finance/investors/financial-information/competitive-position-and-outlook)
-- Positionnement sectoriel et perspectives - VINCI : Positionnement sectoriel VINCI Construction Réseaux de spécialité Soletanche Freyssinet, leader mondial du génie civil spécialisé avec des activités dans plus de 100 pays dans le monde, est présent sur un marché très fragmenté. Parmi ses concurrents  (https://www.vinci.com/finances/investisseurs/information-financiere/positionnement-sectoriel-et-perspectives)
-- Vinci SA Peers & Key Competitors - GlobalData : Discover information and data insights on Vinci SA key competitors and market peers. (https://www.globaldata.com/company-profile/vinci-sa/competitors/)
-- Top Vinci Competitors and Alternatives  Craft.co : Vinci's main competitors include Astaris, Eiffage, Budimex and Power Construction Corporation of China. Compare Vinci to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/vinci/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

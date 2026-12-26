@@ -1,6 +1,6 @@
 # GROUPE SFPI SA (SFPI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 3,926
 - Devise : EUR
-- Capitalisation : 182,105,728
-- PER (12 mois) : 7.596154
-- PER (prévu) : 11.617647
-- Cours / valeur comptable : 0.65899235
+- Capitalisation : 185,332,912
+- PER (12 mois) : 7.7307696
+- PER (prévu) : 11.823529
+- Cours / valeur comptable : 0.6706707
 - Marge nette : 3.8%
 - Marge opérationnelle : 4.9%
 - ROE : 8.9%
 - Dette / capitaux propres (%) : 22.674
 - Liquidité générale : 1.966
-- Rendement du dividende (%) : 4.08
+- Rendement du dividende (%) : 3.98
 - Bêta : 0.766
 - Plus haut 52 sem. : 2.34
 - Plus bas 52 sem. : 1.54
@@ -56,24 +56,22 @@ Ratios calculés :
 | ROE | 6.0% | 5.6% | 0.5% | 8.8% |
 | Croissance du CA | -6.1% | -3.3% | 9.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe SFPI Competitors & Alternatives (2026) - ZoomInfo : Groupe SFPI competitors & alternatives Groupe SFPI is a diversified industrial group specializing in three main pillars: air treatment, security, and industrial equipment. By operating through a network of specialized subsidiaries, the company provid (https://www.zoominfo.com/competitors/groupe-sfpi/464080592)
-- Groupe SFPI SA, SFPI:PAR profile - FT.com - Financial Times : 22 hours ago · Groupe SFPI SA is a group of manufacturing companies based in France. Each company of the Group designs, produces and distributes equipment for the construction and manufacturing industries. The Group divides its business activities in (https://markets.ft.com/data/equities/tearsheet/profile?s=SFPI:PAR)
-- Groupe SFPI (SFPI) Peers & Similar Stocks Comparison  ADVFN : Groupe SFPI (SFPI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/SFPI/peers-comparison)
-- SFPI Group – Groupe industriel européen  Sécurité & performance : Le groupe organise ses activités en deux branches. La branche Bâtiment avec les pôles Sfpi Access et Sfpi Home et la branche industrie regroupe quant à elle les pôles Sfpi Heat et Sfpi Air. (https://www.sfpi-group.com/global/fr)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats et chiffre d'affaires - sfpi-group.com : Feb 26, 2024 · Résultats et chiffre d'affaires Communiqué des résultats 2025 15/04/2026 Télécharger (https://www.sfpi-group.com/global/fr/investisseurs/communiqués/results)
-- Annual Reports - SFPI Group : May 27, 2020 · About us Investor key figures Sfpi Access Sfpi Air Sfpi Heat Sfpi Home News Contact Legal Notes Data Protection (https://www.sfpi-group.com/global/en/investor-relations/regulated-informations/annual-reports)
-- Société GROUPE SFPI : Chiffre d'affaires, statuts, extrait d ... : GROUPE SFPI à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/groupe-sfpi-393588595)
-- Comptes et résultats Groupe SFPI : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Groupe SFPI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/groupe-sfpi-FR0004155000-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

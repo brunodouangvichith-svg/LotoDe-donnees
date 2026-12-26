@@ -1,6 +1,6 @@
 # Constellation Oil Services Holding S.A. (COSH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,15 +8,15 @@
 - Industrie : Oil & Gas Drilling
 - Pays : Luxembourg
 - Devise : NOK
-- Capitalisation : 9,847,467,008
-- PER (prévu) : 8.773658
-- Cours / valeur comptable : 0.61782247
+- Capitalisation : 10,021,758,976
+- PER (prévu) : 8.928945
+- Cours / valeur comptable : 0.62875736
 - Marge nette : -13.1%
 - Marge opérationnelle : 17.8%
 - ROE : -6.6%
 - Dette / capitaux propres (%) : 47.5
 - Liquidité générale : 1.65
-- Rendement du dividende (%) : 13.95
+- Rendement du dividende (%) : 13.46
 - Plus haut 52 sem. : 149.0
 - Plus bas 52 sem. : 107.0
 
@@ -53,6 +53,17 @@ Ratios calculés :
 | ROE | -8.0% | -2.3% | -2.0% | 54.7% |
 | Croissance du CA | 6.0% | 2.1% | 35.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 222 | 252 | 201 | 198 |
+| Résultat opérationnel | 15 | 68 | 42 | 30 |
+| Résultat net | -49 | 1 | 33 | -100 |
+| Croissance du CA sur un an | 60.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Offshore Technology · Offshore drillers Constellation and Foresea agree to merge
@@ -63,14 +74,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Constellation Oil Services Holding S.A. : Comparaison ... : Comparaison sectorielle Constellation Oil Services Holding S.A. Pétrole / Gaz - forage - Autres (Energie) - Performances sectorielles COSH: (https://www.zonebourse.com/cours/action/CONSTELLATION-OIL-SERVICE-184004226/secteur-valorisation/)
-- Constellation Oil Services Holding S.A. : Comparaison ... : 23/07 Constellation Oil Services fixe le prix de son émission obligataire de 650 millions de dollars à échéance 2033 MT 21/07 Fitch relève la note de Constellation Oil Services après le ... (https://www.zonebourse.com/cours/action/CONSTELLATION-OIL-SERVICE-209229453/secteur-notations/)
-- Constellation-Foresea merger giving birth to ‘world’s third ... : Dec 10, 2026 · Constellation-Foresea merger giving birth to ‘world’s third-largest’ offshore floater driller with $4 billion in backlog New business combination adds to the global rig market consolidation trend, as Constellation Oil Services and Fore (https://www.offshore-energy.biz/2026/12/10/constellation-foresea-merger-giving-birth-to-worlds-third-largest-offshore-floater-driller-with-dollar4-billion-in-backlog)
-- Constellation Oil Services Holding Annual Report 2025 ... : Mar 24, 2026 · Constellation Oil Services Holding S.A. (the “Company”, or together with its subsidiaries, the “Group”) was incorporated in Luxembourg on August 30, 2011, as a “société anonyme” (i.e., public company limited by shares). The Company has (https://financialfilings.com/filings/constellation-oil-services-holding-sa/annual-report/2026/49488225/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Constellation Oil Services Holding S.A. Reports Full-Year ... : Constellation Oil Services Holding S.A. Reports Full-Year 2024 Results Luxembourg, March 25th, 2025 – Constellation Oil Services Holding S.A. (“Constellation” or the “Company”) a market leading provider of offshore oil and gas contract drilling servi (https://links.sgx.com/1.0.0/corporate-announcements/ODEHI49NF452JTRP/837440_Earnings+Release+FY+2024.pdf)
-- Home Page - The Constellation : Dec 10, 2026 · Explore The Constellation Oil Services Investor Relations website for financial information, governance, results, ESG initiatives, and corporate updates. (https://ir.theconstellation.com/)
-- Constellation Oil Services Holding S.A. Reports Earnings ... : Mar 24, 2026 · Constellation Oil Services Holding SA is a Luxembourg-based company. The Company is primarily engaged in the oil and gas contract drilling, floating production storage and offloading unit services for exploration and production. (https://www.marketscreener.com/news/constellation-oil-services-holding-s-a-reports-earnings-results-for-the-full-year-ended-december-31-ce7e5ed2db89f72c)
-- Constellation Oil Services Holding Annual Report 2025 ... : Mar 24, 2026 · 1. Overview With over 46 years of continuous operating experience, Constellation Oil Services Holding S.A. (“Constellation”, “Company”, “Group”), is a market leading provider of oil and gas drilling. Constellation owns and holds intere (https://financialfilings.com/filings/constellation-oil-services-holding-sa/annual-report/2026/49488225/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

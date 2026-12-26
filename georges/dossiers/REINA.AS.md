@@ -1,6 +1,6 @@
 # Reinet Investments S.C.A. (REINA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,14 +8,14 @@
 - Industrie : Asset Management
 - Pays : Luxembourg
 - Devise : EUR
-- Capitalisation : 4,297,563,648
-- PER (12 mois) : 42.172413
-- Cours / valeur comptable : 0.6745539
+- Capitalisation : 4,331,824,640
+- PER (12 mois) : 42.50862
+- Cours / valeur comptable : 0.6799316
 - Marge nette : 95.2%
 - Marge opérationnelle : 95.2%
 - ROE : 1.5%
 - Liquidité générale : 0.293
-- Rendement du dividende (%) : 1.82
+- Rendement du dividende (%) : 1.76
 - Bêta : 0.405
 - Plus haut 52 sem. : 32.0
 - Plus bas 52 sem. : 22.51
@@ -43,16 +43,19 @@ Ratios calculés :
 | ROE | -3.7% | 11.5% | 8.4% | -2.1% |
 | Croissance du CA | -130.6% | 52.9% | -550.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-05-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-27 · Simply Wall St. · Reinet Investments (BDL:REINI) Stock Looks Above Fair Value After 69% Gain
 
 ## Recherche web : secteur et parts de marché
 
-- Reinet Investments S.C.A. - Home : Dec 8, 2026 · Reinet Investments was created as a result of the restructuring of Richemont, the Swiss luxury goods business. Reinet Investments S.C.A. is a securitisation vehicle incorporated under the laws of Luxembourg. (https://www.reinet.com/)
-- Reinet Investments SCA (REINA) Peers & Similar Stocks ... - ADVFN : Reinet Investments SCA (REINA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/REINA/peers-comparison)
-- Reinet Investments S.C.A. (RNT) Actions en circulation : Le Actions en circulation de 181,8 M de Reinet Investments S.C.A. se situe dans le 92,8% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives... (https://fr.investing.com/pro/DB:RNT/explorer/shares_out)
-- Reinet Investments S.C.A. : Performances sectorielles ... : Comparaison sectorielle Reinet Investments S.C.A. Gestion des placements et exploitants de fonds - Autres (Services Financiers) - Performances sectorielles REVNF: (https://www.zonebourse.com/cours/action/REINET-INVESTMENTS-S-C-A-120792503/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

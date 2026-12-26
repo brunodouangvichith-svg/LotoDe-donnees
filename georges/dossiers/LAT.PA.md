@@ -1,6 +1,6 @@
 # Latécoère S.A. (LAT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 5,790
 - Devise : EUR
-- Capitalisation : 115,850,352
+- Capitalisation : 114,577,264
 - PER (prévu) : Infinity
-- Cours / valeur comptable : 2.275
+- Cours / valeur comptable : 2.2499998
 - Marge nette : -6.0%
 - Marge opérationnelle : -2.1%
 - ROE : -62.4%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.214
 - Plus haut 52 sem. : 0.0218
-- Plus bas 52 sem. : 0.0088
+- Plus bas 52 sem. : 0.0084
 
 ## Activité (Yahoo Finance)
 
@@ -56,20 +56,18 @@ Ratios calculés :
 | ROE | -36.2% | -88.6% | 3.7% | -676.3% |
 | Croissance du CA | 7.2% | 13.4% | 33.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Latecoere : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Latecoere (LAT). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LATECOERE-5010/finances-segments/)
-- Latécoère S.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Latécoère S.A. Fabrication de pièces d'avions (Valeurs industrielles) - Performances sectorielles LCREY: (https://www.zonebourse.com/cours/action/LATECOERE-S-A-203522359/secteur-finances/)
-- Latecoere (LAT) Publicly Disclosed Competitors Comparison  ADVFN : Latecoere (LAT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/LAT/competitors)
-- Latecoere - Lift off for a new era : A leader in the field of aerostructures and interconnection systems, Latecoere works closely with the major aircraft manufacturers and airlines. (https://www.latecoere.aero/en/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés - Latecoere : Découvrez les chiffres clés de l'activité du groupe Latecoere : chiffre d'affaires, portefeuille de commandes, etc. (https://www.latecoere.aero/finance/chiffres-cles/)
-- Société LATECOERE : Chiffre d'affaires, statuts, extrait d ... : LATECOERE à TOULOUSE (31500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/latecoere-572050169)
-- Comptes et résultats Latecoere : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Latecoere : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/latecoere-FR001400JY13-comptes.html)
-- Chiffre d'affaires et résultat Latécoère, comptes détaillés ... : Consultez les comptes détaillés de la société Latécoère. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/latecoere-FR001400JY13,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

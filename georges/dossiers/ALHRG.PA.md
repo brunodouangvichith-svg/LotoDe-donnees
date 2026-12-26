@@ -1,6 +1,6 @@
 # Herige (ALHRG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,700
 - Devise : EUR
-- Capitalisation : 48,413,404
-- PER (prévu) : 2.154321
-- Cours / valeur comptable : 0.35085955
+- Capitalisation : 47,997,240
+- PER (prévu) : 2.1358023
+- Cours / valeur comptable : 0.34784356
 - Marge nette : -1.6%
 - Marge opérationnelle : -1.0%
 - ROE : -4.3%
@@ -56,14 +56,18 @@ Ratios calculés :
 | ROE | -5.5% | 7.3% | 6.4% | 15.7% |
 | Croissance du CA | -27.8% | -37.1% | 5.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

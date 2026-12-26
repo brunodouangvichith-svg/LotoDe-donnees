@@ -1,6 +1,6 @@
 # Archos S.A. (ALJXR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 150
 - Devise : EUR
-- Capitalisation : 16,487,058
-- PER (12 mois) : 14.200001
-- PER (prévu) : 14.200001
-- Cours / valeur comptable : 47.333336
+- Capitalisation : 17,038,562
+- PER (12 mois) : 14.675
+- PER (prévu) : 14.675
+- Cours / valeur comptable : 48.916668
 - Marge nette : 0.5%
 - Marge opérationnelle : -0.7%
 - ROE : 11.8%
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | -576.7% | -87.0% | 60.2% | 26.4% |
 | Croissance du CA | 52.7% | 58.6% | 38.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-07 · Simply Wall St. · High Growth Tech Stocks in Europe with Promising Potential
@@ -67,8 +71,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

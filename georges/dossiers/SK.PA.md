@@ -1,6 +1,6 @@
 # SEB SA (SK.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 32,000
 - Devise : EUR
-- Capitalisation : 2,921,794,560
-- PER (12 mois) : 24.426605
-- PER (prévu) : 7.245884
-- Cours / valeur comptable : 0.9549685
+- Capitalisation : 2,968,433,408
+- PER (12 mois) : 24.816513
+- PER (prévu) : 7.3615456
+- Cours / valeur comptable : 0.9702121
 - Marge nette : 1.5%
 - Marge opérationnelle : 7.3%
 - ROE : 4.9%
 - Dette / capitaux propres (%) : 105.544
 - Liquidité générale : 1.16
-- Rendement du dividende (%) : 5.37
+- Rendement du dividende (%) : 5.18
 - Bêta : 1.24
 - Plus haut 52 sem. : 62.1
 - Plus bas 52 sem. : 40.84
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 7.6% | 7.1% | 12.1% | 10.0% |
 | Croissance du CA | -1.2% | 3.2% | 0.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-24 · Simply Wall St. · SEB (ENXTPA:SK) Stock Could Be Undervalued On Its Earnings Power
@@ -67,14 +73,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe SEB — Wikipédia : En janvier 2025, le groupe SEB rachète la société « La Brigade de Buyer », qui réalise un chiffre d'affaires de 66 millions d'euros et emploie 290 personnes réparties sur trois sites de production. (https://fr.wikipedia.org/wiki/Groupe_SEB)
-- Seb : analyse du groupe et chiffres clés - Xerfi : Jun 8, 2026 · Grâce à une politique de croissance externe ambitieuse, SEB s’est développé aussi bien en France qu’à l’étranger ces dernières années. Il a acquis de nombreuses marques prestigieuses telles que All-Clad, Calor, Krups, Moulinex, Rowenta  (https://www.xerfi.com/presentationetude/seb-etude-groupe_ent02)
-- Seb : pas d’équivalent, des concurrents par segments - Investir : Oct 17, 2024 · Les produits de Seb couvrent un champ très large, des ustensiles de cuisine aux aspirateurs en passant par les machines à café, mixeurs, ventilateurs… Difficile dans ce contexte de trouver un... (https://investir.lesechos.fr/conseils-boursiers/conseils-actions/seb-pas-dequivalent-des-concurrents-par-segments-2126155)
-- Les marques concurrente de SEB : Créée en 1857 (France), SEB possède 1095 marques sœurs et 1832 marques concurrentes. La marque SEB est détenue par SEB S.A., société cotée à Paris. Son code de société cotée dit ISIN est FR0000121709. SEB appartient au secteur d’activité Mobilier, ag (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-seb-10060347000-fr0000121709/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Groupe SEB-Présentation_Résultats_annuels_2025-26022026 : Ce document peut contenir des déclarations de nature prévisionnelle concernant l’activité, les résultats et la situation financière du Groupe SEB. (https://www.groupeseb.com/sites/default/files/sites/default/files/GroupeSEB-Présentation_résultats_annuels_2025.pdf)
-- Groupe SEB : actualités financières : 22 hours ago · Découvrez les dernières actualités financières et l'agenda du Groupe SEB. Retrouvez les présentations financières des résultats annuels et semestriels, les communiqués de presse trimestriels, les webcats ou les publications financières (https://www.groupeseb.com/fr/informations-financières-et-présentations)
-- Annual reporting  SEB : Explore SEB's annual and sustainability reports. They include financial statements and an overall summary of the year. (https://sebgroup.com/our-offering/reports-and-publications/annual-and-sustainability-reports)
-- Financial Reports & Investor Presentations  SEB : Follow SEB’s financial performance through quarterly reports, results presentations, webcasts and other relevant information for investors and analysts. (https://sebgroup.com/investor-relations/reports-and-presentations)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

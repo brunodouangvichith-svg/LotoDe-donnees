@@ -1,6 +1,6 @@
 # Solstad Maritime ASA (SOMA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,17 +9,17 @@
 - Pays : Norway
 - Effectif : 1,363
 - Devise : NOK
-- Capitalisation : 14,738,435,072
-- PER (12 mois) : 5.8703704
-- PER (prévu) : 7.139238
-- Cours / valeur comptable : 1.789734
+- Capitalisation : 14,598,953,984
+- PER (12 mois) : 5.8148146
+- PER (prévu) : 7.071674
+- Cours / valeur comptable : 1.7727964
 - Marge nette : 43.4%
 - Marge opérationnelle : 39.7%
 - ROE : 33.2%
 - Dette / capitaux propres (%) : 68.973
 - Liquidité générale : 1.831
-- Rendement du dividende (%) : 10.6
-- Plus haut 52 sem. : 31.8
+- Rendement du dividende (%) : 10.11
+- Plus haut 52 sem. : 32.0
 - Plus bas 52 sem. : 17.68
 
 ## Activité (Yahoo Finance)
@@ -55,6 +55,14 @@ Ratios calculés :
 | ROE | 24.2% | 30.8% | 29.8% | -71.0% |
 | Croissance du CA | n/d | 12.8% | 25.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 180 | n/d | 145 |
+| Résultat opérationnel | 62 | 75 | 53 | 55 |
+| Résultat net | 59 | 70 | 44 | 48 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-12 · GuruFocus.com · Solstad Maritime ASA (SLTMF) Q3 2026 Earnings Call Highlights: Record EBITDA, Strong Backlog, ...
@@ -69,7 +77,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financials - Solstad : For details on the ownership of nominee-registered shares as of January 31st 2026, please contact Investor Relations at investor.relations@solstadmaritime.com . In case of external requests, covering a full shareholder overview including beneficial o (https://www.solstad.com/solstad-maritime/maritime-financials/)
-- Solstad Maritime in Brief 04 : Solstad Maritime in Brief Solstad Maritime ASA (“Solstad Maritime”, “SOMA” or “the Company”) is a leading provider of specialized offshore tonnage to the global energy markets, including oil and gas and renewables. (https://www.solstad.com/wp-content/uploads/2026/03/SOMA_Annual-report_2025-1.pdf)
-- Solstad Maritime ASA (OSL:SOMA) Financials Overview : 1 day ago · Financials overview for Solstad Maritime ASA (OSL:SOMA) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/SOMA/financials/)
-- Solstad Maritime ASA Annual Report 2025 - financialfilings.com : Mar 26, 2026 · Solstad Maritime ASA (SOMA · NO0013135368) Annual Report 2025, published March 26, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2). "2025 Publication…" (https://financialfilings.com/filings/solstad-maritime-asa/annual-report/2026/33049488/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

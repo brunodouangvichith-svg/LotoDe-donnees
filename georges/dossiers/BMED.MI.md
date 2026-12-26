@@ -1,6 +1,6 @@
 # Banca Mediolanum S.p.A. (BMED.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 4,100
 - Devise : EUR
-- Capitalisation : 15,617,412,096
-- PER (12 mois) : 11.909605
-- PER (prévu) : 12.932515
-- Cours / valeur comptable : 3.205596
+- Capitalisation : 15,795,218,432
+- PER (12 mois) : 12.0451975
+- PER (prévu) : 13.079755
+- Cours / valeur comptable : 3.2420924
 - Marge nette : 52.8%
 - Marge opérationnelle : 64.2%
 - ROE : 29.1%
-- Rendement du dividende (%) : 5.36
+- Rendement du dividende (%) : 5.16
 - Bêta : 0.789
 - Plus haut 52 sem. : 24.81
 - Plus bas 52 sem. : 15.99
@@ -44,6 +44,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 27.5% | 27.8% | 23.8% | 17.2% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Résultat net | 512 | 249 | 234 | 243 |
+
+Prochaine publication de résultats : 2027-02-08
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · Banca Mediolanum (BIT:BMED) Stock Could Be Trading At A 19% Discount
@@ -54,14 +62,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Banca Mediolanum S.p.A. : Comparaison Sectorielle (Banques ... : Sep 21, 2026 · Comparaison sectorielle Banca Mediolanum S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles ME1: (https://www.zonebourse.com/cours/action/BANCA-MEDIOLANUM-S-P-A-187464951/secteur-consensus/)
-- Banca Mediolanum S.p.A. : Comparaison Sectorielle (Banques ... : 14/09 Fitch maintient la note de Banca Mediolanum en raison de sa position sur le marché et de son profil de risque MT ... (https://www.zonebourse.com/cours/action/BANCA-MEDIOLANUM-S-P-A-120796148/secteur-consensus/)
-- Banca Mediolanum SpA (BMED) Publicly Disclosed Competitors ... : Banca Mediolanum SpA (BMED) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/BMED/competitors)
-- Banca Mediolanum S.p.A. (BNCDY) Stock Competitors & Similar ... : Banca Mediolanum S.p.A. (BNCDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BNCDY/peers/comparison)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations - Banca Mediolanum : The company Mediolanum S.p.A. underwent a merger by acquisition into Banca Mediolanum S.p.A., previously a subsidiary. On the same date, Mediolanum S.p.a. shares are exchanged with Banca Mediolanum S.p.a. shares on a 1:1 basis. (https://www.bancamediolanum.it/corporate/investors?lang=en)
-- Résultats entreprise BCA MEDIOLANUM, chiffre d'affaires (CA ... : Consultez les données financières de BCA MEDIOLANUM BMED MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gBMED/)
-- Banca Mediolanum SpA (BMED.MI) Annual Report : 4 days ago · Banca Mediolanum SpA (BMED.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/bmed-mi/annual-report/)
-- Banca Mediolanum S.p.A. (BMED.MI) : chiffres clés et ... : Banca Mediolanum S.p.A. (BMED.MI) : chiffre d'affaires, bénéfice net, marge et BPA année par année de 2010 à 2025. CA 2025 : 5,89 Md$. (https://investlytic.co/societe-bmed-mi)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

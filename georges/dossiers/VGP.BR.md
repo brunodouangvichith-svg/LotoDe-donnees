@@ -1,6 +1,6 @@
 # VGP NV (VGP.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 452
 - Devise : EUR
-- Capitalisation : 1,927,069,184
-- PER (12 mois) : 7.659831
-- PER (prévu) : 14.126808
-- Cours / valeur comptable : 0.6703616
+- Capitalisation : 1,960,451,456
+- PER (12 mois) : 7.792521
+- PER (prévu) : 14.371524
+- Cours / valeur comptable : 0.6819741
 - Marge nette : 109.9%
 - Marge opérationnelle : 68.4%
 - ROE : 8.6%
 - Dette / capitaux propres (%) : 92.199
 - Liquidité générale : 1.906
-- Rendement du dividende (%) : 5.35
+- Rendement du dividende (%) : 5.26
 - Bêta : 1.457
 - Plus haut 52 sem. : 111.2
 - Plus bas 52 sem. : 58.6
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 11.2% | 12.0% | 3.9% | -5.6% |
 | Croissance du CA | n/d | 6.8% | 34.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-06 · Simply Wall St. · VGP (ENXTBR:VGP) Stock Looks About Right After A 66% Five Year Fall
@@ -69,7 +75,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Reports - VGP : Nov 5, 2026 · VGP reports results for first half 2020 – Press Release (including notes) – 24.08.2020 .pdf (https://www.vgpparks.eu/investors/reports/)
-- Comptes et résultats VGP : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de VGP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vgp-BE0003878957-comptes.html)
-- Résultats entreprise VGP, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de VGP VGP Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-VGP/)
-- VGP NV (EBR:VGP) Revenue - Stock Analysis : 12 hours ago · Current and historical revenue information for VGP NV (EBR:VGP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/VGP/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

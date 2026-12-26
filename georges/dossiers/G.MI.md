@@ -1,6 +1,6 @@
 # Assicurazioni Generali S.p.A. (G.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 88,255
 - Devise : EUR
-- Capitalisation : 67,920,744,448
-- PER (12 mois) : 15.345762
-- PER (prévu) : 13.205335
-- Cours / valeur comptable : 2.1322594
+- Capitalisation : 68,880,965,632
+- PER (12 mois) : 15.562712
+- PER (prévu) : 13.392024
+- Cours / valeur comptable : 2.1624038
 - Marge nette : 7.7%
 - Marge opérationnelle : 12.9%
 - ROE : 15.1%
 - Dette / capitaux propres (%) : 118.93
 - Liquidité générale : 2.459
-- Rendement du dividende (%) : 3.73
+- Rendement du dividende (%) : 3.57
 - Bêta : 0.657
 - Plus haut 52 sem. : 46.24
 - Plus bas 52 sem. : 32.06
@@ -47,6 +47,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 13.0% | 12.3% | 12.9% | 8.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-09
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Retail Banker International · Intesa gains Italian antitrust clearance for Monte Paschi takeover
@@ -57,14 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Assicurazioni Generali SpA Peers & Key Competitors - GlobalData : Assicurazioni Generali SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/assicurazioni-generali-spa/competitors/)
-- Assicurazioni Generali S.p.A. : Performances sectorielles ... : Comparaison sectorielle Assicurazioni Generali S.p.A. Assurance vie et santé - Autres (Services Financiers) - Performances sectorielles ARZGF: (https://www.zonebourse.com/cours/action/ASSICURAZIONI-GENERALI-S--120788221/secteur/)
-- Assicurazioni Generali S.p.A. (ASG) Competitive Analysis : Oct 21, 2026 · Competition analysis of Assicurazioni Generali S.p.A. (ASG). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/ASG/competition)
-- Performance by segment - Generali Group : The operating result of Banca Generali group decreased to € 532 million (-5.1%) mainly from lower performance fees. Banca Generali group net inflows4 for 2025 amounted to € 6.8 billion, up by 3% compared to the previous year. 3 CHL has been consolida (https://www.generali.com/investors/financial-highlights/performance-by-segment)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - Generali Group : Sep 30, 2026 · Discover the corporate documents of the Generali Group: you can find annual financial statements, quarterly reports, and company presentations. (https://www.generali.com/investors/financial-results-and-reports/financial-results)
-- Résultats financiers - Generali : Nov 15, 2024 · Generali continue d'afficher de solides résultats grâce à l'ensemble de ses segments d'activité En savoir plus Articles 3 avril 2026 Nouveau record pour le chiffre d’affaires et le résultat opérationnel de Generali France en 2025, conf (https://presse.generali.fr/resultats-financiers.html)
-- Société ASSICURAZIONI GENERALI SPA : Chiffre d'affaires ... : Jul 1, 2014 · ASSICURAZIONI GENERALI SPA à ITALIE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/assicurazioni-generali-spa-507512093)
-- ASSICURAZIONI GENERALI SPA : Chiffre d'affaires, statuts ...G.IT  Assicurazioni Generali S.p.A. Annual Income Statement  : Nov 16, 2023 · ASSICURAZIONI GENERALI SPA à PARIS 16 (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... Assicurazioni Generali S.p.A. annual income statement. View G.IT financ (https://www.pappers.fr/entreprise/assicurazioni-generali-spa-500030796)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

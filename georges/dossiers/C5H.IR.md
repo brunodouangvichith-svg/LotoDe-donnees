@@ -1,6 +1,6 @@
 # Cairn Homes plc (C5H.IR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Ireland
 - Effectif : 581
 - Devise : EUR
-- Capitalisation : 1,653,542,272
-- PER (12 mois) : 10.8
-- PER (prévu) : 10.246679
-- Cours / valeur comptable : 1.9679301
+- Capitalisation : 1,661,434,368
+- PER (12 mois) : 10.86
+- PER (prévu) : 10.303605
+- Cours / valeur comptable : 1.978863
 - Marge nette : 14.3%
 - Marge opérationnelle : 18.0%
 - ROE : 19.6%
 - Dette / capitaux propres (%) : 28.914
 - Liquidité générale : 5.008
-- Rendement du dividende (%) : 3.82
+- Rendement du dividende (%) : 3.83
 - Bêta : 0.715
 - Plus haut 52 sem. : 2.995
 - Plus bas 52 sem. : 2.015
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 15.9% | 15.1% | 11.3% | 10.8% |
 | Croissance du CA | 9.9% | 29.0% | 8.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-03
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-05 · Simply Wall St. · Cairn Homes (LSE:CRN) Stock Looks Close To Fair Value
@@ -66,10 +72,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Cairn Homes (CRN) Competitors 2026  MarketBeat : 1 day ago · Cairn Homes's main competitors and comparable companies include Howden Joinery Group (HWDN), Barratt Redrow (BTRW), Persimmon (PSN), The Berkeley Group (BKG), and Redrow (RDW). (https://www.marketbeat.com/stocks/LON/CRN/competitors-and-alternatives/)
-- Cairn Homes Plc (CRN) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Cairn Homes Plc (CRN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/CRN/concurrents)
-- Cairn Homes plc (CRN) Competitive Analysis & Comparison ... : Nov 20, 2025 · Competition analysis of Cairn Homes plc (CRN). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/LSE/CRN/competition)
-- Cairn Homes plc: Industry and Sector Chart  CRN ... : Dec 14, 2026 · Cairn Homes plc: Industry and sector chart comparison Homebuilding & Construction Supplies Stock Cairn Homes plc  CRN  IE00BWY4ZF18  London S.E. (https://www.marketscreener.com/quote/stock/CAIRN-HOMES-PLC-22428998/graphics-sector/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

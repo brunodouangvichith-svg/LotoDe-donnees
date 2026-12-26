@@ -1,6 +1,6 @@
 # Norwegian Air Shuttle ASA (NAS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 6,352
 - Devise : NOK
-- Capitalisation : 14,978,151,424
-- PER (12 mois) : 16.57558
-- PER (prévu) : 10.004632
-- Cours / valeur comptable : 1.6291429
+- Capitalisation : 15,372,175,360
+- PER (12 mois) : 17.011627
+- PER (prévu) : 10.1256895
+- Cours / valeur comptable : 1.672
 - Marge nette : 2.3%
 - Marge opérationnelle : 4.3%
 - ROE : 10.7%
 - Dette / capitaux propres (%) : 188.077
 - Liquidité générale : 1.095
-- Rendement du dividende (%) : 5.68
+- Rendement du dividende (%) : 5.47
 - Bêta : 0.976
 - Plus haut 52 sem. : 18.05
 - Plus bas 52 sem. : 10.755
@@ -56,20 +56,28 @@ Ratios calculés :
 | ROE | 35.3% | 18.7% | 30.1% | 23.9% |
 | Croissance du CA | 6.6% | 38.3% | 35.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 12,739 | 10,408 | 6,904 | 8,522 |
+| Résultat opérationnel | 2,393 | 214 | -503 | 113 |
+| Résultat net | 1,838 | -555 | -362 | -16 |
+| Croissance du CA sur un an | 4.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Norwegian Air Shuttle ASA (NWARF) Stock Competitors & Similar ...Norwegian Air Shuttle ASA (PK) (NWARF) Publicly Disclos : Norwegian Air Shuttle ASA (NWARF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Norwegian Air Shuttle ASA (PK) (NWARF) key stats comparison - compare competi (https://seekingalpha.com/symbol/NWARF/peers/comparison)
-- Norwegian Air Shuttle ASA (PK) (NWARF) Publicly Disclosed ... : Norwegian Air Shuttle ASA (PK) (NWARF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/NWARF/competitors)
-- Norwegian Air Shuttle ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Norwegian Air Shuttle ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/norwegian-air-shuttle-asa/competitors/)
-- Norwegian Air Shuttle ASA (PK) (NWARF) Comparaison des ... : Norwegian Air Shuttle ASA (PK) (NWARF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NWARF/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

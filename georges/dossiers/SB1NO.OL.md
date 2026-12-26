@@ -1,6 +1,6 @@
 # SpareBank 1 Sør-Norge ASA (SB1NO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 1,844
 - Devise : NOK
-- Capitalisation : 82,581,938,176
-- PER (12 mois) : 13.229229
-- PER (prévu) : 11.958027
-- Cours / valeur comptable : 1.6330955
+- Capitalisation : 82,765,864,960
+- PER (12 mois) : 13.258693
+- PER (prévu) : 11.984659
+- Cours / valeur comptable : 1.6367327
 - Marge nette : 49.5%
 - Marge opérationnelle : 62.8%
 - ROE : 12.2%
-- Rendement du dividende (%) : 5.37
+- Rendement du dividende (%) : 5.33
 - Bêta : 0.521
 - Plus haut 52 sem. : 241.0
 - Plus bas 52 sem. : 185.0
@@ -45,6 +45,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 12.1% | 9.9% | 13.3% | 11.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 1,757 | 1,677 | 1,600 | 1,591 |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-20 · Simply Wall St. · SpareBank 1 Sør Norge (OB:SB1NO) Stock Looks Undervalued After Its 139% Run
@@ -53,10 +61,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Reports  SpareBank 1 Sør-Norge : Here you will find the reports for SpareBank 1 Sør-Norge and the former SpareBank 1 SR-Bank. 2026 (https://www.sparebank1.no/en/sor-norge/about-us/investor/financial-info/reports.html)
-- Investor Relations  SpareBank 1 Sør-Norge : We will create value and profitability and concurrently consider climate, environment and social conditions. Stopping climate change and contributing to the transition to a more sustainable business community has a special focus for SpareBank 1 Sør-N (https://www.sparebank1.no/en/sor-norge/about-us/investor.html)
-- SpareBank 1 Sør-Norge ASA (SBRKF) Stock Competitors & Similar ...SpareBank 1 Sør-Norge ASA (OSL:SB1NO) Revenue - Stock A : SpareBank 1 Sør-Norge ASA (SBRKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 6 hours ago · Current and historical revenue information for SpareBank 1 Sør- (https://seekingalpha.com/symbol/SBRKF/peers/comparison)
-- SpareBank 1 Sør-Norge ASA (OSL:SB1NO) Revenue - Stock Analysis : 6 hours ago · Current and historical revenue information for SpareBank 1 Sør-Norge ASA (OSL:SB1NO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SB1NO/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

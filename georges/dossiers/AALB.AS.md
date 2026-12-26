@@ -1,6 +1,6 @@
 # Aalberts N.V. (AALB.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 4,319,242,240
-- PER (12 mois) : 29.32374
-- PER (prévu) : 11.994938
-- Cours / valeur comptable : 1.811153
+- Capitalisation : 4,412,494,336
+- PER (12 mois) : 29.956835
+- PER (prévu) : 12.253907
+- Cours / valeur comptable : 1.8502555
 - Marge nette : 4.9%
 - Marge opérationnelle : 10.9%
 - ROE : 6.2%
 - Dette / capitaux propres (%) : 51.233
 - Liquidité générale : 1.403
-- Rendement du dividende (%) : 2.88
+- Rendement du dividende (%) : 2.76
 - Bêta : 1.403
 - Plus haut 52 sem. : 45.22
 - Plus bas 52 sem. : 27.68
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 6.1% | 7.0% | 12.8% | 13.7% |
 | Croissance du CA | -1.8% | -5.3% | 2.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · Aalberts (ENXTAM:AALB) Stock May Be Undervalued On Cash Flow Potential
@@ -65,14 +71,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aalberts - Wikipedia : Aalberts N.V. is a Dutch company founded by Jan Aalberts in 1975. It became public in 1987 and is currently listed in the AEX index. (https://en.wikipedia.org/wiki/Aalberts)
-- Aalberts NV (AALB) Publicly Disclosed Competitors ... - ADVFN : Aalberts NV (AALB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AALB/competitors)
-- Aalberts NV (AALB) Comparaison des Concurrents Déclarés ... : Aalberts NV (AALB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/aalberts-nv-AALB/concurrents)
-- Top Aalberts Competitors and Alternatives  Craft.co : Aalberts's main competitors include Euro-Composites, CoorsTek, TPI Composites and Premier Composite Technologies. Compare Aalberts to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/aalberts/competitors)
+- Aalberts N.V. (AALB.AS) : cours, analyse et score  Investlytic : P/E sur 12 mois glissants. Secteur : médiane des sociétés du même secteur cotées sur la même place, relevée le 30/10/2026. 
+- Données boursières Aalberts Industries: equity research, objectif de cours  Bourse24.be : Année: 2021; Chiffre d'affaires: 2,979; Total du secteur: 358,235; Part de marché: 0.83 % 
+- Top Aalberts N.V. Competitors & Lookalikes : Discover Aalberts N.V.'s top competitors in 2026: Aalberts advanced mechatronics, SLB, Aliaxis. 
+- Aalberts Peer Comparison  Macroaxis : June 24, 2026 - Aalberts NV is grouped alongside Cargotec, FLSmidth, Nabtesco, Rotork Plc, and Sany Heavy for cross-company financial comparison. 
 
 ## Recherche web : résultats et perspectives
 
-- Données financières Aalberts N.V. (AALB.AS) : Le chiffre d'affaires 2025 de la société Aalberts N.V. est de 3.09 Mrd (EUR), en diminution de -1.84%. 
-- Société Actions Aalberts - AALB NL0000852564 - Investir : 3 090 800 · Profil société de l’action Aalberts N.V. - AALB - NL0000852564 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués… 
-- Aalberts NV: Prévisions et Estimations des Analystes  AALB  Zonebourse Suisse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 2 979; 2022: 3 230; 2023: 3 324; 2024: 3 149; 2025: 3 091; 2026: 2 939; 2027: 3 066; 2028: 3… 
-- Aalberts N.V. (AALB.AS) : cours, analyse et score  Investlytic : Chiffre d'affaires, bénéfice net et marge nette publiés par Aalberts N.V. sur les derniers exercices. 
+- recherche indisponible (No results found.)

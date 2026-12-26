@@ -1,6 +1,6 @@
 # Koninklijke Heijmans N.V. (HEIJM.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 6,361
 - Devise : EUR
-- Capitalisation : 2,401,577,728
-- PER (12 mois) : 16.775433
-- PER (prévu) : 11.515151
-- Cours / valeur comptable : 4.321812
+- Capitalisation : 2,412,569,088
+- PER (12 mois) : 16.755726
+- PER (prévu) : 11.567853
+- Cours / valeur comptable : 4.3415914
 - Marge nette : 4.8%
 - Marge opérationnelle : 5.8%
 - ROE : 28.0%
 - Dette / capitaux propres (%) : 24.865
 - Liquidité générale : 1.008
-- Rendement du dividende (%) : 2.87
+- Rendement du dividende (%) : 2.7
 - Bêta : 1.381
 - Plus haut 52 sem. : 117.8
 - Plus bas 52 sem. : 66.1
@@ -57,13 +57,19 @@ Ratios calculés :
 | ROE | 23.7% | 19.4% | 15.6% | 18.8% |
 | Croissance du CA | 7.3% | 22.1% | 16.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 

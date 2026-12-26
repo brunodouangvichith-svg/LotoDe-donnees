@@ -1,6 +1,6 @@
 # Delta Plus Group (ALDLT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 3,748
 - Devise : EUR
-- Capitalisation : 209,152,016
-- PER (12 mois) : 8.088643
-- PER (prévu) : 4.915825
-- Cours / valeur comptable : 0.72828853
+- Capitalisation : 213,449,648
+- PER (12 mois) : 8.254848
+- PER (prévu) : 5.0168347
+- Cours / valeur comptable : 0.7432533
 - Marge nette : 6.5%
 - Marge opérationnelle : 11.0%
 - ROE : 9.5%
 - Dette / capitaux propres (%) : 84.062
 - Liquidité générale : 1.298
-- Rendement du dividende (%) : 2.62
+- Rendement du dividende (%) : 2.52
 - Bêta : 0.931
 - Plus haut 52 sem. : 59.0
 - Plus bas 52 sem. : 19.15
@@ -57,20 +57,21 @@ Ratios calculés :
 | ROE | 9.9% | 11.4% | 15.7% | 15.2% |
 | Croissance du CA | -2.6% | -4.9% | 0.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Delta Plus Group - Wikipedia : Delta Plus Group is a French company created in 1977 and located in Apt, Vaucluse. 2 The company designs, standardises, manufactures and markets Personal protective equipment (PPE) and collective protective equipment for professionals. (https://en.wikipedia.org/wiki/Delta_Plus_Group)
-- Profile - Delta Plus : Delta Plus Group SA signed with the company TP ICAP (EUROPE) SA on January 2nd, 2019 a liquidity contract relating to DELTA PLUS Group common shares listed on Euronext Growth Paris. This agreement has been concluded for a one year period, renewable b (https://www.deltaplus.eu/profile)
-- Delta Plus Group : secteur d’activité, comparables et ...Le groupe - Delta PlusDELTA PLUS GRP Cours Action ALDLT, Cotati : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALDLTp)
-- Le groupe - Delta Plus : Découvrez comment Delta Plus, présent aux quatre coins du monde, conçoit et fabrique des solutions de protection innovantes. De la conception à la production, notre expertise internationale garantit sécurité et performance à chaque professionnel, où  (https://www.deltaplus.eu/fr/our-company)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Delta Plus Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Delta Plus Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/delta-plus-group-FR0013283108-comptes.html)
-- Résultats - Delta Plus : Télécharger Documents précédents : 2024 - 2023 - 2022 - 2021 - 2020 - 2019 - 2018 Informations relatives aux résultats de Delta Plus Group 2025 2024 2023 2022 2021 2021 2020 (https://www.deltaplus.eu/fr/results)
-- Résultats annuels 2025 : Ainsi, il convient de se référer au Document d’Enregistrement Universel ainsi qu’aux publications officielles et documents financiers disponibles sur le site de Delta Plus Group et sur Euronext Growth Paris pour une analyse plus détaillée de la situa (https://media.deltaplus.eu/asset/8e2d045c-4783-4d5e-807e-7a83d6f20d3e/Delta-Plus-Group-Webcast-Comptes-annuels-2025-Vdef.pdf)
-- DELTA PLUS GROUP : Dans ce contexte, le Groupe réalise un chiffre d’affaires consolidé de 105,1M€ au quatrième trimestre, portant le chiffre annuel 2025 à 389,6M€. • Exercice 2025 (389,6M€ ): Le Groupe limite le repli de son activité à -2,6% (contre -4,9% en 2024). (https://media.deltaplus.eu/m/af0ae503d4e0c48f/original/Communique-Delta-Plus-Group-Chiffre-d-affaires-consolide-T4-2025-20260205-v5.pdf)
+- Action Delta Plus (ALDLT) → analyse boursière, avis, ratios et dividendes  Les Investisseurs Heureux : 3 weeks ago - Après avoir culminé à 421 Mlns € en 2023, le chiffre d’affaires s’est contracté à 390 Mlns € en 2025, entraînant une érosion de la marge d’EBITDA (ramenée de 16,4% en 2024 à… 
+- DELTA PLUS GROUP : Chiffre d'affaires annuel 2025 : 389,6 M euros (-2,6%) - Relais de croissance hors Europe et acquisit : February 12, 2026 - Chiffre d'affaires annuel 2025 : 389,6 M€ (-2,6%) Relais de croissance hors Europe et acquisitions amortissent les vents contraires de… 
+- Delta Plus Group : Chiffre d’affaires annuel 2025  Zonebourse : February 12, 2026 - Chiffre d'affaires annuel 2025 : 389,6 M€ (-2,6%) Relais de croissance hors Europe et acquisitions amortissent les vents contraires de… 
+- Delta Plus Group réalise un chiffre d’affaires de 389,6 millions d’euros en 2025 Par Investing.com : April 2, 2026 - …résultats annuels 2025 avec un chiffre d’affaires consolidé de 389,6 millions d’euros, en repli de 2,6% par rapport à 2024, selon un… 

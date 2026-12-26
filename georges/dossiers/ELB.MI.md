@@ -1,6 +1,6 @@
 # EdgeLab S.p.A. (ELB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 14
 - Devise : EUR
-- Capitalisation : 11,075,400
-- Cours / valeur comptable : 3.1662269
+- Capitalisation : 10,767,750
+- Cours / valeur comptable : 3.0782762
 - Marge nette : 0.0%
 - Marge opérationnelle : -306.2%
 - ROE : -17.7%
 - Dette / capitaux propres (%) : 0.563
 - Liquidité générale : 11.58
 - Rendement du dividende (%) : 0.0
-- Plus haut 52 sem. : 7.14
+- Plus haut 52 sem. : 7.02
 - Plus bas 52 sem. : 3.5
 
 ## Activité (Yahoo Finance)
@@ -48,20 +48,18 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -19.5% | -0.0% | 53.9% | 29.3% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Edgelab (ELB) Comparaison des Concurrents Déclarés ... : Edgelab (ELB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ELB/concurrents)
-- EdgeLab S.p.A. : Performances sectorielles - Machines et ... : Machines et équipements industriels - Autres Bourse Actions Action ELB Secteur EdgeLab S.p.A. (https://www.zonebourse.com/cours/action/EDGELAB-S-P-A-180619537/secteur/)
-- Meilleures alternatives et concurrents de 10 EdgeLab ... - G2 : Les évaluateurs explorant EdgeLab Laboratory Information Management System considèrent souvent aussi ces options très bien notées dans la même catégorie de logiciels. Dans la plupart des cas, les utilisateurs comparent les alternatives en fonction de (https://www.g2.com/fr/products/edgelab-laboratory-information-management-system/competitors/alternatives)
-- EdgeLab S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle EdgeLab S.p.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ELB:BIT (https://www.zonebourse.com/cours/action/EDGELAB-S-P-A-180619537/secteur-finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations - Edgelab : Oct 4, 2026 · Welcome to the EdgeLab Investor Relations section. This area is designed to efficiently and transparently meet the informational needs of the entire financial community. (https://www.edgelab.eu/investorrelations/)
-- EdgeLab S.p.A. 2026 filings — annual reports & disclosures ... : All 6 regulatory filings released by EdgeLab S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/edgelab-spa/2026/)
-- Résultats entreprise EDGELAB, chiffre d'affaires (CA) et ... : Consultez les données financières de EDGELAB ELB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gELB/)
-- Société EDGELAB (811003763) : Chiffre d'affaires, statuts ... : Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/edgelab-811003763)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # DNO ASA (DNO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 1,058
 - Devise : NOK
-- Capitalisation : 20,942,999,552
-- PER (12 mois) : 13.858065
-- PER (prévu) : 4.8792963
-- Cours / valeur comptable : 2.188234
+- Capitalisation : 20,572,499,968
+- PER (12 mois) : 13.612904
+- PER (prévu) : 4.7929773
+- Cours / valeur comptable : 2.1495223
 - Marge nette : 7.0%
 - Marge opérationnelle : 52.5%
 - ROE : 14.2%
 - Dette / capitaux propres (%) : 89.657
 - Liquidité générale : 1.015
-- Rendement du dividende (%) : 7.28
+- Rendement du dividende (%) : 7.11
 - Bêta : -0.163
 - Plus haut 52 sem. : 24.6
 - Plus bas 52 sem. : 14.92
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | -1.9% | -2.5% | 1.5% | 28.1% |
 | Croissance du CA | 121.1% | -0.1% | -51.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,023 | 760 | 627 | 482 |
+| Résultat opérationnel | 645 | 409 | 280 | 98 |
+| Résultat net | 101 | 83 | 51 | -34 |
+| Croissance du CA sur un an | 87.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-14 · Simply Wall St. · Missed DNO's Run? Here's The Case Holders Backed
@@ -67,14 +78,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- DNO ASA - Wikipedia : DNO ASA (OSE: DNO) is a Norwegian oil and gas operator focused on the Middle East and the North Sea. Founded in 1971 and listed on the Oslo Stock Exchange, the Company holds stakes in onshore and offshore licenses at various stages of exploration, de (https://en.wikipedia.org/wiki/DNO_ASA)
-- DNO ASA (DTNOF) Stock Competitors & Similar Stocks Comparison ...Les marques concurrente de DNODNO ASA (OSL:DNO) Competi : DNO ASA (DTNOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. DNO, créée en 2007 (Norvège), a 2 marques sœurs et 343 marques concurrentes. DNO est une marque (https://seekingalpha.com/symbol/DTNOF/peers/comparison)
-- Les marques concurrente de DNO : DNO, créée en 2007 (Norvège), a 2 marques sœurs et 343 marques concurrentes. DNO est une marque de la société DNO ASA, cotée à la bourse de Francfort. Le code ISIN de DNO ASA (numéro mondial de société cotée) est NO0003921009. Le secteur de DNO est P (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-dno-10096965400-no0003921009/marques-concurrentes/)
-- DNO ASA (OSL:DNO) Competitors 2025 - GuruFocus : Compare DNO ASA (OSL:DNO) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:DNO/analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- DNO ASA (DNO.OL) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 1,159 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de DNO ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître c (https://companiesmarketcap.com/fr/dno-asa/apercu/)
-- DNO ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels DNO ASA de 1998 à 2025 (https://companiesmarketcap.com/fr/dno-asa/rapports-annuels/)
-- DNO ASA publie ses résultats annuels pour l'exercice clos au ... : Feb 5, 2026 · DNO ASA a publié ses résultats financiers pour l'exercice complet clos au 31 décembre 2025. Sur l'année, la société affiche un chiffre d'affaires de 1 474 millions USD, contre... (https://www.zonebourse.com/actualite-bourse/dno-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5ad9dd8bf32d)
-- DNO ASA (OSL:DNO) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for DNO ASA (OSL:DNO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/DNO/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Montea Comm. VA (MONT.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 68
 - Devise : EUR
-- Capitalisation : 1,708,052,736
-- PER (12 mois) : 11.841681
-- PER (prévu) : 13.26128
-- Cours / valeur comptable : 0.8837927
+- Capitalisation : 1,722,034,048
+- PER (12 mois) : 11.938611
+- PER (prévu) : 13.369831
+- Cours / valeur comptable : 0.89102703
 - Marge nette : 99.1%
 - Marge opérationnelle : 79.9%
 - ROE : 9.6%
 - Dette / capitaux propres (%) : 69.366
 - Liquidité générale : 0.576
-- Rendement du dividende (%) : 5.44
+- Rendement du dividende (%) : 5.32
 - Bêta : 0.843
 - Plus haut 52 sem. : 78.8
 - Plus bas 52 sem. : 60.9
@@ -52,6 +52,17 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 8.6% | 9.5% | 7.8% | 15.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 37 | n/d | n/d |
+| Résultat opérationnel | 36 | 32 | 34 | 35 |
+| Résultat net | 26 | 34 | 48 | 37 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-02 · Simply Wall St. · Is Montea Comm. VA (ENXTBR:MONT) Fully Priced On Earnings Today?
@@ -60,14 +71,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investor-developer in logistics real estate  Montea : Dec 3, 2026 · Montea — a leading investor and developer in logistics real estate. Explore financial reports, key figures, and Montea share details supporting our… (https://montea.com/en/investor-relations)
-- Montea  Leading European Logistics Real Estate Investor ... : Montea develops and manages high-quality logistics and industrial space across Belgium, the Netherlands, France, Germany and Italy. With a portfolio of more than 2.4 million m² at 127 strategic locations, we combine the strength of a BEL20-listed pla (https://montea.com/)
-- Montea Comm. VA (EBR:MONT) Stock Forecast & Price Targets : 5 hours ago · Stock forecasts and analyst price target predictions for Montea Comm. VA (EBR:MONT) stock. (https://stockanalysis.com/quote/ebr/MONT/forecast/)
-- Montea Comm. VA (EBR:MONT) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Montea Comm. VA (EBR:MONT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MONT/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor News & Press Releases  Montea : Oct 29, 2026 · Explore Montea’s investor updates and press releases on logistics real estate performance and strategy. (https://montea.com/en/investor-relations/financial-reports)
-- Annual report & ESG report - Montea : Apr 17, 2020 · Montea is the investor-developer in logistics real estate. We anticipate both your needs and societal changes. (https://montea.com/en/corporate-documents/annual-financial-esg-reports)
-- Résultats entreprise MONTEA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MONTEA MONT Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-MONT/)
-- Comptes et résultats Montea : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Montea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/montea-BE0003853703-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

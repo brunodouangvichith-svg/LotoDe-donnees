@@ -1,6 +1,6 @@
 # Impresa - Sociedade Gestora de Participações Sociais, S.A. (IPR.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 952
 - Devise : EUR
-- Capitalisation : 47,444,700
-- PER (12 mois) : 9.47
-- PER (prévu) : 3.1566668
-- Cours / valeur comptable : 0.44988123
+- Capitalisation : 46,893,600
+- PER (12 mois) : 9.36
+- PER (prévu) : 3.12
+- Cours / valeur comptable : 0.44465557
 - Marge nette : 1.5%
 - Marge opérationnelle : 8.1%
 - ROE : 2.9%
@@ -56,16 +56,17 @@ Ratios calculés :
 | ROE | 1.3% | -73.8% | -1.3% | 0.7% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Impresa - Wikipedia : Impresa Sociedade Gestora de Participações Sociais SA (Euronext Lisbon: IPR ) is a Portuguese media conglomerate, headquartered in Paço de Arcos, in Oeiras municipality. It is the owner of SIC TV channel, and Expresso newspaper, among other leading m (https://en.wikipedia.org/wiki/Impresa)
-- Grupo IMPRESA  Investors : A IMPRESA contribui diariamente para uma sociedade livre, esclarecida e realizada. (https://www.impresa.pt/en/investors)
-- Impresa, SGPS, S.A.: Shareholders Board Members Managers and ... : Apr 16, 2026 · Impresa, SGPS, S.A.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Lisbonne: IPR ... (https://www.marketscreener.com/quote/stock/IMPRESA-SGPS-S-A-5826/company/)
-- Impresa Sociedade Gestora de Participacoes Sociais SA : 22 hours ago · About the company Impresa Sociedade Gestora de Participacoes Sociais SA (Impresa SGPS SA) is a Portugal-based holding company involved in the media industry, with interests covering television broadcasting and newspaper publishing, amo (https://markets.ft.com/data/equities/tearsheet/profile?s=IPR:LIS)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

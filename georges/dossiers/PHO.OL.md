@@ -1,6 +1,6 @@
 # Photocure ASA (PHO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 99
 - Devise : NOK
-- Capitalisation : 1,237,871,104
-- PER (12 mois) : 25.359118
-- PER (prévu) : 437.14288
-- Cours / valeur comptable : 2.1215622
+- Capitalisation : 1,217,644,416
+- PER (12 mois) : 24.944754
+- PER (prévu) : 430.00003
+- Cours / valeur comptable : 2.0868962
 - Marge nette : 7.1%
 - Marge opérationnelle : 15.0%
 - ROE : 9.1%
@@ -56,13 +56,24 @@ Ratios calculés :
 | ROE | -0.3% | -0.7% | 0.2% | -15.5% |
 | Croissance du CA | 1.4% | 4.9% | 27.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 141 | 142 | 265 | 137 |
+| Résultat opérationnel | -3 | -9 | 121 | -6 |
+| Résultat net | -26 | -1 | 83 | -8 |
+| Croissance du CA sur un an | 4.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
@@ -70,7 +81,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financials  Photocure : 4 days ago · Photocure strives for transparency throughout every level of our business. Here anyone interested in medical device investment, Nordic shares and investment in biotech can find information on our share prices, annual financial statements (https://photocure.com/investors-hub/investors-financials)
-- Photocure ASA: Annual Report 2024 : Apr 11, 2025 · Oslo, Norway, 11 April 2024: Photocure ASA today announces the publication of the Annual Report and integrated ESG report for 2024. The Board of Directors of Photocure ASA has approved the annual accounts for 2024. (https://photocure.com/news/photocure-asa-annual-report-2024-5030807)
-- Photocure ASA (OSL:PHO) Revenue - Stock Analysis : 8 hours ago · Current and historical revenue information for Photocure ASA (OSL:PHO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PHO/revenue/)
-- Photocure ASA: Annual Report 2025 : Apr 27, 2026 · The Board of Directors of Photocure ASA has approved the annual accounts and remuneration report for 2025. The financial statements and annual report for the financial year 2025 are together with the ESG report and auditor's report att (https://uat.photocure.com/news/photocure-asa-annual-report-2025-5350869)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

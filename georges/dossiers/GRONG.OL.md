@@ -1,6 +1,6 @@
 # Grong Sparebank (GRONG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 90
 - Devise : NOK
-- Capitalisation : 699,155,584
-- PER (12 mois) : 8.417026
-- PER (prévu) : 10.43272
-- Cours / valeur comptable : 0.46508434
+- Capitalisation : 703,048,640
+- PER (12 mois) : 8.463893
+- PER (prévu) : 10.490811
+- Cours / valeur comptable : 0.467674
 - Marge nette : 46.5%
 - Marge opérationnelle : 53.0%
 - ROE : 13.1%
-- Rendement du dividende (%) : 6.43
+- Rendement du dividende (%) : 6.22
 - Bêta : 0.223
 - Plus haut 52 sem. : 200.0
 - Plus bas 52 sem. : 157.0
@@ -43,6 +43,12 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 | ROE | 13.0% | 8.2% | 12.2% | 14.3% |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 71 | 45 | 23 | 63 |
 
 ## Actualités récentes (Yahoo Finance)
 

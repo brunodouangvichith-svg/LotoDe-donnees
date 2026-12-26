@@ -1,6 +1,6 @@
 # Poste Italiane S.p.A. (PST.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 119,500
 - Devise : EUR
-- Capitalisation : 39,449,161,728
-- PER (12 mois) : 7.319526
-- PER (prévu) : 12.818719
-- Cours / valeur comptable : 1.753615
+- Capitalisation : 39,831,851,008
+- PER (12 mois) : 7.390532
+- PER (prévu) : 12.943071
+- Cours / valeur comptable : 1.7706265
 - Marge nette : 27.1%
 - Marge opérationnelle : 24.2%
 - ROE : 20.4%
 - Dette / capitaux propres (%) : 452.672
 - Liquidité générale : 0.543
-- Rendement du dividende (%) : 5.42
+- Rendement du dividende (%) : 5.12
 - Bêta : 0.772
 - Plus haut 52 sem. : 29.48
 - Plus bas 52 sem. : 19.28
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 16.0% | 17.2% | 18.6% | 20.1% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,468 | 3,387 | 3,640 | n/d |
+| Résultat opérationnel | 882 | 1,032 | 904 | 1,133 |
+| Résultat net | 2,193 | 532 | 812 | 459 |
+| Croissance du CA sur un an | 5.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · Reuters · Exclusive-Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say
@@ -67,14 +78,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Poste Italiane S.p.a (PST) Comparaison des Concurrents ... : Sep 17, 2026 · Poste Italiane S.p.a (PST) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/PST/concurrents)
-- Poste Italiane S.p.a (PST) Publicly Disclosed Competitors ... : Poste Italiane S.p.a (PST) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/PST/competitors)
-- Poste Italiane Group Peers & Key Competitors - GlobalData : Poste Italiane Group peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/poste-italiane-group/competitors/)
-- Poste Italiane S.p.A. (PSTEY) Stock Competitors & Similar ... : Poste Italiane S.p.A. (PSTEY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/PSTEY/peers/comparison)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results & Financial Statements - Poste Italiane : Aug 6, 2026 · The financial statements and documents relative to the periodic financial reports of Poste Italiane. (https://www.posteitaliane.it/en/investors/financial-statements-and-reports)
-- Group Financial Results - Poste Italiane : Nov 12, 2026 · Q2 & H1 2026 Financial Results & Strategy Update (PDF) (Published on 24 July 2026) Poste Italiane – Q2 2026 Financial database (XLS) (Published on 24 July 2026) Press Release - Poste Italiane: Q2 & H1-26 Financial Results & Strategy up (https://www.posteitaliane.it/en/investors/financial-statements-and-reports/group-financial-results)
-- Financial results  La Poste Groupe : Read the annual and half-year financial results of La Poste Group (https://www.lapostegroupe.com/en/finance/financial-results)
-- Presentation of the Annual Report  Poste Italiane 2025 ... : Presentation of the Annual Report For the eighth consecutive year, the Annual Report of the Poste Italiane Group, presents both financial and sustainability information in an integrated manner. It aims to provide a clear, accurate and transparent rep (https://resultcenter2025.posteitaliane.it/en/presentation-annual-report)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

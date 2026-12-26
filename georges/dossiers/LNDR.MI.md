@@ -1,6 +1,6 @@
 # Landi Renzo S.p.A. (LNDR.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 755
 - Devise : EUR
-- Capitalisation : 26,068,674
+- Capitalisation : 26,670,920
 - PER (prévu) : Infinity
-- Cours / valeur comptable : 1.7514452
+- Cours / valeur comptable : 1.7919075
 - Marge nette : -3.5%
 - Marge opérationnelle : -0.7%
 - Dette / capitaux propres (%) : 586.566
 - Liquidité générale : 0.76
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.867
-- Plus haut 52 sem. : 1.182
+- Plus haut 52 sem. : 1.168
 - Plus bas 52 sem. : 0.58
 
 ## Activité (Yahoo Finance)
@@ -55,16 +55,17 @@ Ratios calculés :
 | ROE | -127.6% | -165.2% | -54.2% | -14.3% |
 | Croissance du CA | -7.8% | -10.2% | -1.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Landi Renzo  Similarweb : Voir les performances de Landi Renzo en juillet 2026, analyser l'état des actions et la situation financière de Landi Renzo, découvrir les principaux concurrents de Landi Renzo, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/landirenzo.com/)
-- Landi Renzo Spa competitors and similar companies  Seedtable : Who Landi Renzo Spa competes with and the companies most like it, including Fluxys, GenCell Energy, CECO Environmental Corp., on Seedtable. (https://seedtable.com/companies/landi-renzo-spa/competitors)
-- Landi Renzo SpA (LNDR) Publicly Disclosed Competitors ... - ADVFN : Landi Renzo SpA (LNDR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/LNDR/competitors)
-- Les marques concurrente de RENZO LANDI : RENZO LANDI, créée en 1984 (Italie), a 35 marques sœurs et 3235 marques concurrentes. RENZO LANDI appartient à LANDI RENZO S.P.A., cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est IT0004210289. RENZO LANDI appartient au secteu (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-renzo-landi-10049615100-it0004210289/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

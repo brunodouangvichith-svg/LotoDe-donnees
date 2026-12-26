@@ -1,6 +1,6 @@
 # Odfjell Drilling Ltd. (ODL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : United Kingdom
 - Effectif : 1,673
 - Devise : NOK
-- Capitalisation : 26,570,627,072
-- PER (12 mois) : 12.149123
-- PER (prévu) : 9.0618515
-- Cours / valeur comptable : 1.9712282
+- Capitalisation : 26,091,012,096
+- PER (12 mois) : 11.929825
+- PER (prévu) : 8.89828
+- Cours / valeur comptable : 1.9356465
 - Marge nette : 19.8%
 - Marge opérationnelle : 29.5%
 - ROE : 15.4%
 - Dette / capitaux propres (%) : 65.823
 - Liquidité générale : 1.149
-- Rendement du dividende (%) : 9.57
+- Rendement du dividende (%) : 9.47
 - Bêta : 0.223
 - Plus haut 52 sem. : 112.0
 - Plus bas 52 sem. : 81.4
@@ -56,6 +56,17 @@ Ratios calculés :
 | Marge nette | 18.5% | 8.3% | 30.3% | 20.0% |
 | ROE | 11.7% | 4.6% | 15.9% | 10.7% |
 | Croissance du CA | 16.3% | 5.8% | 12.8% | n/d |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 265 | 251 | 284 | 245 |
+| Résultat opérationnel | -65 | -128 | -37 | -23 |
+| Résultat net | 56 | 56 | 73 | 45 |
+| Croissance du CA sur un an | 13.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
 
 ## Actualités récentes (Yahoo Finance)
 

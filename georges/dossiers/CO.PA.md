@@ -1,6 +1,6 @@
 # Casino, Guichard-Perrachon S.A. (CO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 24,078
 - Devise : EUR
-- Capitalisation : 32,241,264
-- PER (prévu) : -0.806
-- Cours / valeur comptable : 0.033182383
+- Capitalisation : 35,561,392
+- PER (prévu) : -0.889
+- Cours / valeur comptable : 0.036599424
 - Marge nette : -6.4%
 - Marge opérationnelle : -0.2%
 - ROE : -46.7%
@@ -56,20 +56,20 @@ Ratios calculés :
 | ROE | -24.7% | 230.8% | -11.3% | -19.5% |
 | Croissance du CA | -5.4% | -6.2% | -68.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-17 · Investing.com · Plesio stock surges 23% after operational financing extension
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe Casino - Wikipedia : In addition to its Casino supermarkets and hypermarkets, which closed in 2024, the group is developing the Géant (1970), Petit Casino and Casino Shop (1993, which became Casino in 2025) brands. (https://en.wikipedia.org/wiki/Groupe_Casino)
-- Plesio (entreprise) — Wikipédia : Le groupe est coté à la Bourse de Paris depuis 1910. Entre juin 2023 et octobre 2024, en proie à une crise financière liée à son endettement, le groupe a fermé ou vendu tous ses supermarchés Casino et hypermarchés Géant de France à la concurrence 8,  (https://fr.wikipedia.org/wiki/Enseignes_du_groupe_Casino)
-- Groupe Casino — Wikipédia : Le groupe exploite les magasins Casino, Monoprix, Franprix, Vival, Naturalia et la plate-forme en ligne Cdiscount. À l’international, via sa filiale franchise ExtenC, il opère des enseignes Géant et Leader Price. Le groupe est coté à la Bourse de Par (https://fr.wikipedia.org/wiki/Casino_(société))
-- Casino, Guichard-Perrachon : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Casino, Guichard-Perrachon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/casino-guichard-FR001400OKR3-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Casino, Guichard-Perrachon : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Casino, Guichard-Perrachon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/casino-guichard-FR001400OKR3-comptes.html)
-- Société CASINO, GUICHARD-PERRACHON : Chiffre d'affaires ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. (https://www.pappers.fr/entreprise/casino-guichard-perrachon-554501171)
-- Casino Guichard Perrachon (CO.PA) Annual Report : 4 days ago · Casino Guichard Perrachon (CO.PA) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/co-pa/annual-report/)
-- Casino, Guichard-Perrachon SA 2026 filings — annual reports ... : All 142 regulatory filings released by Casino, Guichard-Perrachon SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/casino-guichard-perrachon-sa/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

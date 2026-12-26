@@ -1,6 +1,6 @@
 # Bolloré SE (BOL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 2,931
 - Devise : EUR
-- Capitalisation : 11,323,428,864
-- PER (12 mois) : 44.77778
-- PER (prévu) : 31.134119
-- Cours / valeur comptable : 0.5497954
+- Capitalisation : 11,334,667,264
+- PER (12 mois) : 44.82222
+- PER (prévu) : 31.16502
+- Cours / valeur comptable : 0.55034107
 - Marge nette : 7.9%
 - Marge opérationnelle : -6.3%
 - ROE : 1.0%
 - Dette / capitaux propres (%) : 0.655
 - Liquidité générale : 2.933
-- Rendement du dividende (%) : 1.56
+- Rendement du dividende (%) : 1.49
 - Bêta : 0.554
 - Plus haut 52 sem. : 5.675
 - Plus bas 52 sem. : 3.538
@@ -56,6 +56,12 @@ Ratios calculés :
 | Marge nette | 11.9% | 58.2% | 8.5% | 24.9% |
 | ROE | 1.4% | 7.2% | 1.2% | 14.6% |
 | Croissance du CA | -6.5% | -1.4% | -76.7% | n/d |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-17
 
 ## Actualités récentes (Yahoo Finance)
 

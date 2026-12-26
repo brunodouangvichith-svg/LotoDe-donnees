@@ -1,6 +1,6 @@
 # Gévelot SA (ALGEV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,21 +56,25 @@ Ratios calculés :
 | ROE | 1.4% | 1.5% | 6.1% | 3.8% |
 | Croissance du CA | 13.2% | -8.7% | 11.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Gévelot - Accueil : Le chiffre d’affaires consolidé du Groupe s’élève à 81,8 M€, en progression de 2,1 % par rapport au premier semestre 2025, soit 3,9 % à taux de change constants. Cette croissance, mesurée, recouvre des situations contrastées selon les zones géographi (https://www.gevelot-sa.fr/)
-- Gévelot S.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Gévelot S.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ALGEV:EPA (https://www.zonebourse.com/cours/action/GEVELOT-S-A-9293384/secteur-notations/)
-- GEVELOT Cours Action ALGEV, Cotation Bourse ... - BoursoramaGévelot S.A.: Actionnaires Dirigeants et Profil Société ...G : Jun 1, 2013 · Le cours de l'action GEVELOT ALGEV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières Nov 16, 2026 · Gévelot S.A. est spécialisé dans la (https://www.boursorama.com/cours/1rPALGEV/)
-- Gévelot S.A.: Actionnaires Dirigeants et Profil Société ... : Nov 16, 2026 · Gévelot S.A. est spécialisé dans la conception, la fabrication et la commercialisation de pompes, de systèmes de carburation et d'équipements d'appareils à gaz. Le CA par famille de produits... (https://www.zonebourse.com/cours/action/GEVELOT-S-A-9293384/societe/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Gevelot : comptes, chiffre d'affaires, résultat net et bilan : October 17, 2026 - Le chiffre d'affaires progresse de 13,2 %, à 156 M€ contre 138 M€ sur l'exercice précédent. Le résultat net s'établit à 3 M€ (-10,9 % vs 2024). 
+- Gévelot S.A. : Résultats financiers 2024 et perspectives de croissance dans un environnement complexe : June 12, 2025 - Malgré une baisse du chiffre d'affaires consolidé à 138,1 M€ contre 151,2 M€ en 2023, représentant une diminution de 8,7 %, la société se concentre sur sa stratégie de… 
+- Données financières Gévelot SA (ALGEV.PA) : Le chiffre d'affaires 2025 de la société Gévelot SA est de 156.3 M (EUR), en augmentation de 13.18%. 
+- Gévelot confirme sa trajectoire de développement : October 18, 2026 - Le chiffre d'affaires consolidé devrait être en légère augmentation par rapport à l'exercice 2025, soutenu par la dynamique commerciale… 

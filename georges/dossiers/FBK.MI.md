@@ -1,6 +1,6 @@
 # FinecoBank Banca Fineco S.p.A. (FBK.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 1,529
 - Devise : EUR
-- Capitalisation : 13,105,167,360
-- PER (12 mois) : 19.472727
-- PER (prévu) : 16.590246
-- Cours / valeur comptable : 5.087886
+- Capitalisation : 13,258,122,240
+- PER (12 mois) : 19.699999
+- PER (prévu) : 16.783876
+- Cours / valeur comptable : 5.1472683
 - Marge nette : 48.7%
 - Marge opérationnelle : 72.3%
 - ROE : 28.0%
-- Rendement du dividende (%) : 3.76
+- Rendement du dividende (%) : 3.65
 - Bêta : 0.702
 - Plus haut 52 sem. : 25.05
 - Plus bas 52 sem. : 17.555
@@ -44,6 +44,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 25.3% | 27.3% | 27.8% | 22.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-14 · Simply Wall St. · 3 Eurozone Stocks Retail Investors May Revisit As ECB Rate Pause Talk Builds
@@ -54,14 +60,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse FinecoBank S.p.A. de la part de marché pour juin 2026 : Voir les performances de FinecoBank S.p.A. en juin 2026, analyser l'état des actions et la situation financière de FinecoBank S.p.A., découvrir les principaux concurrents de FinecoBank S.p.A., son empreinte numérique et bien plus encore - Cliquez ici (https://www.similarweb.com/fr/company/fineco.it/)
-- FinecoBank S.p.A. Competitors and Alternatives - Owler : FinecoBank S.p.A.'s top competitors include UniCredit, Ubi Banca and Fideuramireland. See the full list of FinecoBank S.p.A. alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/fineco/competitors)
-- FinecoBank Banca Fineco S.p.A. : Comparaison sectorielle par ... : Comparaison sectorielle FinecoBank Banca Fineco S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles FNBK.Y: (https://www.zonebourse.com/cours/action/FINECOBANK-BANCA-FINECO-S-119074406/secteur-notations/)
-- FinecoBank S.p.A., FBK:MIL profile - FT.com - Financial Times : 22 hours ago · FinecoBank Banca Fineco SpA is an Italy-based multichannel bank. The Company focuses on operating as FinTech bank through online platform and network of financial advisors. It operates... (https://markets.ft.com/data/equities/tearsheet/profile?s=FBK:MIL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Noi siamo Fineco - Fineco : This page contains all the presentations held by the top management during the International Financial Conferences and which communicate further highlights about Fineco in addition to the Results: (https://about.finecobank.com/en/investors/)
-- 1Q25 Results - images.finecobank.com : Net commissions up by +9.2% y/y driven by Investing (+11.4% y/y), on the back of higher volumes and higher control of the value chain by Fineco Asset Management, and Brokerage (+12.6% y/y), thanks to the enlargement our active investors and to higher (https://images.finecobank.com/docs/pdf/pub/corporate/investors/1Q25-Results.pdf)
-- FinecoBank Annual Report 2025 : Mar 27, 2026 · For the Report on Operations pertaining to the Financial Statements of FinecoBank S.p.A., please refer to the Consolidated Report on Operations in which, in a specific section, the reclassified financial statements, their quarterly evo (https://financialfilings.com/filings/finecobank/annual-report/2026/33061176/)
-- Accounts and Reports 2023 - FinecoBank : For the Report on Operations pertaining to the Financial Report and Accounts of FinecoBank S.p.A., please refer to the Consolidated Report on Operations in which, in a specific section, the reclassified financial statements are shown and the comments (https://images.finecobank.com/docs/pdf/pub/corporate/investors/bilanci-e-relazioni/accounts-and-reports-2023.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

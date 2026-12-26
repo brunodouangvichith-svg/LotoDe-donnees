@@ -1,6 +1,6 @@
 # Nord Gas Solutions ASA (NGS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,7 +8,9 @@
 - Industrie : Specialty Industrial Machinery
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 3,000,000,000
+- Capitalisation : 3,080,999,936
+- PER (12 mois) : 12.423387
+- PER (prévu) : 64.1875
 - Marge nette : 5.1%
 - Marge opérationnelle : 5.2%
 - Dette / capitaux propres (%) : 5.02
@@ -33,6 +35,12 @@ Ratios calculés :
 |---|---|---|
 | Croissance du CA | 30.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 |
+|---|---|
+| Chiffre d'affaires | 113 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -43,7 +51,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations - Nord Gas Solutions : 1 day ago · Reports, presentations and governance documents for Nord Gas Solutions. (https://www.nordgassolutions.com/investor-relations)
-- OL:NGS Financials  Nord Gas Solutions ASA - Investing.com : Find the Nord Gas Solutions financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports,... (https://www.investing.com/equities/nord-gas-solutions-financial-summary)
-- Nord Gas Solutions ASA (OSL:NGS) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Nord Gas Solutions ASA (OSL:NGS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NGS/revenue/)
-- Nord Gas Solutions ASA (OSL:NGS) Financials Overview : 4 days ago · Financials overview for Nord Gas Solutions ASA (OSL:NGS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NGS/financials/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

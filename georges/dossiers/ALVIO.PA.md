@@ -1,6 +1,6 @@
 # Valerio Therapeutics Société anonyme (ALVIO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 41
 - Devise : EUR
-- Capitalisation : 177,460,016
-- PER (prévu) : -2.5166667
+- Capitalisation : 185,099,040
+- PER (prévu) : -2.625
 - Marge nette : -127.1%
 - Marge opérationnelle : -50.4%
 - Liquidité générale : 0.455
@@ -53,16 +53,17 @@ Ratios calculés :
 | ROE | -236.0% | 267.8% | -137.4% | -87.8% |
 | Croissance du CA | 43.5% | -0.4% | 24.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Valerio Therapeutics — Wikipédia : Valerio Therapeutics (anciennement Onxeo), créée en 1997, est une société spécialisée dans l'achat ou le développement de candidats médicaments 1. Elle est cotée à la bourse de Paris. (https://fr.wikipedia.org/wiki/Valerio_Therapeutics)
-- VALERIO THERAPEUTICS Cours Action ALVIO, Cotation Bourse ... : Le cours de l'action VALERIO THERAPEUTICS ALVIO en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations ... (https://www.boursorama.com/cours/1rPALVIO/)
-- Société VALERIO THERAPEUTICS (410910095) à VILLEJUIF (94800). : VALERIO THERAPEUTICS à VILLEJUIF (94800). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 410910095 (https://www.societe.com/societe/valerio-therapeutics-410910095.html)
-- Société VALERIO THERAPEUTICS : Chiffre d'affaires, statuts ... : VALERIO THERAPEUTICS à VILLEJUIF (94800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/valerio-therapeutics-410910095)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

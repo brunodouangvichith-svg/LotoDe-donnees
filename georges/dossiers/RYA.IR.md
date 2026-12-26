@@ -1,6 +1,6 @@
 # Ryanair Holdings plc (RYA.IR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Ireland
 - Effectif : 35,000
 - Devise : EUR
-- Capitalisation : 27,263,514,624
-- PER (12 mois) : 15.760479
-- PER (prévu) : 17.814478
-- Cours / valeur comptable : 2.3468568
+- Capitalisation : 27,895,382,016
+- PER (12 mois) : 15.748538
+- PER (prévu) : 17.7737
+- Cours / valeur comptable : 2.4012482
 - Marge nette : 11.3%
 - Marge opérationnelle : 12.1%
 - ROE : 17.3%
 - Dette / capitaux propres (%) : 4.997
 - Liquidité générale : 1.169
-- Rendement du dividende (%) : 2.1
+- Rendement du dividende (%) : 2.03
 - Bêta : 0.869
 - Plus haut 52 sem. : 30.02
 - Plus bas 52 sem. : 21.12
@@ -56,13 +56,24 @@ Ratios calculés :
 | ROE | 21.5% | 22.9% | 25.2% | 23.3% |
 | Croissance du CA | 11.4% | 3.8% | 24.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 5,698 | 4,384 | 2,513 | 3,214 |
+| Résultat opérationnel | 1,820 | 575 | -590 | 103 |
+| Résultat net | 1,610 | 538 | -396 | 30 |
+| Croissance du CA sur un an | 4.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-01-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Zacks · Should Investors Buy Allegiant Stock Despite Its Higher Valuation?
+- 2026-12-23 · Investing.com · Raymond James sees improving European airline pricing, favours this stock
 - 2026-12-22 · Zacks · Ryanair Expands Vitoria Summer 2027 Schedule With 20% More Seats
 - 2026-12-21 · Zacks · Ryanair Expands Dublin Operations With Record 2027 Schedule
-- 2026-12-21 · Simply Wall St. · Ryanair (ISE:RYA) Stock Sees Modest Fair Value Lift As Analysts Split On Demand And Fuel
-- 2026-12-17 · MT Newswires · Ryanair Loses Appeal Over EU Approval of $1.28 billion TAP Air Rescue Aid
-- 2026-12-16 · Insider Monkey · Ryanair (RYAAY) Pressured by Broader European Airline Woes
+- 2026-12-21 · Sky News · 'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say
 
 ## Recherche web : secteur et parts de marché
 
@@ -70,7 +81,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Ryanair  Report : April 2025 September 2024 April 2024 Ryanair CMD – Sep. 23 September 2023 Boeing Order – May. 23 April 2023 (https://investor.ryanair.com/results-centre/)
-- Ryanair  Reports & Presentations : 2026 © Ryanair Group. All rights reserved. (https://investor.ryanair.com/results-/)
-- Résultats entreprise RYANAIR HLDGS, chiffre d'affaires (CA ... : Consultez les données financières de RYANAIR HLDGS RY4C XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1zRY4C/)
-- Résultats entreprise RYANAIR HLDGS, chiffre d'affaires (CA ... : Consultez les données financières de RYANAIR HLDGS RY4C Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTRY4C/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

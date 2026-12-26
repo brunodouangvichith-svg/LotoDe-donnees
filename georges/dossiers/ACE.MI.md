@@ -1,6 +1,6 @@
 # ACEA S.p.A. (ACE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 8,927
 - Devise : EUR
-- Capitalisation : 4,310,471,680
-- PER (12 mois) : 14.382979
-- PER (prévu) : 12.981527
-- Cours / valeur comptable : 1.4140288
+- Capitalisation : 4,361,483,264
+- PER (12 mois) : 14.553192
+- PER (prévu) : 13.135155
+- Cours / valeur comptable : 1.4307628
 - Marge nette : 19.6%
 - Marge opérationnelle : 20.7%
 - ROE : 10.1%
 - Dette / capitaux propres (%) : 179.597
 - Liquidité générale : 0.721
-- Rendement du dividende (%) : 4.68
+- Rendement du dividende (%) : 4.63
 - Bêta : 0.878
 - Plus haut 52 sem. : 26.52
 - Plus bas 52 sem. : 19.03
@@ -57,24 +57,29 @@ Ratios calculés :
 | ROE | 17.3% | 13.2% | 12.4% | 12.2% |
 | Croissance du CA | 0.2% | -37.5% | -9.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 839 | 820 | 718 | 823 |
+| Résultat opérationnel | 183 | 166 | 158 | 235 |
+| Résultat net | 75 | 344 | 111 | 65 |
+| Croissance du CA sur un an | 36.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- ACEA S.p.A (ACEJF) Analyse des actions : Secteur, Industrie ... : Analysez et comparez les actions ACEA S.p.A (ACEJF) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/OTC/ACEJF/industry-analysis)
-- ACEA - Auto Infos : L’ACEA rappelle que la compétitivité d’un camion zéro émission ne peut pas être appréciée à partir de son seul tarif. Pour les constructeurs européens, l’accélération du marché dépend désormais ... (https://www.auto-infos.fr/acea/)
-- ACEA SpA : Comparaison sectorielle par Notation ... : Comparaison sectorielle ACEA SpA Services multiples aux collectivités (Services aux collectivités) - Performances sectorielles ZB_34030733: (https://www.zonebourse.com/cours/action/ACEA-SPA-34030733/secteur-notations/)
-- ACEA SpA Competitors  ACE - Macroaxis : ACEA SpA competes with Alphabet, Banco Santander, TotalEnergies, Amazon, and Volkswagen; as well as few others. The company operates under Multi-Utilities sector and is part of Utilities industry. (https://www.macroaxis.com/competition/ACE.MI)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise ACEA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ACEA ACE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gACE/)
-- ACEA (BIT ACE) : résultats, chiffre d'affaires et PER : Consultez les données financières d'ACEA (BIT ACE, IT0001207098) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/ace-acea/finances)
-- Acea SpA (ACE.MI) Annual Report, Segments & Filings : Acea SpA (ACE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ace-mi/annual-report/)
-- Financial statements and results - acea.it : This page includes all the reference documents pertaining to the annual, half-year and quarterly financial results: financial statements, presentations, press releases and webcasts, as well as interactive summary data concerning the economic and fina (https://www.acea.it/en/financial-statements-and-results)
+- recherche indisponible (No results found.)

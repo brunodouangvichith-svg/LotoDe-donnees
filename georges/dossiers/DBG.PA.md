@@ -1,6 +1,6 @@
 # Derichebourg SA (DBG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,19 +8,19 @@
 - Industrie : Waste Management
 - Pays : France
 - Devise : EUR
-- Capitalisation : 1,291,036,800
-- PER (12 mois) : 8.774194
-- PER (prévu) : 6.5842023
-- Cours / valeur comptable : 1.098546
+- Capitalisation : 1,326,635,264
+- PER (12 mois) : 9.0161295
+- PER (prévu) : 6.929752
+- Cours / valeur comptable : 1.1288369
 - Marge nette : 3.5%
 - Marge opérationnelle : 5.8%
 - ROE : 12.6%
 - Dette / capitaux propres (%) : 101.539
 - Liquidité générale : 1.309
-- Rendement du dividende (%) : 3.42
+- Rendement du dividende (%) : 3.1
 - Bêta : 1.825
 - Plus haut 52 sem. : 11.0
-- Plus bas 52 sem. : 6.64
+- Plus bas 52 sem. : 6.655
 
 ## Activité (Yahoo Finance)
 
@@ -56,24 +56,24 @@ Ratios calculés :
 | ROE | n/d | 10.9% | 7.3% | 13.8% |
 | Croissance du CA | 25.0% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-05-27
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Derichebourg — Wikipédia : Derichebourg est une multinationale française du secteur des services aux entreprises et à l'environnement. Présent dans 13 pays sur trois continents, le groupe compte, en 2022, 42 908 employés. Derichebourg est coté à la bourse de Paris au SBF 120. (https://fr.wikipedia.org/wiki/Derichebourg)
-- Analyse Derichebourg Multiservices de la part de marché pour ... : Voir les performances de Derichebourg Multiservices en octobre 2026, analyser l'état des actions et la situation financière de Derichebourg Multiservices, découvrir les principaux concurrents de Derichebourg Multiservices, son empreinte numérique et  (https://www.similarweb.com/fr/company/derichebourg-multiservices.com/)
-- Les marques concurrente de DERICHEBOURG : DERICHEBOURG, créée en 1956 (France), a 30 marques sœurs et 501 marques concurrentes. DERICHEBOURG est une marque de la société DERICHEBOURG, cotée à la bourse de Paris. Son code de société cotée dit ISIN est FR0000053381. DERICHEBOURG appartient au  (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-derichebourg-20868756800-fr0000053381/marques-concurrentes/)
-- Concurrents de DERICHEBOURG ENVIRONNEMENT - FranceEnvironnement : Concurrents de la société DERICHEBOURG ENVIRONNEMENT. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/groupe-derichebourg--paris-400063652/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Derichebourg : chiffre d'affaires ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Derichebourg : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/derichebourg-FR0000053381-comptes.html)
-- Résultats entreprise DERICHEBOURG, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPDBG/)
-- Derichebourg Groupe : informations réglementées (rapports ... : Le Groupe Derichebourg  investisseurs: informations réglementées (rapports financiers annuels, déclaration de rachat d’actions, assemblées générales, etc.) (https://www.derichebourg.com/fr/accueil/investisseurs/informations-reglementees)
-- DERICHEBOURG Rapport financier semestriel 2025 : Chiffre d’affaires consolidé Le chiffre d’affaires consolidé du semestre s’élève à 1,698 milliards d’euros, en diminution de 2,0% par rapport au chiffre d’affaires de l’exercice précédent. Cette diminution provient de la division Recyclage (-1,7%), e (https://www.derichebourg.com/dam?media-id=685d7b0a587b1d9e20f4e35a)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

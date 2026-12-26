@@ -1,6 +1,6 @@
 # Aedifica NV/SA (AED.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 127
 - Devise : EUR
-- Capitalisation : 6,169,324,032
-- PER (12 mois) : 6.7820773
-- PER (prévu) : 12.055389
-- Cours / valeur comptable : 0.8438283
+- Capitalisation : 6,271,219,712
+- PER (12 mois) : 6.8940935
+- PER (prévu) : 12.254502
+- Cours / valeur comptable : 0.85776544
 - Marge nette : 125.3%
 - Marge opérationnelle : 79.6%
 - ROE : 13.6%
 - Dette / capitaux propres (%) : 72.353
 - Liquidité générale : 0.129
-- Rendement du dividende (%) : 6.1
+- Rendement du dividende (%) : 5.91
 - Bêta : 0.929
 - Plus haut 52 sem. : 80.05
 - Plus bas 52 sem. : 60.35
@@ -52,6 +52,17 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 6.7% | 5.6% | 0.7% | 10.1% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | n/d | n/d |
+| Résultat opérationnel | 161 | 158 | 96 | 76 |
+| Résultat net | 171 | 77 | 432 | 50 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Aedifica (OTCPK:AEDF.F) Stock Sees Modest Fair Value Cut As Analysts Turn More Cautious
@@ -62,14 +73,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aedifica NV/SA (AEDFF) Stock Competitors & Similar Stocks ...Aedifica SA (AOO) Publicly Disclosed Competitors Comparison : Aedifica NV/SA (AEDFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Aedifica SA (AOO) key stats comparison - compare competitors by market cap, revenue, net (https://seekingalpha.com/symbol/AEDFF/peers/comparison)
-- Aedifica SA (AOO) Publicly Disclosed Competitors Comparison ... : Aedifica SA (AOO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/TG/AOO/competitors)
-- Homepage – Aedifica : Oct 23, 2026 · Aedifica made its first investments in Germany in 2013. Since then, our German portfolio has grown significantly through the acquisition of large portfolios and individual buildings, including care homes, rehabilitation and psychiatric (https://aedifica.eu/)
-- Investors – Aedifica : Financial information relevant for the assessment of Aedifica’s share as an investment is available on this page. We aim at keeping capital markets continuously informed about Aedifica’s latest updates. (https://aedifica.eu/investors/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports & présentations – Aedifica : Aedifica is a listed Belgian healthcare real estate company investing in sustainable care properties and elderly housing across Europe. (https://aedifica.eu/fr/investisseurs/rapports-presentations/)
-- Financial information – Aedifica : Aedifica is a listed Belgian healthcare real estate company investing in sustainable care properties and elderly housing across Europe. (https://aedifica.eu/financial-information/)
-- Aedifica : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Aedifica : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aedifica-BE0003851681-comptes.html)
-- Société AEDIFICA : Chiffre d'affaires, statuts, extrait d ... : Aug 29, 2026 · AEDIFICA à VIENNE (38200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/aedifica-807581103)
+- recherche indisponible (No results found.)

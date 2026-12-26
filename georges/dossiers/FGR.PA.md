@@ -1,6 +1,6 @@
 # Eiffage SA (FGR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 87,000
 - Devise : EUR
-- Capitalisation : 10,946,599,936
-- PER (12 mois) : 10.173042
-- PER (prévu) : 9.458359
-- Cours / valeur comptable : 1.4238732
+- Capitalisation : 10,998,514,688
+- PER (12 mois) : 10.309654
+- PER (prévu) : 9.585373
+- Cours / valeur comptable : 1.4429941
 - Marge nette : 4.0%
 - Marge opérationnelle : 9.9%
 - ROE : 17.7%
 - Dette / capitaux propres (%) : 172.292
 - Liquidité générale : 0.932
-- Rendement du dividende (%) : 4.38
+- Rendement du dividende (%) : 4.24
 - Bêta : 0.676
 - Plus haut 52 sem. : 147.5
 - Plus bas 52 sem. : 96.26
@@ -57,24 +57,24 @@ Ratios calculés :
 | ROE | 13.6% | 15.6% | 15.7% | 14.5% |
 | Croissance du CA | 8.8% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · World Construction Network · Eiffage-led consortium wins $986m NATO headquarters contract
 - 2026-12-21 · Energy Monitor · Eiffage to acquire majority stake in Netherlands-based Baas Verkley
 - 2026-12-21 · Power Technology · Eiffage to acquire majority stake in Netherlands-based Baas Verkley
 - 2026-11-28 · Simply Wall St. · 3 French Dividend Stocks Built For Defensive Income
 - 2026-11-25 · Simply Wall St. · Confirmed 2026 Profit Outlook Might Change The Case For Investing In Eiffage (ENXTPA:FGR)
-- 2026-10-27 · Simply Wall St. · Is Eiffage (ENXTPA:FGR) Reasonable Given Its Cash Flow Outlook?
 
 ## Recherche web : secteur et parts de marché
 
-- Eiffage — Wikipédia : Eiffage est un groupe de construction et de concessions français, fondé en 1993 par la fusion de Fougerolle et de SAE 5. Le groupe exerce aujourd'hui dans de nombreux domaines des travaux publics : construction, infrastructures, concessions et énergi (https://fr.wikipedia.org/wiki/Eiffage)
-- Les marques concurrente de EIFFAGE : EIFFAGE, créée en 1844 (France), a 57 marques sœurs et 1081 marques concurrentes. EIFFAGE est une marque de la société Eiffage, cotée à la bourse de Paris. Le code ISIN de Eiffage (numéro mondial de société cotée) est FR0000130452. EIFFAGE fait parti (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-eiffage-20330042300-fr0000130452/marques-concurrentes/)
-- Eiffage : analyse du groupe et chiffres clés - XerfiChiffres clés  Groupe EiffageConcurrents de EIFFAGE CONSTRUCTION - F : See full list on xerfi.com VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. Les activités du groupe 1. La présence à l'international 1. Infrastructures 1. Énergie Systèmes 1. Construction 1. Concessions LES RESSOURCES HUMA (https://www.xerfi.com/presentationetude/eiffage-etude-groupe_ent41)
-- Chiffres clés  Groupe Eiffage : Dec 31, 2025 · Eiffage leader européen du BTP et des concessions contribue activement au développement durable des villes et des territoires. (https://www.eiffage.com/finance/chiffres-cles)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats  Groupe Eiffage : May 12, 2026 · Eiffage leader européen du BTP et des concessions contribue activement au développement durable des villes et des territoires. (https://www.eiffage.com/finance/resultats)
-- Résultats annuels 2025 - eiffage.com : Chiffre d’affaires en augmentation dans les Travaux et dans les Concessions Activité en croissance chez Eiffage Énergie Systèmes et du même ordre qu’en 2025 dans la branche Infrastructures et chez Eiffage Construction (https://www.eiffage.com/files/live/sites/eiffagev2/files/Finance/Résultats/2026/Eiffage-2025-Resultats+annuels.pdf)
-- Comptes et résultats Eiffage : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Eiffage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/eiffage-FR0000130452-comptes.html)
-- Publications - Eiffage : Eiffage signe une nouvelle année de croissance dynamique à + 7,3 % de chiffre d’affaires dont 3,7 % en croissance organique. Le carnet de commandes à fin 2024 est en hausse de 11 % par rapport au niveau record de fin 2023. (https://www.eiffage.ch/fr/actualites-et-publications/publications)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

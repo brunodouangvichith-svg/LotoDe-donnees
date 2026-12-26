@@ -1,6 +1,6 @@
 # Entech SA (ALESE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 230
 - Devise : EUR
-- Capitalisation : 129,193,792
-- PER (12 mois) : 54.875
-- PER (prévu) : 12.110344
-- Cours / valeur comptable : 4.516461
+- Capitalisation : 130,076,672
+- PER (12 mois) : 55.250004
+- PER (prévu) : 12.193103
+- Cours / valeur comptable : 4.547325
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.8%
 - Dette / capitaux propres (%) : 135.848
@@ -56,17 +56,21 @@ Ratios calculés :
 | ROE | 2.5% | -11.2% | -2.5% | -1.0% |
 | Croissance du CA | 67.0% | 32.5% | 64.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- ENTECH ($ALESE) - Une Pépite de l'Energie à la Bourse de Paris ? : June 17, 2026 - En prenant un SOM de 300 M€ sur un marché français de 1 à 2 Md€ par an, c’est une part de marché de 15 à 30 % sur le segment adressable. 
+- Entech: Actionnaires Dirigeants et Profil Société  ALESE  FR0014004362  Zonebourse : Entech est spécialisé dans le développement de solutions de production solaire, de stockage et de conversion électrique pilotées par des systèmes… 
+- Entech (FR0014004362) : cours, analyse, consensus des analystes et données financières : 1 week ago - Marché fermé Secteur : Énergies renouvelables – Indices : EN GROWTH ALLSHARE, EN TECH CROISSANCE 
+- Entech : forte accélération dans la transition - 14/02/2026 à 10:30 - Boursorama : February 14, 2026 - D'autant que la cote européenne contient nombre de sociétés liées de près ou de loin au secteur de l'énergie : compagnies pétrolières et… 
 
 ## Recherche web : résultats et perspectives
 
-- Chiffre d’affaires annuel consolidé 2025 - Entech : Le chiffre d’affaires consolidé 2025 s’élève à 76 M€, soit une progression de 62% (prorata temporis) comparé au chiffre d’affaires de l’exercice 2024 (exercice exceptionnel de 9 mois). (https://entech-se.com/chiffre-daffaires-annuel-consolide-2025/)
-- Comptes et résultats Entech : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Entech : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/entech-FR0014004362-comptes.html)
-- Résultats semestriels 2026 - Entech : Le chiffre d’affaires consolidé du 1er semestre 2026 s’élève à 71,8 M€, contre 27,4 M€ au 1er semestre 2025, sur une base comparable de deux périodes de six mois. Cette progression traduit la conversion en chiffre d’affaires à l’avancement du carnet  (https://entech-se.com/resultats-semestriels-2026/)
-- Entech 2026 filings — annual reports & disclosures : Entech : Résultats du 1er semestre 2026. H1 2026 · 2026-09-23 Chiffre d’affaires semestriel consolidé 2026 : 71,8 M€ H1 2026 · 2026-09-08 Résultats annuels consolidés 2025 FY 2025 · 2026-03-24 Entech : Chiffre d’affaires annuel consolidé 2025 : 76 M€ (https://financialfilings.com/companies/entech/2026/)
+- recherche indisponible (No results found.)

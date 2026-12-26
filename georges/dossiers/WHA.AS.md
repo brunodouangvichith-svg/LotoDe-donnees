@@ -1,6 +1,6 @@
 # Wereldhave N.V. (WHA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 104
 - Devise : EUR
-- Capitalisation : 808,772,352
-- PER (12 mois) : 12.211268
-- PER (prévu) : 9.152666
-- Cours / valeur comptable : 0.75391304
+- Capitalisation : 824,630,656
+- PER (12 mois) : 12.277778
+- PER (prévu) : 9.3321295
+- Cours / valeur comptable : 0.76869565
 - Marge nette : 30.1%
 - Marge opérationnelle : 64.2%
 - ROE : 6.3%
 - Dette / capitaux propres (%) : 83.982
 - Liquidité générale : 0.343
-- Rendement du dividende (%) : 7.41
+- Rendement du dividende (%) : 7.35
 - Bêta : 0.834
 - Plus haut 52 sem. : 23.3
 - Plus bas 52 sem. : 16.46
@@ -56,13 +56,19 @@ Ratios calculés :
 | ROE | 6.7% | 11.3% | 8.2% | 6.5% |
 | Croissance du CA | 12.4% | 4.3% | 13.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-16
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 

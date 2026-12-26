@@ -1,6 +1,6 @@
 # SpareBank 1 Ringerike Hadeland (RING.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,17 +9,17 @@
 - Pays : Norway
 - Effectif : 265
 - Devise : NOK
-- Capitalisation : 7,183,402,496
-- PER (12 mois) : 10.684358
-- PER (prévu) : 11.119186
-- Cours / valeur comptable : 1.4375691
+- Capitalisation : 7,178,707,456
+- PER (12 mois) : 10.677375
+- PER (prévu) : 11.266118
+- Cours / valeur comptable : 1.4366295
 - Marge nette : 49.0%
 - Marge opérationnelle : 60.5%
 - ROE : 12.8%
-- Rendement du dividende (%) : 5.82
+- Rendement du dividende (%) : 5.74
 - Bêta : 0.133
 - Plus haut 52 sem. : 488.95
-- Plus bas 52 sem. : 401.05
+- Plus bas 52 sem. : 403.05
 
 ## Activité (Yahoo Finance)
 
@@ -48,20 +48,27 @@ Ratios calculés :
 | ROE | 13.3% | 13.3% | 9.7% | 9.7% |
 | Croissance du CA | 4.0% | 28.5% | 13.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 383 | 333 | 353 |
+| Résultat net | 142 | 197 | 165 | 184 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- SpareBank 1 Ringerike Hadeland : Comparaison Sectorielle de ... : Comparaison sectorielle SpareBank 1 Ringerike Hadeland Banques - Autres (Services Financiers) - Performances sectorielles S0M: (https://www.zonebourse.com/cours/action/SPAREBANK-1-RINGERIKE-HAD-151443381/secteur-valorisation/)
-- SpareBank 1 Ringerike Hadeland (OSL:RING) Revenue : Dec 14, 2026 · Current and historical revenue information for SpareBank 1 Ringerike Hadeland (OSL:RING) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/RING/revenue/)
-- SpareBank 1 Ringerike Hadeland (OSL:RING) - Stock AnalysisInvestor  SpareBank 1 Ringerike HadelandSpareBank 1 Ringerike  : 12 hours ago · Get the latest SpareBank 1 Ringerike Hadeland (OSL:RING) stock price quote with financials, statistics, dividends, charts, historical data and more. SpareBank 1 Ringerike Hadeland er et ledende finanshus nord for Oslo. Markedsområdet i (https://stockanalysis.com/quote/osl/RING/)
-- Investor  SpareBank 1 Ringerike Hadeland : SpareBank 1 Ringerike Hadeland er et ledende finanshus nord for Oslo. Markedsområdet inkluderer Ringeriks-, Hadelands-, og deler av Romeriksregionen. Hovedkontoret ligger i Hønefoss, og konsernet har omkring 250 ansatte. SpareBank 1 Ringerike Hadelan (https://www.sparebank1.no/nb/ringerike-hadeland/om-oss/investor.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

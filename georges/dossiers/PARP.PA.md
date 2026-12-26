@@ -1,6 +1,6 @@
 # Groupe Partouche SA (PARP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 4,050
 - Devise : EUR
-- Capitalisation : 157,272,368
-- PER (12 mois) : 3.4713376
-- PER (prévu) : 10.924617
-- Cours / valeur comptable : 0.4093128
+- Capitalisation : 156,310,464
+- PER (12 mois) : 3.4501061
+- PER (prévu) : 10.8578
+- Cours / valeur comptable : 0.40680936
 - Marge nette : 9.7%
 - Marge opérationnelle : 5.4%
 - ROE : 12.3%
 - Dette / capitaux propres (%) : 101.245
 - Liquidité générale : 0.827
-- Rendement du dividende (%) : 7.62
+- Rendement du dividende (%) : 7.69
 - Bêta : 0.47
 - Plus haut 52 sem. : 19.75
 - Plus bas 52 sem. : 15.75
@@ -57,16 +57,17 @@ Ratios calculés :
 | ROE | 13.1% | 0.3% | 5.5% | 10.3% |
 | Croissance du CA | 6.0% | 2.5% | 9.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe Partouche — Wikipédia : Le groupe Partouche est un groupe de loisirs français (casinos, hôtels, restaurants, thermes) créé en 1973 par Isidore Partouche qui rejoint la France en 1962. La société est cotée à la bourse de Paris Euronext. (https://fr.wikipedia.org/wiki/Groupe_Partouche)
-- Groupe Partouche (PARP) Publicly Disclosed Competitors ... : Groupe Partouche (PARP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/PARP/competitors)
-- Groupe Partouche SA, PARP:PAR profile - FT.com : 22 hours ago · Groupe Partouche SA (PARP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PARP:PAR)
-- Groupe Partouche: Actionnaires Dirigeants et Profil Société ... : 22 hours ago · Groupe Partouche est le 1er exploitant de casinos français. Le CA par activité se répartit comme suit : - exploitation de jeux (90,2%) : jeux de table, machines à sous (4 996 machines ... (https://www.zonebourse.com/cours/action/GROUPE-PARTOUCHE-21207578/societe/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

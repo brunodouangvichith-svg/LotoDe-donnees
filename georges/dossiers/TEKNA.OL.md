@@ -1,6 +1,6 @@
 # Tekna Holding ASA (TEKNA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Canada
 - Effectif : 203
 - Devise : NOK
-- Capitalisation : 1,896,029,056
-- PER (prévu) : -83.0
-- Cours / valeur comptable : 5.530795
+- Capitalisation : 1,932,578,944
+- PER (prévu) : -84.6
+- Cours / valeur comptable : 5.6374125
 - Marge nette : -16.4%
 - Marge opérationnelle : -2.9%
 - ROE : -20.8%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.063
 - Plus haut 52 sem. : 10.35
-- Plus bas 52 sem. : 2.91
+- Plus bas 52 sem. : 3.06
 
 ## Activité (Yahoo Finance)
 
@@ -55,20 +55,23 @@ Ratios calculés :
 | ROE | -19.8% | -41.6% | -36.5% | -40.1% |
 | Croissance du CA | -4.3% | -9.1% | 52.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 13 | 11 | 10 | 10 |
+| Résultat opérationnel | 1 | -0 | -2 | -1 |
+| Résultat net | -3 | 0 | -2 | -2 |
+| Croissance du CA sur un an | 61.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- 2025 Annual Report - Tekna : Apr 9, 2026 · Tekna (OSE: TEKNA), a world-leading provider of plasma technology and advanced materials to industry, today published its 2025 Annual Report. The Annual Report contains the Sustainability Report for 2025, including Carbon Accounting, EU (https://www.tekna.com/tekna-2025-annual-report/)
-- Tekna Holding ASA (OSL:TEKNA) Stock Price, Chart & NewsTekna Holding ASA (OSL:TEKNA) Company Profile & DescriptionTekna  : 22 hours ago · Tekna Holding ASA engages in the development, manufacture, and sale of micron and nanopowders, and plasma process solutions in North America, Europe, Asia, and internationally. 4 days ago · It serves aviation, aerospace, medical, minin (https://stockanalysis.com/quote/osl/TEKNA/)
-- Tekna Holding ASA (OSL:TEKNA) Company Profile & Description : 4 days ago · It serves aviation, aerospace, medical, mining and drilling, energy storage, and microelectronics industries. The company was founded in 1990 and is headquartered in Sherbrooke, Canada. Tekna Holding ASA is a subsidiary of Arendals Fosse (https://stockanalysis.com/quote/osl/TEKNA/company/)
-- Tekna Holding ASA : Performances sectorielles - Machines ... : Comparaison sectorielle Tekna Holding ASA Machines industrielles (Valeurs industrielles) - Performances sectorielles TEKNA O:STO (https://www.zonebourse.com/cours/action/TEKNA-HOLDING-ASA-140490261/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 Annual Report - Tekna : Apr 9, 2026 · Tekna (OSE: TEKNA), a world-leading provider of plasma technology and advanced materials to industry, today published its 2025 Annual Report. The Annual Report contains the Sustainability Report for 2025, including Carbon Accounting, EU (https://www.tekna.com/tekna-2025-annual-report/)
-- Tekna Holding ASA 2026 filings — annual reports & disclosures : All 75 regulatory filings released by Tekna Holding ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tekna-holding-asa/2026/)
-- Årsberetninger - Tekna : Her finner du Teknas årsberetninger og rapporter for de seneste årene. (https://www.tekna.no/om-tekna/arsberetninger/)
-- Tekna Holding ASA (OSL:TEKNA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Tekna Holding ASA (OSL:TEKNA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TEKNA/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

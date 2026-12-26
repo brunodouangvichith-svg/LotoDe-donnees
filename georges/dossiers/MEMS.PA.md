@@ -1,6 +1,6 @@
 # MEMSCAP, S.A. (MEMS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 55
 - Devise : EUR
-- Capitalisation : 38,900,572
-- PER (12 mois) : 36.571426
-- PER (prévu) : 10.24
-- Cours / valeur comptable : 2.0125787
+- Capitalisation : 38,672,640
+- PER (12 mois) : 36.357143
+- PER (prévu) : 10.18
+- Cours / valeur comptable : 2.0007863
 - Marge nette : 8.9%
 - Marge opérationnelle : 9.8%
 - Dette / capitaux propres (%) : 25.617
@@ -54,22 +54,19 @@ Ratios calculés :
 | ROE | 4.7% | 7.5% | 12.1% | 6.7% |
 | Croissance du CA | -5.3% | -10.0% | 50.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-11 · Simply Wall St. · European Penny Stocks To Watch In May 2026
 - 2026-02-02 · Simply Wall St. · 3 European Penny Stocks With Market Caps Over €30M
-- 2025-12-25 · Simply Wall St. · 3 European Penny Stocks With Market Caps Over €30M To Watch
 
 ## Recherche web : secteur et parts de marché
 
-- Memscap : secteur d’activité, comparables et performances ...MEMSCAP  MEMS SENSORS & DEVICES  AEROSPACE - MEDICAL - TELE : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MEMSp)
-- MEMSCAP  MEMS SENSORS & DEVICES  AEROSPACE - MEDICAL - TELECOM : MEMSCAP® provides innovative sensors & devices based on Micro Electro Mechanical Systems, MEMS, for Aerospace, Telecom & Medical applications. Pressure sensor, VOA, high precision products and solutions. (https://memscap.com/en/)
-- MEMSCAP’s Competitors, Revenue, Number of Employees ... - Owler : Mar 5, 2018 · MEMSCAP is a contract manufacturer of micro-electromechanical systems for aerospace, defense, optical communications and medical markets. MEMSCAP’s primary competitors include MEMSIC, MEMS, Kionix and 12 more. (https://www.owler.com/company/memscap)
-- About - MEMSCAP : MEMSCAP® provide strong value proposition in terms of cost, miniaturization, power consumption and reliability. Its main market segments are aerospace, medical/biomedical and optical communications. (https://memscap.com/en/about-2/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Memscap : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Memscap : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/memscap-regpt-FR0010298620-comptes.html)
-- press release - memscap.com : La division communications optiques affiche un chiffre d’affaires de 1 626 milliers d’euros (+389 milliers d’euros, soit +31,4% par rapport à 2024) et représente 13,6% des ventes consolidées du Groupe sur l’exercice 2025. (https://memscap.com/wp-content/uploads/2026/03/PR-FY25-FR_25032026.pdf)
-- RAPPORT FINANCIER ANNUEL - memscap.com : Malgré un environnement sectoriel dégradé affectant les ventes du Groupe, MEMSCAP a confirmé sur l’exercice 2024 la solidité de son modèle de rentabilité pérenne en reportant un résultat net de 1,4 million d’euros, soit 10,9% du chiffre d’affaires co (https://memscap.com/wp-content/uploads/2025/04/Rapport-annuel-Memscap-2024-29_04_2025.pdf)
-- Memscap - Résultats annuels 2025 - 25/03/2026 à 18:30 ... : Mar 25, 2026 · PERSPECTIVES SOLIDES AVEC DES RELAIS DE CROISSANCE BASEES SUR UN MODELE INDUSTRIEL PERENNE ET RENTABLE PROPOSITION DE VERSEMENT D’UN 1ER DIVIDENDE DE 0,066 € / ACTION (https://www.boursorama.com/bourse/actualites/memscap-resultats-annuels-2025-448d45b24ad209d12f33a8e8c73352e3)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

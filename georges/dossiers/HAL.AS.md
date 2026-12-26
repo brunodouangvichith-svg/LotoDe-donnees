@@ -1,6 +1,6 @@
 # HAL Holding N.V (HAL.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Netherlands
 - Effectif : 34,583
 - Devise : EUR
-- Capitalisation : 16,509,419,520
-- PER (12 mois) : 11.547694
-- PER (prévu) : 16.365265
-- Cours / valeur comptable : 1.0142709
+- Capitalisation : 16,671,985,664
+- PER (12 mois) : 11.661403
+- PER (prévu) : 16.526411
+- Cours / valeur comptable : 1.0242583
 - Marge nette : 11.3%
 - Marge opérationnelle : 16.0%
 - ROE : 9.7%
 - Dette / capitaux propres (%) : 26.099
 - Liquidité générale : 1.443
-- Rendement du dividende (%) : 1.95
+- Rendement du dividende (%) : 1.9
 - Bêta : 0.606
 - Plus haut 52 sem. : 190.0
-- Plus bas 52 sem. : 139.2
+- Plus bas 52 sem. : 139.6
 
 ## Activité (Yahoo Finance)
 
@@ -56,6 +56,12 @@ Ratios calculés :
 | Marge nette | 12.8% | 9.8% | 8.1% | 6.4% |
 | ROE | 10.2% | 8.2% | 7.3% | 5.0% |
 | Croissance du CA | 1.2% | 0.2% | 22.2% | n/d |
+
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-25
 
 ## Actualités récentes (Yahoo Finance)
 

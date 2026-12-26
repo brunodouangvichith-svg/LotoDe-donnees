@@ -1,6 +1,6 @@
 # Klaveness Combination Carriers ASA (KCC.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 19
 - Devise : NOK
-- Capitalisation : 7,276,411,392
-- PER (12 mois) : 9.737762
-- PER (prévu) : 6.840712
-- Cours / valeur comptable : 1.8146778
+- Capitalisation : 7,341,729,280
+- PER (12 mois) : 9.825175
+- PER (prévu) : 6.9021187
+- Cours / valeur comptable : 1.8309675
 - Marge nette : 22.8%
 - Marge opérationnelle : 26.1%
 - ROE : 18.7%
 - Dette / capitaux propres (%) : 95.643
 - Liquidité générale : 1.787
-- Rendement du dividende (%) : 8.84
+- Rendement du dividende (%) : 8.3
 - Bêta : 0.166
 - Plus haut 52 sem. : 116.8
 - Plus bas 52 sem. : 77.1
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 9.1% | 22.6% | 24.0% | 20.5% |
 | Croissance du CA | -14.3% | -3.1% | 10.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 95 | 78 | 73 | 64 |
+| Résultat opérationnel | 27 | 21 | 19 | 12 |
+| Résultat net | 24 | 21 | 16 | 10 |
+| Croissance du CA sur un an | 46.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-05 · Simply Wall St. · What KCC Holders Saw Early
@@ -66,14 +77,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Klaveness Combination Carriers ASA : Comparaison Sectorielle ... : Sep 3, 2026 · Comparaison sectorielle Klaveness Combination Carriers ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles 36K:FRA (https://www.zonebourse.com/cours/action/KLAVENESS-COMBINATION-CAR-59318400/secteur-consensus/)
-- Klaveness Combination Carriers ASA (OSL:KCC) Statistics ...Klaveness Combination CarriersThe Share — Klaveness Combinati : 1 day ago · Detailed statistics for Klaveness Combination Carriers ASA (OSL:KCC) stock, including valuation metrics, financial numbers, share information and more. Our fleet of combination carriers mainly operate in optimized trade patterns, switchin (https://stockanalysis.com/quote/osl/KCC/statistics/)
-- Klaveness Combination Carriers : Our fleet of combination carriers mainly operate in optimized trade patterns, switching between dry and wet cargoes with minimum ballast. As a result, the fleet delivers up to 40% lower greenhouse gas emissions compared to conventional dry bulk and t (https://www.combinationcarriers.com/)
-- The Share — Klaveness Combination CarriersConsensus sectoriel Klaveness Combination Carriers ASAKlaveness Combination Ca : Select the time period for which you wish to see investment information. Please state the number of shares OR the value of your investment, at the beginning of the time period. Comparaison sectorielle Klaveness Combination Carriers ASA Fret en haute  (https://www.combinationcarriers.com/investor-relations/share)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Klaveness Combination Carriers ASA (OSL:KCC) Revenue : 1 day ago · Current and historical revenue information for Klaveness Combination Carriers ASA (OSL:KCC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KCC/revenue/)
-- KLAVENESS COMBINATION CARRIERS ASA Financial Summary  Norway ... : Key financial ratios and metrics for KLAVENESS COMBINATION CARRIERS ASA, a Norway-based company. This page shows P/E ratio, price-to-book, revenue, net income, margins, return on equity, and other fundamental indicators sourced from ESEF (European Si (https://atlantisdatasolutions.com/europe/klaveness-combination-carriers-asa/summary)
-- Klaveness Combination Carriers - Rapports annuels : Changement (1 an) 🚚 Transport 🚢 Transport maritime Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/klaveness-combination-carriers/rapports-annuels/)
-- Klaveness Combination Carriers ASA (OSL:KCC) Financials Overview : 1 day ago · Financials overview for Klaveness Combination Carriers ASA (OSL:KCC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KCC/financials/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

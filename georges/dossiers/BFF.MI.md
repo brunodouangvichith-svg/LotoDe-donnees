@@ -1,6 +1,6 @@
 # BFF Bank S.p.A. (BFF.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Credit Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 222,901,024
-- PER (12 mois) : 10.727272
-- PER (prévu) : 2.150459
-- Cours / valeur comptable : 0.22934887
+- Capitalisation : 203,255,520
+- PER (12 mois) : 9.781818
+- PER (prévu) : 1.9609272
+- Cours / valeur comptable : 0.20913509
 - Marge nette : 6.3%
 - Marge opérationnelle : 33.0%
 - ROE : 2.3%
@@ -46,6 +46,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 4.2% | 25.5% | 22.6% | 30.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | n/d | 2 | 50 | -71 |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · What BFF Bank Investors Missed Before A 89% Fall
@@ -56,14 +64,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- BFF Bank S.p.A., 2BF:FRA profile - FT.com - Financial Times : 22 hours ago · BFF Bank SpA is an Italy-based independent specialty finance company, specialized in the management and non-recourse factoring of trade receivables due from the public administrations,... (https://markets.ft.com/data/equities/tearsheet/profile?s=2BF:FRA)
-- BFF Bank S.p.A. : Comparaison Sectorielle de la Valorisation ... : Oct 2, 2026 · Comparaison sectorielle BFF Bank S.p.A. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles 2BF: (https://www.zonebourse.com/cours/action/BFF-BANK-S-P-A-124757026/secteur-valorisation/)
-- BFF Bank S.p.A. : Comparaison Sectorielle (Services ... : Comparaison sectorielle BFF Bank S.p.A. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles BFF:BIT (https://www.zonebourse.com/cours/action/BFF-BANK-S-P-A-34541483/secteur-consensus/)
-- BFF Bank - 2026 Company Profile, Funding & Competitors - Tracxn : Mar 17, 2026 · Explore BFF Bank's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/bffbank/__AY8-JZIuPssaRN4ID-9qj1fOh33Kwo3T3dkL1V8PzUs)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- BFF Bank SpA (BFF.MI) Annual Report, Segments & Filings : Nov 27, 2026 · BFF Bank SpA (BFF.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/bff-mi/annual-report/)
-- Bff Bank -Annual Report 2025 - financialfilings.com : Jun 11, 2026 · BFF is the largest specialized finance operator in Italy, as well as one of the leaders in Europe, in the management and non-recourse disposal of trade receivables due from Public Administrations, and in the area of Securities Services (https://financialfilings.com/filings/bff-bank/annual-report/2026/48047960/)
-- BFF Bank - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏦 Banques 💳 Services financiers Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/bff-bank/rapports-annuels/)
-- BFF BANK SPA financials: EUR annual revenue, profit, assets ... : Full annual financial statements for BFF BANK SPA from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history. (https://tools.theinvestlog.com/financials/intl/bff-bank-spa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
