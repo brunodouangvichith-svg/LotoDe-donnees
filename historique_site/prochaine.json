@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2026-12-26",
-   "heure": "15:15",
-   "lieu": "Vincennes",
-   "nom": "Prix De Strasbourg",
-   "discipline": "trot attelé",
-   "distance": 2700,
-   "partants": 14
-  },
-  {
    "date": "2026-12-27",
    "heure": "15:15",
    "lieu": "Vincennes",
@@ -26,6 +17,15 @@
    "discipline": "obstacle",
    "distance": 3500,
    "partants": 18
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "13:55",
+   "lieu": "Vincennes",
+   "nom": "Prix De Craon",
+   "discipline": "trot attelé",
+   "distance": 2700,
+   "partants": 13
   }
  ],
  "favoris": {
