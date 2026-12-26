@@ -1,6 +1,6 @@
 # Ipsos SA (IPS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 20,000
 - Devise : EUR
-- Capitalisation : 1,446,333,184
-- PER (12 mois) : 8.825
-- PER (prévu) : 6.3279223
-- Cours / valeur comptable : 0.9672558
+- Capitalisation : 1,435,680,384
+- PER (12 mois) : 8.76
+- PER (prévu) : 6.281315
+- Cours / valeur comptable : 0.9601316
 - Marge nette : 6.9%
 - Marge opérationnelle : 11.9%
 - ROE : 11.9%
 - Dette / capitaux propres (%) : 41.754
 - Liquidité générale : 1.436
-- Rendement du dividende (%) : 5.94
+- Rendement du dividende (%) : 5.71
 - Bêta : 0.655
 - Plus haut 52 sem. : 42.98
 - Plus bas 52 sem. : 29.1
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 11.9% | 13.0% | 11.3% | 14.5% |
 | Croissance du CA | 3.4% | 2.1% | -0.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Ipsos (ENXTPA:IPS) Stock Still Looks Like A Bargain As Shares Fell 28%
@@ -66,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ipsos — Wikipédia : L’entreprise détient 74 % de part de marché dans la région MENA, 68 % sur le continent africain, 58 % en Europe et 40 % sur les deux Amériques. Ipsos se distingue également comme l’entreprise la plus certifiée au niveau mondial et figure parmi le top (https://fr.wikipedia.org/wiki/Ipsos)
-- Ipsos - Wikipedia : In 1997, Ipsos entered into the South American market with the acquisition of Novaction’s companies in Argentina, Brazil, and Mexico. In 1998, it entered the North American market with the purchase of the American company ASI Market Research. In 1999 (https://en.wikipedia.org/wiki/Ipsos)
-- Chiffres clés - Ipsos : Répartition du chiffre d'affaires par audience en 2025 ... Répartition des Lignes de Service par segment d’audience : l’analyse de la répartition du chiffre d’affaires par segment d’audience est une donnée extra-financière, susceptible de varier dans (https://www.ipsos.com/en/chiffres-cles)
-- Chiffres clés - Ipsos : Solutions Insights Hub À propos d'Ipsos Contact Rejoindre Ipsos Investisseurs Actualités Ipsos.Digital Suivez-nous sur © 2016 - 2025 Ipsos tous droits réservés Mentions légales Confidentialité et protection des données personnelles Droits des intervi (https://www.ipsos.com/fr-fr/chiffres-cles)
+- Ipsos — Wikipédia : La société IPSOS a été créée en 1975 par Didier Truchot 6. Elle lance en 1977 le « Baromètre Affichage » 7 (le premier post-test publicitaire d’Ipsos) puis en 1979 l'étude « France des cadres Actifs » (étude d’audience des médias sur cette cible) 7.  (https://fr.wikipedia.org/wiki/Ipsos)
+- Ipsos - Wikipedia : Ipsos Group S.A. (French: ipsos; 3 acronym of Institut Public de Sondage d'Opinion Secteur4 and inspired from the Latin expression, ipso facto5) is a multinational market research and consulting firm, headquartered in Paris, France. (https://en.wikipedia.org/wiki/Ipsos)
+- Top 4 des concurrents de ipsos.com et de ses alternatives : Découvrez la liste complète des concurrents de ipsos.com et ses alternatives. Analysez gratuitement des sites web comme ipsos.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs de re (https://fr.semrush.com/website/ipsos.com/competitors/)
+- Top Ipsos Competitors and Alternatives  Craft.co : Ipsos's main competitors include Veeva Systems, GlobalWebIndex, The Kantar Group, GlobalData, GfK and Nielsen. Compare Ipsos to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ipsos/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés - Ipsos : Répartition du chiffre d'affaires par audience en 2025 ... Répartition des Lignes de Service par segment d’audience : l’analyse de la répartition du chiffre d’affaires par segment d’audience est une donnée extra-financière, susceptible de varier dans (https://www.ipsos.com/en/chiffres-cles)
-- Résultats 2025 en ligne avec les prévisions ... - Ipsos : Le chiffre d’affaires, la croissance organique et le taux de marge opérationnelle, communiqués à titre préliminaire lors de la Journée Investisseurs du 22 janvier dernier, sont confirmés. (https://www.ipsos.com/sites/default/files/ct/newsroom/documents/2026-02/Communiqué+de+presse+-+Résultats+Annuels+2025+-+240226+-+FR+-+FINAL.pdf)
-- Ipsos : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Ipsos : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ipsos-FR0000073298-comptes.html)
-- Résultats entreprise IPSOS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IPSOS IPS Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPIPS/)
+- Ipsos — Wikipédia : En 2024, la société affiche pour l'année 2023 l'effectif de 20 000 employés 24 et les montants de 1 983 millions d’euros de capitalisation, 2 389,8 millions d’euros de chiffre d'affaires et un résultat net de 165,5 millions d’euros 25. (https://fr.wikipedia.org/wiki/Ipsos)
+- Chiffres clés - Ipsos : Répartition des Lignes de Service par segment d’audience : l’analyse de la répartition du chiffre d’affaires par segment d’audience est une donnée extra-financière, susceptible de varier dans le temps en fonction de l’évolution de l’organisation des  (https://www.ipsos.com/en/chiffres-cles)
+- Résultats 2025 en ligne avec les prévisions ... - Ipsos : Résultats 2025 en ligne avec les prévisions Lancement du plan stratégique Horizons Paris, 24 février 2026 – Ipsos, l’une des principales sociétés mondiales d’études de marché et d’enquêtes d’opinion, publie aujourd’hui ses résultats annuels 2025. Le  (https://www.ipsos.com/sites/default/files/ct/newsroom/documents/2026-02/Communiqué+de+presse+-+Résultats+Annuels+2025+-+240226+-+FR+-+FINAL.pdf)
+- Ipsos : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS d'Ipsos : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ipsos-FR0000073298-comptes.html)

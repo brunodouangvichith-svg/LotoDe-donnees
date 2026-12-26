@@ -1,6 +1,6 @@
 # Materialise NV (MTLS.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,7 @@
 - Pays : Belgium
 - Effectif : 2,556
 - Devise : EUR
-- Capitalisation : 334,314,240
+- Capitalisation : 334,124,640
 - PER (12 mois) : 26.818182
 - Cours / valeur comptable : 1.3336349
 - Marge nette : 4.6%
@@ -55,6 +55,15 @@ Ratios calculés :
 | ROE | 3.0% | 5.4% | 2.8% | -0.9% |
 | Croissance du CA | 0.3% | 4.2% | 10.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 68 | 70 | 66 | 70 |
+| Résultat opérationnel | 1 | 4 | 2 | 3 |
+| Résultat net | 1 | 3 | 2 | 6 |
+| Croissance du CA sur un an | 2.1% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-14 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Marginally Higher in Monday Trading
@@ -65,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Materialise (MTLS) Competitors 2026  MarketBeat : 3 days ago · Is Materialise (NASDAQ:MTLS) the best stock in the Healthcare Equipment & Supplies industry? Compare MTLS to competitors like BBNX and CNMD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/MTLS/competitors-and-alternatives/)
+- Materialise NV (MTLS) Stock Competitors & Similar Stocks ...Materialise Nv Market share relative to its competitors, as  : Materialise NV (MTLS) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. May 9, 2026 · Materialise Nv's Q4 2025 quarter and 12 months market share, relative to th (https://seekingalpha.com/symbol/MTLS/peers/comparison)
+- Materialise Nv Market share relative to its competitors, as ... : May 9, 2026 · Materialise Nv's Q4 2025 quarter and 12 months market share, relative to the MTLS's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=MTLS)
+- Materialise NV Peers & Key Competitors - GlobalData : Discover information and data insights on Materialise NV key competitors and market peers. (https://www.globaldata.com/company-profile/materialise-nv/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Materialise : chiffre d'affaires ... : Dec 8, 2026 · Retrouvez les comptes consolidés IFRS de Materialise : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/materialise-BE0974501331-comptes.html)
+- Materialise Reports Fourth Quarter and Full Year 2025 Results : Feb 18, 2026 · Materialise NV announced its financial results for the fourth quarter and full year ended on December 31, 2025. (https://www.materialise.com/en/news/financial/fourth-quarter-and-full-year-2025-results)
+- MATERIALISE NV Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Materialise NV is a provider of additive manufacturing (AM) software and 3D printing services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/materialise-nv/)
+- MATERIALISE NV 2025 filings — annual reports & disclosures : All 35 regulatory filings released by MATERIALISE NV in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/materialise-nv/2025/)

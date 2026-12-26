@@ -1,6 +1,6 @@
 # Bonduelle SCA (BON.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 7,445
 - Devise : EUR
-- Capitalisation : 253,261,488
-- PER (prévu) : 5.969834
-- Cours / valeur comptable : 0.40389618
+- Capitalisation : 256,139,456
+- PER (prévu) : 6.037673
+- Cours / valeur comptable : 0.40848592
 - Marge nette : 0.7%
 - Marge opérationnelle : 3.6%
 - ROE : -2.7%
 - Dette / capitaux propres (%) : 97.302
 - Liquidité générale : 1.242
-- Rendement du dividende (%) : 3.27
+- Rendement du dividende (%) : 3.12
 - Bêta : 0.328
 - Plus haut 52 sem. : 11.36
 - Plus bas 52 sem. : 7.35
@@ -56,24 +56,27 @@ Ratios calculés :
 | ROE | 2.6% | -1.9% | -18.7% | 1.9% |
 | Croissance du CA | -0.8% | -0.9% | -7.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Bonduelle : analyse du groupe et chiffres clés - Xerfi : Dec 1, 2026 · Présentation et chiffres clés Figurant parmi les leaders mondiaux des légumes transformés avec un chiffre d’affaires de 2,2 Md€ en 2025/26, Bonduelle est présent sur l’ensemble des segments du marché : conserves (51% du chiffre d’affair (https://www.xerfi.com/presentationetude/bonduelle-etude-groupe_ent01)
 - Top Bonduelle Competitors and Alternatives  Craft.co : Bonduelle's main competitors include Terra Tech, Ocean Spray, Continental Grain Company and HP Hood. Compare Bonduelle to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/bonduelle/competitors)
-- BONDUELLE_Rapport intégré_2024-2025_FR : 1.2.1 Message de Xavier Unkovic, Directeur général du Groupe Bonduelle Une transformation engagée, des résultats concrets L'année 2024-2025 marque le point de départ d'une transformation profonde de Bonduelle. Comme annoncé en 2023-2024, nous avons e (https://www.bonduelle.com/app/uploads/2025/10/BONDUELLE_Rapport_integre_2024-2025_FR_web.pdf)
 - Bonduelle (BON) Comparaison des Concurrents Déclarés ... : Bonduelle (BON) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/bonduelle-BON/concurrents)
+- BONDUELLE_Rapport intégré_2024-2025_FR : 1.2.1 Message de Xavier Unkovic, Directeur général du Groupe Bonduelle Une transformation engagée, des résultats concrets L'année 2024-2025 marque le point de départ d'une transformation profonde de Bonduelle. Comme annoncé en 2023-2024, nous avons e (https://www.bonduelle.com/app/uploads/2025/10/BONDUELLE_Rapport_integre_2024-2025_FR_web.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffre d’affaires annuel 2025-2026 (1er juillet 2025 - 30 ... : Le chiffre d'affaires du Groupe Bonduelle pour l'exercice 2025-2026, clos le 30 juin 2026, s'établit à 2 186,2 millions d'euros, soit une variation de + 0,4 % en données comparables* et de - 0,8 % en données publiées par rapport à l'exercice 2024-202 (https://www.bonduelle.com/app/uploads/2026/08/e17af6b8-819f-4ca6-a9fe-1b18f842336c.pdf)
-- Résultats annuels 2025-2026 (1er juillet 2025 - 30 juin 2026) : Le chiffre d’affaires du Groupe Bonduelle, au titre de l’exercice 2025-2026 clos le 30 juin 2026, s’établit à 2 186,2 millions d’euros soit une progression de + 0,4 % en données comparables (2). (https://www.bonduelle.com/app/uploads/2026/10/fr-avis-financier-resultats-annuel-2025-2025-groupe-bonduell.pdf)
-- Comptes et résultats Bonduelle : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Bonduelle : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/bonduelle-FR0000063935-comptes.html)
-- Bonduelle - Résultats annuels 2025-2026 : Le Groupe Bonduelle ... : Oct 2, 2026 · Résultats annuels 2025-2026 (1 er juillet 2025 - 30 juin 2026) Le Groupe Bonduelle confirme sa résilience et clôture son exercice 2025-2026 sur un chiffre d’affaires et une rentabilité stables (https://www.boursorama.com/bourse/actualites/bonduelle-resultats-annuels-2025-2026-le-groupe-bonduelle-confirme-sa-resilience-et-cloture-son-exercice-2025-2026-sur-un-chiffre-d-affaires-et-une-rentabilite-stables-5745bc65d2b10e3660081014404384e0)
+- recherche indisponible (No results found.)

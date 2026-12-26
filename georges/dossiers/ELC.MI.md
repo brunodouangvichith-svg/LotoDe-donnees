@@ -1,6 +1,6 @@
 # Elica S.p.A. (ELC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 2,166
 - Devise : EUR
-- Capitalisation : 52,493,388
-- PER (prévu) : 54.303032
-- Cours / valeur comptable : 0.4545916
+- Capitalisation : 52,610,560
+- PER (prévu) : 54.424244
+- Cours / valeur comptable : 0.4556063
 - Marge nette : -2.4%
 - Marge opérationnelle : 0.4%
 - Dette / capitaux propres (%) : 92.778
@@ -54,14 +54,24 @@ Ratios calculés :
 | ROE | -8.2% | 5.9% | 6.9% | 12.5% |
 | Croissance du CA | 1.9% | -4.5% | -13.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-19 · GuruFocus.com · Whirlpool of India Ltd (BOM:500238) (Q2 2027) Earnings Call Highlights: Double-Digit Revenue ...
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Elica  Similarweb : Voir les performances de Elica en septembre 2026, analyser l'état des actions et la situation financière de Elica, découvrir les principaux concurrents de Elica, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/elica.it/)
+- Elica S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-notations/)
+- Elica S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-valorisation/)
+- Concurrents de elica.com - Top sites comme elica.com  Similarweb : elica.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme elica.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/elica.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports and Presentations - Elica S.p.A. : Oct 30, 2026 · Explore Elica S.p.A.'s financial reports and presentations for insights into the company's performance and strategic direction. (https://investors.elica.com/en/financial-reports-and-presentations/)
+- Elica 2026 filings — annual reports & disclosures : Jul 30, 2026 · All 51 regulatory filings released by Elica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/elica/2026/)
+- Elica S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Elica S.p.A. de 2019 à 2025 Pour certaines années, Elica S.p.A. ne publie pas de rapport annuel distinct. Dans ces cas, le rapport intégré ou le document d'enregistrement universel est affiché à la place. (https://companiesmarketcap.com/fr/elica-spa/rapports-annuels/)
+- ELC.IT  Elica S.p.A. Annual Income Statement - WSJ : Elica S.p.A. annual income statement. View ELC.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/ELC/financials/annual/income-statement)

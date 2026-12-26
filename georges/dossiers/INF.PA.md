@@ -1,6 +1,6 @@
 # Infotel SA (INF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : France
 - Effectif : 3,548
 - Devise : EUR
-- Capitalisation : 325,292,736
-- PER (12 mois) : 14.253732
-- PER (prévu) : 13.827233
-- Cours / valeur comptable : 2.7575653
+- Capitalisation : 331,083,264
+- PER (12 mois) : 14.5074625
+- PER (prévu) : 14.073372
+- Cours / valeur comptable : 2.8066528
 - Marge nette : 7.5%
 - Marge opérationnelle : 9.1%
 - ROE : 20.8%
 - Dette / capitaux propres (%) : 20.361
 - Liquidité générale : 1.894
-- Rendement du dividende (%) : 4.28
+- Rendement du dividende (%) : 4.12
 - Bêta : 0.362
-- Plus haut 52 sem. : 48.5
+- Plus haut 52 sem. : 48.95
 - Plus bas 52 sem. : 33.5
 
 ## Activité (Yahoo Finance)
@@ -56,18 +56,28 @@ Ratios calculés :
 | ROE | 13.3% | 14.9% | 15.3% | 17.9% |
 | Croissance du CA | -0.3% | -4.1% | 2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Les marques concurrente de INFOTEL : La marque INFOTEL, fondée en 2000 (France), a 3 marques sœurs et 2355 marques concurrentes. INFOTEL appartient à INFOTEL, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0000071797. INFOTEL fait partie du secteur d’activité Log (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-infotel-20180170300-fr0000071797/marques-concurrentes/)
+- Infotel (INF) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Infotel (INF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/infotel-INF/concurrents)
+- Infotel (INF) Publicly Disclosed Competitors Comparison  ADVFN : Infotel (INF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/INF/competitors)
+- Compare Infotel SA (INF) vs. Competitors - TipRanks : Find Infotel SA Stock competitors. Compare other Stocks that are similar to INF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:inf/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Communiqués financiers - Infotel : Oct 29, 2025 · 10 mars 2010 : RÉSULTATS ANNUELS 2009 28 janvier 2010 : CHIFFRE D’AFFAIRES ANNUEL 2009 3 décembre 2009 : INFOTEL ANNONCE L’ACQUISITION DE LA SOCIÉTÉ ADDAX 21 octobre 2009 : CHIFFRE D’AFFAIRES DU 3E TRIMESTRE 2009 : +4,6 % 31 aout 2009  (https://infotel.com/communiques-financiers/)
+- Résultats annuels 2025 - Infotel : Mar 18, 2026 · Prochains rendez-vous : Publication du chiffre d’affaires T1 2026 : le 13 mai 2026, après Bourse Assemblée générale des actionnaires : le 27 mai 2026 à 14h30 À propos d’Infotel Infotel intervient dans la transformation des systèmes d’i (https://infotel.com/actualites/resultats-annuels-2025/)
+- Comptes et résultats Infotel : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Infotel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/infotel-FR0000071797-comptes.html)
+- INFOTEL SA : Infotel SA est tête d’un groupe d’intégration fiscale composé de la société Infotel Conseil. L’intégration fiscale a généré un produit d’impôt complémentaire de 27 176 € constatée dans les comptes d’Infotel SA. (https://infotelcorp.com/wp-content/uploads/2026/11/INFOTEL-2026-Rapport-CAC-comptes-annuels-AG-20260527.pdf)

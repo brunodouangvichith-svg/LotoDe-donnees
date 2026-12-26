@@ -1,6 +1,6 @@
 # I Grandi Viaggi S.p.A. (IGV.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 886
 - Devise : EUR
-- Capitalisation : 84,056,904
-- PER (12 mois) : 44.15
-- PER (prévu) : 24.07963
-- Cours / valeur comptable : 1.2515947
+- Capitalisation : 87,007,936
+- PER (12 mois) : 45.7
+- PER (prévu) : 24.925007
+- Cours / valeur comptable : 1.2955351
 - Marge nette : 2.3%
 - Marge opérationnelle : 2.0%
 - ROE : 2.6%
@@ -55,14 +55,29 @@ Ratios calculés :
 | ROE | 4.7% | 4.5% | 4.2% | -0.3% |
 | Croissance du CA | 5.9% | 9.7% | 15.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 07/2026 | 04/2026 | 01/2026 | 10/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 26 | 7 | 9 | 31 |
+| Résultat opérationnel | 2 | -5 | -2 | 7 |
+| Résultat net | 1 | -4 | -2 | 7 |
+| Croissance du CA sur un an | 8.7% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- I Grandi Viaggi SpA, IGV:MIL profile - FT.com - Financial Times : 3 days ago · I Grandi Viaggi SpA (IGV:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=IGV:MIL)
+- I Grandi Viaggi S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle I Grandi Viaggi S.p.A. Loisirs et détente (Consommation cyclique) - Performances sectorielles IGV:BIT (https://www.zonebourse.com/cours/action/I-GRANDI-VIAGGI-S-P-A-22327178/secteur-notations/)
+- I Grandi Viaggi SpA - Company Profile and SWOT Analysis : I Grandi Viaggi SpA - Company Profile and SWOT Analysis, is a source of comprehensive company data and information. The report covers the company's structure, operation, SWOT analysis, product and service offerings and corporate actions, providing a  (https://www.researchandmarkets.com/reports/4072824/i-grandi-viaggi-spa-company-profile-and-swot)
+- I Grandi Viaggi S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle I Grandi Viaggi S.p.A. Loisirs et détente (Consommation cyclique) - Performances sectorielles 95H:FRA (https://www.zonebourse.com/cours/action/I-GRANDI-VIAGGI-S-P-A-118964837/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- I Grandi Viaggi 2026 filings — annual reports & disclosures : All 65 regulatory filings released by I Grandi Viaggi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/i-grandi-viaggi/2026/)
+- I Grandi Viaggi S.p.A. publie ses résultats annuels pour l ... : Jan 19, 2026 · I Grandi Viaggi S.p.A. a publié ses résultats financiers pour l'exercice complet clos au 31 octobre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 66,99 ... (https://www.zonebourse.com/actualite-bourse/i-grandi-viaggi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-octobre-2025-ce7e58dcdb8ef222)
+- IGV.IT  I Grandi Viaggi S.p.A. Financial Statements - WSJI Grandi Viaggi S.p.A. Reports Earnings Results for the Full .. : I Grandi Viaggi S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IGV.IT financial statements in full. Jan 18, 2026 · I Grandi Viaggi S.p.A. reported earnings results for the full year ended October 31,  (https://www.wsj.com/market-data/quotes/IT/IGV/financials)
+- I Grandi Viaggi S.p.A. Reports Earnings Results for the Full ... : Jan 18, 2026 · I Grandi Viaggi S.p.A. reported earnings results for the full year ended October 31, 2025. For the full year, the company reported sales was EUR 66.99 million compared to EUR 62.59 million a year ago. (https://www.marketscreener.com/news/i-grandi-viaggi-s-p-a-reports-earnings-results-for-the-full-year-ended-october-31-2025-ce7e58dcdb8ef222)

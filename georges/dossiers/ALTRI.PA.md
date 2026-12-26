@@ -1,23 +1,24 @@
 # Trilogiq S.A. (ALTRI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Secteur : Industrials
 - Industrie : Business Equipment & Supplies
 - Pays : France
-- Effectif : 157
+- Effectif : 159
 - Devise : EUR
 - Capitalisation : 16,875,748
 - PER (12 mois) : 13.885715
 - PER (prévu) : 13.885715
 - Cours / valeur comptable : 0.49250102
-- Marge nette : 6.6%
+- Marge nette : 6.5%
 - Marge opérationnelle : 1.5%
 - ROE : 3.5%
 - Liquidité générale : 21.71
 - Rendement du dividende (%) : 0.0
+- Bêta : 0.555
 - Plus haut 52 sem. : 5.5
 - Plus bas 52 sem. : 4.58
 
@@ -54,20 +55,24 @@ Ratios calculés :
 | ROE | 1.9% | 2.8% | 4.1% | -1.8% |
 | Croissance du CA | -9.6% | -3.6% | 8.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de TRILOGIQ - Fourni-Labo : Concurrents potentiels de TRILOGIQ Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à TRILOGIQ. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.fourni-labo.fr/entreprise/trilogiq-500046779/concurrents)
 - Top Trilogiq Competitors and Alternatives  Craft.co : Trilogiq's main competitors include GAL, ICAM, Bag and Interlake Mecalux. Compare Trilogiq to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/trilogiq/competitors)
+- Concurrents de TRILOGIQ - Fourni-Labo : Concurrents potentiels de TRILOGIQ Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à TRILOGIQ. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.fourni-labo.fr/entreprise/trilogiq-500046779/concurrents)
 - Similar companies to TRILOGIQ  VentureRadar : Companies like TRILOGIQ. Similar companies and competitors including the VentureRadar Innovation and Growth scores, Company Information, Location and more. (https://www.ventureradar.com/similar/TRILOGIQ/c7e9bb9b-c270-4320-b020-dc40e3d91d17)
-- Trilogiq Group : It supplies many of the world’s leading manufacturing companies across a range of industry sectors. TRILOGIQ composite products are revolutionizing the way materials are stored and handled, and opening up completely new possibilities for forward-thin (https://www.trilogiq.com/company)
+- Concurrents de Tri-logic - FranceEnvironnement : Concurrents potentiels de Tri-logic Découvrez les entreprises qui peuvent aussi proposer des prestations de Collecte de papiers et de cartons, Presse à balles, similaires à Tri-logic. Bien que cette liste soit la plus précise possible au vu des infor (https://www.franceenvironnement.com/entreprise/tri-logic/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Trilogiq : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Trilogiq : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/trilogiq-FR0010397901-comptes.html)
-- Publications financières - Trilogiq : Mar 31, 2025 · 23/07/2024 TRILOGIQ - Rapport général des Commissaires aux Comptes sur les comptes sociaux au 31.03.2024 23/07/2024 TRILOGIQ - Rapport des Commissaires aux Comptes sur les comptes consolidés au 31.03.2024 01/07/2024 TRILOGIQ - Communiq (https://www.trilogiq.com/fr/financial)
-- Société TRILOGIQ SA : Chiffre d'affaires, statuts, extrait d ... : TRILOGIQ SA à SAINT-OUEN-L'AUMONE (95310) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/trilogiq-sa-387452576)
-- Trilogiq S.A. publie ses résultats annuels pour l'exercice ... : Jul 25, 2025 · Sur l'ensemble de l'année, la société affiche un chiffre d'affaires de 23,2 millions d'euros, contre 24,07 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/trilogiq-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-mars-2025-ce7c51dbd18bff24)
+- Comptes et résultats Trilogiq : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Trilogiq : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/trilogiq-FR0010397901-comptes.html)
+- Publications financières - Trilogiq : Sep 30, 2025 · 25/07/2025 TRILOGIQ - Communique comptes consolidés annuels 31.03.2025.pdf 25/07/2025 TRILOGIQ - Rapport de gestion TRILOGIQ S.A. 31.03.2025 25/07/2025 TRILOGIQ - Rapport special des Commissaires aux Comptes sur les comptes sociaux 31. (https://www.trilogiq.com/fr/financial)
+- Société TRILOGIQ SA : Chiffre d'affaires, statuts, extrait d ... : Description : TRILOGIQ Société Anonyme au capital de 5 607 000 € Siège social : 5, rue Saint-Simon, Parc d'activité du Vert Galant - 95310 Saint-Ouen l'Aumône 387 452 576 RCS Pontoise Avis de réunion valant avis de convocation Mmes et Mrs les actionn (https://www.pappers.fr/entreprise/trilogiq-sa-387452576)
+- Trilogiq SA 2025 filings — annual reports & disclosures : All 4 regulatory filings released by Trilogiq SA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/trilogiq-sa/2025/)

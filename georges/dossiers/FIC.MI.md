@@ -1,6 +1,6 @@
 # First Capital S.p.A. (FIC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 15
 - Devise : EUR
-- Capitalisation : 56,782,668
-- PER (12 mois) : 4.7953215
-- Cours / valeur comptable : 0.5770584
+- Capitalisation : 57,128,908
+- PER (12 mois) : 4.824561
+- Cours / valeur comptable : 0.5805771
 - Marge nette : 57.9%
 - Marge opérationnelle : 79.9%
 - ROE : 11.3%
@@ -51,20 +51,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 15.5% | -0.8% | 3.4% | -11.5% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- First Capital S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle First Capital S.p.A. Capital investissement (Services Financiers) - Performances sectorielles FIC:BIT (https://www.zonebourse.com/cours/action/FIRST-CAPITAL-S-P-A-34927697/secteur-notations/)
 - First Capital S.p.A. : Performances sectorielles - Capital ... : Secteur First Capital S.p.A. Actions FIC IT0005252736 Gestion des placements et exploitants de fonds PEA PEA/PME ... Synthèse Cotations (https://www.zonebourse.com/cours/action/FIRST-CAPITAL-S-P-A-34927697/secteur/)
-- First Capital : LA SOCIETÀ First Capital S.p.A. è una holding di partecipazione finanziaria specializzata in investimenti di Private Investments in Public Equity e di Private Equity, focalizzata sulle Small-Medium Enterprises, con un approccio di gestione delle part (https://www.firstcapital.it/)
-- First Capital : First Capital S.p.A. is an investment holding company specialised in Public Equity and Private Equity Investments, focused on Small-Medium Enterprises, with active approach in managing investee companies aiming a long-term value creation.. (https://www.firstcapital.it/en/index.php)
+- First Capital S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle First Capital S.p.A. Capital investissement (Services Financiers) - Performances sectorielles FIC:BIT (https://www.zonebourse.com/cours/action/FIRST-CAPITAL-S-P-A-34927697/secteur-notations/)
+- First Capital SpA (FIC) Capitalisation - Investing.com : Apr 24, 2025 · Le Capitalisation actuel de First Capital SpA est de 51,615 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de FIC à ses concurrents. (https://fr.investing.com/pro/XMIL:FIC/explorer/marketcap)
+- First Capital Stock Price Today  BIT: FICP Live - Investing.com : View today's First Capital SpA stock price and latest FICP news and analysis. Create real-time notifications to follow any changes in the live stock price. (https://www.investing.com/equities/first-capital-spa)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise FIRST CAPITAL, chiffre d'affaires (CA ... : Consultez les données financières de FIRST CAPITAL FCAP NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/FCAP/)
-- Rapports de résultats - First Capital REIT : Consultez les derniers rapports trimestriels et divulgations financières de First Capital REIT. Restez informé des indicateurs de performance, des mises à jour pour les investisseurs et des perspectives de croissance stratégique. (https://fcr.ca/fr/investisseurs/resultats-et-information-financiere/)
-- FIRST CAPITAL S.P.A. (05569220824) - Bilancio, Fatturato ... : FIRST CAPITAL S.P.A. (Roma, RM) - Fatturato € 1,36 Mln nel 2025 (Utile € 552,91 K). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/first_capital_spa_rm_05569220824)
-- First Capital SpA (FIC) Chiffre d'affaires - Investing.com : Le chiffre d'affaires de First Capital pour les douze derniers mois est de 22,585 millions. Consulter tendances, graphiques du Chiffre d'affaires de First Capital SpA et plus. (https://fr.investing.com/pro/BIT:FIC/explorer/total_rev)
+- First Capital Income Statement - Investing.com : Analyze the First Capital SpA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/first-capital-spa-income-statement)
+- First Capital Investor Relations — Annual Reports & Filings ... : Jun 30, 2026 · First Capital S.p.A. is an Italian investment holding company specialising in public equity and private equity investments, with a focus on small and medium-sized enterprises and an active approach to managing its investee companies. I (https://financialfilings.com/companies/first-capital/)
+- Résultats entreprise FIRST CAPITAL, chiffre d'affaires (CA ... : Consultez les données financières de FIRST CAPITAL FIC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gFIC/)
+- First Capital (FCAP) Annual Report, Segments & Filings : Nov 27, 2026 · First Capital (FCAP) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/fcap/annual-report/)

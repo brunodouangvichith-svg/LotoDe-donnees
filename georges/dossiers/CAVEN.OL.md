@@ -1,6 +1,6 @@
 # Cavendish Hydrogen ASA (CAVEN.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 88
 - Devise : NOK
-- Capitalisation : 134,303,856
-- PER (prévu) : -1.1764019
-- Cours / valeur comptable : 0.31492722
+- Capitalisation : 135,093,872
+- PER (prévu) : -1.1833218
+- Cours / valeur comptable : 0.31677973
 - Marge nette : -167.9%
 - Marge opérationnelle : -140.9%
 - ROE : -41.7%
@@ -56,17 +56,28 @@ Ratios calculés :
 | ROE | -54.7% | -31.2% | -135.2% | -1310.5% |
 | Croissance du CA | -50.6% | 7.3% | 40.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2 | 4 | 3 | 2 |
+| Résultat opérationnel | -2 | -7 | -5 | -6 |
+| Résultat net | -1 | -7 | -6 | -6 |
+| Croissance du CA sur un an | -41.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Cavendish Hydrogen ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles V07: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171176600/secteur-finances/)
-- Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburant ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles ZB_171638411: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-consensus/)
-- Cavendish Hydrogen ASA : As the market for long-distance heavy-duty hydrogen transportation develops, Cavendish Hydrogen remains focused on expanding its product portfolio to meet its needs. (https://cavendishh2.com/wp-content/uploads/2026/11/Cavendish-Hydrogen-ASA-Q3-2026-Report.pdf)
-- Investor Relations - Cavendish HydrogenCavendish Hydrogen ASA 2026 filings — annual reports ...Cavendish Hydrogen ASA (C : Whether you’re interested in our products, have questions about hydrogen technology, or want to explore partnership opportunities, we’re here to help. Please fill out the form and a member of our team will get back to you as soon as possible. All 66  (https://cavendishh2.com/investor-relations/)
+- Cavendish Hydrogen ASA (CANVF) Stock Competitors & Similar ...Compare Cavendish Hydrogen ASA (CAVEN) vs. CompetitorsCave : Cavendish Hydrogen ASA (CANVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find Cavendish Hydrogen ASA Stock competitors. Compare other Stocks that are sim (https://seekingalpha.com/symbol/CANVF/peers/comparison)
+- Compare Cavendish Hydrogen ASA (CAVEN) vs. Competitors : Find Cavendish Hydrogen ASA Stock competitors. Compare other Stocks that are similar to CAVEN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:caven/similar-stocks)
+- Cavendish Hydrogen ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles ZB_171638411: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-notations/)
+- Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburant ... : 27/08 Cavendish Hydrogen ASA publie ses résultats pour le deuxième trimestre et le premier semestre clos le 30 juin 2026 CI ... (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

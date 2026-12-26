@@ -1,6 +1,6 @@
 # Lumibird SA (LBIRD.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,078
 - Devise : EUR
-- Capitalisation : 628,870,400
-- PER (12 mois) : 44.53125
-- PER (prévu) : 34.897816
-- Cours / valeur comptable : 3.042921
+- Capitalisation : 629,973,632
+- PER (12 mois) : 44.609375
+- PER (prévu) : 34.95904
+- Cours / valeur comptable : 3.0482595
 - Marge nette : 6.0%
 - Marge opérationnelle : 10.6%
 - ROE : 7.0%
@@ -57,24 +57,22 @@ Ratios calculés :
 | ROE | 6.8% | 2.9% | 3.7% | 5.9% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Lumibird SA, LBIRD:PAR profile - FT.com - Financial Times : 1 day ago · Lumibird SA (LBIRD:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=LBIRD:PAR)
-- Lumibird : analyse, chiffres clés et valorisation : 4 days ago · Lumibird : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/lumibird-FR0000038242.html)
-- FINANCE - Consensus Analystes - Lumibird : Le consensus, moyenne des estimations recueillies auprès des analystes qui suivent Lumibird, est donné à titre indicatif et n’est pas destiné à constituer un conseil en investissement. Sa communication sur le site de Lumibird ne constitue pas une val (https://www.lumibird.com/finance-consensus-analystes/)
-- FINANCE - L'action Lumibird - Lumibird : L’action Lumibird Fiche Euronext  Marché : Euronext Paris, Compartiment B Mode de cotation : en continu Mnémonique / ISIN : LBIRD FR0000038242 Reuters : LBIRD.PA Bloomberg : LBIRD:FP Eligibilité : PEA, PEA PME : OUI / SRD : OUI (long only) Secteur IC (https://www.lumibird.com/finance-laction-lumibird/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Lumibird : comptes, chiffre d'affaires, résultat net et bilan : 6 days ago · Retrouvez les comptes consolidés IFRS de Lumibird : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lumibird-FR0000038242-comptes.html)
-- Résultats annuels 2023 - Lumibird : Positionnement de l'offre adapté aux marchés de Lumibird. Fort développement des ventes sur le marché Défense et Spatial signature d'un contrat de 20 M€ en télémétrie. • Lancement de nouveaux produits sur l’activité Médical différé du fait de délais  (https://www.lumibird.com/wp-content/uploads/LMB-presentation-resultats-2023-FR.pdf)
-- Résultats entreprise LUMIBIRD, chiffre d'affaires (CA) et ... : Consultez les données financières de LUMIBIRD LBIRD Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPLBIRD/)
-- Lumibird : analyse, chiffres clés et valorisation : 4 days ago · Lumibird : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/lumibird-FR0000038242.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

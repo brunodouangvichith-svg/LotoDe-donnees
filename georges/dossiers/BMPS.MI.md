@@ -1,6 +1,6 @@
 # Banca Monte dei Paschi di Siena S.p.A. (BMPS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 21,769
 - Devise : EUR
-- Capitalisation : 33,155,217,408
-- PER (12 mois) : 11.022222
-- PER (prévu) : 12.023845
-- Cours / valeur comptable : 1.236067
+- Capitalisation : 33,556,289,536
+- PER (12 mois) : 11.155555
+- PER (prévu) : 12.169294
+- Cours / valeur comptable : 1.2510195
 - Marge nette : 71.9%
 - Marge opérationnelle : 45.6%
 - ROE : 7.4%
-- Rendement du dividende (%) : 8.11
+- Rendement du dividende (%) : 7.79
 - Bêta : 0.843
 - Plus haut 52 sem. : 12.084
 - Plus bas 52 sem. : 6.848
@@ -45,6 +45,16 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 9.7% | 16.7% | 20.6% | -2.3% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,998 | 2,065 | 1,960 | 1,903 |
+| Résultat net | 609 | 656 | 585 | 1,670 |
+| Croissance du CA sur un an | 8.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-09
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Retail Banker International · Intesa gains Italian antitrust clearance for Monte Paschi takeover
@@ -56,13 +66,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Banca Monte Dei Paschi Di Siena Spa (BMPS) Comparaison des ... : Sep 17, 2026 · Banca Monte Dei Paschi Di Siena Spa (BMPS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/BMPS/concurrents)
-- Intesa launches $35 billion Monte dei Paschi bid to redraw ... : Jun 8, 2026 · Italy's top banking group Intesa Sanpaolo made a €30.6 billion ($35 billion) unsolicited cash-and-share bid on Monday to buy smaller rival Monte dei Paschi di Siena (MPS) to create the... (https://www.reuters.com/business/finance/intesa-launches-bid-acquire-all-shares-italys-mps-2026-06-08/)
+- Banca Monte dei Paschi di Siena S.p.A. : Comparaison ... : Comparaison sectorielle Banca Monte dei Paschi di Siena S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BMPS:BIT (https://www.zonebourse.com/cours/action/BANCA-MONTE-DEI-PASCHI-DI-32053194/secteur-notations/)
 - Banca Monte dei Paschi di Siena S.p.A. : Comparaison ... : Comparaison sectorielle Banca Monte dei Paschi di Siena S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BMPS:VIE (https://www.zonebourse.com/cours/action/BANCA-MONTE-DEI-PASCHI-DI-205826061/secteur-consensus/)
-- Banca Monte dei Paschi di Siena SpA (BIT:BMPS) Market Cap : 3 days ago · We've identified the following companies as similar to Banca Monte dei Paschi di Siena SpA because they operate in a related industry or sector. (https://www.investing.com/pro/BIT:BMPS/explorer/marketcap)
+- Banca Monte dei Paschi di Siena SpA (BIT:BMPS) Market Cap : Dec 19, 2026 · Banca Monte dei Paschi di Siena SpA (BIT:BMPS) Market Cap as of today is 32.578 B. Compare the current Market Cap against historical performance and benchmark the BMPS Market Cap against competitors. (https://www.investing.com/pro/BIT:BMPS/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Financial results - Banca MPS – ENG : Financial calendar Analyst coverage Pillar III Reports Voluntary Public Exchange Offer on Banca Generali Spa Voluntary Public Exchange Offer on Banco BPM Spa Business Plans & Capital Increases BMPS UK Pension Fund Issuance programmes & prospectuses M (https://www.gruppomps.it/en/investor-relations/financial-results/financial-results.html)
-- Annual Report as at 31 december 2024 - Banca Monte dei Paschi ... : Banca Monte dei Paschi di Siena operates in the different segments of banking and finance, from traditional banking including leasing and factoring products, to special purpose loans, assets under management, bancassurance and investment banking. (https://www.gruppomps.it/static/upload/ann/annual-report_31-12-2024.pdf)
-- Banca Monte dei Paschi di Siena S.p.A.: Financial Data ... : 13 hours ago · Banca Monte dei Paschi di Siena S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Banca Monte dei Paschi di Siena S.p.A. Stock  BMPS  IT0005508921 (https://www.marketscreener.com/quote/stock/BANCA-MONTE-DEI-PASCHI-DI-32053194/finances/)
-- Banca Monte dei Paschi di Siena S.p.A. Reports Earnings ... : Feb 10, 2026 · Banca Monte dei Paschi di Siena S.p.A. reported earnings results for the fourth quarter and full year ended December 31, 2025. For the fourth quarter, the company reported net income was EUR 1,384 million compared to EUR 385 million a  (https://www.marketscreener.com/news/banca-monte-dei-paschi-di-siena-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-ce7e5adcdb8efe27)
+- Risultati Finanziari - Banca Monte dei Paschi di Siena (MPS) : Risultati finanziari di Banca Monte dei Paschi di Siena - MPS - organizzati per anno di esercizio. (https://www.gruppomps.it/investor-relations/risultati-finanziari/risultati-finanziari.html)
+- Banca Monte dei Paschi di Siena SpA (BMPS) - Investing.com : Get the latest Monte dei Paschi earnings report, revenues and EPS as well as upcoming BMPS earnings dates. (https://www.investing.com/equities/b-m.-pashi-siena-earnings)
+- Banca Monte dei Paschi di Siena S.p.A.: Financial Data ... : 3 days ago · Banca Monte dei Paschi di Siena S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Banca Monte dei Paschi di Siena S.p.A. Stock  BMPS  IT0005508921 (https://www.marketscreener.com/quote/stock/BANCA-MONTE-DEI-PASCHI-DI-32053194/finances/)

@@ -1,6 +1,6 @@
 # Société BIC SA (BB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : France
 - Effectif : 11,000
 - Devise : EUR
-- Capitalisation : 2,543,330,048
-- PER (12 mois) : 21.609589
-- PER (prévu) : 12.499653
-- Cours / valeur comptable : 1.489859
+- Capitalisation : 2,547,360,768
+- PER (12 mois) : 21.868511
+- PER (prévu) : 12.519463
+- Cours / valeur comptable : 1.4922202
 - Marge nette : 5.7%
 - Marge opérationnelle : 13.4%
 - ROE : 6.9%
 - Dette / capitaux propres (%) : 19.419
 - Liquidité générale : 2.21
-- Rendement du dividende (%) : 3.85
+- Rendement du dividende (%) : 3.8
 - Bêta : -0.082
 - Plus haut 52 sem. : 69.5
-- Plus bas 52 sem. : 49.45
+- Plus bas 52 sem. : 49.7
 
 ## Activité (Yahoo Finance)
 
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 5.2% | 11.8% | 12.3% | 10.6% |
 | Croissance du CA | -4.8% | -2.9% | 1.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · Société BIC (ENXTPA:BB) Stock May Be Overvalued Given Its Earnings Premium
@@ -64,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Stratégie Concurrentielle de Bic  PDF  Business  Économie : Il décrit l'historique de Bic, ses chiffres clés, sa concurrence et analyse son secteur d'activité et les forces concurrentielles via le modèle des 5 forces de Porter. (https://fr.scribd.com/presentation/515921326/13936182)
-- Groupe BIC - BIC : Nov 16, 2026 · Voici tous les sites du Groupe, en fonction de ce que vous recherchez : Vous y trouverez l'histoire de BIC, nos offres d'emploi, les engagements de BIC, notamment en matière de développement durable, etc. Cliquez ci-dessous pour découv (https://corporate.bic.com/fr-fr/)
+- Bic (entreprise) — Wikipédia : BIC est un groupe français fondé le 25 octobre 1945 par Marcel Bich. Connu pour ses stylos, il commercialise également d'autres articles de papeterie, des rasoirs, des briquets, ainsi que du matériel sportif. Contrôlé par son premier actionnaire, la  (https://fr.wikipedia.org/wiki/Bic_(entreprise))
+- Stratégie Concurrentielle de Bic  PDF  Business  Économie : Le document présente Bic, une entreprise leader dans les stylos, briquets et rasoirs jetables. Il décrit l'historique de Bic, ses chiffres clés, sa concurrence et analyse son secteur d'activité et les forces concurrentielles via le modèle des 5 force (https://fr.scribd.com/presentation/515921326/13936182)
+- Société BIC SA: Business Model, SWOT Analysis, and ... : Feb 7, 2026 · Société BIC SA's competitive position in Household & Personal Products is defined by its $2.18B market capitalization and 48.8% gross margins. Key competitive advantages include brand recognition and operational scale in the Household & (https://pitchgrade.com/companies/bic)
 - Diagnostic stratégique de BIC  PDF  Économie : Le document présente une analyse stratégique de l'entreprise BIC. Il décrit les domaines d'activité, les facteurs clés de succès, une analyse SWOT-PESTEL ainsi qu'une présentation de la stratégie et de la structure de l'entreprise. (https://fr.scribd.com/presentation/609207692/bic-221024121337-b11dc0be)
-- BIC, leader dans les articles de papeterie et produits jetables : Forte de sa notoriété à l’échelle nationale, Bic part à la conquête des marchés étrangers en multipliant les fusions et en créant des filiales, implantées partout dans le monde. (https://www.lsa-conso.fr/bic-leader-dans-les-articles-de-papeterie-et-produits-jetables,137201/)
 
 ## Recherche web : résultats et perspectives
 
-- BIC : RÉSULTATS DE L’EXERCICE 2025 : February 24, 2026 - Chiffre d’affaires de 2 090 m€ sur l’année, soit -0,9 % à taux de change constants (-4,7 % à base comparable0F^1), dans un environnement… 
-- 1 Clichy, France – le 24 février 2026 RÉSULTATS DE L’EXERCICE 2025 Une année : February 24, 2026 - Chiffre d’affaires de 2 090 m€ sur l’année, soit -0,9 % à taux de change constants (-4,7 % à base comparable0F1), dans un environnement particulièrement difficile aux Etats-Unis. 
-- Société BIC (EPA BB) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Société BIC SA est de 2.09 Mrd (EUR), en diminution de -4.85%. 
-- Société BIC: Prévisions et Estimations des Analystes  BB  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 1 832; 2022: 2 234; 2023: 2 263; 2024: 2 197; 2025: 2 090; 2026: 2 055; 2027: 2 106; 2028: 2… 
+- Chiffres clés  BIC Investors : Chiffres clés  BIC Investors Chiffre d'affaires Résultat d'exploitation ajusté Résultat net & BPA ajusté Flux nets de trésorerie disponible (https://investors.bic.com/fr-fr/strategy-and-governance/chiffres-cles)
+- BIC Investors - Homepage : Bienvenue sur le site du Groupe BIC dédié aux investisseurs. Informations financières, résultats, publications, assemblées générales, retrouvez sur ce site toutes les informations utiles sur le Groupe BIC. (https://investors.bic.com/fr-fr)
+- Comptes et résultats BIC : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de BIC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bic-FR0000120966-comptes.html)
+- Société BIC (931440754) : Chiffre d'affaires, statuts ... : Jul 16, 2024 · BIC à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/bic-931440754)

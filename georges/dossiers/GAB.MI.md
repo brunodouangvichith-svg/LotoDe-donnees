@@ -1,6 +1,6 @@
 # Gabetti Property Solutions S.p.A. (GAB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 303
 - Devise : EUR
-- Capitalisation : 20,634,764
-- Cours / valeur comptable : 0.59894925
+- Capitalisation : 20,272,750
+- Cours / valeur comptable : 0.5884414
 - Marge nette : -1.4%
 - Marge opérationnelle : -18.1%
 - ROE : -4.2%
@@ -55,20 +55,23 @@ Ratios calculés :
 | ROE | 0.3% | 2.9% | 2.9% | 34.0% |
 | Croissance du CA | -35.8% | -24.6% | 25.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 12/2025 | 09/2025 | 06/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 91 | n/d | 55 |
+| Résultat opérationnel | n/d | -11 | 1 | -4 |
+| Résultat net | n/d | 2 | -0 | -0 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Top Gabetti Property Solutions Competitors & Lookalikes : Gabetti Property Solutions operates in a competitive market space. Our analysis identifies potential competitors based on business model similarity and market positioning. (https://markets.apistemic.com/companies/gabetti-property-solutions-e95exx)
-- Home - Gabetti Group : From strategic consultancy to technical management, and from network development to building redevelopment, the Gabetti Group’s Business Lines combine complementary areas of expertise to offer coordinated solutions and meet all the needs of the real  (https://www.gabettigroup.com/en/home/)
-- All Reports - Gabetti Group : Gabetti Property Solutions è Full Service Provider del Real Estate. Offre servizi immobiliari integrati per privati e professionisti. (https://www.gabettigroup.com/en/research-department/all-reports/)
-- Gabetti Property Solutions S.p.A. Stock (GAB) - Quote Borsa ...Gabetti Property Solutions (BIT:GAB) Company Profile ...G : Dec 31, 2010 · Gabetti Property Solutions SpA, also known as Gabetti Property Solutions, is an Italy-based company engaged in the real estate sector. The Company divides the activities into two main business lines: Agency and Technical Services. 1 da (https://www.marketscreener.com/quote/stock/GABETTI-PROPERTY-SOLUTION-16869849/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Gabetti Property Solutions 2026 filings — annual reports ... : All 59 regulatory filings released by Gabetti Property Solutions in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gabetti/2026/)
-- Investor Relations - Gabetti Group : Gabetti Group’s Financial Statements The last annual financial statements of Gabetti Property Solutions are available for downloading in PDF format. (https://www.gabettigroup.com/en/investor-relations/)
-- Gabetti Property Solutions S.p.A. Reports Earnings Results ... : Nov 11, 2026 · Gabetti Property Solutions SpA, also known as Gabetti Property Solutions, is an Italy-based company engaged in the real estate sector. The Company divides the activities into two main business lines: Agency and Technical Services. (https://www.marketscreener.com/news/gabetti-property-solutions-s-p-a-reports-earnings-results-for-the-third-quarter-and-nine-months-end-ce785edcde8cf122)
-- Résultats entreprise GABETTI PROPERTY, chiffre d'affaires (CA ... : Consultez les données financières de GABETTI PROPERTY GAB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gGAB/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

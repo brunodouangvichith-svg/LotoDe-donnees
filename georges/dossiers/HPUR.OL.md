@@ -1,6 +1,6 @@
 # Hexagon Purus ASA (HPUR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 599
 - Devise : NOK
-- Capitalisation : 85,268,736
-- PER (prévu) : -0.15928665
-- Cours / valeur comptable : -0.3812991
+- Capitalisation : 85,697,224
+- PER (prévu) : -0.16008708
+- Cours / valeur comptable : -0.3832152
 - Marge nette : -109.1%
 - Marge opérationnelle : -67.6%
 - ROE : -273.7%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | -325.0% | -55.1% | -37.4% | -26.2% |
 | Croissance du CA | -38.4% | 39.8% | 36.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 142 | 146 | 270 | 468 |
+| Résultat opérationnel | -124 | -147 | -57 | -442 |
+| Résultat net | -242 | -215 | -166 | -508 |
+| Croissance du CA sur un an | -42.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-09
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-07-16 · GuruFocus.com · Hexagon Purus ASA (HPURF) Q2 2026 Earnings Call Highlights: Navigating Challenges with ...
@@ -62,8 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Hexagon Purus ASA (HPURF) Stock Competitors & Similar Stocks ...Hexagon Purus ASA (EM) (HPURF) Peers & Similar Stocks .. : Hexagon Purus ASA (HPURF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Hexagon Purus ASA (EM) (HPURF) key stats comparison - compare peers by metrics: valua (https://seekingalpha.com/symbol/HPURF/peers/comparison)
+- Hexagon Purus ASA (EM) (HPURF) Peers & Similar Stocks ... - ADVFN : Hexagon Purus ASA (EM) (HPURF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/USOTC/HPURF/peers-comparison)
+- Hexagon Purus ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Hexagon Purus ASA (0AC1). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/HEXAGON-PURUS-ASA-209228698/finances-segments/)
+- Hexagon Purus ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Hexagon Purus ASA Energie renouvelable - Equipements et services - Autres (Energie) - Performances sectorielles HPUR: (https://www.zonebourse.com/cours/action/HEXAGON-PURUS-ASA-116485535/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports and presentations  Hexagon : Hexagon’s commitment to financial transparency is backed by comprehensive accounting policies and financial reporting structures within the company. (https://investors.hexagon.com/financial-information/reports-and-presentations)
+- Hexagon Purus ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Hexagon Purus is a provider of zero-emission mobility technology. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the reports. (https://financialfilings.com/companies/hexagon-purus-asa/)
+- Financial calendar - Hexagon Purus : Mar 25, 2026 · The interim results are presented at 8:30 a.m. CET. Hexagon Purus ASA reserves the right to change the dates. All presentations are broadcasted live and open to all interested parties. Two weeks before the presentation of the interim r (https://hexagonpurus.com/investors/financial-calendar)
+- Hexagon Purus ASA Annual report 2025 : The Chinese market remains strategically important for Hexagon Purus, representing the largest global market for hydrogen-related mobility and infrastructure solutions. The CIMC-Hexagon joint venture continues to adapt its operating model to current  (https://d2unncwr0d5wwb.cloudfront.net/purus/Hexagon-Purus-Annual-report-2025.pdf)

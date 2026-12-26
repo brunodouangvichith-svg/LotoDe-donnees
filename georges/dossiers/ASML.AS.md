@@ -1,6 +1,6 @@
 # ASML Holding N.V. (ASML.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Netherlands
 - Effectif : 44,681
 - Devise : EUR
-- Capitalisation : 483,313,844,224
-- PER (12 mois) : 35.849056
-- PER (prévu) : 22.007103
-- Cours / valeur comptable : 21.77348
+- Capitalisation : 490,174,283,776
+- PER (12 mois) : 36.35792
+- PER (prévu) : 22.319487
+- Cours / valeur comptable : 22.082546
 - Marge nette : 34.1%
 - Marge opérationnelle : 38.6%
 - ROE : 65.6%
 - Dette / capitaux propres (%) : 8.897
 - Liquidité générale : 1.487
-- Rendement du dividende (%) : 0.58
+- Rendement du dividende (%) : 0.59
 - Bêta : 1.367
 - Plus haut 52 sem. : 1741.0
-- Plus bas 52 sem. : 894.9
+- Plus bas 52 sem. : 899.5
 
 ## Activité (Yahoo Finance)
 
@@ -55,24 +55,35 @@ Ratios calculés :
 | ROE | 49.0% | 41.0% | 58.3% | 63.8% |
 | Croissance du CA | 15.6% | 2.6% | 30.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 11,662 | 9,326 | 8,767 | 9,718 |
+| Résultat opérationnel | 5,173 | 3,456 | 3,158 | 3,431 |
+| Résultat net | 4,960 | 2,918 | 2,757 | 2,840 |
+| Croissance du CA sur un an | 55.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-01-27
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · NY Post · Nasdaq tanks, Nvidia slides as new China chip export rules spook investors
-- 2026-12-22 · Yahoo Finance Video · Wall Street weighs the fallout from new AI chip restrictions
-- 2026-12-22 · Simply Wall St. · ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk
-- 2026-12-22 · Investing.com · ASML China export curbs outlook: scenarios, odds, and key triggers
-- 2026-12-22 · Bloomberg · Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies
+- 2026-12-26 · 24/7 Wall St. · Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”
+- 2026-12-25 · 24/7 Wall St. · Cramer Hates the Setup, Washington Wants Rules, and I’m Still Buying ASML on Red Days
+- 2026-12-25 · TIKR · Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen
+- 2026-12-25 · 24/7 Wall St. · “I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks
+- 2026-12-25 · TIKR · Applied Materials Is Up 16% in 2026 Despite a 60% Slide Since June: Take Profits, or Buy More?
 
 ## Recherche web : secteur et parts de marché
 
-- Top ASML (ASML) Competitors 2026  MarketBeat $ASML : 21 hours ago · Should you buy ASML stock or one of its competitors? ASML's main competitors and comparable companies include Applied Materials (AMAT), Lam Research (LRCX), KLA (KLAC), Teradyne (TER), and Qnity Electronics (Q). Companies are selected  (https://www.marketbeat.com/stocks/NASDAQ/ASML/competitors-and-alternatives/)
-- 13 ASML Competitors and Alternatives As of 2026 - RankRed : Apr 8, 2026 · Below, I’ve featured the top ASML competitors from a broader perspective (not just traditional market-share comparisons). This is not a typical winner-takes-all market; it is a deeply interconnected ecosystem, where companies compete, c (https://www.rankred.com/asml-competitors-alternatives/)
-- Asml Holding Nv Competitors: Market Share & Financial ... : 21 hours ago · A competitive positioning analysis and financial ratio benchmarking of Asml Holding Nv (ASML) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each peer's market capital (https://csimarket.com/stocks/ASML-Competitors)
-- Les marques concurrente de ASML : ASML, créée en 2000 (Pays-Bas), appartient à notre Top 50 Croissance Web Semi-conducteurs, a 34 marques sœurs et 392 marques concurrentes. ASML appartient à ASML Holding, cotée à la bourse de Amsterdam. L'ISIN, code boursier de la société, est NL0010 (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-asml-21063416100-nl0010273215/marques-concurrentes/)
+- Top ASML (ASML) Competitors 2026  MarketBeat $ASML : 1 day ago · Is ASML (NASDAQ:ASML) the best stock in the Semiconductors & Semiconductor Equipment industry? Compare ASML to competitors like AMAT and LRCX with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/ASML/competitors-and-alternatives/)
+- 13 ASML Competitors and Alternatives As of 2026 - RankRed : Apr 8, 2026 · I've featured the top ASML competitors from a broader perspective (not just traditional market-share comparisons). (https://www.rankred.com/asml-competitors-alternatives/)
+- Asml Holding Nv Competitors: Market Share & Financial ... : 3 days ago · Asml Holding Nv reported revenue growth of 15.58 % year on year in Q4 2025, above its competitors' combined revenue growth of 15.14 %. With a net margin of 9.04 %, Asml Holding Nv reported lower profitability than its competitors (27.01  (https://csimarket.com/stocks/ASML-Competitors)
+- ASML Holding NV (ASML) Comparaison des Concurrents Déclarés ... : ASML Holding NV (ASML) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/asml-holding-nv-ASML/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats ASML Holding : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'ASML Holding : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/asml-holding-NL0010273215-comptes.html)
-- Résultats de ASML Holding - Investing.com : Oct 13, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de ASML Holding (ASML). (https://fr.investing.com/equities/asml-holding-earnings)
+- Comptes et résultats ASML Holding : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'ASML Holding : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/asml-holding-NL0010273215-comptes.html)
+- ASML  ASML Holding N.V. Annual Income Statement  MarketWatch : 2 days ago · ASML Holding N.V. Annual stock financials by MarketWatch. View the latest ASML financial statements, income statements and financial ratios. (https://www.marketwatch.com/investing/stock/asml/financials)
+- ASML Holding N.V. (ASML) Income Statement - Yahoo Finance : Get the detailed quarterly/annual income statement for ASML Holding N.V. (ASML). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/ASML/financials/?fr=sycsrp_catchall)
 - ASML  The world's supplier to the semiconductor industry : ASML  The world's supplier to the semiconductor industry (https://investor.asml.com/annual-reports)
-- Financial overview  ASML - Supplying the semiconductor industry : View ASML's five-year financial overview, which gives you a look at the financial history of our R&D costs, net profit and more. (https://www.investor.asml.com/investor-resources/financial-overview)

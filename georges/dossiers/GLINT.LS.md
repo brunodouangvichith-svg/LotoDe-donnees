@@ -1,6 +1,6 @@
 # Glintt Global, S.A. (GLINT.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Portugal
 - Effectif : 1,255
 - Devise : EUR
-- Capitalisation : 103,050,992
-- PER (12 mois) : 11.849999
-- Cours / valeur comptable : 1.1779323
+- Capitalisation : 102,181,360
+- PER (12 mois) : 11.749999
+- Cours / valeur comptable : 1.167992
 - Marge nette : 6.0%
 - Marge opérationnelle : 10.0%
 - ROE : 11.1%
 - Dette / capitaux propres (%) : 42.598
 - Liquidité générale : 0.819
-- Rendement du dividende (%) : 5.65
+- Rendement du dividende (%) : 5.68
 - Bêta : 0.24
 - Plus haut 52 sem. : 1.57
 - Plus bas 52 sem. : 1.15
@@ -55,24 +55,30 @@ Ratios calculés :
 | ROE | 8.9% | 6.1% | 5.0% | 4.1% |
 | Croissance du CA | 13.9% | 1.8% | 6.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 37 | 39 | 37 | 37 |
+| Résultat opérationnel | n/d | 5 | 4 | 2 |
+| Résultat net | n/d | 2 | 2 | 2 |
+| Croissance du CA sur un an | 10.6% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Our People  Glintt Global : At Glintt Global, we value our visionaries who bring expertise in a variety of fields. Let us introduce you to our exceptional team that puts the citizen at the center of everything. (https://www.glinttglobal.com/en/our-people/)
-- Glintt Global SA, GLINT:LIS profile - FT.com - Financial Times : 4 days ago · Glintt Global SA (GLINT:LIS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GLINT:LIS)
-- Glintt Global, S.A. : Performances sectorielles - Services et ... : Sep 30, 2026 · Comparaison sectorielle Glintt Global, S.A. Services et conseil en informatique - Autres (Technologie) - Performances sectorielles GLINT:ELI (https://www.zonebourse.com/cours/action/GLINTT-GLOBAL-S-A-56940/secteur/)
-- Glintt Global  Empresa Tecnológica Global  we think tech : A Glintt Global é uma empresa tecnológica portuguesa, cotada na Euronext, com mais de 30 anos de experiência e 1.200 profissionais a impulsionar a transformação digital. (https://www.glinttglobal.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Información Financiera  Glintt Global : Consulte la información financiera de Glintt Global: informes anuales, resultados trimestrales y documentación ESEF. Glintt Global. we think tech (https://www.glinttglobal.com/es/informacion-financiera/)
 - Comptes et résultats Glintt : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Glintt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/glintt-PTPAD0AM0007-comptes.html)
+- Glintt Global (ELI:GLINT) Revenue - Stock Analysis : 2 days ago · Glintt Global had revenue of 37.34M EUR in the quarter ending September 30, 2026, with 10.61% growth. This brings the company's total for the last twelve months to 150.57M, up 12.71% year-over-year. In the year 2025, Glintt Global had an (https://stockanalysis.com/quote/eli/GLINT/revenue/)
 - Glintt Global (GLINT.LS) Annual Report, Segments & Filings : Nov 27, 2026 · Glintt Global (GLINT.LS) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/glint-ls/annual-report/)
-- Glintt Global, S.A. publie ses résultats annuels pour l ... : Apr 30, 2026 · Glintt Global, S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré des ventes s'levant à 39,43 ... (https://www.zonebourse.com/actualite-bourse/glintt-global-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bd8d88af320)

@@ -1,6 +1,6 @@
 # Class Editori Spa (CLE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 340
 - Devise : EUR
-- Capitalisation : 36,471,212
-- Cours / valeur comptable : 10.272727
+- Capitalisation : 37,116,720
+- Cours / valeur comptable : 10.454546
 - Marge nette : -2.9%
 - Marge opérationnelle : 2.5%
 - Rendement du dividende (%) : 0.0
@@ -52,20 +52,29 @@ Ratios calculés :
 | ROE | -151.2% | -33.8% | 9.2% | 158.8% |
 | Croissance du CA | -7.2% | 0.0% | 10.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 14 | 20 | 19 | 27 |
+| Résultat opérationnel | -1 | 0 | 1 | 5 |
+| Résultat net | -1 | -1 | -0 | 0 |
+| Croissance du CA sur un an | 8.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-01-27 · Simply Wall St. · Spotlight On 3 European Penny Stocks With Market Caps Over €4M
 
 ## Recherche web : secteur et parts de marché
 
-- Class Editori Spa (BIT:CLE) Market Cap & Net Worth : 1 day ago · Current and historical market capitalization for Class Editori Spa (BIT:CLE) stock, including annual, quarterly and daily history with a chart and statistics. (https://stockanalysis.com/quote/bit/CLE/market-cap/)
-- CLASS EDITORI SPAClass Editori Spa (CLE.MI) Stock Price, News, Quote & History ...Investor Relation: Quote - Class Edito : Find company research, competitor information, contact details & financial data for CLASS EDITORI SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. Find the latest Class Editori Spa (CLE.MI) stock quote, history, news and (https://www.dnb.com/business-directory/company-profiles.class_editori_spa.dcf4373618e69c18ba0475b826698e76.html)
+- Class Editori Spa (BIT:CLE) Market Cap & Net Worth : 3 days ago · Class Editori Spa has a market cap or net worth of €37.12 million as of December 24, 2026. It is the 31,249th most valuable company in the world and the 233rd biggest in Italy. (https://stockanalysis.com/quote/bit/CLE/market-cap/)
+- Investor Relation: Quote - Class EditoriClass Editori Spa (CLE.MI) Stock Price, News, Quote & History ...Class Editori S : Class Editori S.p.A. has adopted from 1 february 2017 as it method of disclosure of regulated information the system known as "1Info" (www.1info.it), which is managed by Computershare S.p.A.(based in Milan), and authorised by Consob with resolution n (https://www.classeditori.it/en/investor-relation)
 - Class Editori Spa (CLE.MI) Stock Price, News, Quote & History ... : Find the latest Class Editori Spa (CLE.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/CLE.MI/?fr=sycsrp_catchall)
-- Class Editori Spa (BIT:CLE) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Class Editori Spa (BIT:CLE) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/CLE/financials/)
+- Class Editori Spa, CLE:MIL profile - FT.com - Financial Times : 3 days ago · Class Editori Spa (CLE:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CLE:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- Class Editori Spa (BIT:CLE) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Class Editori Spa (BIT:CLE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CLE/revenue/)
-- Investor Relation: Final Year Report - Class EditoriRésultats entreprise CLASS EDITORI, chiffre d'affaires (CA ...Class  : Class Editori S.p.A. has adopted from 1 february 2017 as it method of disclosure of regulated information the system known as "1Info" (www.1info.it), which is managed by Computershare S.p.A.(based in Milan), and authorised by Consob with resolution n (https://www.classeditori.it/en/investor-relation/final-year-reports)
-- Résultats entreprise CLASS EDITORI, chiffre d'affaires (CA ... : Consultez les données financières de CLASS EDITORI CLE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gCLE/)
-- Class Editori Spa (BIT:CLE) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Class Editori Spa (BIT:CLE) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/CLE/financials/)
+- Investor Relation: Final Year Report - Class Editori : The shares of Class Editori (Ticker: CLE) have been quoted on the Milan Stock Exchange since 30 November 1998. Please, click on the above links to get more information about Class Editori's stock performance and its economic and financial results. Cl (https://www.classeditori.it/en/investor-relation/final-year-reports)
+- Résultats entreprise CLASS EDITORI, chiffre d'affaires (CA ... : Consultez les données financières de CLASS EDITORI CLE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCLE/)
+- Class Editori Spa (BIT:CLE) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Class Editori Spa (BIT:CLE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CLE/revenue/)
+- Class Editori Annual Report 2025 - financialfilings.com : Apr 30, 2026 · Class Editori (CLE · IT0005117848) Annual Report 2025, published April 30, 2026. "Relazione finanziaria annuale consolidata e d'esercizio 2025" (https://financialfilings.com/filings/class-editori/annual-report/2026/39233609/)

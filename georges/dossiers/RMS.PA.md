@@ -1,6 +1,6 @@
 # Hermès International Société en commandite par actions (RMS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 27,107
 - Devise : EUR
-- Capitalisation : 123,452,080,128
-- PER (12 mois) : 27.511627
-- PER (prévu) : 24.685232
-- Cours / valeur comptable : 6.513672
+- Capitalisation : 125,956,603,904
+- PER (12 mois) : 28.326683
+- PER (prévu) : 25.466902
+- Cours / valeur comptable : 6.6458173
 - Marge nette : 28.0%
 - Marge opérationnelle : 41.8%
 - ROE : 25.5%
 - Dette / capitaux propres (%) : 11.984
 - Liquidité générale : 4.537
-- Rendement du dividende (%) : 1.55
+- Rendement du dividende (%) : 1.49
 - Bêta : 1.134
 - Plus haut 52 sem. : 2300.0
 - Plus bas 52 sem. : 1154.5
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 24.0% | 26.6% | 28.4% | 27.1% |
 | Croissance du CA | 5.5% | 13.0% | 15.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-21 · Yahoo Finance · Why Stacy London says the Birkin bag isn't the status symbol it used to be
@@ -66,14 +72,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hermès International — Wikipédia : Hermès International, utilisant comme appellation commerciale Hermès Paris ou simplement Hermès, est une entreprise française du secteur du luxe fondée à Paris en 1837, par Thierry Hermès. (https://fr.wikipedia.org/wiki/Hermès_International)
-- Hermès financial information  Hermès Finance : Dec 11, 2026 · All of the current events and financial communications can be found on the Hermès house's financial site. (https://finance.hermes.com/en/)
-- Profil société Hermès International, activité, actionnaires ...Hermès International: Shareholders Board Members Managers : Consultez le profil de la société Hermès International. Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques ... Jan 27, 2010 · Hermès International: Company profile, business summ (https://www.boursier.com/actions/societe/profil/hermes-international-FR0000052292,FR.html)
-- Hermès International: Shareholders Board Members Managers and ... : Jan 27, 2010 · Hermès International: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: RMS ... (https://www.marketscreener.com/quote/stock/HERMES-INTERNATIONAL-4657/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
+- Hermès financial information  Hermès Finance : 2 days ago · Retrouvez toutes les actualités et communications financières sur le site finance de la maison Hermès. (https://finance.hermes.com/)
 - Hermès - CP Résultats annuels 2024 : HERMES INTERNATIONAL, Société en Commandite par Actions au capital de 53 840 400,12 €, Immatriculée sous le n° 572 076 396 RCS PARIS, dont le siège social est fixé au 24, rue du Faubourg Saint-Honoré 75008 PARIS (https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-02/1739473955/hermes_20250214_cp_resultatsannuels2024_vf.pdf)
-- Hermès financial information  Hermès Finance : Nov 12, 2026 · Retrouvez toutes les actualités et communications financières sur le site finance de la maison Hermès. (https://finance.hermes.com/)
-- Hermès financial information  Hermès Finance : Dec 11, 2026 · All of the current events and financial communications can be found on the Hermès house's financial site. (https://finance.hermes.com/en/)
+- Hermès International : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Hermès International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-comptes.html)
 - Rapport D'activité 2024 - Hermès : Apr 10, 2025 · HERMÈS INTERNATIONAL SOCIÉTÉ EN COMMANDITE PAR ACTIONS AU CAPITAL DE 53 840 400, 12 EUROS 572076396 RCS PARIS SIÈGE SOCIAL : 24, RUE DU FAUBOURG-SAINT-HONORÉ 75008 PARIS +33 (o)1 40 17 44 37 (https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-04/1744266882/hermes_20250410_rapportdactivite2024-fr.pdf?VersionId=UZILOleHtfTkt2fb7Ksx5sYCtDUYmGjE)

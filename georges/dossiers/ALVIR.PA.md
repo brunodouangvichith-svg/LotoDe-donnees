@@ -1,6 +1,6 @@
 # Virtualware 2007 S.A. (ALVIR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,13 +8,13 @@
 - Industrie : Software - Infrastructure
 - Pays : Spain
 - Devise : EUR
-- Capitalisation : 20,217,930
-- PER (12 mois) : 112.0
+- Capitalisation : 17,239,396
+- PER (12 mois) : 95.5
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Rendement du dividende (%) : 0.0
 - Plus haut 52 sem. : 7.5
-- Plus bas 52 sem. : 4.0
+- Plus bas 52 sem. : 3.82
 
 ## Activité (Yahoo Finance)
 
@@ -49,20 +49,24 @@ Ratios calculés :
 | ROE | -12.0% | 12.2% | -0.5% | 42.0% |
 | Croissance du CA | 2.8% | -7.7% | 41.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- VIRTUALWARE 2007, S.A. & subsidiaries : When it is expected that part of the expenditure necessary to liquidate the provision will be reimbursed by a third party, the reimbursement is recognised as a separate asset, provided that its receipt is practically certain. (https://virtualwareco.com/downloads/ir/reports/25/1stHalf_2025_Results.pdf)
-- Virtualware 2007 SA, ALVIR:PAR profile - FT.com : 4 days ago · Virtualware 2007 SA (ALVIR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALVIR:PAR)
-- Investor Relations - Virtualware : Virtualware investor information: financial reports, results, analyst coverage, shareholder meetings and key news for investors. (https://virtualwareco.com/investors/)
-- Virtualware 2007 - Multiples.vc - Public Comps and Valuation ... : Virtualware 2007 SA is engaged in building business applications globally. Virtualware is considered one of the world’s experts in 3D-driven enterprise software as a service. (https://multiples.vc/public-comps/virtualware-2007-valuation-multiples)
+- VIRTUALWARE 2007, S.A. & subsidiaries : The consolidated semestral accounts attached were obtained from the accounting records of VIRTUALWARE 2007, S.A. and the Investee companies, which are detailed in Note 1, and are presented in accordance with the applicable regulatory framework for fi (https://virtualwareco.com/downloads/ir/reports/25/1stHalf_2025_Results.pdf)
+- Virtualware 2007 SA, ALVIR:PAR profile - FT.com : 2 days ago · Virtualware 2007 SA (ALVIR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALVIR:PAR)
+- Virtualware 2007 SA (ALVIR) Comparaison des Pairs et Actions ... : Oct 26, 2026 · Virtualware 2007 SA (ALVIR) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/EURONEXT/virtualware-2007-ALVIR/comparaison-des-pairs)
+- Virtualware 2007 (EPA:ALVIR) Company Profile & DescriptionVirtualware: Shareholders Board Members Managers and Company . : 2 days ago · Virtualware 2007 S.A. develops industrial virtual reality platforms for nuclear, medical, educational, and defense industries in Spain and internationally. The company was founded in 2004 and is headquartered in Basauri, Spain. 2 days ag (https://stockanalysis.com/quote/epa/ALVIR/company/)
 
 ## Recherche web : résultats et perspectives
 
 - VIRTUALWARE 2007, S.A. & subsidiaries : The consolidated semestral accounts attached were obtained from the accounting records of VIRTUALWARE 2007, S.A. and the Investee companies, which are detailed in Note 1, and are presented in accordance with the applicable regulatory framework for fi (https://virtualwareco.com/downloads/ir/reports/25/1stHalf_2025_Results.pdf)
 - Virtualware 2007 S.A. (ALVIR) Annual Reports & Filings : Virtualware 2007 S.A. annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/virtualware-2007-sa/)
 - Investor Relations - Virtualware : Virtualware investor information: financial reports, results, analyst coverage, shareholder meetings and key news for investors. (https://virtualwareco.com/investors/)
-- Virtualware 2007 SA (ALVIR) Chiffre d'affaires - Investing.com : Consulter tendances, graphiques du Chiffre d'affaires de Virtualware 2007 SA et plus. (https://fr.investing.com/pro/XPAR:MLVIR/explorer/total_rev)
+- Virtualware 2007 SA, ALVIR:PAR profile - FT.com : 2 days ago · Virtualware 2007 SA (ALVIR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALVIR:PAR)

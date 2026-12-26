@@ -1,6 +1,6 @@
 # Airbus SE (AIR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 171,027
 - Devise : EUR
-- Capitalisation : 163,667,869,696
-- PER (12 mois) : 26.589743
-- PER (prévu) : 24.423706
-- Cours / valeur comptable : 6.120341
+- Capitalisation : 165,877,481,472
+- PER (12 mois) : 26.948717
+- PER (prévu) : 24.753437
+- Cours / valeur comptable : 6.2029686
 - Marge nette : 8.0%
 - Marge opérationnelle : 8.8%
 - ROE : 23.5%
 - Dette / capitaux propres (%) : 51.538
 - Liquidité générale : 1.154
-- Rendement du dividende (%) : 1.63
+- Rendement du dividende (%) : 1.52
 - Bêta : 0.853
 - Plus haut 52 sem. : 221.3
 - Plus bas 52 sem. : 157.42
@@ -55,24 +55,35 @@ Ratios calculés :
 | ROE | 20.0% | 21.6% | 21.4% | 32.8% |
 | Croissance du CA | 6.1% | 5.8% | 11.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 17,469 | 20,525 | 12,651 | 25,984 |
+| Résultat opérationnel | 1,644 | 2,331 | 187 | 2,056 |
+| Résultat net | 1,344 | 1,657 | 586 | 2,580 |
+| Croissance du CA sur un an | -2.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch
+- 2026-12-23 · Simply Wall St. · Airbus (ENXTPA:AIR) Has The Market Looking Closer, But What Is Behind It?
 - 2026-12-22 · WSJ · How JetBlue’s $3.8B Bet on Spirit Airlines Backfired
 - 2026-12-22 · Zacks · UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel
 - 2026-12-21 · Investing.com · Jefferies sees growing opportunities in defense space as Europe advances satellite
-- 2026-12-19 · Investing.com · Why 2027 is what really matters for Airbus stock
-- 2026-12-19 · 24/7 Wall St. · Boeing and Airbus Can’t Build Planes Without These Dividend Growers. Retirees Should Look at Them for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Airbus SE Competitive Landscape: 3 Rivals, 2025 Outlook – Pestel-analysis.com : September 9, 2026 - Airbus SE led 2024 deliveries, held 8,600+ backlog, and faces Boeing, COMAC, and Embraer as 2025 supply chains and SAF rules reshape demand. 
 - Airbus SE: Business Model, SWOT Analysis, and Competitors 2026 - PitchGrade : October 7, 2025 - Airbus SE competes in the Aerospace & Defense sector against companies including Honeywell (HON), Caterpillar (CAT), 3M (MMM). 
-- Airbus (EADSY) & Its Rivals Financial Review - Daily Political : 4 days ago - Airbus is trading at a higher price-to-earnings ratio than its rivals, indicating that it is currently more expensive than other… 
-- Airbus in the Evtol Aircraft Market:Company Profile & Analysis : 1 month ago - Airbus SE, together with its subsidiaries, engages in the design, manufacture, and delivery of aeronautics and aerospace products… 
+- Airbus SE Competitive Landscape: 3 Rivals, 2025 Outlook – Pestel-analysis.com : September 9, 2026 - Airbus SE led 2024 deliveries, held 8,600+ backlog, and faces Boeing, COMAC, and Embraer as 2025 supply chains and SAF rules reshape demand. 
+- Airbus in the Evtol Aircraft Market:Company Profile & Analysis : November 23, 2026 - Airbus SE, together with its subsidiaries, engages in the design, manufacture, and delivery of aeronautics and aerospace products… 
+- Airbus SE : Comparaison Sectorielle de la Valorisation (Fabrication d'avions commerciaux) : Comparaison sectorielle Airbus SE Fabrication d'avions commerciaux (Valeurs industrielles) - Performances sectorielles AIR:BME 
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results  Airbus : Access Airbus' financial results, including reports, presentations, webcasts, and consensus data. Stay updated on our performance and guidance. (https://www.airbus.com/en/investors/financial-results)
-- Annual Reports  Airbus : Access Airbus' comprehensive annual reports, financial statements, and registration documents. Stay informed about our performance and milestones. (https://www.airbus.com/en/investors/annual-reports)
-- Comptes et résultats Airbus : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Airbus : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/airbus-NL0000235190-comptes.html)
-- Airbus SE: Financial Data Forecasts Estimates and ... : 5 hours ago · Airbus SE: Forcasts, revenue, earnings, analysts expectations, ratios for Airbus SE Stock  AIR  NL0000235190 (https://www.marketscreener.com/quote/stock/AIRBUS-SE-4637/finances/)
+- 19/02/2026: Résultats 2025 Airbus - UNSA AIRBUS : February 26, 2026 - Chiffre d’affaires : 73,4 milliards d’euros (+6 % par rapport à 2024). 
+- Airbus SE: Agenda Calendrier Financier et Publications de Résultats  AIR  NL0000235190  Zonebourse : Airbus SE: Agenda, historique des publications de résultats et attentes des analystes pour la société Airbus SE  Euronext Paris 
+- Airbus : Le chiffre d’affaires consolidé progresse de 11 % en glissement annuel à 65,4 milliards 
+- Airbus plombé par ses perspectives malgré une année record en 2025  Zonebourse : February 19, 2026 - De son côté, le chiffre d'affaires consolidé s'établit à 73,4 milliards d'euros, en hausse de 6% par rapport à 2024, dont 14,2… 

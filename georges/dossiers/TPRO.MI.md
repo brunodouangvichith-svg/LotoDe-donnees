@@ -1,6 +1,6 @@
 # Technoprobe S.p.A. (TPRO.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,238
 - Devise : EUR
-- Capitalisation : 12,607,888,384
-- PER (12 mois) : 61.531254
-- PER (prévu) : 22.160946
-- Cours / valeur comptable : 9.077917
+- Capitalisation : 12,620,693,504
+- PER (12 mois) : 61.59375
+- PER (prévu) : 22.183455
+- Cours / valeur comptable : 9.087137
 - Marge nette : 26.9%
 - Marge opérationnelle : 30.4%
 - ROE : 15.8%
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 7.9% | 5.2% | 11.9% | 20.1% |
 | Croissance du CA | 15.7% | 32.7% | -25.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · Investing.com · Global chip stocks tumble after U.S. House passes sweeping export-control bill
@@ -67,13 +73,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse Technoprobe S.p.A de la part de marché pour mai 2026 : Voir les performances de Technoprobe S.p.A en mai 2026, analyser l'état des actions et la situation financière de Technoprobe S.p.A, découvrir les principaux concurrents de Technoprobe S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/technoprobe.com/)
-- Technoprobe SPA (PK) (THNBY) Publicly Disclosed ... - ADVFN : Technoprobe SPA (PK) (THNBY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/THNBY/competitors)
-- Technoprobe Spa (TPRO) Publicly Disclosed Competitors ... - ADVFN : Technoprobe Spa (TPRO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/TPRO/competitors)
+- Technoprobe Spa (TPRO) Publicly Disclosed Competitors ... - ADVFN : Technoprobe Spa (TPRO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/TPRO/competitors)
 - Technoprobe S.p.A. (THNBY) Stock Competitors & Similar Stocks ... : Technoprobe S.p.A. (THNBY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/THNBY/peers/comparison)
+- Technoprobe S.p.A. : Performances sectorielles - Semi ... : Sep 18, 2026 · Comparaison sectorielle Technoprobe S.p.A. Semi-conducteurs - Autres (Technologie) - Performances sectorielles TPRO:BIT (https://www.zonebourse.com/cours/action/TECHNOPROBE-S-P-A-133432182/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Statements - Technoprobe : Aug 5, 2026 · © Technoprobe S.p.A. Via Cavalieri di Vittorio Veneto, 2 23870 Cernusco Lombardone, LC (Italy) P.Iva 02272540135 (https://www.technoprobe.com/investors/investor-relations/financial-statements)
-- Annual Financial Report - technoprobe.com : However, the partnership established with the leading manufacturers in the market allows the Technoprobe Group to have a privileged perspective of the technological trends, thus allowing it to correctly address the investments in R&D. (https://technoprobe.com/wp-content/uploads/2026/04/Technoprobe-SpA-Annual-Financial-Report-31.12.2025.pdf)
-- Technoprobe S.p.A. publie ses résultats annuels pour l ... : Mar 18, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 628,38 millions d'euros, contre 543,15 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/technoprobe-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ededa8bff22)
-- Technoprobe France : chiffre d'affaires, santé financière, bilans : Analyse financière et comptes expliqués de Technoprobe France Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2025, et ce qui a changé depuis 2021 (https://www.lescomptes.com/entreprise/technoprobe-france-433916384)
+- Financial Statements - Technoprobe : Aug 5, 2026 · Fascicolo Technoprobe SpA consolidato aggregato 2019-2020 Fascicolo Technoprobe SpA consolidato al 30.09.2021 (https://www.technoprobe.com/investors/investor-relations/financial-statements)
+- Annual Financial Report - technoprobe.com : we hereby present for your review this integrated annual report. As authorized by article 40, paragraph 2 bis, of Legislative Decree no. 127 of April 9, 1991, the parent company Technoprobe S.p.A. (hereafter the “Company”, “Parent” or “Technoprobe” a (https://technoprobe.com/wp-content/uploads/2026/04/Technoprobe-SpA-Annual-Financial-Report-31.12.2025.pdf)
+- Technoprobe S.p.A. publie ses résultats annuels pour l ... : Mar 18, 2026 · Technoprobe S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 628,38 ... (https://www.zonebourse.com/actualite-bourse/technoprobe-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ededa8bff22)
+- Technoprobe France : chiffre d'affaires, santé financière, bilans : Chiffre d'affaires 2025 de Technoprobe France à Rousset (13790) : 11,3 M€ (+7,2 %), résultat net 316 k€, trésorerie 5,48 M€. Comptes annuels 2015-2025. (https://www.lescomptes.com/entreprise/technoprobe-france-433916384)

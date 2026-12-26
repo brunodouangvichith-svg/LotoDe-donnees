@@ -1,6 +1,6 @@
 # Neurosoft Software Production S.A. (NRST.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,17 +54,24 @@ Ratios calculés :
 | ROE | 12.5% | 20.2% | 19.3% | 23.9% |
 | Croissance du CA | -8.4% | 39.0% | 18.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Neurosoft  Similarweb : Voir les performances de Neurosoft en avril 2026, analyser l'état des actions et la situation financière de Neurosoft, découvrir les principaux concurrents de Neurosoft, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/neurosoft.gr/)
+- Meilleures alternatives et concurrents de 10 Neurosoft en ... : Les meilleures alternatives à Neurosoft en Décembre 2026 : CoastaletSHIetGrowth Molecules, Customer Success. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/neurosoft/competitors/alternatives)
+- About Neurosoft (NRST) - Investing.comTop Neurosoft Competitors and Alternatives  Craft.coNeurosoft Software Production  : This page offers an in-depth profile of Neurosoft Software Production SA, including a general overview of the company's business and key management. Neurosoft's main competitors include Logo Yazilim, JIDE Software, Infostar Business Solutions and Bit (https://www.investing.com/equities/neurosoft-software-production-sa-company-profile)
+- Top Neurosoft Competitors and Alternatives  Craft.co : Neurosoft's main competitors include Logo Yazilim, JIDE Software, Infostar Business Solutions and Bitbox. Compare Neurosoft to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/neurosoft-s-a/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports  Neurosoft : Welcome to Neurosoft’s Investor Relations. Here, we provide our stakeholders with transparent, timely and accurate information about our business performance, strategy and growth potential. (https://neurosoft.gr/investor-relations/financial-reports/)
-- Neurosoft Software Production S.A. Annual Reports & Filings : Using FinancialFilings, summarise the latest annual report of Neurosoft Software Production S.A. (ISIN GRS802003004) and list what it has filed in the last 90 days. (https://financialfilings.com/companies/neurosoft-software-production-sa/)
-- Résultats entreprise NEUROSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de NEUROSOFT NRST MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gNRST/)
-- Résultats entreprise NEUROSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de NEUROSOFT GRS802003004 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPGRS802003004/)
+- Financial reports  Neurosoft : Investor Relations Welcome to Neurosoft’s Investor Relations. Here, we provide our stakeholders with transparent, timely and accurate information about our business performance, strategy and growth potential. Explore our financial reports, corporate  (https://neurosoft.gr/investor-relations/financial-reports/)
+- BIT:NRST Financials  Neurosoft - Investing.com : Explore the BIT:NRST financials. Find the Neurosoft financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/neurosoft-software-production-sa-financial-summary)
+- Neurosoft (NRST) Financial Summary - Investing.com Canada : This page provides a brief financial summary of Neurosoft Software Production SA as well as the most significant critical numbers from each of its financial reports. (https://ca.investing.com/equities/neurosoft-software-production-sa-financial-summary)
+- Neurosoft Income Statement - Investing.com : Analyze the Neurosoft Software Production SA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/neurosoft-software-production-sa-income-statement)

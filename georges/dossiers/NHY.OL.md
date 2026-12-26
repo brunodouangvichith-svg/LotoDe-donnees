@@ -1,6 +1,6 @@
 # Norsk Hydro ASA (NHY.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 32,171
 - Devise : NOK
-- Capitalisation : 130,808,922,112
-- PER (12 mois) : 10.100151
-- PER (prévu) : 9.081581
-- Cours / valeur comptable : 1.2306554
+- Capitalisation : 131,084,058,624
+- PER (12 mois) : 10.121395
+- PER (prévu) : 9.179778
+- Cours / valeur comptable : 1.233244
 - Marge nette : 6.3%
 - Marge opérationnelle : 21.7%
 - ROE : 12.0%
 - Dette / capitaux propres (%) : 30.842
 - Liquidité générale : 2.025
-- Rendement du dividende (%) : 4.58
+- Rendement du dividende (%) : 4.5
 - Bêta : 0.781
 - Plus haut 52 sem. : 120.4
 - Plus bas 52 sem. : 62.44
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 6.7% | 5.7% | 3.6% | 23.6% |
 | Croissance du CA | 2.1% | 5.2% | -9.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 52,128 | 56,490 | 50,388 | 47,215 |
+| Résultat opérationnel | 11,501 | 14,709 | 9,106 | 5,023 |
+| Résultat net | 5,378 | 5,694 | 4,236 | -2,363 |
+| Croissance du CA sur un an | 3.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Proactive · JP Morgan upgrades Rio Tinto as miners offer value after 30% correction
@@ -68,13 +79,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Norsk Hydro - Wikipedia : Norsk Hydro ASA (often referred to as just Hydro) is a Norwegian aluminium and renewable energy company, headquartered in Oslo. It is one of the largest aluminium companies worldwide. 3 (https://en.wikipedia.org/wiki/Norsk_Hydro)
-- Norsk Hydro ASA (NHYDY) Stock Competitors & Similar Stocks ...Norsk Hydro ASA (NHYDY) Competitors 2026 - GuruFocusNorsk  : Norsk Hydro ASA (NHYDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Norsk Hydro ASA (NHYDY) to competitors with price, technicals, performance, and (https://seekingalpha.com/symbol/NHYDY/peers/comparison)
 - Norsk Hydro ASA (NHYDY) Competitors 2026 - GuruFocus : Compare Norsk Hydro ASA (NHYDY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/NHYDY/analysis)
 - Norsk Hydro ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Norsk Hydro ASA Aluminium- Autres (Matériaux de base) - Performances sectorielles NOH1: (https://www.zonebourse.com/cours/action/NORSK-HYDRO-ASA-50910696/secteur-notations/)
+- Norsk Hydro ASA (NHYDY) Stock Competitors & Similar Stocks ...Norsk Hydro ASA (QX) (NHYDY) Publicly Disclosed ... - ADVF : Norsk Hydro ASA (NHYDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Norsk Hydro ASA (QX) (NHYDY) key stats comparison - compare competitors by market cap,  (https://seekingalpha.com/symbol/NHYDY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Hydro : Hydro's annual reports are available online here. (https://www.hydro.com/en/global/investors/reports-and-presentations/annual-reports/)
-- Annual Report 2025  Hydro : Jun 30, 2026 · Integrated Annual Report 2025: Increasing resilience to reach 2030 ambitions 2025 was another year marked by geopolitical instability. Hydro’s geographic diversification and integrated value chain strengthens the resilience in navigati (https://www.hydro.com/en/global/investors/reports-and-presentations/annual-reports/annual-report-2025/)
-- Norsk Hydro ASA (OSL:NHY) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for Norsk Hydro ASA (OSL:NHY) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NHY/revenue/)
-- Résultats entreprise NORSK HYDRO, chiffre d'affaires (CA) et ... : Consultez les données financières de NORSK HYDRO NHYKF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kNHYKF/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

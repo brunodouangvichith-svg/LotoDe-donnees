@@ -1,6 +1,6 @@
 # Synergie SE (SDG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 5,700
 - Devise : EUR
-- Capitalisation : 627,392,000
-- PER (12 mois) : 12.694063
-- PER (prévu) : 9.669565
-- Cours / valeur comptable : 0.8323353
+- Capitalisation : 613,851,200
+- PER (12 mois) : 11.929825
+- PER (prévu) : 9.46087
+- Cours / valeur comptable : 0.8143712
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.5%
 - ROE : 6.9%
 - Dette / capitaux propres (%) : 17.643
 - Liquidité générale : 1.587
-- Rendement du dividende (%) : 2.1
+- Rendement du dividende (%) : 2.21
 - Bêta : 0.867
 - Plus haut 52 sem. : 33.9
 - Plus bas 52 sem. : 24.6
@@ -56,24 +56,27 @@ Ratios calculés :
 | ROE | 7.2% | 8.8% | 11.4% | 13.8% |
 | Croissance du CA | 1.8% | 2.5% | 6.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-31
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse Sectorielle & Concurrentielle : la synergie gagnante ... : Si l’analyse sectorielle seule est pertinente pour comprendre son entourage, sa combinaison avec l'analyse concurrentielle transforme la vision en une compréhension totale du marché. L'une définit le terrain, l'autre observe les mouvements des acteur (https://www.iesegconseil.fr/la-synergie-strategique-entre-lanalyse-sectorielle-et-lanalyse-concurrentielle)
-- Mapping concurrentiel, méthode complète et exemples concrets ...Pourquoi les concurrents se regroupent au même endroitPo : Aussi appelé carte perceptuelle, le mapping concurrentiel a pour but d’effectuer des recherches pour identifier vos concurrents (directs et indirects), connaître leurs forces et faiblesses, et les comparer aux vôtres. Vos concurrents directs commerci (https://asana.com/fr/resources/competitive-analysis-example)
 - Pourquoi les concurrents se regroupent au même endroit : Aug 7, 2026 · S’installer près de ses concurrents : le modèle de Hotelling, quand le regroupement attire des clients, quand il les partage, et comment le mesurer. (https://www.urban-metrics.io/blog/pourquoi-regrouper-concurrents-synergie-commerciale/)
-- Pourquoi le secteur business exige une synergie parfaite ... : Dans le secteur business, la vitesse d’exécution ne suffit plus lorsque les offres se ressemblent et que les clients comparent tout. La synergie entre l’ analyse concurrentielle et le positionnement marché donne alors une lecture plus nette des marge (https://www.emuviews.com/analyse-concurrentielle-positionnement-2/)
+- Analyse du secteur comment comparer et comparer une ... : Aug 25, 2026 · Informations sur la part de marché : l'analyse de la part de marché des concurrents fournit un aperçu de la dynamique du secteur. Qui domine le marché et existe-t-il des opportunités pour vous de gagner des parts ? (https://fastercapital.com/fr/contenu/Analyse-du-secteur---comment-comparer-et-comparer-une-entreprise-a-ses-pairs-et-a-ses-concurrents.html)
+- La synergie : concept utile ou fausse justification ?  Cairn ... : Jun 6, 2017 · A condition que ce marché soit concurrentiel, Chang montre que la synergie générée par la fusion peut être mesurée par la prime d’acquisition augmentée de la différence entre coût de remplacement et valeur de marché de la firme absorbée (https://shs.cairn.info/revue-questions-de-management-2017-1-page-103?lang=fr)
 
 ## Recherche web : résultats et perspectives
 
-- SYNERGIE - RAPPORT FINANCIER ANNUEL 2025 : La filiale enregistre un Chiffre d’affaires de 844,3 M€ en hausse de +2,0 % par rapport à 2024, confirmant sa capacité à gagner des parts de marché grâce à un maillage territorial dense et au développement continu de ses offres. (https://www.synergie.com/system/files/RAPPORT_FINANCIER_ANNUEL_2025_Site.pdf)
-- Comptes et résultats Synergie : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Synergie : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/synergie-FR0000032658-comptes.html)
-- Résultats entreprise SYNERGIE, chiffre d'affaires (CA) et ... : Consultez les données financières de SYNERGIE SDG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSDG/)
-- Chiffre d'affaires et résultat Synergie, comptes détaillés ... : Consultez les comptes détaillés de la société Synergie. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/synergie-FR0000032658,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

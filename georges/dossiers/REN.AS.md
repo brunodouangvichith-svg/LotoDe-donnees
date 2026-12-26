@@ -1,6 +1,6 @@
 # RELX PLC (REN.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : United Kingdom
 - Effectif : 37,000
 - Devise : EUR
-- Capitalisation : 68,947,910,656
-- PER (12 mois) : 27.638887
-- PER (prévu) : 20.966349
-- Cours / valeur comptable : 47.149292
+- Capitalisation : 69,155,799,040
+- PER (12 mois) : 27.72222
+- PER (prévu) : 20.863493
+- Cours / valeur comptable : 47.29145
 - Marge nette : 23.3%
 - Marge opérationnelle : 31.7%
 - ROE : 131.9%
 - Dette / capitaux propres (%) : 709.641
 - Liquidité générale : 0.449
-- Rendement du dividende (%) : 2.08
+- Rendement du dividende (%) : 2.0
 - Bêta : 0.259
-- Plus haut 52 sem. : 40.2
+- Plus haut 52 sem. : 40.24
 - Plus bas 52 sem. : 23.08
 
 ## Activité (Yahoo Finance)
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 87.3% | 55.6% | 51.5% | 43.3% |
 | Croissance du CA | 1.7% | 3.0% | 7.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-18 · Simply Wall St. · RELX (LSE:REL) Stock Trades Below Fair Value After AI Optimism
@@ -67,11 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Relx Plc Competitors: Market Share & Financial Comparison ... : 3 days ago · Relx Plc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Relx Plc (RELX) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each pee (https://csimarket.com/stocks/RELX-Competitors)
-- RELX PLC (RELX) Stock Competitors & Similar Stocks Comparison ...Top Relx (REL) Competitors 2026  MarketBeatRELX PLC (RE : RELX PLC (RELX) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 1 day ago · Is Relx (LON:REL) the best stock in the Professional Services industry? Compare REL (https://seekingalpha.com/symbol/RELX/peers/comparison)
-- Top Relx (REL) Competitors 2026  MarketBeat : 1 day ago · Is Relx (LON:REL) the best stock in the Professional Services industry? Compare REL to competitors like PPHC and J with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/REL/competitors-and-alternatives/)
+- RELX PLC (RELX) Stock Competitors & Similar Stocks Comparison ...Top Relx (RELX) Competitors 2026  MarketBeat $RELXRelx  : RELX PLC (RELX) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Is Relx (NYSE:RELX) the best stock in the Professional Services industry? Compare  (https://seekingalpha.com/symbol/RELX/peers/comparison)
+- Top Relx (RELX) Competitors 2026  MarketBeat $RELX : 2 days ago · Is Relx (NYSE:RELX) the best stock in the Professional Services industry? Compare RELX to competitors like TRI and VRSK with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/RELX/competitors-and-alternatives/)
+- Relx Plc Competitors: Market Share & Financial Comparison ... : Dec 19, 2026 · Relx Plc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Relx Plc (RELX) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each p (https://csimarket.com/stocks/RELX-Competitors)
 - RELX PLC (RELX) Competitors 2026 - GuruFocus : Compare RELX PLC (RELX) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/RELX/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Reports – RELX - Information-based analytics and ... : 2024 Hard copies of the Annual Report, Form 20-F and, in respect of the financial year 2021 onwards, the Netherlands Annual Report, are available free of charge on request from the Company’s registered office, 1-3 Strand, London WC2N 5JR or from comp (https://www.relx.com/investors/annual-reports/2024)
+- Key financial data – RELX - Information-based analytics and ... : Key financial data RELX uses adjusted and underlying figures as additional performance measures. Adjusted figures primarily exclude the amortisation of acquired intangible assets and other items related to acquisitions and disposals, and the associat (https://www.relx.com/investors/key-financial-data)
+- Comptes et résultats RELX : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de RELX : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/relx-GB00B2B0DG97-comptes.html)
+- Résultats entreprise RELX, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de RELX REL LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uREL.L/)

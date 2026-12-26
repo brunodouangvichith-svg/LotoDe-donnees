@@ -1,6 +1,6 @@
 # Veolia Environnement SA (VIE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 203,100
 - Devise : EUR
-- Capitalisation : 26,073,774,080
-- PER (12 mois) : 20.709301
-- PER (prévu) : 13.625062
-- Cours / valeur comptable : 3.6555827
+- Capitalisation : 26,395,854,848
+- PER (12 mois) : 20.724138
+- PER (prévu) : 13.793367
+- Cours / valeur comptable : 3.700739
 - Marge nette : 2.8%
 - Marge opérationnelle : 7.9%
 - ROE : 13.4%
 - Dette / capitaux propres (%) : 250.259
 - Liquidité générale : 0.818
-- Rendement du dividende (%) : 4.21
+- Rendement du dividende (%) : 4.16
 - Bêta : 0.953
 - Plus haut 52 sem. : 37.66
 - Plus bas 52 sem. : 28.78
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 11.2% | 8.5% | 7.6% | 5.8% |
 | Croissance du CA | -0.7% | -1.5% | 5.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-08 · Simply Wall St. · Europe’s Water Crunch Is Creating Long Term Demand for Veolia Stock
@@ -71,4 +77,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025 du Groupe  Veolia : Feb 26, 2026 · Veolia Environnement (Paris Euronext : VIE, Fortune 500, SBF 120) a réalisé, en 2025, un chiffre d’affaires consolidé de 44,4 milliards d’euros. (https://www.veolia.com/fr/nos-medias/nos-communiques-presse/resultats-annuels-2025)
+- Publications financières - Veolia : Retrouvez toutes les publications financières de Veolia Commentaires sur les résultats - Comptes consolidés au 30 septembre 2026 (https://www.veolia.com/fr/groupe/finance/analystes-investisseurs/presentations-groupe-resultats)
+- Comptes et résultats Veolia : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Veolia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/veolia-environ-FR0000124141-comptes.html)
+- Résultats et chiffres clés  Veolia : VIGIE SA S1 2019 : CROISSANCE ORGANIQUE EN LIGNE AVEC NOS ATTENTES CONFIRMATION DES OBJECTIFS 2019 (507.71 Ko) VIGIE SA 9M 2019 : BONNE PERFORMANCE RELÈVEMENT DE L’OBJECTIF DE CROISSANCE DU CHIFFRE D’AFFAIRES ANNUEL EN HAUT DE NOTRE INTERVALLE CIBLE  (https://www.vigie-sa.veolia.com/fr/resultats-chiffres-cles)

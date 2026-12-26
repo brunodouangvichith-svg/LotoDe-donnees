@@ -1,6 +1,6 @@
 # Solocal Group S.A. (LOCAL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,248
 - Devise : EUR
-- Capitalisation : 133,778,808
-- PER (12 mois) : 5.485294
-- PER (prévu) : 6.3535867
-- Cours / valeur comptable : -155.41667
+- Capitalisation : 133,061,496
+- PER (12 mois) : 5.4558825
+- PER (prévu) : 6.319519
+- Cours / valeur comptable : -154.58333
 - Marge nette : 7.9%
 - Marge opérationnelle : 10.8%
 - Liquidité générale : 0.612
@@ -54,20 +54,21 @@ Ratios calculés :
 | ROE | -79.3% | -347.9% | 16.5% | 1.4% |
 | Croissance du CA | -3.0% | -7.0% | -10.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de solocalgroup.com - Top sites comme ... : Les 10 sites les plus performants comme solocalgroup.com en juillet 2023 sont classés par leur affinité avec solocalgroup.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/solocalgroup.com/competitors/)
+- Solocal — Wikipédia : Solocal (jusqu'en 2013 Pages Jaunes Groupe puis SoLocal Group) est une entreprise française spécialisée dans la publicité, la communication et le marketing numérique pour les entreprises locales. Solocal est cotée à la Bourse de Paris. L'entreprise,  (https://fr.wikipedia.org/wiki/Solocal)
+- Concurrents de solocalgroup.com - Top sites comme ... : Les 10 concurrents solocalgroup.com les plus visités Les 10 sites les plus performants comme solocalgroup.com en juillet 2023 sont classés par leur affinité avec solocalgroup.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauche (https://www.similarweb.com/fr/website/solocalgroup.com/competitors/)
 - Les marques concurrente de SOLOCAL GROUP : La marque SOLOCAL GROUP, fondée en 2013 (France), a 26 marques sœurs et 842 marques concurrentes. La marque SOLOCAL GROUP est détenue par SOLOCAL GROUP, société cotée à Paris. L'ISIN, code boursier de la société, est FR00140006O9. SOLOCAL GROUP appar (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-solocal-group-21202135800-fr00140006o9/marques-concurrentes/)
-- Solocal Group Peers & Key Competitors - GlobalData : Discover information and data insights on Solocal Group's key competitors and market peers. Solocal Group peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/solocal-group/competitors/)
-- Chiffres Clés - solocal.com : Votre établissement est-il bien visible sur internet ? Evaluez votre présence (audit gratuit) Investisseurs & Actionnaires Derniers communiqués, dates clés... Accédez aux informations. Nous rejoindre Avec Solocal, vivez la digital & human experience  (https://www.solocal.com/investisseurs-et-actionnaires/chiffres-cles-et-brochure/chiffres-cles)
+- Solocal Group Peers & Key Competitors - GlobalData : Solocal Group peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/solocal-group/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Publications financières - solocal.com : Dec 31, 2021 · Bilan semestriel du contrat de liquidité de Solocal Group contracté avec Natixis Oddo BHF 29 juillet (https://www.solocal.com/investisseurs-et-actionnaires/documentation-finance)
-- Comptes et résultats Solocal Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Solocal Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/solocal-group-FR001400SA10-comptes.html)
-- Résultats annuels 2025 - solocal.com : Votre établissement est-il bien visible sur internet ? Evaluez votre présence (audit gratuit) Investisseurs & Actionnaires Derniers communiqués, dates clés... Accédez aux informations. Nous rejoindre Avec Solocal, vivez la digital & human experience  (https://www.solocal.com/investisseurs-et-actionnaires/resultats-annuels-2025)
-- Société SOLOCAL GROUP : Chiffre d'affaires, statuts, extrait ... : SOLOCAL GROUP à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/solocal-group-552028425)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

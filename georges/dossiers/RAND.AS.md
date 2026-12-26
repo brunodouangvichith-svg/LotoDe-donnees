@@ -1,6 +1,6 @@
 # Randstad N.V. (RAND.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 38,000
 - Devise : EUR
-- Capitalisation : 7,484,724,736
-- PER (12 mois) : 22.103628
-- PER (prévu) : 14.595993
-- Cours / valeur comptable : 1.8597959
+- Capitalisation : 7,551,396,352
+- PER (12 mois) : 22.30052
+- PER (prévu) : 14.726009
+- Cours / valeur comptable : 1.8763624
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.4%
 - ROE : 8.8%
 - Dette / capitaux propres (%) : 45.896
 - Liquidité générale : 1.217
-- Rendement du dividende (%) : 3.84
+- Rendement du dividende (%) : 3.76
 - Bêta : 0.931
 - Plus haut 52 sem. : 43.66
 - Plus bas 52 sem. : 21.3
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 7.5% | 3.0% | 13.3% | 18.9% |
 | Croissance du CA | -4.3% | -5.1% | -7.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 6,115 | 5,897 | 5,513 | 5,817 |
+| Résultat opérationnel | 177 | 145 | 105 | 129 |
+| Résultat net | 110 | 84 | 64 | 90 |
+| Croissance du CA sur un an | 5.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · Randstad (ENXTAM:RAND) Stock May Be 37% Undervalued On Cash Flow
@@ -67,14 +78,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Randstad NV (RAND) Publicly Disclosed Competitors ... - ADVFN : Randstad NV (RAND) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/RAND/competitors)
-- Analyse Randstad NV de la part de marché pour janvier 2026 : Consultez les performances de Randstad NV pendant janvier 2026, analysez l'état des actions Randstad NV et la situation financière, découvrez les principaux concurrents de Randstad NV, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/randstad.nl/)
-- Analyse Randstad NV de la part de marché pour mars 2026 : Voir les performances de Randstad NV en mars 2026, analyser l'état des actions et la situation financière de Randstad NV, découvrir les principaux concurrents de Randstad NV, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/randstad.be/)
-- Randstad NV (RAND) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Randstad NV (RAND) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/randstad-nv-RAND/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Randstad : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Randstad : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/randstad-nv-NL0000379121-comptes.html)
-- Randstad - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Randstad de 2000 à 2025 Randstad N.V. est un groupe néerlandais de services en ressources humaines basé à Diemen, aux Pays-Bas. Il est surtout connu pour l'intérim et le recrutement en CDI. Il fournit aussi des profils en informatiqu (https://companiesmarketcap.com/fr/randstad/rapports-annuels/)
-- Randstad - Annual Reports - CompaniesMarketCap.com : Randstad Annual Reports from 2000 to 2025 Randstad N.V. is a Dutch human resources services company headquartered in Diemen, Netherlands. It is best known for temporary staffing and permanent recruitment. It also provides IT and engineering talent, r (https://companiesmarketcap.com/randstad/annual-reports/)
-- Randstad Annual Report 2025 - Page 1 - view.publitas.com : Read Randstad's Annual Report 2025. Explore our key figures, strategy, and governance, and see how we create value for our talent, clients, and investors. (https://view.publitas.com/randstad/annual-report-2025/page/1)
+- Randstad N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Randstad N.V. is a global leader in the human resources (HR) services industry, operating as a partner for talent acquisition and management. Investor relations documents and filings, free to read, in your AI assistant and by API, plus (https://financialfilings.com/companies/randstad-nv/)
+- Randstad N.V. 2026 filings — annual reports & disclosures : All 23 regulatory filings released by Randstad N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/randstad-nv/2026/)
+- RAND.NL  Randstad N.V. Annual Income Statement - WSJ : Randstad N.V. annual income statement. View RAND.NL financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NL/XAMS/RAND/financials/annual/income-statement)

@@ -1,6 +1,6 @@
 # Telenor ASA (TEL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 9,819
 - Devise : NOK
-- Capitalisation : 187,091,845,120
-- PER (12 mois) : 8.166765
-- PER (prévu) : 15.038281
-- Cours / valeur comptable : 2.6367543
+- Capitalisation : 188,988,489,728
+- PER (12 mois) : 8.249557
+- PER (prévu) : 15.190733
+- Cours / valeur comptable : 2.6634846
 - Marge nette : 25.0%
 - Marge opérationnelle : 23.7%
 - ROE : 32.9%
 - Dette / capitaux propres (%) : 110.07
 - Liquidité générale : 1.323
-- Rendement du dividende (%) : 7.05
+- Rendement du dividende (%) : 6.95
 - Bêta : 0.27
 - Plus haut 52 sem. : 178.7
 - Plus bas 52 sem. : 121.0
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 10.0% | 24.2% | 21.3% | 74.7% |
 | Croissance du CA | 1.4% | -6.2% | 4.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 18,593 | 18,135 | 18,197 | 19,844 |
+| Résultat opérationnel | 4,975 | 4,130 | 4,115 | 4,470 |
+| Résultat net | 9,845 | 2,524 | 8,206 | -761 |
+| Croissance du CA sur un an | -2.9% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-03
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · Telenor (OB:TEL) Stock Looks Below Fair Value Today
@@ -71,4 +82,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Report 2025 - Telenor Group : Telenor’s Annual Report for 2025 covers financial statements, sustainability reporting, an overview of 2025 performance and the company’s strategy. (https://www.telenor.com/investors/reports-and-information/annual/annual-report-2025/)
+- Reports and information - Telenor Group : Here you will find an overview of Telenor’s financial reporting, key figures and useful information. (https://www.telenor.com/investors/reports-and-information/)
+- Telenor ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Telenor ASA is an international telecommunications company providing a comprehensive suite of communication services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from (https://financialfilings.com/companies/telenor-asa/)
+- Key figures - Telenor Group : Key figures from the most recent quarter for Telenor Group. (https://www.telenor.com/investors/company-overview/key-figures/)

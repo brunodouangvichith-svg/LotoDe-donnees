@@ -1,6 +1,6 @@
 # Höegh Autoliners ASA (HAUTO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Norway
 - Effectif : 1,763
 - Devise : NOK
-- Capitalisation : 33,197,352,960
-- PER (12 mois) : 9.00108
-- PER (prévu) : 7.686032
-- Cours / valeur comptable : 2.4011593
+- Capitalisation : 33,217,267,712
+- PER (12 mois) : 9.006479
+- PER (prévu) : 7.690643
+- Cours / valeur comptable : 2.4025998
 - Marge nette : 24.6%
 - Marge opérationnelle : 27.0%
 - ROE : 27.3%
 - Dette / capitaux propres (%) : 61.597
 - Liquidité générale : 2.492
-- Rendement du dividende (%) : 9.39
+- Rendement du dividende (%) : 9.2
 - Bêta : 0.284
 - Plus haut 52 sem. : 195.9
-- Plus bas 52 sem. : 94.35
+- Plus bas 52 sem. : 95.5
 
 ## Activité (Yahoo Finance)
 
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 40.3% | 52.6% | 41.8% | 28.1% |
 | Croissance du CA | 4.0% | -5.2% | 13.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 394 | 376 | 360 | 358 |
+| Résultat opérationnel | 84 | 90 | 113 | 115 |
+| Résultat net | 73 | 86 | 103 | 105 |
+| Croissance du CA sur un an | 6.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-23 · Simply Wall St. · 3 Shipping Stocks That Could Benefit If Lower Oil Prices Hold
@@ -73,5 +84,5 @@ Ratios calculés :
 
 - Hoegh Autoliners ASA 2026 filings — annual reports ... : All 83 regulatory filings released by Hoegh Autoliners ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hoegh-autoliners-asa/2026/)
 - Höegh Autoliners ASA – Annual report 2024 : Apr 25, 2025 · Oslo, 25 April 2025: Höegh Autoliners ASA ("Höegh Autoliners" or the "Company", ticker code “HAUTO”) today publishes the integrated annual report for 2024. Please find the report attached in PDF and European Single Electronic Format (E (https://www.hoeghautoliners.com/investors/ir-news/h-egh-autoliners-asa-annual-report-2024-644389)
-- Hoegh Autoliners Annual Report 2025 - Höegh Autoliners ASA ... : Apr 16, 2026 · Hoegh Autoliners ASA (HAUTO · NO0011082075) Annual Report 2025 (PDF), published April 16, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), business conduct (ESRS G1). (https://financialfilings.com/filings/hoegh-autoliners-asa/annual-report/2026/34640502/)
-- Höegh Autoliners ASA : résultats, chiffre d'affaires et PER : Consultez les données financières de Höegh Autoliners ASA : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/hoegf-hoegh-autoliners-asa/finances)
+- Hoegh Autoliners ASA Investor Relations — Annual Reports ... : Hoegh Autoliners ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/hoegh-autoliners-asa/)
+- Hoegh_Autoliners_Financial_Results_2025_02 : CORPORATE INFORMATION Höegh Autoliners ASA (the “Company”) is a public limited liability company domiciled in Norway. The Company is listed on the Oslo Stock Exchange. The address of the Company’s registered office is Drammensveien 134, N-0277 Oslo,  (https://annualreport2025.hoeghautoliners.com/wp-content/uploads/2026/04/Hoegh_Autoliners_Financial_Results_2025_09.pdf)

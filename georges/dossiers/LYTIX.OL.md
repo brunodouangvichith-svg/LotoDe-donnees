@@ -1,6 +1,6 @@
 # Lytix Biopharma ASA (LYTIX.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 14
 - Devise : NOK
-- Capitalisation : 760,151,872
-- PER (prévu) : -6.3823533
-- Cours / valeur comptable : 9.591161
+- Capitalisation : 751,394,304
+- PER (prévu) : -6.3088236
+- Cours / valeur comptable : 9.480663
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -137.0%
@@ -52,6 +52,17 @@ Ratios calculés :
 | ROE | -97.1% | -87.4% | -171.3% | -41.5% |
 | Croissance du CA | -100.0% | 179.0% | -63.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 0 | 0 | 0 |
+| Résultat opérationnel | -27 | -27 | -21 | -24 |
+| Résultat net | -27 | -26 | -19 | -23 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -62,4 +73,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Lytix Biopharma  Oncolytic Immunotherapy : Lytix Biopharma is developing first-in-class oncolytic molecule therapies that kill cancer with direct and abscopal tumor effects. Redefining the standard of care in the neoadjuvant setting. (https://www.lytixbiopharma.com/investors/reports-and-presentations/financial-reports)
+- Lytix Biopharma ASA (OSL:LYTIX) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Lytix Biopharma ASA (OSL:LYTIX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/LYTIX/revenue/)
+- Lytix Biopharma AS 2026 filings — annual reports & disclosures : All 98 regulatory filings released by Lytix Biopharma AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lytix-biopharma-as/2026/)
+- OL:LYTIX Financials  Lytix Biopharma AS - Investing.com : OL:LYTIX Financials Explore the OL:LYTIX financials. Find the Lytix Biopharma AS financial statements for a comprehensive overview of the company’s financial health. (https://www.investing.com/equities/lytix-biopharma-as-financial-summary)

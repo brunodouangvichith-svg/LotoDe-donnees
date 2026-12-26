@@ -1,6 +1,6 @@
 # TXT e-solutions S.p.A. (TXT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 3,630
 - Devise : EUR
-- Capitalisation : 631,552,704
-- PER (12 mois) : 94.528305
-- PER (prévu) : 14.788008
-- Cours / valeur comptable : 3.8402576
+- Capitalisation : 632,813,312
+- PER (12 mois) : 94.71699
+- PER (prévu) : 14.817526
+- Cours / valeur comptable : 3.847923
 - Marge nette : 3.4%
 - Marge opérationnelle : 10.7%
 - ROE : 10.1%
 - Dette / capitaux propres (%) : 149.89
 - Liquidité générale : 1.512
-- Rendement du dividende (%) : 0.69
+- Rendement du dividende (%) : 0.7
 - Bêta : 0.453
 - Plus haut 52 sem. : 55.8
 - Plus bas 52 sem. : 23.25
@@ -57,17 +57,29 @@ Ratios calculés :
 | ROE | 13.7% | 10.6% | 13.6% | 11.0% |
 | Croissance du CA | 29.5% | 35.7% | 48.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 115 | 119 | 109 | 113 |
+| Résultat opérationnel | 13 | -0 | 11 | 19 |
+| Résultat net | 8 | -7 | 5 | 9 |
+| Croissance du CA sur un an | 24.2% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- TXT e-solutions S.p.A. Company & People  TXT  Barron's : Dec 16, 2026 · About TXT e-solutions S.p.A. TXT e-solutions SpA engages in the provision of software products and solutions. It operates through the following divisions: TXT Retail and TXT Next. (https://www.barrons.com/market-data/stocks/txt/company-people?countrycode=it)
+- TXT e-solutions S.p.A. (TXT.MI) Stock Price, News, Quote ... : Find the latest TXT e-solutions S.p.A. (TXT.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/TXT.MI/?fr=sycsrp_catchall)
+- TXT e-solutions S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle TXT e-solutions S.p.A. Logiciels - Autres (Technologie) - Performances sectorielles TXTm: (https://www.zonebourse.com/cours/action/TXT-E-SOLUTIONS-S-P-A-111960438/secteur-notations/)
+- Financial Reports - TXT Group : TXT e-solutions S.p.A. publishes quarterly, half-yearly and annual financial reports, and regularly transmits its information through the SDIR eMarket, managed by BIt Market Services SpA part of the London Stock Exchange group, based in Piazza degli  (https://www.txtgroup.com/investors/financial-reports/)
 
 ## Recherche web : résultats et perspectives
 

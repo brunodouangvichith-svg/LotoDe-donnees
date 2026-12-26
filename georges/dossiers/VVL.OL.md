@@ -1,6 +1,6 @@
 # Voss Veksel- og Landmandsbank ASA (VVL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 27
 - Devise : NOK
-- Capitalisation : 1,039,199,616
-- PER (12 mois) : 13.870776
-- PER (prévu) : 10.835842
-- Cours / valeur comptable : 1.2699653
+- Capitalisation : 1,043,640,640
+- PER (12 mois) : 13.930053
+- PER (prévu) : 10.882149
+- Cours / valeur comptable : 1.2753925
 - Marge nette : 43.3%
 - Marge opérationnelle : 56.0%
 - ROE : 9.9%
-- Rendement du dividende (%) : 4.08
+- Rendement du dividende (%) : 3.99
 - Bêta : 0.295
 - Plus haut 52 sem. : 530.0
 - Plus bas 52 sem. : 384.0
@@ -44,13 +44,19 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.5% | 11.6% | 10.7% | 7.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 19 | 24 | 16 | 22 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 

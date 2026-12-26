@@ -1,6 +1,6 @@
 # Theon International Plc (THEON.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Cyprus
 - Effectif : 767
 - Devise : EUR
-- Capitalisation : 3,452,824,064
-- PER (12 mois) : 26.80723
-- PER (prévu) : 25.284092
-- Cours / valeur comptable : 7.2076454
+- Capitalisation : 3,460,583,168
+- PER (12 mois) : 26.86747
+- PER (prévu) : 25.340908
+- Cours / valeur comptable : 7.223842
 - Marge nette : 27.0%
 - Marge opérationnelle : 24.4%
 - ROE : 32.5%
@@ -20,7 +20,7 @@
 - Liquidité générale : 3.103
 - Rendement du dividende (%) : 0.7
 - Bêta : 1.07
-- Plus haut 52 sem. : 44.5
+- Plus haut 52 sem. : 44.62
 - Plus bas 52 sem. : 24.84
 
 ## Activité (Yahoo Finance)
@@ -57,18 +57,30 @@ Ratios calculés :
 | ROE | n/d | 30.0% | 46.7% | 46.7% |
 | Croissance du CA | 25.8% | 61.1% | 53.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-19
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · Simply Wall St. · Why Saab Stock And European Defence Shares Are Back In Focus
 - 2026-12-04 · Simply Wall St. · Safran (ENXTPA:SAF) Could Be 17% Undervalued Following Theon Deal
 - 2026-12-03 · Simply Wall St. · Safran (ENXTPA:SAF) Stock Looks Near Fair Value On Cash Flow
 - 2026-12-03 · Simply Wall St. · Theon International (ENXTAM:THEON) Stock Looks Reasonable With A €47 Bid In View
 - 2026-12-03 · Simply Wall St. · Safran (ENXTPA:SAF) Enters Advanced Talks for Night Vision Equipment Stake
-- 2026-12-03 · AFP · Safran confirms deal to buy Greek night vision specialist Theon
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Theon International Plc (TNIPF) Stock Competitors & Similar ...Theon International Plc (THEON) Comparaison des Concurren : Theon International Plc (TNIPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sep 17, 2026 · Theon International Plc (THEON) comparaison des indicateurs - co (https://seekingalpha.com/symbol/TNIPF/peers/comparison)
+- Theon International Plc (THEON) Comparaison des Concurrents ... : Sep 17, 2026 · Theon International Plc (THEON) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/theon-THEON/concurrents)
+- Theon International Plc : Comparaison Sectorielle de la ... : Sep 14, 2026 · Comparaison sectorielle Theon International Plc Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles THEON:AMS (https://www.zonebourse.com/cours/action/THEON-INTERNATIONAL-PLC-164990265/secteur-valorisation/)
+- Secteur Theon International Plc - Zonebourse.com : Oct 7, 2026 · Comparaison sectorielle Theon International Plc Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles THEON:AMS (https://www.zonebourse.com/cours/action/THEON-INTERNATIONAL-PLC-164990265/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results - theon.com : May 12, 2026 · Press Release THEON Announces Q3 2026 / 9M 2026 Trading Update Download November 9, 2026 (https://theon.com/en/investors/financial-overview/reports-presentations)
+- Theon International : comptes, chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Theon International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/theon-internat-CY0200751713-comptes.html)
+- THEON Publication of 2025 Annual Report & Corporate Updates : 20 April 2026 – Theon International Plc (THEON) is pleased to publish its 2025 Annual Report in respect of the 12 months ended 31 December 2025. To access the report, click here. (https://theon.com/en/news/2026/theon-publication-of-2025-annual-report-corporate-updates)
+- Theon International Income Statement - Investing.com : Analyze the Theon International Plc income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/theon-international-as-income-statement)

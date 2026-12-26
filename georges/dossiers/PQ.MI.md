@@ -1,6 +1,6 @@
 # Piquadro S.p.A. (PQ.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 1,005
 - Devise : EUR
-- Capitalisation : 105,968,128
-- PER (12 mois) : 10.181818
-- PER (prévu) : 10.181818
-- Cours / valeur comptable : 1.5135134
+- Capitalisation : 105,021,984
+- PER (12 mois) : 10.090909
+- PER (prévu) : 10.090909
+- Cours / valeur comptable : 1.5
 - Marge nette : 5.5%
 - Marge opérationnelle : 5.2%
 - ROE : 14.6%
 - Dette / capitaux propres (%) : 108.235
 - Liquidité générale : 1.16
-- Rendement du dividende (%) : 6.73
+- Rendement du dividende (%) : 6.67
 - Bêta : 0.342
 - Plus haut 52 sem. : 3.1
 - Plus bas 52 sem. : 2.12
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 17.2% | 16.8% | 16.3% | 10.6% |
 | Croissance du CA | -1.7% | -1.0% | 4.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-28 · Simply Wall St. · European Dividend Stocks To Enhance Your Portfolio
@@ -63,9 +67,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse Piquadro S.p.A de la part de marché pour avril 2026 : Consultez les performances de Piquadro S.p.A pendant avril 2026, analysez l'état des actions Piquadro S.p.A et la situation financière, découvrez les principaux concurrents de Piquadro S.p.A, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/piquadro.com/)
-- PIQUADRO S.p.A. Competitors  Companies like PIQUADRO S.p.A. : View PIQUADRO S.p.A.'s top competitors like Briggs & Riley, DELSEY PARIS, and Fendi. (https://rocketreach.co/piquadro-spa-competitors_b5c33a1df42e0f68)
+- Piquadro SpA (PQ) Peers & Similar Stocks Comparison  ADVFN : Piquadro SpA (PQ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/PQ/peers-comparison)
 - Piquadro SpA (0HPP) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Piquadro SpA (0HPP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HPP/concurrents)
-- Concurrents de piquadro.com - Top sites comme piquadro.com ... : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/piquadro.com/competitors/)
+- PIQUADRO S.p.A. Competitors  Companies like PIQUADRO S.p.A. : View PIQUADRO S.p.A.'s top competitors like Briggs & Riley, DELSEY PARIS, and Fendi. (https://rocketreach.co/piquadro-spa-competitors_b5c33a1df42e0f68)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # Kongsberg Automotive ASA (KOA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 4,195
 - Devise : NOK
-- Capitalisation : 1,987,711,488
-- PER (12 mois) : 9.26087
-- PER (prévu) : 9.151096
-- Cours / valeur comptable : 0.8295994
+- Capitalisation : 1,973,713,408
+- PER (12 mois) : 9.195652
+- PER (prévu) : 9.086652
+- Cours / valeur comptable : 0.8237571
 - Marge nette : 2.7%
 - Marge opérationnelle : 4.3%
 - ROE : 10.3%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 0.1% | -9.1% | -27.8% | 9.6% |
 | Croissance du CA | -9.6% | -10.9% | -2.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 185 | 194 | 180 | 168 |
+| Résultat opérationnel | 9 | 10 | 5 | 8 |
+| Résultat net | 6 | 5 | 5 | 3 |
+| Croissance du CA sur un an | 13.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-23 · Simply Wall St. · Kongsberg Automotive (OB:KOA) Q3 Results Reinforce A Profit Recovery Story
@@ -68,13 +79,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Kongsberg Automotive ASA : Comparaison Sectorielle (Pièces ... : Comparaison sectorielle Kongsberg Automotive ASA Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles 0HW0:LON (https://www.zonebourse.com/cours/action/KONGSBERG-AUTOMOTIVE-ASA-4005180/secteur-consensus/)
-- Les marques concurrente de KONGSBERG AUTOMOTIVE : La marque KONGSBERG AUTOMOTIVE, fondée en 2002 (Norvège), a 13 marques sœurs et 2259 marques concurrentes. KONGSBERG AUTOMOTIVE appartient à Kongsberg Auto, cotée à la bourse de Francfort. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-kongsberg-automotive-20286368600-no0003033102/marques-concurrentes/)
 - Kongsberg Automotive ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Kongsberg Automotive ASA Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles KOAo: (https://www.zonebourse.com/cours/action/KONGSBERG-AUTOMOTIVE-ASA-111964222/secteur-valorisation/)
+- Top Kongsberg Automotive Alternatives, Competitors - CB Insights : Kongsberg Automotive 's alternatives and competitors See how Kongsberg Automotive compares to similar products. Kongsberg Automotive 's top competitors include ZF, Comfort Motion Global, and Schaeffler Group. (https://www.cbinsights.com/company/kongsberg-automotive/alternatives-competitors)
 - Kongsberg Automotive ASA (0HW0) Comparaison des Concurrents ... : Oct 8, 2026 · Kongsberg Automotive ASA (0HW0) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HW0/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Kongsberg Automotive ASA: Annual Report 2025 : Mar 26, 2026 · The Annual Report 2025 is attached to this release and is available on KA’s website. Kongsberg Automotive provides cutting-edge technology to the global vehicle industry. We drive the global transition to sustainable mobility by puttin (http://www.kongsbergautomotive.com/media-news/press-releases/2026/kongsberg-automotive-asa-annual-report-2025/)
-- Investor relations - KongsbergAutomotive.Web : Dec 11, 2026 · December 11, 2026 KOA01 – Exercise of Call Option December 10, 2026 Kongsberg Automotive signs new five-year bank financing with DNB and Danske Bank, improving credit terms October 22, 2026 Kongsberg Automotive’s transformation continu (http://www.kongsbergautomotive.com/investor-relations/)
-- Kongsberg Automotive ASA - Rapports annuels : Rapports annuels Kongsberg Automotive ASA de 2007 à 2025 (https://companiesmarketcap.com/fr/kongsberg-automotive-asa/rapports-annuels/)
-- Kongsberg Automotive ASA (OSL:KOA) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Kongsberg Automotive ASA (OSL:KOA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOA/revenue/)
+- Kongsberg Automotive ASA: Annual Report 2025 : Mar 26, 2026 · Kongsberg, March 26, 2026: Kongsberg Automotive (KA) announces the publication of its Annual Report 2025. The Annual Report 2025 is attached to this release and is available on KA’s website. (http://www.kongsbergautomotive.com/media-news/press-releases/2026/kongsberg-automotive-asa-annual-report-2025/)
+- Kongsberg Automotive Annual Report 2025 - Kongsberg ... : Mar 26, 2026 · Kongsberg Automotive ASA's equity totaled EUR 267.7 million (EUR 285.5 million in 2024). In accordance with the Dividends Policy, the Board of Directors (the Board) will propose to the 2025 Annual General Meeting that no dividend be pa (https://financialfilings.com/filings/kongsberg-automotive/annual-report/2026/33044874/)
+- Kongsberg Automotive ASA (KOA) - Investing.com : Oct 21, 2026 · Get the latest Kongsberg Automotive earnings report, revenues and EPS as well as upcoming KOA earnings dates. (https://www.investing.com/equities/kongsberg-automotive-asa-earnings)
+- Kongsberg Automotive ASA - The Wall Street Journal : Nov 17, 2026 · View the latest Kongsberg Automotive ASA (KGAUF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/kgauf/financials/income-statement/annual)

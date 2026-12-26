@@ -1,6 +1,6 @@
 # Soiltech ASA (STECH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,14 +8,14 @@
 - Industrie : Waste Management
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 878,810,816
-- PER (12 mois) : 18.333332
-- PER (prévu) : 14.821424
+- Capitalisation : 869,933,952
+- PER (12 mois) : 18.148148
+- PER (prévu) : 14.671713
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Rendement du dividende (%) : 0.0
 - Plus haut 52 sem. : 100.0
-- Plus bas 52 sem. : 68.0
+- Plus bas 52 sem. : 72.4
 
 ## Activité (Yahoo Finance)
 
@@ -51,6 +51,15 @@ Ratios calculés :
 | ROE | 13.0% | 3.7% | 16.1% | 10.3% |
 | Croissance du CA | 46.4% | 19.5% | 29.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 132 | 132 | 100 | 102 |
+| Résultat opérationnel | 27 | 22 | 15 | 17 |
+| Résultat net | 16 | 14 | 7 | 10 |
+| Croissance du CA sur un an | 29.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -59,12 +68,12 @@ Ratios calculés :
 
 - Soiltech ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Soiltech ASA Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles ZB_175561945: (https://www.zonebourse.com/cours/action/SOILTECH-ASA-175561945/secteur-notations/)
 - Soiltech ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Soiltech ASA Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles STECH O:STO (https://www.zonebourse.com/cours/action/SOILTECH-ASA-175496773/secteur-notations/)
-- Home - Soiltech ASA : Soiltech is an innovative cleantech service provider specializing in the treatment, recycling and sustainable handling of contaminated water and solid industrial waste streams. Soiltech’s purpose is to provide clean technologies for a greener future. (https://soiltech.no/)
-- Soiltech ASA: Sector comparison by Surperformance© Rating : Sector comparison Soiltech ASA Water Supply & Irrigation Systems (Utilities) - Sector performance ZB_175561945: (https://www.marketscreener.com/quote/stock/SOILTECH-ASA-175561945/sector-ratings/)
+- Soiltech ASA: Sector comparison by Surperformance© Rating : Jan 5, 2026 · Sector comparison Soiltech ASA Water Supply & Irrigation Systems (Utilities) - Sector performance 6YA: (https://www.marketscreener.com/quote/stock/SOILTECH-ASA-175824759/sector-ratings/)
+- SOILTECH  NO0010713571  Euronext exchange Live quotes : 3 days ago · Stock SOILTECH ASA Common Stock NO0010713571 XOSL Oslo Børs Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NO0010713571-XOAS)
 
 ## Recherche web : résultats et perspectives
 
 - Soiltech Annual Report 2025 - Soiltech ASA : Apr 14, 2026 · Soiltech ASA Remuneration Report 2025 https://isu.pub/kuOdClL This information is subject to the disclosure requirements pursuant to Section 5-12 of the Norwegian Securities Trading Act. (https://soiltech.no/2911-2/)
-- Investor - Soiltech ASA : Investor Share Price and top 20 shareholders Soiltech ASA STECH - Dec 15, 2026, 10:21 AM 100.00 NOK 0.2 0.20% (https://soiltech.no/investor/)
 - Soiltech 2026 filings — annual reports & disclosures : All 186 regulatory filings released by Soiltech in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/soiltech/2026/)
+- Investor - Soiltech ASA : Investor Share Price and top 20 shareholders Soiltech ASA STECH - Dec 15, 2026, 10:21 AM 100.00 NOK 0.2 0.20% (https://soiltech.no/investor/)
 - Soiltech Annual Report 2025 - Annual Report for 2025… (HTML) : Apr 14, 2026 · Soiltech (NO0010713571) Annual Report 2025 (HTML), published April 14, 2026. "Annual Report for 2025 - Attachment: Soiltech ASA-2025-12-31-1-en" (https://financialfilings.com/filings/soiltech/annual-report/2026/34505916/)

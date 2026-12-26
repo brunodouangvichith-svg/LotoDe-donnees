@@ -1,6 +1,6 @@
 # Geox S.p.A. (GEO.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 2,011
 - Devise : EUR
-- Capitalisation : 114,878,632
-- PER (prévu) : 28.11111
-- Cours / valeur comptable : 1.2222222
+- Capitalisation : 114,197,544
+- PER (prévu) : 27.944447
+- Cours / valeur comptable : 1.2149758
 - Marge nette : -2.7%
 - Marge opérationnelle : 2.6%
 - ROE : -19.6%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -21.6% | -44.7% | -7.1% | -12.0% |
 | Croissance du CA | -8.3% | -7.8% | -2.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-12 · GuruFocus.com · Geox SpA (STU:GHH) Q3 2026 Earnings Call Highlights: Debt Slashed to EUR50 Million as Sales ...
@@ -68,7 +72,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - Geox.biz : Jun 30, 2026 · Geox Franchising Governance Corporate Bodies Shareholders' Meeting Bylaws Regulations & Procedures Corporate Governance Report Stock Option Stock Grant Information on share capital Annual Information Documents Regulated Information Cor (https://www.geox.biz/en/investor-relations/financial-reports/financial-reports.html)
-- ANNUAL REPORT 2025 - geox.biz : Geox S.p.A. is a joint-stock company incorporated and domiciled in Italy with registered office in Via Feltrina Centro 16, Biadene di Montebelluna (TV), Italy. It is specified that the Company has no secondary offices. (https://www.geox.biz/static/upload/ann/annual-report--2025.pdf)
-- Résultats entreprise GEOX, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GEOX GEO MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGEO/)
-- Geox S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 11, 2026 · Geox S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 608,65... (https://ch.zonebourse.com/actualite-bourse/geox-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fddd888f025)
+- Financial Reports - Geox.biz : Jun 30, 2026 · Annual Information Documents Regulated Information Corporate transactions Investor Relations 2025/2026 Capital increase Presentations Industrial Plan Press Releases Financial Reports Events calendar Geox Stock Price Analyst Coverage IR (https://www.geox.biz/en/investor-relations/financial-reports/financial-reports.html)
+- ANNUAL REPORT 2025 - geox.biz : The applied research activity carried out by Geox in 2025 was aimed at identifying innovative solutions to improve products and manufacturing processes, through the study of the active breathing element of shoe soles and outwear garment, the developm (https://www.geox.biz/static/upload/ann/annual-report--2025.pdf)
+- Geox SpA (GEO.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Geox SpA (GEO.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/geo-mi/annual-report/)
+- GEO.IT  Geox S.p.A. Annual Income Statement - WSJGeox Investor Relations — Annual Reports & Filings ...GEO.IT  Geox S.p. : Geox S.p.A. annual income statement. View GEO.IT financial statements in full, including balance sheets and ratios. Dec 31, 2025 · Geox is a manufacturer of footwear and apparel renowned for its patented breathable and waterproof technologies. Invest (https://www.wsj.com/market-data/quotes/IT/XMIL/GEO/financials/annual/income-statement)

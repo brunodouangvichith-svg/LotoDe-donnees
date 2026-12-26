@@ -1,6 +1,6 @@
 # FNM S.p.A. (FNM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 2,840
 - Devise : EUR
-- Capitalisation : 180,484,560
-- PER (12 mois) : 2.3055553
-- PER (prévu) : 2.9520557
-- Cours / valeur comptable : 0.3516949
+- Capitalisation : 182,006,720
+- PER (12 mois) : 2.325
+- PER (prévu) : 2.9769528
+- Cours / valeur comptable : 0.35466105
 - Marge nette : 8.9%
 - Marge opérationnelle : 9.3%
 - ROE : 15.3%
 - Dette / capitaux propres (%) : 195.226
 - Liquidité générale : 0.553
-- Rendement du dividende (%) : 5.62
+- Rendement du dividende (%) : 5.5
 - Bêta : 0.621
 - Plus haut 52 sem. : 0.547
 - Plus bas 52 sem. : 0.394
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 16.3% | 15.8% | 22.8% | 24.1% |
 | Croissance du CA | -2.9% | 30.2% | 11.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 195 | 426 | n/d | 298 |
+| Résultat opérationnel | 42 | 28 | 11 | 76 |
+| Résultat net | 32 | 19 | 14 | 12 |
+| Croissance du CA sur un an | 5.5% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -66,11 +75,11 @@ Ratios calculés :
 - FNM S.p.A. : Comparaison Sectorielle (Services de commutation ... : Comparaison sectorielle FNM S.p.A. Services de commutation (Valeurs industrielles) - Performances sectorielles FNM:BIT (https://www.zonebourse.com/cours/action/FNM-S-P-A-76133/secteur-consensus/)
 - FNM S.p.A. (BIT:FNM) Revenue - Stock Analysis : 4 days ago · FNM S.p.A. had revenue of 241.86M EUR in the quarter ending September 30, 2026, with 1.97% growth. This brings the company's total for the last twelve months to 868.23M, down 7.16% year-over-year. (https://stockanalysis.com/quote/bit/FNM/revenue/)
 - FNM S.p.A.: Actionnaires Dirigeants et Profil Société  FNM ... : May 25, 2015 · FNM SpA est une société holding basée en Italie dont l'activité principale est la fourniture de services de transport ferroviaire. La société structure son activité en trois secteurs ... (https://www.zonebourse.com/cours/action/FNM-S-P-A-76133/societe/)
-- FNM  FNM S.p.A. Profile  MarketWatch : FNM S.p.A. company facts, information and financial ratios from MarketWatch. (https://www.marketwatch.com/investing/stock/fnm/company-profile?countrycode=it)
+- FNM SpA, FNM:MIL profile - FT.com - Financial Times : 3 days ago · FNM SpA (FNM:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=FNM:MIL)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements and reports - FNM Group : Aug 4, 2025 · Contacts Talk to the Investor Relations team For inquiries from investors, analysts and stakeholders, the Investor Relations team is available to provide information and support on FNM Group’s financial matters. (https://www.fnmgroup.it/en/financial-statements-and-reports/)
 - FNM S.p.A. (BIT:FNM) Revenue - Stock Analysis : 4 days ago · FNM S.p.A. had revenue of 241.86M EUR in the quarter ending September 30, 2026, with 1.97% growth. This brings the company's total for the last twelve months to 868.23M, down 7.16% year-over-year. (https://stockanalysis.com/quote/bit/FNM/revenue/)
 - Résultats entreprise FNM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FNM FNM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gFNM/)
-- FNM S.p.A. publie ses résultats pour l'exercice clos au 31 ... : Mar 19, 2026 · FNM S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 631,2 millions d ... (https://www.zonebourse.com/actualite-bourse/fnm-s-p-a-publie-ses-resultats-pour-l-exercice-clos-au-31-decembre-2025-ce7e51dfd181f723)
+- FNM.IT  FNM S.p.A. Financial Statements - WSJ : FNM S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View FNM.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/FNM/financials)

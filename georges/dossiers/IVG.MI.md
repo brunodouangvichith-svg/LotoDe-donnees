@@ -1,6 +1,6 @@
 # Iveco Group N.V. (IVG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 33,000
 - Devise : EUR
-- Capitalisation : 3,831,398,656
-- PER (prévu) : 6.6530695
-- Cours / valeur comptable : 1.5891516
+- Capitalisation : 3,834,062,336
+- PER (prévu) : 6.657695
+- Cours / valeur comptable : 1.5902563
 - Marge nette : 9.3%
 - Marge opérationnelle : 1.5%
 - ROE : 0.1%
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 10.5% | 12.9% | 9.3% | 6.2% |
 | Croissance du CA | -6.9% | -9.8% | 11.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,158 | 3,764 | 2,828 | 4,000 |
+| Résultat opérationnel | n/d | 139 | -41 | 227 |
+| Résultat net | n/d | 37 | 1,169 | 116 |
+| Croissance du CA sur un an | 1.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Iveco Group (BIT:IVG) Stock May Trade At A Discount To Sales
@@ -66,14 +77,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de Iveco Group N.V : La marque Iveco Group N.V, fondée en (Pays-Bas), a 1033 marques concurrentes. Iveco Group N.V appartient à Iveco Group N.V, cotée à la bourse de Milan. L'ISIN, code boursier de la société, est NL0015000LU4. Iveco Group N.V appartient au secteur d’act (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-iveco-group-nv-40000033489-nl0015000lu4/marques-concurrentes/)
+- Iveco - Wikipedia : Iveco Group N.V. (stylized in all caps as IVECO) is the holding company of Iveco S.p.A., an acronym for Industria Veicoli Commerciali or Industrial Vehicles Corporation,3 an Italian, Indian-owned multinational transport vehicle manufacturing company  (https://en.wikipedia.org/wiki/Iveco)
 - Top Iveco Group Competitors and Alternatives  Craft.co : Iveco Group's main competitors include Nitol Motors, Jardine Cycle & Carriage, Toyota Motor Europe and Triumph. Compare Iveco Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/iveco-group/competitors)
-- Top Iveco Group Alternatives, Competitors - CB Insights : See how Iveco Group compares to similar products. Iveco Group 's top competitors include MAN, BrightDrop, and International. MAN operates as a manufacturer of commercial vehicles in the transportation industry, providing vans, trucks, and buses. It o (https://www.cbinsights.com/company/iveco-group/alternatives-competitors)
-- Iveco: Revenue, Competitors, Alternatives - Growjo : Iveco top competitors are Rallye Acura, Car Craft Auto and Pepe Auto Group and they have annual revenue of $5.7B and 12375 employees. (https://growjo.com/company/Iveco)
+- Les marques concurrente de Iveco Group N.V : La marque Iveco Group N.V, fondée en (Pays-Bas), a 1033 marques concurrentes. Iveco Group N.V appartient à Iveco Group N.V, cotée à la bourse de Milan. L'ISIN, code boursier de la société, est NL0015000LU4. Iveco Group N.V appartient au secteur d’act (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-iveco-group-nv-40000033489-nl0015000lu4/marques-concurrentes/)
+- Iveco Competitors and Alternatives - Owler : Iveco's top competitors include DAF Trucks, Volvo Group and Scania. See the full list of Iveco alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/iveco/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- 2025_IvecoGroup_Annual_Report : Further information concerning Iveco Group, including factors that potentially could materially affect Iveco Group’s financial results, is included in Iveco Group’s reports and public filings under applicable regulations. (https://www.ivecogroup.com/-/media/investors/shareholder_meetings/docs/agm_2026/2025_IvecoGroup_Annual_Report.pdf?rev=-1)
-- KEY FIGURES - Iveco Group : Financial data refers to Continuing Operations 2025 Full Year Results. Source: Iveco Group 2025 Annual Report. (https://www.ivecogroup.com/group/about_us/key_figures)
-- Résultats entreprise IVECO GRP, chiffre d'affaires (CA) et ... : Consultez les données financières de IVECO GRP IVG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gIVG/)
-- Iveco Group N.V. 2025 filings — annual reports & disclosures : All 130 regulatory filings released by Iveco Group N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/iveco-group-nv/2025/)
+- Iveco Group 2025 Full Year Results : Olof Persson, Chief Executive Officer Notes: Iveco Group consolidated financial results included in this press release are prepared in accordance with EU-IFRS (*) On 30th July 2025, Iveco Group announced the signing of a definitive agreement to sell  (https://www.ivecogroup.com/media/corporate_press_releases/2026/february/iveco_group_2025_full_year_results)
+- Iveco Group (IVG.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Iveco Group (IVG.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ivg-mi/annual-report/)
+- IVG.IT  Iveco Group N.V. Financial Statements - WSJBIT:IVG Financials  Iveco Group NV - Investing.comIveco Group N.V. 20 : Iveco Group N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IVG.IT financial statements in full. Access BIT:IVG financials, view the annual report and financial statements, including income statement, ba (https://www.wsj.com/market-data/quotes/IT/XMIL/IVG/financials)
+- Iveco Group N.V. 2026 filings — annual reports & disclosures : All 132 regulatory filings released by Iveco Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/iveco-group-nv/2026/)

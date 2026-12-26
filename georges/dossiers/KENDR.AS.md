@@ -1,6 +1,6 @@
 # Kendrion N.V. (KENDR.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Netherlands
 - Effectif : 1,259
 - Devise : EUR
-- Capitalisation : 320,565,216
-- PER (12 mois) : 18.716814
-- PER (prévu) : 14.162978
-- Cours / valeur comptable : 2.1192386
+- Capitalisation : 326,627,904
+- PER (12 mois) : 19.070795
+- PER (prévu) : 14.430836
+- Cours / valeur comptable : 2.1593187
 - Marge nette : 9.1%
 - Marge opérationnelle : 10.9%
 - ROE : 11.2%
 - Dette / capitaux propres (%) : 39.55
 - Liquidité générale : 1.075
-- Rendement du dividende (%) : 3.43
+- Rendement du dividende (%) : 3.25
 - Bêta : 0.908
-- Plus haut 52 sem. : 21.6
-- Plus bas 52 sem. : 13.52
+- Plus haut 52 sem. : 21.9
+- Plus bas 52 sem. : 13.6
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | 12.7% | -2.8% | 5.8% | -26.5% |
 | Croissance du CA | -0.8% | -19.9% | -40.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 61 | 64 | 65 | 62 |
+| Résultat opérationnel | 6 | 6 | 6 | 5 |
+| Résultat net | 6 | 5 | 4 | 8 |
+| Croissance du CA sur un an | 1.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-28 · GuruFocus.com · Kendrion NV (STU:K3E) (Q2 2026) Earnings Call Highlights: Record Margins and Strategic Pivot ...
@@ -71,7 +80,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Archive - Financial Results & Reports - kendrion.com : Here you will find all Kendrion's financial results annual integrated reports presentations financial statements & other disclosures Get access now (https://www.kendrion.com/en/about-kendrion/investor-relations/financial-results-and-reports/archive-financial-results-and-reports)
+- Financial Results & Reports - KENDRION : Here you will find all Kendrion's financial results annual integrated reports presentations financial statements & other disclosures Get access now (https://www.kendrion.com/en/about-kendrion/investor-relations/financial-results-and-reports)
 - Comptes et résultats Kendrion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Kendrion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kendrion-NL0000852531-comptes.html)
-- Kendrion N.V. 2026 filings — annual reports & disclosures : All 30 regulatory filings released by Kendrion N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kendrion-nv/2026/)
-- Kendrion - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports financiers (https://companiesmarketcap.com/fr/kendrion/rapports-annuels/)
+- KENDRION 2025 Kendrion: Motion Technology and Control : The Integrated Annual Report provides a true and fair account of Kendrion N.V.’s position as of 31 December 2025, as well as the developments during the financial year of Kendrion N.V. and its group of companies included in the consolidated financial (https://www.kendrion.com/fileadmin/user_upload/Downloads/Investor_Relations/Annual_Reports/2025/Kendrion_-_Integrated_Annual_Report_2025_-_FINAL.pdf)
+- KENDR.NL  Kendrion N.V. Annual Income Statement - WSJ : Kendrion N.V. annual income statement. View KENDR.NL financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NL/KENDR/financials/annual/income-statement)

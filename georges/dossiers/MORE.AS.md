@@ -1,6 +1,6 @@
 # Morefield Group N.V. (MORE.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Curaçao
 - Effectif : 1,408
 - Devise : EUR
-- Capitalisation : 53,010,000
-- PER (12 mois) : 10.687501
-- Cours / valeur comptable : 2.2559366
+- Capitalisation : 53,940,000
+- PER (12 mois) : 10.875
+- Cours / valeur comptable : 2.2955146
 - Marge nette : 3.1%
 - Marge opérationnelle : 7.1%
 - Dette / capitaux propres (%) : 275.216
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | 19.4% | 12.3% | 32.2% | 19.8% |
 | Croissance du CA | 51.7% | 15.4% | 545.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Morefield Group NV : Sep 3, 2026 · Informatie over de (buitengewone) aandeelhoudersvergaderingen van Morefield Group NV, inclusief agenda, besluitvorming en notulen voor aandeelhouders. (https://www.morefieldgroup.nl/)
-- Company Morefield Group N.V. - MarketScreener.com : Feb 7, 2011 · Morefield Group N.V.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Amsterdam: MORE ... (https://www.marketscreener.com/quote/stock/MOREFIELD-GROUP-N-V-53979748/company/)
+- MOREFIELD GROUP  CWN814651014  Euronext exchange Live quotes : 2 days ago · Stock MOREFIELD GROUP N.V. Common Stock CWN814651014 XAMS Euronext Amsterdam Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/nl/product/equities/CWN814651014-XAMS)
+- Morefield Group N.V.: Actionnaires Dirigeants et Profil ... : Feb 8, 2011 · Morefield Group N.V. est spécialisé dans la location et la commercialisation de dispositifs médicaux. Le CA par activité se répartit comme suit : - prestations de services (37,5% ... (https://www.zonebourse.com/cours/action/MOREFIELD-GROUP-N-V-53979748/societe/)
 - All subsidiary companies of the Morefield Group N.V. group ... : Find the group structure chart of Morefield Group N.V., with the list of companies belonging to the same group as Morefield Group N.V., as well as the executives of each private and listed company. (https://www.marketscreener.com/quote/stock/MOREFIELD-GROUP-N-V-53979748/company-group/)
-- Morefield Group NV, MORE:AEX profile - FT.com : 4 days ago · Morefield Group NV (MORE:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MORE:AEX)
+- Morefield Group NV : Sep 3, 2026 · Informatie over de (buitengewone) aandeelhoudersvergaderingen van Morefield Group NV, inclusief agenda, besluitvorming en notulen voor aandeelhouders. (https://www.morefieldgroup.nl/)
 
 ## Recherche web : résultats et perspectives
 
 - Morefield Group : comptes, chiffre d'affaires, résultat net ... : Nov 24, 2026 · Retrouvez les comptes consolidés IFRS de Morefield Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/morefield-group-CWN814651014-comptes.html)
 - Morefield Group 2026 filings — annual reports & disclosures : All 6 regulatory filings released by Morefield Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/morefield-group/2026/)
-- Morefield Group NV Jaarverslag 2025 : Morefield Group NV, hierna ook: Morefield, heeft als beursgenoteerde vennootschap een ondernemende historie. Van 1984 (beursgang) tot 2011 was de vennootschap actief als investeringsmaatschappij onder de naam European Development Corporation Company  (https://www.morefieldgroup.nl/nl/wp-content/uploads/2026/04/Morefield_jaarverslag_2025.pdf)
-- Morefield Group N.V. publie ses résultats annuels pour l ... : May 1, 2026 · Morefield Group N.V. a publié ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état d'un chiffre d'affaires de 162,31 ... (https://www.zonebourse.com/actualite-bourse/morefield-group-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bd9dc8afe21)
+- MORE.NL  Morefield Group N.V. Annual Income Statement - WSJMorefield Group NV Jaarverslag 2025MORE.NL  Morefield Group N : Morefield Group N.V. annual income statement. View MORE.NL financial statements in full, including balance sheets and ratios. Morefield Group NV, hierna ook: Morefield, heeft als beursgenoteerde vennootschap een ondernemende historie. Van 1984 (beurs (https://www.wsj.com/market-data/quotes/NL/XAMS/MORE/financials/annual/income-statement)
+- Morefield Group NV Jaarverslag 2025 : Morefield Group NV, hierna ook: Morefield, heeft als beursgenoteerde vennootschap een ondernemende historie. Van 1984 (beursgang) tot 2011 was de vennootschap actief als investeringsmaatschappij onder de naam European Development Corporation Company  (https://www.morefieldgroup.nl/wp-content/uploads/2026/04/Morefield_jaarverslag_2025.pdf)

@@ -1,6 +1,6 @@
 # Valsoia S.p.A. (VLS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 250
 - Devise : EUR
-- Capitalisation : 113,875,720
-- PER (12 mois) : 17.016129
-- PER (prévu) : 14.256757
-- Cours / valeur comptable : 1.2583493
+- Capitalisation : 114,415,416
+- PER (12 mois) : 17.096775
+- PER (prévu) : 14.324325
+- Cours / valeur comptable : 1.2643131
 - Marge nette : 5.5%
 - Marge opérationnelle : 7.7%
 - ROE : 7.3%
 - Dette / capitaux propres (%) : 19.515
 - Liquidité générale : 1.36
-- Rendement du dividende (%) : 3.67
+- Rendement du dividende (%) : 3.58
 - Bêta : 0.392
 - Plus haut 52 sem. : 11.1
 - Plus bas 52 sem. : 9.94
@@ -56,14 +56,24 @@ Ratios calculés :
 | ROE | 8.5% | 9.1% | 8.4% | 9.7% |
 | Croissance du CA | 0.0% | 3.5% | 8.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Valsoia SPA (VLS) Comparaison des Concurrents Déclarés ... : Valsoia SPA (VLS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/VLS/concurrents)
+- Valsoia SPA (VLS) Publicly Disclosed Competitors Comparison ... : Valsoia SPA (VLS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/VLS/competitors)
+- Valsoia S.p.A. : Performances sectorielles - Industrie ... : Comparaison sectorielle Valsoia S.p.A. Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles VLS:BIT (https://www.zonebourse.com/cours/action/VALSOIA-S-P-A-187573/secteur/)
+- Valsoia Spa in the Dairy Alternatives Market : Explore valsoia spa in Dairy Alternatives market size, share, growth trends, key drivers, challenges, opportunities, regional analysis, and forecasts through 2028. (https://www.marketsandmarkets.com/Market-Reports/company/dairy-alternatives-market/valsoia_spa)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Valsoia Annual Report 2025 - Consolidated Annual Financial… : Apr 1, 2026 · Valsoia Pronova d.o.o. is a limited liability company under Slovenian law, operating in the marketing of food products in Slovenia, mostly purchased by the parent company Valsoia S.p.A. (https://financialfilings.com/filings/valsoia/annual-report/2026/33135352/)
+- Valsoia Annual Report 2025 - Annual Financial Report as at… : Apr 1, 2026 · Valsoia (VLS · IT0001018362) Annual Report 2025, published April 1, 2026. "Annual Financial Report as at December 31, 2025 (TRANSLATION ONLY)" (https://financialfilings.com/filings/valsoia/annual-report/2026/33135697/)
+- Valsoia S.p.A. publie ses résultats annuels pour l'exercice ... : Apr 9, 2026 · Valsoia S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 116,78 millions ... (https://www.zonebourse.com/actualite-bourse/valsoia-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d8d08ef726)
+- Valsoia Spa: annual sales revenues 2015-2024  Statista : The Italian health food company Valsoia Spa yearly sales revenue decreased from about 115.3 million euro in 2015 to approximately 74.8 million euros in 2019. By 2024, the company's yearly sales ... (https://www.statista.com/statistics/824122/valsoia-spa-sales-revenue-italy/)

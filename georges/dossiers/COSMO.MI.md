@@ -1,6 +1,6 @@
 # Farmacosmo S.p.A. (COSMO.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 57
 - Devise : EUR
-- Capitalisation : 16,300,670
-- PER (prévu) : -21.0
-- Cours / valeur comptable : 3.7499998
+- Capitalisation : 15,990,181
+- PER (prévu) : -20.6
+- Cours / valeur comptable : 3.6785712
 - Marge nette : -5.1%
 - Marge opérationnelle : -10.5%
 - ROE : -42.7%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -81.3% | -28.1% | -25.0% | -7.7% |
 | Croissance du CA | -17.5% | -11.5% | 8.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse Farmacosmo de la part de marché pour janvier 2026 : Voir les performances de Farmacosmo en janvier 2026, analyser l'état des actions et la situation financière de Farmacosmo, découvrir les principaux concurrents de Farmacosmo, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/farmacosmo.it/)
+- Farmacosmo S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Farmacosmo S.p.A. Grands magasins de vente par internet et correspondance (Consommation cyclique) - Performances sectorielles COSMO:BIT (https://www.zonebourse.com/cours/action/FARMACOSMO-S-P-A-135830797/secteur-valorisation/)
 - Farmacosmo S.p.A. : Comparaison Sectorielle (Grands magasins ... : Comparaison sectorielle Farmacosmo S.p.A. Grands magasins de vente par internet et correspondance (Consommation cyclique) - Performances sectorielles ZJ1:FRA (https://www.zonebourse.com/cours/action/FARMACOSMO-S-P-A-137396275/secteur-consensus/)
-- Farmacosmo S.p.A. : Comparaison Sectorielle de la ... : Principaux concurrents ... Grands magasins de vente par internet et correspondance Bourse Actions (https://www.zonebourse.com/cours/action/FARMACOSMO-S-P-A-135830797/secteur-valorisation/)
-- Top Farmacosmo Alternatives, Competitors - CB Insights : Farmacosmo 's top competitors include Farmacie Italiane, Pharmacius.com, and Biofarma. Farmacie Italiane is a group of pharmacies within the pharmaceutical retail industry. It provides services including the sale of pharmaceuticals and wellness produ (https://www.cbinsights.com/company/farmacosmo/alternatives-competitors)
+- Farmacosmo spa (COSMO) Comparaison des Pairs et Actions ... : Dec 6, 2026 · Farmacosmo spa (COSMO) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/COSMO/comparaison-des-pairs)
 
 ## Recherche web : résultats et perspectives
 
 - Farmacosmo 2026 filings — annual reports & disclosures : All 50 regulatory filings released by Farmacosmo in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/farmacosmo/2026/)
-- Résultats entreprise FARMACOSMO, chiffre d'affaires (CA) et ... : Consultez les données financières de FARMACOSMO COSMO MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCOSMO/)
-- Bilanci e Relazioni Archivi - Farmacosmo Investors : Dec 31, 2025 · Fascicolo di Bilancio d’esercizio al 31.12.2024 – Farmacosmo S.p.a. (https://farmacosmoinvestors.com/category/bilanci-e-relazioni/)
-- Farmacosmo : chiffre d'affaires annuel du groupe à 52 ... : Feb 25, 2026 · Farmacosmo SpA : A annoncé mardi un chiffre d'affaires annuel du groupe pour l'exercice 2025 de 52,0 millions d'euros, en baisse de 16,5 % sur un an ... (https://www.zonebourse.com/actualite-bourse/farmacosmo-chiffre-d-affaires-annuel-du-groupe-a-52-millions-d-euros-ce7e5cdbdb89f724)
+- COSMO.IT  Farmacosmo S.p.A. Financial Statements - WSJ : Farmacosmo S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View COSMO.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/COSMO/financials)
+- Farmacosmo S.p.A. publie ses résultats annuels pour l ... : Jun 5, 2026 · Le chiffre d'affaires s'est établi à 56,26 millions d'euros, comparativement aux 64,26 millions d'euros affichés lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/farmacosmo-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5cdad18cfe2c)
+- Farmacosmo (COSMO) Earnings Date & Report - Investing.com : Get the latest Farmacosmo earnings report, revenues and EPS as well as upcoming COSMO earnings dates. (https://www.investing.com/equities/farmacosmo-earnings)

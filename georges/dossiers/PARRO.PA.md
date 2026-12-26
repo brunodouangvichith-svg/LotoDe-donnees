@@ -1,6 +1,6 @@
 # Parrot S.A. (PARRO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 469
 - Devise : EUR
-- Capitalisation : 266,705,760
-- PER (12 mois) : 123.14285
-- PER (prévu) : -37.47826
-- Cours / valeur comptable : 8.344627
+- Capitalisation : 289,601,600
+- PER (12 mois) : 133.71428
+- PER (prévu) : -40.69565
+- Cours / valeur comptable : 9.060987
 - Marge nette : 2.0%
 - Marge opérationnelle : 2.9%
 - ROE : 4.3%
@@ -56,20 +56,24 @@ Ratios calculés :
 | ROE | -51.5% | -19.7% | -59.4% | -23.5% |
 | Croissance du CA | 2.2% | 20.1% | -9.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-03-19 · Simply Wall St. · Is SEALSQ’s (LAES) Quantum-Secure Cloud Ambition Redefining Its Core Security Platform Strategy?
 
 ## Recherche web : secteur et parts de marché
 
-- Parrot (entreprise) — Wikipédia : L'entreprise française est confrontée à une concurrence chinoise, notamment de la part de l'entreprise DJI 21, 22. Elle répond à cette concurrence en mettant en garde les pouvoirs publics européens et américains sur les risques d’attribution d’ appel (https://fr.wikipedia.org/wiki/Parrot_(entreprise))
+- Parrot (entreprise) — Wikipédia : Parrot, officiellement Parrot Drones, est une entreprise française spécialisée dans la fabrication de drones fondée en 1994. Présente sur le marché des drones grand public (Parrot Disco, etc.), les jouets robotiques et les équipements connectés (Parr (https://fr.wikipedia.org/wiki/Parrot_(entreprise))
 - Parrot (PARRO) Comparaison des Concurrents Déclarés ... : Parrot (PARRO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/parrot-PARRO/concurrents)
-- Parrot SA Peers & Key Competitors - GlobalData : Discover information and data insights on Parrot SA's key competitors and market peers. (https://www.globaldata.com/company-profile/parrot-sa/competitors/)
-- Parrot SA, PARRO:PAR profile - FT.com - Financial Times : 1 day ago · Parrot SA is a France-based company engaged in the field of telecommunications equipment and drone. The Company designs, develops and markets consumer products for Smart-phones and tablets, as... (https://markets.ft.com/data/equities/tearsheet/profile?s=PARRO:PAR)
+- Parrot : secteur d’activité, comparables et performances ... : Parrot et son secteur Équipements de télécommunications : comparaison avec 16 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et… (https://www.abcbourse.com/marches/secteur/PARROp)
+- Parrot SA Peers & Key Competitors - GlobalData : Parrot SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/parrot-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers annuels et semestriels - Parrot : Apr 16, 2025 · RAPPORT ANNUEL / DOCUMENT D'ENREGISTREMENT UNIVERSEL Rapports financiers annuels et semestriels Cliquez sur les rapports ci-dessous pour télécharger les rapports en PDF. 2026-04-09 Document d'enregistrement universel 2025 Télécharger a (https://www.parrot.com/fr/corporate/rapports-financiers-annuels-et-semestriels)
-- Perspectives 2026 revues à la hausse : +80% de croissance ... : Dec 10, 2026 · Perspectives 2026 revues à la hausse : +80% de croissance attendue du chiffre d'affaires micro-drones Communiqué de presse 10/12/2026 Consulter le Communiqué de Presse (https://www.parrot.com/fr/newsroom/perspectives-2026-revues-la-hausse-80-de-croissance-attendue-du-chiffre-daffaires)
-- Comptes et résultats Parrot : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Parrot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/parrot-FR0004038263-comptes.html)
-- PARROT : RÉSULTATS ANNUELS 2025 - ABC Bourse : Mar 27, 2026 · Le groupe Parrot, un leader européen des micro-drones professionnels, a généré en 2025 un chiffre d'affaires consolidé record de 79,8 M€, en croissance annuelle de 6% à taux de change constant. (https://www.abcbourse.com/marches/parrot-resultats-annuels-2025_693372)
+- Publications financières - Parrot : Jul 31, 2026 · Publications financières L'année fiscale va du 1er janvier au 31 décembre. Parrot publie son chiffre d'affaires consolidés chaque trimestres. Les publications des résultats semestriels et annuels sont complétées des éléments du compte  (https://www.parrot.com/fr/corporate/publications-financieres)
+- Comptes et résultats Parrot : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Parrot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/parrot-FR0004038263-comptes.html)
+- Parrot relève sa prévision de chiffre d'affaires 2026 : Dec 10, 2026 · (Boursier.com) — Le groupe Parrot relève ses perspectives de chiffre d'affaires 2026 en annonçant bénéficier d'une dynamique commerciale de l'activité micro drones supérieure à ses ... (https://www.boursier.com/actions/actualites/news/parrot-releve-sa-prevision-de-chiffre-d-affaires-2026-1000031.html)
