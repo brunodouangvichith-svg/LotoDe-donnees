@@ -1,6 +1,6 @@
 # DEME Group NV (DEME.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Belgium
 - Effectif : 5,850
 - Devise : EUR
-- Capitalisation : 4,611,230,720
-- PER (12 mois) : 12.063283
-- PER (prévu) : 12.849319
-- Cours / valeur comptable : 1.8723526
+- Capitalisation : 4,651,547,648
+- PER (12 mois) : 12.168755
+- PER (prévu) : 12.961663
+- Cours / valeur comptable : 1.888723
 - Marge nette : 9.1%
 - Marge opérationnelle : 10.6%
 - ROE : 16.3%
 - Dette / capitaux propres (%) : 44.995
 - Liquidité générale : 0.902
-- Rendement du dividende (%) : 2.5
+- Rendement du dividende (%) : 2.44
 - Bêta : 0.814
 - Plus haut 52 sem. : 206.25
-- Plus bas 52 sem. : 137.0
+- Plus bas 52 sem. : 138.8
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 14.7% | 13.6% | 8.5% | 6.4% |
 | Croissance du CA | 1.5% | 23.9% | 23.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-22
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-04 · Simply Wall St. · Cable Installation Start Might Change The Case For Investing In DEME Group (ENXTBR:DEME)
@@ -67,8 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- DEME: Top Competitors & Supplier Analysis - accio.com : Dec 12, 2026 · This report provides a detailed analysis of key players in the global marine engineering and dredging industry, focusing on major competitors to the DEME Group. (https://www.accio.com/business/deme)
+- Top DEME Alternatives, Competitors - CB Insights : See how DEME compares to similar products. DEME 's top competitors include Cadeler, Conbit, and Acta Marine. Cadeler is involved in offshore wind farm construction, maintenance, and decommissioning within the renewable energy sector. The company spec (https://www.cbinsights.com/company/deme/alternatives-competitors)
+- DEME Group Competitors  Companies like DEME Group - RocketReach : View DEME Group's top competitors like Boskalis, Caterpillar Financial Services Corporation, and Great Lakes Dredge & Dock Company, LLC. (https://rocketreach.co/deme-group-competitors_b5c6254ef42e0caa)
+- Deme Group NV (XBRU:DEME) Competitors 2025 - GuruFocus : Compare Deme Group NV (XBRU:DEME) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XBRU:DEME/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- DEME group annual reports  Download : Discover why DEME is the perfect partner to invest in dredging offshore, environmental and infrastructure. Get your prospectus and be part of our journey. (https://deme-group.com/annual-reports)
+- Annual report 2024  DEME Group : 2024 proved to be an outstanding year for DEME. All four of our segments – Offshore Energy, Dredging & Infra, Environmental and Concessions – did very well, reflected in robust financial results. (https://www.deme-group.com/annual-report-2024)
+- Comptes et résultats DEME : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de DEME : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/deme-group-BE0974413453-comptes.html)
+- DEME Group NV publie ses résultats annuels pour l'exercice ... : Feb 26, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 4,154.73 millions EUR contre 4,101.16 millions EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/deme-group-nv-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdfd98af424)

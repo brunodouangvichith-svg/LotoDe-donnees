@@ -1,6 +1,6 @@
 # Xplora Technologies AS (XPLRA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 261
 - Devise : NOK
-- Capitalisation : 1,279,876,608
-- PER (12 mois) : 8.811075
-- PER (prévu) : 11.777922
-- Cours / valeur comptable : 2.6971781
+- Capitalisation : 1,301,168,512
+- PER (12 mois) : 8.957655
+- PER (prévu) : 11.973858
+- Cours / valeur comptable : 2.742048
 - Marge nette : 7.4%
 - Marge opérationnelle : 9.3%
 - ROE : 34.4%
@@ -57,6 +57,15 @@ Ratios calculés :
 | ROE | -9.3% | 2.4% | -6.5% | -21.2% |
 | Croissance du CA | 140.6% | 15.7% | 37.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 555 | 422 | 376 | 606 |
+| Résultat opérationnel | 57 | 35 | 10 | 79 |
+| Résultat net | 49 | 5 | 43 | 48 |
+| Croissance du CA sur un an | 8.8% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · Xplora Technologies Fell 53%, But The Story Isn't Over
@@ -67,14 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top XPLORA Alternatives, Competitors - CB Insights : XPLORA 's alternatives and competitors See how XPLORA compares to similar products. XPLORA 's top competitors include Pinwheel, SoyMomo, and Cosmo Technologies. (https://www.cbinsights.com/company/xplora/alternatives-competitors)
+- Top XPLORA Alternatives, Competitors - CB Insights : See how XPLORA compares to similar products. XPLORA 's top competitors include Pinwheel, SoyMomo, and Cosmo Technologies. Pinwheel provides smartphones for children and teens that operate in the technology sector. Its offerings include phones with pa (https://www.cbinsights.com/company/xplora/alternatives-competitors)
 - Xplora Technologies : Comparaison Sectorielle (Téléphones et ... : Comparaison sectorielle Xplora Technologies Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles 86P: (https://www.zonebourse.com/cours/action/XPLORA-TECHNOLOGIES-118328526/secteur-consensus/)
 - Xplora Technologies : Comparaison sectorielle par Notation ... : Comparaison sectorielle Xplora Technologies Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles 86P:FRA (https://www.zonebourse.com/cours/action/XPLORA-TECHNOLOGIES-122370094/secteur-notations/)
-- Xplora Technologies: Sector comparison by Surperformance© Rating : Sector comparison Xplora Technologies Other Phones & Handheld Devices (Technology) - Sector performance 86P: (https://www.marketscreener.com/quote/stock/XPLORA-TECHNOLOGIES-116155898/sector-ratings/)
+- Compare Xplora Technologies AS (XPLRA) vs. Competitors : Find Xplora Technologies AS Stock competitors. Compare other Stocks that are similar to XPLRA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:xplra/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Reports  Xplora Technologies – Investor Relations : Review Xplora’s annual reports for comprehensive insights into financial performance, strategic initiatives, and corporate milestones. Explore detailed data driving our success. (https://investor.xplora.com/pages/annual-reports)
-- Investor Relations  Xplora Technologies : Welcome to Xplora's Investor Page. Discover key financial updates, market expansion strategies, and innovative milestones driving our global growth. Stay informed on earnings, leadership insights, and more. (https://investor.xplora.com/)
-- Xplora Technologies AS 2026 filings — annual reports ... : All 116 regulatory filings released by Xplora Technologies AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/xploara-technologies/2026/)
-- Société XPLORA TECHNOLOGIES SAS : Chiffre d'affaires, statuts ... : Aug 11, 2023 · XPLORA TECHNOLOGIES SAS à PARIS 16 (75116) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/xplora-technologies-sas-917961187)
+- Annual Reports  Xplora Technologies – Investor Relations : Apr 27, 2022 · Review Xplora’s annual reports for comprehensive insights into financial performance, strategic initiatives, and corporate milestones. Explore detailed data driving our success. (https://investor.xplora.com/pages/annual-reports)
+- Xplora Technologies AS 2026 filings — annual reports ... : All 117 regulatory filings released by Xplora Technologies AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/xploara-technologies/2026/)
+- Société XPLORA TECHNOLOGIES SAS : Chiffre d'affaires, statuts ... : Aug 11, 2023 · XPLORA TECHNOLOGIES SAS à PARIS 16 (75116) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/xplora-technologies-sas-917961187)
+- Xplora Technologies AS -Annual Report 2025 : Apr 30, 2026 · Xplora Technologies AS (XPLRA · NO0010895782) Annual Report 2025, published April 30, 2026. "Annual Report 2025 - Attachment: Xplora 2025 Annual Report" (https://financialfilings.com/filings/xploara-technologies/annual-report/2026/39017860/)

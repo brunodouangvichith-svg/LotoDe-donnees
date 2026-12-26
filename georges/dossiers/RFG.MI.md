@@ -1,6 +1,6 @@
 # Racing Force S.P.A. (RFG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 679
 - Devise : EUR
-- Capitalisation : 142,882,544
-- PER (12 mois) : 20.0
-- PER (prévu) : 19.388515
-- Cours / valeur comptable : 2.1684737
+- Capitalisation : 142,332,992
+- PER (12 mois) : 19.923077
+- PER (prévu) : 19.313944
+- Cours / valeur comptable : 2.1601334
 - Marge nette : 8.9%
 - Marge opérationnelle : 10.8%
 - ROE : 11.3%
@@ -52,20 +52,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 8.7% | 9.6% | 9.9% | 20.7% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Racing Force SpA, ALRFG:PAR profile - FT.com : Dec 11, 2026 · Racing Force SpA is a manufacturer of sporting and athletic goods. The Company was founded in 2021 and is located in Ronco Scrivia, Italy. Racing Force SpA (ALRFG:PAR) company profile... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALRFG:PAR)
+- RFG  Racing Force S.p.A. Stock Overview (Italy: Milan ... : Racing Force SpA engages in the business of manufacturing and distribution of Motorsport safety equipment. It offers racing, tuning, karting and sportswear products. (https://www.barrons.com/market-data/stocks/rfg?countrycode=it)
 - Racing Force SpA - Excellent : Sans surprise, la croissance est notamment portée par la vente de casques, et plus particulièrement de la gamme de casques open-face à destination du rallye qui affiche des taux de croissance à trois chiffres similaires à ceux de 2021. (https://www.racingforce.com/wp-content/uploads/2025/05/analysts_coverage-187.pdf)
+- Racing Force SpA, ALRFG:PAR profile - FT.com : 2 days ago · Racing Force SpA is an Italy-based manufacturer operating in the motorsport safety equipment industry. The Company focuses on the design, production, and distribution of driver protection and... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALRFG:PAR)
 - Racing Force S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Racing Force S.p.A. Articles de sport et de plein air (Consommation cyclique) - Performances sectorielles ALRFG:EPA (https://www.zonebourse.com/cours/action/RACING-FORCE-S-P-A-144378248/secteur-valorisation/)
-- Home  Racing Force Group : Founded by innovators, our brands embody the Group’s vision of being the industry leader by delivering the best possible experience to partners and customers. We prioritize safety, performance, technology, style, and comfort in every product we creat (https://www.racingforce.com/)
 
 ## Recherche web : résultats et perspectives
 
 - Bilanci  Racing Force Group : Vuoi unirti a noi? Entra a far parte del team Racing Force! (https://www.racingforce.com/it/relazioni-con-gli-investitori/bilanci/)
 - Comptes et résultats Racing Force : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Racing Force : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/racing-force-IT0005466963-comptes.html)
 - Racing Force S.P.A. publie ses résultats annuels pour l ... : Mar 25, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 73,11 millions d'euros, contre 65,66 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/racing-force-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d9d981f22d)
-- Résultats entreprise RACING FORCE, chiffre d'affaires (CA) et ... : Consultez les données financières de RACING FORCE RFG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRFG/)
+- Racing Force Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Racing Force investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/racing-force/)

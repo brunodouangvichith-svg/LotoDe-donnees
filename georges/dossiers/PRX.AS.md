@@ -1,6 +1,6 @@
 # Prosus N.V. (PRX.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 40,000
 - Devise : EUR
-- Capitalisation : 70,464,897,024
-- PER (12 mois) : 8.486216
-- PER (prévu) : 8.298878
-- Cours / valeur comptable : 1.3817291
+- Capitalisation : 72,067,317,760
+- PER (12 mois) : 8.679198
+- PER (prévu) : 8.487599
+- Cours / valeur comptable : 1.4131505
 - Marge nette : 85.5%
 - Marge opérationnelle : -0.4%
 - ROE : 17.8%
 - Dette / capitaux propres (%) : 31.103
 - Liquidité générale : 2.654
-- Rendement du dividende (%) : 0.87
+- Rendement du dividende (%) : 0.81
 - Bêta : 0.781
 - Plus haut 52 sem. : 56.18
 - Plus bas 52 sem. : 29.045
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 21.6% | 24.2% | 16.0% | 22.7% |
 | Croissance du CA | 57.3% | 12.9% | 10.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-06-30
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · Simply Wall St. · Caught Out By Prosus (ENXTAM:PRX)'s Fall? What Bears Saw
+- 2026-12-23 · Investing.com · Prosus shares rise after Tencent jumps on report of Intel AI chip commitments
 - 2026-12-17 · Investing.com · Citi names top European gaming and internet stock picks for 2027
 - 2026-12-08 · Investing.com · Goldman Sees Easing AI fears, Self-Help Lifting European Media Stocks in 2027
 - 2026-12-08 · Investing.com · Goldman flags 5 EU media stocks with the most upside into 2027
-- 2026-12-08 · Investing.com · European shares fall ahead of high-stakes Fed meeting
-- 2026-11-25 · Reuters · European stocks end lower as rate hike fears, AI doubts hammer banks and tech
 
 ## Recherche web : secteur et parts de marché
 
 - Prosus - Wikipedia : Prosus N.V. is a Dutch investment group that invests and operates across sectors and markets with long-term growth potential. It is among the largest technology investors in the world. (https://en.wikipedia.org/wiki/Prosus)
 - Prosus — Wikipédia : Prosus a investi dans de nombreux secteurs liés à la technologie comme les réseaux sociaux, les jeux vidéo, les petites annonces, les paiements, les fintechs, les EdTechs, la livraison de repas, l' immobilier et le e-commerce 3. (https://fr.wikipedia.org/wiki/Prosus)
-- Prosus NV (PRX) Comparaison des Concurrents Déclarés ... : Quelles sociétés sont les principaux concurrents de Prosus NV (PRX) ? Les principaux concurrents de Prosus NV (PRX) sont Amazon.com, Inc., Alphabet Inc. et Meta Platforms, Inc.. (https://fr.advfn.com/bourses/EURONEXT/prosus-nv-PRX/concurrents)
+- Prosus N.V. (PROSY) Stock Competitors & Similar Stocks ...Analyse & Aperçu des parts de marché de Prosus  SimilarwebPros : Prosus N.V. (PROSY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Prosus en février 2026, analyser l'état des actions et la situatio (https://seekingalpha.com/symbol/PROSY/peers/comparison)
 - Analyse & Aperçu des parts de marché de Prosus  Similarweb : Voir les performances de Prosus en février 2026, analyser l'état des actions et la situation financière de Prosus, découvrir les principaux concurrents de Prosus, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/prosus.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Prosus : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés U.S. GAAP de Prosus : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/prosus-NL0013654783-comptes.html)
-- Résultats entreprise PROSUS RG-N, chiffre d'affaires (CA) et ... : Consultez les données financières de PROSUS RG-N PRX Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAPRX/)
+- Comptes et résultats Prosus : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés U.S. GAAP de Prosus : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/prosus-NL0013654783-comptes.html)
 - Prosus : chiffres clés, résultats et profil de la société ... : Prosus est une société du secteur Services aux consommateurs, cotée sur la place de AS. Sur l'exercice 2026, elle a réalisé un chiffre d'affaires de 9 640 M$ et un résultat net de 11 556 M$. Dernier dividende (2026) : 0,28 € par action. (https://www.abcbourse.com/analyses/chiffres/PRXn)
+- Prosus N.V. publie ses résultats annuels pour l'exercice clos ... : Jun 29, 2026 · Prosus N.V. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 mars 2026. Sur la période, la société a enregistré un chiffre d'affaires de 9 705 millions... (https://www.zonebourse.com/actualite-bourse/prosus-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-mars-2026-ce7f5fdedf88f62c)
 - Prosus - Rapports annuels - CompaniesMarketCap.com : Prosus N.V. est un groupe internet néerlandais basé à Amsterdam. Il est surtout connu pour sa participation dans le chinois Tencent. Il détient des activités en ligne comme iFood, OLX, Just Eat Takeaway.com et PayU. Son principal actionnaire est le s (https://companiesmarketcap.com/fr/prosus/rapports-annuels/)

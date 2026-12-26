@@ -1,6 +1,6 @@
 # Solvay SA (SOLB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 8,400
 - Devise : EUR
-- Capitalisation : 2,597,322,496
-- PER (12 mois) : 75.333336
-- PER (prévu) : 11.208094
-- Cours / valeur comptable : 2.1412578
+- Capitalisation : 2,670,457,088
+- PER (12 mois) : 77.454544
+- PER (prévu) : 11.523687
+- Cours / valeur comptable : 2.2015505
 - Marge nette : 0.8%
 - Marge opérationnelle : 6.4%
 - ROE : 3.3%
 - Dette / capitaux propres (%) : 172.578
 - Liquidité générale : 1.205
-- Rendement du dividende (%) : 9.89
+- Rendement du dividende (%) : 9.51
 - Bêta : 0.253
 - Plus haut 52 sem. : 29.16
 - Plus bas 52 sem. : 22.58
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 2.9% | 16.7% | 165.6% | 18.0% |
 | Croissance du CA | -7.5% | -14.8% | -24.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,136 | 1,141 | 1,142 | 1,094 |
+| Résultat opérationnel | 75 | 73 | 118 | 61 |
+| Résultat net | 66 | 38 | 26 | -95 |
+| Croissance du CA sur un an | -5.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Simply Wall St. · Solvay (ENXTBR:SOLB) Stock May Look Expensive As Earnings Face A High Bar
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Solvay SA (SVYSF) Stock Competitors & Similar Stocks ...Solvay SA (SOL) Comparaison des Concurrents Déclarés ...Solvay S : Solvay SA (SVYSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Solvay SA (SOL) comparaison des indicateurs - comparez les concurrents par capitalisation bou (https://seekingalpha.com/symbol/SVYSF/peers/comparison)
-- Solvay SA (SOL) Comparaison des Concurrents Déclarés ... : Solvay SA (SOL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/SOL/concurrents)
+- Solvay (entreprise) — Wikipédia : Seul ou en partenariat, Solvay exploite une vingtaine d'établissements et de sites de production, dont Tavaux (Jura) le site chimique Solvay de plus grande dimension : 2 000 000 m2, 32 km de routes et 35 km de voies ferrées. (https://fr.wikipedia.org/wiki/Solvay_(entreprise))
+- Solvay SA (SLVYY) Stock Competitors & Similar Stocks ...Solvay SA : Comparaison Sectorielle (Produits chimiques de ...So : Solvay SA (SLVYY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Solvay SA Produits chimiques de diversification (Matériaux de base) - (https://seekingalpha.com/symbol/SLVYY/peers/comparison)
 - Solvay SA : Comparaison Sectorielle (Produits chimiques de ... : Comparaison sectorielle Solvay SA Produits chimiques de diversification (Matériaux de base) - Performances sectorielles SOLB:VIE (https://www.zonebourse.com/cours/action/SOLVAY-SA-37958046/secteur-consensus/)
-- Solvay S.A. Competitors  Companies like Solvay S.A. : View Solvay S.A.'s top competitors like BASF, Best Kosher Food, and Covestro. (https://rocketreach.co/solvay-sa-competitors_b438d0cbc1942c76)
+- Solvay SA (SOL) Comparaison des Concurrents Déclarés ... : Solvay SA (SOL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/SOL/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Financials & reports - Annual reports  Solvay : Download Solvay annual reports from 2008 to date. Following Solvay's acquisitions of Rhodia & Cytec, their previous annual reports are also included for your convenience. (https://www.solvay.com/en/investors/financial-reporting/annual-reports)
 - Solvay publie son rapport annuel intégré 2025 : Solvay a publié son rapport annuel intégré, qui donne un aperçu des performances financières, environnementales et sociétales de l'entreprise pour l'année 2025. (https://www.solvay.com/sites/solvay_solvay/files/2026-03/20260324+-+2025+Annual+Report+PR_FR.pdf)
-- Comptes et résultats Solvay : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Solvay : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/solvay-BE0003470755-comptes.html)
-- Résultats entreprise SOLVAY, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOLVAY SOLB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-SOLB/)
+- Comptes et résultats Solvay : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Solvay : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/solvay-BE0003470755-comptes.html)
+- Solvay SA -Annual Report 2025 - Rapport financier annuel… (FR) : Mar 24, 2026 · Le chiffre d'affaires net du Mexique et un site de production sont consolidés avec l'Amérique du Nord à partir de 2025 (auparavant en Amérique latine) Inclut le Moyen-Orient et l'Afrique. (https://financialfilings.com/filings/solvay-sa/annual-report/2026/42916884/)

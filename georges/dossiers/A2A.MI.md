@@ -1,6 +1,6 @@
 # A2A S.p.A. (A2A.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 14,959
 - Devise : EUR
-- Capitalisation : 6,788,220,928
-- PER (12 mois) : 9.872727
-- PER (prévu) : 10.870327
-- Cours / valeur comptable : 1.3131801
+- Capitalisation : 6,860,103,680
+- PER (12 mois) : 10.452381
+- PER (prévu) : 10.949269
+- Cours / valeur comptable : 1.3270857
 - Marge nette : 3.7%
 - Marge opérationnelle : 6.4%
 - ROE : 10.7%
 - Dette / capitaux propres (%) : 118.56
 - Liquidité générale : 1.113
-- Rendement du dividende (%) : 4.67
+- Rendement du dividende (%) : 4.74
 - Bêta : 0.795
 - Plus haut 52 sem. : 2.618
 - Plus bas 52 sem. : 2.054
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 12.7% | 15.6% | 15.5% | 10.3% |
 | Croissance du CA | 9.4% | -12.9% | -36.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- A2A - Wikipedia : A2A S.p.A. (branded as A2A Life Company) is an Italian company, organised as a società per azioni, that generates, distributes, and markets renewable energy, electricity, gas, integrated water supply, and waste management services. 34 The company has (https://en.wikipedia.org/wiki/A2A)
-- A2A Spa (A2A) Publicly Disclosed Competitors Comparison  ADVFN : A2A Spa (A2A) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/A2A/competitors)
-- A2A SpA Peers & Key Competitors - GlobalData : Discover information and data insights on A2A SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/a2a-spa/competitors/)
-- A2A S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle A2A S.p.A. Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles A2Am: (https://www.zonebourse.com/cours/action/A2A-S-P-A-111961838/secteur-notations/)
+- What is Competitive Landscape of A2A Company? – MatrixBCG.com : March 14, 2026 - Enel is A2A’s most formidable competitor, with a global renewables pipeline and scale that pressures A2A’s domestic expansion. 
+- A2A (OTCPK:AEMM.Y) - Stock Analysis - Simply Wall St : 6 days ago - Research A2A's (OTCPK:AEMM.Y) fundamentals, past performance, valuation, dividends and more. 
+- A2A S.p.A. company overview 2026: revenue €12.64B, Cyborg Score 7/10  AskCyborg : Major Italian and European utility competitors include Enel, Terna, and Hera, though A2A's focus on circular economy integration and… 
+- A2A Competitors: Complete List & Market Landscape : 1 day ago - List of A2A competitors: Company icon Plenitude Renewables, energy retail and electric vehicle charging eniplenitude.com 
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements, statements and reports  A2A - Gruppo A2A : Read the latest documents and A2A's historical performance archive. (https://www.gruppoa2a.it/en/investors/financial-sustainability-documents)
-- Corporate informative report archive  A2A - Gruppo A2A : A2A informs that annual financial report - including A2A S.p.A. draft financial statements and consolidated financial statements of A2A Group for the year ended December 31st, 2024, together with the management report (including the Sustainability Re (https://www.gruppoa2a.it/en/investors/governance/informative-report)
-- A2A - Annual Reports - CompaniesMarketCap.com : A2A S.p.A. is an Italian utility based in Brescia. It generates electricity in hydroelectric, solar, gas-fired and waste-to-energy plants. It sells electricity and gas, mainly in northern Italy. It also runs power grids, gas networks, district heatin (https://companiesmarketcap.com/a2a/annual-reports/)
+- Résultats entreprise A2A, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de A2A A2A MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gA2A/)
+- A2A (A2A.MI) - Aperçu financier - CompaniesMarketCap.com : A2A Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/a2a/apercu/)
 - A2a 2026 filings — annual reports & disclosures : All 87 regulatory filings released by A2a in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/a2a/2026/)

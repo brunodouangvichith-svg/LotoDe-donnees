@@ -1,6 +1,6 @@
 # Snam S.p.A. (SRG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 4,094
 - Devise : EUR
-- Capitalisation : 19,977,373,696
-- PER (12 mois) : 17.505882
-- PER (prévu) : 14.131725
-- Cours / valeur comptable : 2.0738678
+- Capitalisation : 20,225,746,944
+- PER (12 mois) : 17.72353
+- PER (prévu) : 14.307422
+- Cours / valeur comptable : 2.0996516
 - Marge nette : 29.1%
 - Marge opérationnelle : 47.7%
 - ROE : 12.5%
 - Dette / capitaux propres (%) : 215.557
 - Liquidité générale : 0.804
-- Rendement du dividende (%) : 5.09
+- Rendement du dividende (%) : 5.01
 - Bêta : 0.629
 - Plus haut 52 sem. : 6.87
 - Plus bas 52 sem. : 5.402
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 13.7% | 14.1% | 14.9% | 9.0% |
 | Croissance du CA | 8.6% | -16.4% | 20.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 943 | 1,002 | 999 | 1,074 |
+| Résultat opérationnel | 517 | 509 | 482 | 527 |
+| Résultat net | 360 | 275 | 375 | 174 |
+| Croissance du CA sur un an | 6.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Offshore Technology · Who carries the risk in Europe’s CCS value chain: DECARBON 2027
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Snam SpA Peers & Key Competitors - GlobalData : Snam SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/snam-spa/competitors/)
+- Snam SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Snam SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/snam-spa/competitors/)
 - Snam SPA (PK) (SNMRF) Comparaison des Concurrents Déclarés ... : Snam SPA (PK) (SNMRF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SNMRF/concurrents)
-- Snam’s Competitors, Revenue, Number of Employees, Funding ... : Snam’s Profile, Revenue and Employees. Snam is an Italy-based energy holding company that owns and operates businesses in areas such as natural oil and gas transportation and regasification infrastructure. Snam’s primary competitors include Thyssenga (https://www.owler.com/company/snam)
+- Snam S.p.A. (SNMRF) Stock Competitors & Similar Stocks ...Snam SpA (SRG) Publicly Disclosed Competitors Comparison  ADVF : Snam S.p.A. (SNMRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Snam SpA (SRG) key stats comparison - compare competitors by market cap, revenue, net incom (https://seekingalpha.com/symbol/SNMRF/peers/comparison)
 - Snam SpA (SRG) Publicly Disclosed Competitors Comparison  ADVFN : Snam SpA (SRG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/SRG/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports and sustainability reports - Snam : Apr 10, 2025 · Annual reports and sustainability reports Starting from the 2021 financial year, Snam publishes its Annual report in the European Single Electronic Format (ESEF), pursuant to Directive 2013/50/EU, which amends Directive 2004/109/EC (so (https://www.snam.it/en/documents/annual-reports.html)
+- Annual reports and sustainability reports - Snam : Apr 10, 2025 · Starting from the 2021 financial year, Snam publishes its Annual report in the European Single Electronic Format (ESEF), pursuant to Directive 2013/50/EU, which amends Directive 2004/109/EC (so-called "Transparency Directive"). (https://www.snam.it/en/documents/annual-reports.html)
 - Snam: 2025 Financial Results and 2026-2030 Strategic Plan : Mar 4, 2026 · CEO Agostino Scornajenchi will present the 2025 full year results and the plan to the financial community later today at Snam’s new headquarters. “We are investing 14 billion euros by 2030 to create an increasingly integrated, secure an (https://www.snam.it/en/media/news-and-press-releases/comunicati-stampa/2026/snam-2025-financial-results-and-2026-2030-strategic-plan.html)
-- Snam S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 5, 2026 · Snam S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Pour cette période, la société a enregistré un chiffre d'affaires de 3 885 ... (https://www.zonebourse.com/actualite-bourse/snam-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd8d080ff2d)
-- Société SNAM GROUPE : Chiffre d'affaires, statuts, extrait d ... : Description : SNAM GROUPE SAS au capital de 448.949 € Siège social : Avenue Jean Jaurès 12110 VIVIEZ 843 277 609 RCS RODEZ Le 19 Octobre 2026, les associés ont décidé la réduction du capital social de 151 euros par rachat et annulation d'actions, pou (https://www.pappers.fr/entreprise/snam-groupe-843277609)
+- Snam S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 5, 2026 · Snam S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/snam-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd8d080ff2d)
+- Société SNAM GROUPE : Chiffre d'affaires, statuts, extrait d ... : SNAM GROUPE à VIVIEZ (12110) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/snam-groupe-843277609)

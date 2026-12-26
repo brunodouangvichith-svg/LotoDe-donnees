@@ -1,6 +1,6 @@
 # European Medical Solutions (ALEMS.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,20 +56,24 @@ Ratios calculés :
 | ROE | 15.3% | 5.3% | -7.2% | -52.4% |
 | Croissance du CA | 10.6% | 11.3% | 15.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- European Medical Solutions : secteur d’activité, comparables ... : European Medical Solutions évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’e (https://www.abcbourse.com/marches/secteur/ALEMSp)
+- European Medical Solutions : secteur d’activité, comparables ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/ALEMSp)
 - Secteur — Comparaison avec European Medical Solutions  Le ... : Dec 9, 2026 · Comparez European Medical Solutions avec les autres actions du secteur : cours, variations, ISIN et fiches complètes. (https://www.leguideboursier.com/bourse/actions/european-medical-solutions/secteur/)
-- European Medical Solutions : Comparaison sectorielle de la ... : Comparaison sectorielle European Medical Solutions Laboratoires d'analyses médicales (Santé) - Performances sectorielles ALEMS:EBR (https://www.zonebourse.com/cours/action/EUROPEAN-MEDICAL-SOLUTION-27491857/secteur-finances/)
 - European Medical Solutions, secteur d'activité en bourse et ... : European Medical Solutions appartient au secteur d'activité Produits pharmaceutiques et biotechnologies. Comparez l'action avec les sociétés du même secteur, que ce soit leurs performances boursières ou leur capitalisation. (https://web3.abcbourse.com/marches/secteur/ALEMSp)
+- European Medical Solutions (EBR:ALEMS) Stock Price, Chart & NewsEuropean Medical Solutions : Comparaison sectorielle de  : 2 days ago · Get the latest European Medical Solutions (EBR:ALEMS) stock price quote with financials, statistics, dividends, charts, historical data and more. Comparaison sectorielle European Medical Solutions Laboratoires d'analyses médicales (Santé (https://stockanalysis.com/quote/ebr/ALEMS/)
 
 ## Recherche web : résultats et perspectives
 
-- Espace investisseurs - EMS - european-medical-solutions.eu : Jun 11, 2026 · 29/04/2022 – Résultats annuels 2021 – Apport de la division imagerie médicale de DMS Group effective depuis le 1er janvier 2022 – IR 20/04/2022 – Chiffre d’affaires de 8,7 M€ au 1er trimestre 2022 – IR (https://www.european-medical-solutions.eu/espace-investisseurs/)
-- RÉSULTATS ANNUELS 2025 - european-medical-solutions.eu : 14 avril 2026 - 17h45 - EMS GROUP (Euronext Growth Paris et Bruxelles : BE0974497290 - ALEMS - European Medical Solutions), spécialiste des systèmes d'imagerie médicale de haute performance pour la Radiologie numérique et l'Ostéodensitométrie, publie (https://www.european-medical-solutions.eu/wp-content/uploads/2026/04/EMS-GROUP-CP-RESULTATS-ANNUELS-2025-14042026-FR.pdf)
-- Comptes et résultats European Medical : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'European Medical : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/european-medical-s-BE0974497290-comptes.html)
-- EUROPEAN MEDICAL SOLUTIONS (ex DMS IMAGING) : RÉSULTATS ... : Apr 14, 2026 · 21/04/2026 Chiffre d'affaires 1 er trimestre 2026 La publication interviendraaprès la clôture du marché d'Euronext Paris et Bruxelles. *calendrier prévisionnel susceptible d'être modifié. (https://www.boursorama.com/bourse/actualites/european-medical-solutions-ex-dms-imaging-resultats-annuels-2025-ae1574bc7e5b27ae5ff2d55e580a6165)
+- Espace investisseurs - EMS - european-medical-solutions.eu : Jun 11, 2026 · European Medical Solutions est une société anonyme de droit belge, à Conseil d’administration. La fonction de Président de Conseil d’administration est exercée par M. Samuel Sancerni, depuis le 13 janvier 2025. (https://www.european-medical-solutions.eu/espace-investisseurs/)
+- RÉSULTATS ANNUELS 2025 - european-medical-solutions.eu : En 2025, le chiffre d'affaires consolidé de EMS Group a atteint 49,9 M€, en croissance de +11% par rapport à 2024, avec une progression également répartie entre les deux activités du Groupe. (https://www.european-medical-solutions.eu/wp-content/uploads/2026/04/EMS-GROUP-CP-RESULTATS-ANNUELS-2025-14042026-FR.pdf)
+- EUROPEAN MEDICAL SOLUTIONS (ex DMS IMAGING) : RÉSULTATS ... : Apr 14, 2026 · En 2025, le chiffre d'affaires consolidé de EMS Group a atteint 49,9 M€, en croissance de +11% par rapport à 2024, avec une progression également répartie entre les deux activités du Groupe. (https://www.boursorama.com/bourse/actualites/european-medical-solutions-ex-dms-imaging-resultats-annuels-2025-ae1574bc7e5b27ae5ff2d55e580a6165)
+- Comptes et résultats European Medical : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'European Medical : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/european-medical-s-BE0974497290-comptes.html)

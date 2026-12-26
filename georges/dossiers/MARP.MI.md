@@ -1,6 +1,6 @@
 # Marzocchi Pompe S.p.A. (MARP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Italy
 - Effectif : 220
 - Devise : EUR
-- Capitalisation : 12,160,015
-- PER (12 mois) : 17.363636
-- Cours / valeur comptable : 0.57773745
+- Capitalisation : 12,096,350
+- PER (12 mois) : 17.272728
+- Cours / valeur comptable : 0.57471263
 - Marge nette : 1.9%
 - Marge opérationnelle : 3.2%
 - ROE : 3.4%
 - Dette / capitaux propres (%) : 90.902
 - Liquidité générale : 2.189
-- Rendement du dividende (%) : 3.06
+- Rendement du dividende (%) : 3.16
 - Bêta : 0.216
 - Plus haut 52 sem. : 2.54
-- Plus bas 52 sem. : 1.87
+- Plus bas 52 sem. : 1.82
 
 ## Activité (Yahoo Finance)
 
@@ -55,16 +55,17 @@ Ratios calculés :
 | ROE | -2.6% | 1.5% | 13.1% | 9.2% |
 | Croissance du CA | -7.2% | -19.5% | 2.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- MARZOCCHI POMPE_1H 2026 Results_Presentation_28 September 2026_V2 : Company Marzocchi Pompe is a leading world player in the design, production and marketing of high-performance external gear pumps and motors, which are used in sectors like: industrial (textile machines, machine tools, plastic injection machines, med (https://www.marzocchipompe.com/wp-content/uploads/2026/10/MARZOCCHI-POMPE_1H-2026-Results_Presentation_28-September-2026-1.pdf)
-- Marzocchi Pompe S.p.A. Competitors - RocketReach : View Marzocchi Pompe S.p.A.'s top competitors like Bosch Rexroth, Cleveland Gear Co Inc, and Danfoss. (https://rocketreach.co/marzocchi-pompe-spa-competitors_b45f1c2efc6aa335)
-- Top Marzocchi Pompe Competitors and Alternatives  Craft.co : Marzocchi Pompe's main competitors include Turning Point Propellers, Intermarine, Rentunder Holding and Caspian Energy Group. Compare Marzocchi Pompe to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/marzocchi-pompe-s-p-a/competitors)
-- Marzocchi Pompe SpA (MIL:MARP) Competitors 2026 - GuruFocus : Compare Marzocchi Pompe SpA (MIL:MARP) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/MIL:MARP/analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

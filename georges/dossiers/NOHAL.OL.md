@@ -1,6 +1,6 @@
 # Nordic Halibut AS (NOHAL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,20 +55,29 @@ Ratios calculés :
 | ROE | -1.5% | -24.5% | -12.0% | -17.1% |
 | Croissance du CA | 60.6% | -11.2% | 27.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 39 | 54 | 48 | 45 |
+| Résultat opérationnel | 10 | -25 | -30 | 31 |
+| Résultat net | -3 | -17 | -38 | 29 |
+| Croissance du CA sur un an | 61.6% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Top Nordic Halibut Alternatives, Competitors - CB Insights : The company offers a range of seafood products, including cold-water prawns, Greenland halibut, Atlantic cod, and snow crab, which are processed and distributed globally. (https://www.cbinsights.com/company/nordic-halibut/alternatives-competitors)
 - INVESTOR - Nordic Halibut : Nordic Halibut is on an ambitious path to becoming the world’s largest Halibut farmer. Our growth plan targets 4,500 tonnes HOG by 2028 and 10,350 tonnes HOG by 2031. (https://www.nordichalibut.com/investor)
-- NORDIC HALIBUT  NO0003058109  Euronext exchange Live quotesNordic Halibut: Sector Comparison (Aquaculture) by Analyst .. : 1 day ago · Stock NORDIC HALIBUT AS Common Stock NO0003058109 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news Sector comparison Nordic Halibut Aquaculture (Consumer Non-Cyclicals) - Sector performance NOHAL: (https://live.euronext.com/en/product/equities/no0003058109-merk)
 - Nordic Halibut: Sector Comparison (Aquaculture) by Analyst ... : Sector comparison Nordic Halibut Aquaculture (Consumer Non-Cyclicals) - Sector performance NOHAL: (https://www.marketscreener.com/quote/stock/NORDIC-HALIBUT-122045506/sector-consensus/)
+- NORDIC HALIBUT  NO0003058109  Euronext exchange Live quotesNordic Halibut AS (NOHAL) Capitalisation - Investing.comNordi : 3 days ago · Stock NORDIC HALIBUT AS Common Stock NO0003058109 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news Nous avons identifié les entreprises suivantes comme étant similaires à Nordic Halibut AS car el (https://live.euronext.com/en/product/equities/no0003058109-merk)
 
 ## Recherche web : résultats et perspectives
 

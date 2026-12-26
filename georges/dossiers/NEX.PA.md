@@ -1,6 +1,6 @@
 # Nexans S.A. (NEX.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 25,700
 - Devise : EUR
-- Capitalisation : 4,387,389,952
-- PER (prévu) : 10.771262
-- Cours / valeur comptable : 2.066192
+- Capitalisation : 4,487,598,592
+- PER (prévu) : 11.01728
+- Cours / valeur comptable : 2.113384
 - Marge nette : 1.0%
 - Marge opérationnelle : 5.9%
 - ROE : 9.8%
 - Dette / capitaux propres (%) : 115.785
 - Liquidité générale : 1.039
-- Rendement du dividende (%) : 2.83
+- Rendement du dividende (%) : 2.82
 - Bêta : 0.926
 - Plus haut 52 sem. : 169.0
 - Plus bas 52 sem. : 93.5
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | 17.6% | 15.4% | 13.0% | 14.8% |
 | Croissance du CA | 12.9% | -11.2% | -6.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Energy Monitor · Nexans to buy Viakable from Xignux in $4.4bn deal
@@ -66,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Nexans (NEX) Analyse et présentation de la part de marché ... : Consultez les performances de Nexans pendant février 2026, analysez l'état des actions Nexans et la situation financière, découvrez les principaux concurrents de Nexans, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/nexans.co/)
+- Nexans (NEX) Analyse et présentation de la part de marché ... : Vous pouvez consulter ci-dessous les performances des actions Nexans au cours des 12 derniers mois jusqu'à novembre 2026. Comprendre la part de marché et la portée potentielle du marché de Nexans. Analyser les métriques d'engagement Nexans. (https://www.similarweb.com/fr/company/nexans.co/)
 - Nexans (NEX) Comparaison des Concurrents Déclarés ... : Nexans (NEX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nexans-NEX/concurrents)
 - Top Nexans Competitors and Alternatives  Craft.co : Nexans's main competitors include General Cable Technologies, Bekaert, Elsewedy Electric, Prysmian, Belden, Furukawa Electric Group and Fujikura. Compare Nexans to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/nexans/competitors)
-- Nexans - 3137 Competitors and Alternatives - Tracxn : How many competitors does Nexans have? Nexans has 3314 competitors, of which 3137 are active, 52 are funded and 474 have exited. (https://tracxn.com/d/companies/nexans/__A423n9pe2Z7lM-44la4pgiUEbj4gZnEDQtFb97kID-A/competitors)
+- Nexans (NEX) Analyse et présentation de la part de marché ... : Consultez les performances de Nexans pendant mars 2025, analysez l'état des actions Nexans et la situation financière, découvrez les principaux concurrents de Nexans, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/nexans.cl/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers - Nexans : Ce rapport souligne notre engagement fort envers la RSE, nos initiatives stratégiques et nos objectifs financiers ambitieux. Découvrez comment Nexans tire parti des mégatendances et mène la transition énergétique, avec un fort accent porté sur l’inno (https://www.nexans.com/fr/finance/informations-financieres/resultats-financiers/)
 - Résultats financiers 2025 - Nexans : Feb 19, 2026 · En 2025, le chiffre d’affaires standard s’est élevé à 6,1 milliards d’euros (chiffre d’affaires courant de 7,8 milliards d’euros), avec une croissance organique forte de +8,3 %, nettement supérieure à nos objectifs à moyen terme. (https://www.nexans.com/fr/information-reglementee/resultats-financiers-2025/)
-- Comptes et résultats Nexans : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Nexans : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nexans-FR0000044448-comptes.html)
+- Comptes et résultats Nexans : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Nexans : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nexans-FR0000044448-comptes.html)
 - Résultats entreprise NEXANS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NEXANS NEX Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNEX/)

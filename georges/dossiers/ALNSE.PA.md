@@ -1,6 +1,6 @@
 # NSE S.A. (ALNSE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 763
 - Devise : EUR
-- Capitalisation : 149,629,648
-- PER (12 mois) : 19.739132
-- PER (prévu) : 15.30681
-- Cours / valeur comptable : 2.902999
+- Capitalisation : 149,959,216
+- PER (12 mois) : 19.78261
+- PER (prévu) : 15.340526
+- Cours / valeur comptable : 2.9093933
 - Marge nette : 6.3%
 - Marge opérationnelle : 9.9%
 - ROE : 15.6%
 - Dette / capitaux propres (%) : 59.011
 - Liquidité générale : 1.784
-- Rendement du dividende (%) : 0.61
+- Rendement du dividende (%) : 0.59
 - Bêta : 0.31
 - Plus haut 52 sem. : 53.8
 - Plus bas 52 sem. : 33.0
@@ -57,17 +57,21 @@ Ratios calculés :
 | ROE | 10.9% | 8.7% | 10.6% | 8.5% |
 | Croissance du CA | 5.8% | 34.5% | 17.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Home - NSE Group - A world of Services : NSE is an international group of services in the Defense, Aeronautics, Transport & Industry and Consumer Electronics sectors. (https://www.nse-groupe.com/en/)
+- Accueil - NSE Groupe - A world of Services I NSE GROUPE : NSE : Plus qu'un groupe Défense, Aéronautique, Mobilité & Industrie, Electronique Services. Les industries développant des systèmes électroniques complexes ont besoin de services adaptés à chacun de leurs défis technologiques. (https://www.nse-groupe.com/)
+- NSE : secteur d’activité, comparables et performances ...NSE SA (ALNSE) Chiffre d'affaires - Investing.comNSE SA, ALNSE: : NSE et son secteur Aérospatiale et défense : comparaison avec 24 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Nous avons identifié les entreprises suivantes comme étant similaires à NSE SA car elles op (https://www.abcbourse.com/marches/secteur/ALNSEp)
+- NSE SA (ALNSE) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à NSE SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la... (https://fr.investing.com/pro/XPAR:ALNSE/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats NSE : chiffre d'affaires, résultat net ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de NSE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nse-FR0004065639-comptes.html)
-- Résultats annuels 2024 : Chiffre d’affaires record : 103,6 M ... : NSE est cotée sur Euronext GrowthTM à Paris. Au titre de l’exercice 2024, NSE a enregistré un chiffre d’affaires de 103,6 M€, le plus élevé de son histoire, en croissance de +35% par rapport à 2023, dans la continuité de la dynamique enclenchée depui (https://www.nse-groupe.com/wp-content/uploads/2025/04/NSE_Communique-Resultats-2024.pdf)
-- NSE SA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🚀 Aérospatiale 🔫 Défense et armement Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/nse-sa/rapports-annuels/)
-- NSE S.A. publie ses résultats annuels pour l'exercice clos le ... : Apr 29, 2026 · NSE S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 109,55 millions d ... (https://www.zonebourse.com/actualite-bourse/nse-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58dfdf80f026)
+- recherche indisponible (No results found.)

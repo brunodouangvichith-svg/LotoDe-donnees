@@ -1,6 +1,6 @@
 # Aker BP ASA (AKRBP.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 3,013
 - Devise : NOK
-- Capitalisation : 198,229,655,552
-- PER (12 mois) : 9.483071
-- PER (prévu) : 10.054957
-- Cours / valeur comptable : 1.7327998
+- Capitalisation : 196,586,684,416
+- PER (12 mois) : 9.404473
+- PER (prévu) : 9.971621
+- Cours / valeur comptable : 1.718438
 - Marge nette : 16.1%
 - Marge opérationnelle : 68.8%
 - ROE : 17.7%
 - Dette / capitaux propres (%) : 79.286
 - Liquidité générale : 1.165
-- Rendement du dividende (%) : 8.14
+- Rendement du dividende (%) : 7.9
 - Bêta : 0.008
 - Plus haut 52 sem. : 394.8
 - Plus bas 52 sem. : 248.5
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 1.2% | 14.4% | 10.8% | 12.9% |
 | Croissance du CA | -12.6% | -9.8% | 5.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3,872 | 3,598 | 2,994 | 2,487 |
+| Résultat opérationnel | 2,755 | 2,694 | 2,051 | 1,270 |
+| Résultat net | 986 | 521 | 758 | -145 |
+| Croissance du CA sur un an | 49.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Offshore Technology · Who carries the risk in Europe’s CCS value chain: DECARBON 2027
@@ -67,14 +78,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aker BP ASA: Sector comparison of financial health (Other Oil & Gas Exploration and Production ) : Sector comparison Aker BP ASA Other Oil & Gas Exploration and Production (Energy) - Sector performance AKRBP: 
-- Aker BP - Marque - Cours - Action - Bourse : La marque Aker BP, fondée en 2000 (Norvège), fait partie de notre Top notoriété web Pétrole & Gaz, a 170 marques concurrentes. Aker BP fait partie du secteur d’activité Pétrole & Gaz. 
-- Aker (AKER) : la holding cachée de Norvège ! : 3 weeks ago - Les participations sont regroupées en grands secteurs, l’énergie, l’intelligence artificielle et le numérique, les produits de… 
-- Aker BP ASA Competitors  Companies like Aker BP ASA : View Aker BP ASA's top competitors like CNOOC, Chevron, and ConocoPhillips. 
+- Aker BP ASA (AKRBF) vs. Competitors: Compare Ratings, Earnings & Price - TipRanks.com : Name: NO:OKEA OKEA ASA; Price: $48.30; Market Cap: $5.11B; P/E Ratio: 8.10; Yearly Gain: 129.45%; Analyst Consensus: ―; Analyst Price Target: Unlock… 
+- Aker (AKER) : la holding cachée de Norvège ! : 1 month ago - Les participations sont regroupées en grands secteurs, l’énergie, l’intelligence artificielle et le numérique, les produits de la mer et… 
+- Aker BP - Marque - Cours - Action - Bourse : Le code ISIN de Aker BP ASA (numéro mondial de société cotée) est NO0010345853. Aker BP fait partie du secteur d’activité Pétrole & Gaz. 
+- Aker BP (OTCPK:AKRB.F) - Stock Analysis - Simply Wall St : April 8, 2026 - Research Aker BP's (OTCPK:AKRB.F) fundamentals, past performance, valuation, dividends and more. 
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Aker BP : Oct 29, 2026 · Reports archive ... Downloads PDF – 7.17 MB Latest Aker BP Investor Presentation 06.11.2026 Download XLSX – 171 KB Aker BP databook (XLS) (https://akerbp.com/en/investor/reports-and-presentations/)
-- Annual report - akerbp.com : Aker BP had approximately 3,100 (3,000) employees and a portfolio of 190 (196) licences as of 31 December 2025, of which Aker BP was the operator for 131 (132) licences and partner in 59 (64). (https://akerbp.com/wp-content/uploads/2026/03/akerbp-annual-report-2025.pdf)
-- AKRBP - Aker BP ASA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Aker BP ASA (AKRBP:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/akrbp/financials)
-- 20 Annual 25 Report - akerasa.com : eate lasting value. As an active owner, Aker works closely with portfolio company management and boards to drive improvements across strategy, operations, capital structure, and growth, including through partnershi Aker's investments are concentrated (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker_ASA_Annual_Report-2025.pdf)
+- recherche indisponible (No results found.)

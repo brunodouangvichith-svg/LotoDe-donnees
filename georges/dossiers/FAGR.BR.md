@@ -1,6 +1,6 @@
 # Fagron NV (FAGR.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Belgium
 - Effectif : 4,880
 - Devise : EUR
-- Capitalisation : 1,952,191,232
-- PER (12 mois) : 21.28
-- PER (prévu) : 16.22723
-- Cours / valeur comptable : 3.281115
+- Capitalisation : 1,955,860,736
+- PER (12 mois) : 21.32
+- PER (prévu) : 16.257732
+- Cours / valeur comptable : 3.2872825
 - Marge nette : 8.9%
 - Marge opérationnelle : 14.3%
 - ROE : 16.7%
 - Dette / capitaux propres (%) : 106.351
 - Liquidité générale : 1.771
-- Rendement du dividende (%) : 1.54
+- Rendement du dividende (%) : 1.5
 - Bêta : 0.282
-- Plus haut 52 sem. : 26.7
+- Plus haut 52 sem. : 26.75
 - Plus bas 52 sem. : 20.85
 
 ## Activité (Yahoo Finance)
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 16.5% | 16.1% | 15.2% | 17.2% |
 | Croissance du CA | 10.0% | 14.3% | 11.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Fagron (ENXTBR:FAGR) Stock May Be Undervalued As Cash Flow Stays Strong
@@ -68,13 +74,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Fagron NV Peers & Key Competitors - GlobalData : Discover information and data insights on Fagron NV's key competitors and market peers. Fagron NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/fagron-nv/competitors/)
-- Fagron N.V. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Fagron N.V. Pharmacies - Autres (Santé) - Performances sectorielles RCUS: (https://www.zonebourse.com/cours/action/FAGRON-N-V-111965190/secteur-notations/)
-- Concurrents de fagron.nl - Top sites comme fagron.nl  Similarweb : Les 10 sites les plus performants comme fagron.nl en juin 2026 sont classés par leur affinité avec fagron.nl en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/fagron.nl/competitors/)
 - Top Fagron Competitors and Alternatives  Craft.co : Fagron's main competitors include Medisca, Tristel, Advera Health and Ain Al Khaleej Hospital. Compare Fagron to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/fagron/competitors)
+- Fagron Competitors and Alternatives - Owler : Fagron's top competitors include Argenx, Pharming and MEDISCA. See the full list of Fagron alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/fagron/competitors)
+- Concurrents de fagron.nl - Top sites comme fagron.nl  Similarweb : Les 10 sites les plus performants comme fagron.nl en juin 2026 sont classés par leur affinité avec fagron.nl en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/fagron.nl/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Reports - Fagron : Apr 9, 2021 · Fagron focuses on optimizing and innovating pharmaceutical compounding to widen the therapeutic scope of prescribers worldwide. (https://investors.fagron.com/annual-reports/)
 - Financial results - Fagron Investors : © Copyright 2026 Fagron. All rights reserved. (https://investors.fagron.com/financial-results/)
-- Comptes et résultats Fagron : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Fagron : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fagron-BE0003874915-comptes.html)
+- Comptes et résultats Fagron : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Fagron : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fagron-BE0003874915-comptes.html)
 - Fagron NV publie ses résultats annuels pour l'exercice clos ... : Feb 12, 2026 · Fagron NV a publié ses résultats financiers pour l'exercice complet clos au 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 952,17 millions EUR, contre... (https://www.zonebourse.com/actualite-bourse/fagron-nv-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5ddad089ff2d)

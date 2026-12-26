@@ -1,6 +1,6 @@
 # Kaleon S.p.A. (KLN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | 5.9% | 24.6% | 61.6% |
 | Croissance du CA | 9.3% | 0.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Kaleon : secteur d’activité, comparables et performances ... : Kaleon et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Kaleon évolue au sein du secteur Voyages et loisirs. Cette page permet de comparer la performance boursière de l’action avec les s (https://www.abcbourse.com/marches/secteur/ALKLNp)
+- Kaleon : secteur d’activité, comparables et performances ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/ALKLNp)
 - KALEON Cours Action ALKLN, Cotation Bourse ... - Boursorama : Le cours de l'action KALEON ALKLN en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALKLN/)
-- KALEON  IT0005678104  Euronext exchange Live quotes : Stock KALEON Common Stock IT0005678104 ALXP Euronext Growth Paris Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005678104-ALXP)
-- Kaleon S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Kaleon S.p.A. (ALKLN). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/KALEON-S-P-A-199165659/finances-segments/)
+- KALEON  IT0005678104  Euronext exchange Live quotes : Kaleon s’implante en France et signe un accord pour l’acquisition d’Alfran, opérateur de 7 sites ... Le conseil d'administration de Kaleon exprime ses plus profondes condoléances à la suite du décès... Kaleon's Board of Directors Expresses Its Deepes (https://live.euronext.com/en/product/equities/IT0005678104-ALXP)
+- Kaleon – Heritage Management for Cultural Assets : Kaleon pioneers an innovative approach to heritage management, enhancing the value of national and international treasures. (https://kaleon.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Kaleon - Une solide première publication – Chiffre d’affaires ... : Une solide première publication – Chiffre d’affaires 2025 La première publication post-IPO de Kaleon confirme une trajectoire de croissance solide, en ligne avec nos attentes, avec un chiffre d’affaires 2025 de 23,2 M€, en hausse de +6,8 % par rappor (https://kaleon.com/wp-content/uploads/2026/06/Une-solide-premiere-publication-–-Chiffre-daffaires-2025.pdf)
 - HIFFRE D’AFFAIRES ONSOLIDÉ 2025 DE 23,2 M€ - kaleon.com : Le chiffre d’affaires total du segment « Hospitality » au 31 décembre 2025 s’est élevé à 0,2 million d’euros, en forte hausse de 45% par rapport aux 0,1 million d’euros enregistrés sur la même période en 2024. (https://kaleon.com/wp-content/uploads/2026/02/2026.02.16-KALEON-CP-revenus-2025_FR_final-1.pdf)
-- KALEON S.P.A - lesechos-comfi.lesechos.fr : Mar 30, 2026 · Résultats annuels 2025 : Kaleon affiche une progression soutenue du chiffre d'affaires (+6,8%) et de la marge d'EBITDA ajusté. Assemblée générale ordinaire et extraordinaire convoquée le 29 avril 2026 (https://lesechos-comfi.lesechos.fr/press-release/kaleon-spa-epa-informations-privilegiees-communique-sur-comptes-resultats-kvj0W8u7ycw)
-- Société KALEON (943180901) : Chiffre d'affaires, statuts ... : Apr 10, 2025 · KALEON à ANGLET (64600) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/kaleon-943180901)
+- Kaleon - Une solide première publication – Chiffre d’affaires ... : La première publication post-IPO de Kaleon confirme une trajectoire de croissance solide, en ligne avec nos attentes, avec un chiffre d’affaires 2025 de 23,2 M€, en hausse de +6,8 % par rapport à 2024 (+9,2 % à périmètre constant). (https://kaleon.com/wp-content/uploads/2026/06/Une-solide-premiere-publication-–-Chiffre-daffaires-2025.pdf)
+- Kaleon - Chiffre d’affaires consolidé 2025 de 23,2 M€ en ... : Feb 16, 2026 · Chiffre d’affaires consolidé au 31 décembre 2025 : 23,2 M€ contre 21,7 M€ au 31 décembre 2024 Au sein de l’offre de services, solides performances du « Ticketing », avec des revenus ... (https://www.boursorama.com/bourse/actualites/kaleon-chiffre-d-affaires-consolide-2025-de-23-2-m-en-croissance-de-6-8-vs-2024-9-2-a-perimetre-constant-159d7b7f630b2494cafcddf2292ed887)
+- Kaleon S.p.A. : Résultats annuels 2025  Zonebourse : Mar 30, 2026 · Progression soutenue du chiffre d’affaires et amélioration de la marge d’EBITDA ajusté Chiffre d’affaires consolidé de 23,2 M€ (+6,8% en glissement annuel ; +9,2% à périmètre courant ... (https://www.zonebourse.com/actualite-bourse/kaleon-s-p-a-resultats-annuels-2025-ce7e51d9df8af720)

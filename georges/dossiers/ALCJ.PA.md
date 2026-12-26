@@ -1,6 +1,6 @@
 # Crossject Société Anonyme (ALCJ.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 110
 - Devise : EUR
-- Capitalisation : 81,241,696
-- PER (prévu) : 2.5769231
-- Cours / valeur comptable : 26.800001
+- Capitalisation : 83,545,560
+- PER (prévu) : 2.65
+- Cours / valeur comptable : 27.56
 - Marge nette : 0.0%
 - Marge opérationnelle : -11245.3%
 - ROE : -1499.0%
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | 212.7% | 478.7% | 163.9% | -415.4% |
 | Croissance du CA | n/d | -100.0% | -84.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Société CROSSJECT : Chiffre d'affaires, statuts, extrait d ... : CROSSJECT à DIJON (21000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/crossject-438822215)
-- Société CROSSJECT à DIJON (21000). Chiffre d'affaires ... : Jul 4, 2017 · CROSSJECT à DIJON (21000). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 438822215 (https://www.societe.com/societe/crossject-438822215.html)
+- Société CROSSJECT : Chiffre d'affaires, statuts, extrait d ... : Les acquisitions pourront être effectuées en vue : d’assurer l’animation du marché secondaire ou la liquidité de l’action CROSSJECT par l’intermédiaire d’un prestataire de service d’investissement au travers d’un contrat de liquidité conforme à la pr (https://www.pappers.fr/entreprise/crossject-438822215)
+- Société CROSSJECT à DIJON (21000). Chiffre d'affaires ... : Jul 4, 2017 · Surveiller la liste complète des entreprises du secteur " Recherche-développement en autres sciences physiques et naturelles " dans la Côte-d'Or (21). Demandez à recevoir par mail l'ensemble des actionnaires présents dans les statuts à  (https://www.societe.com/societe/crossject-438822215.html)
 - CROSSJECT Cours Action ALCJ, Cotation Bourse Euronext Paris ... : Le cours de l'action CROSSJECT ALCJ en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALCJ/)
-- Société CROSSJECT PHARMA : Chiffre d'affaires, statuts ... : Oct 11, 2016 · CROSSJECT PHARMA à DIJON (21000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/crossject-pharma-822999611)
+- Société CROSSJECT PHARMA : Chiffre d'affaires, statuts ... : Oct 5, 2016 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Cette entreprise a disposé de la confidentialité totale de ses comptes en 2018 car elle ne d (https://www.pappers.fr/entreprise/crossject-pharma-822999611)
 
 ## Recherche web : résultats et perspectives
 
-- RAPPORT ANNUEL - crossject.com : CROSSJECT Société anonyme à Directoire et Conseil de surveillance au capital de 5 284 455,30 euros Siège social : 6 rue Pauline Kergomard - ZAC Parc Mazen Sully - 21000 Dijon 438 822 215 RCS DIJON (Ci-après la « Société ») (https://crossject.com/wp-content/uploads/2026/09/RAPPORT-FINANCIER-2025.pdf)
-- Société CROSSJECT à DIJON (21000). Chiffre d'affaires ... : Jul 4, 2017 · CROSSJECT à DIJON (21000). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 438822215 (https://www.societe.com/societe/crossject-438822215.html)
-- Société CROSSJECT : Chiffre d'affaires, statuts, extrait d ... : Description : CROSSJECT Société anonyme à directoire et conseil de surveillance Au capital de 5 332 937,50 euros Siège social : 6 Rue Pauline Kergomard Zac Parc Mazen Sully 21000 DIJON 438 822 215 RCS DIJON Par décision du 26 mai 2026, le Président d (https://www.pappers.fr/entreprise/crossject-438822215)
-- Société CROSSJECT PHARMA : Chiffre d'affaires, statuts ... : Oct 11, 2016 · CROSSJECT PHARMA à DIJON (21000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/crossject-pharma-822999611)
+- RAPPORT ANNUEL - crossject.com : En application des règles légales, et au-delà de l’examen des comptes annuels et du rapport du Directoire au sujet desquels il vient de vous faire ses observations, le Conseil de Surveillance entend périodiquement, et au minimum tous les 3 mois, le D (https://crossject.com/wp-content/uploads/2026/09/RAPPORT-FINANCIER-2025.pdf)
+- Société CROSSJECT à DIJON (21000). Chiffre d'affaires ... : Jul 4, 2017 · Trouver des clients dans ce secteur 82 sociétés exercent la même activité que CROSSJECT dans la Côte-d'Or (21). (https://www.societe.com/societe/crossject-438822215.html)
+- Comptes et résultats Crossject : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Crossject : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/crossject-FR0011716265-comptes.html)
+- Communiqués financiers - Crossject  Auto-injection sans ... : Consultez les derniers communiqués financiers de Crossject : informations sur les résultats, annonces stratégiques et données clés pour les investisseurs et partenaires. (https://crossject.com/fr/communique-de-presse/)

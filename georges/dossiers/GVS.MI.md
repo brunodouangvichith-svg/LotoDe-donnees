@@ -1,6 +1,6 @@
 # GVS S.p.A. (GVS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,930
 - Devise : EUR
-- Capitalisation : 1,223,158,912
-- PER (12 mois) : 29.043476
-- PER (prévu) : 21.362328
-- Cours / valeur comptable : 2.619608
+- Capitalisation : 1,232,314,368
+- PER (12 mois) : 29.26087
+- PER (prévu) : 21.522226
+- Cours / valeur comptable : 2.6392157
 - Marge nette : 9.8%
 - Marge opérationnelle : 17.8%
 - ROE : 9.6%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 4.2% | 7.4% | 4.1% | 7.4% |
 | Croissance du CA | -0.7% | 0.9% | 10.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 116 | 111 | 106 | 113 |
+| Résultat opérationnel | 18 | 17 | 14 | 18 |
+| Résultat net | 10 | 12 | 11 | 9 |
+| Croissance du CA sur un an | 14.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · GVS (BIT:GVS) Stock May Be 30% Overvalued On Cash Flow Views
@@ -68,13 +79,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - GVS S.p.A Competitors  Companies like GVS S.p.A - RocketReach : View GVS S.p.A's top competitors like 3M, Beckman Coulter Life Sciences, and Donaldson. (https://rocketreach.co/gvs-spa-competitors_b4467852faeacf7d)
-- GVS - 2026 Company Profile, Team, Funding, Competitors ...GVS S.p.A. : Comparaison Sectorielle de la Valorisation ...Gvs : Mar 9, 2026 · GVS is a public company based in Bologna (Italy), founded in 1979. It operates as a Manufacturer and supplier of filters to OEMs. GVS has raised an undisclosed amount in funding. The company has 213 active competitors, including 2 funde (https://tracxn.com/d/companies/gvs/__oLbrwd9fqOCZv_mvMf9NXCFd4Ihnx9bxzQ2VDilT_R4)
-- GVS S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle GVS S.p.A. Fournitures médicales (Santé) - Performances sectorielles GVS:BIT (https://www.zonebourse.com/cours/action/GVS-S-P-A-108665627/secteur-valorisation/)
-- Gvs Spa in the Laboratory Filtration Market : Explore gvs spa in Laboratory Filtration market size, share, growth trends, key drivers, challenges, opportunities, regional analysis, and forecasts through 2029. (https://www.marketsandmarkets.com/Market-Reports/company/laboratory-filtration-market/gvs_spa)
+- GVS S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle GVS S.p.A. Fournitures médicales (Santé) - Performances sectorielles GVSm: (https://www.zonebourse.com/cours/action/GVS-S-P-A-112113630/secteur-valorisation/)
+- GVS S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle GVS S.p.A. Fournitures médicales (Santé) - Performances sectorielles GVS:BIT (https://www.zonebourse.com/cours/action/GVS-S-P-A-108665627/secteur-notations/)
+- GVS  GVS S.p.A. Stock Overview (Italy: Milan)  Barron's : 3 days ago · GVS SpA engages in the manufacture of filter solutions for the healthcare and life sciences, energy and mobility, and health and safety industry application sectors. It focuses on the... (https://www.barrons.com/market-data/stocks/gvs?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Statements - Investor Relations  GVS : Mar 31, 2025 · Consult GVS Group Financial Statements. Highly technological filtration solutions for a wide range of sectors. Discover more. (https://www.gvs.com/en/investor-relations/financial-statements/)
-- Bilanci e Relazioni - Investor Relations  GVS : Mar 31, 2025 · Consulta l'archivio del bilanci e delle relazioni del Gruppo GVS. Soluzioni filtranti altamente tecnologiche per numerosi settori. (https://www.gvs.com/it/investor-relations/bilanci-e-relazioni/)
-- GVS S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels GVS S.p.A. de 2020 à 2024 (https://companiesmarketcap.com/fr/gvs-spa/rapports-annuels/)
+- Financial Presentations - Investor Relations  GVS : Consult GVS Group Financial Presentations. Highly technological filtration solutions for a wide range of sectors. Discover more. (https://www.gvs.com/en/investor-relations/financial-presentations/)
 - GVS S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 26, 2026 · Le chiffre d'affaires s'est établi à 433,2 millions d'euros, comparativement aux 436,4 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/gvs-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dbde8bf52c)
+- GVS SPA (812433159) : Chiffre d'affaires, statuts, extrait d ...Société GVS FRANCE : Chiffre d'affaires, statuts, extrai : Sep 7, 2015 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Jul 1, 2025 · Les données liées (https://www.pappers.fr/entreprise/gvs-spa-812433159)

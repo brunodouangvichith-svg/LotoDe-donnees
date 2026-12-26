@@ -1,6 +1,6 @@
 # Fluxys Belgium SA (FLUX.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 1,002
 - Devise : EUR
-- Capitalisation : 1,440,401,792
-- PER (12 mois) : 16.4
-- PER (prévu) : 17.739855
-- Cours / valeur comptable : 2.682895
+- Capitalisation : 1,419,322,880
+- PER (12 mois) : 16.16
+- PER (prévu) : 17.480247
+- Cours / valeur comptable : 2.6436331
 - Marge nette : 11.9%
 - Marge opérationnelle : 20.1%
 - ROE : 16.2%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 6.93
 - Bêta : 0.371
 - Plus haut 52 sem. : 23.3
-- Plus bas 52 sem. : 17.5
+- Plus bas 52 sem. : 17.55
 
 ## Activité (Yahoo Finance)
 
@@ -52,6 +52,10 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 13.0% | 13.7% | 12.6% | 13.0% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-07 · Simply Wall St. · 3 European Gas Infrastructure Stocks Backing Europe’s LNG Shift
@@ -61,7 +65,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fluxys — Wikipédia : Les participations de Fluxys étaient détenues à l'époque par Belgian Shell, Tractebel (filiale de Suez), Fluxhold et Publigaz (holding de communes belges), tandis que 16,71 % des parts sont listées sur le Premier Marché de Euronext Brussels. (https://fr.wikipedia.org/wiki/Fluxys)
+- Analyse & Aperçu des parts de marché de Fluxys  Similarweb : Voir les performances de Fluxys en juillet 2026, analyser l'état des actions et la situation financière de Fluxys, découvrir les principaux concurrents de Fluxys, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fluxys.com/)
+- Fluxys Belgium SA, FLUX:BRU summary - FT.comRapport annuel Fluxys Belgium 2025Fluxys Belgium (EBR:FLUX) Stock Price, Cha : 2 days ago · Latest Fluxys Belgium SA (FLUX:BRU) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Vous pouvez consultez et télécharger le rapport annuel intégré 2025 de Fluxys Belgium (https://markets.ft.com/data/equities/tearsheet/summary?s=FLUX)
+- Rapport annuel Fluxys Belgium 2025 : Vous pouvez consultez et télécharger le rapport annuel intégré 2025 de Fluxys Belgium pour en savoir plus sur la stratégie de notre entreprise, les faits marquants de l'année, les performances ESG, la gouvernance et la situation financière. (https://www.fluxys.com/fr/about-us/fluxys-belgium/annual-report)
 
 ## Recherche web : résultats et perspectives
 

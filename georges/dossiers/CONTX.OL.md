@@ -1,6 +1,6 @@
 # ContextVision AB (publ) (CONTX.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Sweden
 - Effectif : 42
 - Devise : NOK
-- Capitalisation : 311,613,472
-- PER (12 mois) : 17.16
-- PER (prévu) : 22.578947
-- Cours / valeur comptable : 3.6050417
+- Capitalisation : 310,887,136
+- PER (12 mois) : 17.12
+- PER (prévu) : 22.526318
+- Cours / valeur comptable : 3.5966387
 - Marge nette : 14.4%
 - Marge opérationnelle : 0.0%
 - ROE : 18.4%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | 0.8% | 25.8% | 42.1% | 43.3% |
 | Croissance du CA | -15.6% | -1.2% | 12.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 26 | 35 | 29 | 32 |
+| Résultat opérationnel | 5 | 9 | 1 | 3 |
+| Résultat net | 4 | 9 | 1 | 4 |
+| Croissance du CA sur un an | 11.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-11 · GuruFocus.com · ContextVision AB (OSL:CONTX) (Q3 2026) Earnings Call Highlights: Strong Underlying Revenue ...
@@ -63,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ContextVision AB (OSL:CONTX) Stock Price, Chart & NewsInvestors – ContextVisionContextVision AB (OSL:CONTX) Revenue - St : 3 days ago · ContextVision AB (publ), a software company, provides image analysis and imaging for medical systems in South Korea, China, Japan, the United States, and internationally. ContextVision is a medical technology software company specialized (https://stockanalysis.com/quote/osl/CONTX/)
+- Investors – ContextVision : ContextVision is a medical technology software company specialized in image analysis and artificial intelligence. As the global market leader within image enhancement, we are a trusted partner to leading manufacturers of ultrasound, X -ray and MRI eq (https://www.contextvision.se/investors/)
+- ContextVision AB (OSL:CONTX) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for ContextVision AB (publ) (OSL:CONTX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/CONTX/revenue/)
+- Annual reports - ContextVision : The annual report of ContextVision for the fiscal year 2024 is now available at www.contextvision.com. The annual report is a summary of the past year as well as an overview of the company’s development and progress. (https://www.contextvision.se/category/financial-reports/annual-reports/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports - ContextVision : ContextVision is a medical technology software company specialized in image analysis and artificial intelligence. As the global market leader within image enhancement, we are a trusted partner to leading manufacturers of ultrasound, X -ray and MRI eq (https://www.contextvision.se/financial-reports/)
+- Annual reports - ContextVision : The annual report of ContextVision for the fiscal year 2024 is now available at www.contextvision.com. The annual report is a summary of the past year as well as an overview of the company’s development and progress. (https://www.contextvision.se/category/financial-reports/annual-reports/)
+- ContextVision AB 2026 filings — annual reports & disclosures : All 121 regulatory filings released by ContextVision AB in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/contextvision/2026/)
+- ContextVision AB Investor Relations — Annual Reports ... : Dec 31, 2025 · ContextVision is a medical technology software company specializing in image analysis and artificial intelligence. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from th (https://financialfilings.com/companies/contextvision/)

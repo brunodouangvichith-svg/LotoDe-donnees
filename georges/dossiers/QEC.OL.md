@@ -1,6 +1,6 @@
 # Questerre Energy Corporation (QEC.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Oil & Gas E&P
 - Pays : Canada
 - Devise : NOK
-- Capitalisation : 710,879,552
-- Cours / valeur comptable : 1.6715733
+- Capitalisation : 730,776,960
+- Cours / valeur comptable : 1.7183603
 - Marge nette : -51.2%
 - Marge opérationnelle : -7.3%
 - ROE : -91.0%
@@ -54,6 +54,17 @@ Ratios calculés :
 | ROE | -103.0% | -5.3% | -16.5% | 8.5% |
 | Croissance du CA | 108.9% | -11.4% | -19.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 51 | 50 | 43 | 43 |
+| Résultat opérationnel | 3 | 2 | -1 | -15 |
+| Résultat net | -28 | 28 | -18 | -73 |
+| Croissance du CA sur un an | 330.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-31
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-13 · MarketBeat · What Questerre Energy (QEC) Said on Its Q3 Earnings Call
@@ -62,13 +73,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Questerre Energy - Wikipedia : Questerre Energy Corporation (QEC) is an international energy exploration company 4 headquartered in Calgary, Canada, and listed on the Toronto Stock Exchange and the Oslo Stock Exchange. It holds the largest acreage position in the Utica Shale in th (https://en.wikipedia.org/wiki/Questerre_Energy)
-- Top Questerre Energy (QEC) Competitors 2026  MarketBeat : 1 day ago · Is Questerre Energy (TSE:QEC) the best stock in the Oil, Gas & Consumable Fuels industry? Compare QEC to competitors like FO and JOY with MarketBeat's latest data. (https://www.marketbeat.com/stocks/TSE/QEC/competitors-and-alternatives/)
-- Questerre Energy Corporation Compare against Competitors : Compare Questerre Energy Corporation against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BATE:QECO/compare)
-- Questerre Energy Corporation (QEC) Competitive Analysis : Nov 19, 2025 · Competition analysis of Questerre Energy Corporation (QEC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/TSX/QEC/competition)
+- Investments In U.S. Energy - Chevron Corporation : Discover Chevron plans to invest more than $10 billion in energy projects across the U.S. Who turns American energy into American opportunity? Our People Do. Read to learn more. (https://www.bing.com/aclick?ld=e8EqDVJnRspLccJh2BTf7mjTVUCUwWgEblT8XR2dZ-Fm_WOof0VgMX-zyeurOYs-vJ0ojAQHJISxS-yw0nmtNHaraaP7kWhUbZB-IigDg2hi7UEiyTKxreNUdMWgY165dcuWKNSblWAGSK_ZQ42Y0kQ0PCYdrQfNRaOPmhZLY6ezAidLBixDaQWmGv74_RPuUnaggSLw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDIyMTQwNTIyOSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTEwOTg0OTUyMiUyNmRzX2FfY2lkJTNkNjYxNTQ1MjUwJTI2ZHNfYV9jYWlkJTNkMjI4NTA1NDMwMzAlMjZkc19hX2FnaWQlM2QxOTg2MjcwNzY2ODMlMjZkc19hX2xpZCUzZGt3ZC0xNDgwMDA1MSUyNiUyNmRzX2VfYWRpZCUzZDc3MTcyMjE1ODE4NTE2JTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtNzcxNzI4MDE5OTQ0NTglM2Fsb2MtMTkwJTI2JTI2ZHNfZV9uZXR3b3JrJTNkbyUyNmRzX3VybF92JTNkMiUyNmRzX2Rlc3RfdXJsJTNkaHR0cHMlM2ElMmYlMmZ3d3cuY2hldnJvbi5jb20lMmZuZXdzcm9vbSUyZjIwMjYlMmZxMiUyZmhvdy1pbnZlc3RtZW50cy1pbi11cy1lbmVyZ3ktaGVscC1rZWVwLXN1cHBseS1zdHJvbmclM2ZnY2xpZCUzZDA3N2ZjYTFhMWVmNDExMzc4NjNmYTEyYTMzNjcxNGQyJTI2Z2Nsc3JjJTNkM3AuZHMlMjYlMjZtc2Nsa2lkJTNkMDc3ZmNhMWExZWY0MTEzNzg2M2ZhMTJhMzM2NzE0ZDIlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RDQ19TVE9SWV9QQUlEJTI1MjBTRUFSQ0hfV0RDX0JOR19OQl9OZXdzcm9vbV9CMDAwQTlRMSUyNnV0bV90ZXJtJTNkZW5lcmd5JTI1MjBzdXBwbHklMjZ1dG1fY29udGVudCUzZFBlb3BsZSUyNTIwRG9fQlJEX0UwMDBLMENV&rlid=077fca1a1ef41137863fa12a336714d2)
+- Top Questerre Energy (QEC) Competitors 2026  MarketBeat : 2 days ago · Questerre Energy's main competitors and comparable companies include Falcon Oil & Gas (FO), JOY (JOY), Alvopetro Energy (ALV), Condor Energies (CDR), and Lucero Energy (LOU). (https://www.marketbeat.com/stocks/TSE/QEC/competitors-and-alternatives/)
+- QEC Investor Centre – Questerre Energy : 4 days ago · Questerre Energy Corporation has two share classes with different purposes. The Common Shares represent the Company’s existing operations and give shareholders exposure to the overall business and its ongoing performance. (https://www.questerre.com/investor-centre-qec/)
 
 ## Recherche web : résultats et perspectives
 
 - QEC Reports & Presentations – Questerre Energy : Questerre Energy Corporation has two share classes with different purposes. The Common Shares represent the Company’s existing operations and give shareholders exposure to the overall business and its ongoing performance. (https://www.questerre.com/investor-centre-qec/reports-presentations/)
+- Questerre Energy 2026 filings — annual reports & disclosures : Jul 1, 2026 · All 168 regulatory filings released by Questerre Energy in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/questerre-energy/2026/)
 - ESTMA Reporting – Questerre Energy : Facebook-f Twitter Linkedin Search × Home About Operations Responsibility Energy News QEC Investor Centre QGAS Investor Centre (https://www.questerre.com/estma-reportings/)
-- Questerre Energy - Annual Report 2025  FinancialFilings : Apr 1, 2026 · QUESTERRE ENERGY CORPORATION is an energy technology and innovation company focused on responsibly developing oil and gas resources. It is leveraging its expertise gained through early exposure to low permeability reservoirs to acquire  (https://financialfilings.com/filings/questerre-energy/annual-report/2026/47104135/)
 - QUESTERRE ENERGY CORPORATION ANNUAL INFORMATION FORM For the ... : Apr 3, 2026 · In this Annual Information Form (“AIF”), the terms “Questerre or the “Company” means Questerre Energy Corporation and its subsidiaries and partnership interests on a consolidated basis including information with respect to predecessor c (https://docs.publicnow.com/viewDoc?filename=73165\EXT\09E95846A66F587D1108F1DD9F7891811FEF35A5_160E9DB3B120EC2ABBB60E25DC6B6DEBF6E2BCCB.PDF)

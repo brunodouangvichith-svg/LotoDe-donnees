@@ -1,6 +1,6 @@
 # BW LPG Limited (BWLPG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Singapore
 - Effectif : 1,444
 - Devise : NOK
-- Capitalisation : 34,896,785,408
-- PER (12 mois) : 5.1733456
-- PER (prévu) : 10.473306
-- Cours / valeur comptable : 1.7565789
+- Capitalisation : 34,623,442,944
+- PER (12 mois) : 5.1328235
+- PER (prévu) : 10.39127
+- Cours / valeur comptable : 1.7428198
 - Marge nette : 18.9%
 - Marge opérationnelle : 22.7%
 - ROE : 38.4%
 - Dette / capitaux propres (%) : 38.965
 - Liquidité générale : 1.575
-- Rendement du dividende (%) : 14.61
+- Rendement du dividende (%) : 14.73
 - Bêta : 0.143
 - Plus haut 52 sem. : 255.0
-- Plus bas 52 sem. : 123.0
+- Plus bas 52 sem. : 124.6
 
 ## Activité (Yahoo Finance)
 
@@ -51,6 +51,15 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 13.2% | 19.6% | 32.0% | 15.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | n/d | 139 | 219 | 116 |
+| Résultat net | n/d | 120 | 164 | 104 |
+
+Prochaine publication de résultats : 2027-03-02
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-21 · Offshore Technology · BW LPG acquires Gas Gabriela VLGC for $74m
@@ -61,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top BW LPG (BWLP) Competitors 2026  MarketBeat : 22 hours ago · Is BW LPG (NYSE:BWLP) the best stock in the Oil, Gas & Consumable Fuels industry? Compare BWLP to competitors like TRMD and ECO with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/BWLP/competitors-and-alternatives/)
 - BW LPG Limited (BWLP) Stock Competitors & Similar Stocks ...Top BW LPG Competitors and Alternatives  Craft.coBW LPG Limi : BW LPG Limited (BWLP) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. BW LPG's main competitors include Ocean Yield, Jinhui Shipping, Saga Tankers and Frontlin (https://seekingalpha.com/symbol/BWLP/peers/comparison)
 - Top BW LPG Competitors and Alternatives  Craft.co : BW LPG's main competitors include Ocean Yield, Jinhui Shipping, Saga Tankers and Frontline. Compare BW LPG to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/bw-lpg/competitors)
+- BW LPG Limited (BWLP) Publicly Disclosed Competitors ... - ADVFN : BW LPG Limited (BWLP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/NYSE/BWLP/competitors)
 - BW LPG Limited : Comparaison Sectorielle (Pétroliers) par ... : Comparaison sectorielle BW LPG Limited Pétroliers (Energie) - Performances sectorielles 1PE: (https://www.zonebourse.com/cours/action/BW-LPG-LIMITED-50918784/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- BW LPG Limited: Prévisions et Estimations des Analystes  BWLPG  Zonebourse : Période Fiscale : December: Chiffre d'affaires ^ 1; 2020: 550,8; 2021: 465,6; 2022: 483,3; 2023: 890,9; 2024: 789; 2025: 763,4; 2026: 810,8; 2027: 708 
-- Compte rendu de résultats : BW LPG Ltd ADR affiche un solide bénéfice au T3 2026 Par Investing.com : 1 month ago - Aucune prévision externe n’a été fournie pour le BPA ou le chiffre d’affaires, de sorte qu’une comparaison directe par rapport aux… 
-- BW LPG Earnings Q1 2026  BWLP News & Analysis : March 3, 2026 - BW LPG reported a 27% decline in full-year profit after tax to $290 million, a result shaped by a stark divergence between its expanding… 
-- BW LPG : les résultats du T1 approchent, les taux peuvent-ils compenser ? Par Investing.com : June 1, 2026 - …à ce que la société basée à Singapour publie un bénéfice de 60 cents par action pour un chiffre d’affaires de 217,5 millions $. 
+- Résultats entreprise BW LPG, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BW LPG 1PE Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT1PE/)
+- BW LPG Limited – 2025 Integrated Annual Report : Mar 31, 2026 · BW LPG is associated with BW Group, a leading global maritime company involved in shipping, floating infrastructure, deepwater oil & gas production, and new sustainable technologies. (https://www.bwlpg.com/bw-lpg-limited-2025-integrated-annual-report/)
+- Résultats entreprise BW LPG, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BW LPG BWLP NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/BWLP/)
+- BW LPG Limited – Audited Financial Statements 2025 : May 4, 2026 · Founded in 1955 by Sir YK Pao, BW controls a fleet of over 400 vessels transporting oil, gas and dry commodities, with its 200 LNG and LPG ships constituting the largest gas fleet in the world. (https://bw-group.com/newsroom/articles/2026/05/bw-lpg-limited-audited-financial-statements-2025/)

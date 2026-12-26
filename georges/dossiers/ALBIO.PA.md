@@ -1,6 +1,6 @@
 # Biosynex SA (ALBIO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 372
 - Devise : EUR
-- Capitalisation : 15,740,852
-- PER (prévu) : 1.8565216
-- Cours / valeur comptable : 0.51168364
+- Capitalisation : 15,114,168
+- PER (prévu) : 1.7826086
+- Cours / valeur comptable : 0.49131215
 - Marge nette : -15.3%
 - Marge opérationnelle : 13.2%
 - ROE : -34.7%
@@ -56,20 +56,24 @@ Ratios calculés :
 | ROE | -166.6% | -53.8% | -29.7% | 9.6% |
 | Croissance du CA | -5.9% | 8.8% | -52.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Biosynex — Wikipédia : Biosynex est une société spécialisée dans le diagnostic in vitro située dans l' Eurométropole de Strasbourg en France. L’activité de la société s’organise autour de 5 pôles : fabrication de tests de diagnostic pour compte propre vente de tests de dia (https://fr.wikipedia.org/wiki/Biosynex)
-- Concurrents de biosynex.com - Top sites comme biosynex.com ... : biosynex.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme biosynex.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/biosynex.com/competitors/)
-- Investisseurs – Biosynex : Investisseurs 22-01-2025 – Lancement d’une augmentation de capital avec maintien du droit préférentiel de souscription 13-01-2025 – BIOSYNEX SA: Croissance de l’activité en 2024 – Poursuite de la restructuration du groupe en 2024 20-12-2024 – Calendr (https://www.biosynex.com/investisseurs/)
-- Compare Biosynex SA (ALBIO) vs. Competitors - TipRanks : Find Biosynex SA Stock competitors. Compare other Stocks that are similar to ALBIO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:albio/similar-stocks)
+- Action Biosynex - Guide bourse complet : …le même secteur d'activté sont : Acep france, Amplitude surgical, Audika, Bourgeois, Carmat, Crossject, Essilorluxottica, Eurocrystal… 
+- BIOSYNEX : marchés publics remportés : July 8, 2026 - Secteurs d'activité: Équipements et fournitures médicaux 39 marchés4,9 M€ · Équipements de laboratoire, optique 2 marchés322 k€ 
+- Biosynex Sa in the Point Of Care Diagnostics Market:Company Profile & Analysis : November 23, 2026 - BIOSYNEX SA is a global market leader and is profiled in every regional and country cutout of the Point of Care Diagnostics… 
+- EuroLand Finance Expert en Valeurs Moyennes Biosynex Équipements médicaux : Biosynex rencontre principalement l’acteur belge Zentech. Cet acteur 
 
 ## Recherche web : résultats et perspectives
 
-- 1 1 RESULTATS ANNUELS 2025 : Le Groupe a réalisé un chiffre d’affaires de 95,2 M€ en 2025. Coté sur Euronext Growth Paris (FR0011005933 ALBIO), BIOSYNEX est éligible au PEA PME. 
-- BIOSYNEX (EPA:ALBIO)  BIOSYNEX SA: RESULTATS ANNUELS 2025 - CHIFFRE D’AFFAIRES T1 2026 ET PERSPECTIVES : April 30, 2026 - BIOSYNEX SA annonce une décroissance de 5,9% du chiffre d’affaires en 2025 avec des perspectives de reprise en 2026 malgré des défis… 
-- 1 RESULTATS ANNUELS 2024 • : BIOSYNEX a réalisé en 2024 un chiffre d’affaires de 101,2 M€, en hausse de 9% par rapport à la même période de 
-- BIOSYNEX SA: ACTIVITE 2025 - PERSPECTIVES 2026  - EQS News : January 15, 2026 - Prochaine communication : Résultats annuels 2025 le 22 avril 2026 après bourse À propos de BIOSYNEX Créé en 2005, le laboratoire français BIOSYNEX est un Groupe leader du… 
+- Rapports et résultats – Biosynex : Découvrez nos chiffres à travers nos nombreux Rapports et Résultats. (https://www.biosynex.com/investisseurs/rapports-et-resultats/)
+- BIOSYNEX - CP RA 2025 + CA T1 2026 : BIOSYNEX a réalisé en 2025 un chiffre d'affaires de 95,2 M€, en baisse de 6% par rapport à la même période de l'exercice précédent. Retraitée des effets de change (impact défavorable EUR/USD de 1,0 M€) et de périmètre (vente et liquidation d'actifs n (https://www.biosynex.com/wp-content/uploads/2026/04/CP-RA-2025.pdf)
+- BIOSYNEX SA: RESULTATS ANNUELS 2025 - CHIFFRE D’AFFAIRES T1 ... : Apr 30, 2026 · BIOSYNEX a réalisé en 2025 un chiffre d’affaires de 95,2 M€, en baisse de 6% par rapport à la même période de l’exercice précédent. Retraitée des effets de change (impact défavorable EUR/USD de 1,0 M€) et de périmètre (vente et liquida (https://live.euronext.com/fr/products/equities/company-news/2026-04-30-biosynex-sa-resultats-annuels-2025-chiffre-daffaires-t1)
+- BIOSYNEX SA: RESULTATS ANNUELS 2025 - CHIFFRE D’AFFAIRES T1 ... : Apr 30, 2026 · Biosynex est spécialisé dans la recherche, le développement et la fabrication de tests de diagnostic rapide sur support membranaire destinés aux professionnels de la santé (biologistes,... (https://www.zonebourse.com/actualite-bourse/biosynex-sa-resultats-annuels-2025-chiffre-da-affaires-t1-2026-et-perspectives-ce7f58d8db8bf126)

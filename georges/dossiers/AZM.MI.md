@@ -1,6 +1,6 @@
 # Azimut Holding S.p.A. (AZM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 1,111
 - Devise : EUR
-- Capitalisation : 4,998,661,632
-- PER (12 mois) : 10.154696
-- PER (prévu) : 9.546713
-- Cours / valeur comptable : 2.5783825
+- Capitalisation : 5,047,614,976
+- PER (12 mois) : 10.032432
+- PER (prévu) : 9.640206
+- Cours / valeur comptable : 2.6036332
 - Marge nette : 32.5%
 - Marge opérationnelle : 43.0%
 - ROE : 27.4%
 - Dette / capitaux propres (%) : 12.492
 - Liquidité générale : 6.491
-- Rendement du dividende (%) : 5.68
+- Rendement du dividende (%) : 5.39
 - Bêta : 0.973
 - Plus haut 52 sem. : 40.39
 - Plus bas 52 sem. : 30.74
@@ -52,6 +52,17 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 25.7% | 30.0% | 28.0% | 28.7% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 398 | 362 | n/d |
+| Résultat opérationnel | 184 | 158 | 169 | 145 |
+| Résultat net | 132 | 116 | 125 | 140 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-08 · MT Newswires · Azimut Exploration to Launch Geophysical Survey at Northern Nickel Corridor Project in Quebec
@@ -62,8 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Azimut Hldg SPA (AZM) Publicly Disclosed Competitors ... - ADVFN : 2 days ago · Azimut Hldg SPA (AZM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/AZM/competitors)
+- Azimut Holding S.p.A. (AZIHF) Stock Competitors & Similar ...Azimut Holding SpA (AZM) Capitalisation - Investing.comAzim : Azimut Holding S.p.A. (AZIHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · Nous avons identifié les entreprises suivantes comme étant similaire (https://seekingalpha.com/symbol/AZIHF/peers/comparison)
+- Azimut Holding SpA (AZM) Capitalisation - Investing.com : 3 days ago · Nous avons identifié les entreprises suivantes comme étant similaires à Azimut Holding SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/BIT:AZM/explorer/marketcap)
+- Azimut (AZIHF) Analyse et présentation de la part de marché ... : Consultez les performances de Azimut pendant juin 2026, analysez l'état des actions Azimut et la situation financière, découvrez les principaux concurrents de Azimut, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/azimut.it/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

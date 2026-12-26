@@ -1,6 +1,6 @@
 # Orsero S.p.A. (ORS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 2,452
 - Devise : EUR
-- Capitalisation : 251,910,656
-- PER (12 mois) : 13.611111
-- PER (prévu) : 9.078501
-- Cours / valeur comptable : 0.909766
+- Capitalisation : 257,051,696
+- PER (12 mois) : 13.888888
+- PER (prévu) : 9.25349
+- Cours / valeur comptable : 0.9283327
 - Marge nette : 1.4%
 - Marge opérationnelle : 2.7%
 - ROE : 9.3%
 - Dette / capitaux propres (%) : 84.34
 - Liquidité générale : 1.162
-- Rendement du dividende (%) : 3.42
+- Rendement du dividende (%) : 3.33
 - Bêta : 0.643
 - Plus haut 52 sem. : 20.182657
 - Plus bas 52 sem. : 13.243005
@@ -57,20 +57,26 @@ Ratios calculés :
 | ROE | 10.7% | 10.5% | 20.0% | 16.0% |
 | Croissance du CA | 8.2% | 2.0% | 28.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 443 | 471 | 389 | 425 |
+| Résultat opérationnel | 5 | 14 | 10 | 1 |
+| Résultat net | 6 | 8 | 6 | -1 |
+| Croissance du CA sur un an | 2.8% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-19 · Simply Wall St. · 3 EU Food Export Stocks That Could Benefit From Higher UK Energy Costs
 
 ## Recherche web : secteur et parts de marché
 
-- Orsero S.p.A. : Performances sectorielles - Grossiste de ... : Nov 26, 2026 · Comparaison sectorielle Orsero S.p.A. Grossiste de produits alimentaires (Consommation non cyclique) - Performances sectorielles ORS:BIT (https://www.zonebourse.com/cours/action/ORSERO-S-P-A-24446344/secteur/)
-- Top Orsero Competitors and Alternatives  Craft.co : Orsero's main competitors include Metcash, SpartanNash, Associated Wholesale Grocers and Choice Market. Compare Orsero to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/orsero/competitors)
-- Orsero S.p.A. : Comparaison Sectorielle (Grossiste de ... : Comparaison sectorielle Orsero S.p.A. Grossiste de produits alimentaires (Consommation non cyclique) - Performances sectorielles ORS:BIT (https://www.zonebourse.com/cours/action/ORSERO-S-P-A-24446344/secteur-consensus/)
-- FINANCIAL STATEMENTS, REPORTS AND PRESENTATIONS - Orsero Group : Mar 31, 2025 · Documentation relevant to the merger by incorporation project of GF Distribuzione S.r.l. and GF Porterm S.r.l. into Orsero S.p.A. (available only in Italian) Progetto di fusione di di GF Distribuzione S.r.l. e GF Porterm S.r.l. in Orse (https://www.orserogroup.it/investor-relations/bilanci-relazioni-e-presentazioni/?lang=en)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- FINANCIAL-REPORT - Orsero Group : ORSERO SPA IN BORSA. CALENDARIO FINANZIARIO. COPERTURA ANALISTI. GUIDANCE E INDICATORI ECONOMICO FINANZIARI. BILANCI, RELAZIONI E PRESENTAZIONI. AZIONARIATO. PATTI PARASOCIALI. INTERNAL DEALING. DOCUMENTI FINANZIARI. COMUNICATI SDIR. OPERAZIONE RILEV (https://www.orserogroup.it/investor-relations/bilanci-relazioni-e-presentazioni/financial-report/)
+- Bilancio annuale e relazioni del gruppo  Orsero Group : Mar 31, 2025 · Per le informazioni storiche di Glenalta Food S.p.A. (ora Orsero S.p.A.) visitare il sito: www.glenaltafood.com PRESENTAZIONE RISULTATI ANNUALI 2016 (disponibile solo in inglese) (https://www.orserogroup.it/investor-relations/bilanci-relazioni-e-presentazioni/)
+- Orsero S.p.A. publie ses résultats financiers pour l’ ... : Mar 12, 2026 · Sur l’ensemble de l’année, la société a enregistré un chiffre d’affaires de 1 700,56 millions d’euros, contre 1 571,27 millions d’euros l’année précédente. (https://www.zonebourse.com/actualite-bourse/orsero-s-p-a-publie-ses-resultats-financiers-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd3db81fe27)
 - Orsero 2026 filings — annual reports & disclosures : All 81 regulatory filings released by Orsero in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/orsero/2026/)
-- Orsero S.p.A.: Financial Data Forecasts Estimates and ... : Nov 13, 2026 · Orsero S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Orsero S.p.A. Stock  ORS  IT0005138703 (https://www.marketscreener.com/quote/stock/ORSERO-S-P-A-24446344/finances/)
-- Orsero S.p.A. (WRG) Chiffre d'affaires - Investing.com : Nov 11, 2025 · Le minimum en termes de chiffre d'affaires pour Orsero sur les 5 dernières années a été atteint en décembre 2020 à 1,042 milliards. La chiffre d'affaires de Orsero a augmenté au cours... (https://fr.investing.com/pro/DB:WRG/explorer/total_rev)
+- Le bénéfice d’Orsero recule sur neuf mois ; chiffre d ... : Nov 12, 2026 · Le chiffre d’affaires net a atteint 1,30 milliard d’EUR, en hausse de 2,1 % par rapport aux 1,27 milliard d’EUR enregistrés au cours des neuf premiers mois de 2025. Cette progression a... (https://www.zonebourse.com/actualite-bourse/le-benefice-da-orsero-recule-sur-neuf-mois-chiffre-da-affaires-en-legere-hausse-ce785ed8d08df325)

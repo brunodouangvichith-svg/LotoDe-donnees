@@ -1,6 +1,6 @@
 # Vallourec S.A. (VK.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 4,265,494,528
-- PER (12 mois) : 14.747706
-- PER (prévu) : 10.050644
-- Cours / valeur comptable : 1.7730955
+- Capitalisation : 4,406,129,664
+- PER (12 mois) : 15.233944
+- PER (prévu) : 10.382018
+- Cours / valeur comptable : 1.8315551
 - Marge nette : 7.8%
 - Marge opérationnelle : 14.8%
 - ROE : 12.7%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 15.4% | 18.0% | 23.0% | -22.3% |
 | Croissance du CA | -1.6% | -21.1% | 7.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 956 | 886 | 975 | 1,214 |
+| Résultat opérationnel | 100 | 110 | 136 | 162 |
+| Résultat net | 53 | 39 | 74 | 96 |
+| Croissance du CA sur un an | -10.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Is Vallourec (ENXTPA:VK) Reasonably Priced After A 121% Five Year Gain?
@@ -69,9 +80,12 @@ Ratios calculés :
 
 - Concurrents de vallourec.com - Top sites comme vallourec.com ... : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de vallourec.com en novembre 2026 est tenaris.com. Le deuxième site le plus similaire à vallourec.com est tmk-group.com, tandis que seahsteel.co.kr complète le p (https://www.similarweb.com/fr/website/vallourec.com/competitors/)
 - Vallourec (VK) Comparaison des Concurrents Déclarés ... : Vallourec (VK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/vallourec-VK/concurrents)
-- Top Vallourec Competitors & Lookalikes : Discover Vallourec's top competitors in 2026: Tenaris, Vallourec South America, Valmont Industries, Inc.. Get real-time competitive intelligence and market analysis. (https://markets.apistemic.com/companies/vallourec-w7dgx)
-- Vallourec Competitors - Comparably : See below how Vallourec compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/vallourec/competitors)
+- Top Vallourec Competitors and Alternatives  Craft.co : Vallourec's main competitors include Zekelman, United States Steel, STZ and Tenaris. Compare Vallourec to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/vallourec/competitors)
+- Vallourec Competitors and Alternatives - Owler : Vallourec's top competitors include Tenaris, Tubacex and Marcegaglia. See the full list of Vallourec alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/vallourec/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats financiers - Vallourec : Dans cette rubrique, retrouvez toutes nos informations sur nos résultats financiers (présentations, communiqués de presse...) (https://www.vallourec.com/fr/investisseurs/informations-financieres/resultats-financiers/)
+- Comptes et résultats Vallourec : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vallourec : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vallourec-FR0013506730-comptes.html)
+- Chiffre d'affaires et résultat Vallourec, comptes détaillés ... : Consultez les comptes détaillés de la société Vallourec. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/vallourec-FR0013506730,FR.html)
+- Vallourec - Rapports annuels - CompaniesMarketCap.com : Vallourec S.A. est un fabricant français de tubes en acier sans soudure de Meudon. Il est réputé pour ses tubes premium et ses connexions filetées VAM pour puits de pétrole et de gaz. Il fait aussi des tubes pour la géothermie, le stockage d'hydrogèn (https://companiesmarketcap.com/fr/vallourec/rapports-annuels/)

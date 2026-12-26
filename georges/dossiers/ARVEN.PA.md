@@ -1,6 +1,6 @@
 # Arverne Group S.A. (ARVEN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 240
 - Devise : EUR
-- Capitalisation : 284,432,672
-- PER (prévu) : -5.79654
-- Cours / valeur comptable : 1.7169107
+- Capitalisation : 283,481,408
+- PER (prévu) : -5.916925
+- Cours / valeur comptable : 1.7111685
 - Marge nette : -142.1%
 - Marge opérationnelle : -170.6%
 - ROE : -16.9%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | -14.7% | -6.4% | -31.7% | 33.2% |
 | Croissance du CA | 27.0% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -62,13 +66,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Arverne Group — Wikipédia : Arverne Group est une entreprise à mission française du secteur de la transition énergétique, active notamment dans la géothermie. Le groupe est fondé le 21 septembre 2023 d'une fusion inversée entre le groupe Arverne et Transaction. (https://fr.wikipedia.org/wiki/Arverne_Group)
-- Arverne Group SA, ARVEN:PAR profile - FT.com : 21 hours ago · Arverne Group SA (ARVEN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARVEN:PAR)
-- Société ARVERNE GROUP : Chiffre d'affaires, statuts, extrait ... : ARVERNE GROUP à PAU (64000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/arverne-group-895395622)
-- Arverne Group : secteur d’activité, comparables et ...Arverne Group S.A. : Comparaison Sectorielle de la ...ARVERNE Cour : Arverne Group et son secteur Électricité : comparaison avec 41 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Comparaison sectorielle Arverne Group S.A. Producteurs indépendants dénergie renouvelable (Se (https://www.abcbourse.com/marches/secteur/ARVENp)
+- Arverne Group (ARVEN) Peers & Similar Stocks Comparison  ADVFN : Arverne Group (ARVEN) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ARVEN/peers-comparison)
+- Arverne Group SA, ARVEN:PAR profile - FT.com : 2 days ago · ARVERNE GROUP SA is a France-based company that engages in energy recovery from underground resources, particularly in the geothermal and lithium extraction sectors. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARVEN:PAR)
+- ARVERNE Cours Action ARVEN, Cotation Bourse ... - Boursorama : Le cours de l'action ARVERNE ARVEN en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPARVEN/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Arverne Group : chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Arverne Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/arverne-group-FR001400JWR8-comptes.html)
-- Publications financières et communiqués - Arverne : Dec 7, 2026 · Communiqués de presse financiers, présentations de résultats et document d’enregistrement universel d’Arverne, société cotée sur Euronext Paris. (https://arverne.earth/publications-financieres/)
-- Société ARVERNE GROUP : Chiffre d'affaires, statuts, extrait ... : ARVERNE GROUP à PAU (64000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/arverne-group-895395622)
-- Chiffre d'affaires et résultat Arverne Group, comptes ... : Consultez les comptes détaillés de la société Arverne Group. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/arverne-group-FR001400JWR8,FR.html)
+- recherche indisponible (No results found.)

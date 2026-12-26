@@ -1,6 +1,6 @@
 # Bastide Le Confort Médical SA (BLC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,887
 - Devise : EUR
-- Capitalisation : 136,683,072
-- PER (12 mois) : 17.809525
-- PER (prévu) : 9.89418
-- Cours / valeur comptable : 1.0575727
+- Capitalisation : 135,221,216
+- PER (12 mois) : 17.61905
+- PER (prévu) : 9.78836
+- Cours / valeur comptable : 1.0462618
 - Marge nette : 12.0%
 - Marge opérationnelle : 9.8%
 - ROE : 9.9%
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 44.3% | 0.7% | -1.1% | 13.7% |
 | Croissance du CA | 7.7% | -3.0% | -9.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-23 · Simply Wall St. · Bastide Le Confort Médical (ENXTPA:BLC) Stock Price Lags FY Earnings Rebound
@@ -65,12 +69,12 @@ Ratios calculés :
 
 - Analyse Bastide le Confort Medical de la part de marché pour ... : Voir les performances de Bastide le Confort Medical en mars 2026, analyser l'état des actions et la situation financière de Bastide le Confort Medical, découvrir les principaux concurrents de Bastide le Confort Medical, son empreinte numérique et bie (https://www.similarweb.com/fr/company/bastideleconfortmedical.com/)
 - Les marques concurrente de BASTIDE LE CONFORT MEDICAL : BASTIDE LE CONFORT MEDICAL, créée en 1977 (France), a 8 marques sœurs et 230 marques concurrentes. BASTIDE LE CONFORT MEDICAL appartient à BASTIDE LE CONFORT MEDICAL, cotée à la bourse de Paris. Le code ISIN de BASTIDE LE CONFORT MEDICAL (numéro mond (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-bastide-le-confort-medical-20566320800-fr0000035370/marques-concurrentes/)
-- Concurrents de bastideleconfortmedical.com - Top sites comme ... : Téléchargez-le maintenant Les 10 concurrents bastideleconfortmedical.com les plus visités Les 10 sites les plus performants comme bastideleconfortmedical.com en novembre 2026 sont classés par leur affinité avec bastideleconfortmedical.com en termes d (https://www.similarweb.com/fr/website/bastideleconfortmedical.com/competitors/)
-- La distribution et le marché des articles médicaux : étude de ... : May 11, 2026 · Parmi les acteurs généralistes, figurent de grands réseaux d’indépendants comme Medicalliance, Cap Vital Santé ou Providom by Altévya Médical et des enseignes combinant succursalisme et développement en franchise, à l’image de Bastide  (https://www.xerfi.com/presentationetude/la-distribution-et-le-marche-des-articles-medicaux_dis40)
+- La distribution et le marché des articles médicaux : étude de ...Concurrents de bastideleconfortmedical.com - Top sites  : LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions de l'analyse LES PRÉVISIONS DE XERFI POUR 2024 1. L'évolution des déterminants de l'activité 1. Les remboursements de la LPP 1. Le chiffre d'affaires des détaillants spécialisés LE (https://www.xerfi.com/presentationetude/la-distribution-et-le-marche-des-articles-medicaux_dis40)
+- Concurrents de bastideleconfortmedical.com - Top sites comme ... : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de bastideleconfortmedical.com en novembre 2026 est distrimed.com. Le deuxième site le plus similaire à bastideleconfortmedical.com est cpap-store.fr, tandis que (https://www.similarweb.com/fr/website/bastideleconfortmedical.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Bastide Le Confort Médical : Résultats annuels 2024-2025 en ... : Oct 22, 2025 · Bastide Le Confort Médical : Résultats annuels 2024-2025 en ligne avec les objectifs // Perspectives 25-26 : Chiffre d’affaires supérieur à 510 M EUR, marge opérationnelle courante autour ... (https://www.zonebourse.com/actualite-bourse/bastide-le-confort-medical-resultats-annuels-2024-2025-en-ligne-avec-les-objectifs-perspect-ce7d5ddbdb8cf626)
-- Résultats entreprise BASTIDE LE CONFORT MED., chiffre d ... : Consultez les données financières de BASTIDE LE CONFORT MED. BLC Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPBLC/)
-- Bastide Le Confort Médical SA (via Public) / Résultats ... : Résultats annuels 2024-2025 en ligne avec les objectifs // Perspectives 25-26 : Chiffre d'affaires supérieur à 510 M EUR, marge opérationnelle courante autour de 9%, levier ... 22 Oct 2025 18:30 CEST (https://www.publicnow.com/view/4103E8EDE0888873B1A8C66F68FCA810D7FCB26B)
-- Bastide Le Confort : comptes, chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Bastide Le Confort : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/bastide-le-confort-FR0000035370-comptes.html)
+- Bastide Le Confort Médical : Résultats annuels 2024-2025 en ... : Oct 22, 2025 · Bastide Le Confort Médical est spécialisé dans les prestations de santé à domicile à destination des personnes âgées, malades et handicapées. (https://www.zonebourse.com/actualite-bourse/bastide-le-confort-medical-resultats-annuels-2024-2025-en-ligne-avec-les-objectifs-perspect-ce7d5ddbdb8cf626)
+- Bastide Le Confort : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Bastide Le Confort : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bastide-le-confort-FR0000035370-comptes.html)
+- Bastide Le Confort Médical SA (via Public) / Résultats ... : Caissargues, le 22 octobre 2025 - Le Groupe Bastide, l'un des principaux acteurs européens dans la prestation de santé à domicile, annonce ses résultats annuels 2024-2025 au 30 juin 2025. (https://www.publicnow.com/view/4103E8EDE0888873B1A8C66F68FCA810D7FCB26B)
+- Bastide Le Confort Médical 2025 filings — annual reports ... : All 54 regulatory filings released by Bastide Le Confort Médical in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bastide-le-confort-medical/2025/)

@@ -1,6 +1,6 @@
 # Implanet S.A. (ALIMP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 49
 - Devise : EUR
-- Capitalisation : 18,149,956
-- Cours / valeur comptable : -10.516667
+- Capitalisation : 18,984,104
+- Cours / valeur comptable : -11.0
 - Marge nette : -32.1%
 - Marge opérationnelle : -28.6%
 - Liquidité générale : 0.676
@@ -53,17 +53,24 @@ Ratios calculés :
 | ROE | -1084.7% | -600.6% | 3836.8% | -100.0% |
 | Croissance du CA | 32.6% | 26.3% | -7.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Implanet (ALIMP) Publicly Disclosed Competitors Comparison ... : Implanet (ALIMP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALIMP/competitors)
+- Implanet (ALIMP) Comparaison des Concurrents Déclarés ... : Implanet (ALIMP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/implanet-ALIMP/concurrents)
+- Implanet SA: Shareholders Board Members Managers and Company ... : Apr 5, 2011 · Implanet SA designs, produces, and sells medical implants and devices used in orthopedic surgery. The group's products include spinal bracing systems, intersomatic cages, pins, suture threads, screws, anchors, etc. Net sales break down  (https://www.marketscreener.com/quote/stock/IMPLANET-SA-36846973/company/)
+- Implanet S.A. (IMPZY) Stock Competitors & Similar Stocks ...Implanet : secteur d’activité, comparables et performances . : Implanet S.A. (IMPZY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de (https://seekingalpha.com/symbol/IMPZY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Implanet : chiffre d'affaires, résultat ... : Dec 2, 2026 · Retrouvez les comptes consolidés IFRS d'Implanet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/implanet-FR0013470168-comptes.html)
-- Implanet SA 2025 filings — annual reports & disclosures : All 29 regulatory filings released by Implanet SA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/implanet-sa/2025/)
-- IMPLANET met à disposition son rapport financier annuel 2025 : Mar 27, 2026 · IMPLANET emploie 46 collaborateurs et a réalisé un chiffre d’affaires consolidé de 12,5 millions d’euros en 2025. Basée près de Bordeaux en France, IMPLANET a ouvert depuis 2013 une ... (https://www.businesswire.com/news/home/20260327388005/fr)
-- IMPLANET met à disposition son rapport financier annuel 2025 ... : More Use tab to navigate through the menu items.  Back IMPLANET met à disposition son rapport financier annuel 2025 2026 27 mars 2026 Previous (https://www.implanet-invest.fr/news/implanet-met-à-disposition-son-rapport-financier-annuel-2025)
+- Comptes et résultats Implanet : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Implanet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/implanet-FR0013470168-comptes.html)
+- Implanet SA 2025 filings — annual reports & disclosures : All 32 regulatory filings released by Implanet SA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/implanet-sa/2025/)
+- IMPLANET met à disposition son rapport financier annuel 2025 : Mar 27, 2026 · IMPLANET a conclu en 2022 un partenariat commercial, technologique et financier avec SANYOU MEDICAL, deuxième fabricant chinois de dispositifs médicaux. IMPLANET emploie 46 collaborateurs et a... (https://www.businesswire.com/news/home/20260327388005/fr)
+- IMPLANET met à disposition son rapport financier annuel 2025 ... : IMPLANET met à disposition son rapport financier annuel 2025. 2026. 27 mars 2026. Previous. Next. © Implanet 2013 - Tous droits réservés. Mentions légales. Politique de protection des données personnelles. bottom of page. (https://www.implanet-invest.fr/news/implanet-met-à-disposition-son-rapport-financier-annuel-2025)

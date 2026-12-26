@@ -1,6 +1,6 @@
 # Reach Subsea ASA (REACH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 500
 - Devise : NOK
-- Capitalisation : 1,634,795,008
-- PER (prévu) : 4.310345
-- Cours / valeur comptable : 1.3419216
+- Capitalisation : 1,749,230,720
+- PER (prévu) : 4.612069
+- Cours / valeur comptable : 1.4358561
 - Marge nette : -5.1%
 - Marge opérationnelle : -3.1%
 - ROE : -12.6%
@@ -56,24 +56,30 @@ Ratios calculés :
 | ROE | 8.9% | 18.8% | 24.3% | 12.5% |
 | Croissance du CA | -1.6% | 38.2% | 69.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 988 | 551 | 606 | 688 |
+| Résultat opérationnel | 192 | -192 | -38 | 51 |
+| Résultat net | 134 | -191 | -57 | 39 |
+| Croissance du CA sur un an | 44.4% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Reach Subsea ASA : Comparaison sectorielle par Notation ... : Principaux concurrents ... Services et équipements liés au pétrole - Autres Bourse Actions (https://www.zonebourse.com/cours/action/REACH-SUBSEA-ASA-1413162/secteur-notations/)
-- Reach Subsea ASA (OSL:REACH) Competitors 2025 - GuruFocus : Compare Reach Subsea ASA (OSL:REACH) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:REACH/analysis)
-- Action Reach Subsea ASA  Cours REACH Bourse Oslo Bors ...Home - Reach SubseaReach Subsea ASA Stock (REACH) - Quote Oslo  : Reach Subsea ASA, anciennement Transit Invest ASA, est une société norvégienne opérant dans le secteur maritime. Elle offre des services sous-marins en tant que sous-traitant directement aux... Reach Subsea, offering high-quality solutions and techno (https://www.zonebourse.com/cours/action/REACH-SUBSEA-ASA-1413162/)
-- Home - Reach Subsea : Reach Subsea, offering high-quality solutions and technology to clients in need of ocean data and services, recently announced a notable accomplishment. The company has been awarded a contract encompassing surveying, monitoring, and subsea services,  (https://reachsubsea.no/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual and Sustainability Report 2025 - Reach Subsea : The Reach Subsea ASA Annual and Sustainability Report 2025, along with the company’s annual financial statements in European Single Electronic Format (ESEF), is enclosed and available on the company’s website. (https://reachsubsea.no/annual-and-sustainability-report-2025/)
 - Reach Subsea ASA publie ses résultats annuels pour l'exercice ... : Feb 12, 2026 · Sur l'année, la société affiche un chiffre d'affaires de 2,674.63 millions de NOK, contre 2,717.02 millions de NOK l'année précédente. (https://www.zonebourse.com/actualite-bourse/reach-subsea-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5ad3d888f225)
-- Reach Subsea ASA (OSL:REACH) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Reach Subsea ASA (OSL:REACH) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/REACH/revenue/)
-- Reach Subsea ASA (OSL:REACH) Financials Overview - Stock Analysis : 1 day ago · Financials overview for Reach Subsea ASA (OSL:REACH) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/REACH/financials/)
+- Reach Subsea ASA (OSL:REACH) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Reach Subsea ASA (OSL:REACH) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/REACH/financials/)
+- Reach Subsea ASA (0EMB) Chiffre d'affaires - Investing.com : Le minimum en termes de chiffre d'affaires pour Reach Subsea sur les 5 dernières années a été atteint en décembre 2020 à 618,9 millions. La chiffre d'affaires de Reach Subsea a... (https://fr.investing.com/pro/LSE:0EMB/explorer/total_rev)
+- Reach Subsea ASA (OSL:REACH) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Reach Subsea ASA (OSL:REACH) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/REACH/revenue/)

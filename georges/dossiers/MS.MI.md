@@ -1,6 +1,6 @@
 # Misitano & Stracuzzi S.p.A. (MS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 81
 - Devise : EUR
-- Capitalisation : 17,134,200
-- PER (prévu) : -9.661016
-- Cours / valeur comptable : 0.545977
+- Capitalisation : 17,013,960
+- PER (prévu) : -9.59322
+- Cours / valeur comptable : 0.54214555
 - Marge nette : -3.0%
 - Marge opérationnelle : -1.2%
 - ROE : -7.6%
@@ -55,13 +55,20 @@ Ratios calculés :
 | ROE | -0.8% | 25.1% | 50.7% | 24.5% |
 | Croissance du CA | 17.9% | 23.4% | 42.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Misitano & Stracuzzi Alternatives, Competitors - CB Insights : Misitano & Stracuzzi 's top competitors include Fabrizia Spirits, Flavor Tec, and Fruitone. Fabrizia Spirits is a business involved in the production of limoncello and ready-to-drink cocktails in the spirits industry. The company offers products incl (https://www.cbinsights.com/company/misitano-stracuzzi/alternatives-competitors)
+- Misitano & Stracuzzi SpA, MS:MIL profile - FT.com : 3 days ago · Use our equities screener to discover other potential opportunities. Misitano & Stracuzzi SpA is an Italy-based company primarily engaged in manufacturing of essential oils and citrus juices. (https://markets.ft.com/data/equities/tearsheet/profile?s=MS:MIL)
+- Misitano & Stracuzzi SPA Compare against Competitors : Compare Misitano & Stracuzzi SPA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:MS/compare/HLSE:FODELIADB:DHRENXTPA:BONBME:OLEBIT:BFG)
+- MISITANO & STRACUZZI Private placement on Euronext Growth : Jul 29, 2024 · Misitano & Stracuzzi S.p.A. specializes in the production and marketing of essential oils and citrus juices for professionals in the food, perfume and cosmetics industries. At the end of 2025, the group has 2 production sites located i (https://live.euronext.com/en/ipo-showcase/misitano-stracuzzi)
 
 ## Recherche web : résultats et perspectives
 

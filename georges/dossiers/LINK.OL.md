@@ -1,6 +1,6 @@
 # LINK Mobility Group Holding ASA (LINK.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 706
 - Devise : NOK
-- Capitalisation : 6,508,140,544
-- PER (12 mois) : 27.66265
-- PER (prévu) : 12.67262
-- Cours / valeur comptable : 1.235139
+- Capitalisation : 6,547,824,640
+- PER (12 mois) : 27.831326
+- PER (prévu) : 12.749893
+- Cours / valeur comptable : 1.2426704
 - Marge nette : 3.6%
 - Marge opérationnelle : 6.3%
 - ROE : 4.4%
@@ -57,13 +57,24 @@ Ratios calculés :
 | ROE | 1.5% | 4.8% | 1.2% | -2.9% |
 | Croissance du CA | 1.3% | 11.3% | 27.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 2,011 | 2,050 | 2,005 | 1,980 |
+| Résultat opérationnel | 136 | 141 | 142 | 100 |
+| Résultat net | 76 | 104 | 85 | 31 |
+| Croissance du CA sur un an | 18.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-23 · Simply Wall St. · Why LINK Mobility Group (OB:LINK) Bears Were Right Before The Drop
 - 2026-12-09 · Simply Wall St. · Did LINK Mobility Group's Fall Catch You Out? What Bears Saw
 - 2026-08-19 · GuruFocus.com · LINK Mobility Group Holding ASA (STU:L1N) (Q2 2026) Earnings Call Highlights: Record Contract ...
 - 2026-05-18 · GuruFocus.com · LINK Mobility Group Holding ASA (FRA:L1N) Q1 2026 Earnings Call Highlights: Strong Revenue ...
 - 2026-01-23 · Simply Wall St. · 3 European Stocks Possibly Trading At Up To 40.3% Below Intrinsic Value
-- 2026-01-23 · Simply Wall St. · European Stocks That May Be Trading Below Their Estimated Value
 
 ## Recherche web : secteur et parts de marché
 

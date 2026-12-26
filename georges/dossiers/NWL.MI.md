@@ -1,6 +1,6 @@
 # NewPrinces S.p.A. (NWL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 12,934
 - Devise : EUR
-- Capitalisation : 1,129,660,672
-- PER (12 mois) : 4.4851484
-- PER (prévu) : 610.7865
-- Cours / valeur comptable : 1.4440548
+- Capitalisation : 1,145,454,208
+- PER (12 mois) : 4.3401575
+- PER (prévu) : 619.3258
+- Cours / valeur comptable : 1.4642439
 - Marge nette : 4.6%
 - Marge opérationnelle : 0.8%
 - ROE : 37.6%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 46.7% | 48.2% | 9.0% | 5.0% |
 | Croissance du CA | 80.4% | 106.9% | 7.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,509 | 1,542 | 1,497 | 1,024 |
+| Résultat opérationnel | 2 | 21 | -2 | 26 |
+| Résultat net | -1 | 13 | -24 | 271 |
+| Croissance du CA sur un an | 142.7% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Just Drinks · Princes Group names interim CEO Giuseppe Mastrolia permanent chief
@@ -67,8 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NewPrinces - Wikipedia : NewPrinces S.p.A. is an Italian multinational food processing conglomerate corporation headquartered in Reggio Emilia, Italy. 1 NewPrinces S.p.A. operates as a subsidiary of Newlat Group S.A. 1 In 2025, NewPrinces S.p.A. is listed on the Euronext STA (https://en.wikipedia.org/wiki/NewPrinces)
+- Investor Center NewPrinces: Investor Relations and Corporate ... : Consult our financial results NewPrinces S.p.A. EUR Supplied by © Euroland.com Data delayed at least 15 minutes (https://www.newprinces.it/en/investor-center)
+- NewPrinces Group corporate web site : We're proud to announce that we have been selected among the one hundred listed companies on Borsa Italiana included in the Intermonte Valore Italia Index, dedicated to SMEs with a market capitalisation below €1 billion and not part of the FTSE MIB i (https://www.newprinces.it/en)
+- NewPrinces · European Growth Leaders 2026 : NewPrinces links Princes Italia's manufacturing, GS S.p.A.'s store network and specialist businesses such as Princes Ready to Drink and Plasmon. It serves branded retail, B2B contract manufacturing and Ho.Re.Ca., with co-development and R&D connectin (https://egl100.org/companies/newprinces/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports 2026 - newprinces.it : Nov 10, 2026 · Ufficio del Registro: Camera di Commercio Industria Artigianato e Agricoltura di Reggio Emilia. © 2026 NewPrinces S.p.A - All Rights Reserved. (https://www.newprinces.it/en/investor-center/investor-relations/results-center-2026)
+- NewPrinces S.p.A. publie ses résultats annuels pour l ... : Mar 31, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 2 959,93 millions d'euros, contre 1 641,11 millions d'euros un an plus tôt. Le bénéfice net s'est élevé à 375,09 millions ... (https://www.zonebourse.com/actualite-bourse/newprinces-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dcde88f322)
+- NewPrinces S.p.A. - Rapports annuels - CompaniesMarketCap.com : NewPrinces S.p.A., ex-Newlat Food, est un groupe agroalimentaire italien de Reggio d'Émilie. Il fabrique des pâtes, des laitages, des produits de boulangerie et des aliments pour bébés. Ses marques incluent Delverde, Birkel, Mukki et Plasmon. Il a ra (https://companiesmarketcap.com/fr/newprinces/rapports-annuels/)
+- NewPrinces SpA (NWL.MI) Annual Report, Segments & Filings : Nov 27, 2026 · NewPrinces SpA (NWL.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/nwl-mi/annual-report/)

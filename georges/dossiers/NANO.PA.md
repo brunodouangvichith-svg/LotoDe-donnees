@@ -1,6 +1,6 @@
 # Nanobiotix S.A. (NANO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 98
 - Devise : EUR
-- Capitalisation : 1,002,671,936
+- Capitalisation : 1,034,260,096
 - PER (prévu) : Infinity
-- Cours / valeur comptable : -29.954338
+- Cours / valeur comptable : -30.89802
 - Marge nette : 0.0%
 - Marge opérationnelle : -257.4%
 - Liquidité générale : 1.437
@@ -51,6 +51,12 @@ Ratios calculés :
 | ROE | 28.4% | 103.7% | 2152.9% | 210.9% |
 | Croissance du CA | -355.3% | -138.6% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-30
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-21 · Zacks · NBTX Stock Sinks on Revised Timeline for J&J-Partnered Cancer Drug
@@ -61,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nanobiotix S A Competitors: Market Share & Financial ... : Nov 30, 2026 · Nanobiotix S A's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/NBTX-Competitors)
+- Nanobiotix S.A. (NBTX) Stock Competitors & Similar Stocks ...Top Nanobiotix (NBTX) Competitors 2026  MarketBeatNanobioti : Nanobiotix S.A. (NBTX) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Is Nanobiotix (NASDAQ:NBTX) the best stock in the Biotechnology industry? C (https://seekingalpha.com/symbol/NBTX/peers/comparison)
+- Top Nanobiotix (NBTX) Competitors 2026  MarketBeat : 2 days ago · Is Nanobiotix (NASDAQ:NBTX) the best stock in the Biotechnology industry? Compare NBTX to competitors like AMLX and IBRX with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/NBTX/competitors-and-alternatives/)
+- Nanobiotix S.A. (NBTX) Competitive Analysis & Comparison ... : Nov 4, 2025 · Competition analysis of Nanobiotix S.A. (NBTX). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NASDAQ/NBTX/competition)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Nanobiotix : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Nanobiotix : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/nanobiotix-FR0011341205-comptes.html)
+- Société NANOBIOTIX : Chiffre d'affaires, statuts, extrait d ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Chargement des publications... (https://www.pappers.fr/entreprise/nanobiotix-447521600)
+- Chiffre d'affaires et résultat Nanobiotix, comptes détaillés ... : Consultez les comptes détaillés de la société Nanobiotix. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/nanobiotix-FR0011341205,FR.html)
+- Nanobiotix (NBTX) Revenue 2009-2026 - Stock Analysis : 2 days ago · Current and historical revenue information for Nanobiotix S.A. (NBTX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/nbtx/revenue/)

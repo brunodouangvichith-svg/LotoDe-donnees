@@ -1,6 +1,6 @@
 # NRC Group ASA (NRC.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,738
 - Devise : NOK
-- Capitalisation : 1,708,746,624
-- PER (12 mois) : 42.95652
-- PER (prévu) : 12.775256
-- Cours / valeur comptable : 1.0062125
+- Capitalisation : 1,703,558,144
+- PER (12 mois) : 42.826088
+- PER (prévu) : 12.736465
+- Cours / valeur comptable : 1.0031571
 - Marge nette : 0.7%
 - Marge opérationnelle : 2.6%
 - ROE : 2.4%
@@ -57,14 +57,29 @@ Ratios calculés :
 | ROE | 1.4% | -58.5% | 1.6% | -15.7% |
 | Croissance du CA | -4.9% | 2.4% | -4.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,839 | 1,704 | 1,137 | 1,708 |
+| Résultat opérationnel | 91 | 61 | -29 | 43 |
+| Résultat net | 57 | 16 | -34 | 4 |
+| Croissance du CA sur un an | 1.2% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-13 · GuruFocus.com · NRC Group ASA (STU:8NR) Q1 2026 Earnings Call Highlights: Strong Tender Activity Amid Financial ...
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NRC Group ASA (0DSJ) Comparaison des Concurrents Déclarés ... : Nov 12, 2026 · NRC Group ASA (0DSJ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0DSJ/concurrents)
+- NRC GROUP  NO0003679102  Euronext exchange Live quotes : 4 days ago · Stock NRC GROUP Common Stock NO0003679102 XOSL Oslo Børs Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NO0003679102-XOSL)
+- NRC Group ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle NRC Group ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles NRC: (https://www.zonebourse.com/cours/action/NRC-GROUP-ASA-1413096/secteur-valorisation/)
+- NRC Group ASA : Comparaison Sectorielle (Construction et ... : Comparaison sectorielle NRC Group ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles NRC: (https://www.zonebourse.com/cours/action/NRC-GROUP-ASA-1413096/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NRC Group ASA – Annual Integrated Report 2025 : The Board of Directors of NRC Group ASA has approved the 2025 annual accounts, and the Annual Integrated Report has been published today. (https://www.nrcgroup.com/investor/stock-exchange-notices/nrc-group-asa-annual-integrated-report-2025)
+- NRC Group ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏗 Construction 🛣️ Infrastructure Catégories Aperçu Capitalisation boursière Revenus Bénéfices Flux de trésorerie disponible Indicateurs Employés Rapports annuels Plus (https://companiesmarketcap.com/fr/nrc-group-asa/rapports-annuels/)
+- NRC Group ASA (OSL:NRC) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for NRC Group ASA (OSL:NRC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NRC/revenue/)
+- NRC Group ASA (OSL:NRC) Financials Overview - Stock Analysis : 3 days ago · Financials overview for NRC Group ASA (OSL:NRC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NRC/financials/)

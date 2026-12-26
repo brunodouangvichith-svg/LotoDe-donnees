@@ -1,6 +1,6 @@
 # MINT Société anonyme (ALMIN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 70
 - Devise : EUR
-- Capitalisation : 26,582,118
-- PER (12 mois) : 7.433333
-- PER (prévu) : 21.238096
-- Cours / valeur comptable : 0.81729895
+- Capitalisation : 25,926,504
+- PER (12 mois) : 7.2499995
+- PER (prévu) : 20.714287
+- Cours / valeur comptable : 0.7971413
 - Marge nette : 2.2%
 - Marge opérationnelle : 4.4%
 - ROE : 5.7%
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 11.0% | 1.5% | 46.9% | 16.4% |
 | Croissance du CA | 17.2% | -16.9% | -44.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Mint (entreprise) — Wikipédia : Mint Énergie est une marque commerciale de Mint dédiée à la fourniture d'électricité au grand public. Mint Énergie veut se démarquer de la concurrence en étant peu onéreux et en affichant une démarche écoresponsable 16. À son lancement, l’entreprise  (https://fr.wikipedia.org/wiki/Mint_(entreprise))
-- Mint SA, ALMIN:PAR profile - FT.com - Financial Times : 1 day ago · Mint SA (ALMIN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALMIN:PAR)
-- MINT: Shareholders Board Members Managers and Company Profile ... : Oct 25, 2020 · MINT Solar is a solution for the self-production of green electricity enabling greater self-sufficiency. With MINT Mobile, the company offers, since 2019, the mobile package that promotes digital sobriety while offering a range of refu (https://www.marketscreener.com/quote/stock/MINT-33822/company/)
-- MINT: Actionnaires Dirigeants et Profil Société  ALMIN ... : 21 hours ago · Ainsi, avec MINT Energie, la société propose depuis 2017 la première offre d'électricité verte qui intègre un suivi en temps réel de sa consommation permettant de mieux contrôler sa ... (https://www.zonebourse.com/cours/action/MINT-33822/societe/)
+- MINT Société anonyme (0W8Y) Chiffre d'affaires - Investing.com : Le Chiffre d'affaires de 86,343 M de MINT Société anonyme se situe dans le 29,8% percentile pour le Secteur. 
+- MINT Société anonyme (ENXTPA:ALMIN) - Stock Analysis - Simply Wall St : June 16, 2026 - While MINT Société anonyme ( EPA:ALMIN ) might not have the largest market cap around , it saw a double-digit share... 
+- MINT Société anonyme (BST:9BU) - Stock Analysis - Simply Wall St : November 13, 2026 - Research MINT Société anonyme's (BST:9BU) fundamentals, past performance, valuation, dividends and more. 
+- MINT (EPA:ALMIN)  Mint - Chiffre d’affaires et résultats semestriels 2025. : October 21, 2025 - Cette progression illustre la capacité de Mint à recruter de nouveaux clients dans un secteur fortement concurrentiel. 
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Mint : chiffre d'affaires, résultat net ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Mint : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mint-FR0004172450-comptes.html)
-- Résultats entreprise MINT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MINT ALMIN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALMIN/)
-- Société MINT à MONTPELLIER (34000). Chiffre d'affaires ... : MINT à MONTPELLIER (34000). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 422716878 (https://www.societe.com/societe/mint-422716878.html)
-- MINT Société anonyme (EPA:ALMIN) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for MINT Société anonyme (EPA:ALMIN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALMIN/revenue/)
+- Comptes et résultats Mint : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Mint : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mint-FR0004172450-comptes.html)
+- Société MINT à MONTPELLIER (34000). Chiffre d'affaires ... : Trouver des clients dans ce secteur 40 sociétés exercent la même activité que MINT dans l' Hérault (34). (https://www.societe.com/societe/mint-422716878.html)
+- MINT (422716878) : chiffre d'affaires, solvabilité, dirigeants : Sur l’exercice 2025, MINT déclare un chiffre d’affaires de 84.67 M€, en hausse de 17,2 % sur un an, pour un total de bilan de 68.74 M€ et un résultat net de 3.6 M€. (https://rubi.coface.com/fr-fr/companies/mint-422716878)
+- Chiffre d'affaires et résultat Mint (ex Budget Telecom ... : Consultez les comptes détaillés de la société Mint (ex Budget Telecom). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/mint-ex-budget-telecom-FR0004172450,FR.html)

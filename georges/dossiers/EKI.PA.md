@@ -1,6 +1,6 @@
 # EKINOPS S.A. (EKI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 600
 - Devise : EUR
-- Capitalisation : 81,420,600
-- PER (prévu) : -37.687504
-- Cours / valeur comptable : 0.7900944
+- Capitalisation : 85,876,448
+- PER (prévu) : -39.75
+- Cours / valeur comptable : 0.8333334
 - Marge nette : -9.0%
 - Marge opérationnelle : -6.9%
 - ROE : -8.8%
@@ -55,20 +55,21 @@ Ratios calculés :
 | ROE | -6.8% | -6.2% | 3.0% | 10.6% |
 | Croissance du CA | -10.7% | -8.9% | 1.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de EKINOPS  Similarweb : Voir les performances de EKINOPS en mai 2026, analyser l'état des actions et la situation financière de EKINOPS, découvrir les principaux concurrents de EKINOPS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ekinops.com/)
-- Top Ekinops Competitors and Alternatives  Craft.co : Ekinops's main competitors include Marlink, Alcatel Submarine Networks, Aircall and Tibco. Compare Ekinops to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ekinops/competitors)
-- Ekinops : secteur d’activité, comparables et performances ...Ekinops  European Network & Cybersecurity SolutionsEkinops  : Ekinops et son secteur Équipements de télécommunications : comparaison avec 16 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et… Ekinops delivers optical networking, enterprise networking and cybersecurity solutions f (https://www.abcbourse.com/marches/secteur/EKIp)
-- Ekinops  European Network & Cybersecurity Solutions : Ekinops delivers optical networking, enterprise networking and cybersecurity solutions for service providers and organizations worldwide. (https://www.ekinops.com/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 : 105 M€ de chiffre d’affaires et 10,0 ... : Mar 11, 2026 · Le Groupe rend désormais compte de sa ARR (revenu annuel récurrent) afin de suivre l’augmentation de cette catégorie de revenus conformément aux ambitions de l’entreprise. Bridge plan stratégique. Au 31 décembre 2025, le chiffre d’affa (https://www.ekinops.com/fr/communiques/entreprise/resultats-annuels-2025-105-m-de-chiffre-d-affaires-et-10-0-de-marge-d-ebitda)
+- Résultats annuels 2025 : 105 M€ de chiffre d’affaires et 10,0 ... : Mar 11, 2026 · À l’issue de son exercice 2025, Ekinops a enregistré un chiffre d’affaires consolidé de 105,0 M€, en repli de -11% par rapport à l’exercice 2024 (-14% à taux de change et périmètre constants). (https://www.ekinops.com/fr/communiques/entreprise/resultats-annuels-2025-105-m-de-chiffre-d-affaires-et-10-0-de-marge-d-ebitda)
 - Chiffre d’affaires annuel de 105 M€ en 2025, ARR de 15,8 M ... : Jan 14, 2026 · EKINOPS (Euronext Paris – FR0011466069 – EKI), fournisseur leader de solutions de télécommunications et de cybersécurité SASE pour les opérateurs de télécommunications et les entreprises, publie son chiffre d’affaires annuel consolidé  (https://www.ekinops.com/fr/communiques/entreprise/chiffre-d-affaires-annuel-de-105-m-en-2025-arr-de-15-8-m-au-31-decembre-2025)
-- Comptes et résultats Ekinops : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Ekinops : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ekinops-FR0011466069-comptes.html)
-- EKINOPS S.A. publie ses résultats annuels pour l'exercice ... : Mar 12, 2026 · EKINOPS S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 105 millions d ... (https://www.zonebourse.com/actualite-bourse/ekinops-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d18af627)
+- Comptes et résultats Ekinops : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ekinops : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ekinops-FR0011466069-comptes.html)
+- EKINOPS S.A. publie ses résultats annuels pour l'exercice ... : Mar 12, 2026 · EKINOPS S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 105... (https://www.zonebourse.com/actualite-bourse/ekinops-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d18af627)

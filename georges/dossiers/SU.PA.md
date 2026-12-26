@@ -1,6 +1,6 @@
 # Schneider Electric S.E. (SU.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 156,399
 - Devise : EUR
-- Capitalisation : 136,106,090,496
-- PER (12 mois) : 27.842548
-- PER (prévu) : 18.380018
-- Cours / valeur comptable : 5.32492
+- Capitalisation : 138,573,807,616
+- PER (12 mois) : 28.347357
+- PER (prévu) : 18.713264
+- Cours / valeur comptable : 5.4214654
 - Marge nette : 11.3%
 - Marge opérationnelle : 17.9%
 - ROE : 18.6%
 - Dette / capitaux propres (%) : 84.124
 - Liquidité générale : 1.091
-- Rendement du dividende (%) : 1.83
+- Rendement du dividende (%) : 1.78
 - Bêta : 1.207
 - Plus haut 52 sem. : 312.3
 - Plus bas 52 sem. : 215.5
@@ -57,24 +57,27 @@ Ratios calculés :
 | ROE | 17.2% | 14.0% | 15.1% | 13.7% |
 | Croissance du CA | 5.2% | 6.3% | 5.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · Simply Wall St. · Schneider Electric Stock And 2 Grid Equipment Picks for Rising Power Demand
+- 2026-12-23 · Stocktwits · Cybersecurity, Cloud Software Shine In A Mixed 2026 For SAAS
+- 2026-12-23 · Simply Wall St. · Schneider Electric (ENXTPA:SU) Launches Easy UPS 3S Pro In Chile, Is It A Bargain?
 - 2026-12-16 · Investing.com · GE Vernova vs. Siemens Energy vs. Schneider: Where is the best upside?
 - 2026-12-15 · Simply Wall St. · 3 Stocks Retail Investors Are Watching for AI Data Center Power Demand
-- 2026-12-11 · Facilities Dive · Nestlé sees 50% energy savings in Schneider air-handling pilot
-- 2026-12-11 · Simply Wall St. · Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships
-- 2026-12-11 · Simply Wall St. · Should Liquid Cooling Partnership Require Action From Schneider Electric (ENXTPA:SU) Investors?
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Schneider Electric de la part de marché pour novembre ... : Analyse Schneider Electric de la part de marché pour novembre 2025 Schneider Electric SE is a French multinational company that specializes in digital automation and energy management. It addresses homes, buildings, data Afficher plus (https://www.similarweb.com/fr/company/schneider-electric.com/)
+- Analyse Schneider Electric de la part de marché pour novembre ... : Comprendre la part de marché et la portée potentielle du marché de Schneider Electric. Analyser les métriques d'engagement Schneider Electric. Découvrez comment Schneider Electric maintenir l'engagement des utilisateurs, nourrir leur intérêt et les e (https://www.similarweb.com/fr/company/schneider-electric.com/)
 - Schneider Electric SE (SU) Comparaison des Concurrents ... : Schneider Electric SE (SU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/schneider-electric-SU/concurrents)
-- Schneider Electric : analyse du groupe et chiffres clés - Xerfi : Jun 1, 2026 · Étude de marché : Schneider Electric – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/schneider-electric-etude-groupe_ent46)
-- Les marques concurrente de Schneider Electric : et 10287 marques concurrentes. La marque Schneider Electric est détenue par SCHNEIDER ELECTRIC SE, société cotée à Paris. L'ISIN, code boursier de la société, est FR0000121972. Schneider Electric fait partie du secteur d’activité Produits industriels (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-schneider-electric-20110380300-fr0000121972/marques-concurrentes/)
+- Les marques concurrente de Schneider Electric : Schneider Electric, créée en 1836 (France), appartient à notre Top 50 Croissance Web Produits industriels, a 501 marques sœurs (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-schneider-electric-20110380300-fr0000121972/marques-concurrentes/)
+- Top 30 Schneider Electric Competitors & Alternatives in 2026 : Nov 29, 2024 · Schneider Electric is a global leader in energy management and automation solutions, with operations in over 100 countries. In this article, we discuss the top Schneider Electric Competitors and Alternatives. (https://www.marketing91.com/schneider-electric-competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers trimestriels  Schneider Electric Global : Tous les résultats financiers: résultats trimestriels, semestriels et annuels avec communiqués de presse, présentations, transcripts et comptes. (https://www.se.com/ww/fr/about-us/investor-relations/financial-results/)
-- Schneider Electric Résultats annuels 2025 : Olivier Blum, Directeur général, commente : « 2025 est une année marquante. Le chiffre d’affaires atteint un niveau record, la marge d’EBITA ajusté croît malgré la volatilité, et la génération de cash-flow libre atteint un niveau historique, grâce à  (https://www.se.com/ww/fr/assets/342/document/528237/Communique-resultats-annuels-2025.pdf)
-- Schneider Electric : comptes, chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Schneider Electric : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/schneider-electric-FR0000121972-comptes.html)
-- Schneider Electric : chiffre d’affaires 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Schneider Electric sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. Des chiffres publiés, rien d’autre : ni cou (https://www.getinvestiq.com/fr/companies/schneider-electric)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

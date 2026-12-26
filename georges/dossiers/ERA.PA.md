@@ -1,6 +1,6 @@
 # ERAMET S.A. (ERA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 8,561
 - Devise : EUR
-- Capitalisation : 1,086,348,928
-- PER (prévu) : 13.348753
-- Cours / valeur comptable : 1.1168107
+- Capitalisation : 1,112,244,352
+- PER (prévu) : 13.666949
+- Cours / valeur comptable : 1.1434323
 - Marge nette : -17.3%
 - Marge opérationnelle : -2.9%
 - ROE : -38.7%
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -66.4% | 1.0% | 6.8% | 41.5% |
 | Croissance du CA | -6.1% | -9.8% | -35.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Eramet (ENXTPA:ERA) Stock Could Trade Below Fair Value After A 73% Slide
@@ -66,8 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eramet (ERA) Comparaison des Concurrents Déclarés ... : Eramet (ERA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/eramet-ERA/concurrents)
+- Les marques concurrente de ERAMET : La marque ERAMET, fondée en 1880 (France), a 42 marques sœurs et 305 marques concurrentes. La marque ERAMET est détenue par Eramet, société cotée à Paris. L'ISIN, code boursier de la société, est FR0000131757. ERAMET appartient au secteur d’activité  (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-eramet-10064226100-fr0000131757/marques-concurrentes/)
+- Top Eramet Competitors and Alternatives  Craft.co : Eramet's main competitors include Recylex, LISI Group, Constellium and Fresnillo. Compare Eramet to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/eramet/competitors)
+- Eramet S.A. - Research and Markets : View market research reports for Eramet S.A containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/eramet-s-a)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports annuels - Eramet : Apr 10, 2026 · Eramet vient de publier son Rapport Intégré 2023, un document de synthèse d’une quarantaine de pages qui dresse un panorama des activités du Groupe, présente ses priorités stratégiques, ses engagements, ainsi que ses résultats financie (https://www.eramet.com/fr/investisseurs/rapport-annuel/)
+- Comptes et résultats Eramet : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Eramet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/eramet-FR0000131757-comptes.html)
+- Chiffres financiers - Eramet : Au nouveau périmètre d’Eramet, le chiffre d’affaires ajusté1 du Groupe s’élève à 3 155 M€ en 2025, en recul de 7 % par rapport à 2024. (https://www.eramet.com/fr/investisseurs/chiffres-financiers/)
+- Résultats entreprise ERAMET, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ERAMET ERA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPERA/)

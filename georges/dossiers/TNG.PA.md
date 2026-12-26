@@ -1,6 +1,6 @@
 # Transgene SA (TNG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 152
 - Devise : EUR
-- Capitalisation : 185,318,144
-- PER (prévu) : -3.0272727
-- Cours / valeur comptable : 1.6733669
+- Capitalisation : 186,431,168
+- PER (prévu) : -3.0454547
+- Cours / valeur comptable : 1.6834171
 - Marge nette : 0.0%
 - Marge opérationnelle : -617.7%
 - ROE : -64.2%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.792
 - Plus haut 52 sem. : 1.03
-- Plus bas 52 sem. : 0.667
+- Plus bas 52 sem. : 0.666
 
 ## Activité (Yahoo Finance)
 
@@ -52,6 +52,10 @@ Ratios calculés :
 | ROE | -30.8% | -223.4% | -143.0% | -86.7% |
 | Croissance du CA | n/d | n/d | -62.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-03-24 · GuruFocus.com · Transgene SA (STU:TGNA) Full Year 2025 Earnings Call Highlights: Strategic Financial Moves and ...
@@ -59,10 +63,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Transgene (company) - Wikipedia : Transgene has two technological platforms based on these respective approaches: individual therapeutic vaccines, shared antigens cancer vaccines oncolytic viruses. Transgene's portfolio consists of four products currently in clinical development. (https://en.wikipedia.org/wiki/Transgene_(company))
-- Transgene SA (0OCQ) Comparaison des Concurrents Déclarés ... : Sep 24, 2026 · Transgene SA (0OCQ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OCQ/concurrents)
-- Transgene : secteur d’activité, comparables et performances ...Transgene SA : Segments d'activités et Répartition ...Tra : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/TNGp)
-- Transgene SA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Transgene SA (). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/TRANSGENE-SA-185297268/finances-segments/)
+- Transgene SA (0OCQ) Comparaison des Concurrents Déclarés ... : Transgene SA (0OCQ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OCQ/concurrents)
+- Transgene SA (TRGNF) Stock Competitors & Similar Stocks ...Transgene : Comparaison Sectorielle (Médicaments bio ...Trans : Transgene SA (TRGNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Transgene Médicaments bio-thérapeutiques (Santé) - Performances se (https://seekingalpha.com/symbol/TRGNF/peers/comparison)
+- Transgene : Comparaison Sectorielle (Médicaments bio ... : Comparaison sectorielle Transgene Médicaments bio-thérapeutiques (Santé) - Performances sectorielles TNG:EPA (https://www.zonebourse.com/cours/action/TRANSGENE-4789/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Transgene : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Transgene : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/transgene-FR0005175080-comptes.html)
+- Transgene poursuit ses avancées pour transformer lavenir du ... : Des résultats translationnels convaincants issus de la Phase 1 chez les patients traités par TG4050 confirment des réponses T durables et spécifiques des néoantigènes. (https://www.transgene.com/wp-content/uploads/20260324_Transgene_Resultats_annuels_2025_FR.pdf)
+- Transgene – L'immunothérapie contre les cancers : Résultats financiers annuels 2025. Nous connaître. Profil. myvac. Portefeuille. Investisseurs. Partenariats. Entreprise. Carrière. RSE. Achat. Contacts. (https://www.transgene.com/fr/resultats-financiers-annuels-2025/)
+- Société TRANSGENE : Chiffre d'affaires, statuts, extrait d ... : TRANSGENE à ILLKIRCH-GRAFFENSTADEN (67400) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/transgene-317540581)

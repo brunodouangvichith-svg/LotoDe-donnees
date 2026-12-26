@@ -1,6 +1,6 @@
 # Sanofi (SAN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 74,846
 - Devise : EUR
-- Capitalisation : 119,237,828,608
-- PER (12 mois) : 28.699423
-- PER (prévu) : 10.480322
-- Cours / valeur comptable : 1.6350255
+- Capitalisation : 121,039,003,648
+- PER (12 mois) : 29.302326
+- PER (prévu) : 10.715607
+- Cours / valeur comptable : 1.6597238
 - Marge nette : 8.2%
 - Marge opérationnelle : 22.3%
 - ROE : 5.7%
 - Dette / capitaux propres (%) : 27.095
 - Liquidité générale : 1.116
-- Rendement du dividende (%) : 4.27
+- Rendement du dividende (%) : 4.09
 - Bêta : 0.175
 - Plus haut 52 sem. : 102.36
 - Plus bas 52 sem. : 69.75
@@ -52,24 +52,33 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.9% | 7.2% | 7.3% | 11.2% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | 4,705 | 2,384 | 2,269 | 1,630 |
+| Résultat net | 3,021 | 343 | 1,614 | -801 |
+
+Prochaine publication de résultats : 2027-01-28
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · Zacks.com featured highlights include Chatham, ZIM, OptimumBank, Avnet and Sanofi
+- 2026-12-23 · Zacks · 3 Under-$10 Drug Stocks Wall Street Analysts Recommend Buying for 2027
+- 2026-12-23 · Zacks · 5 Value Stocks With Impressive EV-to-EBITDA Ratios to Scoop Up
 - 2026-12-22 · Simply Wall St. · Regeneron Pharmaceuticals (REGN) Stock Gets Fair Value Bump After Analyst Target Increases
 - 2026-12-22 · Zacks · Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar
-- 2026-12-21 · Zacks · Moderna vs. Sanofi: Which Stock Offers More Upside Potential?
-- 2026-12-21 · Zacks · NVS' Rare Autoimmune Disorder Drug Misses Primary Goal in Study
-- 2026-12-21 · Pharmaceutical Technology · Dupixent secures Japan approval for paediatric CSU
 
 ## Recherche web : secteur et parts de marché
 
 - Sanofi : analyse du groupe et chiffres clés - Xerfi : Mar 31, 2026 · Il opère principalement dans la recherche, le développement, la production et la commercialisation de médicaments. Grâce à sa filiale Sanofi Pasteur, il est l’un des leaders mondiaux sur le marché des vaccins humains. (https://www.xerfi.com/presentationetude/sanofi-etude-groupe_ent25)
-- Sanofi Competitors: Complete List & Market Landscape : Sanofi competitors View the competitive landscape for Sanofi, featuring companies like AstraZeneca, Eli Lilly and Company, and Novartis. Mapping a different industry? Browse our competitor database or generate a competitor list for any company. (https://www.distillintelligence.com/competitors/sanofi)
-- Top Sanofi (SNY) Competitors 2026  MarketBeat : 22 hours ago · Sanofi's main competitors and comparable companies include Merck & Co., Inc. (MRK), Novartis (NVS), AstraZeneca (AZN), Novo Nordisk A/S (NVO), and Pfizer (PFE). Companies are selected based on similarities in market, industry, and size (https://www.marketbeat.com/stocks/NASDAQ/SNY/competitors-and-alternatives/)
-- Sanofi Market share relative to its competitors, as of Q4 ... : 5 days ago · Market share of Sanofi relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships s (https://csimarket.com/stocks/competitionSEG2.php?code=SNY)
+- Top Sanofi (SNY) Competitors 2026  MarketBeat : 2 days ago · Sanofi's main competitors and comparable companies include Merck & Co., Inc. (MRK), Novartis (NVS), AstraZeneca (AZN), Novo Nordisk A/S (NVO), and Pfizer (PFE). Companies are selected based on similarities in market, industry, and size.  (https://www.marketbeat.com/stocks/NASDAQ/SNY/competitors-and-alternatives/)
+- Sanofi Market share relative to its competitors, as of Q4 ... : Dec 17, 2026 · Market share of Sanofi relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships (https://csimarket.com/stocks/competitionSEG2.php?code=SNY)
+- Les marques concurrente de SANOFI-AVENTIS : La marque SANOFI-AVENTIS, fondée en 2004 (France), a 2760 marques sœurs et 13642 marques concurrentes. SANOFI-AVENTIS appartient à SANOFI, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-sanofi-aventis-20405419300-fr0000120578/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers et autres publications l Sanofi - Sanofi : Téléchargez les rapports financiers annuels et semestriels de Sanofi, le Document d’Enregistrement Universel, le Formulaire 20-F et les rapports ESG. (https://www.sanofi.com/fr/investisseurs/rapports-financiers-et-information-reglementee)
 - Résultats Financiers et Évènements l Sanofi : Consultez les résultats financiers, rapports annuels et événements investisseurs de Sanofi. Restez informé des performances et perspectives du groupe. (https://www.sanofi.com/fr/investisseurs/resultats-et-evenements)
-- Comptes et résultats Sanofi : chiffre d'affaires, résultat ... : 22 hours ago · Retrouvez les comptes consolidés IFRS de Sanofi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sanofi-FR0000120578-comptes.html)
+- Comptes et résultats Sanofi : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Sanofi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sanofi-FR0000120578-comptes.html)
 - Résultats entreprise SANOFI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SANOFI SAN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSAN/)

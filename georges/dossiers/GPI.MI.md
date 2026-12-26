@@ -1,6 +1,6 @@
 # GPI S.p.A. (GPI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 6,803
 - Devise : EUR
-- Capitalisation : 415,994,784
-- PER (12 mois) : 25.263157
-- PER (prévu) : 13.928655
-- Cours / valeur comptable : 1.4142604
+- Capitalisation : 421,772,512
+- PER (12 mois) : 25.614037
+- PER (prévu) : 14.122109
+- Cours / valeur comptable : 1.433903
 - Marge nette : 3.0%
 - Marge opérationnelle : 9.0%
 - ROE : 5.2%
 - Dette / capitaux propres (%) : 209.729
 - Liquidité générale : 1.674
-- Rendement du dividende (%) : 4.4
+- Rendement du dividende (%) : 4.11
 - Bêta : 0.758
 - Plus haut 52 sem. : 18.68
 - Plus bas 52 sem. : 12.32
@@ -57,20 +57,21 @@ Ratios calculés :
 | ROE | 5.3% | 33.7% | 2.4% | 3.9% |
 | Croissance du CA | 6.7% | 17.0% | 23.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- GPI Competitors & Alternatives (2026) - ZoomInfo : GPI competitors & alternatives GPI Spa is a prominent player in the healthcare IT sector, providing specialized software solutions for clinical management, regional health services, and administrative automation. (https://www.zoominfo.com/competitors/gpi-spa/1304764714)
-- Les marques concurrente de GPI SpA : La marque GPI SpA, fondée en 2000 (Italie), a 772 marques concurrentes. GPI SpA appartient à GPI SpA, cotée à la bourse de Milan. Le code ISIN de GPI SpA (numéro mondial de société cotée) est IT0005221517. GPI SpA appartient au secteur d’activité Con (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-gpi-spa-40000010245-it0005221517/marques-concurrentes/)
-- Statements and Reports - GPI : GPI - Statements and Reports We have deep roots, developed through 35 years of history. Competence, experience and passion guide our present and push us towards the future. (https://www.gpigroup.com/en/investors/reports/)
-- Top GPI Group Competitors and Alternatives  Craft.co : GPI Group's main competitors include Qvera, Concentric Methods, Medarcus and InstyMeds. Compare GPI Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/gpi-group/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Statements and Reports - GPI : GPI - Statements and Reports We have deep roots, developed through 35 years of history. Competence, experience and passion guide our present and push us towards the future. (https://www.gpigroup.com/en/investors/reports/)
-- Investors  GPI : Oct 7, 2026 · Shareholding as of October 7, 2026 The share capital of Gpi subscribed and paid up is € 13,890,324.40 and is divided into 28,906,881 shares without nominal value, of which 18,925,051 with increased voting rights. The Ordinary Shares of  (https://www.gpigroup.com/en/investors/)
-- GPI S.p.A. (GPI.MI) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 7,834 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de GPI S.p.A.. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaîtr (https://companiesmarketcap.com/fr/gpi-spa/apercu/)
-- Résultats entreprise GPI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GPI GPI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGPI/)
+- Bilanci e relazioni - GPI : Dec 9, 2026 · GPI - Bilanci e relazioni: visita il sito e scopri tutti i documenti. (https://www.gpigroup.com/investors/reports/)
+- GPI S.p.A. (GPI.MI) - Aperçu financier - CompaniesMarketCap.com : GPI S.p.A. Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/gpi-spa/apercu/)
+- GPI SpA (GPI.MI) Annual Report, Segments & Filings : Dec 7, 2026 · GPI SpA (GPI.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/gpi-mi/annual-report/)
+- GPI S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 30, 2026 · Le chiffre d'affaires s'est établi à 546,18 millions d'euros, comparativement aux 510,34 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/gpi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51deda8df724)

@@ -1,6 +1,6 @@
 # Umicore SA (UMI.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 11,213
 - Devise : EUR
-- Capitalisation : 4,202,052,096
-- PER (12 mois) : 8.475728
-- PER (prévu) : 9.4790325
-- Cours / valeur comptable : 1.7453018
+- Capitalisation : 4,353,672,704
+- PER (12 mois) : 8.781553
+- PER (prévu) : 9.82106
+- Cours / valeur comptable : 1.8082768
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.6%
 - ROE : 22.9%
 - Dette / capitaux propres (%) : 132.626
 - Liquidité générale : 1.399
-- Rendement du dividende (%) : 2.89
+- Rendement du dividende (%) : 2.76
 - Bêta : 0.908
 - Plus haut 52 sem. : 26.98
 - Plus bas 52 sem. : 14.57
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 17.2% | -76.4% | 10.5% | 16.2% |
 | Croissance du CA | 30.4% | -18.7% | -28.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-19
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · 3 Stocks Riding Europe’s Push To Rebuild Critical Supply Chains
 - 2026-11-20 · Simply Wall St. · Umicore (ENXTBR:UMI) Stock Could Be 47% Undervalued Despite Growth Investment Plan
 - 2026-10-27 · Simply Wall St. · Umicore (ENXTBR:UMI) Stock Still Looks Like A Bargain On Earnings
-- 2026-09-24 · Barrons.com · Tesla’s In-House Battery Plant Could Give Cybercab a Major Edge
 - 2026-09-22 · Simply Wall St. · Is Umicore (ENXTBR:UMI) Still Undervalued After A 61% Gain?
+- 2026-07-10 · Simply Wall St. · Umicore (ENXTBR:UMI) Stock Looks Below Fair Value Despite Cash Flow Questions
 
 ## Recherche web : secteur et parts de marché
 
 - Umicore SA (UMICY) Stock Competitors & Similar Stocks ...Top Umicore Competitors and Alternatives  Craft.coUmicore NV/SA : Umicore SA (UMICY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Umicore's main competitors include BASF Environmental Catalyst and Metal Solutions, Johnson  (https://seekingalpha.com/symbol/UMICY/peers/comparison)
 - Top Umicore Competitors and Alternatives  Craft.co : Umicore's main competitors include BASF Environmental Catalyst and Metal Solutions, Johnson Matthey, Arkema and Solvay. Compare Umicore to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/umicore/competitors)
 - Umicore NV/SA Peers & Key Competitors - GlobalData : Discover information and data insights on Umicore NV/SA's key competitors and market peers. (https://www.globaldata.com/company-profile/umicore-nvsa/competitors/)
-- Umicore Competitors and Alternatives - Owler : Umicore's top competitors include Corning, Clariant and AeriNOx. See the full list of Umicore alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/umicore/competitors)
+- Umicore Sa (PK) (UMICF) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Umicore Sa (PK) (UMICF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/UMICF/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports  Umicore : Access Umicore's latest and past financial results and performance reports. (https://www.umicore.com/en/investor-relations/publications-reports/financial-reports/)
-- Comptes et résultats Umicore : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Umicore : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/umicore-BE0974320526-comptes.html)
 - Résultats Annuels 2025 d'Umicore : La performance forte des activités clés et le déploiement efficace de la stratégie CORE soutiennent des résultats solides sur l'ensemble de l'exercice 2025. Les revenus du Groupe atteignent € 3,6 milliards, en hausse de 3 % par rapport à 2024. (https://www.umicore.com/files/secure-documents/053a0ccc-f7d4-4d35-ab86-7b7eb752b2e5.pdf)
-- Annual report  Umicore : Mar 27, 2026 · Published on 27 March 2026, the Umicore Group 2025 Annual Report offers a comprehensive view of the Group’s governance, as well as its financial and sustainability performance over the 2025 calendar year. The report is available for do (https://annualreport.umicore.com/)
+- Comptes et résultats Umicore : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Umicore : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/umicore-BE0974320526-comptes.html)
+- RÉSULTATS ANNUELS 2022 D’UMICORE PERFORMANCE OPÉRATIONNELLE ... : Umicore reste résolument engagée en termes d’approvisionnement durable et responsable. S’appuyant sur une approche de longue date en matière d’approvisionnement éthique en cobalt, un domaine dans lequel Umicore est un leader de l’industrie, Umicore a (https://www.umicore.com/en/files/secure-documents/bd0a42f0-7cca-4eca-8bfb-0b2d7f570b99.pdf)

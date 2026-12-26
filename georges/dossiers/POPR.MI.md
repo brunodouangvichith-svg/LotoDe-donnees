@@ -1,6 +1,6 @@
 # Poligrafici Printing S.p.A. (POPR.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,10 +17,10 @@
 - ROE : 2.5%
 - Dette / capitaux propres (%) : 23.116
 - Liquidité générale : 4.77
-- Rendement du dividende (%) : 3.48
+- Rendement du dividende (%) : 3.4
 - Bêta : 0.357
 - Plus haut 52 sem. : 0.61
-- Plus bas 52 sem. : 0.426
+- Plus bas 52 sem. : 0.432
 
 ## Activité (Yahoo Finance)
 
@@ -54,13 +54,24 @@ Ratios calculés :
 | ROE | 2.9% | 2.5% | 4.8% | 7.8% |
 | Croissance du CA | -3.2% | -13.8% | -13.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 5 | 5 | 5 | 5 |
+| Résultat opérationnel | 0 | 0 | 1 | 1 |
+| Résultat net | -0 | 0 | 0 | 0 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Poligrafici Printing SpA Compare against Competitors : Compare Poligrafici Printing SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:POPR/compare/BIT:ISC,BIT:ABP,ENXTPA:MLIMP,BIT:ICC,BIT:RES,LJSE:CETG)
+- Poligrafici Printing SpA (POPR) Actions en circulation : Sep 27, 2026 · Le Actions en circulation de 30,491 M de Poligrafici Printing SpA se situe dans le 40,4% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives... (https://fr.investing.com/pro/BIT:POPR/explorer/shares_out)
+- Poligrafici Printing S.p.A. Financials  POPR  Barron's : Dec 14, 2026 · Poligrafici Printing S.p.A. detailed financials by Barron's. View POPR business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/popr/financials?countrycode=it)
+- Poligrafici Printing S.p.A. — Gruppo Monrif : Poligrafici Printing S.p.A. è una holding di partecipazioni che controlla al 100% Centro Stampa Poligrafici S.r.l., società che opera nel settore della stampa poligrafica, nonché altri investimenti finanziari minori. (https://poligraficiprinting.it/)
 
 ## Recherche web : résultats et perspectives
 

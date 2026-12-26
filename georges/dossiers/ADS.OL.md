@@ -1,6 +1,6 @@
 # ADS Maritime Holding Plc (ADS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Cyprus
 - Effectif : 2
 - Devise : NOK
-- Capitalisation : 181,783,920
-- Cours / valeur comptable : 0.8383843
+- Capitalisation : 188,884,864
+- Cours / valeur comptable : 0.8711337
 - Marge nette : 388.0%
 - Marge opérationnelle : -168.9%
 - ROE : 9.2%
@@ -54,20 +54,25 @@ Ratios calculés :
 | ROE | 3.2% | 7.7% | 18.4% | 11.8% |
 | Croissance du CA | 68.6% | -84.8% | 805.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 0 | 0 | 0 |
+| Résultat opérationnel | 0 | -0 | -0 | -0 |
+| Résultat net | 1 | 1 | -0 | -1 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- ADS Maritime Holding Plc  A preferred provider of tanker ... : Mar 26, 2026 · ADS Maritime Holding Plc is a shipping investment company established in 2018 and listed on the Euronext Growth Oslo Stock Exchange. Our investing philosophy focuses on counter-cyclical investments. (https://www.adsmh.com/)
-- ADS Maritime Holding Plc : Comparaison sectorielle de la ... : Comparaison sectorielle ADS Maritime Holding Plc Fret en haute mer (Valeurs industrielles) - Performances sectorielles ADS: (https://www.zonebourse.com/cours/action/ADS-MARITIME-HOLDING-PLC-45506830/secteur-finances/)
-- Top ADS Maritime Holding Alternatives, Competitors - CB Insights : MJLF & Associates serves the maritime shipping sector focusing on crude and product tankers, chemical carriers, dry bulk, containers, and offshore vessels. It was founded in 1979 and is based in Stamford, Connecticut. (https://www.cbinsights.com/company/ads-maritime-holding/alternatives-competitors)
-- ADS MARITIME HOLD  CY0108052115  Euronext exchange Live quotes : Nov 12, 2026 · Stock ADS MARITIME HOLDING PLC Common Stock CY0108052115 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/CY0108052115-MERK)
+- ADS Maritime Holding (OB:ADS) - Stock Analysis - Simply Wall St : December 5, 2025 - Research ADS Maritime Holding's (OB:ADS) fundamentals, past performance, valuation, dividends and more. 
+- ADS Maritime Holding (OB:ADS) Stock Valuation, Peer Comparison & Price Targets - Simply Wall St : Research ADS Maritime Holding's (OB:ADS) stock key valuation metrics while comparing it with its industry peers & market side by side. 
+- ADS Maritime Holding Plc: Shareholders Board Members Managers and Company Profile  CY0108052115  MarketScreener : Ads Maritime Holding Plc is a Norway-based shipping investment company. The Companyâ€™s business is investments in shipping. 
+- ADS Maritime Holding Plc Délits d'initiés et structure de l'actionnariat - Simply Wall St : Découvrez les dernières transactions d'initiés pour ADS Maritime Holding Plc (ADS). 
 
 ## Recherche web : résultats et perspectives
 
-- ADS Maritime Holding Plc Annual Report 2025  ADS Maritime Holding Plc : The Board of Directors of ADS Maritime Holding Plc (“ADSMH” or the “Company”) has approved the 2025 audited Annual Report. 
-- ADS Maritime Holding Plc Stock (ADS) - Quote Oslo Bors- MarketScreener : Feb. 26 · ADS Maritime Holding Q4 operating profit $95,000 · RE 
-- ADS: ADS Maritime Holding Plc Annual Report 2025 - Inderes : ADS Maritime Holding Plc Annual Report 2025 The Board of Directors of ADS Maritime Holding Plc ("ADS" or the "Company") has approved the… 
-- ADS Maritime Holding Plc Annual Report 2024  ADS Maritime Holding Plc : March 27, 2025 - The Board of Directors of ADS Maritime Holding Plc (“ADS” or the “Company”) has approved the 2024 audited Annual Report. 
+- recherche indisponible (No results found.)

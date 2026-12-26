@@ -1,6 +1,6 @@
 # Itissalat Al-Maghrib (IAM) S.A. (IAM.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Morocco
 - Effectif : 7,933
 - Devise : EUR
-- Capitalisation : 7,435,080,704
-- PER (12 mois) : 15.381818
-- PER (prévu) : 1.24595
-- Cours / valeur comptable : 0.42389017
+- Capitalisation : 7,540,542,464
+- PER (12 mois) : 15.599999
+- PER (prévu) : 1.263623
+- Cours / valeur comptable : 0.4299028
 - Marge nette : 14.2%
 - Marge opérationnelle : 0.0%
 - ROE : 28.6%
 - Dette / capitaux propres (%) : 86.035
 - Liquidité générale : 0.361
-- Rendement du dividende (%) : 4.28
+- Rendement du dividende (%) : 4.13
 - Bêta : 0.372
 - Plus haut 52 sem. : 10.8
 - Plus bas 52 sem. : 7.6
@@ -57,20 +57,23 @@ Ratios calculés :
 | ROE | 34.0% | 12.1% | 30.8% | 19.8% |
 | Croissance du CA | -0.0% | -0.2% | 3.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Itissalat Al-Maghrib (IAM) (CBSE:IAM) Company Profile ...ITISSALAT AL-MAGHRIB (IAM) : cours, données financières et ...I : 4 days ago · Itissalat Al-Maghrib (IAM) S.A. provides various telecommunication solutions in Morocco and internationally. It operates through Mobile Telephony, Fixed Line Telephony, and Internet segments. Cours de bourse, résultats, bilan, dividendes (https://stockanalysis.com/quote/cbse/IAM/company/)
-- ITISSALAT AL-MAGHRIB (IAM) : cours, données financières et ... : Cours de bourse, résultats, bilan, dividendes et indicateurs clés de ITISSALAT AL-MAGHRIB (IAM) à la Bourse de Casablanca. (https://www.idbourse.com/stocks/IAM)
-- ITISSALAT AL-MAGHRIB, données de cours historiques et variations : 1 day ago · Variations et historique des cours de bourse de ITISSALAT AL-MAGHRIB à la bourse de Tunis et en Afrique (https://www.ilboursa.com/marches/historiques/IAM.MA)
-- ITISSALAT AL-MAGHRIB sa cotation en bourse et les infos société : ITISSALAT AL-MAGHRIB son cours de bourse, ses graphiques, les chiffres clés de la société et les conseils des analystes (https://www.ilboursa.com/marches/cotation_IAM.ma)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports et publications - IAM Portal - Maroc Télécom : Communiqués financiers Présentation des résultats Rapports financiers Document d’enregistrement universel Assemblée générale Contrat de liquidité et de régularisation de cours Actions et droit de vote (https://www.iam.ma/groupe-maroc-telecom/rapports-publications)
+- Itissalat Al-Maghrib (IAM) S.A.: Prévisions et Estimations ... : Itissalat Al-Maghrib (IAM) S.A. : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la ... (https://www.zonebourse.com/cours/action/ITISSALAT-AL-MAGHRIB-IAM--1408717/finances/)
+- Itissalat Al-Maghrib (IAM) (CBSE:IAM) Revenue - Stock Analysis : 3 days ago · Itissalat Al-Maghrib (IAM) had revenue of 19.01B MAD in the half year ending June 30, 2026, with 4.10% growth. This brings the company's total for the last twelve months to 37.65B, up 3.20% year-over-year. (https://stockanalysis.com/quote/cbse/IAM/revenue/)
+- Itissalat Al-Maghrib (IAM) S.A. publie ses résultats pour le ... : Jul 22, 2026 · Sur cette période, la société a réalisé un chiffre d'affaires de 19 009 millions MAD, contre 18 041 millions MAD un an plus tôt. (https://www.zonebourse.com/actualite-bourse/itissalat-al-maghrib-iam-s-a-publie-ses-resultats-pour-le-premier-semestre-clos-le-30-juin-2026-ce7f51d9dc8df224)
 - RAPPORT GENERAL DES COMMISSAIRES AUX COMPTES ... - iam.ma : Les méthodes de reconnaissance du chiffre d'affaires sont détaillées dans l'état A1 des Etats d'Informations Complémentaires (ETIC). (https://www.iam.ma/documents/66341/779637/Rapport_General_Itissalat_Al_Maghrib_FY2024.pdf/f9c0bbd8-554e-ed4e-09ce-6eb6a2e5030b?t=1741342415644)
-- Itissalat Al-Maghrib (IAM) (CBSE:IAM) Financials Overview : 1 day ago · Financials overview for Itissalat Al-Maghrib (IAM) (CBSE:IAM) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/cbse/IAM/financials/)
-- ITISSALAT AL-MAGHRIB, données de cours historiques et variations : 1 day ago · Variations et historique des cours de bourse de ITISSALAT AL-MAGHRIB à la bourse de Tunis et en Afrique (https://www.ilboursa.com/marches/historiques/IAM.MA)

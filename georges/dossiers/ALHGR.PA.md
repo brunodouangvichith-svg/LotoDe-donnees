@@ -1,6 +1,6 @@
 # Hoffmann Green Cement Technologies Societe anonyme (ALHGR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 63
 - Devise : EUR
-- Capitalisation : 64,523,460
-- PER (prévu) : -8.75
-- Cours / valeur comptable : 1.1308562
+- Capitalisation : 67,288,752
+- PER (prévu) : -9.125
+- Cours / valeur comptable : 1.1793215
 - Marge nette : -78.4%
 - Marge opérationnelle : -64.4%
 - ROE : -29.7%
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | -26.6% | -8.0% | -11.7% | -9.0% |
 | Croissance du CA | 27.1% | 119.3% | 172.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -62,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Hoffmann Green Cement Technologies SA : Comparaison ... : Comparaison sectorielle Hoffmann Green Cement Technologies SA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles 0VW: (https://www.zonebourse.com/cours/action/HOFFMANN-GREEN-CEMENT-TEC-125841135/secteur-consensus/)
-- Hoffmann Green Cement Technologies SA : Comparaison ... : 28/07 Hoffmann Green Cement Technologies et Clément & Fils signent un partenariat commercial pour des solutions de construction décarbonées CI ... (https://www.zonebourse.com/cours/action/HOFFMANN-GREEN-CEMENT-TEC-68970720/secteur-notations/)
-- HOFFMANN GREEN CEMENT TECHNOLOGIES - Societe.com : HOFFMANN GREEN CEMENT TECHNOLOGIES à RIVES DE L'YON (85310). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 809705304 (https://www.societe.com/societe/hoffmann-green-cement-technologies-809705304.html)
-- HOFFMANN GREEN CEMENT TECHNOLOGIES : HOFFMANN GREEN CEMENT TECHNOLOGIES à RIVES DE L'YON (85310) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE ... (https://www.pappers.fr/entreprise/hoffmann-green-cement-technologies-809705304)
+- HOFFMANN GREEN CEMENT TECHNOLOGIES - Societe.com : Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entreprise à partir d'u (https://www.societe.com/societe/hoffmann-green-cement-technologies-809705304.html)
+- HOFFMANN GREEN CEMENT TECHNOLOGIES : HGCT détenant la totalité des actions composant le capital social d’HOFFMANN MICROTECH, et s’engageant à les conserver jusqu’à la date de réalisation définitive de la fusion, il ne serait procédé à aucune augmentation de capital d’HGCT et aucun rappo (https://www.pappers.fr/entreprise/hoffmann-green-cement-technologies-809705304)
+- Résultats annuels 2025 : Hoffmann Green franchit un nouveau ... : COMMUNIQUÉ DE PRESSE - Mars 2026 Chaillé-sous-les-Ormeaux, le 26 mars 2026 – 8h00 CET : Hoffmann Green Cement Technologies (ISIN : FR0013451044, Mnémo : ALHGR) (« Hoffmann Green Cement » ou la « Société »), acteur industriel engagé dans la décarbonat (https://www.ciments-hoffmann.com/app/uploads/2026/03/CP_Hoffmann-Green_Resultats-annuels-2025_26032026_vf-1.pdf)
 
 ## Recherche web : résultats et perspectives
 
 - Financial information - Hoffmann : Apr 29, 2026 · Find all Hoffmann Green's financial information: results, reports, key indicators and company performance. (https://www.ciments-hoffmann.com/en/investors/financial-information/)
-- Résultats annuels 2025 : Hoffmann Green franchit un nouveau ... : Résultats annuels 2025 ,2 M€). Cette forte progression est soutenue par une hausse de +212% du chiffre d’affaires liée à l’accélération des volumes commercialisés ainsi que l’extension du contrat de licences aux Etats-Unis ayant entraîné la levée d’o (https://www.ciments-hoffmann.com/app/uploads/2026/03/CP_Hoffmann-Green_Resultats-annuels-2025_26032026_vf-1.pdf)
-- HOFFMANN GREEN CEMENT TECHNOLOGIES - Societe.com : HOFFMANN GREEN CEMENT TECHNOLOGIES à RIVES DE L'YON (85310). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 809705304 (https://www.societe.com/societe/hoffmann-green-cement-technologies-809705304.html)
-- Société HOFFMANN GREEN CEMENT TECHNOLOGIES : Chiffre d ... : Caractéristiques de la Société Dénomination sociale – La Société a pour dénomination sociale « HOFFMANN GREEN CEMENT TECHNOLOGIES ». Forme de la Société – La Société est une s ociété anonyme à directoire et conseil de surveillance régie par les lois  (https://www.pappers.fr/entreprise/hoffmann-green-cement-technologies-809705304)
+- Résultats annuels 2025 : Hoffmann Green franchit un nouveau ... : • Chiffre d'affaires 2025 de 16,8 M€, en hausse de +27% (13,2 M€ en 2024), porté par la commercialisation de plus de 50 000 tonnes de ciment 0% clinker. • Poursuite de l'expansion internationale avec l'extension du contrat de licences aux États-Unis  (https://www.ciments-hoffmann.com/app/uploads/2026/03/CP_Hoffmann-Green_Resultats-annuels-2025_26032026_vf-1.pdf)
+- HOFFMANN GREEN CEMENT TECHNOLOGIES - Societe.com : Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. Bilan, annexes, rapport de gestions, rapport du CAC… Publiez votre annonce légale avec Societe.com et recev (https://www.societe.com/societe/hoffmann-green-cement-technologies-809705304.html)
+- Société HOFFMANN GREEN CEMENT TECHNOLOGIES : Chiffre d ... : HOFFMANN GREEN CEMENT TECHNOLOGIES à RIVES DE L'YON (85310) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/hoffmann-green-cement-technologies-809705304)

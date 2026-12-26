@@ -1,6 +1,6 @@
 # Sonaecom, SGPS, S.A. (SNC.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 284
 - Devise : EUR
-- Capitalisation : 880,614,848
-- PER (12 mois) : 11.52
-- PER (prévu) : 26.18182
-- Cours / valeur comptable : 0.6563355
+- Capitalisation : 874,499,392
+- PER (12 mois) : 11.44
+- PER (prévu) : 26.0
+- Cours / valeur comptable : 0.65177757
 - Marge nette : 444.3%
 - Marge opérationnelle : -100.0%
 - ROE : 5.3%
@@ -50,21 +50,31 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 3.8% | 1.3% | 3.3% | 11.1% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | n/d | -5 | -4 | n/d |
+| Résultat net | n/d | 18 | 21 | 6 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Sonaecom SGPS SA (SNC) Comparaison des Concurrents Déclarés ... : Sep 23, 2026 · Sonaecom SGPS SA (SNC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sonaecom-sgps-SNC/concurrents)
+- Sonae SGPS SA (SON) Publicly Disclosed Competitors ... - ADVFN : 2 days ago · Sonae SGPS SA (SON) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/SON/competitors)
 - Sonaecom SGPS SA (SNC) Publicly Disclosed Competitors ... - ADVFN : Sonaecom SGPS SA (SNC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/SNC/competitors)
-- Sonae SGPS SA (SON) Publicly Disclosed Competitors ... - ADVFN : 22 hours ago · Sonae SGPS SA (SON) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/SON/competitors)
 - Sonaecom SGPS SA (SNC) Comparaison des Pairs et Actions ... : Oct 1, 2026 · Sonaecom SGPS SA (SNC) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/EURONEXT/sonaecom-sgps-SNC/comparaison-des-pairs)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sonaecom : comptes, chiffre d'affaires, résultat net et bilan : 3 days ago · Retrouvez les comptes consolidés IFRS de Sonaecom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sonaecom-sgps-PTSNC0AM0006-comptes.html)
+- Sonaecom SGPS 2025 filings — annual reports & disclosures : All 12 regulatory filings released by Sonaecom SGPS in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sonaecom-sgps/2025/)
+- Sonaecom SGPS SA 2025 Annual Report - Free PDF : Download Sonaecom SGPS SA's 2025 Annual Report PDF with structured document metadata from SustainabilityReports.com. (https://www.sustainabilityreports.com/sonaecom-sgps/2025/annual-report)
+- Sonaecom, SGPS, S.A. publie ses résultats annuels pour l ... : Mar 26, 2026 · Le chiffre d'affaires s'est élevé à 19,37 millions d'euros, comparativement aux 18,87 millions d'euros de l'exercice précédent. Le bénéfice net s'est établi à 51,63 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/sonaecom-sgps-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dbdd8afe22)

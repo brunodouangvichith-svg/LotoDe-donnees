@@ -1,6 +1,6 @@
 # Banqup Group SA (BANQ.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 632
 - Devise : EUR
-- Capitalisation : 18,570,828
-- PER (prévu) : -1.6393442
-- Cours / valeur comptable : 0.21017234
+- Capitalisation : 18,199,412
+- PER (prévu) : -1.373819
+- Cours / valeur comptable : 0.2059689
 - Marge nette : -69.8%
 - Marge opérationnelle : -63.4%
 - ROE : -36.4%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.518
 - Plus haut 52 sem. : 4.19
-- Plus bas 52 sem. : 0.499
+- Plus bas 52 sem. : 0.484
 
 ## Activité (Yahoo Finance)
 
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | n/d | 48.2% | -111.3% | -27.6% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Digital Euro Could Reprice Nexi Stock And European Payments Shares
@@ -63,14 +69,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Banqup Group SA : Comparaison sectorielle de la santé ... : Aug 24, 2026 · Comparaison sectorielle Banqup Group SA Logiciels - Autres (Technologie) - Performances sectorielles UPGb: (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112942438/secteur-finances/)
+- Banqup Group SA, BANQ:BRU profile - FT.com - Financial Times : 2 days ago · Banqup Group SA, formerly Unifiedpost Group SA, is a Belgium-based company. The Company is predominantly engaged in providing cloud software solutions for digitizing and optimizing administrative and financial processes for companies, fi (https://markets.ft.com/data/equities/tearsheet/profile?s=BANQ:BRU)
 - Banqup Group SA: Actionnaires Dirigeants et Profil Société ... : Jul 22, 2020 · Depuis 2001, Banqup Group SA accompagne les entreprises dans la rationalisation de leurs transactions commerciales. Aujourd'hui, le groupe constitue une plateforme numérique axée sur la ... (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112637613/societe/)
+- Banqup Group SA : Comparaison sectorielle de la santé ... : Aug 24, 2026 · Comparaison sectorielle Banqup Group SA Logiciels - Autres (Technologie) - Performances sectorielles UPGb: (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112942438/secteur-finances/)
 - Analyse BNP Paribas Entreprises de la part de marché pour ... : Voir les performances de BNP Paribas Entreprises en novembre 2026, analyser l'état des actions et la situation financière de BNP Paribas Entreprises, découvrir les principaux concurrents de BNP Paribas Entreprises, son empreinte numérique et bien plu (https://www.similarweb.com/fr/company/banqueentreprise.bnpparibas/)
-- Données financières Banqup Group SA (BANQ.BR) : Consultez les données financières de Banqup Group SA (BANQ.BR) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/banq-banqup-group/finances)
 
 ## Recherche web : résultats et perspectives
 
-- Banqup Group SA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Banqup Group SA de 2020 à 2025-h1 (https://companiesmarketcap.com/fr/banqup-group-sa/rapports-annuels/)
-- Comptes et résultats Banqup : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Banqup : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/unifiedpost-group-BE0974371032-comptes.html)
-- Bilans de Banqup Group 2008–2023 – BCE 0886.277.617 : Oct 29, 2026 · Comptes annuels de Banqup Group (BCE 0886.277.617) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 21,7 M€ en 2023. (https://be.welipro.com/c/upm-50509016/comptes)
-- Banqup Group : bilans, chiffre d'affaires, TVA 0886.277.617 : Nov 27, 2026 · Banqup Group, consultant en gestion à La Hulpe. N° d'entreprise 0886.277.617, assujetti à la TVA. Chiffre d'affaires 21,7 M€ en 2023. (https://be.welipro.com/c/upm-50509016)
+- recherche indisponible (No results found.)

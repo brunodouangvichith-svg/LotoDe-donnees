@@ -1,15 +1,29 @@
-# Volta Finance Ord (VTA.AS)
+# Volta Finance Limited (VTA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
+- Secteur : Financial Services
+- Industrie : Asset Management
+- Pays : France
 - Devise : EUR
-- Capitalisation : 206,314,464
-- PER (prévu) : 7.0499997
-- Cours / valeur comptable : 0.8468468
+- Capitalisation : 208,509,296
+- PER (prévu) : 7.1249995
+- Cours / valeur comptable : 0.8558558
+- Marge nette : 0.0%
+- Marge opérationnelle : 260.6%
+- ROE : -3.7%
+- Dette / capitaux propres (%) : 0.162
+- Liquidité générale : 56.701
+- Rendement du dividende (%) : 9.12
+- Bêta : 0.307
 - Plus haut 52 sem. : 6.74
 - Plus bas 52 sem. : 5.52
+
+## Activité (Yahoo Finance)
+
+Volta Finance Limited is a closed-ended fixed income mutual fund launched and managed by AXA Investment Managers Paris S.A. The fund invests in the fixed income markets of Europe and the United States. It primarily invests in corporate credits, sovereign and quasi-sovereign debt, residential mortgage loans, CDOs, ABS, leveraged loans, automobile loans, and debt interests in infrastructure assets. Volta Finance Limited was formed in December 2006 and is domiciled in the Guernsey, Channel Islands.
 
 ## États financiers (4 derniers exercices)
 
@@ -28,20 +42,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -3.9% | n/d | 17.2% | 11.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Top Volta Finance (VTA) Competitors 2026  MarketBeat : 22 hours ago · Volta Finance's main competitors and comparable companies include JPMorgan European Growth & Income (JEGI), Ruffer Investment (RICA), Capital Gearing (CGT), AVI Global Trust (AGT.LN), and Oakley Capital Investments (OCI). Companies are (https://www.marketbeat.com/stocks/LON/VTA/competitors-and-alternatives/)
 - Volta Finance : Volta Finance Limited ("Volta") is an investment company forming part of AXA IM Alts platform that manages alternative credit investment solutions. (https://www.voltafinance.com/)
-- Volta Finance Limited (VTA) Peers & Similar Stocks ... - ADVFN : Volta Finance Limited (VTA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/VTA/peers-comparison)
-- Volta Finance Ltd. (VLTFF) Stock Competitors & Similar Stocks ... : Apr 6, 2026 · Volta Finance Ltd. (VLTFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VLTFF/peers/comparison)
+- Volta Finance, VTA:AEX profile - FT.com - Financial TimesSociété VOLTA FINANCE -NPV- VTA LSE : Secteur d'activité ...Vol : 2 days ago · Volta Finance Limited is a Guernsey-based closed-end investment company. The Company’s investment objectives are to seek to preserve capital across the credit cycle and to provide a stable stream of income to its shareholders through div (https://markets.ft.com/data/investment-trust/tearsheet/profile?s=VTA:AEX)
+- Société VOLTA FINANCE -NPV- VTA LSE : Secteur d'activité ... : Retrouvez les actionnaires et les dirigeants de la société VOLTA FINANCE -NPV- VTA LSE, sa capitalisation boursière et ses principales activités sur Boursorama (https://www.boursorama.com/cours/societe/profil/1uVTA.L/)
+- Volta Finance Limited: Actionnaires Dirigeants et Profil ... : Jul 31, 2026 · Volta Finance Limited est une société d'investissement fermée spécialisée dans la prise de participations dans un portefeuille composé notamment de titres adossés à des créances, de ... (https://www.zonebourse.com/cours/action/VOLTA-FINANCE-LIMITED-39050/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Volta Finance : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Volta Finance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/volta-finance-GG00B1GHHH78-comptes.html)
-- Résultats entreprise VOLTA FINANCE -NPV-, chiffre d'affaires ... : Consultez les données financières de VOLTA FINANCE -NPV- VTA Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAVTA/)
-- Comptes et résultats Foncière Volta : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Foncière Volta : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-volta-FR0000053944-comptes.html)
-- VOLTA FINANCE LIMITED : Volta’s CLO portfolios are invested in leveraged loans, which have performed strongly over the year. Demand for the asset class has outstripped supply, leading prices to rise to 2-year highs. (https://www.voltafinance.com/media/1ctnsdb5/20240731-vfl-annual-report-final.pdf)
+- VOLTA FINANCE LIMITED : Keeping a Warehouse business open throughout the year, which gives Volta the ability to gain exposure to the loan market and tap into market weakness to create revenues that will ultimately be distributed back to Volta when the CLO is launched. (https://www.voltafinance.com/media/plmhsk53/20260731-vfl-final.pdf)
+- Comptes et résultats Volta Finance : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Volta Finance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/volta-finance-GG00B1GHHH78-comptes.html)
+- Volta Finance Ltd. 2026 filings: annual reports & disclosures : All 80 regulatory filings released by Volta Finance Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/volta-finance-ltd/2026/)
+- Volta Finance Ltd. 2025 filings — annual reports & disclosures : All 87 regulatory filings released by Volta Finance Ltd. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/volta-finance-ltd/2025/)

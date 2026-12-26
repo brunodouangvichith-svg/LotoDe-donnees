@@ -1,6 +1,6 @@
 # Teixeira Duarte, S.A. (TDSA.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Portugal
 - Effectif : 8,896
 - Devise : EUR
-- Capitalisation : 175,560,000
-- PER (12 mois) : 8.36
-- Cours / valeur comptable : 1.0195122
+- Capitalisation : 181,860,000
+- PER (12 mois) : 8.66
+- Cours / valeur comptable : 1.0560975
 - Marge nette : 2.4%
 - Marge opérationnelle : 1.0%
 - ROE : 12.2%
@@ -55,17 +55,21 @@ Ratios calculés :
 | ROE | 34.2% | 17.4% | -9.1% | -6.2% |
 | Croissance du CA | -8.9% | 1.0% | -8.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Teixeira Duarte - Wikipedia : Having expanded and diversified its distribution business, the Group currently operates in several markets, namely Angola (through DCG and CND), Brazil (through TDD Brazil), Portugal (through TDD) and South Africa (through GND). (https://en.wikipedia.org/wiki/Teixeira_Duarte)
+- Teixeira Duarte — Wikipédia : La société principale du groupe, Teixeira Duarte - Engenharia e Construções, S.A. œuvre plus spécifiquement dans les domaines de la géotechnique et de la réhabilitation, des édifications, des infrastructures, de la mécanique et de la métallurgie, des (https://fr.wikipedia.org/wiki/Teixeira_Duarte)
+- Analyse & Aperçu des parts de marché de Teixeira Duarte ... : Voir les performances de Teixeira Duarte en septembre 2026, analyser l'état des actions et la situation financière de Teixeira Duarte, découvrir les principaux concurrents de Teixeira Duarte, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/teixeiraduarte.pt/)
+- Top Teixeira Duarte Alternatives, Competitors - CB Insights : Explore Teixeira Duarte's alternatives and competitors. (https://www.cbinsights.com/company/teixeira-duarte/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Teixeira Duarte : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Teixeira Duarte : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/teixeira-duarte-PTTD10AM0000-comptes.html)
-- Teixeira Duarte, S.A. 2026 filings — annual reports ... : All 4 regulatory filings released by Teixeira Duarte, S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/teixeira-durate/2026/)
-- Teixeira Duarte - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports de durabilité (https://companiesmarketcap.com/fr/teixeira-duarte/rapports-annuels/)
-- Résultats entreprise TEIXEIRA DUARTE, chiffre d'affaires (CA ... : Consultez les données financières de TEIXEIRA DUARTE TDSA Euronext Lisbonne : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rLTDSA/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

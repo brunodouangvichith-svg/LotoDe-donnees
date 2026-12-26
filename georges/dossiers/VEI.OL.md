@@ -1,6 +1,6 @@
 # Veidekke ASA (VEI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Norway
 - Effectif : 7,858
 - Devise : NOK
-- Capitalisation : 33,064,286,208
-- PER (12 mois) : 17.975056
-- PER (prévu) : 18.617022
-- Cours / valeur comptable : 10.437524
+- Capitalisation : 33,266,720,768
+- PER (12 mois) : 18.125
+- PER (prévu) : 18.731003
+- Cours / valeur comptable : 10.501428
 - Marge nette : 4.0%
 - Marge opérationnelle : 4.9%
 - ROE : 60.4%
 - Dette / capitaux propres (%) : 4.711
 - Liquidité générale : 0.835
-- Rendement du dividende (%) : 4.65
+- Rendement du dividende (%) : 4.56
 - Bêta : 0.74
-- Plus haut 52 sem. : 245.0
+- Plus haut 52 sem. : 246.5
 - Plus bas 52 sem. : 170.8
 
 ## Activité (Yahoo Finance)
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 42.2% | 38.2% | 35.0% | 36.7% |
 | Croissance du CA | 4.2% | -4.0% | 11.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 11,777 | 12,336 | 9,654 | 12,124 |
+| Résultat opérationnel | 880 | 622 | 20 | 796 |
+| Résultat net | 687 | 495 | 12 | 633 |
+| Croissance du CA sur un an | 10.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · Veidekke (OB:VEI) Stock Could Be 38% Overvalued As Fornebu Project Begins
@@ -68,12 +79,9 @@ Ratios calculés :
 
 - Veidekke - Wikipedia : Veidekke's contracts include construction of residential and non-residential buildings, schools and other public buildings and renovation of buildings in addition to heavy construction projects such as roads, railways and industrial development proje (https://en.wikipedia.org/wiki/Veidekke)
 - Veidekke ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Veidekke ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles VEIo: (https://www.zonebourse.com/cours/action/VEIDEKKE-ASA-111962857/secteur-valorisation/)
-- Veidekke  One of Scandinavia's largest construction groups : The project, which is currently in the production phase, is being carried out by Veidekke in close collaboration with the customer Syvab, as a combination of execution and turnkey contracts. (https://www.veidekke.com/)
-- Veidekke ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Veidekke ASA key competitors and market peers. (https://www.globaldata.com/company-profile/veidekke-asa/competitors/)
+- Veidekke ASA: Actionnaires Dirigeants et Profil Société  VEI ... : 3 days ago · Veidekke ASA est la société mère du groupe Veidekke, un entrepreneur en bâtiment qui développe, construit et assure la maintenance de projets de construction et d’infrastructure. (https://www.zonebourse.com/cours/action/VEIDEKKE-ASA-1413310/societe/)
+- VEIDEKKE ASA (VDEKF) Stock Competitors & Similar Stocks ... : VEIDEKKE ASA (VDEKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VDEKF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Investor  Veidekke : These pages provide investors and capital markets with precise, equable and reliable information about Veidekke. Results of the 4th quarter 2026. (https://www.veidekke.com/investor-relations/)
-- Veidekke ASA (OSL:VEI) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Veidekke ASA (OSL:VEI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VEI/revenue/)
-- Veidekke 2026 filings — annual reports & disclosures : All 264 regulatory filings released by Veidekke in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/veidekke/2026/)
-- Résultats entreprise VEIDEKKE, chiffre d'affaires (CA) et ... : Consultez les données financières de VEIDEKKE VDEKF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kVDEKF/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

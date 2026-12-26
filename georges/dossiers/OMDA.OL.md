@@ -1,6 +1,6 @@
 # Omda AS (OMDA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : Norway
 - Effectif : 247
 - Devise : NOK
-- Capitalisation : 937,200,256
-- PER (prévu) : 9.520833
-- Cours / valeur comptable : -13.552788
+- Capitalisation : 916,692,608
+- PER (prévu) : 9.3125
+- Cours / valeur comptable : -13.256228
 - Marge nette : -16.7%
 - Marge opérationnelle : 10.8%
 - Liquidité générale : 1.594
-- Rendement du dividende (%) : 1.03
+- Rendement du dividende (%) : 1.05
 - Bêta : 0.407
 - Plus haut 52 sem. : 51.4
 - Plus bas 52 sem. : 33.0
@@ -54,6 +54,15 @@ Ratios calculés :
 | ROE | 39.6% | -391.3% | 109.5% | -457.4% |
 | Croissance du CA | 15.6% | 3.4% | 12.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 112 | 127 | 119 | 135 |
+| Résultat opérationnel | 17 | 17 | 8 | 12 |
+| Résultat net | -46 | 0 | -35 | -3 |
+| Croissance du CA sur un an | -5.3% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-04 · GuruFocus.com · Omda AS (STU:6Q1) (Q2 2026) Earnings Call Highlights: Strong Organic Growth and Strategic Saab ...
@@ -63,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Top Omada Health (OMDA) Competitors 2026  MarketBeat : 2 days ago · Is Omada Health (NASDAQ:OMDA) the best stock in the Healthcare Providers & Services industry? Compare OMDA to competitors like PGNY and MD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/OMDA/competitors-and-alternatives/)
+- OMDA's Market share relative to its competitors, as of Q2 2026 : Omada Health Inc 's Q2 2026 quarter and 12 months market share, relative to the OMDA's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=OMDA)
 - OMDA Competitors: Peer Stocks Compared  GNG Research : 1 day ago · Omada Health, Inc. Common Stock (OMDA) competitors: 12 similar companies, including Teladoc, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/OMDA/competitors/)
-- Analyse & Aperçu des parts de marché de Office National Des ... : Voir les performances de Office National Des Aéroports en avril 2025, analyser l'état des actions et la situation financière de Office National Des Aéroports, découvrir les principaux concurrents de Office National Des Aéroports, son empreinte numéri (https://www.similarweb.com/fr/company/onda.ma/)
-- Omda : Comparaison sectorielle par Notation Surperformance© : 10/09 Omda décroche un contrat-cadre de 65 millions de couronnes suédoises pour des logiciels d'oncologie en Suède MT 10/09 Omda AS signe un accord-cadre avec la Région Stockholm pour un ... (https://www.zonebourse.com/cours/action/OMDA-113582645/secteur-notations/)
-- Omda AS (OMDA) Capitalisation - Investing.com : Apr 19, 2025 · Le Capitalisation actuel de Omda AS est de 818,3 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de OMDA à ses concurrents. (https://fr.investing.com/pro/OB:OMDA/explorer/marketcap)
+- Omda : Performances sectorielles - Logiciels et ... : Comparaison sectorielle Omda Logiciels et technologiques médicales (Santé) - Performances sectorielles CSAMF: (https://www.zonebourse.com/cours/action/OMDA-139097932/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Omda Investors - Omda : Investment News Press Releases Perspectives Share Buy-Back Reports Omda confirms 2027 outlook as Saab PSS teams become fully operational 18/11/2026 Read More Invitation to presentation of Omda’s Q3 2026 results (https://omda.com/omda-investors/)
-- Société OMDA (907965925) : Chiffre d'affaires, statuts ... : Oct 1, 2021 · OMDA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/omda-907965925)
-- Omda AS Chiffre d'affaires - Investing.com : Feb 13, 2025 · Le chiffre d'affaires de Omda pour les douze derniers mois est de 419,6 millions. Consulter tendances, graphiques du Chiffre d'affaires de Omda AS et plus. (https://fr.investing.com/pro/XOSL:OMDA/explorer/total_rev)
-- Omda AS 2026 filings — annual reports & disclosures : All 78 regulatory filings released by Omda AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/csam-health-group/2026/)
+- Société OMDA (907965925) : Chiffre d'affaires, statuts ... : Oct 1, 2021 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/omda-907965925)
+- Omda Investors - Omda : As acquisitions expand Omda’s offer and customer base, opportunities to cross- & up-sell multiply continually. High criticality of products and systems means customers favour contract continuity. Upgrade and innovation cycles mean close relationships (https://omda.com/omda-investors/)
+- Omda AS publie ses prévisions de résultats pour l'exercice ... : Nov 14, 2025 · Omda AS a communiqué ses perspectives financières pour l'ensemble de l'année 2026. Pour cet exercice, la société anticipe un chiffre d'affaires compris entre 500 millions et 525 millions... (https://www.zonebourse.com/actualite-bourse/omda-as-publie-ses-previsions-de-resultats-pour-l-exercice-2026-ce7d51dbdc81ff2d)
+- Omda AS Annual Report 2025 (Apr 9, 2026) - financialfilings.com : Apr 9, 2026 · A STRONG FOUNDATION FOR THE NEXT PHASE Omda enters the coming years with a stronger foundation than ever. The company expects revenues in the range of NOK 500–525 million for 2026, with EBITDA margins between 28 and 32 percent, excludin (https://financialfilings.com/filings/csam-health-group/annual-report/2026/33938752/)

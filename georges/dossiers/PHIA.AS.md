@@ -1,6 +1,6 @@
 # Koninklijke Philips N.V. (PHIA.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 63,909
 - Devise : EUR
-- Capitalisation : 26,278,264,832
-- PER (12 mois) : 27.151514
-- PER (prévu) : 15.429211
-- Cours / valeur comptable : 2.269312
+- Capitalisation : 26,503,116,800
+- PER (12 mois) : 27.383839
+- PER (prévu) : 15.561233
+- Cours / valeur comptable : 2.2887294
 - Marge nette : 5.4%
 - Marge opérationnelle : 8.8%
 - ROE : 8.6%
 - Dette / capitaux propres (%) : 70.109
 - Liquidité générale : 1.328
-- Rendement du dividende (%) : 3.23
+- Rendement du dividende (%) : 3.14
 - Bêta : 0.762
 - Plus haut 52 sem. : 28.18
 - Plus bas 52 sem. : 20.9
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 8.2% | -5.8% | -3.9% | -12.1% |
 | Croissance du CA | -1.0% | -0.8% | 1.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 4,393 | 4,360 | 3,905 | 5,098 |
+| Résultat opérationnel | 165 | 610 | 242 | 565 |
+| Résultat net | 27 | 384 | 151 | 395 |
+| Croissance du CA sur un an | 2.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-09
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · MedTech Dive · Philips finalizes $335M DOJ settlement over recall of sleep apnea, respiratory devices
@@ -67,14 +78,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Koninklijke Philips Nv Competitors: Market Share & Financial ... : Dec 4, 2026 · PHG Sales vs. its Competitors, Q4 2025 Koninklijke Philips Nv reported revenue contraction of 1.04 % year on year in Q4 2025, below its competitors' combined revenue growth of 8.91 %. With a net margin of 5.03 %, Koninklijke Philips Nv  (https://csimarket.com/stocks/PHG-Competitors)
-- Top Koninklijke Philips (PHG) Competitors 2026  MarketBeat : 22 hours ago · Is Koninklijke Philips (NYSE:PHG) the best stock in the Healthcare Equipment & Supplies industry? Compare PHG to competitors like BSX and EW with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/PHG/competitors-and-alternatives/)
-- Koninklijke Philips Nv Market share relative to its ... : 5 days ago · Market share of Koninklijke Philips Nv relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business (https://csimarket.com/stocks/competitionSEG2.php?code=PHG)
-- Koninklijke Philips N.V. (PHG) Stock Competitors & Similar ...Philips 2025 annual resultsKoninklijke Philips NV (PHG) Pu : Koninklijke Philips N.V. (PHG) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Our purpose is to improve people’s health and well-being through meaningful inno (https://seekingalpha.com/symbol/PHG/peers/comparison)
+- Koninklijke Philips Nv Competitors: Market Share & Financial ... : Dec 4, 2026 · Koninklijke Philips Nv's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/PHG-Competitors)
+- Top Koninklijke Philips (PHG) Competitors 2026  MarketBeat : 2 days ago · Koninklijke Philips's main competitors and comparable companies include Boston Scientific (BSX), Edwards Lifesciences (EW), Becton, Dickinson and Company (BDX), IDEXX Laboratories (IDXX), and GE HealthCare Technologies (GEHC). (https://www.marketbeat.com/stocks/NYSE/PHG/competitors-and-alternatives/)
+- Koninklijke Philips N.V. (PHG) Stock Competitors & Similar ...Analyse & Aperçu des parts de marché de Philips  Similarwe : Koninklijke Philips N.V. (PHG) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Philips en mai 2025, analyser l'état des actions et la  (https://seekingalpha.com/symbol/PHG/peers/comparison)
+- Analyse & Aperçu des parts de marché de Philips  Similarweb : Voir les performances de Philips en mai 2025, analyser l'état des actions et la situation financière de Philips, découvrir les principaux concurrents de Philips, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/philips.com.au/)
 
 ## Recherche web : résultats et perspectives
 
-- Philips latest quarterly results : Explore Philips’ latest quarterly and annual results, key financial figures, strategic highlights, sustainability progress, reports and presentations. (https://www.results.philips.com/)
-- Philips publishes Annual Report 2025 - Philips : Feb 18, 2026 · Discover Philips’ Annual Report 2025, full financial and sustainability results available now, including CEO insights and downloadable PDF. (https://www.philips.com/about/news-and-insights/press-release/philips-publishes-its-annual-report-2025)
-- Comptes et résultats Philips : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Philips : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/philips-kon-NL0000009538-comptes.html)
-- Résultats entreprise PHILIPS, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 14/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAPHIA/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Moltiply Group S.p.A. (MOL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,510
 - Devise : EUR
-- Capitalisation : 1,342,687,616
-- PER (12 mois) : 32.34513
-- PER (prévu) : 12.353941
-- Cours / valeur comptable : 4.207436
+- Capitalisation : 1,329,830,144
+- PER (12 mois) : 32.909092
+- PER (prévu) : 12.2356415
+- Cours / valeur comptable : 4.167146
 - Marge nette : 5.9%
 - Marge opérationnelle : 15.1%
 - ROE : 12.4%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 8.6% | 14.3% | 10.6% | 17.3% |
 | Croissance du CA | 48.6% | 13.0% | 29.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 166 | 160 | 183 | 207 |
+| Résultat opérationnel | 24 | 17 | 32 | 27 |
+| Résultat net | 16 | 14 | 23 | -9 |
+| Croissance du CA sur un an | 0.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-16
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · Moltiply Group (BIT:MOL) Stock Looks Overvalued As Its 16% Three Year Gain Continues
@@ -67,14 +78,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Moltiply Group - Wikipedia : The Moltiply BPO&Tech division supplies business-to-business outsourcing and technology services to Italian banks, financial intermediaries, insurers and leasing companies. (https://en.wikipedia.org/wiki/Moltiply_Group)
-- Reports and presentations  Moltiply : Mar 31, 2026 · For the diffusion of Regulated Information, Moltiply Group S.p.A. has chosen to use the circuit SDIR-NIS, managed by BIt Market Services, a subsidiary of London Stock Exchange Group, with registered office in P.zza degli Affari n. 6, M (https://www.moltiplygroup.com/investors/news-and-results/reports-and-presentations)
-- Financial data  Moltiply : The following table provides an overview of key financial figures for the Group. * Defined as liquidity plus current financial receivables minus current and non-current financial indebtedness. (https://www.moltiplygroup.com/investors/news-and-results/financial-data)
-- Moltiply Group S.p.A.: Financial Data Forecasts Estimates and ... : Dec 1, 2026 · Moltiply Group S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Moltiply Group S.p.A. Stock  MOL  IT0004195308 (https://www.marketscreener.com/quote/stock/MOLTIPLY-GROUP-S-P-A-265683/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial data  Moltiply : The following table provides an overview of key financial figures for the Group. * Defined as liquidity plus current financial receivables minus current and non-current financial indebtedness. (https://www.moltiplygroup.com/investors/news-and-results/financial-data)
 - Moltiply Group S.p.A. publie ses résultats annuels pour l ... : Mar 16, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 695,89 millions d'euros, contre 468,83 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/moltiply-group-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed8d089fe27)
-- Reports and presentations  Moltiply : Mar 31, 2026 · Reports and presentations For the diffusion of Regulated Information, Moltiply Group S.p.A. has chosen to use the circuit SDIR-NIS, managed by BIt Market Services, a subsidiary of London Stock Exchange Group, with registered office in  (https://www.moltiplygroup.com/investors/news-and-results/reports-and-presentations)
+- Moltiply Group S.p.A.: Financial Data Forecasts Estimates and ... : 3 days ago · Moltiply Group S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Moltiply Group S.p.A. Stock  MOL  IT0004195308 (https://www.marketscreener.com/quote/stock/MOLTIPLY-GROUP-S-P-A-265683/finances/)
 - Moltiply Group : chiffre d'affaires annuel de 674,1 millions ... : Mar 16, 2026 · Profil Société Moltiply Group SpA, anciennement connu sous le nom de Gruppo MutuiOnline SpA, est une société holding basée en Italie et active dans le secteur financier. (https://www.zonebourse.com/actualite-bourse/moltiply-group-chiffre-d-affaires-annuel-de-674-1-millions-d-euros-ce7e5edad181f224)

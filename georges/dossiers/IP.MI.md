@@ -1,6 +1,6 @@
 # Interpump Group S.p.A. (IP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 9,749
 - Devise : EUR
-- Capitalisation : 4,338,288,640
-- PER (12 mois) : 19.563982
-- PER (prévu) : 17.193695
-- Cours / valeur comptable : 1.9524192
+- Capitalisation : 4,365,613,568
+- PER (12 mois) : 19.687204
+- PER (prévu) : 17.301989
+- Cours / valeur comptable : 1.9647166
 - Marge nette : 10.6%
 - Marge opérationnelle : 15.7%
 - ROE : 10.5%
 - Dette / capitaux propres (%) : 30.279
 - Liquidité générale : 2.336
-- Rendement du dividende (%) : 0.86
+- Rendement du dividende (%) : 0.84
 - Bêta : 1.22
 - Plus haut 52 sem. : 51.3
 - Plus bas 52 sem. : 30.1
@@ -57,24 +57,32 @@ Ratios calculés :
 | ROE | 9.9% | 11.3% | 15.3% | 17.2% |
 | Croissance du CA | -0.4% | -7.2% | 7.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 535 | 561 | 525 | 495 |
+| Résultat opérationnel | 79 | 84 | 74 | 55 |
+| Résultat net | 66 | 64 | 57 | 37 |
+| Croissance du CA sur un an | 7.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Interpump Group S.p.A. Competitors - RocketReach : View Interpump Group S.p.A.'s top competitors like Alfred Kärcher GmbH & Co. KG, Danfoss, and Ebara Corporation. (https://rocketreach.co/interpump-group-spa-competitors_b588ee16f618b29a)
-- Top Interpump Group Alternatives, Competitors - CB Insights : Explore Interpump Group's alternatives and competitors. Brunner Pumpen Brunner Pumpen develops, manufactures, and trades various pumping systems within the building technology sector. Their main offerings include solutions for water supply, wastewate (https://www.cbinsights.com/company/interpump-grou/alternatives-competitors)
 - Interpump Group S.p.A. : Comparaison Sectorielle (Equipements ... : Comparaison sectorielle Interpump Group S.p.A. Equipements de pompes et pompages (Valeurs industrielles) - Performances sectorielles IPm: (https://www.zonebourse.com/cours/action/INTERPUMP-GROUP-S-P-A-111961740/secteur-consensus/)
+- Interpump Group (Interpump) Competitors: Complete List : The complete competitive landscape for Interpump Group (Interpump), including Danfoss, Bosch Rexroth, Parker, Annovi Reverberi, HAWE Hydraulik, and HYDAC. (https://www.distillintelligence.com/competitors/interpump-group)
+- Interpump Group S.p.A. : Comparaison Sectorielle de la ... : Sep 1, 2026 · Comparaison sectorielle Interpump Group S.p.A. Equipements de pompes et pompages (Valeurs industrielles) - Performances sectorielles IPGYY: (https://www.zonebourse.com/cours/action/INTERPUMP-GROUP-S-P-A-41674324/secteur-valorisation/)
 - Interpump Group Spa - Research and Markets : View market research reports for Interpump Group Spa containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/interpump-group-spa)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise INTERPUMP GRP, chiffre d'affaires (CA ... : Consultez les données financières de INTERPUMP GRP 8IG Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT8IG/)
-- Interpump Group SpA (IP.MI) Annual Report : Dec 13, 2026 · Interpump Group SpA (IP.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ip-mi/annual-report/)
-- IP.IT  Interpump Group S.p.A. Annual Income Statement - WSJInterpump Group Chiffre d'affaires 2011-2025  IP HistoriqueIn : Interpump Group S.p.A. annual income statement. View IP.IT financial statements in full, including balance sheets and ratios. Interpump Group (IP) : chiffre d'affaires par an et par trimestre, 2011-2025. En annuel : EUR 2,07B en FY2025. Chaque périod (https://www.wsj.com/market-data/quotes/IT/XMIL/IP/financials/annual/income-statement)
-- Interpump Group Chiffre d'affaires 2011-2025  IP Historique : Interpump Group (IP) : chiffre d'affaires par an et par trimestre, 2011-2025. En annuel : EUR 2,07B en FY2025. Chaque période en graphique, tableau et comparaison. (https://marketgenius.app/stocks/quotes/IP:MTAA/statistics/revenue?lang=fr)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
