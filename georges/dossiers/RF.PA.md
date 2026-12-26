@@ -1,6 +1,6 @@
 # Eurazeo SE (RF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 451
 - Devise : EUR
-- Capitalisation : 3,337,971,200
-- PER (prévu) : 6.052787
-- Cours / valeur comptable : 0.56577086
+- Capitalisation : 3,064,408,064
+- PER (prévu) : 5.556731
+- Cours / valeur comptable : 0.51940316
 - Marge nette : -28.8%
 - Marge opérationnelle : -1.7%
 - ROE : -1.8%
 - Dette / capitaux propres (%) : 26.332
 - Liquidité générale : 0.294
-- Rendement du dividende (%) : 5.83
+- Rendement du dividende (%) : 5.98
 - Bêta : 1.157
 - Plus haut 52 sem. : 53.8
 - Plus bas 52 sem. : 37.54
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -6.5% | -5.9% | 22.5% | 9.2% |
 | Croissance du CA | 9.4% | 11.5% | -92.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-02 · Simply Wall St. · Eurazeo (ENXTPA:RF) Stock May Be Fully Priced On Current Returns
@@ -66,11 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eurazeo — Wikipédia : Eurazeo, dont la dénomination date de 2002 9, est issue de la fusion d'Eurafrance, créée en 1969 8 et d'Azeo, alors toutes deux des holdings du groupe Lazard, une opération qui oblige notamment Eurafrance à céder ses actions dans Generali, Mediobanca (https://fr.wikipedia.org/wiki/Eurazeo)
+- Secteurs à haut potentiel en Europe  Eurazeo : Les secteurs à haut potentiel qui façonnent l’avenir de l’Europe Face aux grandes transformations de l’Europe, Eurazeo accompagne les entreprises à fort potentiel dans cinq secteurs stratégiques, avec l’ambition de les aider à changer d’échelle et à  (https://www.eurazeo.com/fr/secteurs-a-haut-potentiel)
+- Concurrents de EURAZEO SA - FranceEnvironnement : Concurrents de la société EURAZEO SA. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/eurazeo-sa-400035521/concurrents)
+- Top Eurazeo Competitors and Alternatives  Craft.co : Eurazeo's main competitors include Rocket Internet, Edify, Tikehau Capital and Franz Haniel & Cie. Compare Eurazeo to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/eurazeo/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Le Result Center Eurazeo, nos résultats financiers publiés. : Jul 23, 2026 · Nos résultats financiers : situation financière, progression du chiffre d'affaires, activité des marchés, résultats et performances des entreprises du groupe Eurazeo. (https://www.eurazeo.com/fr/actionnaires/results-center)
 - Results Center: Financial Results  Eurazeo : May 11, 2026 · Find Eurazeo's financial results: annual, half-year and quarterly releases, presentations, webcasts and transcripts to track our performance. (https://www.eurazeo.com/en/shareholders/results-center)
-- Comptes et résultats Eurazeo : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Eurazeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/eurazeo-FR0000121121-comptes.html)
-- Résultats entreprise EURAZEO, chiffre d'affaires (CA) et ... : Consultez les données financières de EURAZEO RF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPRF/)
+- Comptes et résultats Eurazeo : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS d'Eurazeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/eurazeo-FR0000121121-comptes.html)
+- Société EURAZEO (692030992) : Chiffre d'affaires, statuts ...Résultats entreprise EURAZEO, chiffre d'affaires (CA) et .. : Aide à la direction des affaires, aide à la direction d'entreprises financières, industrielles, commerciales, mobilières ou immobilières ; aide aux entreprises filiales dans le cadre de la direction de leurs affaires ; gestion administrative d'entrep (https://www.pappers.fr/entreprise/eurazeo-692030992)

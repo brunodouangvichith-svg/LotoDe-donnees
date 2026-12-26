@@ -1,6 +1,6 @@
 # Groupe Pizzorno Environnement (GPE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,248
 - Devise : EUR
-- Capitalisation : 206,210,016
-- PER (12 mois) : 19.259928
-- PER (prévu) : 7.6873198
-- Cours / valeur comptable : 1.9360574
+- Capitalisation : 204,857,184
+- PER (12 mois) : 18.86121
+- PER (prévu) : 7.6368876
+- Cours / valeur comptable : 1.923356
 - Marge nette : 3.9%
 - Marge opérationnelle : 4.8%
 - ROE : 10.1%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.018
 - Plus haut 52 sem. : 62.75
-- Plus bas 52 sem. : 52.6
+- Plus bas 52 sem. : 52.4
 
 ## Activité (Yahoo Finance)
 
@@ -57,20 +57,21 @@ Ratios calculés :
 | ROE | 22.9% | 13.6% | 14.4% | 21.3% |
 | Croissance du CA | 0.5% | 3.2% | 16.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de GROUPE PIZZORNO ENVIRONNEMENT ... : Concurrents potentiels de GROUPE PIZZORNO ENVIRONNEMENT Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à GROUPE PIZZORNO ENVIRONNEMENT. Bien que cette liste soit la plus précise possible au vu des informations dont no (https://www.franceenvironnement.com/entreprise/groupe-pizzorno-environnement--draguignan-400082937/concurrents)
-- Groupe Pizzorno Environnement SA, GPE:PAR profile - FT.com : 1 day ago · Groupe Pizzorno Environnement SA (GPE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GPE:PAR)
-- La transition écologique des territoires - Accueil Pizzorno : Groupe familial à taille humaine, engagé auprès de ses clients et usagers, nous accompagnons collectivités et professionnels avec des solutions responsables pour relever les défis environnementaux et accélérer la transition écologique des territoires (https://www.pizzorno.com/)
-- Groupe Pizzorno Environnement : secteur d’activité ...Groupe Pizzorno Environnement: Actionnaires Dirigeants et ...Group : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Nov 20, 2025 · Groupe Pizzorno Environnement figure parmi le (https://www.abcbourse.com/marches/secteur/GPEp)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Publications financières Pizzorno : rapports annuels : Sep 16, 2026 · Consultez nos publications officielles comprenant le rapport annuel, le rapport de durabilité détaillant nos engagements en matière de responsabilité sociétale et environnementale, ainsi que nos rapports financiers semestriels qui offr (https://www.pizzorno.com/investisseurs/publications-financieres/)
-- Résultats annuels 2025 très solides - pizzorno.com : Au titre de l'exercice 2025, PIZZORNO Environnement enregistre un chiffre d'affaires consolidé de 274,5 M€, stable par rapport à la même période en 2024, traduisant la résilience du modèle d'affaires du Groupe. (https://www.pizzorno.com/wp-content/uploads/2026/04/Resultats-annuels-2025.pdf)
-- Groupe Pizzorno Environnement : comptes, chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Groupe Pizzorno Environnement : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/gpe-group-pizzorno-FR0010214064-comptes.html)
-- Société PIZZORNO ENVIRONNEMENT INTERNATIONAL : Chiffre d ... : Jul 15, 2014 · PIZZORNO ENVIRONNEMENT INTERNATIONAL à DRAGUIGNAN (83300) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/pizzorno-environnement-international-803515519)
+- Résultats annuels 2025 très solides - pizzorno.com : Chiffre d'affaires de 274,5 M€, porté par la croissance des activités de propreté Au titre de l'exercice 2025, PIZZORNO Environnement enregistre un chiffre d'affaires consolidé de 274,5 M€, stable par rapport à la même période en 2024, traduisant la  (https://www.pizzorno.com/wp-content/uploads/2026/04/Resultats-annuels-2025.pdf)
+- Groupe Pizzorno Environnement : comptes, chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Groupe Pizzorno Environnement : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gpe-group-pizzorno-FR0010214064-comptes.html)
+- Groupe Pizzorno Environnement 2026 filings — annual reports ... : All 59 regulatory filings released by Groupe Pizzorno Environnement in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/groupe-pizzorno-environnement/2026/)
+- Le groupe Pizzorno Environnement poursuit sa croissance en ... : Après un exercice record en 2023, le groupe Pizzorno Environnement (2 500 collaborateurs), spécialiste des déchets et de la propreté, confirme sa croissance, à +3,2 % en 2024. (https://www.lejournaldesentreprises.com/article/le-groupe-pizzorno-environnement-poursuit-sa-croissance-en-2024-2115490)

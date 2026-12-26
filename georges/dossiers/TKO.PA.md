@@ -1,6 +1,6 @@
 # Tikehau Capital (TKO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 718
 - Devise : EUR
-- Capitalisation : 2,738,350,592
-- PER (12 mois) : 20.675325
-- PER (prévu) : 10.044228
-- Cours / valeur comptable : 0.8609594
+- Capitalisation : 2,762,431,488
+- PER (12 mois) : 20.857143
+- PER (prévu) : 10.132556
+- Cours / valeur comptable : 0.86853063
 - Marge nette : 34.7%
 - Marge opérationnelle : 54.5%
 - ROE : 7.4%
 - Dette / capitaux propres (%) : 56.991
 - Liquidité générale : 3.512
-- Rendement du dividende (%) : 5.15
+- Rendement du dividende (%) : 4.98
 - Bêta : 0.676
 - Plus haut 52 sem. : 20.05
 - Plus bas 52 sem. : 14.8
@@ -51,6 +51,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 1.4% | 5.5% | 5.5% | 10.2% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-05 · Simply Wall St. · Tikehau Capital (ENXTPA:TKO) Faces A Fresh Valuation Test After The Netafim Deal
@@ -61,11 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Tikehau Capital Competitors and Alternatives  Craft.co : Tikehau Capital's main competitors include NewAlpha, Sycomore Asset Management, Eurazeo and Gojo. Compare Tikehau Capital to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/tikehau-capital/competitors)
-- Tikehau Capital Competitors  Companies like Tikehau Capital : View Tikehau Capital's top competitors like Bain Capital, Brookfield Asset Management, and Eurazeo. (https://rocketreach.co/tikehau-capital-competitors_b5d54bfaf42e3a26)
-- Tikehau Capital (0RP0) Comparaison des Concurrents Déclarés ... : Tikehau Capital (0RP0) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0RP0/concurrents)
-- Chiffres clés – Tikehau Capital : Chiffres clés Les actifs sous gestion du Groupe se définissent comme la somme des capitaux gérés par Tikehau (provenant de clients et de son bilan) et destinés à être investis dans les fonds développés par le Groupe. Il s’agit d’un indicateur clé dan (https://www.tikehaucapital.com/fr/shareholders/key-figures)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Chiffres clés – Tikehau Capital : Chiffres clés Les actifs sous gestion du Groupe se définissent comme la somme des capitaux gérés par Tikehau (provenant de clients et de son bilan) et destinés à être investis dans les fonds développés par le Groupe. Il s’agit d’un indicateur clé dan (https://www.tikehaucapital.com/fr/shareholders/key-figures)
+- Publications – Tikehau Capital : Mar 19, 2026 · Tikehau Capital Series 2 – notre platforme de private equity Télécharger Tikehau Capital Series 2 – notre platforme de private equity Tikehau Capital Series 2 – regarder la présentation Consulter Tikehau Capital Series 2 – regarder la  (https://www.tikehaucapital.com/fr/shareholders/publications)
+- Société TIKEHAU CAPITAL : Chiffre d'affaires, statuts ... : TIKEHAU CAPITAL à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/tikehau-capital-477599104)
+- Tikehau Capital : comptes, chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Tikehau Capital : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/tikehau-capital-FR0013230612-comptes.html)

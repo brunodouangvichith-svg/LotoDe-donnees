@@ -1,6 +1,6 @@
 # Ikonisys S.A. (ALIKO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Medical Devices
 - Pays : France
 - Devise : EUR
-- Capitalisation : 23,422,162
-- PER (prévu) : -59.2
-- Cours / valeur comptable : 1.0906411
+- Capitalisation : 24,688,224
+- PER (prévu) : -62.399998
+- Cours / valeur comptable : 1.1495947
 - Marge nette : -256.3%
 - Marge opérationnelle : -237.6%
 - Rendement du dividende (%) : 0.0
@@ -52,20 +52,24 @@ Ratios calculés :
 | ROE | -22.0% | -22.7% | -14.4% | -13.9% |
 | Croissance du CA | 37.3% | 125.4% | -27.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Ikonisys SA (ALIKO) vs. Competitors - TipRanks : Find Ikonisys SA Stock competitors. Compare other Stocks that are similar to ALIKO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:aliko/similar-stocks)
-- Ikonisys : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALIKOp)
-- Ikonisys SA (ALIKO) Peers & Similar Stocks Comparison  ADVFN : Ikonisys SA (ALIKO) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALIKO/peers-comparison)
-- Ikonisys SA, ALIKO:PAR profile - FT.com - Financial Times : 6 days ago · Ikonisys SA is a France-based that specialize in the design, manufacture and marketing of medical diagnostic equipment. The Company offers cell diagnostic products in the fields of cancer... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALIKO:PAR)
+- Ikonisys : secteur d’activité, comparables et performances ... : Ikonisys et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Ikonisys fait partie du secteur Équipements et services médicaux, qui regroupe 30 sociétés cotées suivies par ABC Bourse. Elle se clas (https://www.abcbourse.com/marches/secteur/ALIKOp)
+- IKONISYS  FR00140048X2  Euronext exchange Live quotes : Stock IKONISYS Common Stock FR00140048X2 ALXP Euronext Growth Paris Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/FR00140048X2-ALXP)
+- Ikonisys SA, ALIKO:PAR profile - FT.com - Financial Times : 3 days ago · Ikonisys SA (ALIKO:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALIKO:PAR)
+- Ikonisys SA, 9W8:FRA profile - FT.com - Financial Times : Dec 11, 2026 · Ikonisys SA is a France-based that specialize in the design, manufacture and marketing of medical diagnostic equipment. The Company offers cell diagnostic products in the fields of cancer diagnosis, detection of genetic disorders, and  (https://markets.ft.com/data/equities/tearsheet/profile?s=9W8:FRA)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Ikonisys : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ikonisys : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ikonisys-FR00140048X2-comptes.html)
-- Ikonisys SA publie ses résultats financiers annuels 2025 : Jul 30, 2026 · Les produits d’exploitation totaux, comprenant le chiffre d’affaires net et les autres produits d’exploitation, se sont élevés à 1,64 M€ en 2025, contre 1,08 M€ en 2024, soit une progression de 52,6 %. (https://alikoscientific.com/fr/2026/07/30/ikonisys-sa-publie-ses-resultats-financiers-annuels-2025/)
+- Ikonisys SA publie ses résultats financiers annuels 2025 : Jul 30, 2026 · Ikonisys, désormais Aliko Scientific, a publié ses états financiers pour 2025, avec des résultats intéressants. (https://alikoscientific.com/fr/2026/07/30/ikonisys-sa-publie-ses-resultats-financiers-annuels-2025/)
+- Ikonisys SA publie ses résultats financiers annuels 2025 et ... : Jul 30, 2026 · Aliko Scientific (Ikonisys SA – Euronext Growth Paris : ALIKO), groupe international des sciences de la vie dédié au diagnostic oncologique intégré, annonce aujourd’hui ses résultats ... (https://www.zonebourse.com/actualite-bourse/ikonisys-sa-publie-ses-resultats-financiers-annuels-2025-et-fait-le-point-sur-ses-derniers-developpe-ce7f50dbd989f624)
 - Chiffre d'affaires et résultat Ikonisys, comptes détaillés ... : Consultez les comptes détaillés de la société Ikonisys. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/ikonisys-FR00140048X2,FR.html)
-- Ikonisys SA publie ses résultats financiers annuels 2025 et ... : Jul 30, 2026 · Les produits d’exploitation totaux, comprenant le chiffre d’affaires net et les autres produits d’exploitation, se sont élevés à 1,64 M€ en 2025, contre 1,08 M€ en 2024, soit une progression de... (https://fr.advfn.com/bourses/actualites/99015166/ikonisys-sa-publie-ses-resultats-financiers-annuel)

@@ -1,6 +1,6 @@
 # Bellini Nautica S.p.A. (BELL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Recreational Vehicles
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 26,318,100
-- PER (12 mois) : 46.25
+- Capitalisation : 25,606,800
+- PER (12 mois) : 45.0
 - Marge nette : 0.9%
 - Marge opérationnelle : 3.2%
 - ROE : 5.4%
@@ -18,7 +18,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.425
 - Plus haut 52 sem. : 4.92
-- Plus bas 52 sem. : 2.42
+- Plus bas 52 sem. : 2.48
 
 ## Activité (Yahoo Finance)
 
@@ -54,6 +54,10 @@ Ratios calculés :
 | ROE | 0.9% | -2.8% | 3.3% | 10.0% |
 | Croissance du CA | n/d | 79.9% | -8.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -67,7 +71,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - Bellini Nautica : Dec 31, 2023 · Scopri le informazioni finanziarie di Bellini Nautica. Risultati economici, piani strategici futuri e molto altro... (https://bellininautica.it/investor-relations/financial-reports/)
-- Bellini Nautica 2026 filings — annual reports & disclosures : All 63 regulatory filings released by Bellini Nautica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bellini-nautica/2026/)
-- Investor relations - Bellini Nautica : La sezione Investor Relations conterrà tutte le comunicazioni e i documenti utili agli investitori e agli analisti a conoscere Bellini Nautica, il suo modello di business e i suoi risultati economico-finanziari. (https://bellininautica.it/investor-relations/)
-- Bellini Nautica : résultats, chiffre d'affaires et PER : Consultez les données financières de Bellini Nautica (BIT BELL, IT0005203911) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/bell-bellini-nautica/finances)
+- Financial Reports - Bellini Nautica : Dec 31, 2023 · 2025 Bellini Nautica spa Bilancio consolidato al 31.12.2025 Bellini Nautica spa Bilancio di esercizio al 31.12.2025 Bellini-Nautica_Relazione di revisione bilancio semestrale al 30.06.2025 Bellini-Nautica_Fascicolo-bilancio-semestrale (https://bellininautica.it/investor-relations/financial-reports/)
+- Bellini Nautica 2026 filings — annual reports & disclosures : All 64 regulatory filings released by Bellini Nautica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bellini-nautica/2026/)
+- Investor relations - Bellini Nautica : La sezione Investor Relations conterrà tutte le comunicazioni e i documenti utili agli investitori e agli analisti a conoscere Bellini Nautica, il suo modello di business e i suoi risultati economico-finanziari. L’obiettivo è quello di garantire tras (https://bellininautica.it/investor-relations/)
+- BELL.IT  Bellini Nautica S.p.A. Financial Statements - WSJ : Bellini Nautica S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BELL.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/BELL/financials)

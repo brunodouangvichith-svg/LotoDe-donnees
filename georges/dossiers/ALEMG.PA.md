@@ -1,6 +1,6 @@
 # Laboratoires Euromedis Société anonyme (ALEMG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 38
 - Devise : EUR
-- Capitalisation : 15,707,945
-- PER (12 mois) : 4.263566
-- PER (prévu) : 12.601672
-- Cours / valeur comptable : 0.957021
+- Capitalisation : 15,565,145
+- PER (12 mois) : 4.2248063
+- PER (prévu) : 12.487111
+- Cours / valeur comptable : 0.9483208
 - Marge nette : 8.5%
 - Marge opérationnelle : 1.4%
 - ROE : 19.9%
@@ -56,18 +56,28 @@ Ratios calculés :
 | ROE | -0.8% | -37.1% | 58.0% | -17.1% |
 | Croissance du CA | 12.8% | 6.4% | -37.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Investisseurs — Laboratoires Euromedis : Information financière des Laboratoires Euromedis : chiffres clés, savoir-faire, présence internationale, rapports financiers et informations réglementées. (https://www.laboratoires-euromedis.fr/investisseurs)
+- Laboratoires Euromedis: Actionnaires Dirigeants et Profil ... : Laboratoires Euromedis est spécialisé dans la conception, la fabrication et la distribution de matériel médical à destination notamment des hôpitaux, des cliniques, des maisons de retraite ... (https://www.zonebourse.com/cours/action/LABORATOIRES-EUROMEDIS-5106/societe/)
+- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
+- Laboratoires Euromedis Société anonyme (ALEMG.PA) : Find the latest Laboratoires Euromedis Société anonyme (ALEMG.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALEMG.PA/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
+- Laboratoires Euromedis : chiffre d'affaires, santé financière ... : Laboratoires Euromedis : société financière, 40,9 M€ de chiffre d'affaires en 2025, en perte (132 k€) et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/laboratoires-euromedis-407535517)
+- Communiqués de presse — Laboratoires Euromedis : Tous les communiqués de presse des Laboratoires Euromedis, classés par année et téléchargeables au format PDF. (https://www.laboratoires-euromedis.fr/communiques-de-presse)
+- Euromedis Groupe Annual Report FY2026 - financialfilings.com : Apr 30, 2026 · Euromedis Groupe (ALEMG · FR0000075343) Annual Report FY2026, published April 30, 2026. "LABORATOIRES EUROMEDIS - RAPPORT FINANCIER ANNUEL 2025" (https://financialfilings.com/filings/euromedis-groupe/annual-report/2026/41848829/)

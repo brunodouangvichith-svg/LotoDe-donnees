@@ -1,6 +1,6 @@
 # EnergyVision NV (ENRGY.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 217
 - Devise : EUR
-- Capitalisation : 1,431,467,648
-- PER (12 mois) : 73.75
-- PER (prévu) : 39.116238
-- Cours / valeur comptable : 10.176801
+- Capitalisation : 1,364,746,624
+- PER (12 mois) : 70.3125
+- PER (prévu) : 26.785715
+- Cours / valeur comptable : 9.702458
 - Marge nette : 8.6%
 - Marge opérationnelle : 11.9%
 - ROE : 16.0%
@@ -56,6 +56,14 @@ Ratios calculés :
 | ROE | 11.8% | 9.1% | 7.5% | 9.2% |
 | Croissance du CA | 73.6% | -12.3% | 5.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2025 | 03/2025 |
+|---|---|---|
+| Chiffre d'affaires | 36 | 26 |
+| Résultat opérationnel | 8 | -0 |
+| Résultat net | 6 | -1 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-28 · Simply Wall St. · European Growth Companies With High Insider Ownership
@@ -66,8 +74,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports annuels d'EnergyVision  EnergyVision : Le chiffre d'affaires consolidé d'EnergyVision a augmenté de 32 % pour atteindre 117 millions d'euros, l'EBITDA consolidé a augmenté de 84 % pour atteindre jusqu'à 26,7 millions d'euros, dont la majeure partie est récurrente. Nous avons enregistré un (https://www.energyvision.be/fr-be/a-propos-de-nous/informations-sur-lentreprise/rapports-annuels-denergyvision)
+- Annual reports - EnergyVision : In 2024, the EnergyVision team also laid the foundations for the next 10 years to gain an even greater market share, support even more customers and, yes, to become the benchmark business for the energy transition in our country. 2024 was a memorable (https://www.energyvision.be/en/energyvision-annual-reports)
+- Comptes et résultats Energyvision : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Energyvision : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/energyvision-BE0974499312-comptes.html)
+- Information réglementée – Résultats annuels 2025 5 mars 2026 ... : EnergyVision clôture son année d’IPO 2025 avec un chiffre d’affaires et un bénéfice records GAND – EnergyVision a le plaisir de présenter ses premiers résultats annuels en tant que société cotée. L’exercice 2025, année de l’introduction en bourse, s’ (https://investors.energyvision.be/sites/default/files/inline-files/Communiqué+de+presse+-+EnergyVision+Résultats+annuels+2025.pdf)

@@ -1,6 +1,6 @@
 # OVS S.p.A. (OVS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 10,787
 - Devise : EUR
-- Capitalisation : 1,411,065,600
-- PER (12 mois) : 17.279411
-- PER (prévu) : 12.735194
-- Cours / valeur comptable : 1.5608395
+- Capitalisation : 1,407,462,912
+- PER (12 mois) : 17.235294
+- PER (prévu) : 12.699651
+- Cours / valeur comptable : 1.5812197
 - Marge nette : 4.4%
 - Marge opérationnelle : 11.1%
 - ROE : 9.5%
 - Dette / capitaux propres (%) : 165.786
 - Liquidité générale : 0.952
-- Rendement du dividende (%) : 2.53
+- Rendement du dividende (%) : 2.39
 - Bêta : 1.051
 - Plus haut 52 sem. : 6.535
 - Plus bas 52 sem. : 4.2
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 5.4% | 5.8% | 5.8% | 4.3% |
 | Croissance du CA | 7.0% | 5.7% | 1.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-15
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-16 · GuruFocus.com · OVS SpA (MIL:OVS) (Q3 2026) Earnings Call Highlights: Double-Digit December Growth and ...
@@ -67,8 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- OVS SPA Compare against Competitors - Investing.com : Compare OVS SPA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:OVS/compare/BIT:GML,BIT:GM,BIT:GIS,BIT:MNL,BIT:SFL,BIT:SFER)
+- OVS (OVS) Analyse et présentation de la part de marché ... : Consultez les performances de OVS pendant juin 2026, analysez l'état des actions OVS et la situation financière, découvrez les principaux concurrents de OVS, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/ovs.it/)
+- OVS S.p.A. Competitors  Companies like OVS S.p.A. - RocketReach : View OVS S.p.A.'s top competitors like ASOS.com, Bershka, and Forever 21. (https://rocketreach.co/ovs-spa-competitors_b5de3961f42e4d54)
+- ovs.it Competitors, Pricing, Revenue & Market Size : Discover 10 competitors of ovs.it. Analyze competitive landscape, pricing strategies, revenue estimates and market size. (https://sizethemarket.com/competitors/ovs--it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Results - OVS Corporate : Browse OVS's financial documentation: press releases, presentations, reports, and sustainability statements. (https://ovscorporate.it/en/investors/results)
+- Risultati - OVS Corporate : Consulta la documentazione finanziaria di OVS: comunicati stampa, presentazioni, relazioni e bilanci di sostenibilità. (https://ovscorporate.it/investors/risultati)
+- OVS S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels OVS S.p.A. de 2016 à 2025 OVS S.p.A. OVS.MI 5327 Rang €1.45 Md Capitalisation boursière 🇮🇹 Italie Pays 6,06 € Prix de l'action -2.18% Changement (1 jour) 37.74% Changement (1 an) 👚 Habillement 🛍️ vente au détail Catégories Capitalisa (https://companiesmarketcap.com/fr/ovs-spa/rapports-annuels/)
+- OVS S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 16, 2026 · OVS S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 janvier 2026. Sur la période, la société a enregistré un chiffre d'affaires de 1 746 millions d ... (https://www.zonebourse.com/actualite-bourse/ovs-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-janvier-2026-ce7e50d2df8bfe25)

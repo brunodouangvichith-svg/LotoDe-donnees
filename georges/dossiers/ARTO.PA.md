@@ -1,6 +1,6 @@
 # Société Industrielle et Financière de l'Artois Société anonyme (ARTO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,18 +55,28 @@ Ratios calculés :
 | ROE | 0.4% | 0.9% | 1.6% | 1.1% |
 | Croissance du CA | -14.8% | 1.4% | 7.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SOCIÉTÉ INDUSTRIELLE ET FINANCIÈRE DE L’ARTOIS : La Société Industrielle et Financière de l'Artois est une société anonyme de droit français soumise à l’ensemble des textes applicables aux sociétés commerciales en France, et en particulier aux dispositions du Code de commerce. (https://www.sif-artois.com/wp-content/uploads/2026/07/sif_artois_rs_2025.pdf)
+- SOCIÉTÉ INDUSTRIELLE ET FINANCIÈRE DE L'ARTOIS : La Société Industrielle et Financière de l'Artois est une société anonyme de droit français soumise à l’ensemble des textes applicables aux sociétés commerciales en France, et en particulier aux dispositions du Code de commerce. (https://www.sif-artois.com/wp-content/uploads/2026/09/RFS_SIF_Artois_2026_MEL.pdf)
+- Company Société Industrielle et Financière de l'Artois : Dec 26, 1994 · Société Industrielle et Financière de l'Artois is a holding company organized around the electricity storage and manufacturing of specialized terminals (access control systems, terminals, automated systems, etc.). (https://www.marketscreener.com/quote/stock/SOCIETE-INDUSTRIELLE-ET-F-5420/company/)
+- Société Société Industrielle et Financière de l'Artois : Dec 27, 1994 · Société Industrielle et Financière de l'Artois est une société holding organisée autour du stockage d'électricité et de la fabrication de terminaux spécialisés (systèmes de contrôle d ... (https://www.zonebourse.com/cours/action/SOCIETE-INDUSTRIELLE-ET-F-5420/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Societe Industrielle et Financiere de l'Artois : Rapport annuel financier 2025 - Format pdf  Zonebourse : April 29, 2026 - Le chiffre d'affaires consolidé de Société Industrielle et Financière de l'Artois en 2025 s'établit à 137,0 millions d'euros, en baisse… 
+- SOCIÉTÉ INDUSTRIELLE ET FINANCIÈRE DE L'ARTOIS RAPPORT SEMESTRIEL 2026 : Le chiffre d’affaires consolidé de Société Industrielle et Financière de l’Artois au 1er semestre 2026 s’établit à 69,9 millions 
+- Société Industrielle et Financière de l’Artois enregistre un bénéfice net en baisse de 59% en 2025 Par Investing.com : March 27, 2026 - Le chiffre d’affaires consolidé s’est établi à 137,0 millions d’euros en 2025, en diminution de 15 pour cent par rapport aux 160,8… 
+- Société Industrielle et Financière de l'Artois : Résultats de l'exercice 2025 : March 27, 2026 - Le chiffre d’affaires consolidé de Société Industrielle et Financière de l’Artois en 2025 s’établit à 137,0 millions d’euros, en baisse… 

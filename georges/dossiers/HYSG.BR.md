@@ -1,6 +1,6 @@
 # Hybrid Software Group PLC (HYSG.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 325
 - Devise : EUR
-- Capitalisation : 126,007,672
-- PER (12 mois) : 55.142857
-- PER (prévu) : 12.451612
-- Cours / valeur comptable : 1.1233993
+- Capitalisation : 124,049,008
+- PER (12 mois) : 54.285713
+- PER (prévu) : 12.258064
+- Cours / valeur comptable : 1.1059371
 - Marge nette : 4.1%
 - Marge opérationnelle : 4.2%
 - ROE : 2.0%
@@ -57,14 +57,24 @@ Ratios calculés :
 | ROE | 3.8% | -2.6% | 1.2% | 1.0% |
 | Croissance du CA | 5.6% | 7.2% | 2.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Hybrid Software Group PLC, HYSG:BRU profile - FT.com : 5 days ago · Hybrid Software Group PLC, through its subsidiaries, is a developer of software solutions for pre-press, printing, and packaging conversion. It supplies printhead drive electronics for industrial inkjet printing. (https://markets.ft.com/data/equities/tearsheet/profile?s=HYSG:BRU)
+- Hybrid Software Group PLC : Comparaison sectorielle par ... : Comparaison sectorielle Hybrid Software Group PLC Logiciel d'entreprise (Technologie) - Performances sectorielles HYSG:EBR (https://www.zonebourse.com/cours/action/HYBRID-SOFTWARE-GROUP-PLC-27862552/secteur-notations/)
+- Hybrid Software Group PLC: Sector comparison by ... : Sector comparison Hybrid Software Group PLC Enterprise Software (Technology) - Sector performance HYSG:EBR (https://www.marketscreener.com/quote/stock/HYBRID-SOFTWARE-GROUP-PLC-27862552/sector-ratings/)
+- Financial Reports: Access HYBRID Software Group's Annual and ... : Explore HYBRID Software Group's financial reports, including annual and interim statements, providing insights into the company's financial performance and strategic direction. (https://hybridsoftware.com/investors/financial-reports/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports: Access HYBRID Software Group's Annual and ... : Explore HYBRID Software Group's financial reports, including annual and interim statements, providing insights into the company's financial performance and strategic direction. (https://hybridsoftware.com/investors/financial-reports/)
+- Key Financial Figures – HYBRID Software Group's Performance ... : Explore HYBRID Software Group's key financial figures, including revenue, operating profit, EBITDA, and net profit, to gain insights into the company's financial performance. (https://hybridsoftware.com/investors/key-figures/)
+- Hybrid Software Group : comptes, chiffre d'affaires, résultat ... : Dec 15, 2026 · Retrouvez les comptes consolidés IFRS d'Hybrid Software Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hybrid-software-gr-GB00BYN5BY03-comptes.html)
+- HYSG.BE  Hybrid Software Group PLC Annual Income Statement - WSJHYSG.BE  Hybrid Software Group PLC Financial Statements  : Hybrid Software Group PLC annual income statement. View HYSG.BE financial statements in full, including balance sheets and ratios. Hybrid Software Group PLC balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View HYS (https://www.wsj.com/market-data/quotes/BE/XBRU/HYSG/financials/annual/income-statement)

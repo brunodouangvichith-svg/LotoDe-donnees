@@ -1,6 +1,6 @@
 # Smartoptics Group ASA (SMOP.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Norway
 - Effectif : 156
 - Devise : NOK
-- Capitalisation : 6,608,268,288
-- PER (12 mois) : 64.19048
-- PER (prévu) : 32.635612
-- Cours / valeur comptable : 21.040428
+- Capitalisation : 6,667,095,552
+- PER (12 mois) : 64.76191
+- PER (prévu) : 32.926136
+- Cours / valeur comptable : 21.227732
 - Marge nette : 9.7%
 - Marge opérationnelle : 14.0%
 - ROE : 34.3%
 - Dette / capitaux propres (%) : 18.287
 - Liquidité générale : 2.035
-- Rendement du dividende (%) : 0.91
+- Rendement du dividende (%) : 0.88
 - Bêta : 0.215
-- Plus haut 52 sem. : 67.8
+- Plus haut 52 sem. : 68.6
 - Plus bas 52 sem. : 26.6
 
 ## Activité (Yahoo Finance)
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | 15.5% | 14.2% | 24.9% | 24.6% |
 | Croissance du CA | 35.9% | -5.3% | 1.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 34 | 29 | 23 | 23 |
+| Résultat opérationnel | 7 | 4 | 2 | 3 |
+| Résultat net | 5 | 3 | 0 | 3 |
+| Croissance du CA sur un an | 80.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-07-13 · GuruFocus.com · Smartoptics Group ASA (SMOPF) (Q2 2026) Earnings Call Highlights: Record Revenue Surge Amid ...
@@ -65,11 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Smartoptics Group ASA (SMOPF) Stock Competitors & Similar ... : Smartoptics Group ASA (SMOPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SMOPF/peers/comparison)
 - Smartoptics Group AS (PK) (SMOPF) Comparaison des Concurrents ... : Smartoptics Group AS (PK) (SMOPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SMOPF/concurrents)
-- Smartoptics Group AS (PK) (SMOPF) Publicly Disclosed ... - ADVFN : Smartoptics Group AS (PK) (SMOPF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/SMOPF/competitors)
 - Financial Reports  Smartoptics : Oct 29, 2026 · Watch Smartoptics Group Q3 2026 Financial Presentation Webcast (https://smartoptics.com/investor-relations/financial-reports/)
+- Smartoptics Group ASA : Performances sectorielles ... : Comparaison sectorielle Smartoptics Group ASA Fabrication de cables pour fibre optique (Technologie) - Performances sectorielles 3YL: (https://www.zonebourse.com/cours/action/SMARTOPTICS-GROUP-ASA-123529034/secteur/)
+- Smartoptics Group ASA : Comparaison Sectorielle (Fabrication ... : Comparaison sectorielle Smartoptics Group ASA Fabrication de cables pour fibre optique (Technologie) - Performances sectorielles 3YL:FRA (https://www.zonebourse.com/cours/action/SMARTOPTICS-GROUP-ASA-123731292/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports  Smartoptics : Oct 29, 2026 · Watch Smartoptics Group Q3 2026 Financial Presentation Webcast (https://smartoptics.com/investor-relations/financial-reports/)
+- Smartoptics Group ASA: Annual report 2025 published : Apr 10, 2026 · Oslo, Norway – 10 April 2026 – Smartoptics Group ASA (SMOP) has today published its Annual Report for 2025. (https://smartoptics.com/cision-post/smartoptics-group-asa-annual-report-2025-published/)
+- Smartoptics Group AS Annual Report 2025 - Smartoptics Group ... : Apr 10, 2026 · The group consists of Smartoptics Group ASA and three subsidiaries (Smartoptics AS, Smartoptics Sverige AB and Smartoptics US Corp). Smartoptics is a Scandinavian company that provides innovative optical networking solutions and device (https://financialfilings.com/filings/smartoptics-group-as/annual-report/2026/33966683/)
+- Smartoptics Group AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Smartoptics Group AS is a provider of innovative optical networking solutions designed for open networking environments. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures f (https://financialfilings.com/companies/smartoptics-group-as/)

@@ -1,6 +1,6 @@
 # NSC Groupe SA (ALNSC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,24 +55,25 @@ Ratios calculés :
 | ROE | 18.5% | 11.3% | 8.4% | 6.3% |
 | Croissance du CA | 1.7% | 0.5% | 5.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- NSC Groupe - Le spécialiste de l’équipement industriel : Depuis plus de 200 ans, le groupe NSC est réputé à l’international pour son savoir-faire en conception et en intégration de lignes complètes de production et pour la gestion de projets industriels complexes. (https://www.nsc-groupe.com/)
-- NSC Groupe - Products, Competitors, Financials, Employees ... : NSC GROUPE is an industrial equipment company involved in designing and integrating production lines across various sectors. The company provides machinery for the textile industry, packaging solutions, foundry services, and environmental technology  (https://www.cbinsights.com/company/nsc-groupe)
-- NSC Groupe SA, ALNSC:PAR profile - FT.com - Financial Times : NSC Groupe SA (ALNSC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALNSC:PAR)
-- NSC Groupe: Actionnaires Dirigeants et Profil Société  ALNSC ... : NSC Groupe est spécialisé dans la conception et la fabrication d'équipements pour l'industrie de l'emballage. Le CA par famille de produits se répartit comme suit : - équipements de peignage ... (https://www.zonebourse.com/cours/action/NSC-GROUPE-33339467/societe/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - NSC GROUPE : Le chiffre d’affaires est en repli de 5% par rapport à 2024 et traduit le ralentissement des entrées de commandes constaté dans de nombreux secteurs d’activité depuis l’été 2025. (https://www.nsc-groupe.com/wp-content/uploads/2026/06/NSC-GROUPE_Rapport_Annuel_2025-publie-1.pdf)
-- Comptes et résultats NSC Groupe : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de NSC Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/nsc-groupe-FR0000064529-comptes.html)
-- NSC GROUPE : Le chiffre d’affaires est en repli de 14% par rapport à 2023 et traduit le ralentissement des entrées de commandes constaté dans de nombreux secteurs d’activité depuis le 2e semestre 2023. (https://www.nsc-groupe.com/wp-content/uploads/2025/04/2025_04_30_Rapport_Financier_Annuel_2024.pdf)
-- Société N.S.C. NSC GROUPE : Chiffre d'affaires, statuts ... : Nous certifions que les comptes annuels sont, au regard des règles et principes comptables français, réguliers et sincères et donnent une image fidèle du résultat des opérations de l’exercice écoulé ainsi que de la situation financière et du patrimoi (https://www.pappers.fr/entreprise/nsc-nsc-groupe-915420491)
+- Comptes et résultats NSC Groupe : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de NSC Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nsc-groupe-FR0000064529-comptes.html)
+- Société N.S.C. NSC GROUPE : Chiffre d'affaires, statuts ... : Description : NSC GROUPE SA au capital de 6.672.048€ Siège social : 170 RUE DE LA REPUBLIQUE, 68500 GUEBWILLER 915 420 491 RCS de COLMAR. Le 21/05/2026, l'AGO a pris acte de la fin du mandat d'administrateur de : Mme SONIA ISMAN SIKORAV. (https://www.pappers.fr/entreprise/nsc-nsc-groupe-915420491)
+- N.schlumberger : chiffre d'affaires, santé financière, bilans : Dec 14, 2026 · N.schlumberger : entreprise de fabrication de machines, 37,9 M€ de chiffre d'affaires en 2025, rentable (3,64 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/nschlumberger-479861619)

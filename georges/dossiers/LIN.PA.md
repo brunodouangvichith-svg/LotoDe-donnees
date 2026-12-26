@@ -1,6 +1,6 @@
 # Linedata Services S.A. (LIN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -18,7 +18,7 @@
 - ROE : 12.0%
 - Dette / capitaux propres (%) : 71.916
 - Liquidité générale : 0.806
-- Rendement du dividende (%) : 2.5
+- Rendement du dividende (%) : 2.47
 - Bêta : 0.112
 - Plus haut 52 sem. : 54.8
 - Plus bas 52 sem. : 37.3
@@ -54,24 +54,25 @@ Ratios calculés :
 | Marge opérationnelle | 14.0% | 21.8% | 20.8% | 20.1% |
 | Croissance du CA | -7.7% | 0.2% | 6.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Linedata Services SA (LIN) Publicly Disclosed Competitors ... : Linedata Services SA (LIN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/LIN/competitors)
-- Linedata Services SA (0F2S) Comparaison des Concurrents ... : Oct 7, 2026 · Linedata Services SA (0F2S) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0F2S/concurrents)
-- Linedata Services : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/LINp)
-- Linedata’s Competitors, Revenue, Number of ... - Owler : Linedata is a France-based financial technology firm that offers services such as data analytics and fund accounting for the financial sector. Linedata’s primary competitors include SS&C Advent, Charles River Systems, SimCorp and 30 more. (https://www.owler.com/company/linedata)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025  Linedata : Feb 11, 2026 · Le Groupe a réalisé en 2025 un chiffre d’affaires de 169,6 M€, en diminution de 7,7% en données publiées et de 6,1% en organique. L’incident cyber intervenu en août 2025 a ralenti le rythme des nouveaux projets et concentré l’attention (https://fr.linedata.com/resultats-annuels-2025)
+- Résultats annuels 2025  Linedata : Feb 11, 2026 · Chiffre d’affaires : 169,6 M€ (-7,7%) Marge d’EBITDA : 22,1% du CA Neuilly-sur-Seine, le 11 février 2026 – Le Conseil d’administration de Linedata (LIN:FP), éditeur de solutions globales et prestataire de services d’outsourcing pour le (https://fr.linedata.com/resultats-annuels-2025)
 - Rapports Financiers Annuels - Linedata : Accueil Relations investisseurs Informations réglementées Rapports Financiers Annuels (https://fr.linedata.com/relations-investisseurs/informations-reglementees/rapports-financiers-annuels)
-- Investor Relations - Linedata : Annual Financial Results Linedata Group 2025 Consolidated Accounts Download Investors Presentation First-Half 2026 Results (in French) Download (https://www.linedata.com/investor-relations)
-- 2025 Annual Results - linedata.com : Neuilly-sur-Seine, 11 February 2026 - The Board of Directors of Linedata (LIN:FP), the global solutions and outsourcing services provider to the investment management and credit finance industries, closed the 2025 financial statements on February 10, (https://www.linedata.com/sites/default/files/2026-02/Linedata+-+PR+2025+Annual+Results.pdf)
+- Financial Releases  Linedata : Feb 11, 2026 · Linedata generated revenue of €82.4m in the first half of 2026, down 4.8% on a reported basis. (https://www.linedata.com/investor-relations/latest-financial-releases)
+- Société LINEDATA SERVICES : Chiffre d'affaires, statuts ... : LINEDATA SERVICES à NEUILLY-SUR-SEINE (92200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... (https://www.pappers.fr/entreprise/linedata-services-414945089)

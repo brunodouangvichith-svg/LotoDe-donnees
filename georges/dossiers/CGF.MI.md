@@ -1,6 +1,6 @@
 # Cogefeed S.p.A. (CGF.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,14 +55,21 @@ Ratios calculés :
 | ROE | -1.7% | -5.9% | 36.1% | 55.1% |
 | Croissance du CA | 5344.1% | -99.9% | 88.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cogefeed S.p.A. : Comparaison sectorielle de la santé ... : 10/06 Cogefeed S.p.A. publie ses résultats annuels pour l'exercice clos au 31 décembre 2025 CI 21/05 Cogefeed : feu vert pour une subvention PNRR de 294.000 EUR destinée à une installation CER ... (https://www.zonebourse.com/cours/action/COGEFEED-S-P-A-177692027/secteur-finances/)
+- Cogefeed SpA, CGF:MIL profile - FT.com - Financial Times : 5 days ago · Cogefeed SpA (CGF:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CGF:MIL)
+- Cogefeed SPA (CGF) Stock Competitors & Similar Stocks ... : Find Cogefeed SPA Stock competitors. Compare other Stocks that are similar to CGF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:cgf/similar-stocks)
+- Cogefeed S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Cogefeed S.p.A. (CGF). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/COGEFEED-S-P-A-177692027/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

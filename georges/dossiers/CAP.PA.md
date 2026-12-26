@@ -1,6 +1,6 @@
 # Capgemini SE (CAP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 417,610
 - Devise : EUR
-- Capitalisation : 20,812,865,536
-- PER (12 mois) : 15.599754
-- PER (prévu) : 9.130578
-- Cours / valeur comptable : 1.847155
+- Capitalisation : 21,188,460,544
+- PER (12 mois) : 16.507633
+- PER (prévu) : 9.295352
+- Cours / valeur comptable : 1.8804892
 - Marge nette : 5.9%
 - Marge opérationnelle : 11.2%
 - ROE : 12.2%
 - Dette / capitaux propres (%) : 87.509
 - Liquidité générale : 1.279
-- Rendement du dividende (%) : 2.76
+- Rendement du dividende (%) : 2.62
 - Bêta : 0.651
 - Plus haut 52 sem. : 152.75
 - Plus bas 52 sem. : 85.62
@@ -57,18 +57,30 @@ Ratios calculés :
 | ROE | 13.7% | 14.2% | 15.9% | 15.9% |
 | Croissance du CA | 1.7% | -1.9% | 2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-16
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · InvestorsHub · Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion
+- 2026-12-23 · Zacks · TotalEnergies (TTE) Upgraded to Buy: What Does It Mean for the Stock?
+- 2026-12-23 · Zacks · Is Repsol (REPYY) Stock Undervalued Right Now?
+- 2026-12-23 · 24/7 Wall St. · How to Build $1,000 a Month in Dividend Income From Europe’s Oil Giants, Including 2 That Slashed Payouts in 2020
 - 2026-12-21 · Oilprice.com · Big Oil Resists Spending Spree Despite Record 2026 Windfall
-- 2026-12-21 · 24/7 Wall St. · Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test
-- 2026-12-21 · CanadianMarkets.news · Papua LNG Project Sanctioned, Paving Way for Robinson Energy’s Triceratops Third-Party Access (TSXV:ROB)
-- 2026-12-21 · Simply Wall St. · 3 Oil Stocks to Watch as Higher Crude Prices Lift Shell and BP
-- 2026-12-20 · MoneyLion · Is a $1 Million Net Worth by Age 30 Possible or a Fairy Tale?
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Capgemini (CAP) Analyse et présentation de la part de marché ... : Analyse Capgemini de la part de marché pour novembre 2026 A global leader in consulting, technology services and digital transformation, we offer an array of integrated services combining technology with deep sector expertise. (https://www.similarweb.com/fr/company/capgemini.com/)
+- Top Capgemini Competitors & Alternatives 2026 - Gartner : Learn more about the top Capgemini competitors & alternatives. Read the latest reviews and find the best Data and Analytics Service Providers (Retired) service. (https://www.gartner.com/reviews/market/business-analytics-services-worldwide/vendor/capgemini/alternatives)
+- Concurrents de capgemini.com - Top sites comme capgemini.com ... : Téléchargez-le maintenant Les 10 concurrents capgemini.com les plus visités Les 10 sites les plus performants comme capgemini.com en novembre 2026 sont classés par leur affinité avec capgemini.com en termes de trafic de mots-clés, de ciblage d'audien (https://www.similarweb.com/fr/website/capgemini.com/competitors/)
+- Meilleures alternatives et concurrents de 10 Capgemini ... - G2 : Les meilleures alternatives à Capgemini (Global) en Décembre 2026 : SHIetFlexeraetDeloitte Consulting. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/capgemini-global/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Capgemini_-_2026-02-13-_-2025_Resultats_Annuels : Le résultat d'exploitation de Capgemini s'établit à 2 199 millions d'euros, soit 9,8 % du chiffre d'affaires, contre 2 356 millions d'euros et 10,7 % du chiffre d'affaires en 2024. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/02/Capgemini_-_2026-02-13-_-2025_Resultats_Annuels.pdf)
+- FY 2025 Results – Capgemini Investors FR : Feb 13, 2026 · Le résultat d’exploitation de Capgemini s’établit à 2 199 millions d’euros, soit 9,8 % du chiffre d’affaires, contre 2 356 millions d’euros et 10,7 % du chiffre d’affaires en 2024. (https://investors.capgemini.com/fr/publication/resultats-annuels-2025/)
+- Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels : Capgemini relève ses perspectives pour 2026 • Chiffre d'affaires de 12 082 millions d'euros, en hausse de +8,8 % sur un an (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/07/Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels.pdf)
+- Comptes et résultats Capgemini : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Capgemini : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/capgemini-FR0000125338-comptes.html)

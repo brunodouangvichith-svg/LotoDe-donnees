@@ -1,6 +1,6 @@
 # Samse SA (SAMS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 6,590
 - Devise : EUR
-- Capitalisation : 389,023,968
-- PER (12 mois) : 12.043796
-- PER (prévu) : 7.26342
-- Cours / valeur comptable : 0.654491
+- Capitalisation : 387,339,904
+- PER (12 mois) : 11.991658
+- PER (prévu) : 7.2319765
+- Cours / valeur comptable : 0.65165776
 - Marge nette : 1.7%
 - Marge opérationnelle : 2.5%
 - ROE : 5.8%
 - Dette / capitaux propres (%) : 99.46
 - Liquidité générale : 1.42
-- Rendement du dividende (%) : 4.27
+- Rendement du dividende (%) : 4.35
 - Bêta : 0.429
 - Plus haut 52 sem. : 134.0
 - Plus bas 52 sem. : 104.0
@@ -57,20 +57,24 @@ Ratios calculés :
 | ROE | 4.2% | 4.3% | 12.1% | 15.5% |
 | Croissance du CA | -0.4% | 2.3% | -1.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Groupe SAMSE de la part de marché pour juin 2026 : Voir les performances de Groupe SAMSE en juin 2026, analyser l'état des actions et la situation financière de Groupe SAMSE, découvrir les principaux concurrents de Groupe SAMSE, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-samse.fr/)
+- Analyse & Aperçu des parts de marché de Groupe SAMSE  Similarweb : Voir les performances de Groupe SAMSE en novembre 2026, analyser l'état des actions et la situation financière de Groupe SAMSE, découvrir les principaux concurrents de Groupe SAMSE, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-samse.fr/)
 - Samse (SAMS) Comparaison des Concurrents Déclarés ... : Samse (SAMS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/samse-SAMS/concurrents)
 - Les marques concurrente de Samse : Créée en 1920 (France), Samse possède 22 marques sœurs et 581 marques concurrentes. Samse appartient à Samse, cotée à la bourse de Paris. Le code ISIN de Samse (numéro mondial de société cotée) est FR0000060071. Samse appartient au secteur d’activité (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-samse-40000004017-fr0000060071/marques-concurrentes/)
-- Communiqués de presse financiers  Groupe SAMSE : 5 days ago · Dumont Investissement acquiert la participation détenue dans SAMSE par BME France (ex CRH France Distribution), qui renonce à son option d’achat du contrôle de Dumont Investissement (https://www.groupe-samse.fr/finances/publications/communiques-de-presse-financiers)
+- Samse : secteur d’activité, comparables et performances ... : Samse et son secteur Détaillants : comparaison avec 24 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/SAMSp)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués de presse financiers  Groupe SAMSE : 5 days ago · Dumont Investissement acquiert la participation détenue dans SAMSE par BME France (ex CRH France Distribution), qui renonce à son option d’achat du contrôle de Dumont Investissement (https://www.groupe-samse.fr/finances/publications/communiques-de-presse-financiers)
-- Rapports annuels  Groupe SAMSE : 5 days ago · Rapports annuels Filtrer par année 2026 Rapport annuel 2025 Télécharger .pdf Données financières 2025 Télécharger .pdf (https://www.groupe-samse.fr/finances/publications/rapports-annuels)
-- Samse : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS de Samse : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/samse-FR0000060071-comptes.html)
-- GROUPE SAMSE : RESULTATS ANNUELS 2025 - Business Wire : Mar 19, 2026 · Sur l’exercice 2025, le chiffre d’affaires consolidé du groupe atteint 1 925 M€, quasiment stable par rapport à 2024 en données publiées. A périmètre comparable, il s’inscrit en repli de 5,8 %... (https://www.businesswire.com/news/home/20260319470023/fr)
+- Rapports annuels  Groupe SAMSE : 4 days ago · Rapports annuels Filtrer par année 2026 Rapport annuel 2025 Télécharger .pdf Données financières 2025 Télécharger .pdf (https://www.groupe-samse.fr/finances/publications/rapports-annuels)
+- Communiqués de presse financiers  Groupe SAMSE : 4 days ago · Communiqués de presse financiers Filtrer par année 2026 Chiffre d'affaires 3e trimestre 2026 Groupe SAMSE Télécharger .pdf Résultats 1er semestre 2026 Télécharger .pdf (https://www.groupe-samse.fr/finances/publications/communiques-de-presse-financiers)
+- Samse : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Samse : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/samse-FR0000060071-comptes.html)
+- GROUPE SAMSE : RESULTATS ANNUELS 2025 - Business Wire : Mar 19, 2026 · Regulatory News: GROUPE SAMSE (Paris:SAMS): Résultats consolidésEn M€ 2025 2024 Variation Chiffre d'affaires 1 924,6 1 932,1 -0,4% Résultat Opérationnel Cour... (https://www.businesswire.com/news/home/20260319470023/fr)

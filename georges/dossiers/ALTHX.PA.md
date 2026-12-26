@@ -1,6 +1,6 @@
 # THX Pharma Société Anonyme (ALTHX.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 12
 - Devise : EUR
-- Capitalisation : 45,205,032
-- PER (prévu) : -1.6956521
-- Cours / valeur comptable : 15.219512
+- Capitalisation : 47,523,240
+- PER (prévu) : -1.7826086
+- Cours / valeur comptable : 16.0
 - Marge nette : -62.4%
 - Marge opérationnelle : -112.0%
 - ROE : -373.1%
@@ -50,14 +50,21 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -103.5% | 106.5% | -307.4% | -114.7% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- THX PHARMA - THX Pharma publie ses résultats annuels 2025, sa trésorerie au 31 mars 2026 et fait le point sur ses activi : April 28, 2026 - $ALTHX THX PHARMA : THX Pharma publie ses résultats annuels 2025, sa trésorerie au 31 mars 2026 et fait le point sur ses… 
+- THX Pharma publie ses résultats annuels 2025, sa trésorerie : April 28, 2026 - Ce communiqué contient des déclarations prospectives relatives à THX Pharma (Theranexus) et à ses · activités, notamment ses perspectives et ses développements produits. 
+- THERANEXUS : THX Pharma publie ses résultats annuels 2025, sa trésorerie au 31 mars 2026 et fait le point sur ses activi : April 28, 2026 - Lyon, France – 28 avril 2026 – 19h00 CEST – THX Pharma (Theranexus), société biopharmaceutique innovante dans le traitement… 
+- Theranexus (EPA:ALTHX)  THX Pharma publie ses résultats annuels 2025, sa trésorerie au 31 mars 2026 et fait le point sur : April 28, 2026 - THX Pharma publie ses résultats annuels 2025, trésorerie en hausse à 22,3 M€. 

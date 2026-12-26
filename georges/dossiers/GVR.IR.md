@@ -1,6 +1,6 @@
 # Glenveagh Properties PLC (GVR.IR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Ireland
 - Effectif : 613
 - Devise : EUR
-- Capitalisation : 1,193,012,736
-- PER (12 mois) : 16.857141
-- PER (prévu) : 10.010604
-- Cours / valeur comptable : 1.5701928
+- Capitalisation : 1,200,595,584
+- PER (12 mois) : 15.833333
+- PER (prévu) : 10.011804
+- Cours / valeur comptable : 1.580173
 - Marge nette : 9.7%
 - Marge opérationnelle : 14.0%
 - ROE : 10.5%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.882
 - Plus haut 52 sem. : 2.61
-- Plus bas 52 sem. : 1.88
+- Plus bas 52 sem. : 1.884
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 13.6% | 13.0% | 6.9% | 7.6% |
 | Croissance du CA | 6.5% | 43.0% | -5.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · Glenveagh Properties (ISE:GVR) Stock Looks Reasonable Following Its 94% Run
@@ -67,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Glenveagh Properties PLC Compare against Competitors : Compare Glenveagh Properties PLC against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/ISE:GVR/compare/ISE:C5HLSE:PSNNYSE:CSWLSE:0KS6LSE:0NW7)
 - Analyse Glenveagh Properties de la part de marché pour ... : Voir les performances de Glenveagh Properties en février 2025, analyser l'état des actions et la situation financière de Glenveagh Properties, découvrir les principaux concurrents de Glenveagh Properties, son empreinte numérique et bien plus encore - (https://www.similarweb.com/fr/company/glenveagh.ie/)
-- Glenveagh Properties PLC (GLVHF) Stock Competitors & Similar ... : Glenveagh Properties PLC (GLVHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/GLVHF/peers/comparison)
+- Glenveagh Properties Plc (PK) (GLVHF) Publicly Disclosed ... : 3 days ago · Glenveagh Properties Plc (PK) (GLVHF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/GLVHF/competitors)
 - Glenveagh Properties Plc (GLV) Comparaison des Concurrents ... : Glenveagh Properties Plc (GLV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/GLV/concurrents)
+- Glenveagh Properties PLC, GVR:DUS profile - FT.com : 3 days ago · Glenveagh Properties PLC is an Ireland-based homebuilder engaged in the construction and sale of houses and apartments for private buyers, local authorities, and the private rental sector. (https://markets.ft.com/data/equities/tearsheet/profile?s=GVR:DUS)
 
 ## Recherche web : résultats et perspectives
 
-- Glenveagh Corporate  Full Year Results 2025 : Mar 13, 2026 · “2025 was a strong, productive year for Glenveagh, with record output enabling the delivery of affordable, conveniently located homes. Our market-leading landbank, planning expertise, and improved manufacturing capability contributed t (https://glenveagh.ie/corporate/news/full-year-results-2025)
-- Glenveagh Corporate  Glenveagh Properties Investor Relations ... : Access Glenveagh Properties investor relations resources. Financial results, regulatory news, share price data and investor events. Visit our investor hub. (https://glenveagh.ie/corporate/-investors)
+- Glenveagh Corporate  Full Year Results 2025 : Mar 13, 2026 · Full Year Results 2025 Glenveagh Properties plc (“Glenveagh” or “the Group”), the leading Irish homebuilder, announces its final results for the year ended 31 December 2025. Key Strategic Highlights Delivered 2,568 new homes (2024: 2,3 (https://glenveagh.ie/corporate/news/full-year-results-2025)
 - Financial Statements - Glenveagh Annual Reports : Dec 31, 2023 · 2023 has been a year of further progression for Glenveagh with some significant highlights, which delivered additional short-term benefits but also positioned the business for long-term growth. (https://annualreports.glenveagh.ie/2023/finance)
 - Financial statements - Glenveagh Annual Reports : Glenveagh achieved record revenue and profits in 2024 and laid the groundwork for sustained long-term growth. In addition to the continued strong performance of our Suburban business segment, our Partnerships business has significantly increased its  (https://annualreports.glenveagh.ie/2024/financial-statements)
+- Glenveagh Properties (ISE:GVR) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Glenveagh Properties PLC (ISE:GVR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ise/GVR/revenue/)

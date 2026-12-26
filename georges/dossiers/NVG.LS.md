@@ -1,6 +1,6 @@
 # The Navigator Company, S.A. (NVG.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Portugal
 - Effectif : 3,883
 - Devise : EUR
-- Capitalisation : 2,065,275,520
-- PER (12 mois) : 22.338463
-- PER (prévu) : 11.138813
-- Cours / valeur comptable : 1.4404762
+- Capitalisation : 2,083,766,400
+- PER (12 mois) : 22.538464
+- PER (prévu) : 11.238541
+- Cours / valeur comptable : 1.4533731
 - Marge nette : 5.0%
 - Marge opérationnelle : 5.9%
 - ROE : 6.5%
 - Dette / capitaux propres (%) : 74.224
 - Liquidité générale : 1.483
-- Rendement du dividende (%) : 3.99
+- Rendement du dividende (%) : 3.84
 - Bêta : 0.183
 - Plus haut 52 sem. : 3.59
 - Plus bas 52 sem. : 2.81
@@ -56,20 +56,31 @@ Ratios calculés :
 | ROE | 10.2% | 21.2% | 20.9% | 31.2% |
 | Croissance du CA | -5.7% | 6.9% | -20.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 465 | 442 | 427 | 480 |
+| Résultat opérationnel | 24 | 36 | 23 | 38 |
+| Résultat net | 16 | 32 | 17 | 26 |
+| Croissance du CA sur un an | -1.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Navigator Company SA (NVG) Publicly Disclosed Competitors ... : Navigator Company SA (NVG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NVG/competitors)
 - Navigator Company SA (NVG) Comparaison des Concurrents ... : Sep 19, 2026 · Navigator Company SA (NVG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/navigator-NVG/concurrents)
 - The Navigator Company, S.A. : Comparaison Sectorielle (Papier ... : Comparaison sectorielle The Navigator Company, S.A. Papier - Autres (Matériaux de base) - Performances sectorielles POELF: (https://www.zonebourse.com/cours/action/THE-NAVIGATOR-COMPANY-S-A-120788976/secteur-consensus/)
-- The Navigator Company SA (NVG) Capitalisation - Investing.com : Nov 25, 2026 · La section suivante rassemble les informations en termes de Capitalisation pour The Navigator Company SA : Nous avons identifié les entreprises suivantes comme étant similaires à The... (https://fr.investing.com/pro/ENXTLS:NVG/explorer/marketcap)
+- The Navigator Company, S.A. : Comparaison Sectorielle (Papier ... : Comparaison sectorielle The Navigator Company, S.A. Papier - Autres (Matériaux de base) - Performances sectorielles 0KLO:LON (https://www.zonebourse.com/cours/action/THE-NAVIGATOR-COMPANY-S-A-9676283/secteur-consensus/)
+- The Navigator Company SA (NVG) Capitalisation - Investing.com : Nov 25, 2026 · Le Capitalisation actuel de The Navigator Company SA est de 2,101 B. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de NVG à ses concurrents. (https://fr.investing.com/pro/ENXTLS:NVG/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 

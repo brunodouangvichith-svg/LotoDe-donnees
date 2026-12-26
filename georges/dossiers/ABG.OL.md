@@ -1,6 +1,6 @@
 # ABG Sundal Collier Holding ASA (ABG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 346
 - Devise : NOK
-- Capitalisation : 3,592,439,552
-- PER (12 mois) : 9.424658
-- Cours / valeur comptable : 3.2965982
+- Capitalisation : 3,618,547,200
+- PER (12 mois) : 9.49315
+- Cours / valeur comptable : 3.320556
 - Marge nette : 17.8%
 - Marge opérationnelle : 14.8%
 - ROE : 40.6%
 - Dette / capitaux propres (%) : 52.02
 - Liquidité générale : 1.118
-- Rendement du dividende (%) : 8.06
+- Rendement du dividende (%) : 7.94
 - Bêta : 0.611
 - Plus haut 52 sem. : 8.4
 - Plus bas 52 sem. : 6.54
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | 34.9% | 29.5% | 24.6% | 26.5% |
 | Croissance du CA | 12.4% | 13.2% | 0.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 594 | 727 | 414 | 720 |
+| Résultat opérationnel | 106 | 180 | 34 | 200 |
+| Résultat net | 84 | 137 | 40 | 143 |
+| Croissance du CA sur un an | 25.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-07-13 · GuruFocus.com · ABG Sundal Collier Holding ASA (ABGSF) Q2 2026 Earnings Call Highlights: Record Revenue Growth ...
@@ -63,11 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ABG Sundal Collier Holding ASA (ABGSF) Stock Competitors ...Reports and presentations - ABG SCABG Sundal Collier ASA (EM : ABG Sundal Collier Holding ASA (ABGSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Access ABGSC's quarterly and annual reports, sustainability reports, web (https://seekingalpha.com/symbol/ABGSF/peers/comparison)
+- ABG Sundal Collier Holding ASA (ABGSF) Stock Competitors ...Reports and presentations - ABG SCABG Sundal Collier Holding : ABG Sundal Collier Holding ASA (ABGSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Access ABGSC's quarterly and annual reports, sustainability reports, web (https://seekingalpha.com/symbol/ABGSF/peers/comparison)
 - Reports and presentations - ABG SC : Access ABGSC's quarterly and annual reports, sustainability reports, webcasts and financial fact sheet. Investor relations documents for ABG Sundal Collier, listed on Euronext Oslo Børs. (https://www.abgsc.com/reports-and-presentations/)
-- ABG Sundal Collier ASA (EM) (ABGSF) - ADVFN : ABG Sundal Collier ASA (EM) (ABGSF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ABGSF/competitors)
-- ABGSF ABG Sundal Collier ASA (EM) (ABGSF) Peers Comparison : ABG Sundal Collier ASA (EM) (ABGSF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/USOTC/ABGSF/peers-comparison)
+- ABG Sundal Collier Holding ASA : Comparaison sectorielle de ... : Comparaison sectorielle ABG Sundal Collier Holding ASA Banque d'investissement (Services Financiers) - Performances sectorielles ABG: (https://www.zonebourse.com/cours/action/ABG-SUNDAL-COLLIER-HOLDIN-1413086/secteur-finances/)
+- ABG Sundal Collier Holding ASA - Company Profile and SWOT ... : ABG Sundal Collier Holding ASA - Company Profile and SWOT Analysis, is a source of comprehensive company data and information. The report covers the company's structure, operation, SWOT analysis, product and service offerings and corporate actions, p (https://www.researchandmarkets.com/reports/4076043/abg-sundal-collier-holding-asa-company-profile)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Reports and presentations - ABG SC : Access ABGSC's quarterly and annual reports, sustainability reports, webcasts and financial fact sheet. Investor relations documents for ABG Sundal Collier, listed on Euronext Oslo Børs. (https://www.abgsc.com/reports-and-presentations/)
+- Annual Report - ABG Sundal Collier ASA 2025 - abgsc.com : Statutory directors’ report ABG Sundal Collier ASA (“the Company”) has concession as brokerage firm to engage in investment services in accordance with Securities Trading Act paragraph 2-1, first section no. 1, 2, 3, 5 and 6, and related services in  (https://www.abgsc.com/wp-content/uploads/2026/04/Annual-Report-ABG-Sundal-Collier-ASA-2025.pdf)
+- ABG Sundal Collier Annual Report 2025 - ABG - Annual Report ... : Mar 26, 2026 · ABG Sundal Collier Holding ASA (“the Company”) together with its subsidiaries (“ABGSC” or “the Group”) is a Nordic investment bank listed on the Oslo Stock Exchange. (https://financialfilings.com/filings/abg-sundal-collier/annual-report/2026/33045204/)
+- OL:ABGA Financials  ABG Sundal Collier - Investing.com : Explore the OL:ABGA financials. Find the ABG Sundal Collier financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/abg-sundal-collier-holding-asa-financial-summary)

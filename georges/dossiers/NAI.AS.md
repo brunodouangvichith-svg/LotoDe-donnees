@@ -1,6 +1,6 @@
 # New Amsterdam Invest N.V. (NAI.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,7 +17,7 @@
 - ROE : 9.7%
 - Dette / capitaux propres (%) : 146.942
 - Liquidité générale : 0.963
-- Rendement du dividende (%) : 5.28
+- Rendement du dividende (%) : 5.81
 - Bêta : 0.082
 - Plus haut 52 sem. : 9.3
 - Plus bas 52 sem. : 7.8
@@ -55,17 +55,24 @@ Ratios calculés :
 | ROE | 5.7% | 5.1% | -11.3% | -4.3% |
 | Croissance du CA | 64.0% | 145.6% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-07 · Simply Wall St. · New Amsterdam Invest (AMS:NAI) Ticks All The Boxes When It Comes To Earnings Growth
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- New Amsterdam Invest NV (NAI) Peers & Similar Stocks ... - ADVFN : New Amsterdam Invest NV (NAI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/NAI/peers-comparison)
+- Compare New Amsterdam Invest NV (NAI) vs. Competitors - TipRanks : Find New Amsterdam Invest NV Stock competitors. Compare other Stocks that are similar to NAI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:nai/similar-stocks)
+- New Amsterdam Invest N.V. : Comparaison sectorielle de la ... : Comparaison sectorielle New Amsterdam Invest N.V. Services d'immobilier de bureau (Immobilier) - Performances sectorielles NAI:AMS (https://www.zonebourse.com/cours/action/NEW-AMSTERDAM-INVEST-N-V-124414742/secteur-finances/)
+- New Amsterdam Invest NV, NAI:AEX profile - FT.com : 2 days ago · New Amsterdam Invest NV (NAI:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NAI:AEX)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report A - newamsterdaminvest.nl : With a strong network of local and international real estate dealers and financial institutions in the Netherlands, Germany, the UK and the US, he leads the financing and deal selection of New Amsterdam Invest in order to realize the best financial s (https://newamsterdaminvest.nl/assets/New-Amsterdam-Invest-Annual-report-2025-Final.pdf)
-- New Amsterdam Invest N.V. annual results and annual report ... : Apr 22, 2026 · All information about New Amsterdam Invest, including its principles and objectives can be found in the Shareholder Circular dated April 21, 2023, and the prospectus dated June 21, 2021. (https://newamsterdaminvest.nl/news/new-amsterdam-invest-n-v-annual-results-and-annual-report-2025)
+- New Amsterdam Invest N.V. annual results and annual report ... : Apr 22, 2026 · About New Amsterdam Invest New Amsterdam Invest N.V. is a commercial real estate company listed at Euronext Amsterdam with operating companies in the United States and the United Kingdom. (https://newamsterdaminvest.nl/news/new-amsterdam-invest-n-v-annual-results-and-annual-report-2025)
+- Annual Report A - newamsterdaminvest.nl : The annual report of New Amsterdam Invest N.V. for the financial year 2025, consists of the Management Board Report, the Supervisory Board Report, the Remuneration Report, the financial statements and the accompanying notes and the other information. (https://newamsterdaminvest.nl/assets/New-Amsterdam-Invest-Annual-report-2025-Final.pdf)
+- New Amsterdam Invest N.V. annual results and annual report 2025 : Apr 22, 2026 · " With modest pride we report on New Amsterdam Invest 2025 results. The financial year 2025 marked another important year for New Amsterdam Invest N.V., during which the Company continued to ... (https://www.prnewswire.co.uk/news-releases/new-amsterdam-invest-nv-annual-results-and-annual-report-2025-302750462.html)
 - NAI.NL  New Amsterdam Invest N.V. Financial Statements - WSJ : New Amsterdam Invest N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NAI.NL financial statements in full. (https://www.wsj.com/market-data/quotes/NL/NAI/financials)
-- New Amsterdam Invest N.V. 2025 filings — annual reports ... : All 9 regulatory filings released by New Amsterdam Invest N.V. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/new-amsterdam-invest-nv/2025/)

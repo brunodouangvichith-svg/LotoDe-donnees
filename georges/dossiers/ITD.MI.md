@@ -1,6 +1,6 @@
 # Intred S.p.A. (ITD.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 182
 - Devise : EUR
-- Capitalisation : 153,667,648
-- PER (12 mois) : 19.37255
-- PER (prévu) : 15.649502
-- Cours / valeur comptable : 2.2378256
+- Capitalisation : 152,734,432
+- PER (12 mois) : 19.254902
+- PER (prévu) : 15.554463
+- Cours / valeur comptable : 2.2242355
 - Marge nette : 14.2%
 - Marge opérationnelle : 21.7%
 - ROE : 12.5%
 - Dette / capitaux propres (%) : 73.697
 - Liquidité générale : 0.504
-- Rendement du dividende (%) : 1.3
+- Rendement du dividende (%) : 1.22
 - Bêta : 0.466
 - Plus haut 52 sem. : 10.95
 - Plus bas 52 sem. : 8.06
@@ -57,14 +57,24 @@ Ratios calculés :
 | ROE | 12.2% | 13.0% | 14.9% | 18.1% |
 | Croissance du CA | 1.1% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Intred Alternatives, Competitors - CB Insights : Intred 's alternatives and competitors See how Intred compares to similar products. Intred 's top competitors include FibreConnect, KPNQWest Italia, and Infracom Italia. (https://www.cbinsights.com/company/intred/alternatives-competitors)
+- 12 Best INTRED S.p.A. Alternatives & Competitors (2026) : Looking for companies like INTRED S.p.A.? Compare 12 alternatives and competitors — including funding stage, team size, and growth signals. Competitive intelligence for prospect research and deal sourcing. (https://bouncewatch.com/alternatives/intred-spa)
+- Intred S.p.A. : Comparaison Sectorielle (Autres services ... : Comparaison sectorielle Intred S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles ITD:BIT (https://www.zonebourse.com/cours/action/INTRED-S-P-A-44995238/secteur-consensus/)
+- Intred S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Intred S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles M7P:FRA (https://www.zonebourse.com/cours/action/INTRED-S-P-A-135228093/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Intred S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 27, 2026 · Intred S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 55,82 ... (https://www.zonebourse.com/actualite-bourse/intred-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e51d2dc89f225)
+- Highlights Finanziari  Intred : 5 days ago · Scopri i nostri financial highlights Benvenuto nella sezione Investor Relations di Intred. Questa area è organizzata per rispondere in modo efficiente e trasparente alle esigenze informative dell’intera comunità finanziaria. Per la diffu (https://www.intred.it/it/investitori/investors/financial-highlights)
+- Financial Highlights  Intred : Dec 15, 2026 · Discover our financial highlights Welcome to the Investor Relations section of Intred. This area is organized to respond efficiently and transparently to the information needs of the entire financial community. For the dissemination of (https://www.intred.it/en/investors/investor-relations/financial-highlights)
+- Intred S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 27, 2026 · Intred S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de 55,82 millions d'euros, contre 55,24 millions d'euros un an (https://ch.zonebourse.com/actualite-bourse/intred-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e51d2dc89f225)

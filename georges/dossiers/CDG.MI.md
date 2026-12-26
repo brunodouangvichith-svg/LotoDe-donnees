@@ -1,6 +1,6 @@
 # Casta Diva Group S.p.A. (CDG.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 200
 - Devise : EUR
-- Capitalisation : 76,448,232
-- PER (prévu) : 19.023136
-- Cours / valeur comptable : 6.902985
+- Capitalisation : 75,621,768
+- PER (prévu) : 18.817482
+- Cours / valeur comptable : 6.828358
 - Marge nette : 0.6%
 - Marge opérationnelle : 2.4%
 - ROE : 6.9%
@@ -56,17 +56,21 @@ Ratios calculés :
 | ROE | 5.6% | 9.6% | 19.0% | 19.5% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Casta Diva Group - 2025 Company Profile - Tracxn : Sep 5, 2025 · Casta Diva Group is a public company based in Milan (Italy), founded in 2007. It operates as a Provider of content marketing and advertising services. The company has 97135 active competitors, including 686 funded and 3456 that have exi (https://tracxn.com/d/companies/casta-diva-group/__QIdowSrIdOj6quhSVXAPfw14EDlZ84-3Ej6YpcdTE_Q)
-- Casta Diva Group S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Casta Diva Group S.p.A. Agence de publicité (Consommation cyclique) - Performances sectorielles CDG:BIT (https://www.zonebourse.com/cours/action/CASTA-DIVA-GROUP-S-P-A-16933520/secteur-valorisation/)
-- Casta Diva Group SpA (CDG) Chiffre d'affaires - Investing.com : Apr 24, 2025 · Le chiffre d'affaires de Casta Diva pour les douze derniers mois est de 118,4 millions. Consulter tendances, graphiques du Chiffre d'affaires de Casta Diva Group SpA et plus. (https://fr.investing.com/pro/XMIL:CDG/explorer/total_rev)
-- Casta Diva Group S.p.A - A Challenging H2 Ahead : A Challenging H2 Ahead Casta Diva Group's 9M26 revenue came in below our expectations, hit by a weak Q3 on the back of issues in the Gulf region. Limited visibility on the full year leads us to cut our estimates. On top of this operational weakness,  (https://castadivagroup.com/wp-content/uploads/2026/10/Casta-Diva_A_Challenging_H2_Ahead.pdf)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bilanci e Relazioni - Casta Diva Group : Sep 30, 2026 · 2026 Relazione semestrale consolidata al 30.06.2026 Bilancio Civilistico Casta Diva Group al 31.12.2025 Bilancio Consolidato Casta Diva Group al 31.12.2025 Relazione Società di revisione al bilancio civilistico al 31.12.2025 Relazione  (https://castadivagroup.com/investor-relations/bilanci-e-relazioni/)
+- CASTA DIVA GROUP S.P.A. : Relazione sulla revisione contabile del bilancio consolidato Giudizio Abbiamo svolto la revisione contabile del bilancio consolidato del Gruppo Casta Diva Group (il Gruppo) costituito dallo stato patrimoniale al 31 dicembre 2025, dal conto economico, (https://castadivagroup.com/wp-content/uploads/2026/06/CASTA-DIVA-GROUP_Relazione-bilancio-conso-2025.pdf)
+- Casta Diva Group S.p.A. publie ses résultats annuels pour l ... : May 29, 2026 · Casta Diva Group S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 137,6 ... (https://www.zonebourse.com/actualite-bourse/casta-diva-group-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5ddcdf80f623)
+- Casta Diva Group 2026 filings: annual reports & disclosures : All 32 regulatory filings released by Casta Diva Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/casta-diva-group/2026/)

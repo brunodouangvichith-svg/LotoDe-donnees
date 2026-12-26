@@ -1,6 +1,6 @@
 # Allfunds Group plc (ALLFG.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : United Kingdom
 - Effectif : 1,126
 - Devise : EUR
-- Capitalisation : 6,045,047,296
-- PER (12 mois) : 144.14285
-- PER (prévu) : 18.15728
-- Cours / valeur comptable : 3.244373
+- Capitalisation : 6,057,029,120
+- PER (12 mois) : 144.42856
+- PER (prévu) : 18.19327
+- Cours / valeur comptable : 3.250804
 - Marge nette : 6.1%
 - Marge opérationnelle : 42.3%
 - ROE : 2.2%
 - Dette / capitaux propres (%) : 0.778
 - Liquidité générale : 0.934
-- Rendement du dividende (%) : 2.04
+- Rendement du dividende (%) : 1.98
 - Bêta : 0.891
-- Plus haut 52 sem. : 10.2
+- Plus haut 52 sem. : 10.21
 - Plus bas 52 sem. : 7.735
 
 ## Activité (Yahoo Finance)
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 0.1% | -8.2% | 3.6% | 2.1% |
 | Croissance du CA | n/d | 12.9% | -82.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-02
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-27 · Simply Wall St. · Allfunds Group (ENXTAM:ALLFG) Stock May Be Fairly Priced As Returns Support The Run
@@ -68,13 +74,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Allfunds Group PLC (XAMS:ALLFG) Competitors 2026 - GuruFocus : Compare Allfunds Group PLC (XAMS:ALLFG) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XAMS:ALLFG/analysis)
-- Allfunds Group Plc (ALLFG) Comparaison des Concurrents ... : Sep 19, 2026 · Allfunds Group Plc (ALLFG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/allfunds-ALLFG/concurrents)
-- Concurrents de allfunds.com - Top sites comme allfunds.com ... : Les 10 sites les plus performants comme allfunds.com en octobre 2026 sont classés par leur affinité avec allfunds.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/allfunds.com/competitors/)
 - Allfunds Group Ltd Compare against Competitors - Investing.com : Compare Allfunds Group Ltd against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/ENXTAM:ALLFG/compare/DB:84NDUSE:ADEDB:2FQ0DB:O4BMUN:B3P)
+- Allfunds Group Plc (ALLFG) Comparaison des Concurrents ... : Sep 19, 2026 · Allfunds Group Plc (ALLFG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/allfunds-ALLFG/concurrents)
+- Concurrents de allfunds.com - Top sites comme allfunds.com ... : allfunds.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme allfunds.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/allfunds.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Access all the financial information you need about Allfunds. : Access all the financial information you need about Allfunds. Check our calendar of all quarterly trading statements, interim and preliminary results, and financial events. (https://allfunds.com/en/investors/financial/financial-reports/)
-- Allfunds Annual Report 2025 : Allfunds is a leading global dealing and distribution platform within the wealth management industry. (https://allfunds.com/en/annual-report-2025/)
-- Comptes et résultats Allfunds Group : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS d'Allfunds Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/allfunds-group-GB00BNTJ3546-comptes.html)
-- Allfunds Group PLC 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Allfunds Group PLC in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/allfunds-group-plc/2026/)
+- Allfunds Annual Report 2025 : Discover Allfunds Annual Report 2025. Allfunds is a leading global dealing and distribution platform within the wealth management industry. Defined by the breadth of its distribution network, strong global and local execution capabilities, a suite of (https://allfunds.com/en/annual-report-2025/)
+- Comptes et résultats Allfunds Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Allfunds Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/allfunds-group-GB00BNTJ3546-comptes.html)
+- Chiffre d'affaires et résultat ALLFUNDS GROUP, comptes ... : Consultez les comptes détaillés de la société ALLFUNDS GROUP. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/allfunds-group-GB00BNTJ3546,NL.html)
+- ALLFUNDS GROUP PLC Financial Summary  Netherlands  Key ... : Nov 20, 2026 · ALLFUNDS GROUP PLC Financial Summary Key financial ratios and metrics for ALLFUNDS GROUP PLC, a Netherlands-based company. This page shows P/E ratio, price-to-book, revenue, net income, margins, return on equity, and other fundamental  (https://atlantisdatasolutions.com/europe/allfunds-group-plc/summary)

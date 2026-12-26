@@ -1,6 +1,6 @@
 # Huddly AS (HDLY.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 114
 - Devise : NOK
-- Capitalisation : 364,590,368
-- PER (prévu) : 24.418604
-- Cours / valeur comptable : 1.0377545
+- Capitalisation : 350,701,216
+- PER (prévu) : 23.488373
+- Cours / valeur comptable : 0.99822104
 - Marge nette : -77.4%
 - Marge opérationnelle : -71.7%
 - ROE : -44.8%
@@ -55,6 +55,15 @@ Ratios calculés :
 | ROE | -42.2% | -44.2% | -31.8% | -10.5% |
 | Croissance du CA | 42.0% | -29.4% | -53.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 42 | 50 | 48 | 64 |
+| Résultat opérationnel | -48 | -36 | -40 | -29 |
+| Résultat net | -47 | -41 | -43 | -28 |
+| Croissance du CA sur un an | -7.1% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-04 · Simply Wall St. · Is Lenovo’s AI Meeting Room Push With Huddly Reframing the Investment Case for Lenovo Group (SEHK:992)?
@@ -62,13 +71,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Huddly Competitors and Alternatives - Owler : Huddly's top competitors include ClearOne, JABRA and Shure. See the full list of Huddly alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/huddly/competitors)
-- Huddly AS – Q3 2026: Revenue of NOK 42 million, partners now ... : Nov 5, 2026 · Our Strategic Partners are already selling Huddly solutions across Europe, North America and APAC, and our joint sales enablement with them is gaining pace. The rollout has taken longer than we planned, but it does not change the size o (https://www.huddly.com/investor-relations/investor-news/huddly-as-q3-2026-revenue-of-nok-42-million-partners-now-expanding-into-new-regions/)
-- Huddly - 2026 Company Profile, Team, Funding, Competitors ...Reports and presentations - HuddlyHuddly’s Competitors, Rev : Nov 16, 2026 · Explore Huddly's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. Huddly AS - Pareto Securities TechSaaS 2023 2023 Presentation pdf (2 mb) Huddly is a Norway-based electroni (https://tracxn.com/d/companies/huddly/__SU6goBNB53OlS-UyyG7efJi_F_0SzR8FKzzvtsoArNE)
 - Reports and presentations - Huddly : Huddly AS - Pareto Securities TechSaaS 2023 2023 Presentation pdf (2 mb) (https://www.huddly.com/investor-relations/reports-and-presentations/)
+- Huddly AS – Q2 2026: Revenues of MNOK 50, Gross Margin at 49 ... : Aug 26, 2026 · Huddly AS – Q2 2026: Revenues of MNOK 50, Gross Margin at 49 % Oslo, 26 August, 2026: Huddly reported revenues in Q2 2026 of NOK 50.4 million, a reduction of 11 % compared to Q2 2025. Adjusted for tariff-related channel stocking in Q2  (https://www.huddly.com/investor-relations/investor-news/huddly-as-q2-2026-revenues-of-mnok-50-gross-margin-at-49/)
+- Huddly’s Competitors, Revenue, Number of Employees, Funding ... : Huddly’s Profile, Revenue and Employees. Huddly is a Norway-based electronics company that designs, manufactures and supplies AI-directed multi-camera systems for businesses. Huddly’s primary competitors include ClearOne, JABRA, Shure and 13 more. (https://www.owler.com/company/huddly)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Huddly : Huddly AS - Pareto Securities TechSaaS 2023 2023 Presentation pdf (2 mb) (https://www.huddly.com/investor-relations/reports-and-presentations/)
-- Huddly AS - Annual Report 2025 : Apr 23, 2026 · Oslo, 23 April 2026: Huddly AS is pleased to publish its Annual Report for 2025. The report is attached hereto. This information is subject to the disclosure requirements pursuant to section 5-12 of the Norwegian Securities Trading Act (https://www.huddly.com/investor-relations/investor-news/huddly-as-annual-report-2025/)
-- Huddly AS (OSL:HDLY) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Huddly AS (OSL:HDLY) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HDLY/revenue/)
+- Huddly AS - Annual Report 2025 : Apr 23, 2026 · Huddly cameras are designed to provide high-quality, AI-powered video meetings on major platforms, including Microsoft Teams, Zoom, and Google Meet. With upgradable software, durable hardware, and engaging user experiences, they are th (https://www.huddly.com/investor-relations/investor-news/huddly-as-annual-report-2025/)
 - HUDDLY AS (910594530) : Chiffre d'affaires, statuts, extrait ... : HUDDLY AS à 0155 OSLO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/huddly-as-910594530)
+- Huddly AS (OSL:HDLY) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Huddly AS (OSL:HDLY) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HDLY/revenue/)

@@ -1,6 +1,6 @@
 # Warehouses De Pauw SA (WDP.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 145
 - Devise : EUR
-- Capitalisation : 5,440,401,408
-- PER (12 mois) : 12.557575
-- PER (prévu) : 12.51941
-- Cours / valeur comptable : 0.9751506
+- Capitalisation : 5,545,428,480
+- PER (12 mois) : 12.800001
+- PER (prévu) : 12.761099
+- Cours / valeur comptable : 0.993976
 - Marge nette : 68.0%
 - Marge opérationnelle : 81.6%
 - ROE : 7.8%
 - Dette / capitaux propres (%) : 76.984
 - Liquidité générale : 0.255
-- Rendement du dividende (%) : 6.06
+- Rendement du dividende (%) : 5.82
 - Bêta : 1.028
 - Plus haut 52 sem. : 26.18
 - Plus bas 52 sem. : 18.54
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 7.1% | 9.2% | 0.5% | 8.2% |
 | Croissance du CA | 13.5% | 18.1% | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 364 | n/d | 121 | 116 |
+| Résultat opérationnel | 118 | 117 | 105 | 106 |
+| Résultat net | 97 | 91 | 95 | 107 |
+| Croissance du CA sur un an | 8.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-01-29
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · Warehouses De Pauw (ENXTBR:WDP) Stock Looks Reasonable After A 46% Five Year Fall
@@ -69,7 +80,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Société WDP WAREHOUSES DE PAUW : Chiffre d'affaires, statuts ... : Dec 15, 2004 · Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Modification survenue sur l'administration. (https://www.pappers.fr/entreprise/wdp-warehouses-de-pauw-480128800)
-- Warehouses de Pauw (WDP.BR) Annual Report : 5 days ago · Warehouses de Pauw (WDP.BR) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/wdp-br/annual-report/)
-- Warehouses De Pauw (EBR:WDP) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for Warehouses De Pauw SA (EBR:WDP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/WDP/revenue/)
-- Warehouses De Pauw SA publie ses résultats financiers pour l ... : Jan 30, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 451,76 millions EUR, contre 398,18 millions EUR l'année précédente. Le résultat net s'est établi à 353,92 millions EUR ... (https://www.zonebourse.com/actualite-bourse/warehouses-de-pauw-sa-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5bdcd089fe27)
+- Société WDP WAREHOUSES DE PAUW : Chiffre d'affaires, statuts ... : Dec 15, 2004 · WDP WAREHOUSES DE PAUW à MEISEWOLVERTEM (1861) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA ... (https://www.pappers.fr/entreprise/wdp-warehouses-de-pauw-480128800)
+- Warehouses De Pauw SA Annual Report 2025 (FR, Mar 31, 2026) : Mar 31, 2026 · Warehouses De Pauw SA (WDP · BE0974349814) Annual Report 2025 (FR), published March 31, 2026. Covers: climate change (ESRS E1), business conduct (ESRS G1). "Rapport financier annuel…" (https://financialfilings.com/filings/warehouses-de-pauw-sa/annual-report/2026/42943869/)
+- Warehouses de Pauw (WDP.BR) Annual Report : Dec 17, 2026 · Warehouses de Pauw (WDP.BR) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/wdp-br/annual-report/)
+- Warehouses De Pauw SA publie ses résultats financiers pour l ... : Jan 30, 2026 · Warehouses De Pauw SA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 451,76 millions EUR,... (https://www.zonebourse.com/actualite-bourse/warehouses-de-pauw-sa-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5bdcd089fe27)

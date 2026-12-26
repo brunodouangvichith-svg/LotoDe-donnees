@@ -1,6 +1,6 @@
 # Havila Kystruten AS (HKY.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 586
 - Devise : NOK
-- Capitalisation : 719,027,968
-- PER (12 mois) : 25.0
-- PER (prévu) : -3.3412888
-- Cours / valeur comptable : -0.59726113
+- Capitalisation : 736,147,712
+- PER (12 mois) : 25.59524
+- PER (prévu) : -3.4208434
+- Cours / valeur comptable : -0.61148167
 - Marge nette : 1.6%
 - Marge opérationnelle : 26.8%
 - Liquidité générale : 0.705
@@ -54,6 +54,17 @@ Ratios calculés :
 | ROE | 76.9% | 244.4% | -196.1% | -110.1% |
 | Croissance du CA | 16.1% | 100.1% | 130.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 578 | 479 | 391 | 361 |
+| Résultat opérationnel | n/d | 48 | -22 | -54 |
+| Résultat net | n/d | -115 | 117 | -161 |
+| Croissance du CA sur un an | -10.9% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -62,12 +73,12 @@ Ratios calculés :
 
 - Havila Kystruten - Wikipedia : Havila Kystruten AS (known as Havila Voyages internationally) is a Norwegian shipping company that operates 4 out of 11 ships on the coastal route Bergen - Kirkenes -Bergen (commonly known as Hurtigruten). (https://en.wikipedia.org/wiki/Havila_Kystruten)
 - Top Havila Kystruten Alternatives, Competitors - CB Insights : Explore Havila Kystruten's alternatives and competitors. Netgain specializes in digitalizing and automating processes within the technology and management consulting sector. The company offers services that enhance user experiences and streamline bus (https://www.cbinsights.com/company/havila-voyages/alternatives-competitors)
+- Havila Kystruten : Performances sectorielles - Transport ... : Comparaison sectorielle Havila Kystruten Transport maritime de passagers (Valeurs industrielles) - Performances sectorielles HKY: (https://www.zonebourse.com/cours/action/HAVILA-KYSTRUTEN-125277845/secteur/)
 - Havila Kystruten : Performances sectorielles - Transport ... : Comparaison sectorielle Havila Kystruten Transport maritime de passagers (Valeurs industrielles) - Performances sectorielles 6FZ0:FRA (https://www.zonebourse.com/cours/action/HAVILA-KYSTRUTEN-126256559/secteur/)
-- Havila Kystruten : Comparaison Sectorielle (Transport ... : Comparaison sectorielle Havila Kystruten Transport maritime de passagers (Valeurs industrielles) - Performances sectorielles ZB_198560442: (https://www.zonebourse.com/cours/action/HAVILA-KYSTRUTEN-198560442/secteur-revisions/)
 
 ## Recherche web : résultats et perspectives
 
 - Financials  Havila Kystruten : With deep roots in maritime operations, transport and tourism, Havila Holding brings sector experience and continuity to the company’s development. Its involvement also provides important context for Havila Kystruten’s ownership, financing structure  (https://investor.havilavoyages.com/financials)
 - Report Archive  Havila Kystruten : Every Havila Kystruten annual report, quarterly report, investor presentation and trading update since 2022, in one archive, with direct PDF downloads. (https://investor.havilavoyages.com/report-archive)
-- Havila Kystruten AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Havila Kystruten AS is a shipping company that operates four modern vessels on the historic Norwegian coastal route between Bergen and Kirkenes. Investor relations documents and filings, free to read, in your AI assistant and by API, p (https://financialfilings.com/companies/havila-kystruten-as/)
-- Havila Kystruten AS (OSL:HKY) Revenue - Stock Analysis : 4 days ago · Havila Kystruten AS had revenue of 577.61M NOK in the quarter ending September 30, 2026, a decrease of 10.94%. This brings the company's total for the last twelve months to 1.81B, down 0.48% year-over-year. In the year 2025, Havila Kystr (https://stockanalysis.com/quote/osl/HKY/revenue/)
+- Havila Kystruten AS (OSL:HKY) Revenue - Stock Analysis : 3 days ago · Havila Kystruten AS had revenue of 577.61M NOK in the quarter ending September 30, 2026, a decrease of 10.94%. This brings the company's total for the last twelve months to 1.81B, down 0.48% year-over-year. In the year 2025, Havila Kystr (https://stockanalysis.com/quote/osl/HKY/revenue/)
+- Havila Kystruten AS publie ses résultats pour le troisième ... : Nov 26, 2026 · Havila Kystruten AS a publié ses résultats pour le troisième trimestre et les neuf mois clos le 30 septembre 2026. Au troisième trimestre, le chiffre d’affaires s’est établi à 576.3 ... (https://www.zonebourse.com/actualite-bourse/havila-kystruten-as-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-30-sep-ce7851d9da81f427)

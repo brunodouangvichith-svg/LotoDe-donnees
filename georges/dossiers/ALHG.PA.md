@@ -1,6 +1,6 @@
 # Louis Hachette Group S.A. (ALHG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -18,9 +18,9 @@
 - ROE : 4.2%
 - Dette / capitaux propres (%) : 179.008
 - Liquidité générale : 0.779
-- Rendement du dividende (%) : 3.22
+- Rendement du dividende (%) : 3.11
 - Bêta : 0.685
-- Plus haut 52 sem. : 1.939
+- Plus haut 52 sem. : 1.956
 - Plus bas 52 sem. : 1.385
 
 ## Activité (Yahoo Finance)
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 1.0% | 0.6% | 5.4% | 4.3% |
 | Croissance du CA | 4.2% | 10.1% | 15.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-07-28 · GuruFocus.com · Louis Hachette Group (WBO:ALHG) Half Year 2026 Earnings Call Highlights: Strong Financial ...
@@ -64,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Louis Hachette Group - Wikipedia : Louis Hachette Group S.A. (LHG) is a French conglomerate specialising in publishing, travel retail and media, with its origins in the Hachette bookshop founded in 1826. (https://en.wikipedia.org/wiki/Louis_Hachette_Group)
+- Secteur Louis Hachette Group S.A. OTC Markets : Comparaison sectorielle Louis Hachette Group S.A. Edition de livres (Consommation cyclique) - Performances sectorielles LSHGF: (https://www.zonebourse.com/cours/action/LOUIS-HACHETTE-GROUP-S-A-181438958/secteur/)
 - Louis Hachette Group S.A. : Comparaison Sectorielle (Edition ... : Comparaison sectorielle Louis Hachette Group S.A. Edition de livres (Consommation cyclique) - Performances sectorielles ALHG:VIE (https://www.zonebourse.com/cours/action/LOUIS-HACHETTE-GROUP-S-A-181361290/secteur-consensus/)
-- Louis Hachette Group S.A. : Comparaison Sectorielle (Edition ... : Comparaison sectorielle Louis Hachette Group S.A. Edition de livres (Consommation cyclique) - Performances sectorielles ALHG:EPA (https://www.zonebourse.com/cours/action/LOUIS-HACHETTE-GROUP-S-A-178441139/secteur-consensus/)
-- Homepage - Louis Hachette Group : 6 days ago · Louis Hachette Group (LHG) is a global group and a leader in publishing, travel retail and media. (https://www.louishachettegroup.com/en/)
+- Compare Louis Hachette Group SA (ALHG) vs. Competitors - TipRanks : Find Louis Hachette Group SA Stock competitors. Compare other Stocks that are similar to ALHG in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:alhg/similar-stocks)
+- Louis Hachette Group : secteur d’activité, comparables et ...Homepage - Louis Hachette GroupLouis Hachette Group S.A. (L : Louis Hachette Group et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Louis Hachette Group fait partie du secteur Détaillants , qui regroupe 24 sociétés cotées suivies par ABC Bourse. El (https://www.abcbourse.com/marches/secteur/ALHGp)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025 - Louis Hachette Group (LHG) : Page d'accueil Résultats annuels 2025 Résultats annuels 2025 Conditions d’utilisation Mentions légales Données personnelles Politique cookies Déclaration d'accessibilité : partiellement conforme Contacts (https://www.louishachettegroup.com/resultats/resultats-annuels-2025/)
 - Résultats annuels 2025 - Louis Hachette Group (LHG) : Résultats annuels 2025 Forte progression des résultats du Groupe en 2025 Poursuite du désendettement Chiffre d’affaires de 9,6 Mds€ en forte croissance : +4,2 % en données publiées (+3,3 % en comparable) grâce à Lagardère Publishing et Lagardère Trav (https://www.louishachettegroup.com/communiques-de-presse-lhg/resultats-annuels-2025/)
 - Comptes et résultats Louis Hachette : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Louis Hachette : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/louis-hachette-FR001400TL40-comptes.html)
-- Société LOUIS HACHETTE GROUP : Chiffre d'affaires, statuts ... : Description : Louis Hachette Group Société anonyme au capital de 198.399.298,80 € Siège social : 4, rue de Presbourg à Paris 16 ème (75) – France 808 946 305 RCS Paris La présente insertion, faite en application de l’article R. 211-3 du Code M onétai (https://www.pappers.fr/entreprise/louis-hachette-group-808946305)
+- Résultats entreprise LOUIS HACHETTE GROUP, chiffre d'affaires ... : Consultez les données financières de LOUIS HACHETTE GROUP ALHG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALHG/)

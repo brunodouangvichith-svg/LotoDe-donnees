@@ -1,6 +1,6 @@
 # Acinque S.p.A. (AC5.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -17,7 +17,7 @@
 - ROE : 4.1%
 - Dette / capitaux propres (%) : 51.26
 - Liquidité générale : 1.402
-- Rendement du dividende (%) : 4.21
+- Rendement du dividende (%) : 4.17
 - Bêta : 0.378
 - Plus haut 52 sem. : 2.44
 - Plus bas 52 sem. : 2.0
@@ -56,24 +56,33 @@ Ratios calculés :
 | ROE | 4.1% | 4.1% | 2.1% | 5.9% |
 | Croissance du CA | 0.2% | -9.4% | -8.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 133 | 118 | 188 | 157 |
+| Résultat opérationnel | 8 | 7 | 18 | -2 |
+| Résultat net | 2 | 6 | 10 | 3 |
+| Croissance du CA sur un an | 27.4% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Acinque S.p.A. (AC5.MI) Stock Price, News, Quote & History ... : Find the latest Acinque S.p.A. (AC5.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/AC5.MI/?fr=sycsrp_catchall)
 - ACINQUE SPA Company Profile  MONZA, MONZA E BRIANZA, Italy ... : Find company research, competitor information, contact details & financial data for ACINQUE SPA of MONZA, MONZA E BRIANZA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.acinque_spa.e5455ed8064fa9f65211211c839bc375.html)
-- Acinque S.p.A.: Business Segments and Geographical Breakdown ... : Understand how activity and revenue gets distributed for Acinque S.p.A. (ACS). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/ACINQUE-S-P-A-76261/finances-segments/)
 - Acinque S.p.A. Stock (ACS) - Quote Borsa Italiana- MarketScreener : Acinque SpA, formerly Acsm Agam SpA, is an Italy-based company engaged in the public utility services. The Company is active in the distribution and sale of gas; distribution and sale of water; management of the sewerage system; generation and manage (https://www.marketscreener.com/quote/stock/ACINQUE-S-P-A-76261/)
+- Acinque (BIT:AC5) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Acinque S.p.A. (BIT:AC5) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/AC5/revenue/)
+- Acinque SpA, AC5:MIL profile - FT.com - Financial Times : 3 days ago · Acinque SpA (AC5:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AC5:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- Acinque S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 17, 2026 · Acinque S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 567,25 millions ... (https://www.zonebourse.com/actualite-bourse/acinque-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5edddb8eff2d)
-- Acinque S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 17, 2026 · Acinque S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 567,25 millions d'euros, contre 562,77 millions d'euros un an (https://ch.zonebourse.com/actualite-bourse/acinque-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5edddb8eff2d)
-- Acinque S.p.A. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Acinque S.p.A. is a multi-utility company operating in the energy and environmental sectors. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/acinque/)
-- Acinque S.p.A. Reports Earnings Results for the Full Year ... : Mar 17, 2026 · Acinque S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 567.25 million compared to EUR 562.77 million a year ago. (https://www.marketscreener.com/news/acinque-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e5edddb8eff2d)
+- Acinque S.p.A. Investor Relations — Annual Reports & Filings  FinancialFilings : Acinque S.p.A. (AC5) — annual reports, filings, and stock data on FinancialFilings. 
+- Acinque Stocks Quotes: Company Profile - Borsa Italiana : Millenium: Net sales; 2025: 567,251; 2024: 562,770; 2023: 600,428; 2022: 645,931; 2021: 448,680 · Acinque Stocks: Company Profile. Discover Acinque stock price, stock quotes, interactive… 
+- Acinque (DB:YA2) - Earnings & Revenue Performance - Simply Wall St : Acinque's earnings have been declining at an average annual rate of -19%, while the Gas Utilities industry saw earnings growing at 1.3% annually. 
+- ACINQUE S.P.A. - Bilancio, Fatturato, Visure, Rating  MONZA (MB) : ACINQUE S.P.A. (Monza, MB) - Fatturato € 527,72 K nel 2025 (Utile € -11,39 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. 

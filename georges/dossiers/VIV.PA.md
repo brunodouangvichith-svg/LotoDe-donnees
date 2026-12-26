@@ -1,6 +1,6 @@
 # Vivendi SE (VIV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 2,500
 - Devise : EUR
-- Capitalisation : 1,695,376,896
-- PER (12 mois) : 85.00001
-- PER (prévu) : 16.56113
-- Cours / valeur comptable : 0.3664583
+- Capitalisation : 1,724,297,984
+- PER (12 mois) : 86.45
+- PER (prévu) : 16.843643
+- Cours / valeur comptable : 0.37270963
 - Marge nette : 6.0%
 - Marge opérationnelle : -33.4%
 - ROE : 0.3%
 - Dette / capitaux propres (%) : 38.974
 - Liquidité générale : 0.488
-- Rendement du dividende (%) : 2.44
+- Rendement du dividende (%) : 2.31
 - Bêta : 1.046
 - Plus haut 52 sem. : 2.468
 - Plus bas 52 sem. : 1.397
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 0.4% | -130.7% | 2.4% | -5.8% |
 | Croissance du CA | 3.4% | -4.8% | -96.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Vivendi (ENXTPA:VIV) Stock May Trade At A Premium Following A 30% Fall
@@ -69,12 +75,12 @@ Ratios calculés :
 
 - Vivendi — Wikipédia : Vivendi est présent dans l' industrie musicale avec une participation (10 %) dans Universal Music Group (son principal actionnaire, la famille Bolloré, en détient 18 %), dans l' industrie vidéoludique avec l'éditeur français Gameloft (100 %), dans l' (https://fr.wikipedia.org/wiki/Vivendi)
 - Vivendi : analyse du groupe et chiffres clés - Xerfi : Oct 21, 2024 · Étude de marché : Vivendi – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/vivendi-etude-groupe_ent29)
+- Vivendi SE (VIVHY) Stock Competitors & Similar Stocks ...Tous nos actifs - VivendiVivendi SE : Performances sectorielles : Vivendi SE (VIVHY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vivendi s’impose comme un acteur incontournable dans les contenus, les médias et le divertis (https://seekingalpha.com/symbol/VIVHY/peers/comparison)
 - Tous nos actifs - Vivendi : Vivendi s’impose comme un acteur incontournable dans les contenus, les médias et le divertissement en développant un portefeuille d’actifs cotés et non cotés, chacun leader sur son marché. Par secteur : Contenus et divertissement : Vivendi est présen (https://www.vivendi.com/nos-actifs/tous-nos-actifs/)
-- Vivendi SE : Performances sectorielles - Production de ... : Comparaison sectorielle Vivendi SE Production de divertissement (Consommation cyclique) - Performances sectorielles VIV:EPA (https://www.zonebourse.com/cours/action/VIVENDI-SE-4727/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- VIVENDI : RÉSULTATS ANNUELS 2025 EN AMÉLIORATION : VIVENDI : RÉSULTATS ANNUELS 2025 EN AMÉLIORATION • Le chiffre d'affaires progresse de 4,3 % à taux de change et périmètre constants par rapport à 2024, à 307 millions d'euros (https://www.vivendi.com/wp-content/uploads/2026/03/20260312_VIV_CP-Vivendi-resultats-annuels-2025.pdf)
 - Résultats financiers - Vivendi : Résultats financiers Accueil  Actionnaires & investisseurs  Publications financières  Résultats financiers (https://www.vivendi.com/actionnaires-investisseurs/publications-financieres/resultats-financiers-du-groupe/)
-- Comptes et résultats Vivendi : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vivendi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vivendi-se-FR0000127771-comptes.html)
+- VIVENDI : RÉSULTATS ANNUELS 2025 EN AMÉLIORATION : VIVENDI : RÉSULTATS ANNUELS 2025 EN AMÉLIORATION • Le chiffre d'affaires progresse de 4,3 % à taux de change et périmètre constants par rapport à 2024, à 307 millions d'euros (https://www.vivendi.com/wp-content/uploads/2026/03/20260312_VIV_CP-Vivendi-resultats-annuels-2025.pdf)
+- Comptes et résultats Vivendi : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Vivendi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vivendi-se-FR0000127771-comptes.html)
 - VIVENDI : RÉSULTATS ANNUELS 2025 EN AMÉLIORATION : Mar 12, 2026 · En 2025, le chiffre d’affaires de Vivendi s’élève à 307 millions d’euros, contre 297 millions d’euros en 2024, en augmentation de 3,5 %. A taux de change et périmètre constants, il ... (https://www.businesswire.com/news/home/20260312940790/fr)

@@ -1,6 +1,6 @@
 # Quadient S.A. (QDT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 4,525
 - Devise : EUR
-- Capitalisation : 545,679,616
-- PER (prévu) : 8.633249
-- Cours / valeur comptable : 0.5675771
+- Capitalisation : 557,957,440
+- PER (prévu) : 8.8274975
+- Cours / valeur comptable : 0.58034766
 - Marge nette : -7.8%
 - Marge opérationnelle : 13.4%
 - ROE : -7.0%
 - Dette / capitaux propres (%) : 83.156
 - Liquidité générale : 1.169
-- Rendement du dividende (%) : 4.79
+- Rendement du dividende (%) : 4.58
 - Bêta : 0.901
 - Plus haut 52 sem. : 16.76
 - Plus bas 52 sem. : 10.42
@@ -56,6 +56,12 @@ Ratios calculés :
 | ROE | -7.0% | 6.0% | 6.4% | 1.3% |
 | Croissance du CA | -5.2% | 2.8% | -0.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-08 · The Telegraph · Parcel firms face fines for botched deliveries as ‘porch pirate’ thefts surge
@@ -65,12 +71,12 @@ Ratios calculés :
 
 - QUADIENT SA (QDT) Comparaison des Concurrents Déclarés ... : QUADIENT SA (QDT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/quadient-QDT/concurrents)
 - Quadient SA (PK) (NPACY) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · Quadient SA (PK) (NPACY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NPACY/concurrents)
-- Quadient S.A. (NPACF) Stock Competitors & Similar Stocks ...Quadient SA Peers & Key Competitors - GlobalDataTop 4 des co : Quadient S.A. (NPACF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Quadient SA's key competitors and market peers. (https://seekingalpha.com/symbol/NPACF/peers/comparison)
-- Quadient SA Peers & Key Competitors - GlobalData : Discover information and data insights on Quadient SA's key competitors and market peers. (https://www.globaldata.com/company-profile/quadient/competitors/)
+- Concurrents de quadient.com - Top sites comme quadient.com ... : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/quadient.com/competitors/)
+- Top 4 des concurrents de quadient.com et de ses alternatives : Découvrez la liste complète des concurrents de quadient.com et ses alternatives. Analysez gratuitement des sites web comme quadient.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs (https://fr.semrush.com/website/quadient.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - Quadient : Find below all documentation related to the Group’s financial publications and access the available resources by clicking on the corresponding links. At Quadient, we help companies build powerful connections with their customers. Because connections  (https://invest.quadient.com/en/financial-results)
-- Résultats financiers  Quadient Relations Investisseurs : Retrouvez l’ensemble des résultats du Groupe, par année, période et par type de document. (https://backendinv.quadient.com/fr/resultats-financiers)
+- Financial Results - Quadient : Quadient Financial Results Find below all documentation related to the Group’s financial publications and access the available resources by clicking on the corresponding links. (https://invest.quadient.com/en/financial-results)
+- Résultats financiers  Quadient Relations Investisseurs : Résultats financiers Retrouvez ci-dessous l’ensemble de la documentation relative aux publications financières du Groupe et accédez aux ressources disponibles en cliquant sur les liens correspondants. (https://backendinv.quadient.com/fr/resultats-financiers)
 - Comptes et résultats Quadient : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Quadient : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/quadient-FR0000120560-comptes.html)
-- Société QUADIENT S.A. : Chiffre d'affaires, statuts, extrait ... : QUADIENT S.A. à BAGNEUX (92220) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/quadient-sa-402103907)
+- Financial results  Quadient Relations Investisseurs : Find Quadient results by year, interim period, and by type of document. Watch our webcasts to review the presentation of the quarterly and annual results. (https://backendinv.quadient.com/en/financial-results)

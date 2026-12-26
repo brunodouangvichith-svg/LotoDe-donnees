@@ -1,6 +1,6 @@
 # Forvia SE (FRVIA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 103,434
 - Devise : EUR
-- Capitalisation : 1,640,251,904
-- PER (prévu) : 3.63731
-- Cours / valeur comptable : 0.80879796
+- Capitalisation : 1,689,944,576
+- PER (prévu) : 3.7475052
+- Cours / valeur comptable : 0.8333011
 - Marge nette : -8.7%
 - Marge opérationnelle : 5.3%
 - ROE : -25.7%
@@ -56,24 +56,30 @@ Ratios calculés :
 | ROE | -111.0% | -4.3% | 4.9% | -8.4% |
 | Croissance du CA | -2.4% | -19.7% | 10.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-26
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · How Tighter Margin Guidance Will Impact Forvia Stock Investors
 - 2026-12-22 · Investing.com · OEM sector outlook: sentiment and stock pick
 - 2026-12-17 · Simply Wall St. · What Forvia (ENXTPA:FRVIA) Holders Got Wrong Before The Slide
 - 2026-12-16 · Investing.com · Forvia lowers margin guidance on elevated German unit costs, shares tumble
 - 2026-12-09 · Investing.com · Deutsche Bank sees inflation, not volumes, driving auto earnings in 2027
-- 2026-12-02 · Simply Wall St. · Forvia (ENXTPA:FRVIA) Stock May Be A Bargain Despite Its €1.1b Debt Cut
 
 ## Recherche web : secteur et parts de marché
 
 - Forvia — Wikipédia : Forvia (anciennement Faurecia jusqu'en 2022) est un groupe français d'ingénierie et de production d' équipements automobiles. L’entreprise développe, fabrique et commercialise des équipements destinés aux constructeurs automobiles : sièges, systèmes  (https://fr.wikipedia.org/wiki/Forvia)
 - Top Forvia Competitors and Alternatives  Craft.co : Forvia's main competitors include Magna International, Adient, Marelli, Tenneco, Valeo and Lear Corporation. Compare Forvia to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/forvia/competitors)
-- Top Forvia Alternatives, Competitors - CB Insights : Forvia 's alternatives and competitors See how Forvia compares to similar products. Forvia 's top competitors include Noble Gas Systems, FICOSA, and Yutaka Giken. (https://www.cbinsights.com/company/faurecia/alternatives-competitors)
 - Forvia SE (FRVIA) Comparaison des Concurrents Déclarés ... : Forvia SE (FRVIA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/forvia-FRVIA/concurrents)
+- Top Forvia Alternatives, Competitors - CB Insights : Forvia 's alternatives and competitors See how Forvia compares to similar products. Forvia 's top competitors include Noble Gas Systems, FICOSA, and Yutaka Giken. (https://www.cbinsights.com/company/faurecia/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025  FORVIA : Feb 24, 2026 · Les résultats 2025 témoignent d'une amélioration continue des marges et d'un désendettement soutenu par une forte génération de cash-flow (Les chiffres présentés sont avant l'application de la norme IFRS 5, sauf indication contraire) C (https://www.forvia.com/fr/presse/resultats-annuels-2025)
 - Résultats financiers  FORVIA : Retrouvez l'ensemble de nos résultats financiers ainsi que nos documents de référence, publiés trimestriellement. (https://www.forvia.com/fr/investisseurs/investisseurs-et-analystes/resultats-financiers)
-- Comptes et résultats Forvia : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Forvia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/forvia-FR0000121147-comptes.html)
+- Comptes et résultats Forvia : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Forvia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/forvia-FR0000121147-comptes.html)
 - Résultats entreprise FORVIA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FORVIA FRVIA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFRVIA/)

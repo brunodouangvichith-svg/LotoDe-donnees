@@ -1,6 +1,6 @@
 # Pharming Group N.V. (PHARM.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 407
 - Devise : EUR
-- Capitalisation : 743,170,304
-- PER (12 mois) : 35.0
-- PER (prévu) : 43.640064
-- Cours / valeur comptable : 2.768993
+- Capitalisation : 732,907,520
+- PER (12 mois) : 34.51667
+- PER (prévu) : 43.037422
+- Cours / valeur comptable : 2.7307546
 - Marge nette : 6.3%
 - Marge opérationnelle : 12.8%
 - ROE : 8.7%
@@ -57,18 +57,35 @@ Ratios calculés :
 | ROE | 1.0% | -5.4% | -4.8% | 6.7% |
 | Croissance du CA | 26.6% | 21.1% | 19.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 118 | 90 | 72 | 106 |
+| Résultat opérationnel | 28 | -0 | -5 | 2 |
+| Résultat net | 22 | 2 | -5 | 5 |
+| Croissance du CA sur un an | 20.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-27
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Stocktwits · Pharming Faces Near-Term Revenue Risks Over Ruconest Production Issues, Says H.C. Wainwright, But Analyst Keeps ‘Buy’ Rating
 - 2026-12-12 · Simply Wall St. · Pharming Group (ENXTAM:PHARM) Stock Looks Overvalued Following Its 37% Five Year Run
 - 2026-12-01 · InvestorsHub · Pharming Shares Rise 6% Following Phase II Leniolisib Trial Results as Company Plans Phase III Study
 - 2026-12-01 · Benzinga · Pharming Touts Positive Data from Leniolisib Study in Rare Immune Deficiency
 - 2026-11-25 · MT Newswires · Sector Update: Healthcare Stocks Fall Late Afternoon
-- 2026-11-25 · MT Newswires · Sector Update: Healthcare Stocks Mixed Wednesday Afternoon
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Pharming Group N.V. (PHAR) Stock Competitors & Similar Stocks ...Pharming Group N V Competitors: Market Share & Financia : Pharming Group N.V. (PHAR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · Pharming Group N V's Competitiveness A competitive positioning analysis (https://seekingalpha.com/symbol/PHAR/peers/comparison)
+- Pharming Group N V Competitors: Market Share & Financial ... : 3 days ago · Pharming Group N V's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Pharming Group N V (PHAR) against its publicly traded competitors: sales growth, net income, profitability, valuation and market  (https://csimarket.com/stocks/PHAR-Competitors)
+- Pharming Group NV (PHARM) Comparaison des Concurrents ... : Pharming Group NV (PHARM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/pharming-group-nv-PHARM/concurrents)
+- Pharming Group NV (PHAR) Comparaison des Concurrents Déclarés ... : Pharming Group NV (PHAR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/PHAR/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Documents & Reports  Investor Materials  Pharming : Download Pharming financial documents including Annual Reports, quarterly results, presentations, press releases, and transcripts. (https://www.pharming.com/investors/investor-materials/financial-documents-reports)
+- Comptes et résultats Pharming Group : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés U.S. GAAP de Pharming Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/pharming-group-NL0010391025-comptes.html)
+- Pharming Annual Report 2025 : Pharming Group’s 2025 Annual Report highlights growth, pipeline progress and patient impact as we advance our ambition to become a leading rare disease company. (https://annualreport.pharming.com/)
+- Investors  Pharming : Pharming is a global rare disease company with approved therapies and an advancing focused pipeline grounded in strong science and clear unmet need. We strengthen our commercial portfolio, invest with discipline, and allocate capital deliberately to  (https://www.pharming.com/investors)

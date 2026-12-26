@@ -1,6 +1,6 @@
 # Catering International & Services Société Anonyme (ALCIS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 15,903
 - Devise : EUR
-- Capitalisation : 138,285,136
-- PER (12 mois) : 12.291667
-- PER (prévu) : 9.888268
-- Cours / valeur comptable : 1.8572929
+- Capitalisation : 142,191,488
+- PER (12 mois) : 12.638889
+- PER (prévu) : 10.167599
+- Cours / valeur comptable : 1.9097588
 - Marge nette : 2.2%
 - Marge opérationnelle : 6.4%
 - ROE : 18.0%
 - Dette / capitaux propres (%) : 40.137
 - Liquidité générale : 1.394
-- Rendement du dividende (%) : 1.91
+- Rendement du dividende (%) : 1.65
 - Bêta : 0.591
 - Plus haut 52 sem. : 22.9
 - Plus bas 52 sem. : 12.25
@@ -57,18 +57,28 @@ Ratios calculés :
 | ROE | 12.9% | 7.5% | 5.0% | 14.1% |
 | Croissance du CA | 15.7% | 29.6% | 0.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Catering International & Services : chiffre d'affaires et bilans : Dec 11, 2026 · Catering International & Services : société hôtelière, 31,7 M€ de chiffre d'affaires en 2025, rentable (1,27 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/catering-international-services-384621215)
+- Catering International & Services Société Anonyme : Nous avons identifié les entreprises suivantes comme étant similaires à Catering International & Services Société Anonyme car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissance et d (https://fr.investing.com/pro/DB:8WG/explorer/beta)
+- Catering International Services Stock (ALCIS) - Quote ...Catering International Services: Shareholders Board Members ... : Catering International Services (CIS) specializes in food services, accommodation and logistics in hostile environments. The group prepares and distributes meals, houses its personnel and maintains its equipment, supplies sites with food products, an (https://www.marketscreener.com/quote/stock/CATERING-INTERNATIONAL-SE-5378/)
+- Catering International Services: Shareholders Board Members ... : Feb 4, 1992 · Catering International Services (CIS) specializes in food services, accommodation and logistics in hostile environments. The group prepares and distributes meals, houses its personnel and maintains its equipment, supplies sites with foo (https://www.marketscreener.com/quote/stock/CATERING-INTERNATIONAL-SE-5378/company/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Catering International & Services Société Anonyme publie ses résultats pour l'exercice clos le 31 décembre 2025  Zonebou : April 14, 2026 - Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 489,2 millions d'euros, contre 422,8 millions d'euros un an… 
+- Données financières Catering International & Services Société Anonyme (ALCIS.PA) : Le chiffre d'affaires 2025 de la société Catering International & Services Société Anonyme est de 489.2 M (EUR), en augmentation de 15.69%. 
+- Société CATERING INTERNATIONAL & SERVICES à MARSEILLE (13008). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extr : Performance de l'entreprise: Chiffre d'affaires 0 26192000,00 -100 % · Résultats net 0 3424000,00 -100 % · Marge brute 278490000,00 4239000,00 6470 % 
+- Catering International Services : comptes, chiffre d'affaires, résultat net et bilan : November 6, 2026 - En 2025, Catering International Services a publié un chiffre d'affaires consolidé de 489 M€, contre 423 M€ en 2024 (+15,7 %). 

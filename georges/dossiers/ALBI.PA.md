@@ -1,6 +1,6 @@
 # Gascogne SA (ALBI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -35,7 +35,6 @@ Gascogne SA, together with its subsidiaries, engages in the wood and paper packa
 | EBITDA | 17 | 30 | 38 | 58 |
 | Résultat net | -10 | -1 | 10 | 23 |
 | Total actif | 651 | 648 | 532 | 467 |
-| Actif courant | 261 | n/d | n/d | n/d |
 | Passif courant | 199 | 177 | 167 | 184 |
 | Capitaux propres | 205 | 214 | 193 | 185 |
 | Dette brute | 254 | 254 | 179 | 133 |
@@ -55,17 +54,24 @@ Ratios calculés :
 | ROE | -5.0% | -0.3% | 5.0% | 12.2% |
 | Croissance du CA | 2.2% | -4.9% | -10.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Groupe Gascogne — Wikipédia : Groupe Gascogne Cet article est une concernant une . Vous pouvez partager vos connaissances en l’améliorant (). Une page sur une entreprise étant sujette à controverse, n’oubliez pas d’indiquer dans l’article les critères qui le rendent . (https://fr.wikipedia.org/wiki/Groupe_Gascogne)
+- Gascogne SA, G5O:DUS profile - FT.com - Financial Times : 3 days ago · Gascogne SA (G5O:DUS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=G5O:DUS)
+- Gascogne: Shareholders Board Members Managers and Company ... : Dec 31, 2025 · Gascogne: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: ALBI  Euronext Paris (https://www.marketscreener.com/quote/stock/GASCOGNE-5140/company/)
+- Profile - Gascogne Groupe : In 1925, foresters in Landes, southwestern France, created Papeteries de Gascogne to ensure a market for their maritime pine production and promote sustainable forest management (maintenance and reforestation). As a pioneer in forest certification an (https://www.groupe-gascogne.com/en/the-gascogne-group/profil/)
 
 ## Recherche web : résultats et perspectives
 

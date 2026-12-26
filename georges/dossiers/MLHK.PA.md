@@ -1,6 +1,6 @@
 # H&K AG (MLHK.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Germany
 - Effectif : 1,383
 - Devise : EUR
-- Capitalisation : 958,035,200
-- PER (12 mois) : 14.0625
-- Cours / valeur comptable : 4.6185427
+- Capitalisation : 940,293,760
+- PER (12 mois) : 13.802084
+- Cours / valeur comptable : 4.533014
 - Marge nette : 13.4%
 - Marge opérationnelle : 17.9%
 - ROE : 36.9%
 - Dette / capitaux propres (%) : 54.967
 - Liquidité générale : 2.201
-- Rendement du dividende (%) : 0.22
+- Rendement du dividende (%) : 0.23
 - Bêta : 0.276
 - Plus haut 52 sem. : 46.8
 - Plus bas 52 sem. : 24.5
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | 23.2% | 23.6% | 27.5% | 72.0% |
 | Croissance du CA | 14.4% | 13.9% | -1.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 132 | 136 | 128 | 114 |
+| Résultat opérationnel | n/d | 30 | 28 | 10 |
+| Résultat net | n/d | 21 | 20 | 14 |
+| Croissance du CA sur un an | 33.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · H&K (ENXTPA:MLHK) Stock May Be Undervalued Based On Earnings
@@ -65,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Overview  Heckler & KochH&K AG, MLHK:EMA profile - FT.com - Financial TimesProfil société H & K AG, activité, actionnair : Overview Investor Relations of H&K AG Welcome to the Investor Relations section of H&K AG. Here you will find information on our key figures & company development, announcements and more. It is our goal that our publicly traded securities are appropr (https://www.heckler-koch.com/en/Investor+Relations/Overview)
+- Profil société H & K AG, activité, actionnaires et dirigeants ...Heckler & Koch AG : Segments d'activités et Répartition : Consultez le profil de la société H & K AG. Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques boursières de la valeur. Comprendre l'activité et la répartition du chiffre d'affai (https://www.boursier.com/actions/societe/profil/h-k-ag-DE000A11Q133,FR.html)
+- Heckler & Koch AG : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Heckler & Koch AG (MLHK). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/HECKLER-KOCH-AG-23171142/finances-segments/)
+- Heckler & Koch AG : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Heckler & Koch AG (MLHKF). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/HECKLER-KOCH-AG-190759351/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Heckler & Koch AG : chiffre d'affaires ... : Nov 23, 2026 · Retrouvez les comptes consolidés IFRS d'Heckler & Koch AG : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hk-DE000A11Q133-comptes.html)
+- H&K AG : chiffre d'affaires en hausse de 47 % au S1 2026, l ... : Jul 30, 2026 · Le groupe allemand H&K AG a enregistré une croissance significative au premier semestre 2026, portée par une demande soutenue et une meilleure utilisation de ses capacités de production. Sur la base de ces résultats préliminaires, le g (https://www.ideal-investisseur.fr/actions-b/hk-ag-chiffre-daffaires-en-hausse-de-47-au-s1-2026-lebitda-plus-que-double/23454.html)
+- H&K AG: Significant growth in revenue, total operating ... : Jul 30, 2026 · Les chiffres du rapport First half 2026 H&K AG annonce une croissance significative du chiffre d'affaires, de la performance opérationnelle totale et de l'EBITDA au premier semestre 2026, avec une révision à la hausse des prévisions an (https://noblablafinance.com/fr/companies/heckler-koch/publications/2026-07-30-h-et-k-ag-significant-growth-in-revenue-total-operating-perf-008601-20260730)
+- Financial Statements & Quarterly Reports  Heckler & Koch : Financial publications of H&K AG Overview Press and Ad-Hoc Releases Financial Statements & Quarterly Reports Key Figures & Development Annual General Meeting Capital Increase 2023 (https://www.heckler-koch.com/en/Investor+Relations/Financial+Statements+-+Quarterly+Reports)

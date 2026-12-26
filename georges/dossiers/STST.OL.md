@@ -1,6 +1,6 @@
 # Stainless Tankers ASA (STST.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,12 +8,12 @@
 - Industrie : Marine Shipping
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 612,900,032
-- PER (12 mois) : 34.135338
-- PER (prévu) : 16.449276
+- Capitalisation : 599,400,000
+- PER (12 mois) : 33.383457
+- PER (prévu) : 16.086958
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
-- Rendement du dividende (%) : 11.32
+- Rendement du dividende (%) : 11.47
 - Plus haut 52 sem. : 47.9
 - Plus bas 52 sem. : 36.3
 
@@ -50,20 +50,26 @@ Ratios calculés :
 | ROE | 13.4% | 21.9% | 9.3% |
 | Croissance du CA | -40.6% | 108.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 10 | 12 | 8 | 8 |
+| Résultat opérationnel | 1 | 4 | 1 | -0 |
+| Résultat net | 0 | 2 | -0 | -1 |
+| Croissance du CA sur un an | -6.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Stainless Tankers ASA: Sector Comparison (Deep Sea Freight ... : May 6, 2026 · Sector consensus Stainless Tankers ASA Equities STST NO0012780958 Marine Freight & Logistics ... Summary Quotes (https://www.marketscreener.com/quote/stock/STAINLESS-TANKERS-ASA-153948207/sector-consensus/)
-- Stainless Tankers ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Stainless Tankers ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles STST: (https://www.zonebourse.com/cours/action/STAINLESS-TANKERS-ASA-153948207/secteur-notations/)
-- Top Stainless Tankers Alternatives, Competitors - CB Insights : Stainless Tankers 's top competitors include IC Technologies, Wila, and Nordic Tankers. IC Technologies is a technology development company that specializes in cryogenic liquid storage and transportation solutions within the energy sector. The compan (https://www.cbinsights.com/company/stainless-tankers/alternatives-competitors)
-- Stainless Tankers ASA : Performances sectorielles - Fret en ... : Comparaison sectorielle Stainless Tankers ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles STST: (https://www.zonebourse.com/cours/action/STAINLESS-TANKERS-ASA-153948207/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations – Stainless Tankers ASA : May 25, 2026 · 26 Apr 2024 – Stainless Tankers ASA – Annual Report 2023 26 Feb 2024 – Updated key information relating to proposed cash dividend 22 Feb 2024 – Ex. dividend of USD 0.225 per share today 21 Feb 2024 – Minutes of extraordinary general me (https://stainlesstankers.com/investor-relations/)
-- Stainless Tankers ASA - Consolidated Financial Statements 31 : The interim consolidated financial statements comprise the financial statements of Stainless Tankers ASA and its subsidiaries as at 31 December 2024. All intra-group balances, transactions, unrealised gains and losses resulting from intra-group trans (https://stainlesstankers.com/wp-content/uploads/2025/02/Stainless-Tankers-ASA-Consolidated-Financial-Statements-31.12.2024.pdf)
+- Investor Relations – Stainless Tankers ASA : May 25, 2026 · 11 Dec 2026 – Stainless Tankers ASA announces key terms for divestment of two chemical tankers 23 Nov 2026 – Updated key information relating to cash dividend 16 Nov 2026 – Ex. dividend of USD 0.135 per share today 12 Nov 2026 – Key in (https://stainlesstankers.com/investor-relations/)
 - Stainless Tankers ASA 2026 filings — annual reports ... : All 52 regulatory filings released by Stainless Tankers ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/stainless-tankers-asa/2026/)
+- Stainless Tankers ASA - Consolidated Financial Statements 31 : The interim consolidated financial statements comprise the financial statements of Stainless Tankers ASA and its subsidiaries as at 31 December 2024. All intra-group balances, transactions, unrealised gains and losses resulting from intra-group trans (https://stainlesstankers.com/wp-content/uploads/2025/02/Stainless-Tankers-ASA-Consolidated-Financial-Statements-31.12.2024.pdf)
 - STST - Stainless Tankers ASA Earnings Reports, Summaries ... : Oct 28, 2026 · Explore Stainless Tankers ASA (STST:XOSL) earnings reports, earnings call transcripts, and AI-powered earnings summaries. Review company results, performance trends, and strategic updates. (https://www.morningstar.com/stocks/xosl/stst/earnings)

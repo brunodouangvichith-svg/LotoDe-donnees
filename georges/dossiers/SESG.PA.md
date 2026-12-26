@@ -1,6 +1,6 @@
 # SES S.A. (SESG.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,13 +9,13 @@
 - Pays : Luxembourg
 - Effectif : 3,830
 - Devise : EUR
-- Capitalisation : 1,985,655,296
-- PER (prévu) : -33.15886
-- Cours / valeur comptable : 1.0556157
+- Capitalisation : 2,031,246,336
+- PER (prévu) : -33.920193
+- Cours / valeur comptable : 1.0798528
 - Marge nette : -6.6%
 - Marge opérationnelle : 7.3%
 - Dette / capitaux propres (%) : 262.963
-- Rendement du dividende (%) : 10.77
+- Rendement du dividende (%) : 10.02
 - Bêta : 0.916
 - Plus haut 52 sem. : 9.89
 - Plus bas 52 sem. : 3.53
@@ -54,6 +54,16 @@ Ratios calculés :
 | ROE | -3.6% | 0.4% | -24.5% | -0.6% |
 | Croissance du CA | 31.3% | -1.4% | 4.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 06/2025 | 03/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 755 | 847 | 469 | 509 |
+| Résultat opérationnel | 28 | 98 | 70 | 77 |
+| Résultat net | -160 | -16 | -15 | 29 |
+
+Prochaine publication de résultats : 2027-03-01
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-08 · Simply Wall St. · Is SES (ENXTPA:SESG) Priced Right Relative To Its Sales?
@@ -64,14 +74,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- SES (company) - Wikipedia : SES (company) ... SES S.A. is a Luxembourgish communications satellite operator supplying video and data connectivity worldwide to broadcasters, content and internet service providers, mobile and fixed network operators, governments and institutions. (https://en.wikipedia.org/wiki/SES_(company))
 - SES SA (SESG) Comparaison des Concurrents Déclarés ... : SES SA (SESG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ses-SESG/concurrents)
-- SES SA Peers & Key Competitors - GlobalData : Discover information and data insights on SES SA's key competitors and market peers. (https://www.globaldata.com/company-profile/ses-sa/competitors/)
-- SES Sa : chiffres clés, résultats et profil de la société ... : Le groupe sert les opérateurs télécoms, les diffuseurs, les gouvernements, les compagnies aériennes, le secteur maritime et les fournisseurs de services numériques. L’acquisition d’Intelsat, finalisée en juillet 2025, a fortement élargi son périmètre (https://www.abcbourse.com/analyses/chiffres/SESGp)
+- SES SA Peers & Key Competitors - GlobalData : SES SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/ses-sa/competitors/)
+- SES Sa : secteur d’activité, comparables et performances ...SES Sa : chiffres clés, résultats et profil de la société .. : SES Sa et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum SES Sa fait partie du secteur Équipements de télécommunications, qui regroupe 16 sociétés cotées suivies par ABC Bourse. E (https://www.abcbourse.com/marches/secteur/SESGp)
+- SES Sa : chiffres clés, résultats et profil de la société ... : SES Sa est une société du secteur Communication Médias Multimédias, cotée sur la place de Bourse du Luxembourg. Sur l'exercice 2025, elle a réalisé un chiffre d'affaires de 2 627 M€ et un résultat net de -94 M€. Dernier dividende (2026) : 0,25 € par  (https://www.abcbourse.com/analyses/chiffres/SESGp)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats SES : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de SES : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ses-LU0088087324-comptes.html)
-- SES Sa : chiffres clés, résultats et profil de la société ... : Retrouvez les chiffres clés SES Sa et l’analyse financière de la société : résultats, bilan, compte de résultat et principaux ratios pour évaluer la performance et la solidité du groupe. (https://www.abcbourse.com/analyses/chiffres/SESGp)
-- Résultats entreprise SES, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SES SESG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSESG/)
-- SES Full Year 2024 Results  SES : Feb 26, 2025 · Luxembourg, 26 February 2025 -- SES S.A. announces financial results for the year ended 31 December 2024 with solid operational and financial performance leading to revenue at the top end of the financial outlook and Adjusted EBITDA ex (https://www.ses.com/press-release/ses-full-year-2024-results)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

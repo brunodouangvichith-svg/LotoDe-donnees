@@ -1,6 +1,6 @@
 # Kaldvik AS (KLDVK.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Iceland
 - Effectif : 204
 - Devise : NOK
-- Capitalisation : 174,999,056
-- PER (prévu) : 0.6516291
-- Cours / valeur comptable : 0.07464899
+- Capitalisation : 173,316,384
+- PER (prévu) : 0.6453634
+- Cours / valeur comptable : 0.07393122
 - Marge nette : -59.2%
 - Marge opérationnelle : -50.5%
 - ROE : -26.4%
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | -14.3% | -11.4% | 2.0% | -2.6% |
 | Croissance du CA | 9.9% | 226.8% | -52.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 26 | 11 | 48 | 10 |
+| Résultat opérationnel | -13 | -4 | -13 | -5 |
+| Résultat net | -19 | -9 | -14 | -11 |
+| Croissance du CA sur un an | 229.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-02 · GuruFocus.com · Kaldvik AS (FRA:4YYA) (Q2 2026) Earnings Call Highlights: Strategic Review Yields Plan for ...
@@ -63,8 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- KALDVIK  NO0010884794  Euronext exchange Live quotes : 3 days ago · Stock KALDVIK AS Common Stock NO0010884794 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NO0010884794-MERK)
+- Kaldvik AS (OSL:KLDVK) Revenue - Stock Analysis : 4 days ago · Kaldvik AS had revenue of 11.34M EUR in the quarter ending June 30, 2026, with 42.89% growth. This brings the company's total for the last twelve months to 105.96M, down 16.92% year-over-year. (https://stockanalysis.com/quote/osl/KLDVK/revenue/)
+- Kaldvik AS, KLDVK:OSL profile - FT.com - Financial Times : 4 days ago · Kaldvik AS (KLDVK:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=KLDVK:OSL)
+- Kaldvik AS (KLDVK.IC) Stock Price, News, Quote & History ... : Find the latest Kaldvik AS (KLDVK.IC) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/KLDVK.IC/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kaldvik AS 2026 filings — annual reports & disclosures : All 112 regulatory filings released by Kaldvik AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ice-fish-farm/2026/)
+- Kaldvik AS (OSL:KLDVK) Financials Overview - Stock Analysis : Dec 16, 2026 · Financials overview for Kaldvik AS (OSL:KLDVK) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KLDVK/financials/)
+- Kaldvik AS (OSL:KLDVK) Revenue - Stock Analysis : 4 days ago · Kaldvik AS had revenue of 11.34M EUR in the quarter ending June 30, 2026, with 42.89% growth. This brings the company's total for the last twelve months to 105.96M, down 16.92% year-over-year. (https://stockanalysis.com/quote/osl/KLDVK/revenue/)
+- Kaldvik AS Investor Relations — Annual Reports & Filings ... : Kaldvik AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ice-fish-farm/)

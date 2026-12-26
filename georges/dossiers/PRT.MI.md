@@ -1,6 +1,6 @@
 # Esprinet S.p.A. (PRT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 1,800
 - Devise : EUR
-- Capitalisation : 285,036,032
-- PER (12 mois) : 12.532608
-- PER (prévu) : 9.404568
-- Cours / valeur comptable : 0.77010417
+- Capitalisation : 290,227,488
+- PER (12 mois) : 12.760869
+- PER (prévu) : 9.575856
+- Cours / valeur comptable : 0.78413033
 - Marge nette : 0.5%
 - Marge opérationnelle : 1.2%
 - ROE : 5.9%
 - Dette / capitaux propres (%) : 165.199
 - Liquidité générale : 1.279
-- Rendement du dividende (%) : 6.02
+- Rendement du dividende (%) : 5.96
 - Bêta : 1.212
 - Plus haut 52 sem. : 8.58
 - Plus bas 52 sem. : 4.405
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | 5.2% | 5.5% | -3.2% | 11.6% |
 | Croissance du CA | 3.6% | 3.9% | -14.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 12/2025 | 09/2025 | 06/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,101 | 1,399 | 962 | 969 |
+| Résultat opérationnel | 11 | 27 | 7 | 8 |
+| Résultat net | 3 | 14 | 3 | 3 |
+| Croissance du CA sur un an | 14.5% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-01 · Simply Wall St. · Discovering Opportunities: Patria Bank And 2 Other European Penny Stocks
@@ -67,13 +76,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Esprinet S.p.A ... : Voir les performances de Esprinet S.p.A en avril 2025, analyser l'état des actions et la situation financière de Esprinet S.p.A, découvrir les principaux concurrents de Esprinet S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/esprinet.com/)
-- Esprinet (PRT) Publicly Disclosed Competitors Comparison  ADVFN : 4 days ago · Esprinet (PRT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/PRT/competitors)
+- Esprinet (PRT) Publicly Disclosed Competitors Comparison  ADVFN : 2 days ago · Esprinet (PRT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/PRT/competitors)
 - Esprinet S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Esprinet S.p.A. Matériel informatique - Autres (Technologie) - Performances sectorielles EP4A:FRA (https://www.zonebourse.com/cours/action/ESPRINET-S-P-A-45031883/secteur-notations/)
-- Investors - EsprinetEsprinet (0NFS) Comparaison des Concurrents Déclarés ...Esprinet S.p.A. : Performances sectorielles  : Sep 30, 2026 · Referring to the transmission of the Regualted Information, Esprinet uses the eMarket SDIR circuit, managed by Teleborsa S.r.l., headquartered in Piazza di Priscilla n. 4, Roma (Italy). Esprinet (0NFS) comparaison des indicateurs - com (https://www.esprinet.com/en/investors/)
+- Esprinet S.p.A. : Comparaison Sectorielle (Matériel ... : Comparaison sectorielle Esprinet S.p.A. Matériel informatique - Autres (Technologie) - Performances sectorielles EP4A:FRA (https://www.zonebourse.com/cours/action/ESPRINET-S-P-A-45031883/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - EsprinetAnnual Integrated Report - statics.esprinet.comInvestors - EsprinetEsprinet GroupRésultats a : Nov 12, 2026 · Financial Results: company information for investors. Find out more on our website. Esprinet S.p.A. (hereinafter also “Esprinet” or the “Parent Company") and its subsidiaries (collectively the “Esprinet Group” or the “Group") operate i (https://www.esprinet.com/en/investors/financial-results/)
+- Financial Results - EsprinetAnnual Integrated Report - statics.esprinet.comEsprinet GroupInvestors - EsprinetRésultats a : Nov 12, 2026 · Financial Results: company information for investors. Find out more on our website. Esprinet S.p.A. (hereinafter also “Esprinet” or the “Parent Company") and its subsidiaries (collectively the “Esprinet Group” or the “Group") operate i (https://www.esprinet.com/en/investors/financial-results/)
 - Annual Integrated Report - statics.esprinet.com : Esprinet S.p.A. (hereinafter also “Esprinet” or the “Parent Company") and its subsidiaries (collectively the “Esprinet Group” or the “Group") operate in Italy, Spain and Portugal. (https://statics.esprinet.com/prod/2026/04/Esprinet-Group-2025-Annual-integrated-Report_Grafico.pdf)
-- Investors - EsprinetEsprinet GroupRésultats annuels 2025 d’Esprinet : croissance de 5% éclipsée ...Esprinet - Annual Rep : Sep 30, 2026 · Referring to the transmission of the Regualted Information, Esprinet uses the eMarket SDIR circuit, managed by Teleborsa S.r.l., headquartered in Piazza di Priscilla n. 4, Roma (Italy). Sales, which grew by 4% compared to the previous  (https://www.esprinet.com/en/investors/)
-- Résultats annuels 2025 d’Esprinet : croissance de 5% éclipsée ... : Mar 13, 2026 · Les résultats annuels d’Esprinet ont démontré une résilience dans les indicateurs opérationnels de base même si la performance trimestrielle a déçu. L’aperçu suivant capture les principaux... (https://fr.investing.com/news/company-news/resultats-annuels-2025-desprinet--croissance-de-5-eclipsee-par-t4-93CH-3315391)
+- Esprinet Group : Annual Integrated Report year 2025(*) (*) this document constitutes a copy, in Pdf format, of the Annual Integrated Report of Esprinet S.p.A. as at 31 December 2025 and does not constitute the document in ESEF format required by the ESEF Technical St (https://statics.esprinet.com/prod/2026/03/Esprinet-Group-2025-Annual-integrated-Report.pdf)
+- Investors - EsprinetRésultats annuels 2025 d’Esprinet : croissance de 5% éclipsée ...Esprinet Investor Relations — Annua : Sep 30, 2026 · Investors: company information for investors. Find out more on our website. Mar 13, 2026 · Le compte de résultat détaillé révèle la dynamique de performance sur les périodes de reporting. Les frais généraux et administratifs ont augmen (https://www.esprinet.com/en/investors/)

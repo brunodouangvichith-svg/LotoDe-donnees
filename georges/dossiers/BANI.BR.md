@@ -1,6 +1,6 @@
 # Banimmo SA (BANI.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 2
 - Devise : EUR
-- Capitalisation : 32,174,782
-- PER (12 mois) : 3.5749998
-- PER (prévu) : 57.199997
-- Cours / valeur comptable : 0.42661098
+- Capitalisation : 32,399,782
+- PER (12 mois) : 3.6000001
+- PER (prévu) : 57.600002
+- Cours / valeur comptable : 0.42959428
 - Marge nette : 16.4%
 - Marge opérationnelle : 36.4%
 - ROE : 14.1%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.069
 - Plus haut 52 sem. : 3.18
-- Plus bas 52 sem. : 2.62
+- Plus bas 52 sem. : 2.66
 
 ## Activité (Yahoo Finance)
 
@@ -56,14 +56,18 @@ Ratios calculés :
 | ROE | 1.2% | 3.4% | -10.4% | 4.6% |
 | Croissance du CA | 2.4% | 26.2% | 19.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

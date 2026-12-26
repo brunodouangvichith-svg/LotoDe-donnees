@@ -1,6 +1,6 @@
 # Newtree S.A. (NEWT.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -45,20 +45,24 @@ Ratios calculés :
 |---|---|---|
 | ROE | -10.9% | -2.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Newtree SA, NEWT:EMB profile - FT.com - Financial Times : 4 days ago · NewTree SA is a Belgium-based company active in the food processing sector. It is engaged in the production of chocolate bars and sandwich spread made from fruit and plant natural extracts. (https://markets.ft.com/data/equities/tearsheet/profile?s=NEWT:EMB)
-- Newtree SA, NEWT:EMB summary - FT.com - Financial Times : 1 day ago · Latest Newtree SA (NEWT:EMB) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=NEWT:EMB)
-- NEWTREE  BE0003832491  Euronext exchange Live quotes : Stock NEWTREE Common Stock BE0003832491 MLXB Euronext Access Brussels Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/BE0003832491-MLXB)
-- Investors - Newtree : As a company listed on the Free Market, Newtree has introduced key corporate governance principles. Thanks to the strength of our management, our dedicated Board of Directors and passionate employees, Newtree is able to progress towards its goal: eff (https://www.newtree.com/en/investors/)
+- Newtree SA, NEWT:EMB profile - FT.com - Financial Times : 4 days ago · Newtree SA (NEWT:EMB) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NEWT:EMB)
+- Investors - Newtree : Corporate Governance En tant que société cotée sur le marché libre, NEWTREE a mis en place des principes clés de gouvernance d’entreprise. Grâce à la solidité de sa gestion, à son conseil d’administration dévoué et à ses employés passionnés, NEWTREE  (https://www.newtree.com/en/investors/)
+- Newtree SA, NEWT:EMB summary - FT.com - Financial Times : 4 days ago · Latest Newtree SA (NEWT:EMB) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=NEWT:EMB)
+- NewTree SA : Performances sectorielles - Industrie ... : Comparaison sectorielle NewTree SA Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles NEWT:EBR (https://www.zonebourse.com/cours/action/NEWTREE-SA-6122/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels - newTree.org : Dans les rapports annuels (en allemand), vous trouverez des informations de fond sur les projets, les résultats obtenus ainsi que l’impact de votre don. Pour toute question concernant les rapports annuels ou les comptes annuels, nous nous tenons volo (https://newtree.org/fr/rapports-annuels/)
-- Nos Comptes Annuels - Newtree : Nous avons le plaisir de partager avec vous nos comptes annuels des années précédentes. Les documents sont disponibles ici. (https://www.newtree.com/investor/comptes-annuels/)
 - Comptes et résultats Newtree : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Newtree : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/newtree-BE0003832491-comptes.html)
-- Investors - Newtree : Thanks to the strength of our management, our dedicated Board of Directors and passionate employees, Newtree is able to progress towards its goal: efficiency and brand growth. (https://www.newtree.com/en/investors/)
+- Rapports annuels - newTree.org : Dans nos rapports annuels, nous montrons comment nous utilisons les dons, quels effets nos programmes produisent et comment nous contribuons à des changements durables au Sahel. Découvrez-en davantage sur notre financement, nos résultats et nos progr (https://newtree.org/fr/rapports-annuels/)
+- Nos Comptes Annuels - Newtree : Nous avons le plaisir de partager avec vous nos comptes annuels des années précédentes. Comptes annuels 2018 Les documents sont disponibles ici. Comptes Annuels 2017 Les documents sont disponibles ici. Comptes annuels 2016 Les documents sont disponib (https://www.newtree.com/investor/comptes-annuels/)
+- Rapport annuel - newTree.org : Rapport annuel 2025 Notre approche globale de solutions ouvre des perspectives L’année dernière, newTree a soutenu le travail des programmes au Burkina Faso et au Bénin à hauteur... (https://newtree.org/fr/catégorie/rapport-annuel/)

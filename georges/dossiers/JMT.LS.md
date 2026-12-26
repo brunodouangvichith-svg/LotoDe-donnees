@@ -1,6 +1,6 @@
 # Jerónimo Martins, SGPS, S.A. (JMT.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Portugal
 - Effectif : 124,800
 - Devise : EUR
-- Capitalisation : 11,946,534,912
-- PER (12 mois) : 20.663044
-- PER (prévu) : 15.025055
-- Cours / valeur comptable : 3.6508548
+- Capitalisation : 12,153,918,464
+- PER (12 mois) : 18.960785
+- PER (prévu) : 14.952837
+- Cours / valeur comptable : 3.7936447
 - Marge nette : 1.5%
 - Marge opérationnelle : 3.5%
 - ROE : 17.2%
 - Dette / capitaux propres (%) : 172.989
 - Liquidité générale : 0.636
-- Rendement du dividende (%) : 3.53
+- Rendement du dividende (%) : 3.36
 - Bêta : 0.444
 - Plus haut 52 sem. : 22.68
 - Plus bas 52 sem. : 16.11
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 19.6% | 19.9% | 26.9% | 25.3% |
 | Croissance du CA | 7.6% | 9.3% | 20.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 9,533 | 9,378 | 8,904 | 9,457 |
+| Résultat opérationnel | n/d | 298 | 265 | 322 |
+| Résultat net | n/d | 141 | n/d | n/d |
+| Croissance du CA sur un an | 4.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-17
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-28 · Simply Wall St. · Ahold Delhaize Stock And Eurozone Retailers Built For Budget Conscious Shoppers
@@ -70,4 +81,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Results  Investors  Jerónimo Martins : Financial Results In this section you will find all the information on the Jerónimo Martins Group’s financial results. (https://www.jeronimomartins.com/en/investors/financial-results/)
+- Comptes et résultats Jeronimo Martins : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Jeronimo Martins : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/j-martins-sgps-PTJMT0AE0001-comptes.html)
+- Jeronimo Martins SGPS SA Financial Statements 2016-2026 ... : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for Jeronimo Martins SGPS SA (JRONY). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/JRONY/jeronimo-martins-sgps-sa/financial-statements)
+- Jerónimo Martins, SGPS, S.A. publie ses résultats annuels ... : Mar 18, 2026 · Jerónimo Martins, SGPS, S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d ... (https://www.zonebourse.com/actualite-bourse/jer-nimo-martins-sgps-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed9d18ff52c)

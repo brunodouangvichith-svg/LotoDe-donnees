@@ -1,6 +1,6 @@
 # d'Amico International Shipping S.A. (DIS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Luxembourg
 - Effectif : 618
 - Devise : EUR
-- Capitalisation : 967,645,696
-- PER (12 mois) : 8.463542
-- PER (prévu) : 7.9035306
-- Cours / valeur comptable : 1.2856039
+- Capitalisation : 967,050,240
+- PER (12 mois) : 8.458333
+- PER (prévu) : 7.898667
+- Cours / valeur comptable : 1.2848127
 - Marge nette : 37.2%
 - Marge opérationnelle : 38.6%
 - ROE : 16.5%
 - Dette / capitaux propres (%) : 24.883
 - Liquidité générale : 3.284
-- Rendement du dividende (%) : 8.05
+- Rendement du dividende (%) : 7.53
 - Bêta : 0.547
 - Plus haut 52 sem. : 9.45
 - Plus bas 52 sem. : 4.812
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | 11.5% | 25.7% | 31.1% | 28.2% |
 | Croissance du CA | n/d | n/d | 12.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 85 | n/d | n/d | n/d |
+| Résultat opérationnel | 28 | 49 | 29 | 27 |
+| Résultat net | 28 | 52 | 27 | 26 |
+| Croissance du CA sur un an | -2.7% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · d'Amico International Shipping (BIT:DIS) Stock Looks Reasonable On Current Earnings
@@ -66,14 +75,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Financial Publications - DIS - d'Amico International Shipping : 5 days ago · The e-mail alert service allows you to be updated in real time about the availability of documents, notes, reports, information and news about d'Amico International Shipping. (https://investorrelations.damicointernationalshipping.com/en/financial-publications)
-- d'Amico International Shipping S.A.: Valuation Ratios ... : Dec 10, 2026 · Find analyst estimates regarding the valuation of d'Amico International Shipping S.A.. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/D-AMICO-INTERNATIONAL-SHI-253502/valuation/)
-- DIS  D'Amico International Shipping S.A. Stock Overview ... : Dec 4, 2026 · D'Amico International Shipping SA is a holding company, which engages in the provision of marine transportation services. It manages a fleet of double-hulled vessels used in transporting... (https://www.barrons.com/market-data/stocks/dis?countrycode=it)
-- Cours d'Amico International Shipping S.A. - Zonebourse.comd'Amico International Shipping SA, DIS:MIL summary - FT.comRel : Apr 23, 2024 · Au sein du secteur des pétroliers, d’Amico International Shipping SA opère dans le segment des navires de moyenne portée, qui comprend des navires d’un port en lourd (PL) compris entre 25... 1 day ago · Latest d'Amico International Shi (https://www.zonebourse.com/cours/action/D-AMICO-INTERNATIONAL-SHI-253502/)
+- Financial Publications - DIS - d'Amico International Shipping : 4 days ago · The e-mail alert service allows you to be updated in real time about the availability of documents, notes, reports, information and news about d'Amico International Shipping. (https://investorrelations.damicointernationalshipping.com/en/financial-publications)
+- DIS - d'Amico International Shipping : About DIS d’Amico International Shipping S.A. (DIS) is the d’Amico division operating in the Product Tanker sector, listed since 2007 on the Milan Stock Exchange and traded on the OTCQX Best Market in the US since 2023. It has a modern fleet speciali (https://en.damicointernationalshipping.com/)
+- Cours d'Amico International Shipping S.A. - Zonebourse.comd'Amico International Shipping S.A.: Shareholders Board ...D'A : Apr 23, 2024 · d'Amico International Shipping S.A.: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action d'Amico International Shipping ... Feb 22, 2007 · Business description: d (https://www.zonebourse.com/cours/action/D-AMICO-INTERNATIONAL-SHI-253502/)
+- d'Amico International Shipping S.A.: Shareholders Board ... : Feb 22, 2007 · Business description: d'Amico International Shipping S.A. d'Amico International Shipping SA is a Luxemburg-based international marine transportation company. d'Amico International Shipping SA is a part of the dâ€™Amico Group. (https://www.marketscreener.com/quote/stock/D-AMICO-INTERNATIONAL-SHI-253502/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Publications - DIS - d'Amico International Shipping : 5 days ago · The e-mail alert service allows you to be updated in real time about the availability of documents, notes, reports, information and news about d'Amico International Shipping. (https://investorrelations.damicointernationalshipping.com/en/financial-publications)
-- Financials - en.damicoship.com : It has a modern fleet specialized in the transport of refined petroleum products, serving the main petroleum companies and trading companies. Below you can access to the document archive with the annual reports of the d'Amico Group companies, index b (https://en.damicoship.com/damico-group/financials/)
-- d'Amico International Shipping S.A. Investor Relations ... : Dec 31, 2025 · d'Amico International Shipping S.A. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/damico/)
-- d'Amico International Shipping SA (DMCOF) (Q3 2026) Earnings ... : Nov 11, 2026 · The company faces potential market volatility from geopolitical risks, such as the conflict in Iran and attacks on vessels, which could impact shipping routes and rates. (https://finance.yahoo.com/markets/stocks/articles/damico-international-shipping-sa-dmcof-010855173.html?fr=sycsrp_catchall)
+- Financial Publications - DIS - d'Amico International Shipping : 4 days ago · The e-mail alert service allows you to be updated in real time about the availability of documents, notes, reports, information and news about d'Amico International Shipping. (https://investorrelations.damicointernationalshipping.com/en/financial-publications)
+- d'Amico International Shipping S.A. 2026 filings — annual ... : All 130 regulatory filings released by d'Amico International Shipping S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/damico/2026/)
+- Annual Report - en.damicoship.com : Group Profile ESRS 2 SBM-1 d’Amico International Shipping S.A. (referred to individually as the “Company” or “d’Amico International Shipping” and, collectively with its subsidiaries, as “DIS”, “DIS Group” or “the Group”) is an international marine tr (https://en.damicoship.com/media/10510/dis-2025-annual-report_en.pdf)
+- d'Amico International Shipping S.A. Investor Relations ... : Dec 31, 2025 · d'Amico International Shipping S.A. is an international marine transportation company operating in the product tanker sector. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figu (https://financialfilings.com/companies/damico/)

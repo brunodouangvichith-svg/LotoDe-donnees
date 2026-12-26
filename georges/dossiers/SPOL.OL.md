@@ -1,6 +1,6 @@
 # SpareBank 1 Østlandet (SPOL.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 1,323
 - Devise : NOK
-- Capitalisation : 27,692,693,504
-- PER (12 mois) : 12.089507
-- PER (prévu) : 11.158528
-- Cours / valeur comptable : 1.0793405
+- Capitalisation : 27,719,847,936
+- PER (12 mois) : 12.101362
+- PER (prévu) : 11.209334
+- Cours / valeur comptable : 1.0803988
 - Marge nette : 46.1%
 - Marge opérationnelle : 56.5%
 - ROE : 12.0%
-- Rendement du dividende (%) : 6.29
+- Rendement du dividende (%) : 6.22
 - Bêta : 0.356
 - Plus haut 52 sem. : 215.7
 - Plus bas 52 sem. : 182.1
@@ -45,6 +45,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 12.8% | 12.8% | 10.9% | 9.9% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 750 | 847 | 790 | 882 |
+
+Prochaine publication de résultats : 2027-02-12
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · SpareBank 1 Østlandet (OB:SPOL) Stock Still Looks Like A Bargain On Its 99% Run
@@ -54,11 +62,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapporter og presentasjoner  SpareBank 1 Østlandet : Rapporter og presentasjoner Kvartals- og årsrapporter - SpareBank 1 Østlandet Gjeldspresentasjoner (https://www.sparebank1.no/nb/ostlandet/om-oss/investor/rapporter.html)
+- Reports and presentations  SpareBank 1 Østlandet : Reports and presentations Quarterly and annual reports - SpareBank 1 Østlandet Debt investor presentations (https://www.sparebank1.no/en/ostlandet/about-us/investor/reports.html)
+- SpareBank 1 Østlandet : Comparaison Sectorielle de la ... : Comparaison sectorielle SpareBank 1 Østlandet Banques - Autres (Services Financiers) - Performances sectorielles 2SF: (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTLANDET-105958464/secteur-valorisation/)
+- SpareBank 1 Østlandet : Comparaison Sectorielle (Banques ... : 27/08 Cloudberry Clean Energy signe une extension de sa facilité de crédit pour un montant total de 3,2 milliards de NOK MT 13/08 SpareBank 1 Østlandet publie ses résultats pour le deuxième ... (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTLANDET-105958464/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations  SpareBank 1 Østlandet : Reports and presentations Quarterly and annual reports - SpareBank 1 Østlandet Debt investor presentations (https://www.sparebank1.no/en/ostlandet/about-us/investor/reports.html)
 - Rapporter og presentasjoner  SpareBank 1 Østlandet : Rapporter og presentasjoner Kvartals- og årsrapporter - SpareBank 1 Østlandet Gjeldspresentasjoner (https://www.sparebank1.no/nb/ostlandet/om-oss/investor/rapporter.html)
-- SpareBank 1 Østlandet (OSL:SPOL) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for SpareBank 1 Østlandet (OSL:SPOL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SPOL/revenue/)
-- SpareBank 1 Østlandet 2026 filings — annual reports ... : All 369 regulatory filings released by SpareBank 1 Østlandet in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-stlandet/2026/)
+- SpareBank 1 Østlandet Investor Relations — Annual Reports ... : Dec 31, 2025 · SpareBank 1 Østlandet is a regional savings bank and a member of the SpareBank 1 alliance. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/sparebank-1-stlandet/)
+- SpareBank 1 Østlandet (OSL:SPOL) Revenue - Stock Analysis : 3 days ago · SpareBank 1 Østlandet had revenue of 1.68B NOK in the quarter ending September 30, 2026, a decrease of 8.19%. This brings the company's total for the last twelve months to 7.09B, up 0.25% year-over-year. In the year 2025, SpareBank 1 Øst (https://stockanalysis.com/quote/osl/SPOL/revenue/)

@@ -1,6 +1,6 @@
 # CM.com N.V. (CMCOM.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 544
 - Devise : EUR
-- Capitalisation : 184,430,272
-- PER (prévu) : 48.347824
-- Cours / valeur comptable : 6.855734
+- Capitalisation : 190,684,816
+- PER (prévu) : 49.91304
+- Cours / valeur comptable : 7.0776815
 - Marge nette : -1.2%
 - Marge opérationnelle : 1.7%
 - Liquidité générale : 0.803
@@ -54,6 +54,10 @@ Ratios calculés :
 | ROE | -13.9% | -289.5% | -109.3% | -83.5% |
 | Croissance du CA | -5.4% | 3.0% | -6.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-12 · Simply Wall St. · CM.com (ENXTAM:CMCOM) Stock Could Be Overvalued On Its Sales Base
@@ -62,8 +66,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- CM.com NV, CMCOM:AEX profile - FT.com : 2 days ago · CM.com NV (CMCOM:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CMCOM:AEX)
+- CM.com NV, CMCOM:AEX summary - FT.comCompany CM.com N.V.Investor Relations - CM.comCM.com N.V.: Actionnaires Dirigeants  : 2 days ago · Latest CM.com NV (CMCOM:AEX) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Feb 21, 2018 · CM.com N.V.: Company profile, business summary, shareholders, managers, finan (https://markets.ft.com/data/equities/tearsheet/summary?s=CMCOM:AEX)
+- Company CM.com N.V. : Feb 21, 2018 · CM.com N.V.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Amsterdam: CMCOM ... (https://www.marketscreener.com/quote/stock/CM-COM-N-V-41094292/company/)
+- Investor Relations - CM.com : Investor Relations Contact For any enquiries regarding CM.com's financials, business activities, or related issues, please contact Investor Relations. (https://www.cm.com/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Publications - CM.com : Feb 13, 2026 · Financial Publications At CM.com, we prioritize delivering exceptional, timely updates to all our stakeholders. Explore this section for access to our financial results, webcasts, and presentations. (https://www.cm.com/investor-relations/financial-publications/)
+- Comptes et résultats CM.com : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de CM.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cm-com-NL0012747059-comptes.html)
+- Annual Report 2025 - cm.com : Financial Performance and Operational Excellence Throughout 2025, CM.com demonstrated its ability to adapt and deliver results in a dynamic market environment. While certain areas of our business, such as Messaging and FX-sensitive revenue streams, e (https://www.cm.com/cdn/web/en/file/investor-relations/annual-report-2025.pdf)
+- CM.com Annual Report 2025 : CM.com pioneered the first-ever AI Agent in Formula 1, launched during the Formula 1 Heineken Dutch Grand Prix. HALO integrates multiple systems including travel planning, camping reservations, and ticketing to provide fans with personalized, real-ti (https://annualreport.cm.com/)

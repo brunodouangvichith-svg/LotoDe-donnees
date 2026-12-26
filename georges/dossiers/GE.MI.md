@@ -1,6 +1,6 @@
 # Gefran S.p.A. (GE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 741
 - Devise : EUR
-- Capitalisation : 162,608,256
-- PER (12 mois) : 16.357143
-- PER (prévu) : 14.96732
-- Cours / valeur comptable : 1.5443754
+- Capitalisation : 167,578,816
+- PER (12 mois) : 16.857143
+- PER (prévu) : 15.424837
+- Cours / valeur comptable : 1.5915835
 - Marge nette : 7.1%
 - Marge opérationnelle : 9.7%
 - ROE : 9.8%
 - Dette / capitaux propres (%) : 39.458
 - Liquidité générale : 2.483
-- Rendement du dividende (%) : 3.86
+- Rendement du dividende (%) : 3.64
 - Bêta : 1.057
 - Plus haut 52 sem. : 12.8
 - Plus bas 52 sem. : 9.7
@@ -56,24 +56,33 @@ Ratios calculés :
 | ROE | 9.8% | 11.2% | 12.4% | 11.0% |
 | Croissance du CA | 4.8% | -0.3% | -0.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 111 | n/d | 37 | 35 |
+| Résultat opérationnel | 3 | 4 | 5 | 0 |
+| Résultat net | 2 | 3 | 4 | 1 |
+| Croissance du CA sur un an | 3.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Information by sector - Gefran spa : In addition to cookies that are strictly necessary for the operation of this website, Gefran uses cookies and other tracking tools to personalize content. 
-- Gefran S.p.A.: Connections & Networks - List of connected companies : February 14, 2025 - Gefran Siei Asia Pte Ltd. Electronic Equipment/Instruments · Find companies connected with Gefran S.p.A. through insiders. 
-- Gefran: Revenue, Competitors, Alternatives : Gefran top competitors are QUERCY REFRIGERATION, MK Energies and LIFTOP - Manutention ergonomique and they have annual revenue of $352.3M and 525 employees. 
-- Gefran S.p.A.: Shareholders Board Members Managers and Company Profile  IT0003203947  MarketScreener : The Company's activity is divided into three production areas: Sensors, Automation Components and Drives. GEFRAN S.P.A. 
+- Chiffres par secteur - Gefran s.p.a. : Gefran - Beyond Technology Contacts Giovanna Franceschetti Chargé (e) de relations investisseurs Contacts Téléphone +39 030 9888 1 (https://www.gefran.fr/indicateurs-financiers/chiffres-par-secteur/)
+- Information by sector - Gefran spa : Dec 31, 2024 · Gefran - Beyond Technology Subscribe to the Mail Alert, to receive Gefran's latest financial news. Sign up (https://www.gefran.com/key-financials/information-by-sector/)
+- Top Gefran Alternatives, Competitors - CB Insights : Gefran 's alternatives and competitors See how Gefran compares to similar products. Gefran 's top competitors include Zerynth, Eurotherm, and Zensor. (https://www.cbinsights.com/company/gefran/alternatives-competitors)
+- Gefran S.p.A. : Comparaison Sectorielle (Composants ... : Comparaison sectorielle Gefran S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles GF7:FRA (https://www.zonebourse.com/cours/action/GEFRAN-S-P-A-45013422/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Key financials - Gefran spa : Invest in Gefran Key consolidated figures Information by sector Statement of financial position Statement of profit (loss) Cash flow statement Management Corporate bodies Shareholders’ Meetings Documents, procedures and shareholders’ agreements Inter (https://www.gefran.com/key-financials/)
 - Statement of financial position - Gefran spa : Dec 31, 2024 · Gefran - Beyond Technology Subscribe to the Mail Alert, to receive Gefran's latest financial news. (https://www.gefran.com/key-financials/statement-of-financial-position/)
+- Key financials - Gefran spa : Invest in Gefran Key consolidated figures Information by sector Statement of financial position Statement of profit (loss) Cash flow statement Management Corporate bodies Shareholders’ Meetings Documents, procedures and shareholders’ agreements Inter (https://www.gefran.com/key-financials/)
 - Gefran S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 12, 2026 · Gefran S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 141,19 millions ... (https://www.zonebourse.com/actualite-bourse/gefran-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d18af621)
 - Key financials - Gefran s.p.a. : Gefran SpA - Via Sebina, 74, 25050 Provaglio d'Iseo, Brescia - Italia (https://www.gefran.it/key-financials/)

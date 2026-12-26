@@ -1,6 +1,6 @@
 # FAE Technology S.p.A. (FAE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 288
 - Devise : EUR
-- Capitalisation : 79,066,248
-- PER (12 mois) : 40.111107
-- PER (prévu) : 14.44
-- Cours / valeur comptable : 2.3411152
+- Capitalisation : 78,847,224
+- PER (12 mois) : 39.999996
+- PER (prévu) : 14.4
+- Cours / valeur comptable : 2.3346303
 - Marge nette : 2.6%
 - Marge opérationnelle : 4.6%
 - ROE : 6.3%
@@ -57,17 +57,24 @@ Ratios calculés :
 | ROE | 4.8% | 12.9% | 17.9% | 19.6% |
 | Croissance du CA | -7.4% | 18.3% | 54.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-20 · Simply Wall St. · 3 European Penny Stocks With Market Caps Under €200M
 
 ## Recherche web : secteur et parts de marché
 
-- Top FAE Technology Alternatives, Competitors - CB Insights : FAE Technology 's top competitors include Applied Micro Electronics, Calltronics, and Atex Industries. Applied Micro Electronics is an electronics firm focused on Development, Manufacturing, and Product Life Cycle Management services across various s (https://www.cbinsights.com/company/fae-technology/alternatives-competitors)
+- Top FAE Technology Alternatives, Competitors - CB Insights : FAE Technology 's alternatives and competitors See how FAE Technology compares to similar products. FAE Technology 's top competitors include Applied Micro Electronics, Calltronics, and Atex Industries. (https://www.cbinsights.com/company/fae-technology/alternatives-competitors)
 - Compare Fae Technology S.P.A (FAE) vs. Competitors : Find Fae Technology S.P.A Stock competitors. Compare other Stocks that are similar to FAE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:fae/similar-stocks)
-- Fae Technology  Industrial Technology Electronics & Space : FAE Technology is a high-tech industrial group that designs, engineers, and manufactures advanced systems enabling cutting-edge innovation based on electronics, serving highly reliable markets on Earth and in Space. (https://fae.technology/)
+- FAE Technology S.p.A. : Comparaison Sectorielle (Réparation ... : Comparaison sectorielle FAE Technology S.p.A. Réparation et entretien de matériel électronique (Technologie) - Performances sectorielles FAE:BIT (https://www.zonebourse.com/cours/action/FAE-TECHNOLOGY-S-P-A-146737003/secteur-consensus/)
 - FAE Technology S.p.A. (FAE.MI) Stock Price, News, Quote ... : Find the latest FAE Technology S.p.A. (FAE.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/FAE.MI/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor relations, information for investors  FAE Group : Nov 16, 2022 · FAE Group Investor Relations provides financial information, corporate governance updates and official documents for investors and stakeholders. (https://fae.technology/investor-relations)
+- FAE GROUP SPA (481239127) : Chiffre d'affaires, statuts ... : Aug 4, 2004 · FAE GROUP SPA à 38013 FONDO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fae-group-spa-481239127)
+- Fae Technology 2025 filings — annual reports & disclosures : All 116 regulatory filings released by Fae Technology in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fae-technology/2025/)
+- FAE S.P.A. (01942570225) - Bilancio, Fatturato, Visure ... : FAE S.P.A. (Borgo d'Anaunia, TN) - Fatturato € 155,30 Mln nel 2025 (Utile € 23,61 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/fae_group_spa_tn_01942570225)

@@ -1,6 +1,6 @@
 # Aeroports de Paris SA (ADP.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 26,055
 - Devise : EUR
-- Capitalisation : 11,822,512,128
-- PER (12 mois) : 19.817577
-- PER (prévu) : 17.875708
-- Cours / valeur comptable : 2.742713
+- Capitalisation : 12,069,844,992
+- PER (12 mois) : 20.232172
+- PER (prévu) : 18.249676
+- Cours / valeur comptable : 2.8000917
 - Marge nette : 8.8%
 - Marge opérationnelle : 18.6%
 - ROE : 12.8%
 - Dette / capitaux propres (%) : 218.873
 - Liquidité générale : 1.263
-- Rendement du dividende (%) : 2.5
+- Rendement du dividende (%) : 2.46
 - Bêta : 0.855
 - Plus haut 52 sem. : 128.9
 - Plus bas 52 sem. : 99.05
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 8.8% | 7.7% | 14.5% | 12.8% |
 | Croissance du CA | 8.9% | 12.1% | 17.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-08 · Investing.com · JPMorgan Picks Best European Infrastructure and Construction Stocks for 2027
@@ -67,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Le marché des aéroports : étude de marché - Xerfi : Sep 14, 2026 · Le nombre de groupes intervenant dans le secteur des services aéroportuaires en France a augmenté sur la dernière décennie. Suite au mouvement de libéralisation initié depuis 2005, la gestion des plateformes a été déléguée à des conces (https://www.xerfi.com/presentationetude/le-marche-des-aeroports_str09)
+- ADP Stock Price (XPAR) & Analyst Rating  MorningstarLe marché des aéroports : étude de marché - XerfiAeroports de Paris  : 4 days ago · See Aeroports de Paris SA (ADP) stock price (XPAR), Morningstar's analyst take & fair value estimate, plus dividends, financials and news to help you invest smarter. LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions d (https://www.morningstar.com/stocks/xpar/adp/quote)
+- Le marché des aéroports : étude de marché - XerfiAeroports de Paris Research & Ratings  ADP  Barron'sAeroports de Paris  : LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions de l'analyse LES PRÉVISIONS DE XERFI POUR 2024 1. L'évolution des déterminants de l'activité 1. Le trafic de passagers dans les aéroports français 1. Le trafic de fret avionné dans (https://www.xerfi.com/presentationetude/le-marche-des-aeroports_str09)
 - Aeroports de Paris Research & Ratings  ADP  Barron's : Dec 2, 2026 · Aeroports de Paris research and ratings by Barron's. View ADP revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/adp/research-ratings?countrycode=fr)
-- Aeroports de Paris SA, 0NP8:LSE profile - FT.com : 21 hours ago · Aeroports de Paris SA is a France-based company active in the airport management industry. Through its subsidiaries, it operates five segments: Aviation, Retail and Services, Real Estate, International and Airport Developments and Othe (https://markets.ft.com/data/equities/tearsheet/profile?s=0NP8:LSE)
-- Aeroports de Paris SA, ADP:PAR summary - FT.comAéroports de Paris : Comparaison Sectorielle (Services ...Aeroports de Pa : 4 days ago · Latest Aeroports de Paris SA (ADP:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Comparaison sectorielle Aéroports de Paris Services aéroportuaires - Autres (Valeu (https://markets.ft.com/data/equities/tearsheet/summary?s=ADP:PAR)
+- Aeroports de Paris (EPA:ADP) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Aeroports de Paris SA (EPA:ADP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ADP/revenue/)
 
 ## Recherche web : résultats et perspectives
 
 - Aéroports de Paris SA Résultats annuels solides Objectifs ... : Résultats annuels 2024 : Chiffre d'affaires : 6 158 M€, en croissance de +12,1 % sous l'effet de la croissance du trafic, en particulier à l'international, et d'une bonne dynamique des activités commerciales, avec un chiffre d'affaires par passager E (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/relations-investisseurs/information-financière/résultats-et-chiffre-d'affaires/2024/adp-resultats-annuels-2024.pdf?sfvrsn=e6f0a7bd_2)
 - Aéroports de Paris SA Résultats annuels 2025 : EBITDA en ... : Résultats annuels 2025 : Chiffre d'affaires : 6 704 M€, en hausse de +8,9 % en raison de la croissance du trafic à Paris comme à l'international, et la bonne dynamique des activités de services ; EBITDA courant : 2 322 M€, en hausse de +12,3 % du fai (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/information-réglementée-amf/communiqués-information-permanente/2026/aéroports-de-paris-sa---résultats-annuels-2025.pdf)
 - Résultats annuels 2024 - Résultats annuels solides et ... : Feb 19, 2025 · Résultats annuels 2024 : Chiffre d’affaires : 6 158 M€, en croissance de +12,1 % sous l’effet de la croissance du trafic, en particulier à l’international, et d’une bonne dynamique des activités commerciales, avec un chiffre d’affaires (https://presse.groupeadp.fr/resultats-annuels-2024/?lang=fr)
-- Aeroports de Paris (EPA:ADP) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Aeroports de Paris SA (EPA:ADP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ADP/revenue/)
+- Aeroports de Paris (EPA:ADP) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Aeroports de Paris SA (EPA:ADP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ADP/revenue/)

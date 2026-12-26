@@ -1,6 +1,6 @@
 # Sif Holding N.V. (SIFG.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 848
 - Devise : EUR
-- Capitalisation : 104,012,368
-- PER (prévu) : -8.718308
-- Cours / valeur comptable : 0.5201016
+- Capitalisation : 105,207,912
+- PER (prévu) : -8.818519
+- Cours / valeur comptable : 0.52607983
 - Marge nette : -6.1%
 - Marge opérationnelle : -7.0%
 - ROE : -15.6%
@@ -54,6 +54,12 @@ Ratios calculés :
 | ROE | -18.3% | 0.5% | 4.4% | 6.9% |
 | Croissance du CA | 39.2% | -5.6% | 21.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-12
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-08-08 · GuruFocus.com · Sif Holding NV (STU:276) (H1 2026) Earnings Call Highlights: Revenue Nearly Doubles, But ...
@@ -63,11 +69,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Sif Holding N.V. : Comparaison Sectorielle (Systèmes et ... : Comparaison sectorielle Sif Holding N.V. Systèmes et équipements éoliens (Energie) - Performances sectorielles SIFG:AMS (https://www.zonebourse.com/cours/action/SIF-HOLDING-N-V-26223618/secteur-consensus/)
-- SIFG.AS -  Stock Price & Latest News  Reuters : 22 hours ago · Sif Holding NV is a Netherlands-based Company that designs, manufactures, and supplies monopile foundation solutions for the offshore wind industry. The Company specializes in large-diameter... (https://www.reuters.com/markets/companies/SIFG.AS/profile/)
-- Sif Holding NV, SIFG:AEX profile - FT.com - Financial Times : 1 day ago · Sif Holding NV is a Netherlands-based Company that designs, manufactures, and supplies monopile foundation solutions for the offshore wind industry. The Company specializes in large-diameter... (https://markets.ft.com/data/equities/tearsheet/profile?s=SIFG:AEX)
-- Sif Holding (AMS:SIFG) Stock Price, Chart & NewsSif Holding N.V. : Comparaison Sectorielle de la Valorisation ...Newsroo : 5 hours ago · Sif Holding N.V., together with its subsidiaries, provides monopile solutions to the offshore clean energy markets in the Netherlands, the United Kingdom, the United States, Norway, Korea, Spain, Poland, Belgium, Germany, and internatio (https://stockanalysis.com/quote/ams/SIFG/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Articles tagged with 'annual reports'  Sif Holding N.V. : Sif Annual report 2020 Today Sif Holding N.V. published the 2020 Annual report. Please open link to the fully integrated social, environmental and financial report. The annual report is attached as a PDF and as an ESEF-file. (https://sif-group.com/newsroom/?h=1&t=annual+reports)
+- Sif Group  Financial Highlights  Key Figures & Annual Report : Review Sif's financial highlights: key figures, performance and the annual report. Transparent insight for shareholders, analysts and other stakeholders. (https://sif-group.com/news-press/financial-highlights)
+- Comptes et résultats SIF Holding : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de SIF Holding : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sif-holding-NL0011660485-comptes.html)
+- Sif Holding N.V. 2026 filings — annual reports & disclosures : All 31 regulatory filings released by Sif Holding N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sif-group-nv/2026/)
