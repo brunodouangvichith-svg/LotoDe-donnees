@@ -1,11 +1,16 @@
 """Liste des actions cotées sur Euronext (Yahoo Finance) -> georges/euronext.json.
 Moins de 500 valeurs = panne ou blocage : on garde l'ancienne liste. Informatif, pas un conseil financier."""
-import json, os, sys, time
+import json, os, re, sys, time
 import yfinance as yf
 from yfinance import EquityQuery as Q
 
 BOURSES = {"PAR": "Paris", "AMS": "Amsterdam", "BRU": "Bruxelles", "LIS": "Lisbonne", "MIL": "Milan", "OSL": "Oslo", "ISE": "Dublin"}
-CAP_MIN = 10_000_000  # devise locale : écarte warrants, certificats et coquilles sans capitalisation
+CAP_MIN = 10_000_000  # devise locale : écarte les micro-capitalisations, warrants et coquilles
+# Yahoo range dans « actions » des obligations (OLO, FRN, ISIN) et des ETP, et laisse la capitalisation vide à de vraies sociétés (Gjensidige, ageas, Euronext N.V.) :
+DETTE = re.compile(r"%|\bFRN\b|\bOLO\b|PERPETUAL|\bCALL\b|COVERED|\bZC\b|\bSUB\b|\bFX\b|\bMC\b|\d{4}-\d{2}", re.I)
+PRODUIT = re.compile(r"WisdomTree|IncomeShares|Leverage Shares|\bETP\b|\bETF\b|iShares|Xtrackers|Lyxor|Invesco|VanEck|21Shares|Pantarai|Physical|Bitcoin|\bEther\b|\b\d+x\b", re.I)
+ISIN = re.compile(r"^[A-Z]{2}[0-9A-Z]{10}\.|-PRO\.")  # symbole = ISIN, ou titre de dette norvégien
+SOCIETE = re.compile(r"\b(S\.?A\.?S?|N\.?V\.?|ASA|SE|AB|plc|AS|Ltd|S\.p\.A|SpA|Group|Holding|Corp|Inc|AG|SCA|A/S|Oyj|BV)\b\.?", re.I)
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "euronext.json")
 
 def page(ex, off):
@@ -16,18 +21,37 @@ def page(ex, off):
             time.sleep(5 * (essai + 1))
     raise RuntimeError(f"Yahoo ne répond pas pour {ex}")
 
+def garde(x):
+    """Une action : capitalisation d'au moins CAP_MIN, ou capitalisation vide mais nom de société ; jamais une dette ni un ETP."""
+    if x.get("quoteType") != "EQUITY": return False
+    nom = f"{x.get('longName') or ''} {x.get('shortName') or ''}"
+    if ISIN.search(x["symbol"]) or DETTE.search(nom) or PRODUIT.search(nom): return False
+    cap = x.get("marketCap") or 0
+    if cap >= CAP_MIN: return True
+    # capitalisation vide : une société qui a coté ces 45 derniers jours (écarte les lignes périmées, comme Christian Dior après son retrait de la cote)
+    return cap == 0 and bool(SOCIETE.search(nom)) and time.time() - (x.get("regularMarketTime") or 0) < 45 * 86400
+
+def sans_doublon(quotes):
+    """Une société cotée sous deux symboles à la même place : on garde la ligne la mieux renseignée."""
+    best = {}
+    for x in quotes:
+        k = (x.get("longName") or x.get("shortName") or x["symbol"]).lower()
+        if k not in best or (x.get("marketCap") or 0, -len(x["symbol"])) > (best[k].get("marketCap") or 0, -len(best[k]["symbol"])):
+            best[k] = x
+    return list(best.values())
+
 def liste():
     par = {}
     for ex, nom in BOURSES.items():
-        sym, off = [], 0
-        while True:
+        quotes, off = [], 0
+        while True:  # jusqu'au bout : les lignes à capitalisation vide sont à la fin du tri
             q = page(ex, off)
-            sym += [x["symbol"] for x in q if x.get("quoteType") == "EQUITY" and (x.get("marketCap") or 0) >= CAP_MIN]
-            if len(q) < 250 or (q[-1].get("marketCap") or 0) < CAP_MIN:  # trié par capitalisation décroissante
+            quotes += [x for x in q if garde(x)]
+            if len(q) < 250:
                 break
             off += 250
             time.sleep(1)
-        par[nom] = sym
+        par[nom] = [x["symbol"] for x in sans_doublon(quotes)]
     return par
 
 if __name__ == "__main__":
