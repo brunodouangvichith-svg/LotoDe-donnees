@@ -1,6 +1,6 @@
 # SEALSQ CORP (LAES.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,7 @@
 - Pays : Switzerland
 - Effectif : 185
 - Devise : EUR
-- Capitalisation : 655,231,552
+- Capitalisation : 622,589,696
 - Marge nette : -170.4%
 - Marge opérationnelle : -206.5%
 - ROE : -12.3%
@@ -18,7 +18,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -6.786
 - Plus haut 52 sem. : 4.159
-- Plus bas 52 sem. : 2.5
+- Plus bas 52 sem. : 2.34
 
 ## Activité (Yahoo Finance)
 
@@ -54,6 +54,12 @@ Ratios calculés :
 | ROE | -7.4% | -27.7% | -65.0% | 2721.7% |
 | Croissance du CA | 66.2% | -63.5% | 29.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-22
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-19 · Simply Wall St. · What Could SEALSQ (LAES) Change With Its Post Quantum Chip Partnership?
@@ -64,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- SEALSQ Corp (LAES) Stock Competitors & Similar Stocks ...SEALSQ Corp (LAES) Comparaison des Concurrents Déclarés ...SEAL : SEALSQ Corp (LAES) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. SEALSQ Corp (LAES) comparaison des indicateurs - comparez les concurrents par capitalisation (https://seekingalpha.com/symbol/LAES/peers/comparison)
+- Top SEALSQ (LAES) Competitors 2026  MarketBeat : 2 days ago · Is SEALSQ (NASDAQ:LAES) the best stock in the Semiconductors & Semiconductor Equipment industry? Compare LAES to competitors like NVTS and WOLF with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/LAES/competitors-and-alternatives/)
+- SEALSQ Corp (LAES) Stock Competitors & Similar Stocks ...SEALSQ Corp (LAES) Competitors 2026 - GuruFocusSEALSQ Corp (LAE : SEALSQ Corp (LAES) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare SEALSQ Corp (LAES) to competitors with price, technicals, performance, and fundament (https://seekingalpha.com/symbol/LAES/peers/comparison)
+- SEALSQ Corp (LAES) Competitors 2026 - GuruFocus : Compare SEALSQ Corp (LAES) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/LAES/analysis)
 - SEALSQ Corp (LAES) Comparaison des Concurrents Déclarés ... : SEALSQ Corp (LAES) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sealsq-LAES/concurrents)
-- SEALSQ Corp - Competitors/Peers Analysis - us.trendlyne.com : MARKETS SECTOR : HARDWARE TECHNOLOGY & EQUIPMENT INDUSTRY : SEMICONDUCTORS SEALSQ CORP SEALSQ Corp XNAS: LAES Download real time 3.03 -0.07 (-2.26%) 65.21% Fall from 52W High 24.2M XNAS Volume XNAS 02 Jul, 2026 5:30 PM (EDT) Watchlist Portfolio Alert (https://us.trendlyne.com/us/fundamentals/peer-group/1553693/LAES/sealsq-corp/)
-- SEALSQ Corp (LAES) Publicly Disclosed Competitors Comparison ... : SEALSQ Corp (LAES) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/LAES/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Reports - SEALSQ : SEALSQ's annual reports for comprehensive financial information and performance insights. Download the latest reports to stay informed about our progress. (https://www.sealsq.com/financial-information/annual-reports)
+- 2 0 2 4 R E PO R T A N N U A L - sealsq.com : SEALSQ operates in a specialized market with strong competitors like NXP, STMicroelectronics (STM), Samsung, Microchip, and Infineon (IFX) and also identity service companies like Thales, Digicert, Keyfactor, HID, and Entrust. (https://www.sealsq.com/hubfs/ANNUAL+REPORT+SEALSQ+2024.pdf?hsLang=en)
+- SEALSQ Corp Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · SEALSQ Corp investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sealsq-corp/)
 - Société SEALSQ FRANCE : Chiffre d'affaires, statuts, extrait ... : Descriptif : Les comptes annuels sont accompagnés d'une présentation simplifiée du bilan et de l'annexe ainsi que d'une déclaration de publication simplifiée en application du troisième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/sealsq-france-523966182)
-- Résultats entreprise SEALSQ, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SEALSQ 8OE Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT8OE/)
-- SEALSQ (LAES) Revenue 2020-2026 - Stock Analysis : 3 hours ago · Current and historical revenue information for SEALSQ Corp (LAES) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/laes/revenue/)

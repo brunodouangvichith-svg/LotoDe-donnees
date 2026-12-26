@@ -1,6 +1,6 @@
 # Safilo Group S.p.A. (SFL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,368
 - Devise : EUR
-- Capitalisation : 773,292,224
-- PER (12 mois) : 16.7
-- PER (prévu) : 14.469314
-- Cours / valeur comptable : 1.7532808
+- Capitalisation : 776,379,264
+- PER (12 mois) : 16.766668
+- PER (prévu) : 14.527076
+- Cours / valeur comptable : 1.76028
 - Marge nette : 5.4%
 - Marge opérationnelle : 7.2%
 - ROE : 11.5%
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 12.4% | 5.4% | -6.5% | 13.2% |
 | Croissance du CA | -1.0% | -3.1% | -4.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · Is Safilo Group (BIT:SFL) Above Fair Value After A 168% Run?
@@ -67,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Safilo Group SpA Peers & Key Competitors - GlobalData : Safilo Group SpA - Company Profile Powered by All the sales intelligence you need on Safilo Group SpA in one solution. (https://www.globaldata.com/company-profile/safilo-group-spa/competitors/)
-- Safilo Group S.p.A. (SAFLY) Stock Competitors & Similar ...Safilo GroupAnalyse Safilo Group de la part de marché pour oc : Safilo Group S.p.A. (SAFLY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. The global eyewear market analysis: from design, to production and sale of prescrip (https://seekingalpha.com/symbol/SAFLY/peers/comparison)
-- Analyse Safilo Group de la part de marché pour octobre 2025 : Voir les performances de Safilo Group en octobre 2025, analyser l'état des actions et la situation financière de Safilo Group, découvrir les principaux concurrents de Safilo Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/safilogroup.com/)
-- Safilo Group Competitors - Comparably : Safilo Group competitors include Kering, Essilor and Specsavers. Safilo Group ranks 1st in Overall Culture Score on Comparably vs its competitors. See below how Safilo Group compares to its competitors with CEO Rankings, Product & Services, NPS, Pric (https://www.comparably.com/companies/safilo-group/competitors)
+- Safilo Group SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Safilo Group SpA key competitors and market peers. (https://www.globaldata.com/company-profile/safilo-group-spa/competitors/)
+- Safilo Group Competitors - Comparably : Safilo Group Competitors Safilo Group competitors include Kering, Essilor and Specsavers. Safilo Group ranks 1st in Overall Culture Score on Comparably vs its competitors. (https://www.comparably.com/companies/safilo-group/competitors)
+- Safilo Group S.p.A. (SAFLY) Stock Competitors & Similar ...Safilo Group Competitors and Alternatives - OwlerAnalyse Safi : Safilo Group S.p.A. (SAFLY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Safilo Group's top competitors include De Rigo S.p.A., Marcolin and Luxottica. See  (https://seekingalpha.com/symbol/SAFLY/peers/comparison)
+- Safilo Group Competitors and Alternatives - Owler : Safilo Group's top competitors include De Rigo S.p.A., Marcolin and Luxottica. See the full list of Safilo Group alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/safilogroup/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Reports - Safilo Group : In this section you find the Group's Annual and Half-year financial reports. (https://www.safilogroup.com/en/investors/presentations-reports/reports)
-- Safilo Group : In this section you find the presentations related to each of the Group's reporting periods. (https://www.safilo.com/en/investors/presentations-reports/presentations)
-- Safilo Group : In this section you find all relevant information related to each of the Group's reporting periods. (https://www.safilo.com/en/investors/presentations-reports)
-- Résultats entreprise SAFILO GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de SAFILO GROUP SFL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSFL/)
+- Presentations and Reports - Safilo Group : In this section you find all relevant information related to each of the Group's reporting periods: Presentations, Webcasts, Financial Reports and Non-Financial Information. (https://www.safilo.com/en/investors/presentations-reports)
+- Safilo Group : In this section you find the presentations related to each of the Group's reporting periods. You can download the corresponding PDF files and listen to and/or download the MP3 and/or MP4 files of the conference calls held with the financial community (https://www.safilo.com/en/investors/presentations-reports/presentations)
+- Safilo Group S.p.A. (SAFLF) Financials - The Wall Street Journal : Nov 11, 2026 · View the latest Safilo Group S.p.A. (SAFLF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/saflf/financials/income-statement/annual)

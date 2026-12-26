@@ -1,6 +1,6 @@
 # DNB Bank ASA (DNB.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 11,182
 - Devise : NOK
-- Capitalisation : 447,270,223,872
-- PER (12 mois) : 11.659292
-- PER (prévu) : 10.98897
-- Cours / valeur comptable : 1.7381458
+- Capitalisation : 451,796,631,552
+- PER (12 mois) : 11.777286
+- PER (prévu) : 11.10018
+- Cours / valeur comptable : 1.7557361
 - Marge nette : 47.2%
 - Marge opérationnelle : 59.5%
 - ROE : 14.4%
-- Rendement du dividende (%) : 5.69
+- Rendement du dividende (%) : 5.64
 - Bêta : 0.366
 - Plus haut 52 sem. : 332.0
 - Plus bas 52 sem. : 272.3
@@ -45,6 +45,14 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 14.8% | 16.2% | 14.7% | 13.4% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 9,780 | 9,811 | 9,868 | 11,597 |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-19 · Simply Wall St. · Is DNB Bank (OB:DNB) Fully Priced After Its 2029 Targets?
@@ -55,11 +63,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- DNB Bank ASA Competitors and Alternatives (2026) : Nov 19, 2026 · DNB competitors by business: Norwegian savings banks and Nordea at home, Revolut in retail, SEB and Nordnet in wealth, Citi in Nordic IPOs. (https://www.bankingnewsai.com/banks/dnb/competitors)
-- DNB Bank ASA : Comparaison Sectorielle (Banques - Autres) par ... : Sep 18, 2026 · Comparaison sectorielle DNB Bank ASA Banques - Autres (Services Financiers) - Performances sectorielles D1NC: (https://www.zonebourse.com/cours/action/DNB-BANK-ASA-124363443/secteur-consensus/)
-- DNB Bank ASA : Comparaison Sectorielle (Banques - Autres) par ... : Sep 2, 2026 · Comparaison sectorielle DNB Bank ASA Banques - Autres (Services Financiers) - Performances sectorielles ZB_128847185: (https://www.zonebourse.com/cours/action/DNB-BANK-ASA-128847185/secteur-consensus/)
-- DNB Bank ASA : Sector performance - Other Banks : 1 day ago · Sector comparison DNB Bank ASA Other Banks (Financials) - Sector performance DNB: (https://www.marketscreener.com/quote/stock/DNB-BANK-ASA-124363442/sector/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (DecodeError: DecodeError('error decoding response body  requ)

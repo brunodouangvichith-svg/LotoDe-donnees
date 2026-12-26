@@ -1,6 +1,6 @@
 # Western Bulk Chartering AS (WEST.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 93
 - Devise : NOK
-- Capitalisation : 805,062,144
-- PER (12 mois) : 123.0
-- PER (prévu) : 13.758389
-- Cours / valeur comptable : 1.7381667
+- Capitalisation : 831,243,008
+- PER (12 mois) : 127.0
+- PER (prévu) : 14.205816
+- Cours / valeur comptable : 1.7946923
 - Marge nette : 0.1%
 - Marge opérationnelle : -0.3%
 - ROE : 1.9%
 - Liquidité générale : 1.403
-- Rendement du dividende (%) : 5.49
+- Rendement du dividende (%) : 5.47
 - Bêta : 0.89
 - Plus haut 52 sem. : 28.6
 - Plus bas 52 sem. : 15.65
@@ -54,17 +54,24 @@ Ratios calculés :
 | ROE | 10.6% | -5.5% | -29.8% | 96.9% |
 | Croissance du CA | -20.6% | 10.8% | -30.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- 2025 Annual Report - westernbulk.com : Our goal is clear: to build Western Bulk into the most respected and consistently profitable dry bulk operator in the market — defined by discipline, durability and progression. (https://www.westernbulk.com/files/reports/westernbulk-annual-report-2025.pdf)
-- Western Bulk Chartering AS (WSSTF) Stock Competitors ...Who we are - Western BulkWestern Bulk Chartering : Comparaison S : Western Bulk Chartering AS (WSSTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Western Bulk runs a flat and decentralized structure. Our commercial teams r (https://seekingalpha.com/symbol/WSSTF/peers/comparison)
 - Who we are - Western Bulk : Western Bulk runs a flat and decentralized structure. Our commercial teams run their own book of vessels and cargo contracts, and have responsibility for a geographical area or a vessel segment. (https://www.westernbulk.com/who-we-are/)
-- Western Bulk Chartering : Comparaison Sectorielle de la ... : Comparaison sectorielle Western Bulk Chartering Fret en haute mer (Valeurs industrielles) - Performances sectorielles WSSTF: (https://www.zonebourse.com/cours/action/WESTERN-BULK-CHARTERING-128798303/secteur-valorisation/)
+- Western Bulk Chartering AS (WSSTF) Stock Competitors ...Compare Western Bulk Chartering AS (WEST) vs. CompetitorsPositio : Western Bulk Chartering AS (WSSTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find Western Bulk Chartering AS Stock competitors. Compare other Stocks that (https://seekingalpha.com/symbol/WSSTF/peers/comparison)
+- Compare Western Bulk Chartering AS (WEST) vs. Competitors : Find Western Bulk Chartering AS Stock competitors. Compare other Stocks that are similar to WEST in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:west/similar-stocks)
+- Positioning for a profitable full year 2026 - Western Bulk : Aug 14, 2026 · Western Bulk used the first half of the year to build length and position vessels to benefit from a dry bulk market where the forward curves in H2 to date have already increased materially. (https://www.westernbulk.com/press/news/positioning-for-a-profitable-full-year-2026)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 2025 Annual Report - westernbulk.com : Our goal is clear: to build Western Bulk into the most respected and consistently profitable dry bulk operator in the market — defined by discipline, durability and progression. (https://www.westernbulk.com/files/reports/westernbulk-annual-report-2025.pdf)
+- Western Bulk Chartering AS 2026 filings — annual reports ... : All 26 regulatory filings released by Western Bulk Chartering AS in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/western-bulk-chartering-as/2026/)
+- Investor relations - Western Bulk : Western Bulk is listed on Euronext Growth Oslo as of September 20th 2021. The Kistefos Group is the largest shareholder controlling about 70% of the shares. (https://www.westernbulk.com/investor-relations)
+- Western Bulk Chartering AS Investor Relations — Annual ... : Dec 31, 2025 · Western Bulk Chartering AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/western-bulk-chartering-as/)

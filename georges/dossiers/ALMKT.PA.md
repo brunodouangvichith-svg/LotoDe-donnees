@@ -1,6 +1,6 @@
 # Mauna Kea Technologies SA (ALMKT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 56
 - Devise : EUR
-- Capitalisation : 22,973,688
-- PER (12 mois) : 0.72125
-- PER (prévu) : -1.154
-- Cours / valeur comptable : -2.885
+- Capitalisation : 20,704,190
+- PER (12 mois) : 0.65000004
+- PER (prévu) : -1.04
+- Cours / valeur comptable : -2.6000001
 - Marge nette : 126.9%
 - Marge opérationnelle : -78.3%
 - Liquidité générale : 1.462
@@ -54,20 +54,21 @@ Ratios calculés :
 | ROE | -223.5% | 42.7% | 21.6% | 56.1% |
 | Croissance du CA | 5.9% | -23.7% | 36.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Best Mauna Kea Technologies Alternatives & Competitors (2026) : How Mauna Kea Technologies compares in its market Mauna Kea Technologies operates in medical equip and serves businesses in Allston. Below is a curated list of companies that buyers most often evaluate alongside Mauna Kea Technologies, with quick acc (https://compworth.com/company/mauna-kea-technologies/alternatives)
-- Mauna Kea Technologies SA, ALMKT:PAR profile - FT.com : 1 day ago · Mauna Kea Technologies SA formerly Mauna Kea Technologies SAS is a France-based medical device manufacturing company. The Company specializes in designing, developing, and selling... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALMKT:PAR)
-- Investisseurs - Mauna Kea Technologies : 21 hours ago · Mauna Kea Technologies obtient un avis favorable de la Haute Autorité de santé (HAS) pour le remboursement de Cellvizio® dans la caractérisation des tumeurs kystiques du pancréas en France (https://www.maunakeatech.com/fr/investisseurs/)
-- Mauna Kea Technologies annonce un chiffre d'affaires solide ... : Jan 15, 2026 · La combinaison du marché des kystes pancréatiques encore très peu pénétré aux États-Unis, du partenariat à fort potentiel avec TaeWoong Medical USA et de la poursuite de l’expansion géographique de CellTolerance aux États-Unis comme à  (https://www.maunakeatech.com/fr/actualites/mauna-kea-technologies-annonce-un-chiffre-daffaires-solide-pour-le-t4-2025-porte-par-une-acceleration-de-la-croissance-aux-etats-unis/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Finances - Mauna Kea Technologies : Jan 15, 2026 · Mauna Kea Technologies signe une convention d’avance en compte courant d’actionnaire de 4 M€ pour renforcer sa structure financière et financer sa croissance organique (https://www.maunakeatech.com/fr/finances/)
-- Mauna Kea Technologies : comptes, chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Mauna Kea Technologies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/mauna-kea-tech-FR0010609263-comptes.html)
+- Mauna Kea Technologies : comptes, chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Mauna Kea Technologies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/mauna-kea-tech-FR0010609263-comptes.html)
 - Mauna Kea Technologies publie ses résultats financiers 2025 ... : nsemble de l'annee 2025, le chiffre d'affaires s'est élevé à 8,2 millions d'euros, soit une augmentation de +7% par rapport à 2024. Cette croissance a été principalement tirée par les États-Unis, principal marché du Groupe, qui a enregistr. (https://www.maunakeatech.com/wp-content/uploads/2026/04/CP_MKEA_FY-2025-Results_FR.pdf)
-- Mauna Kea Technologies 2026 filings — annual reports ... : All 86 regulatory filings released by Mauna Kea Technologies in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mauna-kea-technologies/2026/)
+- Mauna Kea Technologies (EPA:ALMKT) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Mauna Kea Technologies SA (EPA:ALMKT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALMKT/revenue/)

@@ -1,6 +1,6 @@
 # Petrolia SE (PSE.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Cyprus
 - Effectif : 214
 - Devise : NOK
-- Capitalisation : 366,009,440
-- PER (12 mois) : 7.0454545
-- Cours / valeur comptable : 0.78707564
+- Capitalisation : 363,057,792
+- PER (12 mois) : 6.9886365
+- Cours / valeur comptable : 0.7807283
 - Marge nette : 8.2%
 - Marge opérationnelle : 2.6%
 - ROE : 10.4%
 - Dette / capitaux propres (%) : 32.568
 - Liquidité générale : 2.331
-- Rendement du dividende (%) : 6.23
+- Rendement du dividende (%) : 6.08
 - Bêta : -0.355
 - Plus haut 52 sem. : 7.0
 - Plus bas 52 sem. : 4.4
@@ -55,17 +55,24 @@ Ratios calculés :
 | ROE | 11.3% | 9.7% | 5.2% | -4.3% |
 | Croissance du CA | 12.9% | -1.3% | -2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2025-12-31 · Simply Wall St. · European Penny Stocks To Watch In December 2025
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Petrolia SE : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Petrolia SE (PSE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/finances-segments/)
+- Petrolia SE : Performances sectorielles - Services et ... : Services et équipements liés au pétrole - Autres Bourse Actions Action PSE Secteur Petrolia SE (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/secteur/)
+- Petrolia SE (0QAB) Peers & Similar Stocks Comparison  ADVFN : Petrolia SE (0QAB) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/london/petrolia-0QAB/peers-comparison)
+- Petrolia SE: Shareholders Board Members Managers and Company ... : Feb 28, 1997 · Business description: Petrolia SE Petrolia E&P Holdings Plc is a Cyprus-based company active within the oil and gas industry. It operates three business segments, namely Oil & Gas, Drilling & Well Technology and Oilfield Services. Its  (https://www.marketscreener.com/quote/stock/PETROLIA-SE-1413239/company/)
 
 ## Recherche web : résultats et perspectives
 
-- PETROLIA SE ANNUAL REPORT 25 : the business and the financial position of Petrolia SE and the undertakings included in the consolidated accounts taken as a whole together with a description of the principal risks and uncertainties that they are facing. (https://petrolia.eu/wp-content/uploads/2026/04/PSE-2025.pdf)
+- PETROLIA SE ANNUAL REPORT 25 : The consolidated financial statements of Petrolia SE have been prepared in compli-ance with IFRS Accounting Standards as endorsed by the EU and the requirements of the Cyprus Companies Law, Cap.113. (https://petrolia.eu/wp-content/uploads/2026/04/PSE-2025.pdf)
 - Petrolia SE 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Petrolia SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/petrolia-as/2026/)
-- Petrolia SE Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Petrolia SE is an energy company with two business segments: exploration & production (E&P) and OilService. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the repor (https://financialfilings.com/companies/petrolia-as/)
-- Petrolia SE publie ses résultats annuels pour l'exercice clos ... : Feb 26, 2026 · Petrolia SE a publié ses résultats financiers pour l'exercice complet clos au 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 60,35 millions USD, contre 53 ... (https://www.zonebourse.com/actualite-bourse/petrolia-se-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e5cdfde8bf725)
+- Petrolia SE Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Petrolia SE investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/petrolia-as/)
+- Petrolia SE (OSL:PSE) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Petrolia SE (OSL:PSE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PSE/revenue/)

@@ -1,6 +1,6 @@
 # Aurea SA (AURE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 446
 - Devise : EUR
-- Capitalisation : 47,157,788
-- PER (prévu) : 17.448277
-- Cours / valeur comptable : 0.6962025
+- Capitalisation : 47,903,364
+- PER (prévu) : 17.724138
+- Cours / valeur comptable : 0.70720965
 - Marge nette : -1.6%
 - Marge opérationnelle : 1.3%
 - ROE : -4.5%
@@ -56,20 +56,24 @@ Ratios calculés :
 | ROE | -8.1% | 1.4% | 6.4% | 4.3% |
 | Croissance du CA | -9.1% | -0.4% | -3.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-03 · Medical Device Network · Relief Cardiovascular secures $62m to develop heart failure device
 
 ## Recherche web : secteur et parts de marché
 
-- AUREA : Comparaison sectorielle de la santé financière ... : Dec 31, 2025 · Comparaison sectorielle AUREA Services et équipements environnementaux - Autres (Valeurs industrielles) - Performances sectorielles AURE:EPA (https://www.zonebourse.com/cours/action/AUREA-5408/secteur-finances/)
-- Aurea SA, AURE:PAR profile - FT.com - Financial Times : 21 hours ago · Aurea SA (AURE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AURE:PAR)
-- AUREA : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle AUREA Services et équipements environnementaux - Autres (Valeurs industrielles) - Performances sectorielles AURE:EPA (https://www.zonebourse.com/cours/action/AUREA-5408/secteur-notations/)
-- AUREA, European group dedicated to the circular economy  Auréa : The group AUREA, a pure player in the circular economy is the European leader in the recycling of black motor oils, manufacturing remould tyres from used tyres and recycling rigid PVC. (https://www.aurea-france.com/en/)
+- AUREA : Comparaison sectorielle de la santé financière ... : Dec 31, 2025 · Principaux concurrents ... Services et équipements environnementaux - Autres Bourse Actions (https://www.zonebourse.com/cours/action/AUREA-5408/secteur-finances/)
+- Aurea SA, AURE:PAR profile - FT.com - Financial Times : 2 days ago · Aurea SA (AURE:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AURE:PAR)
+- Aurea : secteur d’activité, comparables et performances ...AUREA: Shareholders Board Members Managers and Company ...RAP : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/AUREp)
+- AUREA: Shareholders Board Members Managers and Company ... : Jun 30, 2026 · AUREA specializes in recycling used motor oils (No. 1 in Europe), PVC wastes (No. 1 in Europe), aluminium, complex plastics and copper services. The group also offers used tires processing (No.1 in Europe) and water decontamination ser (https://www.marketscreener.com/quote/stock/AUREA-5408/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Auréa : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Auréa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aurea-FR0000039232-comptes.html)
+- Auréa : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS d'Auréa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aurea-FR0000039232-comptes.html)
 - Aurea 2025 filings — annual reports & disclosures : All 37 regulatory filings released by Aurea in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aurea/2025/)
-- Société AUREA (562122226) : Chiffre d'affaires, statuts ... : Description : AUREA Société anonyme au capital social de 11.264.261 euros Siège social : 3 avenue Bertie Albrecht 75008 Paris RCS de Paris : 562 122 226 Les comptes annuels et les comptes consolidés de l’exercice clos le 31 décembre 202 5 de la socié (https://www.pappers.fr/entreprise/aurea-562122226)
-- COMPTES ANNUELS - Pappers : AUREA Rapport du commissaire aux comptes sur les comptes annuels Exercice clos le 31 décembre 2025 Forvis Mazars SA Société anonyme d'expertise comptable et de commissariat aux comptes à directoire et conseil de surveillance Capital de 8 320 000 euro (https://www.pappers.fr/entreprise/aurea-491765228/comptes/AUREA+-+Comptes+sociaux+2025+20-08-2026.pdf)
+- Aurea SA (via Public) / Résultats annuels 2025 : Apr 28, 2026 · Dans ce contexte, AUREA réalise un chiffre d'affaires en recul de 4,8%, à 200,6 M€ par rapport à l'exercice 2024. Face à une conjoncture exceptionnelle, le Groupe a fait preuve d'agilité en ajustant rapidement le modèle économique de s (https://www.publicnow.com/view/94E85DF1A6C1B0F79BC5F7116443296C0B447BCB)
+- Aurea SA publie ses résultats annuels pour l'exercice clos le ... : Apr 30, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 222,72 millions d'euros, contre 244,88 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/aurea-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adcd188f222)

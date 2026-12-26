@@ -1,6 +1,6 @@
 # genOway Société anonyme (ALGEN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Biotechnology
 - Pays : France
 - Devise : EUR
-- Capitalisation : 20,481,962
-- PER (prévu) : 11.066666
-- Cours / valeur comptable : 0.9061135
+- Capitalisation : 21,715,816
+- PER (prévu) : 11.733333
+- Cours / valeur comptable : 0.96069866
 - Marge nette : -8.5%
 - Marge opérationnelle : -5.7%
 - ROE : -10.4%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 3.7% | 9.9% | 9.0% | 4.8% |
 | Croissance du CA | -5.0% | 10.0% | 17.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -62,9 +66,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Société GENOWAY (422123125) : Chiffre d'affaires, statuts ... : Études techniques et recherches scientifiques; tests sur animaux à des fins de recherche scientifique ; services d'ingénierie génétique, plus particulièrement dans le domaine de la modification génétique d’animaux ; services scientifiques, à savoir a (https://www.pappers.fr/entreprise/genoway-422123125)
-- Investisseurs - genOway : genOway SA (ALGEN) : Informations sur l'action, analyses, calendrier financier, communiqués financiers, rapports annuels, etc. (https://www.genoway.com/investisseurs)
+- Investors - genOway : genOway SA (ALGEN) : Informations sur l'action, analyses, calendrier financier, communiqués financiers, rapports annuels, etc. (https://www.genoway.com/investors)
+- Action genOway  Cours ALGEN Bourse Euronext Paris - Zonebourse : 3 days ago · genOway: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action genOway  ALGEN  FR0004053510  Euronext Paris (https://www.zonebourse.com/cours/action/GENOWAY-50015/)
 - Concurrents de GENOWAY - FranceBiotechnologies : Concurrents potentiels de GENOWAY Découvrez les entreprises qui peuvent aussi proposer des prestations de Biologie moléculaire, similaires à GENOWAY. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle  (https://www.francebiotechnologies.fr/entreprise/genoway-lyon/concurrents)
-- La CRO genOway accélère à l’international  ActuLabo : 1 day ago · La CRO de Lyon (69), qui recentre son activité sur les modèles précliniques génétiquement modifiés disponibles sur catalogue, vise une hausse de ses ventes de plus de 20 % au premier semestre 2027, hors coentreprise chinoise. genOway vien (https://actulabo.com/strategies/breves/la-cro-genoway-accelere-a-linternational)
 
 ## Recherche web : résultats et perspectives
 

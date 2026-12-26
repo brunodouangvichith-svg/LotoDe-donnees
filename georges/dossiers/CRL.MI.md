@@ -1,6 +1,6 @@
 # Carel Industries S.p.A. (CRL.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 2,264
 - Devise : EUR
-- Capitalisation : 3,335,412,992
-- PER (12 mois) : 36.158535
-- PER (prévu) : 29.140907
-- Cours / valeur comptable : 6.118448
+- Capitalisation : 3,318,539,008
+- PER (12 mois) : 35.97561
+- PER (prévu) : 28.993484
+- Cours / valeur comptable : 6.0874944
 - Marge nette : 14.0%
 - Marge opérationnelle : 16.7%
 - ROE : 21.1%
 - Dette / capitaux propres (%) : 28.744
 - Liquidité générale : 1.59
-- Rendement du dividende (%) : 0.64
+- Rendement du dividende (%) : 0.66
 - Bêta : 0.96
 - Plus haut 52 sem. : 32.9
 - Plus bas 52 sem. : 19.6
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 15.4% | 14.4% | 18.8% | 30.2% |
 | Croissance du CA | n/d | -11.0% | 19.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-20 · Simply Wall St. · Did Nine Month Earnings Strength Just Shift Carel Industries' (BIT:CRL) Investment Narrative?
@@ -75,4 +81,4 @@ Ratios calculés :
 - Ir Carel - Financial statements : Ir Carel Half year Financial Report for the period ended June 30th, 2018 (https://ir.carel.com/en/financial-statements/)
 - Financial information and governance  CAREL : CAREL Investor Relations is the official portal for shareholders, analysts and market stakeholders looking for the Group’s financial results and investor documents. (https://corporate.carel.com/financial)
 - Ir Carel - Financial Highlights : Ir Carel (1) Cash (+); Debt (-) (2) (EBITDA - NWC variations - CAPEX)/ (EBITDA) Download xls Revenues breakdown by sector (2025) Revenues breakdown by geographic area ... (https://ir.carel.com/en/highlights-finanziari-2-2-2/)
-- Consolidated results of 31 December 2025 - corporate.carel.com : Mar 11, 2026 · The Board of Directors of CAREL INDUSTRIES S.p.A. has approved the consolidated results as of 31 December 2025, confirming another year of strong growth for the Group. (https://corporate.carel.com/news-and-press-releases/consolidated-results-of-31-december-2025)
+- Carel Industries 2026 filings — annual reports & disclosures : All 90 regulatory filings released by Carel Industries in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/carel-industries/2026/)

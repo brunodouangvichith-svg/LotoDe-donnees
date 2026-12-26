@@ -1,6 +1,6 @@
 # TomTom N.V. (TOM2.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 3,300
 - Devise : EUR
-- Capitalisation : 405,816,064
-- PER (12 mois) : 13.633334
-- PER (prévu) : 11.480702
-- Cours / valeur comptable : 2.5865614
+- Capitalisation : 438,311,104
+- PER (12 mois) : 14.725
+- PER (prévu) : 12.4
+- Cours / valeur comptable : 2.793676
 - Marge nette : 5.9%
 - Marge opérationnelle : 11.7%
 - ROE : 21.2%
@@ -56,13 +56,24 @@ Ratios calculés :
 | ROE | -4.6% | -12.4% | -11.6% | -51.5% |
 | Croissance du CA | -3.4% | -1.8% | 9.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 129 | 135 | 129 | 131 |
+| Résultat opérationnel | 6 | 9 | 14 | 7 |
+| Résultat net | 5 | 7 | 14 | 5 |
+| Croissance du CA sur un an | -5.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Moby · TomTom’s Buyback Gives Its Turnaround a Year-End Lift
 - 2026-10-17 · Simply Wall St. · TomTom (ENXTAM:TOM2) Q3 Results Leave Stock Waiting For Revenue Recovery
 - 2026-10-15 · Investing.com · TomTom shares down 5% after job cuts and lower revenue outlook
 - 2026-10-07 · Simply Wall St. · Is Microsoft’s Expanding Copilot and Device Ecosystem Altering The Investment Case For Microsoft (MSFT)?
 - 2026-07-15 · GuruFocus.com · TomTom NV (TMOAY) Q2 2026 Earnings Call Highlights: Navigating Challenges with Strategic Progress
-- 2026-07-15 · Moby · TomTom Maps a Profit, Then Drives Into a Selloff
 
 ## Recherche web : secteur et parts de marché
 
@@ -75,5 +86,5 @@ Ratios calculés :
 
 - Comptes et résultats TomTom : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de TomTom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/tomtom-NL0013332471-comptes.html)
 - Investors - TomTom : Apr 16, 2026 · TomTom partners with Stadia Maps to support open-source location platforms 25 Nov 2026 (https://corporate.tomtom.com/investors/overview/)
-- TomTom - Rapports annuels - CompaniesMarketCap.com : TomTom N.V. est un spécialiste néerlandais de la géolocalisation basé à Amsterdam. Il est connu pour ses cartes, ses données de trafic en direct et ses logiciels de navigation, vendus aux constructeurs, aux groupes tech et aux États. (https://companiesmarketcap.com/fr/tomtom/rapports-annuels/)
-- Résultats entreprise TOMTOM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de TOMTOM OEMA Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTOEMA/)
+- Chiffre d'affaires et résultat TOMTOM, comptes détaillés ... : Consultez les comptes détaillés de la société TOMTOM. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/tomtom-NL0013332471,NL.html)
+- TomTom N.V. publie ses résultats financiers pour l'année ... : Feb 4, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 554,69 millions EUR contre 574,38 millions EUR l'année précédente. (https://www.zonebourse.com/actualite-bourse/tomtom-n-v-publie-ses-resultats-financiers-pour-l-annee-complete-close-au-31-decembre-2025-ce7e5adadf81ff26)

@@ -1,6 +1,6 @@
 # Ventura Offshore Holding Ltd. (VTURA.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Oil & Gas Drilling
 - Pays : Brazil
 - Devise : NOK
-- Capitalisation : 3,474,667,008
-- PER (12 mois) : 6.040516
-- PER (prévu) : 4.8976593
-- Cours / valeur comptable : 0.8985954
+- Capitalisation : 3,548,821,760
+- PER (12 mois) : 6.1694293
+- PER (prévu) : 5.0021825
+- Cours / valeur comptable : 0.9177727
 - Marge nette : 22.9%
 - Marge opérationnelle : 33.5%
 - ROE : 16.0%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.313
 - Plus haut 52 sem. : 38.9
-- Plus bas 52 sem. : 18.1
+- Plus bas 52 sem. : 18.15
 
 ## Activité (Yahoo Finance)
 
@@ -55,6 +55,15 @@ Ratios calculés :
 | ROE | 25.5% | n/d | 13.0% | -7126.4% |
 | Croissance du CA | n/d | n/d | 63.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 56 | 88 | 91 | 91 |
+| Résultat opérationnel | n/d | 27 | 33 | 35 |
+| Résultat net | n/d | 20 | 26 | 28 |
+| Croissance du CA sur un an | -42.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-11 · Offshore Technology · Energy Holdings plans $1bn combination with Ventura Offshore
@@ -64,13 +73,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Ventura Offshore Holding Ltd. (VTURF) Stock Competitors ... : Ventura Offshore Holding Ltd. (VTURF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VTURF/peers/comparison)
-- Ventura Offshore Holding Ltd., VTURA:OSL profile - FT.com : 1 day ago · The Company's core activities are focused on the Brazilian offshore oil and gas market, but it has also demonstrated its capability to operate in other key benign environment basins for deepwater... (https://markets.ft.com/data/equities/tearsheet/profile?s=VTURA:OSL)
-- Ventura Offshore Holding Ltd. : Comparaison sectorielle de la ... : Comparaison sectorielle Ventura Offshore Holding Ltd. Pétrole / Gaz - forage - Autres (Energie) - Performances sectorielles VTURF: (https://www.zonebourse.com/cours/action/VENTURA-OFFSHORE-HOLDING--212981967/secteur-finances/)
-- Ventura Offshore Holding Ltd. (VTURA.OL) Stock Price, News ... : Ventura Offshore Holding Ltd., a deep-water drilling contractor, provides offshore drilling services in deep and ultra-deep waters for the oil and gas industry in Brazil and... (https://finance.yahoo.com/quote/VTURA.OL/?fr=sycsrp_catchall)
+- Ventura Offshore Holding Ltd., VTURA:OSL profile - FT.com : 3 days ago · The Company's core activities are focused on the Brazilian offshore oil and gas market, but it has also demonstrated its capability to operate in other key benign environment basins for deepwater... (https://markets.ft.com/data/equities/tearsheet/profile?s=VTURA:OSL)
+- Analyse comparative pour Ventura Offshore Holding Ltd ... : Comprenez rapidement comment les performances financières de Ventura Offshore Holding Ltd se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance,... (https://fr.investing.com/pro/OB:VTURA/compare/OB:SEA1,OB:SOFF,OB:ENH,NYSE:NGS,OB:PRS,OB:NORAM)
+- A Ventura – Ventura Offshore : With over 50 years’ experience in the oil and gas industry, Ventura Offshore Holding Ltd is a global reference in offshore drilling. We have been operating in deepwater and ultra-deep water well drilling since 1998, consolidating our reputation of ex (https://ventura-offshore.com/en/a-ventura/)
 
 ## Recherche web : résultats et perspectives
 
 - Ventura Offshore Holding Ltd.: Publication of the 2025 Annual ... : Ventura Offshore Holding Ltd. is a deep-water drilling contractor providing offshore drilling services to the oil and gas industry since 1998 in Brazil and worldwide. (https://ventura-offshore.com/mfn_news/ventura-offshore-holding-ltd-publication-of-the-2025-annual-report/)
-- Ventura Offshore Holding 2026 filings — annual reports ... : All 55 regulatory filings released by Ventura Offshore Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ventura-offshore-holding/2026/)
 - Ventura Offshore Holding Investor Relations — Annual Reports ... : Dec 31, 2025 · Ventura Offshore Holding investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ventura-offshore-holding/)
-- Ventura Offshore Holding (OSL:VTURA) Revenue - Stock Analysis : 22 hours ago · Current and historical revenue information for Ventura Offshore Holding Ltd. (OSL:VTURA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VTURA/revenue/)
+- Ventura Offshore Holding 2026 filings — annual reports ... : All 55 regulatory filings released by Ventura Offshore Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ventura-offshore-holding/2026/)
+- Ventura Offshore Holding Ltd accounts September 30 2026_final : First-priority security was established in the two rigs owned by Universal Energy Resources Inc Group at the date of the acquisition, the shares in Ventura Offshore Midco Ltd. and all subsidiaries, together with assignment of earnings and insurances  (https://storage.mfn.se/62b43534-6228-46ab-856e-e24b3931c288/vtura-3q26-interim-report.pdf)

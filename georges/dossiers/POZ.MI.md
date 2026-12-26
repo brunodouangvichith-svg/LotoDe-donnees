@@ -1,6 +1,6 @@
 # Pozzi Milano S.p.A. (POZ.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 49
 - Devise : EUR
-- Capitalisation : 20,391,550
-- PER (12 mois) : 13.266667
-- Cours / valeur comptable : 1.3006536
+- Capitalisation : 20,289,078
+- PER (12 mois) : 13.2
+- Cours / valeur comptable : 1.2941177
 - Marge nette : 5.8%
 - Marge opérationnelle : 9.7%
 - ROE : 15.8%
@@ -56,16 +56,20 @@ Ratios calculés :
 | ROE | 13.2% | 12.7% | 13.7% | 16.7% |
 | Croissance du CA | 8.3% | 9.1% | -9.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Pozzi Milano Spa (POZ) Peers & Similar Stocks Comparison  ADVFN : Pozzi Milano Spa (POZ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/POZ/peers-comparison)
 - Top Pozzi Milano Alternatives, Competitors - CB Insights : Pozzi Milano 's top competitors include Snaidero, Legami, and Compagnie europeenne de luxe et traditions. Snaidero specializes in kitchen design, rooted in the tradition of Italian design. The company offers kitchen furnishings that combine aesthetic (https://www.cbinsights.com/company/pozzi-milano/alternatives-competitors)
+- Pozzi Milano Spa (POZ) Peers & Similar Stocks Comparison  ADVFN : Pozzi Milano Spa (POZ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/POZ/peers-comparison)
 - Pozzi Milano S.p.A. : Comparaison Sectorielle (Publicité ... : Comparaison sectorielle Pozzi Milano S.p.A. Publicité extérieure (Consommation cyclique) - Performances sectorielles POZ:BIT (https://www.zonebourse.com/cours/action/POZZI-MILANO-S-P-A-141140530/secteur-consensus/)
-- The Group – Pozzi Milano : Dec 31, 2025 · The Group Pozzi Milano S.p.A. is one of the leading players in the tableware and home products market. In the tableware sector, the company stands out with historic brands catering to different occasions of use, offering a wide range o (https://www.pozzimilano.it/en/the-group/)
+- Pozzi Milano S.p.A. : Performances sectorielles - Publicité ... : Comparaison sectorielle Pozzi Milano S.p.A. Publicité extérieure (Consommation cyclique) - Performances sectorielles POZ:BIT (https://www.zonebourse.com/cours/action/POZZI-MILANO-S-P-A-141140530/secteur/)
 
 ## Recherche web : résultats et perspectives
 

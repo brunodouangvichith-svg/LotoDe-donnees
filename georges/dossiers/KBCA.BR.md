@@ -1,6 +1,6 @@
 # KBC Ancora SA (KBCA.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,16 +8,16 @@
 - Industrie : Asset Management
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 6,592,213,504
-- PER (12 mois) : 16.589148
-- PER (prévu) : 18.329763
-- Cours / valeur comptable : 1.8386459
+- Capitalisation : 6,684,627,968
+- PER (12 mois) : 16.920078
+- PER (prévu) : 18.586723
+- Cours / valeur comptable : 1.8644214
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : 10.9%
 - Dette / capitaux propres (%) : 2.789
 - Liquidité générale : 0.855
-- Rendement du dividende (%) : 5.09
+- Rendement du dividende (%) : 4.98
 - Bêta : 0.625
 - Plus haut 52 sem. : 100.2
 - Plus bas 52 sem. : 65.2
@@ -45,6 +45,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.9% | 8.9% | 10.6% | 8.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-01-29
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-28 · Simply Wall St. · KBC Ancora (ENXTBR:KBCA) Stock Could Be Overvalued After Its 202% Five Year Run
@@ -53,14 +59,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- KBC Ancora SA: Objectif de Cours et Consensus des Analystes ... : 1 day ago · KBC Ancora SA: Evolution du consensus et de l'objectif de cours des analystes Action KBC Ancora SA  KBCA  BE0003867844  Euronext Bruxelles (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-53036/consensus/)
-- KBC Ancora SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle KBC Ancora SA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles KB9: (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-50915800/secteur-valorisation/)
-- KBC Ancora : Aug 8, 2021 · KBC Ancora est, aux côtés de Cera, un actionnaire clé de KBC Groupe qui investit de cette manière dans la création de valeur durable à long terme. Découvrez notre mission, structure et stratégie. (https://www.kbcancora.be/fr/)
-- KBC Ancora : KBC Ancora, together with Cera, is a core shareholder of KBC Group, investing in sustainable long-term value. Discover our mission, structure, and strategy. (https://www.kbcancora.be/en/)
+- KBC Ancora SA : Comparaison Sectorielle (Sociétés holdings ... : Comparaison sectorielle KBC Ancora SA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles KB9: (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-50915800/secteur-consensus/)
+- Secteur KBC Ancora SA - Zonebourse.com : Comparaison sectorielle KBC Ancora SA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles KBCA:EBR (https://www.zonebourse.com/cours/action/KBC-ANCORA-SA-53036/secteur/)
+- KBC Ancora (EBR:KBCA) Stock Price, Chart & NewsKBC Groupe ou KBC Ancora : quelle action préférer - TestachatsKBC Ancora  : 4 days ago · Get the latest KBC Ancora SA (EBR:KBCA) stock price quote with financials, statistics, dividends, charts, historical data and more. May 8, 2026 · KBC Groupe ou KBC Ancora : laquelle choisir pour profiter au mieux du rendement et de la so (https://stockanalysis.com/quote/ebr/KBCA/)
+- KBC Groupe ou KBC Ancora : quelle action préférer - Testachats : May 8, 2026 · KBC Groupe ou KBC Ancora : laquelle choisir pour profiter au mieux du rendement et de la solidité du groupe ? (https://www.test-achats.be/invest/investir/actions/articles/2026/05/kbc-groupe-ancora-comparaison)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - KBC Ancora : Annual Report KBC Ancora 2025/2026 (pdf) Annual Report KBC Ancora 2025/2026 (xHTML) ... (https://www.kbcancora.be/en/financiele-informatie/jaarverslagen)
-- Financial results - KBC AncoraComptes et résultats KBC Ancora : chiffre d'affaires ...Bilans de KBC ANCORA 2008–2025 – B : KBC Ancora’s operating expenses break down into costs relating exclusively to KBC Ancora, such as costs incurred in connection with financial services, costs in relation to stock market listing, costs in connection with management activities and cost (https://www.kbcancora.be/en/financiele-informatie/financiele-resultaten)
-- Comptes et résultats KBC Ancora : chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS de KBC Ancora : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/kbc-ancora-BE0003867844-comptes.html)
-- Bilans de KBC ANCORA 2008–2025 – BCE 0464.965.639 : Comptes annuels de KBC ANCORA (BCE 0464.965.639) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 6 778 € en 2025. (https://be.welipro.com/c/kbc-ancora-85534002/comptes)
+- Annual reports - KBC Ancora : Annual Report KBC Ancora 2020/2021 Annual Report KBC Ancora 2019/2020 Annual Report KBC Ancora 2018/2019 Annual Report KBC Ancora 2017/2018 Annual Report KBC Ancora 2016/2017 Annual Report KBC Ancora 2015/2016 Annual Report KBC Ancora 2014/2015 Annua (https://www.kbcancora.be/en/financiele-informatie/jaarverslagen)
+- Financial results - KBC AncoraKBC Ancora SA Annual Report FY2026 - Rapport financier… (FR)KBC Ancora Annual Report FY202 : The table below summarizes result, recurring result (i.e. after adjustment for reversal of impairments) and total gross dividends paid by KBC Ancora over the past 10 financial years. Sep 29, 2026 · KBC Ancora SA (KBCA · BE0003867844) Annual Report FY (https://www.kbcancora.be/en/financiele-informatie/financiele-resultaten)
+- KBC Ancora SA Annual Report FY2026 - Rapport financier… (FR) : Sep 29, 2026 · KBC Ancora SA (KBCA · BE0003867844) Annual Report FY2026 (FR), published Sept. 29, 2026. "Rapport financier annuel - Jaarverslag KBC Ancora 2025-2026 - FR (Low res)" (https://financialfilings.com/filings/kbc-ancora-sa/annual-report/2026/64339582/)
+- KBC Ancora Annual Report FY2026 - Rapport financier annuel (FR) : Sep 29, 2026 · KBC Ancora SA (KBCA · BE0003867844) Annual Report FY2026 (FR), published Sept. 29, 2026. "Rapport financier annuel" (https://financialfilings.com/filings/kbc-ancora-sa/annual-report/2026/64339555/)

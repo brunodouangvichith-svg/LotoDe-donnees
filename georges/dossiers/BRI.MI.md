@@ -1,6 +1,6 @@
 # Brioschi Sviluppo Immobiliare S.p.A. (BRI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 51
 - Devise : EUR
-- Capitalisation : 41,292,028
-- Cours / valeur comptable : 0.3758865
+- Capitalisation : 43,940,952
+- Cours / valeur comptable : 0.4
 - Marge nette : 29.7%
 - Marge opérationnelle : 2.0%
 - ROE : 5.0%
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 4.9% | -0.9% | -1.6% | 27.4% |
 | Croissance du CA | -8.7% | 15.9% | -90.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
+- Brioschi Sviluppo Immobiliare spa Fundamental Company Report ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, Brioschi Sviluppo Immobiliare spa annual and quarterly forecasts made by stock market experts. (https://www.researchandmarkets.com/reports/4097426/brioschi-sviluppo-immobiliare-spa-fundamental)
 - Brioschi Sviluppo Immobiliare S.p.A. (BRI) Stock Price Today ... : View the latest Brioschi Sviluppo Immobiliare S.p.A. (BRI) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/IT/BRI)
-- Brioschi Sviluppo Immobiliare S.p.A. : Brioschi Sviluppo Immobiliare S.p.A. research and ratings by Barron's. View BRI revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/bri/research-ratings?countrycode=it)
-- Brioschi Sviluppo Immobiliare spa, BRI:MIL profile - FT.com : 4 days ago · Brioschi Sviluppo Immobiliare SpA is an Italy-based company engaged in the Real Estate Industry. The Company is active across different segments focused on the development of urban areas,... (https://markets.ft.com/data/equities/tearsheet/profile?s=BRI:MIL)
-- Brioschi Sviluppo Immobiliare S.p.A.: Shareholders Board ... : Apr 25, 2010 · Brioschi Sviluppo Immobiliare SpA is an Italy-based company engaged in the Real Estate Industry. The Company is active across different segments focused on the development of urban areas, through the design and construction of real est (https://www.marketscreener.com/quote/stock/BRIOSCHI-SVILUPPO-IMMOBIL-76154/company/)
+- Brioschi Sviluppo Immobiliare (BIT:BRI) Market Cap & Net Worth : Dec 17, 2026 · Current and historical market capitalization for Brioschi Sviluppo Immobiliare S.p.A. (BIT:BRI) stock, including annual, quarterly and daily history with a chart and statistics. (https://stockanalysis.com/quote/bit/BRI/market-cap/)
+- BRIOSCHI SVILUPPO IMMOBILIARE SPA Company Profile  MILANO ... : Find company research, competitor information, contact details & financial data for BRIOSCHI SVILUPPO IMMOBILIARE SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.brioschi_sviluppo_immobiliare_spa.cf67e94606972b0a33b3d8c152a1eed2.html)
 
 ## Recherche web : résultats et perspectives
 
 - FINANCIAL REPORTS - Brioschi : Brioschi Sviluppo Immobiliare S.p.A., sede legale in Via G.B. Piranesi 10, 20137 Milano - C.F., P.IVA e Reg. Impr. Milano n. 00720900158 - Capitale sociale: Euro 114.514.674 i.v. (https://www.brioschi.it/en/28/)
 - BILANCI E RELAZIONI - Brioschi : Brioschi Sviluppo Immobiliare S.p.A., sede legale in Via G.B. Piranesi 10, 20137 Milano - C.F., P.IVA e Reg. Impr. Milano n. 00720900158 - Capitale sociale: Euro 114.514.674 i.v. (https://www.brioschi.it/it/Bilanci+e+Relazioni/)
-- BRIOSCHI SVILUPPO IMMOBILIARE S.P.A. - Report Aziende : BRIOSCHI SVILUPPO IMMOBILIARE S.P.A. opera nella provincia di Milano con un fatturato nettamente superiore alla media provinciale. Costituita nel 1907, la società conta 119 anni di attività. Nel 2025 il fatturato è di €1,2 milioni, in leggero calo (- (https://www.reportaziende.it/brioschi_sviluppo_immobiliare_spa_mi_00720900158)
+- BRI.IT  Brioschi Sviluppo Immobiliare S.p.A. Financial ...Brioschi Sviluppo Immobiliare SpA (BRI.MI) Annual ReportBRIOSC : Brioschi Sviluppo Immobiliare S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BRI.IT financial statements in full. Dec 9, 2026 · Brioschi Sviluppo Immobiliare SpA (BRI.MI) annual report: fiscal-year re (https://www.wsj.com/market-data/quotes/IT/BRI/financials)
 - Brioschi Sviluppo Immobiliare SpA (BRI.MI) Annual Report : Dec 9, 2026 · Brioschi Sviluppo Immobiliare SpA (BRI.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/bri-mi/annual-report/)

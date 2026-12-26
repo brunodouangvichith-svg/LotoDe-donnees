@@ -1,6 +1,6 @@
 # ShaMaran Petroleum Ltd. (SNM.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Oil & Gas E&P
 - Pays : Bermuda
 - Devise : NOK
-- Capitalisation : 4,389,006,848
-- PER (12 mois) : 3.897436
-- PER (prévu) : 2.6292896
-- Cours / valeur comptable : 1.3870065
+- Capitalisation : 4,360,131,584
+- PER (12 mois) : 3.871795
+- PER (prévu) : 2.611992
+- Cours / valeur comptable : 1.3778814
 - Marge nette : 57.3%
 - Marge opérationnelle : 63.7%
 - ROE : 39.4%
@@ -54,14 +54,31 @@ Ratios calculés :
 | ROE | 10.7% | 36.8% | -19.2% | 70.2% |
 | Croissance du CA | 41.6% | 32.0% | -53.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 85 | 18 | 38 | 55 |
+| Résultat opérationnel | 67 | 11 | 21 | 27 |
+| Résultat net | 63 | 9 | 17 | 23 |
+| Croissance du CA sur un an | 192.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-08
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ShaMaran Petroleum - Wikipedia : ShaMaran has non-operated working interests in two adjacent oil blocks in Kurdistan. The Company has a 50 percent working interest (66.67 percent paying interest) in the Atrush Block production sharing contract. The Atrush field was first discovered  (https://en.wikipedia.org/wiki/ShaMaran_Petroleum)
+- ShaMaran Petroleum Ltd. : Comparaison Sectorielle (Pétrole et ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SHAMARAN-PETROLEUM-LTD-210999093/secteur-consensus/)
+- Home  ShaMaran Petroleum Ltd. : ShaMaran is an independent oil and gas company with non-operated stakes in several fields in Iraq. The Company indirectly holds a 50% working interest in the Atrush Block and an 18% working interest in the Sarsang Block, both in the Kurdistan Region  (https://shamaranpetroleum.com/)
+- ShaMaran Petroleum Ltd. : Comparaison sectorielle par ... : Sep 22, 2026 · Comparaison sectorielle ShaMaran Petroleum Ltd. Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles S36:FRA (https://www.zonebourse.com/cours/action/SHAMARAN-PETROLEUM-LTD-210999093/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Reports  ShaMaran Petroleum Ltd. : ShaMaran Petroleum Ltd. is a Canadian independent oil and gas exploration and production company with assets in the Kurdistan region of Iraq. (https://shamaranpetroleum.com/investors/financial-reports-other-filings/financial-reports/)
+- Annual Report - shamaranpetroleum.com : INTRODUCTION Management’s discussion and analysis (“MD&A”) of the financial and operating results of ShaMaran Petroleum Corp. (together with its subsidiaries, “ShaMaran” or the “Company”) is prepared with an effective date of March 4, 2026, and is in (https://shamaranpetroleum.com/site/assets/files/5601/2025_annual_report_final.pdf)
+- ShaMaran Petroleum Corp. 2026 filings — annual reports ... : All 112 regulatory filings released by ShaMaran Petroleum Corp. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/shamaran-petroleum-corp/2026/)
+- ShaMaran Petroleum (OSL:SNM) Financials Overview : Dec 11, 2026 · Financials overview for ShaMaran Petroleum (OSL:SNM) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/SNM/financials/)

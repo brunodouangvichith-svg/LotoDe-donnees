@@ -1,6 +1,6 @@
 # DBA Group S.p.A. (DBA.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 890
 - Devise : EUR
-- Capitalisation : 44,996,168
-- PER (12 mois) : 9.363636
-- PER (prévu) : 7.516876
-- Cours / valeur comptable : 1.6137877
+- Capitalisation : 44,668,528
+- PER (12 mois) : 9.295455
+- PER (prévu) : 7.4621425
+- Cours / valeur comptable : 1.602037
 - Marge nette : 3.4%
 - Marge opérationnelle : 6.3%
 - ROE : 19.6%
 - Dette / capitaux propres (%) : 52.963
 - Liquidité générale : 1.292
-- Rendement du dividende (%) : 3.41
+- Rendement du dividende (%) : 3.42
 - Bêta : 0.462
 - Plus haut 52 sem. : 4.8
 - Plus bas 52 sem. : 3.11
@@ -57,13 +57,17 @@ Ratios calculés :
 | ROE | 17.5% | 12.3% | 17.9% | 3.2% |
 | Croissance du CA | 10.9% | 1.9% | 35.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

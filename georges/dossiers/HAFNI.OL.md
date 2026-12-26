@@ -1,6 +1,6 @@
 # Hafnia Limited (HAFNI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Singapore
 - Effectif : 4,876
 - Devise : NOK
-- Capitalisation : 46,092,013,568
-- PER (12 mois) : 5.9874825
-- PER (prévu) : 8.724067
-- Cours / valeur comptable : 1.4958981
+- Capitalisation : 45,931,417,600
+- PER (12 mois) : 6.1024184
+- PER (prévu) : 8.693669
+- Cours / valeur comptable : 1.490686
 - Marge nette : 26.6%
 - Marge opérationnelle : 23.5%
 - ROE : 27.3%
 - Dette / capitaux propres (%) : 31.72
 - Liquidité générale : 1.606
-- Rendement du dividende (%) : 12.89
+- Rendement du dividende (%) : 12.47
 - Bêta : -0.208
 - Plus haut 52 sem. : 106.0
 - Plus bas 52 sem. : 51.7
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 14.6% | 34.2% | 35.6% | 37.4% |
 | Croissance du CA | -20.5% | 7.4% | 38.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | n/d | n/d | 2,282 |
+| Résultat opérationnel | 161 | 240 | 151 | 100 |
+| Résultat net | 171 | 278 | 180 | 110 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Hafnia (OB:HAFNI) Stock Looks Fairly Valued After Special Dividend Move
@@ -66,14 +77,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Top Hafnia (HAFN) Competitors 2026  MarketBeat : 2 days ago · Is Hafnia (NYSE:HAFN) the best stock in the Oil, Gas & Consumable Fuels industry? Compare HAFN to competitors like TRMD and ASC with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/HAFN/competitors-and-alternatives/)
 - Hafnia Limited (HAFN) Stock Competitors & Similar Stocks ...Hafnia Limited (HAFN) Competitive Analysis & Comparison ...H : Hafnia Limited (HAFN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Aug 30, 2026 · Competition analysis of Hafnia Limited (HAFN). Compares it with key compet (https://seekingalpha.com/symbol/HAFN/peers/comparison)
 - Hafnia Limited (HAFN) Competitive Analysis & Comparison ... : Aug 30, 2026 · Competition analysis of Hafnia Limited (HAFN). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NYSE/HAFN/competition)
-- Hafnia Limited Market share relative to its competitors, as ... : Market share of Hafnia Limited relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships such a (https://csimarket.com/stocks/competitionSEG2.php?code=HAFN)
-- Hafnia Limited (HAFN) Competitors Analysis – Financhill : 3 days ago · Who are Hafnia Limited's biggest competitors? Compare Hafnia Limited (HAFN) vs. main competitors. (https://financhill.com/stocks/nyse/hafn/competitors)
+- Hafnia (HAFN) Competitors: Peer Stocks Compared : 1 day ago · Hafnia (HAFN) competitors: 12 similar companies, including ZIM Integrated Shipping Services, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/HAFN/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Hafnia - Financials - Annual Reports : Shareholders may also request a printed copy of the 2025 Annual Report, including the Audited Financial Statements 2025, on Form 20-F free of charge by email to ir@hafnia.com. (https://investor.hafnia.com/financials/annual-reports/default.aspx)
-- Hafnia - Financials - Quarterly Results : Unsubscribe Cookie Information Privacy Policy LinkedIn Instagram © Hafnia 2026 Powered By Q4 Inc. 5.195.2.1 (https://investor.hafnia.com/financials/quarterly-results/default.aspx)
-- Hafnia (HAFN) Revenue 2017-2026 - Stock Analysis : 1 day ago · Current and historical revenue information for Hafnia Limited (HAFN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/hafn/revenue/)
+- HAFNIA LIMITED: Annual Report 2025 : Apr 17, 2026 · Hafnia Limited ("Hafnia", the "Company", OSE ticker code: "HAFNI", NYSE ticker code: “HAFN”) today published and filed with the U.S. Securities and Exchange Commission its 2025 Annual Report on Form 20-F, which includes the Company’s a (https://investor.hafnia.com/ir-news/news-details/2026/HAFNIA-LIMITED-Annual-Report-2025-2026-QJC4DAvXeB/default.aspx)
+- HAFNIA QUARTERLY-FINANIAL-INFORMATION-Q1 -2026 : In Q1 2026, Hafnia recorded a net profit of USD 179.7 million, equivalent to a profit of USD 0.36 per share1 (Q1 2025: USD 63.2 million, equivalent to a profit of USD 0.13 per share). (https://hafnia.com/wp-content/uploads/sites/5/2026/05/Hafnia-Q1-2026-Earnings-Report-vF2.pdf)
 - Hafnia Limited Q2 and H1 2026 : In Q2 2026, Hafnia recorded a net profit of USD 277.8 million, equivalent to a profit of USD 0.56 per share1 (Q2 2025: USD 75.3 million, equivalent to a profit of USD 0.15 per share). (https://hafnia.com/wp-content/uploads/sites/5/2026/08/Hafnia-Q2-2026-Earnings-Report-vF.pdf)

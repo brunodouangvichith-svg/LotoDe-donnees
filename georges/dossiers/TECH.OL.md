@@ -1,6 +1,6 @@
 # Techstep ASA (TECH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 180
 - Devise : NOK
-- Capitalisation : 259,178,848
-- PER (prévu) : 1.2928572
-- Cours / valeur comptable : 0.25110987
+- Capitalisation : 259,894,832
+- PER (prévu) : 1.2964287
+- Cours / valeur comptable : 0.25180355
 - Marge nette : -30.5%
 - Marge opérationnelle : -28.1%
 - ROE : -69.4%
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | -21.3% | -8.0% | -7.8% | -12.1% |
 | Croissance du CA | -6.7% | -1.6% | -14.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 169 | 229 | 219 | 283 |
+| Résultat opérationnel | -143 | -23 | -22 | -56 |
+| Résultat net | -151 | -30 | -29 | -54 |
+| Croissance du CA sur un an | -24.0% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-12 · GuruFocus.com · Techstep ASA (OSL:TECH) Q2 2026 Earnings Call Highlights: Revenue Growth Meets Margin Pressure
@@ -64,14 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Techstep ASA : Performances sectorielles - Logiciels - Autres : 4 days ago · Comparaison sectorielle Techstep ASA Logiciels - Autres (Technologie) - Performances sectorielles TECH: (https://www.zonebourse.com/cours/action/TECHSTEP-ASA-1413094/secteur/)
 - Techstep ASA (0K2D) Publicly Disclosed Competitors ... - ADVFN : Techstep ASA (0K2D) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0K2D/competitors)
-- Techstep ASA, TECH:OSL profile - FT.com - Financial Times : 4 days ago · Techstep ASA (TECH:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TECH:OSL)
-- Aperçu financier de Techstep ASA (TECH.OL) : Ces chiffres proviennent des rapports annuels et intermédiaires de Techstep ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les péri (https://companiesmarketcap.com/fr/techstep-asa/apercu/)
+- Techstep ASA : Performances sectorielles - Logiciels - Autres : Dec 18, 2026 · Comparaison sectorielle Techstep ASA Logiciels - Autres (Technologie) - Performances sectorielles TECH: (https://www.zonebourse.com/cours/action/TECHSTEP-ASA-1413094/secteur/)
+- Techstep ASA, TECH:OSL profile - FT.com - Financial Times : 3 days ago · Techstep ASA (TECH:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TECH:OSL)
+- Concurrents de techstep.no - Top sites comme techstep.no ... : Les 10 sites les plus performants comme techstep.no en novembre 2026 sont classés par leur affinité avec techstep.no en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/techstep.no/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Techstep ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Techstep ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/techstep/)
-- Techstep ASA 2026 filings — annual reports & disclosures : All 90 regulatory filings released by Techstep ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/techstep/2026/)
-- Financial calendar - Techstep : Feb 13, 2026 · Techstep investor information; financial calendar. (https://www.techstep.io/investor/financial-calendar)
-- Techstep ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 👨💻 Logiciels informatique 👩💻 Tech Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/techstep-asa/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

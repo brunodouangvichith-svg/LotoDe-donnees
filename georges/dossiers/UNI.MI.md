@@ -1,6 +1,6 @@
 # Unipol Assicurazioni S.p.A. (UNI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 12,590
 - Devise : EUR
-- Capitalisation : 20,976,631,808
-- PER (12 mois) : 12.258621
-- PER (prévu) : 13.48807
-- Cours / valeur comptable : 2.0308485
+- Capitalisation : 21,515,061,248
+- PER (12 mois) : 12.5732765
+- PER (prévu) : 13.828445
+- Cours / valeur comptable : 2.0829763
 - Marge nette : 14.6%
 - Marge opérationnelle : 20.5%
 - Dette / capitaux propres (%) : 40.819
-- Rendement du dividende (%) : 4.07
+- Rendement du dividende (%) : 3.73
 - Bêta : 0.587
 - Plus haut 52 sem. : 29.44
 - Plus bas 52 sem. : 18.3
@@ -45,6 +45,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 14.3% | 11.5% | 13.8% | 7.7% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-26
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-24 · Simply Wall St. · Unipol Assicurazioni (BIT:UNI) Earnings Put Its Fair Value Narrative Back In Focus
@@ -55,14 +61,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Market shares  Gruppo Unipol : Market shares Competitive Positioning – Unipol Group stands as a key player in the Italian insurance market and a top-ten group in Europe. (https://www.unipol.com/en/investors/financial-data/market-shares)
 - Unipol Assicurazioni SpA (UNIAXA) Comparaison des Concurrents ... : Unipol Assicurazioni SpA (UNIAXA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/UNIAXA/concurrents)
+- Market shares  Gruppo Unipol : Market shares Competitive Positioning – Unipol Group stands as a key player in the Italian insurance market and a top-ten group in Europe. (https://www.unipol.com/en/investors/financial-data/market-shares)
+- Unipol Assicurazioni S.p.A. : Comparaison Sectorielle ... : Comparaison sectorielle Unipol Assicurazioni S.p.A. Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles UNI:BIT (https://www.zonebourse.com/cours/action/UNIPOL-ASSICURAZIONI-S-P--10344390/secteur-consensus/)
 - Secteur Unipol Assicurazioni S.p.A. - Zonebourse.com : Oct 9, 2026 · Comparaison sectorielle Unipol Assicurazioni S.p.A. Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles UNI:BIT (https://www.zonebourse.com/cours/action/UNIPOL-ASSICURAZIONI-S-P--10344390/secteur/)
-- Unipol Assicurazioni S.p.A. : Comparaison Sectorielle ... : Comparaison sectorielle Unipol Assicurazioni S.p.A. Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles UIPN:ETR (https://www.zonebourse.com/cours/action/UNIPOL-ASSICURAZIONI-S-P--194892826/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Unipol Annual Report 2025 (IT, Mar 27, 2026) : Mar 27, 2026 · Pur in un contesto caratterizzato da crescenti complessità, il Gruppo Unipol chiude il 2025 con risultati particolarmente positivi, a testimonianza della validità della nostra strategia e della capacità di realizzare gli impegni assunt (https://financialfilings.com/filings/unipol/annual-report/2026/33064318/)
-- Unipol -Annual Report 2025 - 2025 Draft Annual… (Apr 7, 2026 ... : Apr 7, 2026 · For Unipol, the Annual Report has never simply been a report on the year just ended, but also the story of the value generated and the decisions that guide its future. (https://financialfilings.com/filings/unipol/annual-report/2026/33732498/)
 - Unipol Assicurazioni S.p.A. publie ses résultats annuels pour ... : Feb 20, 2026 · Unipol Assicurazioni S.p.A. a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société affiche un résultat net de 1 482 millions... (https://www.zonebourse.com/actualite-bourse/unipol-assicurazioni-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5dddde8afe20)
+- Unipol -Annual Report 2025 - 2025 Draft Annual… (Apr 7, 2026 ... : Apr 7, 2026 · For Unipol, the Annual Report has never simply been a report on the year just ended, but also the story of the value generated and the decisions that guide its future. (https://financialfilings.com/filings/unipol/annual-report/2026/33732498/)
+- Unipol Annual Report 2025 (IT, Mar 27, 2026) : Mar 27, 2026 · Pur in un contesto caratterizzato da crescenti complessità, il Gruppo Unipol chiude il 2025 con risultati particolarmente positivi, a testimonianza della validità della nostra strategia e della capacità di realizzare gli impegni assunt (https://financialfilings.com/filings/unipol/annual-report/2026/33064318/)
 - Résultats entreprise UNIPOL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de UNIPOL UNI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gUNI/)

@@ -1,6 +1,6 @@
 # Enervit S.p.A. (ENV.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 258
 - Devise : EUR
-- Capitalisation : 80,634,000
-- PER (12 mois) : 19.695652
-- PER (prévu) : 15.620691
-- Cours / valeur comptable : 2.449973
+- Capitalisation : 80,100,000
+- PER (12 mois) : 19.565218
+- PER (prévu) : 15.5172415
+- Cours / valeur comptable : 2.433748
 - Marge nette : 4.0%
 - Marge opérationnelle : 5.7%
 - ROE : 12.8%
 - Dette / capitaux propres (%) : 37.57
 - Liquidité générale : 1.491
-- Rendement du dividende (%) : 4.94
+- Rendement du dividende (%) : 4.78
 - Bêta : 0.525
 - Plus haut 52 sem. : 5.46
 - Plus bas 52 sem. : 3.52
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 12.6% | 12.7% | 13.0% | 14.2% |
 | Croissance du CA | 6.7% | 13.3% | 11.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-21 · Simply Wall St. · Top European Dividend Stocks To Consider In April 2026
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Top Enervit Competitors and Alternatives  Craft.co : Enervit's main competitors include First Class Brands, THIS, Lotus Bakeries and Eat Just. Compare Enervit to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/enervit/competitors)
-- Enervit - 2026 Company Profile & Team - TracxnEnervit S.p.A.: Shareholders Board Members Managers and ...ENERVIT SPA Com : Dec 4, 2026 · Enervit is a public company based in Milan (Italy), founded in 1954 by Paolo Sorbini. It operates as an Internet-first brand of nutrition drinks. Enervit has raised an undisclosed amount in funding. The company has 412 active competitor (https://tracxn.com/d/companies/enervit/__kqVAXb2-zsZO56bC-5PIc8Fbpkd7p6X-7ChNrKpp_F8)
-- Enervit S.p.A.: Shareholders Board Members Managers and ... : Dec 31, 1991 · Business description: Enervit S.p.A. Enervit SpA is an Italy-based company operating in the food and nutritional products industry. The Company develops, manufactures and commercializes functional foods and nutritional supplements for  (https://www.marketscreener.com/quote/stock/ENERVIT-S-P-A-3815960/company/)
-- ENERVIT SPA Company Profile  ZELBIO, COMO  Competitors ... : Find company research, competitor information, contact details & financial data for ENERVIT SPA of ZELBIO, COMO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.enervit_spa.f183a94157357cd3652bad6128e5581f.html)
+- Enervit S.p.A. (0N9T) Actions en circulation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Enervit S.p.A. car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/LSE:0N9T/explorer/shares_out)
+- Enervit - 2026 Company Profile & Team - TracxnEnervit S.p.A. Food SupplementEnervit S.p.A. : Segments d'activités et Rép : Dec 4, 2026 · Enervit is a public company based in Milan (Italy), founded in 1954 by Paolo Sorbini. It operates as an Internet-first brand of nutrition drinks. Enervit has raised an undisclosed amount in funding. The company has 412 active competitor (https://tracxn.com/d/companies/enervit/__kqVAXb2-zsZO56bC-5PIc8Fbpkd7p6X-7ChNrKpp_F8)
+- Enervit S.p.A. Food Supplement : In collaboration with ADvisory S.r.l.s., we conducted the analysis on Enervit’s ESG themes, focusing only on the aspects that are considered material for Enervit. (https://www.enervit.com/media/wysiwyg/pdf/Enervit_KTPartners_FY24_Update_07.05.2025.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- ENERVIT S.P.A. (841056989) : Chiffre d'affaires, statuts ... : ENERVIT S.P.A. à 20149 MILANO (MI) () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/enervit-spa-841056989)
-- Résultats entreprise ENERVIT, chiffre d'affaires (CA) et ... : Consultez les données financières de ENERVIT ENV MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENV/)
-- ENV  Enervit S.p.A. Annual Income Statement  MarketWatch : Enervit S.p.A. Annual stock financials by MarketWatch. View the latest ENV financial statements, income statements and financial ratios. (https://www.marketwatch.com/investing/stock/env/financials?countrycode=it)
-- ENERVIT S.P.A. - Bilancio, Fatturato, Visure, Rating  MILANO ... : ENERVIT S.P.A. (Milano, MI) - Fatturato € 102,88 Mln nel 2025 (Utile € 4,33 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/enervit_spa_mi)
+- ENERVIT S.P.A. (841056989) : Chiffre d'affaires, statuts ... : Actionnaires et bénéficiaires effectifs de ENERVIT S.P.A. Aucun bénéficiaire n'est disponible pour cette entreprise. (https://www.pappers.fr/entreprise/enervit-spa-841056989)
+- Enervit S.p.A. Food Supplement : In collaboration with ADvisory S.r.l.s., we conducted the analysis on Enervit’s ESG themes, focusing only on the aspects that are considered material for Enervit. (https://www.enervit.com/media/wysiwyg/pdf/Enervit_KTPartners_FY24_Update_07.05.2025.pdf)
+- ENERVIT S.P.A. financials: EUR annual revenue, profit, assets ... : Full annual financial statements for ENERVIT S.P.A. from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history and a bring-your-own-price val (https://tools.theinvestlog.com/financials/intl/enervit-s-p-a/)
+- ENV.IT  Enervit S.p.A. Annual Balance Sheet - WSJ : Enervit S.p.A. annual balance sheet for ENV.IT company financials. (https://www.wsj.com/market-data/quotes/IT/XMIL/ENV/financials/annual/balance-sheet)

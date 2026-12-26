@@ -1,6 +1,6 @@
 # Sensorion SA (ALSEN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 66
 - Devise : EUR
-- Capitalisation : 61,324,816
-- PER (prévu) : -3.5771616
-- Cours / valeur comptable : 0.7517372
+- Capitalisation : 62,149,356
+- PER (prévu) : -3.625258
+- Cours / valeur comptable : 0.76184464
 - Marge nette : 0.0%
 - Marge opérationnelle : -574.5%
 - ROE : -49.3%
@@ -52,22 +52,22 @@ Ratios calculés :
 | ROE | -66.2% | -36.0% | -66.3% | -106.0% |
 | Croissance du CA | n/d | n/d | 13.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-17 · Simply Wall St. · Sensorion (ENXTPA:ALSEN) Could Be 34% Overvalued After Reverse Share Split
 - 2026-06-11 · BioPharma Dive · Sensorion, citing Regeneron competition, shifts focus to a different hearing loss therapy
-- 2026-01-29 · Pharmaceutical Technology · Sensorion announces $71.9m reserved offering to expand gene therapy pipeline
 
 ## Recherche web : secteur et parts de marché
 
-- Sensorion SA Peers & Key Competitors - GlobalData : Discover information and data insights on Sensorion SA key competitors and market peers. (https://www.globaldata.com/company-profile/sensorion-sa/competitors/)
-- Sensorion - 2025 Company Profile, Funding & Competitors - TracxnSensorion : secteur d’activité, comparables et performan : Dec 31, 2025 · Explore Sensorion's in-depth company profile, including funding details, key investors, leadership, and competitors. Sensorion évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Cette page permet de comparer la perf (https://tracxn.com/d/companies/sensorion/__qWmzswb201bzbaEvQcBBgugAtHkdsdN_qkM1mVCRXBI)
-- Sensorion : secteur d’activité, comparables et performances ...Investisseurs - SensorionSensorion SA, ALSEN:PAR profile  : Sensorion évolue au sein du secteur Produits pharmaceutiques et biotechnologies. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché (https://www.abcbourse.com/marches/secteur/ALSENp)
-- Sensorion SA, ALSEN:PAR profile - FT.com - Financial Times : 1 day ago · Sensorion SA (ALSEN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALSEN:PAR)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Financial Report Publication - Sensorion : News & Events Past Events Agenda Press releases © Copyright 2026 Sensorion  all rights reserved Privacy Notice (https://www.sensorion.com/en/annual-financial-report-publication/)
-- Société SENSORION : Chiffre d'affaires, statuts, extrait d ... : Description : SENSORION Société Anonyme au capital de 51.564.860 € Siège social : 375, rue du Professeur Joseph Blayac 34080 Montpellier 512 757 725 RCS Montpellier (la « Société ») _______ Avis de convocation contenant avis modificatif à l’avis de r (https://www.pappers.fr/entreprise/sensorion-512757725)
-- Comptes et résultats Sensorion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Sensorion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sensorion-FR001401A9Z0-comptes.html)
-- Sensorion 2026 filings — annual reports & disclosures : All 44 regulatory filings released by Sensorion in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sensorion/2026/)
+- Annual Financial Report Publication - Sensorion : Pipeline Pipeline OTOF-GT SENS-401 GJB2-GT Investors Corporate presentation Press release Events Financial information Governance Stock information News & Events Past Events Agenda Press releases © Copyright 2026 Sensorion  all rights reserved Privac (https://www.sensorion.com/en/annual-financial-report-publication/)
+- Société SENSORION : Chiffre d'affaires, statuts, extrait d ... : SENSORION à MONTPELLIER (34080) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sensorion-512757725)
+- Sensorion 2026 filings: annual reports & disclosures : All 44 regulatory filings released by Sensorion in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sensorion/2026/)
+- Comptes et résultats Sensorion : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Sensorion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sensorion-FR001401A9Z0-comptes.html)

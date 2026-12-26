@@ -1,6 +1,6 @@
 # Nexity SA (NXI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 3,113
 - Devise : EUR
-- Capitalisation : 259,514,608
-- PER (prévu) : 117.15
-- Cours / valeur comptable : 0.1650872
+- Capitalisation : 279,673,248
+- PER (prévu) : 126.25001
+- Cours / valeur comptable : 0.17791088
 - Marge nette : -6.8%
 - Marge opérationnelle : 1.0%
 - ROE : -10.0%
@@ -56,17 +56,23 @@ Ratios calculés :
 | ROE | -11.7% | -3.4% | 1.0% | 9.5% |
 | Croissance du CA | -15.4% | -15.9% | -8.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-27 · GuruFocus.com · Nexity SA (NNXXY) Full Year 2025 Earnings Call Highlights: Strong Financial Management Amid ...
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nexity — Wikipédia : Fin 2011, la société LFP Nexity Services Immobiliers est créée en partenariat avec La Française AM 15 pour regrouper ses activités de services immobiliers aux entreprises. LFP Nexity Services Immobiliers est alors détenue à 75 % par Nexity 16. (https://fr.wikipedia.org/wiki/Nexity)
+- Nexity SA (NXI) Comparaison des Concurrents Déclarés ... : Nexity SA (NXI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nexity-NXI/concurrents)
+- Nexity SA (NXI) Publicly Disclosed Competitors Comparison  ADVFN : Nexity SA (NXI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NXI/competitors)
+- Classement des promoteurs : Nexity, Altarea et Bouygues ... : Les trois leaders nationaux cèdent néanmoins des parts du gâteau, lequel rétrécit au profit d’un groupe de poursuivants aux profils différents. (https://www.lemoniteur.fr/immobilier/classement-des-promoteurs-nexity-altarea-et-bouygues-immobilier-restent-en-tete-dun-marche-decroissant.GPTO3YJ5SRIZVESKIV2W6TUYS4.html)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports  Nexity : May 21, 2026 · Press release - BPCE and Nexity announce plans for a strategic partnership in the distribution of new and renovated homes PDF, 02 juillet 2026 Total number of voting rights and shares - June 2026 PDF, 01 juillet 2026 (https://nexity.group/en/finance/publications?rubrique=financial-reports)
-- Publications  Nexity : May 21, 2026 · Consultez les publications du groupe immobilier Nexity : résultats, présentations, rapports financiers, informations réglementées ou privilégiées, communiqués financiers, émissions obligataires, et assemblées générales. (https://nexity.group/finance/publications?rubrique=resultats)
-- Comptes et résultats Nexity : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Nexity : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nexity-FR0010112524-comptes.html)
-- Communiqué de presse : Résultats annuels 2025 – Nexity : Feb 25, 2026 · L’amélioration continue de nos performances commerciales montre que le New Nexity – notre nouvelle organisation territoriale et multiproduits – porte ses fruits. (https://pressroom.nexity.fr/actualites/resultats-annuels-2025-72736-6731a.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

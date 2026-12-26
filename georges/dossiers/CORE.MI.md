@@ -1,6 +1,6 @@
 # Allcore S.p.A. (CORE.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 140
 - Devise : EUR
-- Capitalisation : 18,366,042
-- PER (prévu) : 36.9697
-- Cours / valeur comptable : 1.2708334
+- Capitalisation : 17,613,334
+- PER (prévu) : 35.454544
+- Cours / valeur comptable : 1.21875
 - Marge nette : -2.8%
 - Marge opérationnelle : -5.8%
 - ROE : -7.7%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 0.2% | 6.6% | 7.5% | 12.4% |
 | Croissance du CA | n/d | 11.0% | 15.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-01-23 · Simply Wall St. · 3 European Stocks Possibly Trading At Up To 40.3% Below Intrinsic Value
@@ -66,8 +70,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Documenti Finanziari - Allcore SpA : Sep 19, 2024 · Fascicolo Bilancio Consolidato e Separato 2022 Gruppo Allcore Fascicolo Bilancio consolidato intermedio al 30.06.22 gruppo Allcore Bilancio Consolidato 2021 Bilancio della Capogruppo SOLUZIONE TASSE SPA al 31.12.2021 Bilancio Consolida (https://allcore.it/investors/documenti-finanziari/)
+- Presentazioni - Allcore SpA : Sep 19, 2024 · Allcore S.p.A. 2016 – 2026 P.IVA: 13812361007 Numero REA: MI-2564912 Cap Sociale: € 301.411,18 i.v Note legali Privacy Policy Email Alert Copyright © 2026 Allcore (https://allcore.it/investors/presentazioni/)
+- Allcore Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Allcore S.p.A. is the parent company of an Italian group of firms providing consulting services to small and medium-sized enterprises, entrepreneurs and professionals. Investor relations documents and filings, free to read, in your AI  (https://financialfilings.com/companies/allcore/)
+- Allcore 2026 filings — annual reports & disclosures : All 20 regulatory filings released by Allcore in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/allcore/2026/)

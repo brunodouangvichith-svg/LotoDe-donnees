@@ -1,6 +1,6 @@
 # Måsøval AS (MAS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 306
 - Devise : NOK
-- Capitalisation : 4,765,579,264
-- PER (prévu) : 24.740513
-- Cours / valeur comptable : 2.7600398
+- Capitalisation : 4,753,328,128
+- PER (prévu) : 24.67691
+- Cours / valeur comptable : 2.7529445
 - Marge nette : -2.8%
 - Marge opérationnelle : -2.0%
 - ROE : -4.8%
@@ -56,17 +56,26 @@ Ratios calculés :
 | ROE | -4.1% | 8.9% | -7.7% | 31.8% |
 | Croissance du CA | 9.8% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 709 | 839 | 510 | 833 |
+| Résultat opérationnel | 78 | -17 | -54 | -63 |
+| Résultat net | 11 | -27 | -50 | -21 |
+| Croissance du CA sur un an | 22.3% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-13 · Simply Wall St. · 3 European Growth Stocks With Insider Ownership Up To 26%
 
 ## Recherche web : secteur et parts de marché
 
-- Måsøval AS (MAS.OL) Stock Price, News, Quote & History ... : Find the latest Måsøval AS (MAS.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MAS.OL/?fr=sycsrp_catchall)
-- Måsøval: Shareholders Board Members Managers and Company ... : Måsøval: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Oslo Bors: MAS  Oslo Bors (https://www.marketscreener.com/quote/stock/M-SOVAL-123820676/company/)
-- Måsøval Stock (MAS) - Quote Oslo Bors- MarketScreenerInvestor relations – MåsøvalMåsøval AS (OSL:MAS) Market Cap & Net W : Måsøval (MAS:): Stock quote, stock chart, quotes, analysis, advice, financials and news for Stock Måsøval  Oslo Bors: MAS  Oslo Bors Together with our investors, we are shaping a sustainable future for aquaculture – creating lasting value for generat (https://www.marketscreener.com/quote/stock/M-SOVAL-123820676/)
-- Investor relations – Måsøval : Together with our investors, we are shaping a sustainable future for aquaculture – creating lasting value for generations to come. Explore our Investor Relations pages for share information, access to reports, and key insights about Måsøval’s sustain (https://www.masoval.no/investor-relations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Måsøval AS – Annual report 31.12.2025 – Måsøval : Apr 16, 2026 · Måsøval is a fully integrated producer of Atlantic salmon with more than 50 years of operational experience. Based on the island of Frøya in Central Norway, the company controls the entire value chain -from smolt production to sea-base (https://www.masoval.no/announcements/masoval-as-annual-report-31-12-2025/)
+- Måsøval - 2026 Company Profile, Team & Financials  The ... : Aug 17, 2026 · Måsøval was established in 1972 within the seafood sector. Operations are centered on the production and supply of seafood products, with a focus on processing and distribution. (https://www.thecompanycheck.com/company/b/masoval/sgebppj0dfvtwupgv)
+- Måsøval AS (OSL:MAS) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Måsøval AS (OSL:MAS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MAS/revenue/)
+- MÅSØVAL AS - Org.nr. 933 792 854 - Sistranda - Se Regnskap ... : Se selskapsinformasjon for MÅSØVAL AS. Oversikt med kontaktinfo, regnskapstall, ledelse, styre, eiere og kunngjøringer. (https://www.proff.no/selskap/måsøval-as/sistranda/akvakultur/IFFYF6E000M)

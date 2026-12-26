@@ -1,6 +1,6 @@
 # Lumi Education Group AS (LUMI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 5.5% | 2.9% | -61.3% | 7.6% |
 | Croissance du CA | 12.6% | 6.6% | -17.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-13 · Simply Wall St. · 3 European Stocks Possibly Trading At Discounts Of Up To 39.3%
@@ -65,14 +69,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Lumi Education Group AS, LUMI:OSL summary - FT.comLumi Education Group AS (OSL:LUMI) Revenue - Stock AnalysisLumi Educat : 1 day ago · Latest Lumi Education Group AS (LUMI:OSL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 5 days ago · In the year 2025, Lumi Education Group AS had annual revenue of 507 (https://markets.ft.com/data/equities/tearsheet/summary?s=LUMI:OSL)
-- Lumi Education Group AS (OSL:LUMI) Revenue - Stock Analysis : 5 days ago · In the year 2025, Lumi Education Group AS had annual revenue of 507.74M with 12.49% growth. That makes Lumi Education Group AS the 27,408th largest company in the world by revenue and 139th in Norway. (https://stockanalysis.com/quote/osl/LUMI/revenue/)
 - Lumi Education Group : Aug 27, 2026 · Lumi Gruppen is Norway’s leading private educational institution. We focus on each student and have a broad range of education programs both on-campus and online, from high school to vocational and university college. (https://lumiinvestor.com/)
-- Lumi Education Group AS (XOSL:LUMI) Market Cap (Adjusted) : 4 days ago · Lumi Education's market cap (adjusted) is 913.9 million. View Lumi Education Group AS's (XOSL:LUMI) Market Cap (Adjusted) trends, charts, and more. (https://www.investing.com/pro/XOSL:LUMI/explorer/marketcap_adj)
+- Lumi Education Group AS (OSL:LUMI) Stock Price, Chart & NewsLumi Education Group – Reports and presentationsLumi Educati : 3 days ago · Get the latest Lumi Education Group AS (OSL:LUMI) stock price quote with financials, statistics, dividends, charts, historical data and more. Martin Prytz CFO and Head of Investor Relations IR@lumigruppen.no +47 480 14 078 4 days ago · L (https://stockanalysis.com/quote/osl/LUMI/)
+- Lumi Education Group – Reports and presentations : Martin Prytz CFO and Head of Investor Relations IR@lumigruppen.no +47 480 14 078 (https://lumiinvestor.com/reports-and-presentations)
+- Lumi Education Group AS, LUMI:OSL summary - FT.comLumi Education Group (OB:LUMI) Stock Forecast & Analyst ...Lumi Educat : 4 days ago · Latest Lumi Education Group AS (LUMI:OSL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Discover Lumi Education Group's earnings and revenue growth rates, forecasts, a (https://markets.ft.com/data/equities/tearsheet/summary?s=LUMI:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Lumi Education Group AS 2025 filings — annual reports ... : All 47 regulatory filings released by Lumi Education Group AS in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/lumi-gruppen-as/2025/)
-- Lumi Education Group AS 2026 filings — annual reports ... : All 18 regulatory filings released by Lumi Education Group AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lumi-gruppen-as/2026/)
 - Lumi Education Group – Reports and presentations : See all reports and presentations from Lumi Education Group (https://lumiinvestor.com/financial-reports)
+- Lumi Education Group AS 2026 filings — annual reports ... : All 18 regulatory filings released by Lumi Education Group AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lumi-gruppen-as/2026/)
+- Lumi Education Group AS 2025 filings — annual reports ... : All 47 regulatory filings released by Lumi Education Group AS in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lumi-gruppen-as/2025/)
 - Lumi Education Group : Aug 27, 2026 · The Group delivered all-time high first-half revenue and strong margin expansion, with 17% revenue growth and 54% adj. EBITA growth, concluding the 2025/26 academic year with 16% revenue growth and a 20% adjusted EBITA margin. (https://lumiinvestor.com/)

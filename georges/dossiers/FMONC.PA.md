@@ -1,6 +1,6 @@
 # Financière Moncey Société anonyme (FMONC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,14 +8,14 @@
 - Industrie : Asset Management
 - Pays : France
 - Devise : EUR
-- Capitalisation : 1,929,540,096
-- PER (12 mois) : 431.25
-- Cours / valeur comptable : 0.92754406
+- Capitalisation : 1,957,504,512
+- PER (12 mois) : 437.5
+- Cours / valeur comptable : 0.9409867
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : 0.2%
 - Liquidité générale : 85.5
-- Rendement du dividende (%) : 13.47
+- Rendement du dividende (%) : 13.6
 - Bêta : 0.359
 - Plus haut 52 sem. : 158.0
 - Plus bas 52 sem. : 102.0
@@ -53,6 +53,10 @@ Ratios calculés :
 | ROE | 0.2% | 0.4% | 0.7% | 0.6% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-25 · Simply Wall St. · Financière Moncey (ENXTPA:FMONC) Stock Still Seems Reasonable Against Book Value
@@ -60,11 +64,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financière Moncey — Wikipédia : Financière Moncey est une société de participations cotée fondée en 1875 ; c'est une filiale du groupe Bolloré. Financière Moncey est créée en 1956 en tant que holding chargée de la gestion de participations stratégiques au sein du Groupe Rivaud 1. (https://fr.wikipedia.org/wiki/Financière_Moncey)
+- Financière Moncey - Page d'accueil : Financière Moncey détient 42,05 % de la Société Industrielle et Financière de l’Artois à fin juin 2026, société mise en équivalence dans ses comptes. Elle détient également des participations dans des holdings du Groupe Bolloré, notamment dans Compag (https://www.financiere-moncey.com/)
+- FINANCIERE MONCEY (PUTEAUX) Chiffre d'affaires, résultat ... : Les ratios peuvent varier selon les secteurs d'activités mais la plupart de ceux calculés ci-dessous sont communs à toutes les entreprises et leur interprétation vous permettra d'établie votre propre analyse financière de cette société. (https://www.societe.com/societe/financiere-moncey-562050724.html)
+- Société FINANCIERE MONCEY : Chiffre d'affaires, statuts ... : Nous certifions que les comptes annuels sont, au regard des règles et principes comptables français, réguliers et sincères et donnent une image fidèle du résultat des opérations de l’exercice écoulé ainsi que de la situation financière et du patrimoi (https://www.pappers.fr/entreprise/financiere-moncey-562050724)
 
 ## Recherche web : résultats et perspectives
 
-- Société FINANCIERE MONCEY : Chiffre d'affaires, statuts ... : Description : FINANCIERE MONCEY Société anonyme au capital de 4 287 867 € Siège social : 31/32, Quai de Dion Bouton 92800 Puteaux 562 050 724 R.C.S. Nanterre Exercice 2024 I. – Documents comptables au 31 décembre 2024 Les comptes annuels et les compt (https://www.pappers.fr/entreprise/financiere-moncey-562050724)
-- Comptes et résultats Financière Moncey : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Financière Moncey : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/moncey-fin-nom-FR001400SU99-comptes.html)
-- FINANCIÈRE MONCEY - RA Financiere Moncey 2025 : Financière Moncey est une société holding qui gère un portefeuille de participations. Elle n’a pas réalisé de chiffre d’affaires au cours de l’exercice 2025, tout comme en 2024. (https://www.financiere-moncey.com/wp-content/uploads/2026/07/ra_financiere_moncey_2025_mel.pdf)
-- FINANCIÈRE MONCEY - Pappers : Le chiffre d'affaires consolidé de Société Industrielle et Financière de l'Artois en 2025 s'établit à 137,0 millions d'euros, en baisse de 15 %. Il comprend essentiellement le chiffre d'affaires du Groupe IER, en retrait compte tenu de la cession du  (https://www.pappers.fr/entreprise/financiere-moncey-562050724/comptes/FINANCIERE+MONCEY+-+Comptes+sociaux+2025+17-07-2026.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

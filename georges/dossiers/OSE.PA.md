@@ -1,22 +1,21 @@
 # OSE Immunotherapeutics SA (OSE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Secteur : Healthcare
 - Industrie : Biotechnology
 - Pays : France
-- Effectif : 64
+- Effectif : 65
 - Devise : EUR
-- Capitalisation : 23,757,682
-- PER (prévu) : -0.8100731
-- Cours / valeur comptable : 0.7431341
+- Capitalisation : 24,945,566
+- PER (prévu) : -0.85057676
+- Cours / valeur comptable : 0.7802908
 - Marge nette : 0.0%
-- Marge opérationnelle : -1393.0%
-- ROE : -82.3%
-- Dette / capitaux propres (%) : 72.295
-- Liquidité générale : 1.285
+- Marge opérationnelle : -1279.8%
+- Dette / capitaux propres (%) : 297.768
+- Liquidité générale : 0.851
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.114
 - Plus haut 52 sem. : 5.9
@@ -53,16 +52,19 @@ Ratios calculés :
 | ROE | -135.8% | 58.7% | -100.1% | -54.4% |
 | Croissance du CA | -96.3% | 3037.7% | -87.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-29
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2025-12-22 · Simply Wall St. · What AbbVie (ABBV)'s Restructured OSE Immunology Partnership Means For Shareholders
+- aucune
 
 ## Recherche web : secteur et parts de marché
 
-- OSE Immunotherapeutics (OSE) Comparaison des Concurrents ... : OSE Immunotherapeutics (OSE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ose-immunotherapeutics-OSE/concurrents)
-- OSE Immunotherapeutics SA, OSE:PAR profile - FT.com : 22 hours ago · OSE Immunotherapeutics SA, formerly Orphan Synergy Europe Pharma SA, is a France-based company, engaged in clinical stage biotechnological sector. It develops immunotherapies, directly or through partnerships, for the activation and re (https://markets.ft.com/data/equities/tearsheet/profile?s=OSE:PAR)
-- Ose Immunotherapeutics : secteur d’activité, comparables et ...OSE Immunotherapeutics’s Competitors, Revenue, Number of  : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. OSE Immunotherapeutics’s Profile, Revenue and Employees. OSE (https://www.abcbourse.com/marches/secteur/OSEp)
-- OSE Immunotherapeutics’s Competitors, Revenue, Number of ... : OSE Immunotherapeutics’s Profile, Revenue and Employees. OSE Immunotherapeutics is a France-based biotechnology company that researches and develops immunotherapies for the treatment of cancer and autoimmune diseases. OSE Immunotherapeutics’s primary (https://www.owler.com/company/ose-immuno)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

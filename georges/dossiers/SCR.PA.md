@@ -1,6 +1,6 @@
 # SCOR SE (SCR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : France
 - Effectif : 3,610
 - Devise : EUR
-- Capitalisation : 6,939,430,912
-- PER (12 mois) : 8.59292
-- PER (prévu) : 8.429973
-- Cours / valeur comptable : 1.607616
+- Capitalisation : 7,018,044,416
+- PER (12 mois) : 8.690266
+- PER (prévu) : 8.525471
+- Cours / valeur comptable : 1.6258278
 - Marge nette : 5.2%
 - Marge opérationnelle : 8.3%
 - ROE : 12.8%
 - Dette / capitaux propres (%) : 51.186
 - Liquidité générale : 4.097
-- Rendement du dividende (%) : 5.08
+- Rendement du dividende (%) : 4.84
 - Bêta : 0.461
-- Plus haut 52 sem. : 39.06
+- Plus haut 52 sem. : 39.36
 - Plus bas 52 sem. : 26.68
 
 ## Activité (Yahoo Finance)
@@ -47,6 +47,12 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 19.2% | 0.1% | 17.3% | -32.0% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-17 · Simply Wall St. · Is SCOR (ENXTPA:SCR) Fully Valued As Its Actuarial Awards Renew Focus On Risk?
@@ -65,6 +71,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Informations financières - SCOR : Retrouvez l’ensemble des documents consacrés aux résultats financiers de SCOR, l'agenda et les contacts (https://www.scor.com/fr/informations-financieres)
-- Financial Information - SCOR : All documents related to SCOR’s financial results, the agenda and contacts (https://www.scor.com/en/financial-information)
+- Financial Information - SCOR : Key financial facts and figures. SCOR and its subsidiaries are assessed by four independent ratings agencies. (https://www.scor.com/en/financial-information)
 - Comptes et résultats SCOR : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de SCOR : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/scor-se-FR0010411983-comptes.html)
-- Société SCOR SE (562033357) : Chiffre d'affaires, statuts ... : Description : SCOR SE Société Européenne au capital de 1 413 049 879,73 euros Siège social : 5, avenue Kléber, 75016 Paris , France 562 033 357 R.C.S. Paris Comptes annuels et consolidés définitifs et affectation du résultat de l’exercice 2025 Les co (https://www.pappers.fr/entreprise/scor-se-562033357)
+- Société SCOR EUROPE SE : Chiffre d'affaires, statuts, extrait ... : May 23, 2018 · SCOR EUROPE SE à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/scor-europe-se-840024509)

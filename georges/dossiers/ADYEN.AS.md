@@ -1,6 +1,6 @@
 # Adyen N.V. (ADYEN.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 5,020
 - Devise : EUR
-- Capitalisation : 26,929,530,880
-- PER (12 mois) : 23.976952
-- PER (prévu) : 19.045029
-- Cours / valeur comptable : 4.5575476
+- Capitalisation : 26,718,035,968
+- PER (12 mois) : 23.788645
+- PER (prévu) : 18.895456
+- Cours / valeur comptable : 4.521754
 - Marge nette : 43.6%
 - Marge opérationnelle : 46.5%
 - ROE : 21.3%
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | 20.1% | 21.9% | 22.2% | 23.3% |
 | Croissance du CA | 18.9% | 19.4% | -79.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Zacks · MNDY vs. ADYEY: Which Stock Is the Better Value Option?
@@ -65,14 +71,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Adyen NV (ADYEN) Comparaison des Concurrents Déclarés ... : Adyen NV (ADYEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/adyen-nv-ADYEN/concurrents)
-- Concurrents de adyen.com - Top sites comme adyen.com  Similarweb : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/adyen.com/competitors/)
-- Adyen N.V.: Industry and Sector Chart  ADYEN  NL0012969182 ... : Dec 20, 2025 · Adyen N.V.: Industry and sector chart comparison Financial Technology (Fintech) & Infrastructure Stock Adyen N.V.  ADYEN  NL0012969182  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/ADYEN-N-V-44211922/graphics-sector/)
-- Adyen N.V. : Comparaison Sectorielle (Technologie financière ... : Comparaison sectorielle Adyen N.V. Technologie financière (Fintech) - Autres (Technologie) - Performances sectorielles 1N8:SWX (https://www.zonebourse.com/cours/action/ADYEN-N-V-44486791/secteur-consensus/)
+- Adyen - Market Share, Competitor Insights in Payment Management : The top alternatives for Adyen payment-management tool are Stripe with 34.51%, PayPal with 29.98%, Venmo with 8.70% market share. 
+- Adyen N.V. (1N8) Stock Analysis & Key Metrics  KoalaGains : October 21, 2026 - Adyen competes directly in this segment with legacy merchant acquirers like Worldpay, Fiserv's Clover, and Global Payments, alongside… 
+- Adyen vs Stripe & PayPal: Competitive Strategy : 2 weeks ago - Adyen competes with payment platforms, merchant acquirers, banks, and providers such as Stripe, PayPal, and Block. 
+- What is Competitive Landscape of Adyen Company? – Pestel-analysis.com : September 4, 2025 - The company’s primary direct competitors include prominent names like Stripe, PayPal (specifically its Braintree offering), Worldpay (part… 
 
 ## Recherche web : résultats et perspectives
 
-- Adyen (AMS ADYEN) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Adyen N.V. est de 2.67 Mrd (EUR), en augmentation de 32.65%. 
-- Adyen N.V.: Prévisions et Estimations des Analystes  ADYEN  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 1 002; 2022: 1 330; 2023: 1 626; 2024: 1 996; 2025: 2 364; 2026: 2 877; 2027: 3 508; 2028: 4… 
-- ADYEN : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires; 2021: 1 001 517; 2022: 1 330 166; 2023: 1 626 061; 2024: 2 014 878; 2025: 2 672 702 
-- Adyen N.V.: Agenda Calendrier Financier et Publications de Résultats  ADYEN  NL0012969182  Zonebourse : Taux de surprise - Chiffre d'affaires - Annuel - Adyen N.V. Adyen N.V.: Agenda, historique des publications de résultats et attentes des analystes… 
+- Financials - Adyen : Download PDF Investors - IPO Prospectus Download PDF Investors - Adyen S&P Global rating (14-09-2026) Download PDF (https://investors.adyen.com/financials)
+- Adyen : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Adyen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/adyen-NL0012969182-comptes.html)
+- Annual Report 2025 - Adyen : In its first year, Adyen Uplift reinforced our conviction that intelligence, when applied with discipline and control, consistently delivers stronger outcomes for our customers. This is also how we approach emerging models such as agentic commerce. (https://investors.adyen.com/financials/2025)
+- Adyen publishes 2025 Annual Report : Mar 5, 2026 · Adyen N.V. (AMS: ADYEN) today published its 2025 Annual Report, providing stakeholders insight into its business performance, strategy, and key milestones from the past year. (https://www.adyen.com/press-and-media/adyen-publishes-2025-annual-report)

@@ -1,6 +1,6 @@
 # Melhus Sparebank (MELG.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Norway
 - Effectif : 70
 - Devise : NOK
-- Capitalisation : 529,403,680
-- PER (12 mois) : 15.759076
-- PER (prévu) : 14.910226
-- Cours / valeur comptable : 0.33286047
+- Capitalisation : 528,017,792
+- PER (12 mois) : 15.717822
+- PER (prévu) : 16.623037
+- Cours / valeur comptable : 0.3175513
 - Marge nette : 38.3%
 - Marge opérationnelle : 48.3%
 - ROE : 7.2%
-- Rendement du dividende (%) : 7.18
+- Rendement du dividende (%) : 7.09
 - Bêta : 0.17
 - Plus haut 52 sem. : 206.0
 - Plus bas 52 sem. : 176.44
@@ -47,24 +47,30 @@ Ratios calculés :
 | ROE | 8.2% | 8.9% | 9.2% | 7.7% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 20 | 41 | 27 | 35 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Melhus Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles MELGo: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-111962866/secteur-valorisation/)
 - Melhus Sparebank : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles K15: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-151626387/secteur-consensus/)
 - Melhus Sparebank: Sectoral Comparison (Other Banks ) by ... : Sector comparison Melhus Sparebank Other Banks (Financials) - Sector performance MELG: (https://www.marketscreener.com/quote/stock/MELHUS-SPAREBANK-9984081/sector-revisions/)
-- Melhus Sparebank: Sector comparison by Surperformance© Rating : Sector comparison Melhus Sparebank Other Banks (Financials) - Sector performance K15: (https://www.marketscreener.com/quote/stock/MELHUS-SPAREBANK-151626387/sector-ratings/)
+- Melhus Sparebank (MELG) - List of Industry Peers and ... : See the industry peers and competitors for Melhus Sparebank (MELG). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/OB-MELG/industry/)
 
 ## Recherche web : résultats et perspectives
 
 - Melhus Sparebank 2026 filings — annual reports & disclosures : Sep 3, 2026 · All 132 regulatory filings released by Melhus Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/melhus-sparebank/2026/)
-- Résultats entreprise MELHUS SPAREBANK, chiffre d'affaires (CA ... : Consultez les données financières de MELHUS SPAREBANK 0F84 LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1u0F84.L/)
-- Melhus Sparebank publie ses résultats financiers pour l ... : Feb 12, 2026 · Melhus Sparebank a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un résultat net de 140,14 millions de NOK ... (https://www.zonebourse.com/actualite-bourse/melhus-sparebank-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ddbdc81f62c)
-- Melhus Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Melhus Sparebank is a savings bank that provides a comprehensive range of financial products and services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the report (https://financialfilings.com/companies/melhus-sparebank/)
+- Melhus Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Melhus Sparebank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/melhus-sparebank/)
+- Résultats entreprise MELHUS SPAREBANK, chiffre d'affaires (CA ... : Consultez les données financières de MELHUS SPAREBANK 0F84 LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1u0F84.L/)
+- Melhus Sparebank (MELG.OL) Annual Report, Segments & Filings : Dec 10, 2026 · Melhus Sparebank (MELG.OL) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/melg-ol/annual-report/)

@@ -1,6 +1,6 @@
 # Somec S.p.A. (SOM.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 988
 - Devise : EUR
-- Capitalisation : 174,741,792
-- PER (12 mois) : 18.75
-- PER (prévu) : 10.925628
-- Cours / valeur comptable : 5.9553347
+- Capitalisation : 172,557,520
+- PER (12 mois) : 18.515627
+- PER (prévu) : 10.789058
+- Cours / valeur comptable : 5.880893
 - Marge nette : 2.6%
 - Marge opérationnelle : 5.6%
 - ROE : 40.9%
@@ -57,13 +57,20 @@ Ratios calculés :
 | ROE | 20.8% | -24.1% | -68.9% | -5.7% |
 | Croissance du CA | -3.3% | 3.2% | 12.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Statements and reports - Somec Gruppo : May 29, 2023 · 2019 11 21 Deed of merger by incorporation of 3.0 Partners S.r.l. (available only in italian) (https://www.somecgruppo.com/en/statements-and-reports/)
+- Top Somec Gruppo Alternatives, Competitors - CB Insights : Somec Gruppo 's top competitors include IMMSI, Eliche Radice, and Heinen & Hopman. Immsi operates as a holding company operating across the real estate, industrial, and naval sectors. The company focuses on enhancing its investments and fostering the (https://www.cbinsights.com/company/somec-spa/alternatives-competitors)
+- Somec S.p.A. : Comparaison Sectorielle (Fournitures et ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SOMEC-S-P-A-189937799/secteur-consensus/)
+- Somec S.p.A. : Performances sectorielles - Fournitures et ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SOMEC-S-P-A-43371375/secteur/)
 
 ## Recherche web : résultats et perspectives
 

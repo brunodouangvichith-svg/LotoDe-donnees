@@ -1,6 +1,6 @@
 # Vinpai SAS (ALVIN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 39
 - Devise : EUR
-- Capitalisation : 11,971,553
-- Cours / valeur comptable : -5.136187
+- Capitalisation : 13,059,876
+- Cours / valeur comptable : -5.603113
 - Marge nette : -60.8%
 - Marge opérationnelle : -30.2%
 - Rendement du dividende (%) : 0.0
@@ -52,20 +52,24 @@ Ratios calculés :
 | ROE | 208.3% | 643.1% | -155.8% | -342.0% |
 | Croissance du CA | 11.5% | 15.9% | 27.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Vinpai SA, ALVIN:PAR profile - FT.com - Financial Times : 21 hours ago · Vinpai SA (ALVIN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALVIN:PAR)
-- Vinpai SAS (ENXTPA:ALVIN) - Stock Analysis - Simply Wall StLes 6 atouts de VINPAIVinpaiVinpai SAS (EPA:ALVIN) Market Cap : Research Vinpai SAS' (ENXTPA:ALVIN) fundamentals, past performance, valuation, dividends and more. Vinpai se positionne sur les segments les plus porteurs de marché de plusieurs milliards d’euros ; Des produits à base d'algues et de végétaux en phase (https://simplywall.st/stocks/fr/materials/epa-alvin/vinpai-sas-shares)
+- Vinpai : VINPAI at an international level The company has sales in more than 40 countries. (https://vinpai.com/)
+- Vinpai SA, ALVIN:PAR profile - FT.com - Financial Times : 3 days ago · Vinpai SA (ALVIN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALVIN:PAR)
 - Les 6 atouts de VINPAI : Vinpai se positionne sur les segments les plus porteurs de marché de plusieurs milliards d’euros ; Des produits à base d'algues et de végétaux en phase avec les attentes des consommateurs d’aujourd’hui. (https://vinpai-finance.com/fr/qui-sommes-nous/les-6-atouts-de-vinpai)
-- Vinpai SAS (EPA:ALVIN) Market Cap & Net Worth - Stock Analysis : 5 hours ago · Vinpai SAS has a market cap or net worth of €11.97 million as of December 22, 2026. It is the 39,426th most valuable company in the world and the 444th biggest in France. (https://stockanalysis.com/quote/epa/ALVIN/market-cap/)
+- Vinpai SAS (EPA:ALVIN) Market Cap & Net Worth - Stock Analysis : 4 days ago · Vinpai SAS has a market cap or net worth of €11.97 million as of December 22, 2026. It is the 39,426th most valuable company in the world and the 444th biggest in France. (https://stockanalysis.com/quote/epa/ALVIN/market-cap/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Vinpai : chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Vinpai : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vinpai-FR001400AXT1-comptes.html)
-- Vinpai publie son chiffre d’affaires : La réalisation de tout ou partie de ces risques pourrait conduire à ce que les résultats réels, conditions financières, performances ou réalisations de Vinpai diffèrent significativement des résultats, conditions financières, performances ou réalisat (https://vinpai-finance.com/images/Vinpai_CP_2026_11_09_CA_9_mois_2026_.pdf)
+- Comptes et résultats Vinpai : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Vinpai : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vinpai-FR001400AXT1-comptes.html)
 - Communiqué de presse Vinpai publie ses résultats annuels 20 : Vinpai publie ses résultats annuels 2025 Croissance du chiffre d’affaires 2025 de 12% à 10,2 M€ Taux de marge brute à 39%, contre 44% en 2024 L’EBITDA 2024 ressort à -1,5 M€ et le résultat net à -4,9 M€ (https://vinpai-finance.com/images/Vinpai_-_CP_Résultats_2025.pdf)
+- Vinpai publie son chiffre d’affaires : La réalisation de tout ou partie de ces risques pourrait conduire à ce que les résultats réels, conditions financières, performances ou réalisations de Vinpai diffèrent significativement des résultats, conditions financières, performances ou réalisat (https://vinpai-finance.com/images/Vinpai_CP_2026_11_09_CA_9_mois_2026_.pdf)
 - Vinpai publie ses résultats annuels 2025 - Business Wire : Apr 15, 2026 · En 2025, Vinpai a enregistré un chiffre d'affaires en hausse de 12% par rapport à 2024, à 10 210 K€. L’agroalimentaire, secteur sur lequel l’essentiel de la croissance a été réalisé,... (https://www.businesswire.com/news/home/20260414582293/fr)

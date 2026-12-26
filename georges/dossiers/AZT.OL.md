@@ -1,6 +1,6 @@
 # ArcticZymes Technologies ASA (AZT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 50
 - Devise : NOK
-- Capitalisation : 1,251,249,152
-- PER (12 mois) : 90.74074
-- PER (prévu) : 49.974503
-- Cours / valeur comptable : 3.578732
+- Capitalisation : 1,271,677,696
+- PER (12 mois) : 92.22221
+- PER (prévu) : 50.790413
+- Cours / valeur comptable : 3.6371603
 - Marge nette : 10.2%
 - Marge opérationnelle : 8.0%
 - ROE : 4.1%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | 2.9% | 2.6% | 6.3% | 11.5% |
 | Croissance du CA | 7.9% | -12.3% | -13.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 33 | 32 | 32 | 34 |
+| Résultat opérationnel | 1 | 5 | -1 | 6 |
+| Résultat net | 1 | 5 | 1 | 7 |
+| Croissance du CA sur un an | 15.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-05 · GuruFocus.com · ArcticZymes Technologies ASA (STU:B4V) (Q3 2026) Earnings Call Highlights: Biomanufacturing ...
@@ -65,14 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ArcticZymes Investors: Financial Insights for Investors : Feb 12, 2026 · Join the ArcticZymes investment community for insights into our financial performance and growth strategies. Explore investment opportunities and see how we're driving innovation in enzyme technology for a sustainable future. (https://www.arcticzymes.com/investors)
-- ArcticZymes’s Competitors, Revenue, Number of Employees ... : ArcticZymes’s Profile, Revenue and Employees. ArcticZymes is a Norway-based life sciences company that develops, manufactures, and markets novel recombinant enzymes for pharmaceutical and biotechnology companies. ArcticZymes’s primary competitors inc (https://www.owler.com/company/arcticzymes)
+- Shareholder Information  ArcticZymes Technologies : Dec 3, 2026 · View ArcticZymes share price, market data and shareholder information, including ownership structure and details on major shareholders. (https://www.arcticzymes.com/investors/shareholder)
+- Compare ArcticZymes Technologies ASA (AZT) vs. Competitors : Find ArcticZymes Technologies ASA Stock competitors. Compare other Stocks that are similar to AZT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:azt/similar-stocks)
+- ArcticZymes’s Competitors, Revenue, Number of Employees ... : ArcticZymes is a Norway-based life sciences company that develops, manufactures, and markets novel recombinant enzymes for pharmaceutical and biotechnology companies. ArcticZymes’s primary competitors include Creative Enzymes, G-Flex, Navamedic and 2 (https://www.owler.com/company/arcticzymes)
 - ArcticZymes Technologies ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle ArcticZymes Technologies ASA Pharmacies - Autres (Santé) - Performances sectorielles AZTo: (https://www.zonebourse.com/cours/action/ARCTICZYMES-TECHNOLOGIES--111964574/secteur-valorisation/)
-- Action ArcticZymes Technologies ASA  Cours AZT Bourse Oslo ...ArcticZymes Technologies ASA (OSL:AZT) Company Profile ... : 4 days ago · Arcticzymes Technologies ASA est une société de portefeuille basée en Norvège qui fournit des fonctions de soutien à la filiale ArcticZymes AS, y compris la distribution, l'administration ... 1 day ago · ArcticZymes Technologies ASA Comp (https://www.zonebourse.com/cours/action/ARCTICZYMES-TECHNOLOGIES--1413093/)
 
 ## Recherche web : résultats et perspectives
 
-- ArcticZymes Investors: Financial Insights for Investors : Feb 12, 2026 · Join the ArcticZymes investment community for insights into our financial performance and growth strategies. Explore investment opportunities and see how we're driving innovation in enzyme technology for a sustainable future. (https://www.arcticzymes.com/investors)
+- ArcticZymes Investors: Financial Insights for Investors : Feb 12, 2026 · Get an insight into our current business developments with our quarterly reports. Take a look at the current stock market price and our 20 largest shareholders. Join the ArcticZymes investment community for insights into our financial  (https://www.arcticzymes.com/investors)
 - ArcticZymes Technologies 2026 filings — annual reports ... : All 69 regulatory filings released by ArcticZymes Technologies in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arcticzymes-technologies/2026/)
+- ArcticZymes Technologies Investor Relations — Annual Reports ... : Dec 31, 2025 · ArcticZymes Technologies is a life sciences company specializing in the development, manufacturing, and commercialization of novel recombinant enzymes. Investor relations documents and filings, free to read, in your AI assistant and by (https://financialfilings.com/companies/arcticzymes-technologies/)
 - ArcticZymes Technologies ASA - Rapports annuels : Changement (1 an) 🧬 Biotechnologie Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/arcticzymes-technologies-asa/rapports-annuels/)
-- ArcticZymes Technologies ASA - Annual Reports : ArcticZymes Technologies ASA Annual Reports from 2016 to 2025 (https://companiesmarketcap.com/arcticzymes-technologies-asa/annual-reports/)

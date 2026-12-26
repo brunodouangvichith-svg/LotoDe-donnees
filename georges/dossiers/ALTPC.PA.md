@@ -1,6 +1,6 @@
 # Société Marseillaise du Tunnel Prado Carénage (ALTPC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 58
 - Devise : EUR
-- Capitalisation : 115,290,624
-- PER (12 mois) : 10.675675
-- PER (prévu) : 8.662281
-- Cours / valeur comptable : 1.8310773
+- Capitalisation : 115,582,496
+- PER (12 mois) : 10.7027025
+- PER (prévu) : 8.684211
+- Cours / valeur comptable : 1.8357128
 - Marge nette : 27.4%
 - Marge opérationnelle : 30.7%
 - ROE : 16.8%
 - Dette / capitaux propres (%) : 54.196
 - Liquidité générale : 5.766
-- Rendement du dividende (%) : 11.56
+- Rendement du dividende (%) : 11.62
 - Bêta : 0.151
 - Plus haut 52 sem. : 29.8
 - Plus bas 52 sem. : 19.1
@@ -56,20 +56,21 @@ Ratios calculés :
 | ROE | 14.9% | 12.9% | 15.7% | 17.3% |
 | Croissance du CA | 3.7% | 2.6% | 5.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Tunnels Prado Carénage et Prado Sud : les bonnes affaires des ... : Apr 30, 2025 · Pour rappel, la construction et l’exploitation du tunnel dit « Prado Carénage », qui relie l’autoroute A 50, passant au sud de Marseille, à l’autoroute A55 située au nord, ont fait l’objet d’un contrat de concession établi en 1990 par  (https://gomet.net/tunnels-prado-carenage-et-prado-sud-les-bonnes-affaires-des-societes-eiffage-et-vinci/)
+- Tunnels Prado Carénage et Prado Sud : les bonnes affaires des ... : Apr 30, 2025 · Telle est l’une des principales conclusions d’un rapport de la Chambre régionale des comptes Provence-Alpes-Côte d’Azur qui s’est penchée, pour la période 2016-2022, sur les deux contrats de concession liant la Métropole Aix-Marseille- (https://gomet.net/tunnels-prado-carenage-et-prado-sud-les-bonnes-affaires-des-societes-eiffage-et-vinci/)
 - Société Marseillaise du Tunnel Prado-Carénage : Comparaison ... : Comparaison sectorielle Société Marseillaise du Tunnel Prado-Carénage Compagnies autoroutières (Valeurs industrielles) - Performances sectorielles 9P4. (https://ch.zonebourse.com/cours/action/SOCIETE-MARSEILLAISE-DU-T-121986202/secteur-valorisation/)
-- RAPPORT ANNUEL - Tunnels Prado : La Société Marseillaise du Tunnel Prado Carénage a signé en 1990 avec la Ville de Marseille un contrat de concession pour le financement, la construction, l’exploitation et la maintenance du tunnel Prado Carénage. (https://www.tunnelsprado.com/build/ressources/report/SMTPC_Rapport+annuel+2022_VF_page+par+page.pdf)
-- SOCIETE MARSEILLAISE DU TUNNEL PRADO CARENAGE : Cadre contractuel La Société Marseillaise du Tunnel Prado Carénage (SMTPC) est concessionnaire de la Métropole Aix Marseille Provence, d’un tunnel routier à péage de 2,5 Km reliant par le centre de la ville l’autoroute A50 à l’Est et l’autoroute A55  (https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/09/FCECO083236_20260923.pdf)
+- Prado-Carénage tunnel - VINCI Concessions : The contract covers the design, construction, financing, operation and maintenance of the 2.5 km urban tunnel that connects the southern districts of the city of Marseille and the east highway to the city center and to the north via the Vieux Port tu (https://www.vinci-concessions.com/en/infrastructure/prado-carenage-tunnel)
+- RAPPORT ANNUEL - Tunnels Prado : Les tableaux ci-dessous présentent les extraits des comptes de résultat, des bilans et des flux de trésorerie de la Société Marseillaise du Tunnel Prado Carénage pour les exercices clos au 31 décembre 2021 et au 31 décembre 2022. (https://www.tunnelsprado.com/build/ressources/report/SMTPC_Rapport+annuel+2022_VF_page+par+page.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- Tunnels Prado Carénage : SMTPC - La société des tunnels de ... : 8 avril Chiffre d'affaires du 1er trimestre 2026 30 mars Résultats annuels 2025 14 janvier Chiffre d'affaires du 4ème trimestre 2025 2025 (https://www.tunnelsprado.com/finances/agenda)
-- Communiqué de presse Société Marseillaise du Tunnel Prado ... : Mar 31, 2026 · Société Marseillaise du Tunnel Prado Carénage Résultats annuels 2025 Le Tunnel Prado Carénage, premier ouvrage urbain, en France, de circulation routière à péage, est en exploitation depuis le 18 septembre 1993. 14,28 millions de véhic (https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/03/31/cpr03_lesechos_16165_1398653_SMTPC__Communique_sur_les_rsultats_annuels_2025.pdf?VersionId=oChXpdVofjIYpiNJBZZdxlzMgyy6jEUq)
-- SMTPC - Communiqué sur les résultats annuels 2025 : Mar 31, 2026 · La Société Marseillaise du Tunnel Prado Carénage annonce les résultats annuels 2025 avec une baisse de 0,8% du trafic routier. Les chiffres clés et perspectives 2026 sont présentés (https://lesechos-comfi.lesechos.fr/press-release/smtpc-epa-smtpc-smtpc-communique-sur-les-resultats-annuels-2025-GXBq9Tw5ykH)
-- RAPPORT ANNUEL - Tunnels Prado : La Société Marseillaise du Tunnel Prado Carénage a signé en 1990 avec la Ville de Marseille un contrat de concession pour le financement, la construction, l’exploitation et la maintenance du tunnel Prado Carénage. (https://www.tunnelsprado.com/build/ressources/report/SMTPC_Rapport+annuel+2022_VF_page+par+page.pdf)
+- recherche indisponible (No results found.)

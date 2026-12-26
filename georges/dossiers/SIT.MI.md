@@ -1,6 +1,6 @@
 # SIT S.p.A. (SIT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 1,877
 - Devise : EUR
 - Capitalisation : 44,902,768
-- PER (12 mois) : 16.59091
+- PER (12 mois) : 15.208334
 - PER (prévu) : 10.027473
 - Cours / valeur comptable : 0.44220987
 - Marge nette : 0.4%
@@ -57,20 +57,24 @@ Ratios calculés :
 | ROE | 1.0% | -31.4% | -16.3% | 6.8% |
 | Croissance du CA | 6.5% | -8.2% | -17.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- SIT S.p.A Analysis & Market Share Overview  Similarweb : News & Signals from SIT S.p.A With Similarweb Sales signals alerts, you’ll receive daily updates of recognized buying signals whenever new opportunities or threats arise in your target audience. (https://www.similarweb.com/company/sitspa.it/)
-- Sit S.p.A (SIT) Publicly Disclosed Competitors Comparison  ADVFN : 22 hours ago · Sit S.p.A (SIT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/SIT/competitors)
-- SIT SpA, SIT:MIL profile - FT.com - Financial Times : 1 day ago · SIT SpA (SIT:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SIT:MIL)
-- SIT S.p.A.: Shareholders Board Members Managers and Company ... : Dec 31, 2007 · Business description: SIT S.p.A. SIT SpA is an Italy-based company engaged in the industrial machinery and equipment industry. The Company focuses on the development, production and market of security, control systems of mostly domesti (https://www.marketscreener.com/quote/stock/SIT-S-P-A-37186625/company/)
+- Sit S.p.A (SIT) Comparaison des Concurrents Déclarés ... : Sit S.p.A (SIT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/SIT/concurrents)
+- Sit S.p.A (SIT) Publicly Disclosed Competitors Comparison  ADVFN : 4 days ago · Sit S.p.A (SIT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/SIT/competitors)
+- SIT S.p.A Analysis & Market Share Overview  Similarweb : See SIT S.p.As performance during November 2026, analyze SIT S.p.A stock status and financial standing, discover SIT S.p.As main competitors, digital footprints and more - Click here (https://www.similarweb.com/company/sitspa.it/)
+- Compare SIT S.p.A. (SIT) vs. Competitors - TipRanks : Find SIT S.p.A. Stock competitors. Compare other Stocks that are similar to SIT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:sit/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
 - SIT S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 15, 2026 · SIT S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état d'un chiffre d'affaires de 319,1... (https://www.zonebourse.com/actualite-bourse/sit-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50dcd088f42d)
 - Risultati Finanziari - SIT : In questa sezione puoi trovare i Risultati Finanziari economico e finanziari del gruppo SIT, riporatiti su base trimestrale (https://www.sitcorporate.it/investor-relations/risultati-finanziari/)
+- SIT S.P.A. financials: EUR annual revenue, profit, assets and ... : Full annual financial statements for SIT S.P.A. from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history and a bring-your-own-price valuati (https://tools.theinvestlog.com/financials/intl/sit-s-p-a/)
 - Sit 2026 filings — annual reports & disclosures : All 65 regulatory filings released by Sit in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sit/2026/)
-- Résultats entreprise SIT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SIT SIT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSIT/)

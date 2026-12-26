@@ -1,6 +1,6 @@
 # Nordic Mining ASA (NOM.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 101
 - Devise : NOK
-- Capitalisation : 28,517,830
-- PER (prévu) : 0.16285715
-- Cours / valeur comptable : 0.035860334
+- Capitalisation : 29,080,682
+- PER (prévu) : 0.16607143
+- Cours / valeur comptable : 0.036568105
 - Marge nette : 0.0%
 - Marge opérationnelle : -9099.0%
 - ROE : -70.5%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | -44.5% | -8.1% | -3.0% | 44.5% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 06/2026 | 03/2026 | 12/2025 | 09/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 4 | 1 | 1 |
+| Résultat opérationnel | -154 | -156 | -399 | -59 |
+| Résultat net | -223 | -158 | -234 | -145 |
+| Croissance du CA sur un an | -100.0% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-01-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-05 · Moby · Nordic Mining Is Running Out of Cash Before Its Mine Can Deliver
@@ -66,13 +77,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Nordic Mining - Wikipedia : Nordic Mining ASA is an Anglo - Norwegian 1 mining company based in Norway. Focussing on exploration and production of industrial minerals and metals, the company is primarily involved in rutile, quartz, and lithium. (https://en.wikipedia.org/wiki/Nordic_Mining)
-- Financial reports - Nordic Mining : Investors  Reports and presentations Financial reports Download our latest annual reports, interim reports. Nordic Mining ASA Annual Reports 2025 Annual report Annual report - ESEF Remuneration Report 2024 Annual report Annual report - ESEF Remunerat (https://nordicmining.com/investors/reports-and-presentations/financial-reports/)
-- Nordic Mining ASA Company Profile  OSLO, OSLO  Competitors ...Nordic Mining ASA (0GYZ) Analyse des actions : Secteur ... : Find company research, competitor information, contact details & financial data for Nordic Mining ASA of OSLO, OSLO. Get the latest business insights from Dun & Bradstreet. Analysez et comparez les actions Nordic Mining ASA (0GYZ) 💵 avec les concurre (https://www.dnb.com/business-directory/company-profiles.nordic_mining_asa.897fa7e1008cb4fc7cb62488f9c7d325.html)
 - Nordic Mining ASA (0GYZ) Analyse des actions : Secteur ... : Analysez et comparez les actions Nordic Mining ASA (0GYZ) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0GYZ/industry-analysis)
+- Home - Nordic Mining : The realization of the Engebø project will establish Nordic Mining as a long term, climate friendly supplier of natural rutile and almandine garnet. The wholly owned subsidiary Nordic Titanium is evaluating a future scenario for production of Ti spon (https://nordicmining.com/)
+- Nordic Mining ASA: Shareholders Board Members Managers and ... : May 22, 2017 · The Company is operational mainly in the Nordic region, through a number of subsidiaries, which include Keliber Oy, Nordic Mining America, Inc., Gudvangen Stein AS and Nordic Rutile AS. (https://www.marketscreener.com/quote/stock/NORDIC-MINING-ASA-1413215/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - Nordic Mining : Investors  Reports and presentations Financial reports Download our latest annual reports, interim reports. Nordic Mining ASA Annual Reports 2025 Annual report Annual report - ESEF Remuneration Report 2024 Annual report Annual report - ESEF Remunerat (https://nordicmining.com/investors/reports-and-presentations/financial-reports/)
-- Financial information - Nordic Mining : Investors  Key Financial Information Financial information Nordic Mining ASA Organization Number: 989 796 739 Munkedamsveien 45 0250 Oslo E-mail: post@nordicmining.com (https://nordicmining.com/investors/key-financial-information/financial-information/)
+- Reports and presentations - Nordic Mining : Nordic Mining ASA Organization Number: 989 796 739 ... E-mail: post@nordicmining.com ... Operations Investors Sustainability News Media About Contact Career Privacy policy (https://nordicmining.com/investors/reports-and-presentations/)
 - Nordic Mining ASA 2026 filings — annual reports & disclosures : All 111 regulatory filings released by Nordic Mining ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nordic-mining-asa/2026/)
-- Résultats entreprise NORDIC MINING, chiffre d'affaires (CA ... : Consultez les données financières de NORDIC MINING 7NM0 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1mT7NM0/)
+- Nordic Mining ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Nordic Mining ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/nordic-mining-asa/)
+- Nordic Mining ASA - Annual Reports - CompaniesMarketCap.com : Change (1 day) -98.00% Change (1 year) ⛏️ Mining Categories Market cap Revenue Earnings Price history P/E ratio P/S ratio Annual Reports More (https://companiesmarketcap.com/nordic-mining-asa/annual-reports/)

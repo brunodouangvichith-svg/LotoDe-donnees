@@ -1,6 +1,6 @@
 # Mincon Group plc (MIO.IR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Ireland
 - Effectif : 511
 - Devise : EUR
-- Capitalisation : 169,977,936
-- PER (12 mois) : 20.0
-- PER (prévu) : 15.6862755
-- Cours / valeur comptable : 1.0943912
+- Capitalisation : 178,476,816
+- PER (12 mois) : 21.0
+- PER (prévu) : 16.470589
+- Cours / valeur comptable : 1.1491108
 - Marge nette : 6.5%
 - Marge opérationnelle : 8.5%
 - ROE : 7.2%
 - Dette / capitaux propres (%) : 18.631
 - Liquidité générale : 3.134
-- Rendement du dividende (%) : 2.63
+- Rendement du dividende (%) : 2.5
 - Bêta : 0.068
 - Plus haut 52 sem. : 1.05
 - Plus bas 52 sem. : 0.47
@@ -57,14 +57,24 @@ Ratios calculés :
 | ROE | 3.7% | 1.2% | 4.8% | 9.6% |
 | Croissance du CA | 3.0% | -8.0% | -7.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-01-03 · Simply Wall St. · Mincon Group (LON:MCON) Could Be At Risk Of Shrinking As A Company
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Mincon Group Plc Company Profile — SWOT, Financials & Market ... : Un profil de renseignement de niveau analyste prêt à télécharger Mincon Group Plc — finances, crédit et risque, dirigeants, stratégie, SWOT et analyse comparative concurrentielle, tirés de notre base de données de plus de 10 millions de données d'ent (https://www.marketresearchintellect.com/fr/companies/mincon-group-plc)
+- Mincon Group PLC, MCON:LSE profile - FT.com : 3 days ago · Mincon Group PLC (MCON:LSE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MCON:LSE)
+- Investor Relations - Mincon Group plc : Information for Mincon Group plc shareholders and the investment community: reports, RNS announcements, governance and shareholder information. (https://corporate.mincon.com/investors/)
+- Mincon Group (MCON) Share Price, News & AnalysisAction Mincon Group plc  Cours MCON Bourse London S.E ...Mincon Group PL : 2 days ago · Should You Buy or Sell Mincon Group Stock? Get The Latest MCON Stock Analysis, Price Target, Dividend Info, and Headlines at MarketBeat. Mincon Group plc: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, a (https://www.marketbeat.com/stocks/LON/MCON/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ANNUAL REPORT 2025 - corporate.mincon.com : Mincon Group Plc (“Mincon” “the Company” or “the Group”) is an Irish engineering group whose shares trade on the AIM market of the London Stock Exchange and the Euronext Growth Market. (https://corporate.mincon.com/wp-content/uploads/2026/03/Mincon-Annual-Report-2025.pdf)
+- Mincon Group Plc - AnnualReports.comThe Driller’s Choice Worldwide MINCON ANNUAL REPORT ...MCON - Mincon Group PLC Finan : Mincon specialises in the design, manufacture, sales, and service of a comprehensive range of rock-drilling solutions, for the mining, construction, water-well, geothermal, exploration, and horizontal directional drilling industries. While the Group  (https://www.annualreports.com/Company/mincon-group-plc)
+- The Driller’s Choice Worldwide MINCON ANNUAL REPORT ... : While the Group has weathered the cyclical downturn reasonably well, showing the defensive characteristics of the market position and products, still we will expect to see price pressure, increasing competition, and a demand for rapid delivery of con (https://www.mincon.com/wp-content/uploads/2020/05/2016_MinconGroup_PLC_AnnualReport.pdf)
+- MCON - Mincon Group PLC Financials  Morningstar : Dec 16, 2026 · Review quarterly and annual revenue, net income, and cash flow for Mincon Group PLC (MCON:XLON) stock through the last fiscal year. (https://www.morningstar.com/stocks/xlon/mcon/financials)

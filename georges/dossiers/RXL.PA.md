@@ -1,6 +1,6 @@
 # Rexel S.A. (RXL.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 26,395
 - Devise : EUR
-- Capitalisation : 10,080,986,112
-- PER (12 mois) : 14.283843
-- PER (prévu) : 10.633214
-- Cours / valeur comptable : 1.7432317
+- Capitalisation : 10,386,067,456
+- PER (12 mois) : 14.756637
+- PER (prévu) : 10.89008
+- Cours / valeur comptable : 1.7773395
 - Marge nette : 3.4%
 - Marge opérationnelle : 5.8%
 - ROE : 12.6%
 - Dette / capitaux propres (%) : 106.997
 - Liquidité générale : 1.662
-- Rendement du dividende (%) : 3.65
+- Rendement du dividende (%) : 3.6
 - Bêta : 0.98
 - Plus haut 52 sem. : 39.8
 - Plus bas 52 sem. : 30.65
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 10.9% | 6.1% | 14.0% | 17.5% |
 | Croissance du CA | 0.7% | 0.7% | 2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-17 · Simply Wall St. · Data Center Growth Might Change The Case For Investing In Rexel Stock (ENXTPA:RXL)
@@ -67,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de rexel.fr - Top sites comme rexel.fr  Similarweb : Téléchargez-le maintenant Les 10 concurrents rexel.fr les plus visités Les 10 sites les plus performants comme rexel.fr en novembre 2026 sont classés par leur affinité avec rexel.fr en termes de trafic de mots-clés, de ciblage d'audience et de chevau (https://www.similarweb.com/fr/website/rexel.fr/competitors/)
 - Les marques concurrente de REXEL : La marque REXEL, fondée en 1993 (France), a 75 marques sœurs et 581 marques concurrentes. REXEL est une marque de la société Rexel, cotée à la bourse de Paris. Le code ISIN de Rexel (numéro mondial de société cotée) est FR0010451203. Le secteur de RE (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-rexel-21333453700-fr0010451203/marques-concurrentes/)
-- Rexel SA Peers & Key Competitors - GlobalData : Rexel SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/rexel-sa/competitors/)
-- Rexel Competitors - Comparably : Rexel competitors include SC Fuels, Schneider Electric, Legrand, W.W. Grainger and Graybar Electric. Rexel ranks 5th in CEO Score on Comparably vs its competitors. See below how Rexel compares to its competitors with CEO Rankings, Product & Services, (https://www.comparably.com/companies/rexel/competitors)
+- Rexel’s Competitors, Revenue, Number of Employees, Funding ... : Rexel is a France-based holding company that owns businesses supplying electrical, heating, lighting, and plumbing equipment for the commercial market. Rexel’s primary competitors include Wesco, Arrow Electronics, Grainger and 12 more. (https://www.owler.com/company/rexelsa)
+- Top Rexel Competitors and Alternatives  Craft.co : Rexel's main competitors include HD Supply Holdings, Wesco International, Grainger and Kendall Electric. Compare Rexel to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/rexel/competitors)
+- Concurrents de rexel.fr - Top sites comme rexel.fr  Similarweb : Les 10 sites les plus performants comme rexel.fr en novembre 2026 sont classés par leur affinité avec rexel.fr en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/rexel.fr/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Rexel : comptes, chiffre d'affaires, résultat net et bilan : 1 day ago · Retrouvez les comptes consolidés IFRS de Rexel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/rexel-FR0010451203-comptes.html)
-- Résultats financiers - Rexel : Résultats financiers Quick access: Résultats financiers Assemblée générale Information réglementée Dette L’action Rexel (https://www.rexel.com/fr/investisseurs/resultats-financiers)
-- Résultats entreprise REXEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de REXEL RXL Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPRXL/)
-- Rapport financier - rexel.com : Dans l’analyse de son chiffre d’affaires consolidé, le Groupe indique généralement le chiffre d’affaires retraité de cet effet en comparant les chiffres publiés au titre de l’exercice en cours aux chiffres de la même période de l’exercice précédent a (https://www.rexel.com/app/uploads/2025/10/rexel-etats-financiers-202506-vdef.pdf)
+- Rexel : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Rexel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/rexel-FR0010451203-comptes.html)
+- Résultats financiers - Rexel : Ventes du T2 2026 et résultats S1 2026 Communiqué de presse – Ventes du T2 2026 et résultats S1 2026 Présentation – Ventes du T2 2026 et résultats S1 2026 (en anglais) Rapport financier – 1er semestre 2026 (https://www.rexel.com/fr/investisseurs/resultats-financiers)
+- Rapport financier - rexel.com : Le tableau ci-dessous présente le compte de résultat consolidé de Rexel pour les périodes closes au 30 juin 2025 et au 30 juin 2024, en millions d’euros et en pourcentage du chiffre d’affaires. (https://www.rexel.com/app/uploads/2025/10/rexel-etats-financiers-202506-vdef.pdf)
+- Résultats entreprise REXEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de REXEL RXL Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPRXL/)

@@ -1,6 +1,6 @@
 # Eurofins Scientific SE (ERF.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Luxembourg
 - Effectif : 65,000
 - Devise : EUR
-- Capitalisation : 15,998,583,808
-- PER (12 mois) : 32.493053
-- PER (prévu) : 19.608665
-- Cours / valeur comptable : 4.4873886
+- Capitalisation : 16,094,321,664
+- PER (12 mois) : 32.6875
+- PER (prévu) : 19.726007
+- Cours / valeur comptable : 4.5142417
 - Marge nette : 7.2%
 - Marge opérationnelle : 14.1%
 - ROE : 11.3%
 - Dette / capitaux propres (%) : 96.122
 - Liquidité générale : 1.132
-- Rendement du dividende (%) : 0.78
+- Rendement du dividende (%) : 0.76
 - Bêta : 0.865
-- Plus haut 52 sem. : 94.14
+- Plus haut 52 sem. : 94.62
 - Plus bas 52 sem. : 56.84
 
 ## Activité (Yahoo Finance)
@@ -57,20 +57,23 @@ Ratios calculés :
 | ROE | 10.5% | 7.6% | 6.1% | 12.8% |
 | Croissance du CA | 5.0% | 6.7% | -2.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-01-28
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Simply Wall St. · Eurofins Scientific (ENXTPA:ERF) Could Be 37% Undervalued After Its Testing Portfolio Shift
 - 2026-12-08 · Simply Wall St. · Why Eurofins Scientific (ENXTPA:ERF) Is Back In The Spotlight
 - 2026-12-08 · Simply Wall St. · Eurofins Scientific (ENXTPA:ERF) Stock Could Trade At A Discount To Cash Flow
 - 2026-11-11 · Simply Wall St. · What Eurofins Scientific Doubters Missed
 - 2026-11-11 · Simply Wall St. · Eurofins Scientific (ENXTPA:ERF) Stock May Be Undervalued Following Its 74% Run
-- 2026-11-11 · Simply Wall St. · Why Eurofins Scientific (ENXTPA:ERF) Is Getting Attention Today
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de Eurofins Scientific : Créée en 1987 (France), Eurofins Scientific possède 90 marques sœurs et 2409 marques concurrentes. Eurofins Scientific appartient à EUROFINS SCIENTIFIC SE, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-eurofins-scientific-40000030444-fr0014000mr3/marques-concurrentes/)
-- Top Eurofins Competitors and Alternatives  Craft.co : Eurofins's main competitors include Assembly Biosciences, Vanda Pharmaceuticals, ChemPartner and Altogen Biosystems. Compare Eurofins to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/eurofins/competitors)
-- Eurofins Scientific SE (ERFSF) Stock Competitors & Similar ...Eurofins Scientific Competitors - ComparablyEurofins Scien : Eurofins Scientific SE (ERFSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Eurofins Scientific competitors include SGS, STERIS, Element Fleet Management, B (https://seekingalpha.com/symbol/ERFSF/peers/comparison)
-- Eurofins Scientific Competitors - Comparably : Eurofins Scientific competitors include SGS, STERIS, Element Fleet Management, Bureau Veritas North America and Intertek. Eurofins Scientific ranks 1st in Diversity Score on Comparably vs its competitors. (https://www.comparably.com/companies/eurofins-scientific/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

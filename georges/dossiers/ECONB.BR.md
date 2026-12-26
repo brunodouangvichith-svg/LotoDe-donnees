@@ -1,6 +1,6 @@
 # Econocom Group SE (ECONB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 8,526
 - Devise : EUR
-- Capitalisation : 203,526,336
-- PER (12 mois) : 5.346154
-- PER (prévu) : 3.480133
-- Cours / valeur comptable : 0.48943663
+- Capitalisation : 196,937,360
+- PER (12 mois) : 5.173077
+- PER (prévu) : 3.367467
+- Cours / valeur comptable : 0.47359157
 - Marge nette : 0.2%
 - Marge opérationnelle : 3.1%
 - ROE : 10.0%
 - Dette / capitaux propres (%) : 161.992
 - Liquidité générale : 1.188
-- Rendement du dividende (%) : 3.7
+- Rendement du dividende (%) : 3.72
 - Bêta : 0.765
 - Plus haut 52 sem. : 1.882
 - Plus bas 52 sem. : 1.23
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | n/d | n/d | n/d | n/d |
 | Croissance du CA | 4.3% | 5.9% | 2.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-05 · Simply Wall St. · Econocom Group (ENXTBR:ECONB) Stock Sees Fair Value Cut As Rate And Multiple Views Shift
@@ -69,12 +73,9 @@ Ratios calculés :
 
 - Econocom - Wikipedia : Econocom provides digital transformation services to private companies and public sector organizations. Its activities include the supply, integration, management and financing of IT and audiovisual equipment, as well as associated services such as m (https://en.wikipedia.org/wiki/Econocom)
 - Les marques concurrente de ECONOCOM : ECONOCOM, créée en 1974 (Belgique), a 8 marques sœurs et 2355 marques concurrentes. La marque ECONOCOM est détenue par ECONOCOM GROUP, société cotée à Bruxelles. L'ISIN, code boursier de la société, est BE0974313455. Le secteur de ECONOCOM est Logici (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-econocom-40000008777-be0974313455/marques-concurrentes/)
-- Econocom Group  50 ans d’expertise en transformation numérique : Acteur majeur de la transformation numérique en Europe, Econocom accompagne les organisations privées et publiques sur 4 domaines : Workplace, Infrastructure, Audiovisual et Financing Solutions. (https://www.econocom.fr/)
-- Concurrents de econocom.com - Top sites comme econocom.com ... : Les 10 sites les plus performants comme econocom.com en novembre 2026 sont classés par leur affinité avec econocom.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/econocom.com/competitors/)
+- Meilleures alternatives et concurrents de 10 Econocom ... - G2 : Top 10 Alternatives à Econocom Products & Solutions S.A.U. récemment évaluées par la communauté G2 Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment Econocom Products & Solutions S.A.U. se compare à la c (https://www.g2.com/fr/products/econocom-products-solutions-s-a-u/competitors/alternatives)
+- Meilleures alternatives et concurrents de 10 Econocom en ... - G2 : Basé sur les données d'évaluation de G2, Econocom est le plus couramment utilisé dans des industries comme Fournisseur de services de conseil Databricks, Services de conseil UKG, Services d'ingénierie de produits. Comparez les évaluations des utilisa (https://www.g2.com/fr/products/econocom/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results & Upcoming Publications  Econocom : Access Econocom’s latest financial results and upcoming publications, including the full-year results release and analysts and investors meeting. (https://www.econocom.com/financial-results/)
-- Résultats financiers  Econocom : Nov 17, 2026 · Retrouvez ici nos derniers résultats. (https://www.econocom.com/fr/investisseurs/resultats-financiers)
-- Résultats Annuels 2025  Econocom : Feb 10, 2026 · Nos résultats confirment la pertinence de notre plan stratégique et de notre modèle : croissance du chiffre d’affaires, hausse de la marge opérationnelle, renforcement de notre organisation commerciale, et augmentation des synergies au (https://www.econocom.be/fr/newsroom/communiques-presse/resultats-annuels-2025)
-- Econocom : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Econocom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/econocom-group-BE0974313455-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

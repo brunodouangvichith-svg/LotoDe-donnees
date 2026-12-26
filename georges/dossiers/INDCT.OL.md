@@ -1,6 +1,6 @@
 # Induct AS (INDCT.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,20 +55,29 @@ Ratios calculés :
 | ROE | -17.4% | -77.8% | -21.9% | -34.8% |
 | Croissance du CA | -15.5% | -15.7% | 20.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 3 | 3 | 4 | 3 |
+| Résultat opérationnel | n/d | -2 | -2 | -3 |
+| Résultat net | n/d | -2 | -2 | -4 |
+| Croissance du CA sur un an | -6.7% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
+- Inductor Market Size, Share & Trends Report, 2026-2033 : Inductor Market (2026 - 2033) Size, Share & Trends Analysis Report By Inductance (Fixed Inductors, Variable Inductors), By Type, By Core Type, By Shield Type, By Mounting Technique, By End User, By Region, And Segment Forecasts (https://www.grandviewresearch.com/industry-analysis/inductor-market-report)
 - Inducteurs de part de marche Inducteurs de part de marche ... : Dans l’arène concurrentielle des affaires, comprendre les forces qui dictent la part de marché est essentiel pour les entrepreneurs qui souhaitent se tailler une présence significative. Ce segment explore la dynamique qui influence la part des ventes (https://fastercapital.com/fr/contenu/Inducteurs-de-part-de-marche---Inducteurs-de-part-de-marche---Ouvrir-des-opportunites-marketing-pour-les-entrepreneurs.html)
-- Inducteur de puissance métallique : classement des ... : Dec 8, 2026 · Dans le secteur Inducteur de puissance métallique, les principaux fournisseurs diffèrent d'un type de produit à l'autre. Cet article présente, type par type, la répartition des parts de... (https://fr.linkedin.com/pulse/inducteur-de-puissance-métallique-classement-des-entreprises-oikoe)
 - Inducteur Marché Perspectives 2025-2033 : Croissance ... : Dec 10, 2025 · Au-delà des secteurs de la consommation et de l'automobile, les marchés de l'électronique industrielle et de la santé affichent une forte croissance, exigeant des incitateurs spécialisés pour les systèmes d'automatisation, les disposit (https://www.reportsinsights.com/fr/industry-forecast/marché-des-inducteurs-705251)
-- Rapport sur le paysage concurrentiel du marché des induct... : Comment les propositions de valeur actuelles des fournisseurs se comparent-elles dans le paysage concurrentiel, et comment les fournisseurs sont-ils positionnés en termes de capacités, de différenciation et de part de marché? (https://www.wiseguyreports.com/fr/reports/chip-power-inductor-market)
+- Induct : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Induct Logiciels - Autres (Technologie) - Performances sectorielles INDCT: (https://www.zonebourse.com/cours/action/INDUCT-39436383/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- Induct AS (INDCT) Chiffre d'affaires - Investing.com : Dec 6, 2024 · La performance de Induct en termes de chiffre d'affaires a baissé en 2019 (13,785 millions, -6,8%) et 2020 (11,602 millions, -15,8%) et a augmenté en 2021 (14,306 millions, +23,3%), 2022... (https://fr.investing.com/pro/OB:INDCT/explorer/total_rev)
-- Induct AS (OSL:INDCT) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Induct AS (OSL:INDCT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/INDCT/revenue/)
+- Induct AS (INDCT) Chiffre d'affaires - Investing.com : En termes de chiffre d'affaires, Induct a affiché une médiane de 17,964 millions pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/OB:INDCT/explorer/total_rev)
+- Résultats annuels 2025 - Groupe INDIGO : Mar 26, 2026 · Des résultats en très forte croissance, fruits d’une croissance organique solide et des acquisitions réalisées en 2024, permettant au Groupe d’atteindre un chiffre d’affaires supérieur au milliard d’euros. (https://www.group-indigo.com/presse/communique/indigo-group-s-a-resultats-annuels-2025/)
 - Société INDUCT (453830275) : Chiffre d'affaires, statuts ... : Sep 20, 2024 · INDUCT à CROISSY-SUR-SEINE (78290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/induct-453830275)
-- Résultats de Induct - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Induct (INDCT). (https://fr.investing.com/equities/induct-as-earnings)
+- Résultats annuels 2025-2026  Investors 2CRSi : Oct 30, 2026 · Résultats annuels 2025-2026 Chiffre d’affaires de 386,5 M€ (+75 %) – EBITDA de 34,2 M€ – Résultat net part du Groupe de 17,0 M€ 30 octobre 2026 par 2CRSI (https://investors.2crsi.com/blog/communiques-de-presse-3/resultats-annuels-2025-2026-184)

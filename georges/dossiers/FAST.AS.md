@@ -1,6 +1,6 @@
 # Fastned B.V. (FAST.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 432
 - Devise : EUR
-- Capitalisation : 1,220,552,192
-- PER (prévu) : -46.32982
-- Cours / valeur comptable : 7.5834546
+- Capitalisation : 1,249,751,936
+- PER (prévu) : -47.438187
+- Cours / valeur comptable : 7.7648764
 - Marge nette : -15.1%
 - Marge opérationnelle : 5.2%
 - ROE : -27.0%
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | -32.9% | -21.7% | -13.2% | -13.8% |
 | Croissance du CA | 60.5% | 43.3% | 68.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-03-29 · The Telegraph · Electric car charging points hit by 38,000pc surge in energy bills
@@ -62,14 +68,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Fastned BV (FAST) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · Fastned BV (FAST) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fastned-bv-FAST/concurrents)
 - Fastned BV (FAST) Publicly Disclosed Competitors Comparison ... : Fastned BV (FAST) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/FAST/competitors)
-- Analyse & Aperçu des parts de marché de Fastned B.V.  Similarweb : Voir les performances de Fastned B.V. en avril 2026, analyser l'état des actions et la situation financière de Fastned B.V., découvrir les principaux concurrents de Fastned B.V., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fastnedcharging.com/)
+- Fastned BV (FAST) Comparaison des Concurrents Déclarés ... : Fastned BV (FAST) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fastned-bv-FAST/concurrents)
+- Fastned B.V. (FNEDF) Stock Competitors & Similar Stocks ... : Fastned B.V. (FNEDF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/FNEDF/peers/comparison)
 - Fastned B.V. : Performances sectorielles - Stations de recharge : Comparaison sectorielle Fastned B.V. Stations de recharge (Services aux collectivités) - Performances sectorielles FAST:AMS (https://www.zonebourse.com/cours/action/FASTNED-B-V-60225995/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports financiers  Fastned : Accédez à nos derniers résultats financiers, les communiqués de presse, les webcasts et tout autre contenu pertinent. (https://www.fastnedcharging.com/fr/pour-les-entreprises/relations-investisseurs/rapports-financiers)
-- Comptes et résultats Fastned : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Fastned : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fastned-NL0013654809-comptes.html)
-- Fastned B.V. 2026 filings — annual reports & disclosures : All 26 regulatory filings released by Fastned B.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fastned-bv/2026/)
-- Fastned France : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Fastned France (Paris 11e) : société de production d'électricité, 18,6 M€ de chiffre d'affaires en 2025, en perte (7,23 M€). Bilans 2019-2025, statuts et actes. (https://www.lescomptes.com/entreprise/fastned-france-853300010)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

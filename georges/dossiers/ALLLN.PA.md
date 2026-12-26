@@ -1,6 +1,6 @@
 # LleidaNetworks Serveis Telemàtics, S.A. (ALLLN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Spain
 - Effectif : 128
 - Devise : EUR
-- Capitalisation : 13,959,489
-- PER (12 mois) : 21.95
-- Cours / valeur comptable : 2.2984295
+- Capitalisation : 13,641,505
+- PER (12 mois) : 21.45
+- Cours / valeur comptable : 2.2460732
 - Marge nette : 3.8%
 - Marge opérationnelle : 5.3%
 - ROE : 12.8%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.854
 - Plus haut 52 sem. : 1.38
-- Plus bas 52 sem. : 0.86
+- Plus bas 52 sem. : 0.858
 
 ## Activité (Yahoo Finance)
 
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | 22.0% | 21.6% | -84.8% | -8.0% |
 | Croissance du CA | 1.4% | 15.6% | -20.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -63,10 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Acciones LLEIDANETWORKS hoy cotización en tiempo real  EXPANSIÓN : 21 hours ago · Cotización de las acciones de LLEIDANETWORKS hoy en tiempo real. Obtenga información actualizada sobre su valor, recomendaciones análisis e histórico (https://www.expansion.com/mercados/valores/lleidanetworks_M.LLN.html)
-- LLN  Lleidanetworks Serveis Telematics S.A. Stock Overview ... : 4 days ago · Complete Lleidanetworks Serveis Telematics S.A. stock information by Barron's. View real-time LLN stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/lln?countrycode=es)
-- LleidaNetworks Serveis Telemàtics (BME:LLN) Company Profile ...Lleidanetworks Serveis Telematics SA  eInformaLleidaNetwo : 12 hours ago · LleidaNetworks Serveis Telemàtics, S.A. was incorporated in 1995 and is based in Madrid, Spain. The company profile, business description, and key company details are provided by S&P Global Market Intelligence. The list of executives i (https://stockanalysis.com/quote/bme/LLN/company/)
-- Lleidanetworks Serveis Telematics SA  eInformaLleidaNetworks Serveis Telemàtics (BME:LLN) RevenueRegulatory announcement : El Informe de Riesgo de LLEIDANETWORKS SERVEIS TELEMATICS SA consulta en tiempo real los principales registros de impagados de España (RAI, ASNEF y EBE) y el estado concursal actualizado, indicando si la empresa tiene incidencias de pago o un procedi (https://www.einforma.com/informacion-empresa/lleidanetworks-serveis-telematics)
+- LleidaNetworks Serveis Telemàtics (BME:LLN) Company Profile ...LleidaNetworks Serveis Telemàtics (BME:LLN) RevenueLLN  L : 4 days ago · LleidaNetworks Serveis Telemàtics, S.A. was incorporated in 1995 and is based in Madrid, Spain. The company profile, business description, and key company details are provided by S&P Global Market Intelligence. The list of executives is  (https://stockanalysis.com/quote/bme/LLN/company/)
+- LleidaNetworks Serveis Telemàtics (BME:LLN) Revenue : 2 days ago · Current and historical revenue information for LleidaNetworks Serveis Telemàtics, S.A. (BME:LLN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bme/LLN/revenue/)
+- LLN  Lleidanetworks Serveis Telematics S.A. Stock Overview ... : Complete Lleidanetworks Serveis Telematics S.A. stock information by Barron's. View real-time LLN stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/lln?countrycode=es)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- LleidaNetworks Serveis Telemàtics, S.A. publie ses résultats ... : Oct 21, 2026 · Les résultats de LleidaNetworks Serveis Telemàtics, S.A. pour le semestre clos le 30 juin 2026 font ressortir un chiffre d’affaires de 9,23 millions d’euros, contre 10,13 millions... (https://www.zonebourse.com/actualite-bourse/lleidanetworks-serveis-telematics-s-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785cd9dd89f320)
+- LleidaNetworks Serveis Telemàtics (BME:LLN) Revenue : 2 days ago · In the year 2025, LleidaNetworks Serveis Telemàtics had annual revenue of 19.32M with 1.38% growth. That makes LleidaNetworks Serveis Telemàtics the 33,995th largest company in the world by revenue and 161st in Spain. (https://stockanalysis.com/quote/bme/LLN/revenue/)
+- LleidaNetworks Serveis Telemàtics, S.A. Chiffre d'affaires : May 3, 2025 · LleidaNetworks Serveis Telemàtics a déclaré un chiffre d’affaires de 18,27 M pour les douze derniers mois se terminant le juin 30, 2024 dans son compte de résultat. (https://fr.investing.com/pro/DB:9TV/explorer/total_rev)
+- LleidaNetworks Serveis Telemàtics, S.A. publie ses résultats ... : May 7, 2026 · Sur cette période, la société a fait état d'un chiffre d'affaires de 20,4 millions d'euros, contre 20,09 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/lleidanetworks-serveis-telematics-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-dece-ce7f5bd8dd8dff27)

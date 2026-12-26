@@ -1,6 +1,6 @@
 # Novatech Industries (MLNOV.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,24 +54,28 @@ Ratios calculés :
 | ROE | -11.8% | 2.9% | 19.9% | -5.4% |
 | Croissance du CA | 9.6% | -1.8% | 25.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Société NOVATECH INDUSTRIES : Chiffre d'affaires, statuts ... : NOVATECH INDUSTRIES à LANNION (22300) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/novatech-industries-415003748)
 - Novatech : Novatech est un groupe français spécialisé dans la conception, l’industrialisation, et la fabrication de cartes et systèmes électroniques complexes pour les secteurs de l’aéronautique, du spatial, de la défense, du naval, de la mobilité, de l’énergie (https://www.novatech-groupe.com/)
+- Société NOVATECH INDUSTRIES : Chiffre d'affaires, statuts ... : NOVATECH INDUSTRIES à LANNION (22300) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/novatech-industries-415003748)
 - NOVATECH INDUSTRIES Cours Action MLNOV, Cotation Bourse ... : Le cours de l'action NOVATECH INDUSTRIES MLNOV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations... (https://www.boursorama.com/cours/1rPMLNOV-OTC/)
-- Novatech Industries: Shareholders Board Members Managers and ... : Jul 25, 2008 · Novatech Industries specialises in electronic sub-contracting services. The group's activity is organized around two sectors: - assembly of electric components: assembly of components supplied by a contractor for the manufacture of ass (https://www.marketscreener.com/quote/stock/NOVATECH-INDUSTRIES-5567/company/)
+- Novatech Industries (FR0000185464) : cours, analyse ... : Dec 11, 2026 · Cette page centralise les principales données de marché et financières de Novatech Industries : le cours de Bourse, la variation, la valorisation, le dividende et les résultats publiés. (https://www.ideal-investisseur.fr/actions/novatech-ind-FR0000185464.html)
 
 ## Recherche web : résultats et perspectives
 
-- Novatech Industries : comptes, chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS de Novatech Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/novatech-ind-FR0000185464-comptes.html)
-- Novatech Industries : chiffre d'affaires, santé financière ... : Dec 5, 2026 · Novatech Industries : entreprise industrielle, 11,6 M€ de chiffre d'affaires en 2025, à l'équilibre et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/novatech-industries-415003748)
+- Novatech Industries : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Novatech Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/novatech-ind-FR0000185464-comptes.html)
 - Société NOVATECH INDUSTRIES : Chiffre d'affaires, statuts ... : Information générée automatiquement à partir des actes publiés par les sociétés NOVATECH INDUSTRIES et GROUPEMENT AGRICOLE D'EXPLOITATION EN COMMUN TOUDIC JORAND (https://www.pappers.fr/entreprise/novatech-industries-415003748)
-- RAPPORT GESTION CA - novatech-groupe.com : Une startup représentant une part significative du chiffre d’affaires est prometteuse et doublera son activité en 2026. Des clients fraîchement captés ont été rentrés, dont des startups dont la viabilité devra être confirmée avant d’engager les moyen (https://www.novatech-groupe.com/content-novatech/uploads/2026/06/Rapport-gestion-2025.pdf)
+- Novatech Industries : chiffre d'affaires, santé financière ... : Dec 5, 2026 · Novatech Industries : entreprise industrielle, 11,6 M€ de chiffre d'affaires en 2025, à l'équilibre et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/novatech-industries-415003748)
+- NOVATECH INDUSTRIES Société Anonyme Siège Social : 1 rue Paul ... : En exécution de la mission qui nous a été confiée par vos Assemblées Générales, nous avons effectué l’audit des comptes annuels de la société NOVATECH INDUSTRIES relatifs à l’exercice clos le 31 décembre 2025, tels qu’ils sont joints au présent rappo (https://www.pappers.fr/entreprise/novatech-industries-415003748/comptes/NOVATECH+INDUSTRIES+-+Comptes+sociaux+2025+27-07-2026.pdf)

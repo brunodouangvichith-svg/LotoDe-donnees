@@ -1,6 +1,6 @@
 # Green Oleo S.p.A. (GRN.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 89
 - Devise : EUR
-- Capitalisation : 19,134,336
-- PER (prévu) : 605.0
-- Cours / valeur comptable : 1.2197582
+- Capitalisation : 18,976,200
+- PER (prévu) : 600.0
+- Cours / valeur comptable : 1.2096775
 - Marge nette : -3.5%
 - Marge opérationnelle : -2.4%
 - ROE : -16.1%
@@ -51,6 +51,10 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -18.7% | -5.7% | -3.5% | 35.2% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-12 · Simply Wall St. · European Stocks That May Be Trading Below Their Estimated Value In June 2026
@@ -66,4 +70,4 @@ Ratios calculés :
 - Bilanci e Relazioni - Green Oleo : Jun 30, 2023 · Oleochimica fine da fonti rinnovabili (92,82% principali materiali rinnovabili utilizzati nel 2025) e biodegradabili (in accordo alle linee guida OECD): una start-up con 100 anni di esperienza. (https://www.greenoleo.com/green-oleo-investor-relations/bilanci-e-relazioni/)
 - Green Oleo S.p.A. publie ses résultats annuels pour l ... : Apr 15, 2026 · Le chiffre d'affaires s'est établi à 73,3 millions d'euros, comparativement aux 72,12 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/green-oleo-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59d8d189fe2d)
 - Budgets and Reports - Green Oleo : Jun 30, 2023 · Fine oleochemistry from renewable sources (92.82% main renewable materials used in 2025) and biodegradable (in accordance with OECD guidelines): a start-up with 100 years of experience. (https://www.greenoleo.com/en/green-oleo-our-investor-relations/green-oleo-budgets-and-reports/)
-- Résultats entreprise GREEN OLEO, chiffre d'affaires (CA) et ... : Consultez les données financières de GREEN OLEO GRN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGRN/)
+- Green Oleo 2026 filings — annual reports & disclosures : All 59 regulatory filings released by Green Oleo in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/green-oleo/2026/)

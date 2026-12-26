@@ -1,6 +1,6 @@
 # CTT - Correios De Portugal, S.A. (CTT.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Portugal
 - Effectif : 11,946
 - Devise : EUR
-- Capitalisation : 694,383,680
-- PER (12 mois) : 19.285715
-- PER (prévu) : 11.172491
-- Cours / valeur comptable : 2.2813687
+- Capitalisation : 712,386,176
+- PER (12 mois) : 19.785713
+- PER (prévu) : 11.462148
+- Cours / valeur comptable : 2.3405154
 - Marge nette : 2.7%
 - Marge opérationnelle : 9.1%
 - ROE : 12.0%
 - Dette / capitaux propres (%) : 137.371
 - Liquidité générale : 0.578
-- Rendement du dividende (%) : 3.65
+- Rendement du dividende (%) : 3.43
 - Bêta : 0.913
 - Plus haut 52 sem. : 7.61
 - Plus bas 52 sem. : 4.432
@@ -51,6 +51,15 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 19.7% | 18.4% | 24.0% | 16.3% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat opérationnel | 20 | 23 | 17 | 39 |
+| Résultat net | 7 | 8 | 5 | 18 |
+
+Prochaine publication de résultats : 2027-03-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-15 · Simply Wall St. · Discover Three European Stocks That May Be Trading Below Estimated Value
@@ -59,13 +68,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - CTT - Correios De Portugal, S.A. : Comparaison Sectorielle de ... : Comparaison sectorielle CTT - Correios De Portugal, S.A. Services de messageries (Valeurs industrielles) - Performances sectorielles C7T: (https://www.zonebourse.com/cours/action/CTT-CORREIOS-DE-PORTUGAL--149356567/secteur-valorisation/)
-- CTT-Correios de Portugal, S.A. : Comparaison Sectorielle ... : Comparaison sectorielle CTT-Correios de Portugal, S.A. Services de messageries (Valeurs industrielles) - Performances sectorielles C7T: (https://www.zonebourse.com/cours/action/CTT-CORREIOS-DE-PORTUGAL--118263406/secteur-consensus/)
 - CTT Correios De Portugal SA (CTT) Comparaison des Concurrents ... : Sep 25, 2026 · CTT Correios De Portugal SA (CTT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ctt-correios-de-portugal-CTT/concurrents)
-- CTT Correios Portugal SA (PK) (CTTOF) Comparaison des ... : Nov 14, 2026 · CTT Correios Portugal SA (PK) (CTTOF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/CTTOF/concurrents)
+- CTT-Correios de Portugal, S.A. : Comparaison Sectorielle ... : Comparaison sectorielle CTT-Correios de Portugal, S.A. Services de messageries (Valeurs industrielles) - Performances sectorielles C7T: (https://www.zonebourse.com/cours/action/CTT-CORREIOS-DE-PORTUGAL--118263406/secteur-consensus/)
+- CTT Correios Portugal SA (PK) (CTTOF) Comparaison des ... : Nov 14, 2026 · Quelles sociétés sont les principaux concurrents de CTT Correios Portugal SA (PK) (CTTOF) ? Les principaux concurrents de CTT Correios Portugal SA (PK) (CTTOF) sont DHL AG,... (https://fr.advfn.com/bourses/USOTC/CTTOF/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Divulgação de resultados - CTT : Grupo CTT Investidores Informação financeira Divulgação de resultados Consulte e faça download dos relatórios anuais, semestrais e trimestrais, e das apresentações mais relevantes. (https://www.ctt.pt/grupo-ctt/investidores/informacao-financeira/divulgacao-resultados)
-- Press Release FY24 - ctt.pt : Mar 20, 2025 · CTT - Correios de Portugal, S.A. 2024 Consolidated Results In 2024 (FY24), revenues1 reached €1,107.3m (+€122.1m; +12.4% y.o.y2), reflecting a record performance of Express & Parcels (E&P), a significant growth in Banco CTT (which has  (https://www.ctt.pt/contentAsset/raw-data/a264b477-eb72-4430-9067-e459bcd91093/ficheiroPdf/Press+Release+FY24.pdf?byInode=true)
-- CTT - Correios de Portugal : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de CTT - Correios de Portugal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ctt-correios-port-PTCTT0AM0001-comptes.html)
-- CTT.PT  CTT-Correios de Portugal S.A. Financial Statements - WSJCTT Correios de Portugal S A : Consolidated Results – Fu : CTT-Correios de Portugal S.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CTT.PT financial statements in full. Company Profile CTT-Correios de Portugal, S.A. is an e-commerce logistics player in Iberia an (https://www.wsj.com/market-data/quotes/PT/CTT/financials)
+- Press Release FY24 - ctt.pt : Mar 20, 2025 · In 2024, the E&P segment was the one that contributed most to the revenues of CTT, an e-commerce logistics player in Iberia. Logistics totalled €949.6m in FY24 (+19.6% y.o.y), accounting for 86% of CTT's total revenues. (https://www.ctt.pt/contentAsset/raw-data/a264b477-eb72-4430-9067-e459bcd91093/ficheiroPdf/Press+Release+FY24.pdf?byInode=true)
+- CTT - Correios de Portugal : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de CTT - Correios de Portugal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ctt-correios-port-PTCTT0AM0001-comptes.html)
+- CTT-Correios de Portugal Investor Relations — Annual Reports ... : Dec 31, 2025 · CTT-Correios de Portugal investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ctt-correios-de-portugal/)
+- CTT - Correios De Portugal - Annual Reports : CTT - Correios de Portugal, S.A. is the national postal service of Portugal, based in Lisbon. It delivers letters and parcels and runs a network of post offices. (https://companiesmarketcap.com/ctt-correios-de-portugal/annual-reports/)

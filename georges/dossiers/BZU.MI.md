@@ -1,6 +1,6 @@
 # Buzzi S.p.A. (BZU.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 8,669
 - Devise : EUR
-- Capitalisation : 7,701,408,256
-- PER (12 mois) : 9.241596
-- PER (prévu) : 9.179903
-- Cours / valeur comptable : 1.0664243
+- Capitalisation : 7,809,952,768
+- PER (12 mois) : 9.371848
+- PER (prévu) : 9.309285
+- Cours / valeur comptable : 1.0814545
 - Marge nette : 19.0%
 - Marge opérationnelle : 18.7%
 - ROE : 12.3%
 - Dette / capitaux propres (%) : 6.827
 - Liquidité générale : 4.391
-- Rendement du dividende (%) : 1.64
+- Rendement du dividende (%) : 1.57
 - Bêta : 0.95
 - Plus haut 52 sem. : 54.75
 - Plus bas 52 sem. : 35.53
@@ -56,21 +56,24 @@ Ratios calculés :
 | ROE | 13.0% | 14.3% | 17.2% | 9.4% |
 | Croissance du CA | 4.8% | -0.1% | 8.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-31
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2025 - buzzi.com : 8 INTRODUCTION The annual financial report of Buzzi SpA aims to disclose, in a single document, the consolidated financial performance along with environmental, social and governance information relating to the 2025 fiscal year. As a company listed o (https://www.buzzi.com/documents/20143/276716/Annual+Report+Buzzi+SpA+-+2025.pdf/f0a2ac3f-5cf7-42db-225b-0d1fc45c27e0)
-- Buzzi S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Buzzi S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 4 518,8 millions ... (https://www.zonebourse.com/actualite-bourse/buzzi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e51dcd88af624)
-- Highlights 2025 and Annual Financial Report published - Buzzi ... : Buzzi ha pubblicato Highlights 2025 e la Relazione Finanziaria Annuale, due documenti complementari che raccontano l’evoluzione del Gruppo attraverso una visione integrata delle performance economiche, industriali e di sostenibilità. (https://www.buzziunicem.it/w/pubblicati-highlights-2025-e-relazione-finanziaria-annuale)
-- Résultats entreprise BUZZI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BUZZI BZZUF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kBZZUF/)
+- recherche indisponible (No results found.)

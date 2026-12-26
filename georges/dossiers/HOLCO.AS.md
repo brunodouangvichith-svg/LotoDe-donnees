@@ -1,6 +1,6 @@
 # Holland Colours N.V. (HOLCO.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 421
 - Devise : EUR
-- Capitalisation : 52,051,236
-- PER (12 mois) : 15.633076
-- PER (prévu) : 10.117057
-- Cours / valeur comptable : 0.85291755
+- Capitalisation : 52,911,588
+- PER (12 mois) : 15.769231
+- PER (prévu) : 10.284281
+- Cours / valeur comptable : 0.86701536
 - Marge nette : 3.1%
 - Marge opérationnelle : 4.3%
 - ROE : 5.6%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | 5.8% | 9.1% | 8.4% | 10.0% |
 | Croissance du CA | -3.0% | 8.8% | -7.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-02-11 · Simply Wall St. · Shareholders in Holland Colours (AMS:HOLCO) are in the red if they invested three years ago
@@ -69,4 +73,4 @@ Ratios calculés :
 - ANNUAL REPORT 2025/2026 - hollandcolours.com : Holland Colours’ product innovation strategy focuses on two priorities: customer-specific product development in close collaboration with key partners, and the development of new products and technologies that align with long-term market trends. (https://www.hollandcolours.com/hubfs/Holland+Colours+Annual+Report+2025-2026.pdf)
 - Holland Colours : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Holland Colours : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/holland-colours-NL0000440311-comptes.html)
 - Holland Colours NV 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 8 regulatory filings released by Holland Colours NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/holland-colours-nv/2026/)
-- Résultats entreprise HOLLAND COLOURS, chiffre d'affaires (CA ... : Consultez les données financières de HOLLAND COLOURS NL0000440311 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPNL0000440311/)
+- Holland Colours NV - Annual Reports & Filings : Holland Colours NV annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/holland-colours-nv/)

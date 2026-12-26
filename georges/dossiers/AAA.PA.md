@@ -1,6 +1,6 @@
 # Alan Allman Associates (AAA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -57,17 +57,24 @@ Ratios calculés :
 | ROE | -23.6% | -23.0% | 8.8% | 19.5% |
 | Croissance du CA | -11.7% | 2.4% | 14.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Accueil  Alan Allman Associates : Avec un chiffre d’affaires de 330 M€ en 2025, Alan Allman Associates se positionne dans des secteurs porteurs tels que l’énergie, le secteur public, le high-tech, la santé ou encore le luxe. (https://alan-allman.com/)
-- ASSOCIATES - alan-allman.com : Alan Allman Associates entend capitaliser sur la puissance de son organisation commerciale en développant les opportunités de cross-selling et en renforçant la valorisation de ses expertises en matière de transformation digitale. (https://alan-allman.com/wp-content/uploads/2025/09/RS-2025-AAA-WEB-COMPRESSE.pdf)
-- ALAN ALLMAN ASSOCIATES : Calendrier Financier AAA 2027 : 4 hours ago · A propos d'Alan Allman Associates Créé en 2009 et développé par croissance interne et par acquisitions, Alan Allman Associates est un groupe international de conseil réunissant une quinzaine de cabinets experts en stratégie, en transfor (https://markets.chroniclejournal.com/chroniclejournal/article/actus-2026-12-22-alan-allman-associates-calendrier-financier-aaa-2027)
-- Alan Allman Associates (EPA:AAA) Stock Price, Chart & NewsSociété ALAN ALLMAN ASSOCIATES AAA Euronext Paris : Secteur d  : 1 day ago · Get the latest Alan Allman Associates (EPA:AAA) stock price quote with financials, statistics, dividends, charts, historical data and more. Alan Allman Associates est un écosystème de marques fortes, spécialisé notamment dans la transform (https://stockanalysis.com/quote/epa/AAA/)
+- Alan Allman Associates: Industry and Sector Chart  AAA  FR0000062465  MarketScreener : Alan Allman Associates: Industry and sector chart comparison Professional & Commercial Services Stock Alan Allman Associates  AAA  FR0000062465… 
+- Alan Allman Associates – Company Insights & Financial Strength… : Top competitors of Alan Allman Associates includes Circle, IMPULSE PARTNERS - A FAST LANE FOR INNOVATION and HeadMind Partners. 
+- Alan Allman Associates: Revenue, Competitors, Alternatives : Alan Allman Associates top competitors are Alan Allman Associates, OneSide and ADDEXPERT and they have annual revenue of $284.6M and 924 employees. 
+- Homepage  Alan Allman Associates : 2 weeks ago - …Alan Allman Associates is positioned in high-growth sectors including energy, the public sector, high tech, healthcare, and luxury goods. 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Information financière  Alan Allman Associates : Nov 12, 2026 · Nombre total d’actions et de droit de vote composant le capital social. Alan Allman annonce la nomination de Valérie Thomas Le Yar comme directrice générale France. (https://alan-allman.com/information-financiere/)
+- Société ALAN ALLMAN ASSOCIATES : Chiffre d'affaires, statuts ...Investisseurs - Alan Allman AssociatesComptes et résulta : ALAN ALLMAN ASSOCIATES à ISSY-LES-MOULINEAUX (92130) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET 3 days ago · Investisseurs Retrouvez ici l’intégralité de nos ré (https://www.pappers.fr/entreprise/alan-allman-associates-542099890)
+- Investisseurs - Alan Allman Associates : 3 days ago · Investisseurs Retrouvez ici l’intégralité de nos résultats financiers et extra-financiers pour suivre notre croissance et notre engagement envers nos actionnaires et investisseurs. (https://alan-allman.com/investisseurs/)
+- Comptes et résultats Alan Allman : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Alan Allman : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/alan-allman-FR0000062465-comptes.html)

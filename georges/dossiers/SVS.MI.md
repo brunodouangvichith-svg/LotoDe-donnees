@@ -1,6 +1,6 @@
 # Svas Biosana S.p.A. (SVS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -57,20 +57,24 @@ Ratios calculés :
 | ROE | 10.0% | 9.4% | 8.7% | 6.5% |
 | Croissance du CA | n/d | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- SVAS BIOSANA  IT0005469264  Euronext exchange Live quotesHomepage - SvasSvas Biosana S.p.A. : Comparaison sectorielle pa : Stock SVAS BIOSANA Common Stock IT0005469264 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news SVAS Biosana is constantly committed in the research and development of innovative solutions to improve patient’s (https://live.euronext.com/en/product/equities/IT0005469264-EXGM)
-- Homepage - Svas : SVAS Biosana is constantly committed in the research and development of innovative solutions to improve patient’s quality life, providing effective tools to the operator. Research, development, commercialisation… Incontinence aids, medical treatments (https://svas.it/en/)
+- SVAS BIOSANA  IT0005469264  Euronext exchange Live quotesSvas Biosana S.p.A. : Comparaison sectorielle par Notation ...S : May 21, 2026 · Stock SVAS BIOSANA Common Stock IT0005469264 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news Principaux concurrents ... Equipement, fournitures et distribution médicale - Autres Bourse Action (https://live.euronext.com/en/product/equities/IT0005469264-EXGM)
 - Svas Biosana S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Equipement, fournitures et distribution médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SVAS-BIOSANA-S-P-A-130552524/secteur-notations/)
-- Svas Biosana SpA - Company Profile and News - Bloomberg MarketsSvas Biosana S.p.A.: Shareholders Board Members Managers  : Dec 2, 2026 · Svas Biosana S.P.A. provides medical devices. The Company manufactures and distributes peritoneal dialysis products, closed system transfer devices, and surgical instrument. Mar 27, 2012 · Svas Biosana SpA is an Italy-based company enga (https://www.bloomberg.com/profile/company/SVS:IM)
+- Svas Biosana S.p.A. Company & People  SVS  Barron's : Dec 9, 2026 · Svas Biosana S.p.A. company and executive profile by Barron's. View the latest SVS company infomation and executive bios. (https://www.barrons.com/market-data/stocks/svs/company-people?countrycode=it)
+- Homepage - Svas : SVAS Biosana is constantly committed in the research and development of innovative solutions to improve patient’s quality life, providing effective tools to the operator. Research, development, commercialisation… Incontinence aids, medical treatments (https://svas.it/en/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Svas : Dec 3, 2025 · Il Documento di Ammissione riportato nella presente sezione del sito web (il “ Documento di Ammissione ”) è un Documento di Ammissione su Euronext Growth Milan, sistema multilaterale di negoziazione organizzato e gestito da Borsa Italia (https://svas.it/en/investor-relations/financialreports/)
-- Svas Biosana 2026 filings — annual reports & disclosures : All 45 regulatory filings released by Svas Biosana in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/svas-biosana/2026/)
+- Svas Biosana 2026 filings: annual reports & disclosures : All 45 regulatory filings released by Svas Biosana in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/svas-biosana/2026/)
 - Bilanci e Relazioni - Svas : Dec 3, 2025 · Il Documento di Ammissione riportato nella presente sezione del sito web (il “ Documento di Ammissione ”) è un Documento di Ammissione su Euronext Growth Milan, sistema multilaterale di negoziazione organizzato e gestito da Borsa Italia (https://svas.it/investor-relations/bilanci-e-relazioni/)
-- Résultats entreprise SVAS BIOSANA, chiffre d'affaires (CA) et ... : Consultez les données financières de SVAS BIOSANA SVS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gSVS/)
+- SVS.IT  Svas Biosana S.p.A. Financial Statements - WSJSvas Biosana Investor Relations — Annual Reports & Filings ...Résu : Svas Biosana S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View SVS.IT financial statements in full. Svas Biosana investor relations — annual reports, interim results, earnings releases and regulatory fil (https://www.wsj.com/market-data/quotes/IT/XMIL/SVS/financials)
