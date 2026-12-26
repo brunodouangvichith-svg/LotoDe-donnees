@@ -68,6 +68,9 @@ def analyser_page(page: str, annee: int) -> list[dict]:
         date = m[1]
         boules = [int(b["n"]) for b in BOULE.finditer(corps) if b["type"] == "numéro"]
         etoiles = [int(b["n"]) for b in BOULE.finditer(corps) if b["type"] == "étoile"]
+        # Jour de tirage : la page annonce le tirage avant que les boules soient publiées.
+        if not boules and date >= (dt.date.today() - dt.timedelta(days=1)).isoformat():
+            continue
         if len(boules) != 5 or len(set(boules)) != 5 or not all(1 <= n <= 50 for n in boules):
             raise ValueError(f"{date} : boules invalides {boules}")
         if len(etoiles) != 2 or len(set(etoiles)) != 2 or not all(1 <= n <= 12 for n in etoiles):

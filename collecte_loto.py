@@ -94,6 +94,9 @@ def analyser_page(page: str, annee: int) -> list[dict]:
                     complementaire = int(b["n"])
                 else:
                     boules.append(int(b["n"]))
+            # Jour de tirage : la page annonce le tirage avant que les boules soient publiées.
+            if not boules and date >= (dt.date.today() - dt.timedelta(days=1)).isoformat():
+                break
             if len(boules) not in (5, 6) or len(set(boules)) != len(boules) \
                     or not all(1 <= n <= 49 for n in boules):
                 raise ValueError(f"{date} tirage {rang} : boules invalides {boules}")
