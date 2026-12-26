@@ -84,6 +84,10 @@ if (SORTIE.parent / "historique_site" / "turf.json").exists():
 if (SORTIE.parent / "historique_site" / "presse.json").exists():
     ajoute("/api/presse", lambda: json.loads((SORTIE.parent / "historique_site" / "presse.json").read_text(encoding="utf-8")))
 
+# Arrivées des éditions passées de la course du jour (relevées dans la presse).
+if (SORTIE.parent / "historique_site" / "historique_course.json").exists():
+    ajoute("/api/historique-course", lambda: json.loads((SORTIE.parent / "historique_site" / "historique_course.json").read_text(encoding="utf-8")))
+
 # Prochains Quinté (prochaine.py).
 if (SORTIE.parent / "historique_site" / "prochaine.json").exists():
     ajoute("/api/prochaine", lambda: json.loads((SORTIE.parent / "historique_site" / "prochaine.json").read_text(encoding="utf-8")))
