@@ -1,6 +1,6 @@
 # Sligro Food Group N.V. (SLIGR.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 4,375
 - Devise : EUR
-- Capitalisation : 409,352,992
-- PER (12 mois) : 15.466665
-- PER (prévu) : 18.666773
-- Cours / valeur comptable : 0.8341573
+- Capitalisation : 419,057,504
+- PER (12 mois) : 15.833333
+- PER (prévu) : 19.109306
+- Cours / valeur comptable : 0.85393256
 - Marge nette : 1.0%
 - Marge opérationnelle : 1.7%
 - ROE : 5.7%
 - Dette / capitaux propres (%) : 124.045
 - Liquidité générale : 0.9
-- Rendement du dividende (%) : 4.42
+- Rendement du dividende (%) : 4.21
 - Bêta : 0.998
 - Plus haut 52 sem. : 14.86
 - Plus bas 52 sem. : 8.79
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 6.3% | 5.1% | 1.3% | 8.1% |
 | Croissance du CA | -7.7% | 1.1% | 15.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-11 · Simply Wall St. · Sligro Food Group's (AMS:SLIGR) Earnings Seem To Be Promising
@@ -72,7 +78,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Sligro Food Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sligro Food Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sligro-food-group-NL0000817179-comptes.html)
-- Home - Annual report Sligro Food Group : Sligro 90 years of entrepeneurship On 17 April 2025, it was exactly 90 years since Abel Slippens, driven by strong entrepreneurial spirit, started his commission trade in margarine in Veghel. Discover how this simple and transparent business grew int (https://annualreport.sligrofoodgroup.nl/)
-- Home - Jaarverslag Sligro Food Group : E-learning Vertrouwen in Sligro Food Group Doelstelling 2030: 100% Bekijk meer Sligro 90 jaar ondernemerschap Op 17 april 2025 was het 90 jaar geleden dat Abel Slippens met veel koopmansgeest in Veghel zijn commissiehandel in margarine startte. Lees  (https://jaarverslag.sligrofoodgroup.nl/)
-- Résultats entreprise SLIGRO FOOD GROU, chiffre d'affaires (CA ... : Consultez les données financières de SLIGRO FOOD GROU SLIGR Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rASLIGR/)
+- Comptes et résultats Sligro Food Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sligro Food Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sligro-food-group-NL0000817179-comptes.html)
+- Home - Annual report Sligro Food Group : Sligro 90 years of entrepeneurship On 17 April 2025, it was exactly 90 years since Abel Slippens, driven by strong entrepreneurial spirit, started his commission trade in margarine in Veghel. (https://annualreport.sligrofoodgroup.nl/)
+- Home - Jaarverslag Sligro Food Group : Sligro 90 jaar ondernemerschap Op 17 april 2025 was het 90 jaar geleden dat Abel Slippens met veel koopmansgeest in Veghel zijn commissiehandel in margarine startte. (https://jaarverslag.sligrofoodgroup.nl/)
+- Sligro Food Group N.V. 2026 filings — annual reports ... : All 79 regulatory filings released by Sligro Food Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sligro-food-group-nv/2026/)

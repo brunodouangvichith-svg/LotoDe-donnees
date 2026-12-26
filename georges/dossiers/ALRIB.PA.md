@@ -1,6 +1,6 @@
 # Riber S.A. (ALRIB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : France
 - Effectif : 120
 - Devise : EUR
-- Capitalisation : 187,873,360
-- PER (12 mois) : 29.866665
-- PER (prévu) : 32.0
-- Cours / valeur comptable : 7.332242
+- Capitalisation : 186,824,944
+- PER (12 mois) : 29.699999
+- PER (prévu) : 31.821428
+- Cours / valeur comptable : 7.2913256
 - Marge nette : 14.8%
 - Marge opérationnelle : 13.9%
 - ROE : 26.6%
 - Dette / capitaux propres (%) : 26.391
 - Liquidité générale : 1.778
-- Rendement du dividende (%) : 1.3
+- Rendement du dividende (%) : 1.12
 - Bêta : 1.695
 - Plus haut 52 sem. : 18.5
-- Plus bas 52 sem. : 3.12
+- Plus bas 52 sem. : 3.29
 
 ## Activité (Yahoo Finance)
 
@@ -57,24 +57,28 @@ Ratios calculés :
 | ROE | 19.2% | 17.5% | 16.0% | 0.9% |
 | Croissance du CA | -2.1% | 4.8% | 41.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
-- Riber SA (ALRIB) Publicly Disclosed Competitors Comparison ... : Riber SA (ALRIB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALRIB/competitors)
-- Riber SA (0FT3) Comparaison des Concurrents Déclarés ... : Riber SA (0FT3) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0FT3/concurrents)
+- Riber SA (0FT3) Comparaison des Concurrents Déclarés ... : Quelles sociétés sont les principaux concurrents de Riber SA (0FT3) ? Les principaux concurrents de Riber SA (0FT3) sont Applied Materials, Inc., Canon Inc. et AIXTRON SE. (https://fr.advfn.com/bourses/LSE/0FT3/concurrents)
 - Les marques concurrente de RIBER : Créée en 1987 (France), RIBER possède 1 marque sœur et 392 marques concurrentes. La marque RIBER est détenue par Riber, société cotée à Paris. L'ISIN, code boursier de la société, est FR0000075954. RIBER appartient au secteur d’activité Semi-conducte (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-riber-10114135900-fr0000075954/marques-concurrentes/)
-- Riber : secteur d’activité, comparables et performances ... : Riber et son secteur Matériel et équipement technologiques : comparaison avec 47 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations… (https://www.abcbourse.com/marches/secteur/ALRIBp)
+- Riber: Shareholders Board Members Managers and Company ... : 2 days ago · Riber specializes in the design, manufacturing, and marketing of molecular jet epitaxy systems (MBE), evaporation sources, and cells for the component semiconductor industry. (https://www.marketscreener.com/quote/stock/RIBER-4786/company/)
+- Riber : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALRIBp)
 
 ## Recherche web : résultats et perspectives
 
-- Riber : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Riber : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/riber-FR0000075954-comptes.html)
-- Investisseurs - Riber, Molecular Beam Epitaxy products and ... : RIBER AFFICHE UNE PROGRESSION DE SES RESULTATS AU PREMIER SEMESTRE 2026 Chiffre d’affaires de 12,7 M€ (+19 %) et marge brute de 5,1 M€ (+31 %), soit 39,8 % du chiffre d’affaires Résultat net positif à 0,2 M€, … (https://www.riber.com/fr/investisseurs/)
-- RIBER affiche une solide progression de son chiffre d ... : Bezons, le 9 avril 2025 – 08h00 – RIBER, leader mondial des équipements d'épitaxie par jets moléculaires (MBE) pour l'industrie des semi-conducteurs, annonce ses résultats annuels 2024, marqués par une solide progression de son chiffre d'affaires et  (https://www.riber.com/wp-content/findocs/3875-CP_Riber_Resultats+2024_FR_DEF.pdf)
-- Résultats entreprise RIBER, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de RIBER ALRIB Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALRIB/)
+- Riber : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS de Riber : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/riber-FR0000075954-comptes.html)
+- RIBER 60 YEARS OF PERFORMANCE : Forte progression de la margeopérationnelle (10 % du chiffred’affaires) grâce à la croissancede l’activité et la maîtrise desdépenses. Commandes systèmes (20,2 M€), en retrait de - 18 % après les importantes livraisons réalisées fin 2023, et incluant (https://www.riber.com/wp-content/findocs/3569-RIBER+presentation+avril+2024.pdf)
+- RIBER affiche une solide progression de son chiffre d ... : Apr 9, 2025 · Bezons, le 9 avril 2025 – 08h00 – RIBER, leader mondial des équipements d’épitaxie par jets moléculaires (MBE) pour l’industrie des semi-conducteurs, annonce ses résultats annuels 2024, marqués par une solide progression de son chiffre  (https://www.riber.com/fr/financial_documents/riber-affiche-une-solide-progression-de-son-chiffre-daffaires-et-de-ses-resultats-en-2024/)
+- Riber S.A. publie ses résultats annuels pour l'exercice clos ... : Apr 17, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 40,31 millions d'euros, contre 41,15 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/riber-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59dadb80f12c)

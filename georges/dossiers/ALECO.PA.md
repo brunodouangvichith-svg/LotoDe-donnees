@@ -1,6 +1,6 @@
 # écomiam SA (ALECO.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 42
 - Devise : EUR
-- Capitalisation : 11,440,188
-- PER (prévu) : -43.75
-- Cours / valeur comptable : 3.7154992
+- Capitalisation : 11,995,854
+- PER (prévu) : -45.875004
+- Cours / valeur comptable : 3.8959663
 - Marge nette : -7.7%
 - Marge opérationnelle : -5.9%
 - ROE : -73.7%
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -109.7% | -46.6% | -105.6% | -20.1% |
 | Croissance du CA | -3.3% | -2.6% | 6.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-04-23 · Simply Wall St. · European Penny Stocks To Watch In April 2026
@@ -63,13 +67,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Accueil - écomiam : Nov 23, 2026 · News 23/11/2026 à 07:30 écomiam franchit une nouvelle étape dans sa trajectoire de transformation avec le renforcement de ses ressources financières qui permet de poursuivre son plan de performance et de préparer le retour à la rentabi (https://www.ecomiam-bourse.com/)
-- écomiam (EPA:ALECO) Stock Price, Chart & NewsLa Société - écomiamEcomiam: Actionnaires Dirigeants et Profil Société  ALE : 4 days ago · Get the latest écomiam SA (EPA:ALECO) stock price quote with financials, statistics, dividends, charts, historical data and more. Fort d'une offre produits et d'un concept novateurs, écomiam se démarque de la concurrence en captant des p (https://stockanalysis.com/quote/epa/ALECO/)
-- La Société - écomiam : Fort d'une offre produits et d'un concept novateurs, écomiam se démarque de la concurrence en captant des parts de marché non seulement sur le segment des produits surgelés mais également sur les produits frais. Le réseau est aujourd'hui composé de 6 (https://www.ecomiam-bourse.com/la-societe)
-- Écomiam continue de redresser la barre - lineaires.com : Apr 22, 2026 · En détail, Écomiam compte bien maintenir un niveau de marge brute solide, autour de 40,4 %. Parallèlement, l'enseigne continue d'expérimenter le format shop-in-shop dans les jardineries de la coopérative Eureden (Point Vert, Magasin Ve (https://www.lineaires.com/la-distribution/ecomiam-continue-de-redresser-la-barre)
+- La Société - écomiam : La Société écomiam, spécialisée dans la distribution de produits frais surgelés. Le Groupe s'appuie sur des convictions fortes, à l'écoute des nouveaux besoins des consommateurs et sur un modèle économique précurseur. Ainsi, l'offre d' écomiam s'insc (https://www.ecomiam-bourse.com/la-societe)
+- Écomiam : +6 % de croissance en magasins malgré un réseau ... : Apr 22, 2026 · Le distributeur spécialisé de produits surgelés écomiam a publié ses résultats du premier semestre de l'exercice 2025/26, marqués par une progression du chiffre d'affaires magasins de 6,0 % à périmètre comparable, pour un montant de 20 (https://www.ideal-investisseur.fr/actions-b/comiam-6-de-croissance-en-magasins-malgr-un-rseau-resserr-56-points-de-vente/17961.html)
+- écomiam (EPA:ALECO) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for écomiam SA (EPA:ALECO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALECO/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- écomiam - Documents financiers : Documents financiers Recevez gratuitement par e-mail toute l'information financière d'écomiam en vous inscrivant ici. (https://www.ecomiam-bourse.com/informations-financieres/documents-financiers)
-- Comptes et résultats Ecomiam : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ecomiam : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ecomiam-FR0013534617-comptes.html)
-- écomiam - Informations financières : Jan 30, 2025 · écomiam (code ISIN : FR0013534617 – mnémonique : ALECO), n°3 français1 de la distribution spécialisée de produits surgelés, publie ses résultats annuels audités au titre de l'exercice 2023/24 (clos le 30 septembre 2024) arrêtés par le  (https://www.ecomiam-bourse.com/informations-financieres?ID=ACTUS-0-89764)
-- Chiffre d'affaires et résultat Ecomiam, comptes détaillés ... : Consultez les comptes détaillés de la société Ecomiam. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/ecomiam-FR0013534617,FR.html)
+- ECOMIAM : Résultats annuels 2024/25 : trajectoire opérationnelle en amélioration continue et progression solide de l'act : January 29, 2026 - Le chiffre d'affaires consolidé de l'exercice 2024/25 atteint 39,1 M€, en retrait de 3,3%, intégrant les autres produits liés à la… 
+- écomiam - Communiqués de presse : Le chiffre d'affaires consolidé 2022/23 s'élève à 41,4 M€, en croissance de 7,2% par rapport à l'exercice précédent. 
+- Accueil - écomiam : En savoir plus · Présentation · Résultats annuels 2023/24 & Chiffre d’affaires T1 2024/25 
+- Ecomiam : chiffre d'affaires annuel de 36 M€ placement privé de 1,35 M€ : November 23, 2026 - Sur l'exercice 2025/26, écomiam réalise un chiffre d'affaires annuel de 36,0 M€, en retrait de 5,7% par rapport à l'exercice précédent. 

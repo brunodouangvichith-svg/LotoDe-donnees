@@ -1,6 +1,6 @@
 # Pirelli & C. S.p.A. (PIRC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 30,739
 - Devise : EUR
-- Capitalisation : 6,926,971,392
-- PER (12 mois) : 13.302084
-- PER (prévu) : 11.519864
-- Cours / valeur comptable : 1.0625728
+- Capitalisation : 7,013,761,536
+- PER (12 mois) : 13.468751
+- PER (prévu) : 11.664201
+- Cours / valeur comptable : 1.0758862
 - Marge nette : 7.2%
 - Marge opérationnelle : 13.2%
 - ROE : 8.9%
 - Dette / capitaux propres (%) : 44.807
 - Liquidité générale : 1.407
-- Rendement du dividende (%) : 3.84
+- Rendement du dividende (%) : 3.71
 - Bêta : 1.082
 - Plus haut 52 sem. : 7.165
 - Plus bas 52 sem. : 5.31
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 7.9% | 8.1% | 8.7% | 7.8% |
 | Croissance du CA | 0.0% | 1.9% | 0.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,783 | 1,757 | 1,737 | 1,581 |
+| Résultat opérationnel | 121 | 245 | 182 | 224 |
+| Résultat net | 116 | 129 | 144 | 123 |
+| Croissance du CA sur un an | 5.1% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-04-15
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-10 · Simply Wall St. · Pirelli (BIT:PIRC) Stock Still Trades At A Discount After Its 48% Run
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Pirelli & C. SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Pirelli & C SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/pirelli-c-spa/competitors/)
 - Top Pirelli Competitors and Alternatives  Craft.co : Pirelli's main competitors include Goodyear, Yokohama Rubber, Apollo Tyres and Michelin. Compare Pirelli to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/pirelli/competitors)
-- Pirelli & C. SpA Peers & Key Competitors - GlobalData : Pirelli & C. SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/pirelli-c-spa/competitors/)
-- Analyse Pirelli & C. S.p.A. de la part de marché pour août 2024 : Consultez les performances de Pirelli & C. S.p.A. pendant août 2024, analysez l'état des actions Pirelli & C. S.p.A. et la situation financière, découvrez les principaux concurrents de Pirelli & C. S.p.A., les présences numériques et plus encore - Cl (https://www.similarweb.com/fr/company/pirelli.in.th/)
 - Pirelli & C. S.p.A. : Comparaison Sectorielle (Fabricants de ... : Comparaison sectorielle Pirelli & C. S.p.A. Fabricants de pneumatiques et chambres à air (Consommation cyclique) - Performances sectorielles ZB_120976731:STO (https://www.zonebourse.com/cours/action/PIRELLI-C-S-P-A-120976731/secteur-consensus/)
+- Pirelli (PIRC) Analyse et présentation de la part de marché ... : Consultez les performances de Pirelli pendant novembre 2026, analysez l'état des actions Pirelli et la situation financière, découvrez les principaux concurrents de Pirelli, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/pirelli.in.th/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Pirelli : Nov 5, 2026 · Half year 2017 and full years 2016, 2015 and 2014 results, with new Pirelli 100% Consumer perimeter, are available in the Registration Document and in the Carve-Out Financial Statements. (https://corporate.pirelli.com/corporate/en-ww/investors/financial-publications/financial-reports)
 - Annual Report 2025 - Key Data  Pirelli : Key Data Pirelli at a glance (2025 A) Revenue by Channel Revenue by Region Production Capacity (https://corporate.pirelli.com/corporate/en-ww/investors/annual-report-2025/key-data)
 - Pneus Pirelli : chiffre d'affaires, santé financière, bilans : Dec 9, 2026 · Pneus Pirelli : entreprise de vente de pièces automobiles, 162 M€ de chiffre d'affaires en 2025, rentable (2,21 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/pneus-pirelli-301768867)
-- Société PNEUS PIRELLI : Chiffre d'affaires, statuts, extrait ... : PNEUS PIRELLI à VILLEPINTE (93420) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/pneus-pirelli-301768867)
+- Résultats entreprise PIRELLI & C., chiffre d'affaires (CA) et ... : Consultez les données financières de PIRELLI & C. PIRC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPIRC/)

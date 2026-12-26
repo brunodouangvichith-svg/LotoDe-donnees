@@ -1,6 +1,6 @@
 # Cembre S.p.A. (CMB.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 988
 - Devise : EUR
-- Capitalisation : 1,289,707,392
-- PER (12 mois) : 23.242424
-- PER (prévu) : 20.039713
-- Cours / valeur comptable : 5.5331116
+- Capitalisation : 1,309,885,440
+- PER (12 mois) : 23.677813
+- PER (prévu) : 20.353243
+- Cours / valeur comptable : 5.6196795
 - Marge nette : 20.4%
 - Marge opérationnelle : 25.8%
 - ROE : 24.2%
 - Dette / capitaux propres (%) : 16.485
 - Liquidité générale : 2.64
-- Rendement du dividende (%) : 2.66
+- Rendement du dividende (%) : 2.64
 - Bêta : 0.817
 - Plus haut 52 sem. : 103.4
 - Plus bas 52 sem. : 59.4
@@ -56,24 +56,35 @@ Ratios calculés :
 | ROE | 20.0% | 19.4% | 19.8% | 17.0% |
 | Croissance du CA | 6.7% | 3.5% | 12.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 67 | 73 | 69 | 65 |
+| Résultat opérationnel | 16 | 21 | 19 | 15 |
+| Résultat net | 12 | 15 | 14 | 14 |
+| Croissance du CA sur un an | 16.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-12
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Cembre S.p.A. : Comparaison Sectorielle (Composants ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-consensus/)
 - Cembre S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-valorisation/)
 - Top Cembre Competitors and Alternatives  Craft.co : Cembre's main competitors include Zoppas Industries, Iscar Metals, Aircraft & Commercial Enterprises and LS Cable & System USA. Compare Cembre to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/cembre/competitors)
-- Cembre SpA Competitors  Companies like Cembre SpA - RocketReach : View Cembre SpA's top competitors like 3M, Amphenol, and Draka Elevator. (https://rocketreach.co/cembre-spa-competitors_b7084eb4c4ca1b1f)
+- Cembre SpA Competitors  Companies like Cembre SpA - RocketReach : View Cembre SpA's top competitors like 3M, Amphenol, and Draka Elevator. 3M touches virtually every part of your life. Our people and technology make the impossible, possible. Every day we apply our science to enhance people’s lives. This is 3M Scien (https://rocketreach.co/cembre-spa-competitors_b7084eb4c4ca1b1f)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise CEMBRE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de CEMBRE CMB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCMB/)
-- Société CEMBRE SARL : Chiffre d'affaires, statuts, extrait d ... : Description : Avis de modification Dénomination sociale : CEMBRE SARL Forme : SARL Siège social : 22, avenue Ferdinand de Lesseps - 91420 MORANGIS Capital social : 1 071 000 euros Numéro SIREN : 348 716 754 Conformément aux statuts de la société, aux (https://www.pappers.fr/entreprise/cembre-sarl-348716754)
-- Cembre (BIT CMB) : résultats, chiffre d'affaires et PER : Consultez les données financières de Cembre (BIT CMB, IT0001128047) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/cmb-cembre/finances)
+- ANNUAL FINANCIAL REPORT 2025 - cdn.cembre.com : During 2025, CEMBRE S.p.A. controlled three companies incorporated and regulated under the laws of non-EU countries: CEMBRE INC., HQ in the USA; CEMBRE Ltd., HQ in the United Kingdom; and CEMBRE Electrical Connections Shanghai Ltd., HQ in China, the  (https://cdn.cembre.com/en/documents/annual-financial-report-2025)
+- Société CEMBRE SARL : Chiffre d'affaires, statuts, extrait d ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Modification survenue sur l'administration. (https://www.pappers.fr/entreprise/cembre-sarl-348716754)
+- Cembre (Lyon 3e) : chiffre d'affaires, santé financière, bilans : En bref 16,5 M€ de chiffre d'affaires (+6,8 %) et 1,12 M€ de bénéfice : une entreprise de commerce de gros, dont le résultat doit beaucoup à des éléments ponctuels. Son chiffre d'affaires a progressé de 83 % depuis 2016 (9,03 M€). (https://www.lescomptes.com/entreprise/cembre-sarl-348716754)
 - Cembre S.p.A. - Rapports annuels - CompaniesMarketCap.com : Cembre S.p.A. est un fabricant italien de connecteurs électriques et d'outils de pose basé à Brescia. Il est surtout connu pour ses cosses, ses connecteurs et ses presse-étoupes. Il fabrique aussi des outils à batterie, du matériel d'entretien de voi (https://companiesmarketcap.com/fr/cembre-spa/rapports-annuels/)

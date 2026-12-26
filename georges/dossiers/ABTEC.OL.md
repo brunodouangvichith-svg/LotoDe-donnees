@@ -1,6 +1,6 @@
 # Aqua Bio Technology ASA (ABTEC.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 2
 - Devise : NOK
-- Capitalisation : 73,095,736
-- Cours / valeur comptable : 1.7052023
+- Capitalisation : 70,927,640
+- Cours / valeur comptable : 1.6546243
 - Marge nette : 0.0%
 - Marge opérationnelle : -83.8%
 - ROE : -115.1%
@@ -18,7 +18,7 @@
 - Liquidité générale : 0.622
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.247
-- Plus haut 52 sem. : 27.1
+- Plus haut 52 sem. : 25.8
 - Plus bas 52 sem. : 3.86
 
 ## Activité (Yahoo Finance)
@@ -55,20 +55,28 @@ Ratios calculés :
 | ROE | -19978.3% | 337.2% | -24.5% | -1007.0% |
 | Croissance du CA | -30.7% | -42.0% | 161.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 | 09/2025 |
+|---|---|---|
+| Chiffre d'affaires | -7 | 7 |
+| Résultat opérationnel | -2 | 1 |
+| Résultat net | -5 | -5 |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Aqua Bio Technology ASA (OSL:ABTEC) Stock Price, Chart & NewsAqua Bio Technology ASA, ABTEC:OSL profile - FT.comSecteur  : 21 hours ago · Get the latest Aqua Bio Technology ASA (OSL:ABTEC) stock price quote with financials, statistics, dividends, charts, historical data and more. 21 hours ago · Aqua Bio Technology ASA is a Norway-based skincare company. The Company devel (https://stockanalysis.com/quote/osl/ABTEC/)
-- Aqua Bio Technology ASA, ABTEC:OSL profile - FT.com : 21 hours ago · Aqua Bio Technology ASA is a Norway-based skincare company. The Company develops and commercializes sustainable biotechnology for use in skin care products. ABT develops new active ingredients for skincare based on marine technology wi (https://markets.ft.com/data/equities/tearsheet/profile?s=ABTEC:OSL)
-- Secteur Aqua Bio Technology ASA - Zonebourse.com : Comparaison sectorielle Aqua Bio Technology ASA Autres produits cosmétiques (Consommation non cyclique) - Performances sectorielles ABTEC: (https://www.zonebourse.com/cours/action/AQUA-BIO-TECHNOLOGY-ASA-1413065/secteur/)
-- Aqua Bio Technology ASA Stock (ABTEC) - Quote Oslo Bors ... : Jun 18, 2012 · Aqua Bio Technology ASA is a Norway-based skincare company. The Company develops and commercializes sustainable biotechnology for use in skin care products. ABT develops new active ingredients for skincare based on marine technology wi (https://www.marketscreener.com/quote/stock/AQUA-BIO-TECHNOLOGY-ASA-1413065/)
+- Secteur Aqua Bio Technology ASA - Zonebourse.com : 4 days ago · Comparaison sectorielle Aqua Bio Technology ASA Autres produits cosmétiques (Consommation non cyclique) - Performances sectorielles ABTEC: (https://www.zonebourse.com/cours/action/AQUA-BIO-TECHNOLOGY-ASA-1413065/secteur/)
+- Aqua Bio Technology ASA (OSL:ABTEC) Stock Price, Chart & NewsInvestors - Aqua Bio TechnologyAqua Bio Technology ASA, ABT : 4 days ago · Get the latest Aqua Bio Technology ASA (OSL:ABTEC) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 18, 2026 · 2026-04-30 23:18 Aqua Bio Technology ASA: Annual Report 2025 News English Regul (https://stockanalysis.com/quote/osl/ABTEC/)
+- Investors - Aqua Bio Technology : Dec 18, 2026 · 2026-04-30 23:18 Aqua Bio Technology ASA: Annual Report 2025 News English Regulatory MAR NSTA Report Annual IR 2026-04-21 13:15 Aqua Bio Technology ASA: Godkjent prospekt News Corporate Action Prospectus Norwegian Regulatory MAR NSTA I (https://aquabiotechnology.com/investors/)
+- Aqua Bio Technology ASA, ABTEC:OSL profile - FT.com : 4 days ago · Aqua Bio Technology ASA is a Norway-based skincare company. The Company develops and commercializes sustainable biotechnology for use in skin care products. ABT develops new active ingredients for skincare based on marine technology with (https://markets.ft.com/data/equities/tearsheet/profile?s=ABTEC:OSL)
 
 ## Recherche web : résultats et perspectives
 
 - Aqua Bio Technology ASA: Annual Report 2025 : Apr 30, 2026 · Aqua Bio Technology ASA’s Annual Report for 2025 is attached to this release, in ESEF file and PDF. Aqua Bio Technology ASA (ABTEC) is a technology and distribution group in skincare and nonfood. The group has distribution towards B2C  (https://aquabiotechnology.com/mfn_news/aqua-bio-technology-asa-annual-report-2025/)
-- Société AQUA BIO TECH : Chiffre d'affaires, statuts, extrait ... : Aug 31, 2026 · Les déclarations de comptes de AQUA BIO TECH nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à 350 000 € en 2021. En savoir plus. Les alertes complètes sont disponibles (https://www.pappers.fr/entreprise/aqua-bio-tech-825109622)
 - Aqua Bio Technology 2026 filings — annual reports ... : All 97 regulatory filings released by Aqua Bio Technology in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aqua-bio-technology/2026/)
-- Aqua Bio Technology ASA (OSL:ABTEC) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Aqua Bio Technology ASA (OSL:ABTEC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ABTEC/revenue/)
+- Aqua Bio Technology ASA (OSL:ABTEC) Financials Overview : 3 days ago · Financials overview for Aqua Bio Technology ASA (OSL:ABTEC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/ABTEC/financials/)
+- Investors - Aqua Bio Technology : Dec 18, 2026 · Aqua Bio Technology ASA is listed on Euronext Expand Oslo (ticker: ABTEC). The ABTEC shares are distributed among approx. 3,500 shareholders. (https://aquabiotechnology.com/investors/)

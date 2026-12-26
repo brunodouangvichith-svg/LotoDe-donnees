@@ -1,6 +1,6 @@
 # Wilh. Wilhelmsen Holding ASA (WWI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Norway
 - Effectif : 19,895
 - Devise : NOK
-- Capitalisation : 40,127,500,288
-- PER (12 mois) : 7.825524
-- PER (prévu) : 9.854213
-- Cours / valeur comptable : 1.1229653
+- Capitalisation : 40,293,486,592
+- PER (12 mois) : 7.7673783
+- PER (prévu) : 9.894975
+- Cours / valeur comptable : 1.1276106
 - Marge nette : 42.8%
 - Marge opérationnelle : 11.2%
 - ROE : 15.2%
 - Dette / capitaux propres (%) : 11.175
 - Liquidité générale : 1.905
-- Rendement du dividende (%) : 2.09
+- Rendement du dividende (%) : 2.94
 - Bêta : 0.735
-- Plus haut 52 sem. : 976.0
-- Plus bas 52 sem. : 559.0
+- Plus haut 52 sem. : 979.0
+- Plus bas 52 sem. : 571.0
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 20.0% | 19.3% | 20.0% | 17.6% |
 | Croissance du CA | 8.6% | 10.6% | 8.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 326 | 320 | 308 | 310 |
+| Résultat opérationnel | 36 | 41 | 33 | 27 |
+| Résultat net | 154 | 146 | 113 | 129 |
+| Croissance du CA sur un an | 4.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · Wilh. Wilhelmsen Holding (OB:WWI) Stock May Be 25% Below Fair Value On Cash Flow
@@ -66,11 +77,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Wilh. Wilhelmsen Holding ASA : Comparaison sectorielle par ... : Comparaison sectorielle Wilh. Wilhelmsen Holding ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles WWI: (https://www.zonebourse.com/cours/action/WILH-WILHELMSEN-HOLDING-A-1413317/secteur-notations/)
-- Wilh. Wilhelmsen Holding ASA : Comparaison Sectorielle (Fret ... : Comparaison sectorielle Wilh. Wilhelmsen Holding ASA Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles WWIo: (https://www.zonebourse.com/cours/action/WILH-WILHELMSEN-HOLDING-A-111965879/secteur-consensus/)
-- Analyse de la part de marché de Wallenius Wilhelmsen ASA pour ... : Voir les performances de Wallenius Wilhelmsen ASA en mars 2024, analyser l'état des actions et la situation financière de Wallenius Wilhelmsen ASA, découvrir les principaux concurrents de Wallenius Wilhelmsen ASA, son empreinte numérique et bien plus (https://www.similarweb.com/fr/company/walleniuswilhelmsen.com/)
-- Wilh. Wilhelmsen Holding ASA : Wilhelmsen Holding ASA is the group's holding company. Our goal is to provide shareholders with a high return over time through a combination of rising value for the company's shares and payment of dividend. (https://www.wilhelmsen.com/about-wilhelmsen/companies/wilh.-wilhelmsen-holding-asa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports - Wilhelmsen : Dec 31, 2025 · Download the PDF of the Annual report 2025 for Wilh. Wilhelmsen Holding ASA: Download the PDF of the Remuneration report 2025 for Wilh. Wilhelmsen Holding ASA: (https://www.wilhelmsen.com/investors/reports-and-presentations/annual-and-sustainability-reports/)
+- Annual report 2025 - Wallenius Wilhelmsen : 2025 was another strong year for Wallenius Wilhelmsen despite geopolitical events impacting our operations during the year. We continued to deliver strong financial performance in the Shipping and Government segments, whilst performance in Logistics  (https://www.walleniuswilhelmsen.com/who-we-are/investors/annual-report)
+- Wilh. Wilhelmsen ASA 2026 filings — annual reports ... : All 49 regulatory filings released by Wilh. Wilhelmsen ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/wilh-wilhelmsen-asa/2026/)
+- Wilh. Wilhelmsen ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Wilh. Wilhelmsen ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/wilh-wilhelmsen-asa/)

@@ -1,6 +1,6 @@
 # Equinor ASA (EQNR.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : Norway
 - Effectif : 23,545
 - Devise : NOK
-- Capitalisation : 916,045,758,464
-- PER (12 mois) : 8.295187
-- PER (prévu) : 8.163764
-- Cours / valeur comptable : 2.1884186
+- Capitalisation : 907,305,811,968
+- PER (12 mois) : 8.2178
+- PER (prévu) : 8.085874
+- Cours / valeur comptable : 2.167539
 - Marge nette : 9.8%
 - Marge opérationnelle : 32.1%
 - ROE : 27.6%
 - Dette / capitaux propres (%) : 65.923
 - Liquidité générale : 1.176
-- Rendement du dividende (%) : 4.15
+- Rendement du dividende (%) : 4.03
 - Bêta : -0.597
 - Plus haut 52 sem. : 454.6
-- Plus bas 52 sem. : 228.0
+- Plus bas 52 sem. : 229.9
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 12.5% | 20.8% | 24.5% | 53.2% |
 | Croissance du CA | 3.2% | -4.1% | -28.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 32,936 | 34,523 | 27,816 | 25,297 |
+| Résultat opérationnel | 11,827 | 12,863 | 8,803 | 4,872 |
+| Résultat net | 2,536 | 4,848 | 3,106 | 1,314 |
+| Croissance du CA sur un an | 26.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-02
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Equinor ASA (EQNR) Competitors 2026  MarketBeat : 22 hours ago · Is Equinor ASA (NYSE:EQNR) the best stock in the Oil, Gas & Consumable Fuels industry? Compare EQNR to competitors like SHEL and TTE with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/EQNR/competitors-and-alternatives/)
 - Equinor Asa Competitors: Market Share & Financial Comparison ... : 3 days ago · Equinor Asa's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/EQNR-Competitors)
+- Top Equinor ASA (EQNR) Competitors 2026  MarketBeat : 2 days ago · Is Equinor ASA (NYSE:EQNR) the best stock in the Oil, Gas & Consumable Fuels industry? Compare EQNR to competitors like SHEL and TTE with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/EQNR/competitors-and-alternatives/)
+- Equinor Competitors: Complete List & Market Landscape : 1 day ago · The complete competitive landscape for Equinor, including TotalEnergies, Aker BP, Chevron, Vår Energi, Eni, Repsol, Shell, bp, and ExxonMobil. (https://www.distillintelligence.com/competitors/equinor)
 - Equinor Asa Market share relative to its competitors, as of ... : Nov 21, 2026 · Market share of Equinor Asa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relation (https://csimarket.com/stocks/competitionSEG2.php?code=EQNR)
-- Equinor ASA (E1QN34) Comparaison des Concurrents Déclarés ... : Equinor ASA (E1QN34) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/bovespa/E1QN34/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise EQUINOR, chiffre d'affaires (CA) et ... : Consultez les données financières de EQUINOR DNQ Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTDNQ/)
-- Equinor Chiffre d'affaires 2011-2025  EQNR Historique : De USD 108,13B en FY2011 à USD 105,83B en FY2025, le niveau de chiffre d'affaires de Equinor a progressé de -0,15% par an en rythme composé. C'est un taux annuel composé, pas la moyenne des variations annuelles : cette moyenne surestime la croissance (https://marketgenius.app/stocks/quotes/EQNR:XOSL/statistics/revenue?lang=fr)
-- Equinor ASA (EQNR) Financials Overview - Stock Analysis : 12 hours ago · Financials overview for Equinor ASA (EQNR) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/eqnr/financials/)
+- Key figures - Equinor : See the full Annual Report for a complete description of definitions and compliance with accounting standards. Disclaimer: In the case of any discrepancy between this web page and the full Annual report PDF, the PDF applies. Find key figures for Equi (https://www.equinor.com/investors/key-figures)
+- Equinor ASA: Agenda Calendrier Financier et Publications de ... : 3 days ago · Equinor ASA: Agenda, historique des publications de résultats et attentes des analystes pour la société Equinor ASA  Oslo Bors (https://www.zonebourse.com/cours/action/EQUINOR-ASA-1413290/agenda/)
 - Equinor ASA publie ses résultats financiers pour l'exercice ... : Feb 4, 2026 · Equinor ASA a publié ses résultats financiers pour l'exercice clos au 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 105,828 millions USD... (https://www.zonebourse.com/actualite-bourse/equinor-asa-publie-ses-resultats-financiers-pour-l-exercice-clos-au-31-decembre-2025-ce7e5adade89f322)
+- Résultats entreprise EQUINOR, chiffre d'affaires (CA) et ... : Consultez les données financières de EQUINOR DNQ Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTDNQ/)

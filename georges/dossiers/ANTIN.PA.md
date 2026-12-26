@@ -1,6 +1,6 @@
 # Antin Infrastructure Partners S.A. (ANTIN.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 213
 - Devise : EUR
-- Capitalisation : 1,300,274,176
-- PER (12 mois) : 12.824561
-- PER (prévu) : 13.803912
-- Cours / valeur comptable : 2.8388348
+- Capitalisation : 1,309,168,000
+- PER (12 mois) : 12.912281
+- PER (prévu) : 13.89833
+- Cours / valeur comptable : 2.8582525
 - Marge nette : 35.9%
 - Marge opérationnelle : 47.5%
 - ROE : 21.5%
 - Dette / capitaux propres (%) : 13.961
 - Liquidité générale : 8.098
-- Rendement du dividende (%) : 7.69
+- Rendement du dividende (%) : 7.61
 - Bêta : 1.114
 - Plus haut 52 sem. : 11.64
 - Plus bas 52 sem. : 6.86
@@ -55,6 +55,12 @@ Ratios calculés :
 | ROE | 22.4% | 26.4% | 15.0% | -3.5% |
 | Croissance du CA | -8.1% | 12.6% | 32.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Simply Wall St. · Antin Infrastructure Partners (ENXTPA:ANTIN) Stock Looks Reasonable On A 71% Five Year Fall
@@ -66,13 +72,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Antin Infrastructure Partners - Wikipedia : Led by former banker Alain Rauscher, Antin manages four funds for infrastructure investment in Europe and North America, each with a focus on Energy & Environment, Digital technology, Transportation, and Social infrastructure sectors. 5 (https://en.wikipedia.org/wiki/Antin_Infrastructure_Partners)
-- Antin Infrastructure Partners SAS, ANTIN:PAR profile - FT.com : 21 hours ago · Antin Infrastructure Partners SAS (ANTIN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ANTIN:PAR)
-- Stock information - Antin : 21 hours ago · Antin operates a simple, capital-light business model currently centred around recurring management fees that delivers strong growth and high margins. Material upside from performance revenue is expected in the medium-term. As of 17 Se (https://www.antin-ip.com/shareholders/stock-information)
-- Investments - Antin : Explore our diverse Portfolio in Energy & Environment, Digital, Transport, and Social Infrastructure. (https://www.antin-ip.com/investments)
+- Antin Infrastructure Partners SAS, ANTIN:PAR profile - FT.com : 2 days ago · It specializes in the acquisition, management, and development of infrastructure companies across the sectors of energy and environment, digitalization, transport, and social infrastructure. (https://markets.ft.com/data/equities/tearsheet/profile?s=ANTIN:PAR)
+- Antin  Seeing potential, delivering value : Dec 31, 2024 · Antin Infrastructure Partners is a leading private equity firm focused on infrastructure investments. (https://www.antin-ip.com/)
+- Stock information - Antin : 2 days ago · Antin operates a simple, capital-light business model currently centred around recurring management fees that delivers strong growth and high margins. Material upside from performance revenue is expected in the medium-term. As of 17 Sept (https://www.antin-ip.com/shareholders/stock-information)
 
 ## Recherche web : résultats et perspectives
 
 - Reports & presentations - Antin : Jan 8, 2022 · In accordance with French legislation (AMF) this page provides access to all regulated information published by antin. Access the latest company-compiled consensus. Access Antin's library of official reports and presentations, as well a (https://www.antin-ip.com/shareholders/reports-presentations)
-- Antin Infrastructure Partners : comptes, chiffre d'affaires ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Antin Infrastructure Partners : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/antin-infra-partn-FR0014005AL0-comptes.html)
 - Société ANTIN INFRASTRUCTURE PARTNERS : Chiffre d'affaires ... : May 19, 2022 · Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que Antin Infrastructure Partners applique soit diff (https://www.pappers.fr/entreprise/antin-infrastructure-partners-900682667)
-- Antin Infrastructure Partners : chiffre d'affaires et bilans : Analyse financière et comptes expliqués d'Antin Infrastructure Partners Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2024, et ce qui a changé d (https://www.lescomptes.com/entreprise/antin-infrastructure-partners-789002300)
+- Antin Infrastructure Partners : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Antin Infrastructure Partners : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/antin-infra-partn-FR0014005AL0-comptes.html)
+- Société ANTIN INFRASTRUCTURE PARTNERS : Chiffre d'affaires ... : Information générée automatiquement à partir des actes publiés par les sociétés Antin Infrastructure Partners et BNP PARIBAS ASSET MANAGEMENT HOLDING PAR ABREVIATION "BNPP AM HOLDING" (https://www.pappers.fr/entreprise/antin-infrastructure-partners-789002300)

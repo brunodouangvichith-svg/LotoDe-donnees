@@ -1,6 +1,6 @@
 # Selvaag Bolig ASA (SBO.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 77
 - Devise : NOK
-- Capitalisation : 2,849,293,568
-- PER (12 mois) : 11.176471
-- PER (prévu) : 15.162094
-- Cours / valeur comptable : 1.1694556
+- Capitalisation : 2,858,666,240
+- PER (12 mois) : 11.213235
+- PER (prévu) : 15.211969
+- Cours / valeur comptable : 1.1733025
 - Marge nette : 6.0%
 - Marge opérationnelle : 5.7%
 - ROE : 10.8%
 - Dette / capitaux propres (%) : 163.517
 - Liquidité générale : 1.99
-- Rendement du dividende (%) : 3.27
+- Rendement du dividende (%) : 3.28
 - Bêta : 0.782
 - Plus haut 52 sem. : 38.0
 - Plus bas 52 sem. : 29.7
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 5.5% | 7.4% | 10.6% | 14.5% |
 | Croissance du CA | 5.9% | -39.4% | 12.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,590 | 1,451 | 123 | 1,091 |
+| Résultat opérationnel | 84 | 118 | -30 | 71 |
+| Résultat net | 56 | 89 | -19 | 129 |
+| Croissance du CA sur un an | 180.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-05 · GuruFocus.com · Selvaag Bolig ASA (FRA:S2B) (Q3 2026) Earnings Call Highlights: Record Sales and Strong ...
@@ -64,11 +75,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Selvaag Bolig - Wikipedia : Selvaag Bolig ASA is a residential property developer, headquartered in Oslo, Norway. The company was established in 2008 when Selvaag Group's property development activities was separated into a new company. (https://en.wikipedia.org/wiki/Selvaag_Bolig)
-- Analyse Selvaag Bolig ASA de la part de marché pour mai 2026 : Voir les performances de Selvaag Bolig ASA en mai 2026, analyser l'état des actions et la situation financière de Selvaag Bolig ASA, découvrir les principaux concurrents de Selvaag Bolig ASA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/selvaagbolig.no/)
-- Selvaag Bolig ASA : Comparaison sectorielle par Notation ... : Aug 24, 2026 · 30/07 Selvaag Bolig ASA publie ses résultats pour le deuxième trimestre et le premier semestre clos le 30 juin 2026 CI 30/06 Handelsbanken abaisse l'objectif de cours de Selvaag Bolig à 35 ... (https://www.zonebourse.com/cours/action/SELVAAG-BOLIG-ASA-111966125/secteur-notations/)
-- Selvaag Bolig ASA : Comparaison Sectorielle (Développement de ... : Comparaison sectorielle Selvaag Bolig ASA Développement de l'immobilier résidentiel (Immobilier) - Performances sectorielles SBO: (https://www.zonebourse.com/cours/action/SELVAAG-BOLIG-ASA-10807411/secteur-revisions/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Selvaag Bolig ASA 2026 filings — annual reports & disclosures : All 113 regulatory filings released by Selvaag Bolig ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/selvaag-bolig-asa/2026/)
+- Annual report 2025 – Selvaag Bolig : Despite fewer deliveries than normal, Selvaag Bolig delivered positive results, gained market share in its core areas and strengthened its project portfolio for the coming year. (https://selvaagbolig.wrep.it/annual-report-2025)
+- Selvaag Bolig ASA Investor Relations — Annual Reports ... : Selvaag Bolig ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/selvaag-bolig-asa/)
+- Selvaag Bolig ASA (OSL:SBO) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Selvaag Bolig ASA (OSL:SBO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SBO/revenue/)

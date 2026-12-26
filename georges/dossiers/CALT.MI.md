@@ -1,6 +1,6 @@
 # Caltagirone SpA (CALT.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 3,804
 - Devise : EUR
-- Capitalisation : 1,153,152,000
-- PER (12 mois) : 7.0072994
-- Cours / valeur comptable : 0.46267292
+- Capitalisation : 1,150,749,568
+- PER (12 mois) : 6.8920865
+- Cours / valeur comptable : 0.461709
 - Marge nette : 6.8%
 - Marge opérationnelle : 11.3%
 - ROE : 7.8%
 - Dette / capitaux propres (%) : 6.665
 - Liquidité générale : 1.568
-- Rendement du dividende (%) : 3.23
+- Rendement du dividende (%) : 3.13
 - Bêta : 0.778
 - Plus haut 52 sem. : 10.98
 - Plus bas 52 sem. : 8.1
@@ -56,24 +56,28 @@ Ratios calculés :
 | ROE | 6.6% | 7.0% | 8.6% | 8.2% |
 | Croissance du CA | 11.2% | 8.5% | 0.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Caltagirone SpA : Performances sectorielles - Fabrication de ... : Comparaison sectorielle Caltagirone SpA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles CALT:BIT (https://www.zonebourse.com/cours/action/CALTAGIRONE-SPA-76198/secteur/)
-- Caltagirone SpA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Caltagirone SpA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles CALT:BIT (https://www.zonebourse.com/cours/action/CALTAGIRONE-SPA-76198/secteur-finances/)
-- Caltagirone SpA (BIT:CALT) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Caltagirone SpA (BIT:CALT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CALT/revenue/)
-- Caltagirone SpA: Business Segments and Geographical Breakdown ... : Understand how activity and revenue gets distributed for Caltagirone SpA (QCG). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/CALTAGIRONE-SPA-50912800/finances-segments/)
+- Caltagirone SpA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Caltagirone SpA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles QCG: (https://www.zonebourse.com/cours/action/CALTAGIRONE-SPA-195451031/secteur-finances/)
+- Caltagirone SpA (BIT:CALT) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Caltagirone SpA (BIT:CALT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CALT/revenue/)
+- Caltagirone SpA: Shareholders Board Members Managers and ... : Through Cementir Holding SpA, it is active in the production and distribution of grey cement, white cement, concrete and aggregates. Through Caltagirone Editore SpA, it is involved in the publishing of newspapers, provision of advertising services an (https://www.marketscreener.com/quote/stock/CALTAGIRONE-SPA-76198/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Caltagirone SpA publie ses résultats annuels pour l'exercice ... : Apr 2, 2026 · Caltagirone SpA a publié ses résultats pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 2 328,42 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/caltagirone-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9df81f620)
-- Résultats entreprise CALTAGIRONE, chiffre d'affaires (CA) et ... : Consultez les données financières de CALTAGIRONE IT0003127930 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0003127930/)
-- Caltagirone SpA publie ses résultats annuels pour l'exercice ... : Apr 2, 2026 · Caltagirone SpA a publié ses résultats pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 2 328,42 millions d'euros, contre 2 094,19 millions d'euros un an plus tôt. (https://ch.zonebourse.com/actualite-bourse/caltagirone-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9df81f620)
-- Résultats entreprise CALTAGIRONE ORD, chiffre d'affaires (CA ... : May 26, 2018 · Consultez les données financières de CALTAGIRONE ORD CALT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCALT/)
+- Caltagirone SpA publie ses résultats annuels pour l'exercice ... : Apr 2, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 2 328,42 millions d'euros, contre 2 094,19 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/caltagirone-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9df81f620)
+- Caltagirone Annual Report 2025 : Apr 2, 2026 · PREMESSA La presente Relazione sulla gestione è riferita al Bilancio consolidato e al Bilancio d'esercizio della Caltagirone SpA (di seguito anche "Il Gruppo") al 31 dicembre 2025, predisposti in conformità ai principi contabili IFRS em (https://financialfilings.com/filings/caltagirone/annual-report/2026/33171969/)
+- Caltagirone SpA (BIT:CALT) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Caltagirone SpA (BIT:CALT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CALT/revenue/)
+- Financial statements and reports Archivi - Caltagirone S.p.A. : Relazione del Consiglio di Amministrazione sulla Gestione del Gruppo al 31 Marzo 2000 (https://www.caltagironespa.it/investors/bilanci-e-relazioni-en/?lang=en)

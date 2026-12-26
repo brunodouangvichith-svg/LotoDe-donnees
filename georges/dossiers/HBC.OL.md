@@ -1,6 +1,6 @@
 # Hofseth BioCare ASA (HBC.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 78
 - Devise : NOK
-- Capitalisation : 455,821,056
-- Cours / valeur comptable : -300.0
+- Capitalisation : 445,691,712
+- Cours / valeur comptable : -293.33334
 - Marge nette : -44.7%
 - Marge opérationnelle : -33.0%
 - Liquidité générale : 0.956
@@ -52,20 +52,29 @@ Ratios calculés :
 | ROE | 180.2% | -208.7% | -255.1% | -92.4% |
 | Croissance du CA | -3.5% | 21.5% | 81.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 83 | 66 | 49 | 72 |
+| Résultat opérationnel | -6 | -13 | -34 | -37 |
+| Résultat net | -13 | -23 | -37 | -48 |
+| Croissance du CA sur un an | 52.1% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Hofseth Biocare ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Hofseth Biocare ASA key competitors and market peers. All the sales intelligence you need on Hofseth Biocare ASA in one solution. 
-- Hofseth BioCare ASA Competitors  Companies like Hofseth BioCare ASA : View Hofseth BioCare ASA's top competitors like ALGAIA, Amara Organic Foods, and BASF. 
-- Hofseth Biocare ASA (EM) (HOFBF) Peers & Similar Stocks Comparison  ADVFN : The main peers of Hofseth Biocare ASA (EM) (HOFBF) are Aqua Bio Technology ASA, Photocure ASA, ArcticZymes Technologies ASA, Biomolecular Life Holdings… 
-- Hofseth BioCare (OTCPK:HOFB.F) - Stock Analysis - Simply Wall St : October 4, 2025 - Research Hofseth BioCare's (OTCPK:HOFB.F) fundamentals, past performance, valuation, dividends and more. 
+- Hofseth BioCare ASA (OSL:HBC) Revenue - Stock Analysis : 3 days ago · Hofseth BioCare ASA had revenue of 83.47M NOK in the quarter ending September 30, 2026, with 52.07% growth. This brings the company's total for the last twelve months to 270.78M, up 8.72% year-over-year. In the year 2025, Hofseth BioCare (https://stockanalysis.com/quote/osl/HBC/revenue/)
+- Hofseth Biocare Asa Company Profile — SWOT, Financials ... : Hofseth Biocare Asa is profiled as a key player in 2+ market research reports spanning Food and Agriculture. Explore the reports below to see how Hofseth Biocare Asa is positioned against competitors. (https://www.marketresearchintellect.com/fr/companies/hofseth-biocare-asa)
+- Secteur Hofseth BioCare ASA OTC Markets - Zonebourse.com : Comparaison sectorielle Hofseth BioCare ASA Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles HOFBF. (https://www.zonebourse.com/cours/action/HOFSETH-BIOCARE-ASA-120797138/secteur/)
+- Action Hofseth BioCare ASA  Cours HBC Bourse Oslo Bors ... : Dec 1, 2026 · Hofseth BioCare ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Hofseth BioCare ASA  HBC  NO0010598683 ... (https://www.zonebourse.com/cours/action/HOFSETH-BIOCARE-ASA-9542715/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports - Hofseth Biocare : Mar 20, 2020 · 27.03.2026 Hofseth BioCare 2024 Annual report en (https://hofsethbiocare.com/investors/reports/annual-reports)
 - Reports - Hofseth Biocare : Mar 31, 2023 · Other reports Hofseth Biocare ASA Prospectus 9 October 2026 Election Committee Recommendation 2026 Download the Election Committee Recommendation for AGM 2026 (https://hofsethbiocare.com/investors/reports)
-- Hofseth BioCare ASA (OSL:HBC) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for Hofseth BioCare ASA (OSL:HBC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HBC/revenue/)
-- Hofseth BioCare ASA 2025 filings — annual reports ... : All 48 regulatory filings released by Hofseth BioCare ASA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hofseth-biocare-asa/2025/)
+- Hofseth BioCare ASA 2026 filings: annual reports & disclosures : All 63 regulatory filings released by Hofseth BioCare ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hofseth-biocare-asa/2026/)
+- Hofseth BioCare ASA (OSL:HBC) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Hofseth BioCare ASA (OSL:HBC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HBC/revenue/)

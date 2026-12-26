@@ -1,6 +1,6 @@
 # Norsk Titanium AS (NTI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,6 +56,10 @@ Ratios calculés :
 | ROE | -243.6% | -68.1% | 2605.2% | -53.8% |
 | Croissance du CA | -22.8% | 103.3% | 119.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-19 · Press-Republican, Plattsburgh, N.Y. · Norsk Titanium receives purchase order from defense contractor
@@ -64,9 +68,12 @@ Ratios calculés :
 
 - Top Norsk Titanium Alternatives, Competitors - CB Insights : Norsk Titanium 's top competitors include Zenith Tecnica, AM 4 AM, and Alloy Additive. Zenith Tecnica specializes in metal additive manufacturing with a focus on titanium 3D printing within the aerospace, medical, marine, and high-performance industr (https://www.cbinsights.com/company/norsk-titanium/alternatives-competitors)
 - Norsk Titanium AS (QX) (NORSF) Comparaison des Concurrents ... : Sep 21, 2026 · Norsk Titanium AS (QX) (NORSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NORSF/concurrents)
-- Norsk Titanium Competitors  Companies like Norsk Titanium : View Norsk Titanium's top competitors like 3D Systems Corporation, Additive Industries, and Additive Minds Academy. (https://rocketreach.co/norsk-titanium-competitors_b5d9f7aff42e5f64)
 - Les marques concurrente de Norsk Titanium AS : La marque Norsk Titanium AS, fondée en (Norvège), a 2168 marques concurrentes. Norsk Titanium AS appartient à Norsk Titanium AS, cotée à la bourse de Francfort. Son code de société cotée dit ISIN est NO0010969108. Norsk Titanium AS appartient au sect (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-norsk-titanium-as-40000036135-no0010969108/marques-concurrentes/)
+- Norsk Titanium – Revenue, Valuation & Top Competitors – 2026 : Discover Norsk Titanium's estimated revenue, valuation, funding history, employee data, and top competitors. (https://compworth.com/company/norsk-titanium)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Norsk Titanium : 2024 4Q Investor Presentation 2024 3Q Investor Presentation Video EGM 4 November 2024 Minutes 2024 3Q Investor Presentation EGM 4 November 2024 Notice 2024 1H Investor Presentation Small-Cap Growth Virtual Investor Conference Investor Presentation Ju (https://www.norsktitanium.com/archive)
+- Financial Calendar for Norsk Titanium AS : Feb 4, 2025 · Norsk Titanium is a global leader in metal 3D printing, innovating the future of metal manufacturing by enabling a paradigm shift to a clean and sustainable manufacturing process. (https://www.norsktitanium.com/media/press/financial-calendar-for-norsk-titanium-as)
+- Norsk Titanium AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Norsk Titanium AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/norsk-titanium-as/)
+- ANNUAL REPORT 2025 A N - public-test.norsktitanium.com : Norsk Titanium was established in 2007 with the business purpose to develop and commercialize radically less expensive and more environmentally friendly aerospace grade titanium components. (https://public-test.norsktitanium.com/storage/home/Norsk-Titanium-Annual-Report-2025.pdf)

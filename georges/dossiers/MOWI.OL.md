@@ -1,6 +1,6 @@
 # Mowi ASA (MOWI.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 11,500
 - Devise : NOK
-- Capitalisation : 116,899,954,688
-- PER (12 mois) : 14.496732
-- PER (prévu) : 14.431414
-- Cours / valeur comptable : 2.5349998
+- Capitalisation : 118,164,881,408
+- PER (12 mois) : 14.653594
+- PER (prévu) : 14.559558
+- Cours / valeur comptable : 2.56243
 - Marge nette : 11.1%
 - Marge opérationnelle : 15.2%
 - ROE : 16.9%
 - Dette / capitaux propres (%) : 81.93
 - Liquidité générale : 3.129
-- Rendement du dividende (%) : 3.82
+- Rendement du dividende (%) : 3.75
 - Bêta : 0.495
 - Plus haut 52 sem. : 245.8
 - Plus bas 52 sem. : 179.4
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 16.4% | 12.2% | 12.4% | 22.3% |
 | Croissance du CA | 2.2% | 1.6% | 11.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,731 | 1,598 | 1,543 | 1,584 |
+| Résultat opérationnel | 402 | 30 | 223 | 314 |
+| Résultat net | 190 | -164 | 154 | 537 |
+| Croissance du CA sur un an | 24.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-09 · Simply Wall St. · Mowi (OB:MOWI) Stock Looks Fully Priced On Its Earnings Story
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Mowi ASA : Comparaison sectorielle par Notation ... : Oct 8, 2026 · Comparaison sectorielle Mowi ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles PND: (https://www.zonebourse.com/cours/action/MOWI-ASA-16415942/secteur-notations/)
-- Mowi ASA : Comparaison Sectorielle (Préparation et ... : Comparaison sectorielle Mowi ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles PND:FRA (https://www.zonebourse.com/cours/action/MOWI-ASA-445363/secteur-consensus/)
+- Mowi Competitors: Complete List & Market Landscape : The complete competitive landscape for Mowi, including SalMar, Bakkafrost, Blumar, Cermaq, AquaChile, Grieg Seafood, Lerøy Seafood, and Cooke. (https://www.distillintelligence.com/competitors/mowi)
 - Mowi ASA (MNHVF) Stock Competitors & Similar Stocks ... : Mowi ASA (MNHVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/MNHVF/peers/comparison)
-- Mowi ASA SWOT Analysis 2026: Strengths, Risks and Rivals : Mowi ASA SWOT analysis 2026: strengths, weaknesses, opportunities, threats and key rivals, with a free summary and full Premium report. (https://www.platformexecutive.com/swot_analysis/mowi-asa/)
+- Mowi ASA : Comparaison Sectorielle (Préparation et ... : Comparaison sectorielle Mowi ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles PND:FRA (https://www.zonebourse.com/cours/action/MOWI-ASA-445363/secteur-consensus/)
+- Mowi ASA : Comparaison sectorielle par Notation ... : Oct 8, 2026 · Comparaison sectorielle Mowi ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles PND: (https://www.zonebourse.com/cours/action/MOWI-ASA-16415942/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Mowi Investor Reports: Annual and Quarterly Financials : Access Mowi's comprehensive archive of investor reports, including annual reports, quarterly financial statements, presentations, and webcasts dating back to 2009. (https://mowi.com/investors/reports/)
-- Mowi Annual Report 2025 : Mowi also set new volume and earnings records in Consumer Products and Feed. 2025 achievements reflect continued delivery on our three strategic pillars – volume growth, cost competitiveness and sustainability – made possible by the dedication and ex (https://mowi.com/wp-content/uploads/2025/05/Mowi-Annual-Report-2025.pdf)
 - Résultats entreprise MOWI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de MOWI PND Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTPND/)
-- Mowi ASA (OSL:MOWI) Revenue - Stock Analysis : 13 hours ago · Current and historical revenue information for Mowi ASA (OSL:MOWI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MOWI/revenue/)
+- Mowi ASA (OSL:MOWI) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Mowi ASA (OSL:MOWI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MOWI/revenue/)
+- Mowi ASA (PNDG) Chiffre d'affaires - Investing.com : Dec 31, 2021 · La chiffre d'affaires de Mowi a augmenté au cours de chacun des 5 derniers exercices financiers de 4,202 milliards en 2021 à 5,72 milliards en 2025. Nous avons identifié les entreprises... (https://fr.investing.com/pro/TGAT:PNDG/explorer/total_rev)

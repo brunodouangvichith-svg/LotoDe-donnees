@@ -1,6 +1,6 @@
 # Koninklijke Ahold Delhaize N.V. (AD.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Netherlands
 - Effectif : 384,000
 - Devise : EUR
-- Capitalisation : 31,402,242,048
-- PER (12 mois) : 13.941861
-- PER (prévu) : 12.394559
-- Cours / valeur comptable : 2.1649113
+- Capitalisation : 31,882,397,696
+- PER (12 mois) : 14.15504
+- PER (prévu) : 12.584078
+- Cours / valeur comptable : 2.1980138
 - Marge nette : 2.5%
 - Marge opérationnelle : 4.1%
 - ROE : 16.1%
 - Dette / capitaux propres (%) : 137.37
 - Liquidité générale : 0.704
-- Rendement du dividende (%) : 3.51
+- Rendement du dividende (%) : 3.4
 - Bêta : 0.312
 - Plus haut 52 sem. : 42.54
 - Plus bas 52 sem. : 30.335
@@ -57,24 +57,35 @@ Ratios calculés :
 | ROE | 15.9% | 11.4% | 12.7% | 16.5% |
 | Croissance du CA | 3.4% | 0.7% | 2.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 23,089 | 23,165 | 22,275 | 23,490 |
+| Résultat opérationnel | 862 | 757 | 783 | 775 |
+| Résultat net | 625 | 526 | 552 | 577 |
+| Croissance du CA sur un an | 2.6% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-17
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · Koninklijke Ahold Delhaize (ENXTAM:AD) Buyback Puts Focus On Whether The Stock Is Fully Valued
 - 2026-12-04 · Grocery Dive · Ahold Delhaize invests in several more AI businesses
 - 2026-11-28 · Simply Wall St. · Ahold Delhaize Stock And Eurozone Retailers Built For Budget Conscious Shoppers
 - 2026-11-18 · TheStreet · Winn-Dixie closing all stores in major market as rival takes over
 - 2026-11-14 · FastCompany · A cyberattack forces you to pull the plug. Can your business keep running?
-- 2026-11-11 · Packaging Gateway · Delhaize raises Belgian wine packaging output with DS Smith
 
 ## Recherche web : secteur et parts de marché
 
 - Ahold Delhaize - Wikipedia : Its name comes from the 2016 merger of two companies: Ahold (Dutch) and Delhaize Group (Belgian), which both have origins in the 1800s. Its business format includes supermarkets, convenience stores, hypermarkets, online grocery, online non-food, phar (https://en.wikipedia.org/wiki/Ahold_Delhaize)
 - Top Ahold Delhaize Competitors and Alternatives  Craft.co : Ahold Delhaize's main competitors include Carrefour, Auchan Holding, Tesco and North East Convenience Stores. Compare Ahold Delhaize to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ahold-delhaize/competitors)
-- Top Ahold Delhaize Alternatives, Competitors - CB Insights : Ahold Delhaize 's alternatives and competitors See how Ahold Delhaize compares to similar products. Ahold Delhaize 's top competitors include Massmart, Albertsons, and Jiajiayue Group. (https://www.cbinsights.com/company/ahold-delhaize/alternatives-competitors)
-- Ahold Delhaize N.V. : Comparaison Sectorielle (Vente au ... : Oct 7, 2026 · Comparaison sectorielle Ahold Delhaize N.V. Vente au détail et distribution alimentaire - Autres (Consommation non cyclique) - Performances sectorielles 0RI8:LON (https://www.zonebourse.com/cours/action/AHOLD-DELHAIZE-N-V-29752175/secteur-consensus/)
+- Investors - Ahold Delhaize : By purchasing or holding Ahold Delhaize shares, investors gain a stake in one of the world’s largest retail groups, operating strong local consumer brands in the United States and Europe. (https://aholddelhaize.com/investors/)
+- Koninklijke Ahold Delhaize N.V. (AHODF) Stock Competitors ...Koninklijke Ahold Delhaize N.V. : Comparaison sectorielle p : Koninklijke Ahold Delhaize N.V. (AHODF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions ... Comparaison sectorielle Koninklijke Ahold Delhaize N.V. Vente au détail et distribution  (https://seekingalpha.com/symbol/AHODF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Koninklijke Ahold Delhaize N.V. Q4 2025 Report Issued on February 11, 2026 : February 11, 2026 - In Q4, Ahold Delhaize's online sales increased 12.9% at constant exchange rates. In the quarter, Ahold Delhaize purchased 5.5 million of its own shares for €195 million. 
-- Koninklijke Ahold Delhaize (OTCPK:AHOD.F) - Earnings & Revenue Performance - Simply Wall St : Revenues have been growing at an average rate of 4.1% per year. Koninklijke Ahold Delhaize's return on equity is 15.5%, and it has net margins of 2.4%. 
-- Results: Koninklijke Ahold Delhaize N.V. Exceeded Expectations And The Consensus Has Updated Its Estimates : November 8, 2025 - …into account the latest results, the consensus forecast from Koninklijke Ahold Delhaize's 13 analysts is for revenues of €94.2b in 2026. 
-- Koninklijke Ahold Delhaize (SWX:AD) - Earnings & Revenue Performance - Simply Wall St : Revenues have been growing at an average rate of 4.1% per year. Koninklijke Ahold Delhaize's return on equity is 15.5%, and it has net margins of 2.4%. 
+- Koninklijke Ahold Delhaize : résultats financiers et PER : Le chiffre d'affaires 2025 de la société Koninklijke Ahold Delhaize N.V. est de 92.35 Mrd (EUR), en augmentation de 3.35%. 
+- Koninklijke Ahold Delhaize N.V. Q4 2025 Report Issued on February 11, 2026 : February 11, 2026 - In Q4, Ahold Delhaize's online sales increased 12.9% at constant exchange rates. 
+- Données financières Koninklijke Ahold Delhaize N.V. (AD.AS) : Le chiffre d'affaires 2025 de la société Koninklijke Ahold Delhaize N.V. est de 92.35 Mrd (EUR), en augmentation de 3.35%. 
+- AHOLD DELHAIZE : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires 2eme trim. · 21 445 000 · 22 084 000 · 22 349 000 · 23 092 000 

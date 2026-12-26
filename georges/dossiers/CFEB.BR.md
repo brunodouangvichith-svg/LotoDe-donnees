@@ -1,6 +1,6 @@
 # Compagnie d'Entreprises CFE SA (CFEB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 2,580
 - Devise : EUR
-- Capitalisation : 222,672,080
-- PER (12 mois) : 5.708861
-- PER (prévu) : 6.226917
-- Cours / valeur comptable : 0.84016395
+- Capitalisation : 227,115,632
+- PER (12 mois) : 5.8227844
+- PER (prévu) : 6.3511786
+- Cours / valeur comptable : 0.85692996
 - Marge nette : 3.8%
 - Marge opérationnelle : 2.9%
 - ROE : 15.5%
 - Dette / capitaux propres (%) : 42.504
 - Liquidité générale : 0.994
-- Rendement du dividende (%) : 5.49
+- Rendement du dividende (%) : 5.43
 - Bêta : 1.497
 - Plus haut 52 sem. : 14.5
 - Plus bas 52 sem. : 8.42
@@ -57,24 +57,28 @@ Ratios calculés :
 | ROE | 12.7% | 9.7% | 9.6% | 102.1% |
 | Croissance du CA | -11.9% | -5.3% | 7.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
 - CFE (Belgium) - Wikipedia : In 1930, creation of the Société Générale de Dragage active in dredging works both in Belgium and abroad. In 1965, adoption of the name Compagnie d'Entreprises (CFE), due to the large number of general contractor type activities. (https://en.wikipedia.org/wiki/CFE_(Belgium))
-- Compagnie d'entreprises CFE SA, CFEB:BRU profile - FT.com : 22 hours ago · Compagnie d'entreprises CFE SA (CFEB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CFEB:BRU)
-- Compagnie d'Entreprises CFE SA : Comparaison Sectorielle de ... : Comparaison sectorielle Compagnie d'Entreprises CFE SA Construction individuelle - Autres (Consommation cyclique) - Performances sectorielles CFEB:EBR (https://www.zonebourse.com/cours/action/COMPAGNIE-D-ENTREPRISES-C-5978/secteur-valorisation/)
-- Finances Compagnie d'Entreprises CFE SA - Zonebourse.com : 4 days ago · Compagnie d'Entreprises CFE SA : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la ... (https://www.zonebourse.com/cours/action/COMPAGNIE-D-ENTREPRISES-C-5978/finances/)
+- Compagnie d'entreprises CFE SA, CFEB:BRU profile - FT.com : 2 days ago · Compagnie d'entreprises CFE SA (CFEB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CFEB:BRU)
+- Compagnie d'Entreprises CFE (EBR:CFEB) Company Profile ...Company Compagnie d'Entreprises CFE SA - MarketScreener.comCom : 2 days ago · Compagnie d'Entreprises CFE SA engages in the real estate development, multitechnics, construction and renovation, and sustainable investment businesses in Belgium, Poland, Luxembourg, and internationally. The Real Estate Development seg (https://stockanalysis.com/quote/ebr/CFEB/company/)
+- Company Compagnie d'Entreprises CFE SA - MarketScreener.com : Mar 5, 2002 · Thanks to leading companies and innovative projects, the Group focuses on four segments: real estate development, multitechnics, construction & renovation and investments. From acquisition to maintenance: with complementary expertise, C (https://www.marketscreener.com/quote/stock/COMPAGNIE-D-ENTREPRISES-C-5978/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels  CFE Group : Le 30 juin dernier, le groupe CFE s’est scindé en deux sociétés cotées distinctes : DEME Group (global marine solutions) et CFE (activités de construction, multitechnique, promotion immobilière et investissements). (https://www.cfe.be/fr/rapports-annuels)
-- Financial results  CFE Group : May 19, 2026 · The CFE Group is building the future via its four divisions: Real Estate, Multitechnics, Construction & Renovation and Investments. (https://www.cfe.be/en/financial-results)
-- Résultats annuels 2025-2026 – Compagnie des Alpes : Dec 1, 2026 · La Compagnie des Alpes a présenté, ce mardi 1er décembre 2026, ses Résultats annuels pour l’exercice 2025-2026. Nouvelle progression des résultats annuels Chiffre d’affaires à plus de 1,4 Md€ EBO en hausse de 14,0%… (https://news.compagniedesalpes.com/resultats-annuels-2025-2026/)
-- Compagnie d'Entreprises CFE SA —Annual Report 2025 - Rapport ... : Mar 31, 2026 · Compagnie d'Entreprises CFE SA (CFEB · BE0003883031) Annual Report 2025 (FR, HTML), published March 31, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1). "Rapport financier annuel" (https://financialfilings.com/filings/compagnie-dentreprises-cfe-sa/annual-report/2026/33119200/)
+- Rapports annuels  CFE Group : Mar 28, 2025 · Le 30 juin dernier, le groupe CFE s’est scindé en deux sociétés cotées distinctes : DEME Group (global marine solutions) et CFE (activités de construction, multitechnique, promotion immobilière et investissements). (https://www.cfe.be/fr/rapports-annuels)
+- Financial results  CFE Group : May 19, 2026 · Stay informed about our latest projects, articles and reports as well as our hero jobs. The CFE Group is building the future via its four divisions: Real Estate, Multitechnics, Construction & Renovation and Investments. (https://www.cfe.be/en/financial-results)
+- Compagnie d'Entreprises CFE SA —Annual Report 2025 - Rapport ... : Mar 31, 2026 · Le présent rapport contient une version abrégée des comptes annuels statutaires (établie conformément à l’article 3:17 du CSA) et une version intégrale des comptes annuels consolidés. (https://financialfilings.com/filings/compagnie-dentreprises-cfe-sa/annual-report/2026/33119200/)
+- Comptes et résultats CFE : chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de CFE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cfe-BE0003883031-comptes.html)

@@ -1,6 +1,6 @@
 # Gas Plus S.p.A. (GSP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 133
 - Devise : EUR
-- Capitalisation : 297,603,200
-- PER (12 mois) : 11.775863
-- PER (prévu) : 10.5886545
-- Cours / valeur comptable : 1.1763692
+- Capitalisation : 296,731,744
+- PER (12 mois) : 11.74138
+- PER (prévu) : 8.781092
+- Cours / valeur comptable : 1.1729245
 - Marge nette : 14.4%
 - Marge opérationnelle : 24.7%
 - ROE : 10.4%
 - Dette / capitaux propres (%) : 16.102
 - Liquidité générale : 0.907
-- Rendement du dividende (%) : 3.66
+- Rendement du dividende (%) : 3.67
 - Bêta : 0.275
 - Plus haut 52 sem. : 8.0
 - Plus bas 52 sem. : 5.3
@@ -57,6 +57,10 @@ Ratios calculés :
 | ROE | 8.0% | 5.4% | 21.5% | 1.8% |
 | Croissance du CA | 25.4% | -15.8% | -31.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-06-12 · Simply Wall St. · Top European Dividend Stocks To Consider In June 2026
@@ -64,14 +68,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Gas Plus Spa (GSP) Peers & Similar Stocks Comparison  ADVFN : 22 hours ago · Gas Plus Spa (GSP) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/BIT/GSP/peers-comparison)
+- Compare Gas Plus S.p.A. (GSP) vs. Competitors - TipRanks : Find Gas Plus S.p.A. Stock competitors. Compare other Stocks that are similar to GSP in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:gsp/similar-stocks)
+- Gas Plus S.p.A. : Performances sectorielles - Pétrole et gaz ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-200101/secteur/)
 - Gas Plus S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-4006635/secteur-notations/)
-- Gas Plus SpA, GSP:MIL profile - FT.com - Financial Times : 22 hours ago · Gas Plus SpA is an Italy-based company engaged in the natural gas sector. Its activities follow the whole energy chain, including exploration and production of hydrocarbons; natural gas... (https://markets.ft.com/data/equities/tearsheet/profile?s=GSP:MIL)
-- Gas Plus S.p.A. : Performances sectorielles - Pétrole et gaz ... : Comparaison sectorielle Gas Plus S.p.A. Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles 0EMK: (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-16417999/secteur/)
+- Gas Plus SpA, GSP:MIL profile - FT.com - Financial Times : 3 days ago · Gas Plus SpA is an Italy-based company engaged in the natural gas sector. Its activities follow the whole energy chain, including exploration and production of hydrocarbons; natural gas... (https://markets.ft.com/data/equities/tearsheet/profile?s=GSP:MIL)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats entreprise GAS PLUS, chiffre d'affaires (CA) et ... : Consultez les données financières de GAS PLUS GSP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGSP/)
 - Gas Plus 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Gas Plus in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/gas-plus/2026/)
-- Gas Plus (BIT GSP) : résultats, chiffre d'affaires et PER : Consultez les données financières de Gas Plus (BIT GSP, IT0004098510) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/gsp-gas-plus/finances)
-- Gasplus S.p.A. - Investor Relations Area : L'area Investor Relations di Gas Plus S.p.A. fornisce informazioni finanziarie e dati societari per investitori e azionisti. (http://ir.gasplus.it/home/show.php?menu=00005)
+- Gas Plus -Annual Report 2025 - financialfilings.com : Apr 29, 2026 · Gas Plus (GSP · IT0004098510) Annual Report 2025, published April 29, 2026. "Relazione Finanziaria Annuale al 31 dicembre 2025 – Formato" (https://financialfilings.com/filings/gas-plus/annual-report/2026/38423653/)
+- GAS PLUS S.p.A. BILANCIO CONSOLIDATO E BILANCIO D’ESERCIZIO ... : Business Unit Exploration & Production Nella seguente tabella sono evidenziati i risultati delle singole società facenti parte della B.U. E&P ed operanti in Italia ossia Gas Plus Italiana S.r.l. (di seguito “GPI”) e Società Padana Energia S.r.l. (di  (https://ir.gasplus.it/file_upload/GasPlusSpA-RelazioneFinanziariaAnnuale2025filecompleto.pdf)

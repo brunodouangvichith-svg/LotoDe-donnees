@@ -1,6 +1,6 @@
 # Panoro Energy ASA (PEN.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 34
 - Devise : NOK
-- Capitalisation : 4,135,546,880
-- PER (prévu) : 5.0884624
-- Cours / valeur comptable : 1.7935455
+- Capitalisation : 4,212,520,192
+- PER (prévu) : 5.1831717
+- Cours / valeur comptable : 1.8269279
 - Marge nette : -27.3%
 - Marge opérationnelle : -14.2%
 - ROE : -26.6%
 - Dette / capitaux propres (%) : 159.989
 - Liquidité générale : 1.291
-- Rendement du dividende (%) : 5.52
+- Rendement du dividende (%) : 5.13
 - Bêta : 0.056
 - Plus haut 52 sem. : 36.7
 - Plus bas 52 sem. : 18.72
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | -5.9% | 22.1% | 14.1% | 9.6% |
 | Croissance du CA | -23.9% | 25.3% | 20.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 25 | 35 | 67 |
+| Résultat opérationnel | 13 | 7 | 2 | 17 |
+| Résultat net | 6 | -16 | -43 | -10 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-23
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-10-26 · Investing.com · Borr Drilling, BW Energy, Panoro shares slump after Gabon rig sinking
@@ -67,13 +78,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Panoro Energy ASA (0N08) Comparaison des Concurrents Déclarés ... : Nov 16, 2026 · Panoro Energy ASA (0N08) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0N08/concurrents)
-- Panoro Energy ASA (0N08) Publicly Disclosed Competitors ... : Panoro Energy ASA (0N08) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0N08/competitors)
-- Panoro Energy ASA  Production, development and exploration ... : Panoro Energy ASA is a Norwegian listed independent exploration and production (E&P) company. The Company holds production, development, and exploration assets in West and North Africa and exploration assets in South Africa. (https://www.panoroenergy.com/)
 - Panoro Energy ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Panoro Energy ASA Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles PEN: (https://www.zonebourse.com/cours/action/PANORO-ENERGY-ASA-6278756/secteur-finances/)
+- Action Panoro Energy ASA  Cours PEN Bourse Oslo Bors ...Panoro Energy ASA, PEN:OSL profile - FT.comPanoro Energy ASA (OS : Panoro Energy ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Panoro Energy ASA  PEN  NO0010564701  Oslo Bors 3 days ago · Panoro Energy ASA (PEN:OSL) company profile w (https://www.zonebourse.com/cours/action/PANORO-ENERGY-ASA-6278756/)
+- Panoro Energy ASA, PEN:OSL profile - FT.com : 3 days ago · Panoro Energy ASA (PEN:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PEN:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Financial and Sustainability Reports - Panoro Energy : Disclaimer The information provided in these historical presentations is not current and is provided only for your convenience. The management statements were current as of the date of the presentation, but may have changed since that date and should (https://www.panoroenergy.com/financial-and-sustainability-reports/)
-- Panoro Energy : Introduction Panoro Energy ASA (‘Panoro’ or ‘the Company’) is an independent exploration and production company based in London and listed on the main board of the Oslo Stock Exchange with the ticker PEN. (https://www.panoroenergy.com/wp-content/uploads/2026/04/Panoro-Annual-Report-Web-Version.pdf)
-- Panoro Energy ASA - Rapports annuels - CompaniesMarketCap.com : Panoro Energy ASA PEN.OL 7624 Rang €0.42 Md Capitalisation boursière 🇬🇧 Royaume-Uni Pays 3,04 € Prix de l'action -1.85% Changement (1 jour) 68.81% Changement (1 an) 🛢 Gaz et pétrole ⚡ Énergie Catégories Capitalisation boursière Revenus Bénéfices Hist (https://companiesmarketcap.com/fr/panoro-energy-asa/rapports-annuels/)
+- Financial and Sustainability Reports - Panoro Energy : The management statements were current as of the date of the presentation, but may have changed since that date and should not be construed as the current opinion of Panoro Energy. (https://www.panoroenergy.com/financial-and-sustainability-reports/)
+- Panoro Energy : Panoro Energy reported a net loss of USD 13.1 million for the year ended 31 December 2025, compared to a net profit of USD 60.7 million from continuing operations for the year ended 31 December 2024. (https://www.panoroenergy.com/wp-content/uploads/2026/04/Panoro-Annual-Report-Web-Version.pdf)
 - Panoro Energy ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Panoro Energy ASA is an independent exploration and production (E&P) company engaged in the exploration, development, and production of oil and gas properties. Investor relations documents and filings, free to read, in your AI assistan (https://financialfilings.com/companies/panoro-energy-asa/)
+- Panoro Energy ASA - Annual Reports - CompaniesMarketCap.com : Change (1 day) 39.35% Change (1 year) 🛢 Oil&Gas ⚡ Energy Categories Market cap Revenue Earnings Price history P/E ratio P/S ratio Annual Reports More (https://companiesmarketcap.com/panoro-energy-asa/annual-reports/)

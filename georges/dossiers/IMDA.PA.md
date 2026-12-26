@@ -1,6 +1,6 @@
 # Immobiliere Dassault SA (IMDA.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 294,654,880
-- PER (prévu) : 11.499999
-- Cours / valeur comptable : 0.5873869
+- Capitalisation : 293,901,312
+- PER (prévu) : 11.470588
+- Cours / valeur comptable : 0.5858847
 - Marge nette : 0.0%
 - Marge opérationnelle : 94.1%
 - ROE : -19.9%
 - Dette / capitaux propres (%) : 67.975
 - Liquidité générale : 0.139
-- Rendement du dividende (%) : 5.27
+- Rendement du dividende (%) : 5.31
 - Bêta : 0.214
 - Plus haut 52 sem. : 53.8
 - Plus bas 52 sem. : 37.0
@@ -55,24 +55,22 @@ Ratios calculés :
 | ROE | 4.4% | 4.6% | -4.5% | 7.0% |
 | Croissance du CA | 15.8% | 7.7% | 7.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- immobiliere-dassault - Chiffres Clés : Jun 30, 2026 · Accueil  Mentions légales et confidentialité  Contacts  © 2026 immobiliere-dassault Retour en haut (https://immobiliere-dassault.com/fr/investisseurs/chiffres-cles.html)
-- Société IMMOBILIERE DASSAULT SA : Chiffre d ... - Pappers : IMMOBILIERE DASSAULT SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/immobiliere-dassault-sa-783989551)
-- Secteur Immobilière Dassault SA - Zonebourse.com : Nov 13, 2026 · Comparaison sectorielle Immobilière Dassault SA Sociétés de placement immobilier diversifié (Immobilier) - Performances sectorielles IMDA:EPA (https://www.zonebourse.com/cours/action/IMMOBILIERE-DASSAULT-SA-5311/secteur/)
-- immobiliere-dassault - Accueil : Immobilière Dassault, un patrimoine de qualité, équilibré, concentré sur Paris Centre et Première Couronne. (https://immobiliere-dassault.com/fr/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Immobilière Dassault : comptes, chiffre d'affaires, résultat ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'Immobilière Dassault : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/immob-dassault-FR0000033243-comptes.html)
-- immobiliere-dassault - Communiqués de presse : Mar 4, 2026 · 26-Mar-2019 - 19h09 Mise à disposition du Document de référence 2018 18-Mar-2019 - 17h45 Résultats annuels 2018 06-Fév-2019 - 18h45 Revenus locatifs du T4 2018 en hausse de +6,52% à 4,3 M€ 09-Jan-2019 - 17h45 Bilan semestriel du contrat (https://immobiliere-dassault.com/fr/investisseurs/communiques-de-presse.html)
-- immobiliere-dassault - Chiffres Clés : Jun 30, 2026 · Accueil  Mentions légales et confidentialité  Contacts  © 2026 immobiliere-dassault Retour en haut (https://immobiliere-dassault.com/fr/investisseurs/chiffres-cles.html)
-- Société IMMOBILIERE DASSAULT SA : Chiffre d'affaires, statuts ... : IMMOBILIERE DASSAULT SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/immobiliere-dassault-sa-783989551)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

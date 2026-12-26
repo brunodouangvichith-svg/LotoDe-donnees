@@ -1,6 +1,6 @@
 # Audacia SA (ALAUD.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 50
 - Devise : EUR
-- Capitalisation : 26,163,160
-- Cours / valeur comptable : 1.2542604
+- Capitalisation : 25,736,584
+- Cours / valeur comptable : 1.2338104
 - Marge nette : -2.0%
 - Marge opérationnelle : 9.7%
 - ROE : 4.7%
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 1.9% | 5.1% | 2.1% | 2.2% |
 | Croissance du CA | 21.0% | 20.4% | 10.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Audacia Group: Revenue, Competitors, Alternatives : Audacia Group top competitors are LOGICO SOLUTIONS AG, SHERPANY and Sopra Steria Switzerland and they have annual revenue of $4.4M and 38 employees. 
-- Arrêté au 31/12/2025 1 AUDACIA Société anonyme au capital de 888 955,75 euros : L’existence d’un niveau élevé d’acteurs français et internationaux place la Société sur un marché concurrentiel. 
-- Audacia - Top 10 Alternatives & Competitors in 2025  7BE : Alternatives to Audacia include Informulate, Gleecus TechLabs, ITSTEADY and more. 
-- Audacia Bourse : Quelles opportunités pour les investisseurs ? - Urban Audit : October 4, 2025 - En effet, la société dispose actuellement de 63 participations, dont une majorité dans le secteur quantique et le New Space, reflétant sa stratégie de pénétration dans des domaines de pointe. 
+- Audacia SA, ALAUD:PAR profile - FT.com - Financial Times : 3 days ago · Audacia SA (ALAUD:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALAUD:PAR)
+- Compare Audacia SA (ALAUD) vs. Competitors - TipRanks : Find Audacia SA Stock competitors. Compare other Stocks that are similar to ALAUD in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:alaud/similar-stocks)
+- Audacia (EPA:ALAUD) Stock Price, Chart & NewsALAUD Stock Price (XPAR) & Analyst Rating  MorningstarAudacia (FR00140059B5 : 5 days ago · Get the latest Audacia SA (EPA:ALAUD) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · See Audacia SA (ALAUD) stock price (XPAR), Morningstar's analyst take & fair value estimate, p (https://stockanalysis.com/quote/epa/ALAUD/)
+- Audacia (FR00140059B5) : cours, analyse, consensus des ... : 2 days ago · Cette page centralise les principales données de marché et financières de Audacia : le cours de Bourse, la variation, la valorisation, le calendrier financier et les résultats publiés. (https://www.ideal-investisseur.fr/actions/audacia-FR00140059B5.html)
 
 ## Recherche web : résultats et perspectives
 
-- AUDACIA Rapport du commissaire aux comptes sur les comptes annuels : May 12, 2025 - Le chiffre d’affaires atteint 0,4 M€ en 2024, du même ordre de grandeur qu’en 2023. Audacia a constaté au passif du ... cadre de sa gestion · pour comptes de tiers, et… 
-- RESULTATS ANNUELS 2024 : FORTE CROISSANCE DU CHIFFRE D’AFFAIRES ET LEVÉE DE 200 M€ DE FONDS EN DEEPTECH  Zonebourse : April 28, 2025 - Le chiffre d’affaires 2024 s’établit à 13,5 M€, soit une hausse de 18% par rapport à 2023. 
-- Arrêté au 31/12/2025 1 AUDACIA Société anonyme au capital de 888 955,75 euros : M€ en hausse (+14%) par rapport à celui de l’exercice précédent. En retraitant le chiffre d’affaires non-courant, 
-- Audacia enregistre une forte dynamique d’activité en 2025 portée par la montée en puissance de la DeepTech : February 25, 2026 - AUDACIA S.A. Chiffre d’affaires 2025 en hausse de +14% à 15,4 M€ et de +20% à 15,7 M€ hors éléments non-courants 
+- Comptes et résultats Audacia : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Audacia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/audacia-FR00140059B5-comptes.html)
+- Audacia 2026 filings — annual reports & disclosures : All 22 regulatory filings released by Audacia in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/audacia/2026/)
+- Audacia : résultats annuels 2025 : Retrouvez la présentation des résultats annuels 2025 d’Audacia et accédez aux publications financières de l’exercice. (https://www.audacia.fr/ressources/video-audacia-resultats-annuels-2025/)
+- Audacia SA publie ses résultats annuels pour l'exercice clos ... : Apr 30, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 15,79 millions d'euros, contre 13,05 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/audacia-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adfd18bf420)

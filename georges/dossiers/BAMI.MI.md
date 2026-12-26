@@ -1,6 +1,6 @@
 # Banco BPM S.p.A. (BAMI.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,14 +9,14 @@
 - Pays : Italy
 - Effectif : 18,871
 - Devise : EUR
-- Capitalisation : 21,587,494,912
-- PER (12 mois) : 10.946566
-- PER (prévu) : 10.390176
-- Cours / valeur comptable : 1.3610479
+- Capitalisation : 21,722,980,352
+- PER (12 mois) : 10.931818
+- PER (prévu) : 10.455386
+- Cours / valeur comptable : 1.3695899
 - Marge nette : 34.5%
 - Marge opérationnelle : 46.7%
 - ROE : 12.4%
-- Rendement du dividende (%) : 7.7
+- Rendement du dividende (%) : 7.21
 - Bêta : 0.472
 - Plus haut 52 sem. : 17.45
 - Plus bas 52 sem. : 10.94
@@ -45,6 +45,15 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 13.4% | 13.1% | 9.0% | 5.3% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 12/2025 |
+|---|---|
+| Chiffre d'affaires | 1,474 |
+| Résultat net | 466 |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · Is Banco BPM (BIT:BAMI) Cheap, Or Are Excess Returns Priced In?
@@ -55,14 +64,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Banco BPM - Wikipedia : Banco BPM S.p.A. is an Italian bank that commenced operations on 1 January 2017, by the merger (approved by the board of directors on 24 May 2016) of Banco Popolare and Banca Popolare di Milano (BPM). (https://en.wikipedia.org/wiki/Banco_BPM)
+- Banco BPM - Wikipedia : Banco Popolare and BPM themselves were both originated as Popular Banks (Italian: banche popolari), a kind of co-operative bank in Italy, based in cities such as Bergamo, Verona, Modena, Novara and Lodi (Banco Popolare) and Milan, Rome (BPM) respecti (https://en.wikipedia.org/wiki/Banco_BPM)
 - Banco BPM SPA (PK) (BNNCY) Comparaison des Concurrents ... : Banco BPM SPA (PK) (BNNCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BNNCY/concurrents)
-- Banco BPM S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banco BPM S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BPM: (https://www.zonebourse.com/cours/action/BANCO-BPM-S-P-A-37387226/secteur-notations/)
-- Investor Relations - Banco BPM Group : Nov 30, 2026 · Visit the Banco BPM Group's official website and find out more about investor relations. (https://gruppo.bancobpm.it/en/investor-relations/)
+- Banco BPM SpA (BPM) Publicly Disclosed Competitors ... - ADVFN : Banco BPM SpA (BPM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/TG/BPM/competitors)
+- Banco BPM S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Banco BPM S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BPM:ETR (https://www.zonebourse.com/cours/action/BANCO-BPM-S-P-A-194892796/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Balance Sheets and Reports - Investor relations - Banco BPM : Jun 30, 2026 · Visit the Banco BPM Group's official website and find out more about financial statements and reports. (https://gruppo.bancobpm.it/en/investor-relations/balance-sheets-and-reports/)
-- Financial Data - Investor relations Banco BPM Group : Visit the Banco BPM Group's official website and find out more about financial data. (https://gruppo.bancobpm.it/en/investor-relations/financial-data/)
+- Investor Relations - Banco BPM Group : Nov 30, 2026 · Dedicated to relations with the financial community, in particular analysts and institutional investors, Investor Relations is the area where it is possible to consult and obtain current and past information on the Banco BPM Group. (https://gruppo.bancobpm.it/en/investor-relations/)
+- Banco BPM SpA -Annual Report 2025 - financialfilings.com : Mar 18, 2026 · Banco BPM SpA (IT0005218380) Annual Report 2025, published March 18, 2026. Covers: climate change (ESRS E1), water (ESRS E3), business conduct (ESRS G1). "Relazione Finanziaria annuale al 31…" (https://financialfilings.com/filings/banco-bpm/annual-report/2026/32980780/)
 - Résultats entreprise BANCO BPM, chiffre d'affaires (CA) et ... : Consultez les données financières de BANCO BPM BPM XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1zBPM/)
-- Banco BPM - Rapports annuels - CompaniesMarketCap.com : Banco BPM S.p.A. est une banque italienne basée à Milan et à Vérone. Elle sert particuliers, entreprises et clients privés via un réseau d'agences concentré dans le nord de l'Italie. Elle propose aussi la banque d'investissement via Banca Akros, l'as (https://companiesmarketcap.com/fr/banco-bpm/rapports-annuels/)

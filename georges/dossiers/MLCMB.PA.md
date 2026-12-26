@@ -1,6 +1,6 @@
 # Compagnie Du Mont-Blanc (MLCMB.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : France
 - Effectif : 662
 - Devise : EUR
-- Capitalisation : 231,941,488
-- PER (12 mois) : 13.251156
-- Cours / valeur comptable : 1.1600355
+- Capitalisation : 226,547,488
+- PER (12 mois) : 12.942989
+- Cours / valeur comptable : 1.1330578
 - Marge nette : 12.6%
 - Marge opérationnelle : 18.7%
 - ROE : 10.1%
 - Dette / capitaux propres (%) : 71.785
 - Liquidité générale : 2.157
-- Rendement du dividende (%) : 3.27
+- Rendement du dividende (%) : 3.37
 - Bêta : 0.098
 - Plus haut 52 sem. : 310.0
 - Plus bas 52 sem. : 218.0
@@ -56,20 +56,24 @@ Ratios calculés :
 | ROE | n/d | 9.7% | 10.6% | 9.2% |
 | Croissance du CA | 1.1% | 6.7% | 14.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
+- Compagnie du Mont Blanc (MLCMB) Peers & Similar Stocks ... : Compagnie du Mont Blanc (MLCMB) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/MLCMB/peers-comparison)
+- Informations financières - Compagnie du Mont-Blanc : Le groupe Compagnie du Mont-Blanc, basé à Chamonix-Mont-Blanc, est l’un des principaux acteurs français du transport par câble et de l’aménagement touristique en montagne. (https://www.compagniedumontblanc.fr/fr/societe/espace-actionnaires/informations-financieres/)
+- Cie Du Mont Blanc : secteur d’activité, comparables et ...Concurrents de montblanc.com - Top sites comme ... - Similarwe : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MLCMBp)
 - Concurrents de montblanc.com - Top sites comme ... - Similarweb : Les 10 sites les plus performants comme montblanc.com en novembre 2025 sont classés par leur affinité avec montblanc.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/montblanc.com/competitors/)
-- Les marques concurrente de MONTBLANC : Créée en 1906 (Allemagne), MONTBLANC fait partie du Top notoriété web Commerce de détail cyclique, possède 830 marques sœurs et 4509 marques concurrentes. MONTBLANC appartient à COMPAGNIE FINANCIERE RICHEMONT, cotée à la bourse de Zurich. L'ISIN, cod (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-montblanc-21221936600-ch0210483332/marques-concurrentes/)
-- Cie Du Mont Blanc : secteur d’activité, comparables et ...Compagnie Du Mont-Blanc (MLCMB.PA) - Marge opérationnelleSocié : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MLCMBp)
-- Compagnie Du Mont-Blanc (MLCMB.PA) - Marge opérationnelle : Graphiques actuels et historiques de la marge opérationnelle pour Compagnie Du Mont-Blanc (MLCMB.PA). (https://companiesmarketcap.com/fr/compagnie-du-mont-blanc/marge-operationnelle/)
 
 ## Recherche web : résultats et perspectives
 

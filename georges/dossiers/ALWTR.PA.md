@@ -1,6 +1,6 @@
 # Watera (ALWTR.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,17 +56,24 @@ Ratios calculés :
 | ROE | -28.6% | -521.2% | -39.5% | -40.6% |
 | Croissance du CA | -3.5% | -37.6% | -34.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Fournisseurs d’eau en France en 2025 : parts de marché : Cette cartographie du marché de la distribution d’eau potable révèle à la fois la diversité des fournisseurs d’eau en France et la structure duale du secteur, partagé entre régies publiques et sociétés d’eau privées. (https://www.data.gouv.fr/reuses/fournisseurs-deau-en-france-en-2025-parts-de-marche)
+- Watera : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle Watera Système d'alimentation et d'irrigation des eaux (Services aux collectivités) - Performances sectorielles ALWTR:EPA (https://www.zonebourse.com/cours/action/WATERA-156091023/secteur-notations/)
+- THE WATER SPECIALISTS - Watera : Clean, fresh water is not only essential to human life, it is also vital to agricultural, industrial and recreational applications as well as environmental conservation. Watera is an international company based in Luxembourg that has been active in t (https://www.watera.com/)
+- Concurrents de WATERA (ex-OSMOSUN) - FranceEnvironnement : Concurrents de la société WATERA (ex-OSMOSUN). Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/mascara-sas-400035992/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Watera : chiffre d'affaires, résultat ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Watera : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/osmosun-FR001400IUV6-comptes.html)
+- Comptes et résultats Watera : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Watera : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/osmosun-FR001400IUV6-comptes.html)
 - WATERA - Résultats annuels 2025 - 30/04/2026 - 18H30 ... : Apr 30, 2026 · Le chiffre d'affaires ressort à 1,8 M€ en 2025 (contre 1,9 M€ en 2024), porté notamment par les contrats de grande capacité signés en 2022 et 2023, notamment aux Caraïbes et en Afrique. (https://www.actusnews.com/en/watera/pr/2026/04/30/resultats-annuels-2025)
-- WATERA : Résultats annuels 2025 - 30/04/2026 à 18:30 - Boursorama : Apr 30, 2026 · Le chiffre d'affaires ressort à 1,8 M€ en 2025 (contre 1,9 M€ en 2024), porté notamment par les contrats de grande capacité signés en 2022 et 2023, notamment aux Caraïbes et en Afrique. (https://www.boursorama.com/bourse/actualites/watera-resultats-annuels-2025-6abb6ce113911f2438bd0bfaecd8f96d)
-- WATERA (800480683) : chiffre d'affaires, solvabilité, dirigeants : Sur l’exercice 2025, WATERA déclare un chiffre d’affaires de 1.81 M€, en baisse de 3,5 % sur un an, pour un total de bilan de 10.08 M€ et une perte nette de 2.17 M€. (https://rubi.coface.com/fr-fr/companies/watera-800480683)
+- WATERA Société - Pappers : Les avances remboursables et/ou conditionnées obtenues au cours de l'exercice et des exercices antérieurs (ADEME-Coface/BPI) sont remboursables selon des conditions particulières notamment de chiffre d'affaires réalisé par la Société dans certaines z (https://www.pappers.fr/entreprise/watera-800480683/comptes/WATERA+-+Comptes+sociaux+2025+03-07-2026.pdf)
+- Résultats annuels 2026 - orica.com : Résultats annuels 2026 Postes performants Orica pour la croissance future Résultats financiers de l'exercice 2026 Suite de rapports annuels (https://www.orica.com/frca/investors/annual-results-2026)

@@ -1,6 +1,6 @@
 # JCDecaux SE (DEC.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,19 +9,19 @@
 - Pays : France
 - Effectif : 11,894
 - Devise : EUR
-- Capitalisation : 5,769,473,536
-- PER (12 mois) : 17.72549
-- PER (prévu) : 16.529127
-- Cours / valeur comptable : 2.5057747
+- Capitalisation : 5,824,784,896
+- PER (12 mois) : 17.895424
+- PER (prévu) : 16.687592
+- Cours / valeur comptable : 2.5297976
 - Marge nette : 8.7%
 - Marge opérationnelle : 12.9%
 - ROE : 16.1%
 - Dette / capitaux propres (%) : 161.131
 - Liquidité générale : 1.152
-- Rendement du dividende (%) : 2.46
+- Rendement du dividende (%) : 2.37
 - Bêta : 0.962
 - Plus haut 52 sem. : 28.3
-- Plus bas 52 sem. : 15.16
+- Plus bas 52 sem. : 15.27
 
 ## Activité (Yahoo Finance)
 
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 11.7% | 11.8% | 10.7% | 7.5% |
 | Croissance du CA | 1.1% | 10.2% | 7.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-11
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
@@ -67,10 +73,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- JCDecaux SE (DEC) Comparaison des Concurrents Déclarés ... : JCDecaux SE (DEC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/jcdecaux-DEC/concurrents)
-- JCDecaux – Analyse du groupe et chiffres clés - Xerfi : Jun 8, 2026 · Il a réalisé 83% de son chiffre d’affaires hors de l’Hexagone en 2025. Afin de dynamiser son activité, le groupe n’a cessé de se développer sur les marchés émergents (Asie, Amérique latine, Moyen-Orient, etc.) au cours des dernières ann (https://www.xerfi.com/presentationetude/jcdecaux-etude-groupe_ent07)
-- JCDecaux (DEC) Analyse et présentation de la part de marché ... : Consultez les performances de JCDecaux pendant janvier 2026, analysez l'état des actions JCDecaux et la situation financière, découvrez les principaux concurrents de JCDecaux, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/jcdecaux.com/)
-- Les marques concurrente de JCDecaux : Créée en 1964 (France), JCDecaux possède 85 marques sœurs et 845 marques concurrentes. La marque JCDecaux est détenue par JCDECAUX, société cotée à Paris. Le code ISIN de JCDECAUX (numéro mondial de société cotée) est FR0000077919. Le secteur de JCDe (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-jcdecaux-20496145400-fr0000077919/marques-concurrentes/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

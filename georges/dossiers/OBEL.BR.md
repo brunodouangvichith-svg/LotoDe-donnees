@@ -1,6 +1,6 @@
 # Orange Belgium S.A. (OBEL.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 2,902
 - Devise : EUR
-- Capitalisation : 1,510,033,408
-- PER (12 mois) : 26.987951
-- PER (prévu) : 19.017862
-- Cours / valeur comptable : 1.4596637
+- Capitalisation : 1,523,515,904
+- PER (12 mois) : 27.228916
+- PER (prévu) : 19.187666
+- Cours / valeur comptable : 1.4726965
 - Marge nette : 2.9%
 - Marge opérationnelle : 9.6%
 - ROE : 5.6%
@@ -57,13 +57,19 @@ Ratios calculés :
 | ROE | 4.1% | 2.3% | 0.0% | 8.4% |
 | Croissance du CA | -1.5% | 14.0% | 25.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
@@ -71,4 +77,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Orange Belgium annual reports : Annual reports Contact us Investors Ana Castano Lopez Investor Relations Expert ir@orange.be (https://corporate.orange.be/en/financial-information/annual-report)
+- Information financière et extra-financière  Orange : Sep 30, 2026 · Consultez l'Information Financière Orange : téléchargez rapports annuels, résultats trimestriels, performance ESG et publications réglementaires. (https://www.orange.com/fr/finance/information-financiere-et-extra-financiere)
+- Financial and extra-financial information  Orange : Sep 30, 2026 · Access Orange Financial & Extra-Financial Information: download annual reports, quarterly earnings, ESG performance and regulatory disclosures. (https://www.orange.com/en/finance/financial-and-extra-financial-information)
+- Comptes et résultats Orange Belgium : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Orange Belgium : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/orange-belgium-BE0003735496-comptes.html)

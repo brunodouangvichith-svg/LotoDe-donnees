@@ -1,6 +1,6 @@
 # ABC Company S.p.A. (ABC.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,18 +9,18 @@
 - Pays : Italy
 - Effectif : 147
 - Devise : EUR
-- Capitalisation : 49,138,940
-- PER (12 mois) : 20.285713
-- Cours / valeur comptable : 1.2724013
+- Capitalisation : 51,561,284
+- PER (12 mois) : 19.866667
+- Cours / valeur comptable : 1.3351254
 - Marge nette : 48.6%
 - Marge opérationnelle : -99.1%
 - ROE : 6.2%
 - Dette / capitaux propres (%) : 30.37
 - Liquidité générale : 2.677
-- Rendement du dividende (%) : 1.86
+- Rendement du dividende (%) : 2.0
 - Bêta : 2.343
 - Plus haut 52 sem. : 3.96
-- Plus bas 52 sem. : 2.98
+- Plus bas 52 sem. : 2.84
 
 ## Activité (Yahoo Finance)
 
@@ -53,20 +53,24 @@ Ratios calculés :
 | ROE | 7.8% | -0.9% | -1.2% | n/d |
 | Croissance du CA | 183.7% | n/d | n/d | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur ABC Company S.p.A. - Zonebourse.com : Principaux concurrents ... Gestion des placements et exploitants de fonds - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ABC-COMPANY-S-P-A-11156362/secteur/)
-- Top 10 Alternatives et concurrents de ABC GROUP B.V. - G2 : L'entreprise sert des clients dans divers secteurs, notamment les services financiers, la santé, le secteur public, le commerce de détail et les communications, en combinant une expertise spécifique à l'industrie avec une capacité de livraison à gran (https://www.g2.com/fr/products/abc-group-b-v/competitors/alternatives)
-- Top 7 des concurrents de abc.com et de ses alternatives : Découvrez la liste complète des concurrents de abc.com et ses alternatives. Analysez gratuitement des sites web comme abc.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs de recher (https://fr.semrush.com/website/abc.com/competitors/)
-- ABC Company S.p.A.: Shareholders Board Members Managers and ... : Jun 16, 2025 · It focuses on two business areas: Investment Area which concentrates on promotion of financial vehicles and instruments, business combinations and direct investments, and Advisory Area that offers financial and strategic consultancy se (https://www.marketscreener.com/quote/stock/ABC-COMPANY-S-P-A-11156362/company/)
+- ABC - Marque - Cours - Action - Bourse : La marque ABC est détenue par PPG Industries, société cotée à New York. Le secteur de ABC est Produits chimiques. 
+- ABC Companies: Revenue, Worth, Valuation & Competitors 2026 : Top competitors of ABC Companies includes Emco Wheaton - A Gardner Denver Product, Allstate Peterbilt Group and Nuss Truck Group. 
+- ABC Companies’s Competitors, Revenue, Number of Employees, Funding, Acquisitions & News - Owler Company Profile : …and heavy duty equipment to the transportation industry. ABC Companies’s primary competitors include Ch Bus Sales, MCI, National Bus Sales and 9 more. 
+- Action ABC Company S.p.A.  Cours CDR Bourse Borsa Italiana - Zonebourse : Elle se concentre sur deux domaines d'activité : Le secteur de l'investissement, qui se concentre sur la promotion de véhicules et d'instruments… 
 
 ## Recherche web : résultats et perspectives
 
 - ABC COMPANY S.P.A. : La presente Relazione sulla gestione illustra i risultati esposti nel Bilancio d’esercizio al 31 dicembre 2025 e nella relazione finanziaria annuale consolidata al 31 dicembre 2025 del Gruppo di imprese facente capo ad ABC Company S.p.A. – Società Be (https://abccompany.it/wp-content/uploads/2025/06/Relazione-finanziaria-annuale-2025-Gruppo-ABC-Company.pdf)
-- Société ABC GROUP : Chiffre d'affaires, statuts, extrait d ... : Jun 12, 2023 · La liste complète des actionnaires est disponible sur Pappers Pro. Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/abc-group-833450042)
+- Données financières ABC Company S.p.A. (ABC.MI) : Consultez les données financières de ABC Company S.p.A. (ABC.MI) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/abc-abc-company/finances)
 - ABC COMPANY S.P.A. SOCIETA' BENEFIT : In ragione delle quote di capitale detenuta nelle sopra citate società, ABC Company rappresenta, al 31 dicembre 2024, la capogruppo del gruppo di imprese composto dalla stessa ABC Company, dalle tre sub-holding ABC Medtech, ABC Meccanica e ABC Food ( (https://abccompany.it/wp-content/uploads/2025/06/Relazione-finanziaria-annuale-2024-gruppo-ABC-Company.pdf)
-- Abc Company S.p.a. Societa' Benefit: fatturato, P.IVA 02471620027ABC Company (BIT:ABC) Revenue - Stock AnalysisDonnées f : Nell'esercizio 2024 Abc Company S.p.a. Societa' Benefit ha registrato un fatturato di € 137.090. 21 hours ago · Current and historical revenue information for ABC Company S.p.A. (BIT:ABC) stock, including a chart and comparison to related stocks. Con (https://www.aziende.it/abc-company-s-p-a-societa-benefit)
+- Société ABC GROUP : Chiffre d'affaires, statuts, extrait d ... : Jun 12, 2023 · La liste complète des actionnaires est disponible sur Pappers Pro. Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/abc-group-833450042)

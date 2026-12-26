@@ -1,6 +1,6 @@
 # Tamburi Investment Partners S.p.A. (TIP.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Italy
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 1,489,492,608
-- PER (prévu) : 18.647043
-- Cours / valeur comptable : 0.9481797
+- Capitalisation : 1,494,271,744
+- PER (prévu) : 18.706871
+- Cours / valeur comptable : 0.951222
 - Marge nette : -116.2%
 - Marge opérationnelle : -752.7%
 - ROE : -1.1%
 - Dette / capitaux propres (%) : 36.961
 - Liquidité générale : 0.303
-- Rendement du dividende (%) : 2.82
+- Rendement du dividende (%) : 2.77
 - Bêta : 1.081
 - Plus haut 52 sem. : 10.26
 - Plus bas 52 sem. : 7.52
@@ -56,6 +56,17 @@ Ratios calculés :
 | ROE | 5.0% | 2.8% | 6.2% | 11.5% |
 | Croissance du CA | 137.3% | -25.6% | -16.6% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | n/d | 2 | 1 | 1 |
+| Résultat opérationnel | -9 | 3 | -6 | -10 |
+| Résultat net | 8 | -3 | -12 | 2 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-03-15
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-02 · Simply Wall St. · Is Tamburi Investment Partners (BIT:TIP) Priced About Right on Book Value?
@@ -64,14 +75,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Tamburi Investment Partners S.p.A., T1I:DUS profile - FT.com : 1 day ago · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://markets.ft.com/data/equities/tearsheet/profile?s=T1I:DUS)
-- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 22 hours ago · The Company provides services of investment banking and advisory in corporate finance transactions. The Company is also active in the investment activity, including acquisition of minority... (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)
-- Tamburi Investment Partners S.p.A.: Target Price Consensus ... : 8 hours ago · Tamburi Investment Partners S.p.A. analysts consensus, targets, ratings and recommendations  Borsa Italiana: TIP  Borsa Italiana (https://www.marketscreener.com/quote/stock/TAMBURI-INVESTMENT-PARTNE-165255/consensus/)
-- Tamburi Investment Partners S.p.A., Milan, Italy - North Data : It demonstrates a preference for pre-IPO funding and Private Investment in Public Equity (PIPEs) in both publicly traded and privately held enterprises. Geographically, its investments span Asia and Europe, with a distinct emphasis on the Italian mar (https://www.northdata.com/Tamburi+Investment+Partners+S·p·A·,+Milano,+IT/_c5666781114925056)
+- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 3 days ago · The Company provides services of investment banking and advisory in corporate finance transactions. The Company is also active in the investment activity, including acquisition of minority... (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)
+- Tamburi Investment Partners S.p.A., T1I:DUS profile - FT.com : 3 days ago · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://markets.ft.com/data/equities/tearsheet/profile?s=T1I:DUS)
+- Tamburi Investment Partners S.p.A. (TIP) Stock Price Today - WSJTamburi Investment Partners S.p.A. Stock (TIP) - Quote B : View the latest Tamburi Investment Partners S.p.A. (TIP) stock price, news, historical charts, analyst ratings and financial information from WSJ. Dec 31, 1991 · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial secto (https://www.wsj.com/market-data/quotes/IT/XMIL/TIP)
+- Tamburi Investment Partners S.p.A. Stock (TIP) - Quote Borsa ... : Dec 31, 1991 · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://www.marketscreener.com/quote/stock/TAMBURI-INVESTMENT-PARTNE-165255/)
 
 ## Recherche web : résultats et perspectives
 
-- Tamburi Investment Partners 2026 filings — annual reports ... : Jul 15, 2026 · All 178 regulatory filings released by Tamburi Investment Partners in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tamburi-investment-partners/2026/)
+- Tamburi Investment Partners 2025 filings — annual reports ... : All 166 regulatory filings released by Tamburi Investment Partners in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tamburi-investment-partners/2025/)
 - Tamburi Investment Partners SpA (TIP.MI) Annual Report : Nov 27, 2026 · Tamburi Investment Partners SpA (TIP.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/tip-mi/annual-report/)
 - Tamburi Investment Partners S.p.A. Reports Earnings Results ... : Mar 16, 2026 · Tamburi Investment Partners S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 2.65 million compared to EUR 1.09 million a year ago. Revenue was EUR 2.75 mi (https://www.marketscreener.com/news/tamburi-investment-partners-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-202-ce7e5ed8df8ff023)
-- Annual financial report 2025 Tamburi Investment Partners ... : This version has been prepared for convenience of use and does not contain the ESEF information as specified in the ESEF regulatory technical standards (Delegated Regulation (EU) 2019/815). (https://tipspa.it/en/bilancio/annual-financial-report-2025-tamburi-investment-partners-group/)
+- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 3 days ago · Tamburi Investment Partners S.p.A. (TIP:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)

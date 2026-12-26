@@ -1,6 +1,6 @@
 # Biotalys NV (BTLS.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 37
 - Devise : EUR
-- Capitalisation : 78,717,560
-- PER (prévu) : -5.972414
-- Cours / valeur comptable : 4.545932
+- Capitalisation : 76,808,712
+- PER (prévu) : -5.8275867
+- Cours / valeur comptable : 4.4356956
 - Marge nette : 0.0%
 - Marge opérationnelle : -5606.0%
 - ROE : -96.4%
@@ -48,16 +48,19 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -130.2% | -47.8% | -80.2% | -59.6% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-18
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- BIOTALYS Cours Action BTLS, Cotation Bourse Euronext ... : Le cours de l'action BIOTALYS BTLS sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-BTLS/)
-- Biotalys NV, BTLS:BRU profile - FT.com - Financial Times : 22 hours ago · Biotalys NV (BTLS:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BTLS:BRU)
-- Biotalys NV : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Biotalys NV Services d'appui à l'agriculture (Consommation non cyclique) - Performances sectorielles BTLS:EBR (https://www.zonebourse.com/cours/action/BIOTALYS-NV-124363415/secteur-valorisation/)
-- Biotalys NV (EBR:BTLS) Stock Price, Chart & NewsBiotalys NV, BTLS:BRU summary - FT.com - Financial TimesPioneering Preci : 8 hours ago · Get the latest Biotalys NV (EBR:BTLS) stock price quote with financials, statistics, dividends, charts, historical data and more. 22 hours ago · Latest Biotalys NV (BTLS:BRU) share price with interactive charts, historical prices, compa (https://stockanalysis.com/quote/ebr/BTLS/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

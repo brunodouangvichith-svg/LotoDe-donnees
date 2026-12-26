@@ -1,6 +1,6 @@
 # Fleury Michon SA (ALFLE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 2,982
 - Devise : EUR
-- Capitalisation : 92,118,272
-- PER (12 mois) : 6.2942777
-- PER (prévu) : 11.658423
-- Cours / valeur comptable : 0.4621017
+- Capitalisation : 94,112,176
+- PER (12 mois) : 6.4305177
+- PER (prévu) : 11.91077
+- Cours / valeur comptable : 0.4721039
 - Marge nette : 1.8%
 - Marge opérationnelle : 2.7%
 - ROE : 7.6%
 - Dette / capitaux propres (%) : 101.647
 - Liquidité générale : 1.324
-- Rendement du dividende (%) : 5.84
+- Rendement du dividende (%) : 5.72
 - Bêta : 0.322
 - Plus haut 52 sem. : 27.0
 - Plus bas 52 sem. : 21.1
@@ -56,24 +56,28 @@ Ratios calculés :
 | ROE | 6.7% | 23.7% | 6.5% | 1.6% |
 | Croissance du CA | 3.6% | -3.5% | 5.2% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Fleury Michon — Wikipédia : L'entreprise fabrique également des produits à destination de la restauration hors domicile et des établissements de santé. Elle détient des filiales spécialisées dans le Catering aérien international. (https://fr.wikipedia.org/wiki/Fleury_Michon)
 - Fleury Michon : territoire de marque et positionnement : Mar 19, 2026 · Le positionnement de Fleury Michon a deux limites : il oblige la marque à une cohérence totale entre son discours et toute sa gamme, et il la place en concurrence directe avec les marques de distributeurs sur le prix. (https://territoiredemarque.fr/territoire-de-marque-et-positionnement-de-fleury-michon/)
+- Fleury Michon (ALFLE) Peers & Similar Stocks Comparison  ADVFN : Fleury Michon (ALFLE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALFLE/peers-comparison)
 - Fleury Michon accentue la pression sur ses concurrents - LSA : Offensive sur ses coeurs de marché, innovante sur le snacking et le segment halal, l'entreprise garde aussi le cap de la santé. (https://www.lsa-conso.fr/fleury-michon-accentue-la-pression-sur-ses-concurrents,111535/)
-- Les résultats financiers de la Maison Fleury Michon  Fleury ... : Notre mission d’entreprise La Maison Fleury Michon a commencé à travailler sur la Responsabilité Sociétale d’Entreprise bien avant sa définition. La RSE, c’est avant tout l’envie de bien faire. (https://www.fleurymichon.fr/nos-resultats)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Fleury Michon : chiffre d'affaires ... : 21 hours ago · Retrouvez les comptes consolidés IFRS de Fleury Michon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fleury-michon-FR0000074759-comptes.html)
-- Informations Financières & Relation Investisseurs  Fleury Michon : Apr 8, 2025 · Découvrez toutes les informations financières, la relation investisseurs et la finance de Fleury Michon (https://www.fleurymichon.fr/informations-financieres-relation-investisseurs-finance)
-- Les résultats financiers de la Maison Fleury Michon  Fleury ... : Retrouvez les résultats de La Maison Fleury Michon, indicateurs financiers et extra financiers, modèle d’affaire, agenda, rapports et documents financiers (https://www.fleurymichon.fr/nos-resultats)
-- Résultats entreprise FLEURY MICHON, chiffre d'affaires (CA ... : Consultez les données financières de FLEURY MICHON ALFLE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALFLE/)
+- Les résultats financiers de la Maison Fleury Michon  Fleury Michon : Informations Fleury Michon déposées auprès de l'AMF · 8 avril 2026 : communiqués des résultats annuels 2025 · 28 avril 2026 : rapport annuel 2025 · 9 juin 2026 : Assemblée générale des actionnaires · 10… 
+- Communiqués de presse  Fleury Michon : Résultats annuels 2025 : April 8, 2026 - Le chiffre d’affaires consolidé 2025 du Groupe s’établit à 836,4 M€, en augmentation de 3,6% par rapport à 2024 avec ses trois… 
+- Fleury Michon : Résultats annuels 2025 – Company Announcement - FT.com : April 8, 2026 - Le chiffre d’affaires consolidé 2025 du Groupe s’établit à 836,4 M€, en augmentation de 3,6% par rapport à 2024 avec ses trois… 
+- Fleury Michon : Résultats annuels 2025 : April 8, 2026 - Le chiffre d’affaires consolidé 2025 du Groupe s’établit à 836,4 M€, en augmentation de 3,6% par rapport à 2024 avec ses trois… 

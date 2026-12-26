@@ -1,6 +1,6 @@
 # Klépierre SA (LI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 1,034
 - Devise : EUR
-- Capitalisation : 11,313,356,800
-- PER (12 mois) : 8.190871
-- PER (prévu) : 13.531113
-- Cours / valeur comptable : 1.1953493
+- Capitalisation : 11,496,755,200
+- PER (12 mois) : 8.323651
+- PER (prévu) : 13.750462
+- Cours / valeur comptable : 1.2147269
 - Marge nette : 78.1%
 - Marge opérationnelle : 64.8%
 - ROE : 13.7%
 - Dette / capitaux propres (%) : 68.996
 - Liquidité générale : 0.303
-- Rendement du dividende (%) : 4.88
+- Rendement du dividende (%) : 4.74
 - Bêta : 0.831
 - Plus haut 52 sem. : 40.38
 - Plus bas 52 sem. : 30.86
@@ -52,24 +52,24 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 13.9% | 12.8% | 2.4% | 5.0% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-24
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
-- 2026-12-22 · Zacks · NVS or RHHBY: Which Is the Better Value Stock Right Now?
-- 2026-12-21 · 24/7 Wall St. · The Drug He Was Counting On Stalls in Its Final Trial, Leaving Him on a $90,000-a-Year Injection. Medicare Caps What He Pays if He Takes It at Home, but Not at 
-- 2026-12-21 · BioPharma Dive · Novartis immune drug inherited in buyout deal stumbles in latest key test
-- 2026-12-21 · Stocktwits · NVS Stock Slips On Latest Pipeline Setback: Ianalumab Misses Goal In First-Line Blood Disorder Trial
+- 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
+- 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
+- 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
+- 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
+- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Klépierre — Wikipédia : Klépierre est une entreprise spécialisée dans les centres commerciaux, avec un portefeuille évalué à 19,9 milliards d’euros fin 2024 3. Elle a pour principaux actionnaires en 2024, Simon Property Group et APG, fonds de pension basé aux Pays-Bas 4. Kl (https://fr.wikipedia.org/wiki/Klépierre)
-- Klepierre (LI) Comparaison des Concurrents Déclarés ... : Klepierre (LI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/klepierre-LI/concurrents)
-- Klépierre SA (KLPEF) Stock Competitors & Similar Stocks ...Les marques concurrente de KLEPIERREKlépierre — WikipédiaKlep : Klépierre SA (KLPEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. La marque KLEPIERRE, fondée en 1990 (France), a 9 marques sœurs et 197 marques concurrente (https://seekingalpha.com/symbol/KLPEF/peers/comparison)
-- Les marques concurrente de KLEPIERRE : La marque KLEPIERRE, fondée en 1990 (France), a 9 marques sœurs et 197 marques concurrentes. KLEPIERRE est une marque de la société Klépierre, cotée à la bourse de Paris. Son code de société cotée dit ISIN est FR0000121964. Le secteur de KLEPIERRE es (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-klepierre-20208909200-fr0000121964/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Publications – Klépierre : Oct 21, 2026 · Conformément à l’article L232-6 du Code de commerce, Klépierre publie ici ses informations comptables relatives à la déclaration pays par pays (Country-by-country report). (https://www.klepierre.com/finance/publications)
-- Résultats annuels 2025 - Klépierre : Feb 19, 2026 · Klépierre publiera les documents relatifs à ses résultats annuels 2025 le jeudi 19 février 2026, après-bourse. (https://www.klepierre.com/finance/resultats-annuels-2025)
-- Résultats entreprise KLEPIERRE, chiffre d'affaires (CA) et ... : Consultez les données financières de KLEPIERRE LI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPLI/)
-- Comptes et résultats Klepierre : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Klepierre : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/klepierre-FR0000121964-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

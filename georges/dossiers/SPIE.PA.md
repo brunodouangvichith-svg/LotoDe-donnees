@@ -1,6 +1,6 @@
 # SPIE SA (SPIE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 54,673
 - Devise : EUR
-- Capitalisation : 8,518,750,720
-- PER (12 mois) : 27.30337
-- PER (prévu) : 14.000881
-- Cours / valeur comptable : 3.944165
+- Capitalisation : 8,620,414,976
+- PER (12 mois) : 27.629213
+- PER (prévu) : 14.167971
+- Cours / valeur comptable : 3.9912353
 - Marge nette : 2.8%
 - Marge opérationnelle : 6.7%
 - ROE : 15.1%
 - Dette / capitaux propres (%) : 171.216
 - Liquidité générale : 0.774
-- Rendement du dividende (%) : 2.31
+- Rendement du dividende (%) : 2.24
 - Bêta : 0.758
 - Plus haut 52 sem. : 53.45
 - Plus bas 52 sem. : 40.1
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 8.2% | 13.2% | 12.2% | 8.0% |
 | Croissance du CA | 4.8% | 13.7% | 7.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-19 · Simply Wall St. · 4% Undervalued SPIE (ENXTPA:SPIE) As ENPROM Deal Tests Its Fair Value Story
@@ -67,7 +73,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SPIE Competitors: Complete List & Market Landscape : The complete competitive landscape for SPIE, including VINCI Energies, Apleona, Bilfinger, Eiffage, Dalkia, ENGIE Solutions, and Equans. (https://www.distillintelligence.com/competitors/spie)
+- Concurrents de SPIE - FranceEnvironnement : Saipem est une entreprise d'ingénierie et de construction spécialisée dans les projets énergétiques complexes onshore et offshore, couvrant les secteurs pétrolier, gazier et des énergies renouvelables. (https://www.franceenvironnement.com/entreprise/spie--cergy-pontoise-cdx-400127371/concurrents)
+- Profil & chiffres-clés  SPIE : Une connaissance fine et de longue date des métiers de ses clients tout d’abord : SPIE intervient dans tous les secteurs de l’économie, de l’industrie à la santé en passant par les transports, les infrastructures d’énergie et de télécommunications, o (https://www.spie.com/fr/journalistes/profil-chiffres-cles)
+- Spie (SPIE) Comparaison des Concurrents Déclarés Publiquement ... : Quelles sociétés sont les principaux concurrents de Spie (SPIE) ? Les principaux concurrents de Spie (SPIE) sont Comcast Corporation, Siemens Aktiengesellschaft et Vinci SA. (https://fr.advfn.com/bourses/EURONEXT/spie-SPIE/concurrents)
 
 ## Recherche web : résultats et perspectives
 

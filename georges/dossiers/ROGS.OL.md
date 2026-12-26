@@ -1,6 +1,6 @@
 # Rogaland Sparebank (ROGS.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 155
 - Devise : NOK
-- Capitalisation : 3,484,847,360
-- PER (12 mois) : 11.880409
-- PER (prévu) : 13.170519
-- Cours / valeur comptable : 0.78343475
+- Capitalisation : 3,461,768,960
+- PER (12 mois) : 11.811024
+- PER (prévu) : 13.140605
+- Cours / valeur comptable : 0.77824646
 - Marge nette : 49.4%
 - Marge opérationnelle : 58.6%
 - ROE : 10.8%
@@ -45,24 +45,30 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | 10.5% | 10.7% | 9.1% | 7.8% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Résultat net | 84 | 209 | 101 | 89 |
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
+- 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
 - 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
-- 2026-12-17 · Simply Wall St. · What Investors Got Wrong About Mayr-Melnhof Karton (WBAG:MMK) Before The Drop
-- 2026-12-17 · Investing.com · Aubay shares soar 40% as CGI agrees to 1 billion euro all-cash takeover
 
 ## Recherche web : secteur et parts de marché
 
-- Top Rogaland Sparebank Alternatives, Competitors - CB Insights : Explore Rogaland Sparebank's alternatives and competitors. Lansforsakringar is a company that provides banking and insurance services within the financial sector. The company offers personal and corporate banking solutions and insurance plans for hom (https://www.cbinsights.com/company/sandnes-sparebank/alternatives-competitors)
+- Top Rogaland Sparebank Alternatives, Competitors - CB Insights : Rogaland Sparebank 's top competitors include Flekkefjord Sparebank, Grong Sparebank, and MelhusBanken. Flekkefjord Sparebank engages as a savings bank operating within the financial services sector. The bank provides personal and business banking se (https://www.cbinsights.com/company/sandnes-sparebank/alternatives-competitors)
+- Rogaland Sparebank Research & Ratings  ROGS  Barron's : 3 days ago · Rogaland Sparebank provides banking and financial services. It operates through the following segments: Retail Market, Corporate Market, and Estate Agency. The Retail Market segment offers... (https://www.barrons.com/market-data/stocks/rogs/research-ratings?countrycode=no)
+- Rogaland Sparebank Q3 2026 report and dividend  exday.no : Nov 5, 2026 · The Q3 2026 report from Rogaland Sparebank (ROGS) in short: the results, the dividend and the dividend plan, from the company's notice to Oslo Børs. (https://exday.no/en/stocks/ROGS/reports/)
 - Rogaland Sparebank Boligkreditt AS (0FWN) Comparaison des ... : Rogaland Sparebank Boligkreditt AS (0FWN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0FWN/concurrents)
-- Rogaland Sparebank : Rogaland Sparebank is a well-established local savings bank in the county of Rogaland in South-West Norway. The bank benefits from being a member of the Eika Alliance, including the ability to offer a broad range of financial services, economies of s (https://scoperatings-web-backend.scoperatings.com/api/document/73bc0ee8-7e6a-4814-a339-02d85f22c414)
-- Rogaland Sparebank Research & Ratings  ROGS  Barron's : Rogaland Sparebank research and ratings by Barron's. View ROGS revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/rogs/research-ratings?countrycode=no)
 
 ## Recherche web : résultats et perspectives
 
 - Rogaland Sparebank 2026 filings — annual reports ... : All 159 regulatory filings released by Rogaland Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sandnes-sparebank/2026/)
-- ROGALAND SPAREBANK Financial Summary  Norway  Key Ratios ... : ROGALAND SPAREBANK (Norway) financial summary: P/E ratio, market cap, revenue, margins, ROE and key metrics. Quarterly data from ESEF regulatory filings. (https://atlantisdatasolutions.com/europe/rogaland-sparebank/summary)
-- Rogaland Sparebank (ROGS) Chiffre d'affaires - Investing.com : Mar 16, 2025 · Le chiffre d'affaires de Rogaland Sparebank pour les douze derniers mois est de 950,4 millions. Consulter tendances, graphiques du Chiffre d'affaires de Rogaland Sparebank et plus. (https://fr.investing.com/pro/XOSL:ROGS/explorer/total_rev)
-- Rogaland Sparebank (ROGS.OL) - Revenus (Chiffre d'Affaires) : Revenus pour Rogaland Sparebank (ROGS.OL) Revenus en 2026 (TTM): 90.43 Millions d'euros Selon les derniers rapports financiers de Rogaland Sparebank, les revenus actuels de l'entreprise (TTM ) sont de 96.55 Millions d'euros. En 2024, l'entreprise a r (https://companiesmarketcap.com/fr/rogaland-sparebank/revenu/)
+- Rogaland Sparebank 2025 filings — annual reports ... : All 121 regulatory filings released by Rogaland Sparebank in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sandnes-sparebank/2025/)
+- Rogaland Sparebank (OSL:ROGS) Revenue - Stock Analysis : Dec 18, 2026 · Current and historical revenue information for Rogaland Sparebank (OSL:ROGS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ROGS/revenue/)
+- Rogaland Sparebank Q3 2026 report and dividend  exday.no : Nov 5, 2026 · The Q3 2026 report from Rogaland Sparebank (ROGS) in short: the results, the dividend and the dividend plan, from the company's notice to Oslo Børs. (https://exday.no/en/stocks/ROGS/reports/)

@@ -1,6 +1,6 @@
 # Proximus PLC (PROX.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 12,790
 - Devise : EUR
-- Capitalisation : 2,246,935,040
-- PER (12 mois) : 5.99569
-- PER (prévu) : 7.273735
-- Cours / valeur comptable : 0.55648905
+- Capitalisation : 2,290,549,248
+- PER (12 mois) : 6.112069
+- PER (prévu) : 7.414922
+- Cours / valeur comptable : 0.5672908
 - Marge nette : 6.1%
 - Marge opérationnelle : 9.2%
 - ROE : 8.0%
 - Dette / capitaux propres (%) : 111.815
 - Liquidité générale : 0.757
-- Rendement du dividende (%) : 8.98
+- Rendement du dividende (%) : 8.46
 - Bêta : 0.458
 - Plus haut 52 sem. : 8.545
 - Plus bas 52 sem. : 5.46
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 8.8% | 10.4% | 10.8% | 13.6% |
 | Croissance du CA | -2.0% | 6.4% | 2.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 1,537 | 1,520 | 1,510 | 1,347 |
+| Résultat opérationnel | 152 | 234 | 191 | -12 |
+| Résultat net | 96 | 154 | 124 | 0 |
+| Croissance du CA sur un an | -0.8% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-15 · Simply Wall St. · Proximus (ENXTBR:PROX) Stock May Trade At A Discount As Fiber Costs Loom
@@ -67,14 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Top 10 Alternatives et concurrents de Proximus PLC : Basé sur les données d'évaluation de G2, Proximus PLC est le plus couramment utilisé dans des industries comme Services de conseil Genesys, Services de conseil UKG, Fournisseurs de conseil en cloud. (https://www.g2.com/fr/products/proximus-plc/competitors/alternatives)
 - Analyse & Aperçu des parts de marché de Proximus  Similarweb : Voir les performances de Proximus en décembre 2025, analyser l'état des actions et la situation financière de Proximus, découvrir les principaux concurrents de Proximus, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/proximus.be/)
-- Proximus PLC (BGAOF) Stock Competitors & Similar Stocks ...Proximus SWOT Analysis 2026: Strengths, Risks and RivalsMeill : Proximus PLC (BGAOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Proximus SWOT analysis 2026: strengths, weaknesses, opportunities, threats and key rivals, (https://seekingalpha.com/symbol/BGAOF/peers/comparison)
-- Proximus SWOT Analysis 2026: Strengths, Risks and Rivals : Proximus SWOT analysis 2026: strengths, weaknesses, opportunities, threats and key rivals, with a free summary and full Premium report. (https://www.platformexecutive.com/swot_analysis/proximus/)
-- Meilleures alternatives et concurrents de 10 Proximus PLC ... : Les meilleures alternatives à Proximus PLC sont AccentureetCapgemini ServicesetDXC Technology Services. Trouvez des applications gratuites et payantes de premier plan similaires à Proximus PLC pour vos besoins en Services de conseil Genesys. Lisez le (https://www.g2.com/fr/products/proximus-plc/competitors/alternatives)
+- Concurrents de proximus.be - Top sites comme proximus.be ... : Les 10 sites les plus performants comme proximus.be en juillet 2026 sont classés par leur affinité avec proximus.be en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/proximus.be/competitors/)
+- Annual reports  Proximus Group : Proximus Group website Report of the auditor on the consolidated financial statements (208 KB) (https://www.proximus.com/investors/annual-reports.html)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels  Groupe Proximus : Site du Groupe Proximus (https://www.proximus.com/fr/investors/annual-reports.html)
-- Résultats trimestriels  Groupe Proximus : Site du Groupe Proximus Résultats Q3 2026 Conference call & webcast le vendredi 30 octobre 2026 à 14h00 Bruxelles – 13h00 Londres – 08h00 New York. (https://www.proximus.com/fr/investors/reports-and-results.html)
+- Résultats trimestriels  Groupe Proximus : Résultats Q3 2026 Conference call & webcast le vendredi 30 octobre 2026 à 14h00 Bruxelles – 13h00 Londres – 08h00 New York. (https://www.proximus.com/fr/investors/reports-and-results.html)
 - Comptes et résultats Proximus : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Proximus : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/proximus-BE0003810273-comptes.html)
-- Résultats entreprise PROXIMUS, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-PROX/)
+- Résultats entreprise PROXIMUS, chiffre d'affaires (CA) et ... : Consultez les données financières de PROXIMUS PROX Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-PROX/)
+- Résultats entreprise PROXIMUS, chiffre d'affaires (CA) et ... : Consultez les données financières de PROXIMUS BX7 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTBX7/)

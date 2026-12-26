@@ -1,6 +1,6 @@
 # Laurent-Perrier S.A. (LPE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 406
 - Devise : EUR
-- Capitalisation : 461,438,272
-- PER (12 mois) : 9.537366
-- PER (prévu) : 9.117797
-- Cours / valeur comptable : 0.6907276
+- Capitalisation : 459,142,560
+- PER (12 mois) : 9.852217
+- PER (prévu) : 9.072434
+- Cours / valeur comptable : 0.68729115
 - Marge nette : 15.4%
 - Marge opérationnelle : 23.5%
 - ROE : 7.2%
 - Dette / capitaux propres (%) : 40.42
 - Liquidité générale : 5.756
-- Rendement du dividende (%) : 2.69
+- Rendement du dividende (%) : 2.63
 - Bêta : 0.162
 - Plus haut 52 sem. : 94.8
 - Plus bas 52 sem. : 73.6
@@ -57,20 +57,21 @@ Ratios calculés :
 | ROE | 7.4% | 7.6% | 10.6% | 10.7% |
 | Croissance du CA | 3.2% | -5.8% | 1.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Laurent Perrier (LPE) Comparaison des Concurrents Déclarés ... : Laurent Perrier (LPE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/laurent-perrier-LPE/concurrents)
 - Top Laurent perrier Competitors and Alternatives  Craft.co : Laurent perrier's main competitors include Pernod Ricard, Brown-Forman, Mey and Grover Zampa. Compare Laurent perrier to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/laurent-perrier/competitors)
-- Analyse comparative pour Laurent Perrier. Comparez la ... : Comprenez rapidement comment les performances financières de Laurent Perrier se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la performance du cours de l'action, la rotation des stocks et (https://fr.investing.com/pro/ENXTPA:LPE/compare/ENXTPA:RCODB:MUTENXTPA:RIMTSE:SFCBIT:CPR)
-- Laurent-Perrier : secteur d’activité, comparables et ...Société LAURENT-PERRIER : Chiffre d'affaires, statuts ...Laurent : Laurent-Perrier et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Laurent-Perrier évolue au sein du secteur Boissons. Cette page permet de comparer la performance boursière de l’action av (https://www.abcbourse.com/marches/secteur/LPEp)
+- Laurent Perrier (LPE) Comparaison des Concurrents Déclarés ... : Laurent Perrier (LPE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/laurent-perrier-LPE/concurrents)
+- Laurent-Perrier : secteur d’activité, comparables et ...Analyse comparative pour Laurent Perrier. Comparez la ...Laurent : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comprenez rapidement comment les performances financières de (https://www.abcbourse.com/marches/secteur/LPEp)
+- Analyse comparative pour Laurent Perrier. Comparez la ... : Comprenez rapidement comment les performances financières de Laurent Perrier se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/ENXTPA:LPE/compare/ENXTPA:RCODB:MUTENXTPA:RIMTSE:SFCBIT:CPR)
 
 ## Recherche web : résultats et perspectives
 
-- Laurent-Perrier - Group annual report 2025-2026 : Laurent-Perrier, a pioneer and innovator in Champagne, presents its 2025-2026 annual report. (https://rapportannuel.finance-groupelp.com/en/)
-- Laurent-Perrier : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Laurent-Perrier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/laurent-perrier-FR0006864484-comptes.html)
-- Site financier du Groupe Laurent-Perrier : Toute l'actualité, les communiqués financiers et le cours de l'action Laurent-Perrier. (https://www.finance-groupelp.com/)
-- Laurent-Perrier - L'année 2025 - 2026 - Rapport Annuel 2025 ... : Dans un contexte de marché 2025-2026 complexe et volatil, marqué par un léger recul des volumes expédiés, Laurent-Perrier a gagné de la part de marché, avec une progression de son chiffre d'affaires et un maintien de la valorisation de ses Cuvées. (https://rapportannuel.finance-groupelp.com/fr/annee-2025-2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

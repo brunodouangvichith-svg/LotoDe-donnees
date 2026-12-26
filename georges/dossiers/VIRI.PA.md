@@ -1,6 +1,6 @@
 # Viridien Société anonyme (VIRI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,000
 - Devise : EUR
-- Capitalisation : 797,032,576
-- PER (12 mois) : 245.33334
-- PER (prévu) : 9.115813
-- Cours / valeur comptable : 0.81407785
+- Capitalisation : 831,053,440
+- PER (12 mois) : 255.77779
+- PER (prévu) : 9.503896
+- Cours / valeur comptable : 0.8487351
 - Marge nette : 0.5%
 - Marge opérationnelle : 11.3%
 - ROE : 0.4%
@@ -57,6 +57,17 @@ Ratios calculés :
 | ROE | 6.3% | 4.6% | 1.3% | 4.2% |
 | Croissance du CA | -11.6% | 12.6% | 16.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 236 | 336 | 200 | 312 |
+| Résultat opérationnel | 13 | 1 | 20 | 85 |
+| Résultat net | -10 | -28 | -9 | 53 |
+| Croissance du CA sur un an | -11.5% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-14 · IntelliNews · Ghana signs exploration data deal with France’s Viridien to attract oil investors
@@ -67,8 +78,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Viridien  Similarweb : Voir les performances de Viridien en août 2026, analyser l'état des actions et la situation financière de Viridien, découvrir les principaux concurrents de Viridien, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/viridiengroup.com/)
+- Viridien: an Advanced Technology, Digital and Earth Data company : Dec 4, 2015 · Viridien is an advanced technology, digital and Earth data company that pushes the boundaries of science for a more prosperous and sustainable future. (https://www.viridiengroup.com/)
+- Viridien (VIRI) Comparaison des Concurrents Déclarés ... : Viridien (VIRI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/viridien-VIRI/concurrents)
+- Viridien SA, VIRI:PAR profile - FT.com - Financial Times : 2 days ago · Viridien SA (VIRI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VIRI:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Viridien: Résultats et Présentations : Accédez à tous les rapports financiers trimestriels et résultats annuels de Viridien. (https://www.viridiengroup.com/fr/investors/results-publications)
+- Viridien: Results & Publications : Below you will find the group’s quarterly and annual results and presentations. Viridien is a global technology and digital leader. Download our Corporate Presentation for a global view of our strategy and unique portfolio. Access all of Viridien’s Q (https://www.viridiengroup.com/investors/results-publications)
+- Viridien : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés U.S. GAAP de Viridien : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/viridien-FR001400PVN6-comptes.html)
+- Résultats entreprise VIRIDIEN, chiffre d'affaires (CA) et ... : Consultez les données financières de VIRIDIEN VIRI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVIRI/)

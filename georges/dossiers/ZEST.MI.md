@@ -1,6 +1,6 @@
 # Zest S.p.A. (ZEST.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 57
 - Devise : EUR
-- Capitalisation : 20,293,336
-- PER (prévu) : -12.812499
-- Cours / valeur comptable : 0.47897196
+- Capitalisation : 20,194,344
+- PER (prévu) : -12.749999
+- Cours / valeur comptable : 0.47663552
 - Marge nette : -25.4%
 - Marge opérationnelle : -20.4%
 - ROE : -5.7%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : -0.276
 - Plus haut 52 sem. : 0.151
-- Plus bas 52 sem. : 0.102
+- Plus bas 52 sem. : 0.0998
 
 ## Activité (Yahoo Finance)
 
@@ -51,6 +51,10 @@ Ratios calculés :
 |---|---|---|---|---|
 | ROE | -2.5% | n/d | -9.4% | -6.9% |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -61,4 +65,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société ZEST (813901816) : Chiffre d'affaires, statuts ... : Jun 22, 2022 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/zest-813901816)
+- Société ZEST (505294157) : Chiffre d'affaires, statuts ... : Aug 18, 2026 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/zest-505294157)
+- Zest réduit sa dette et ses coûts sur neuf mois ; chiffre d ... : Nov 12, 2026 · Par rapport au plan industriel approuvé le 3 mars 2025, Zest a constaté un ralentissement du chiffre d’affaires de la société mère et de ses principales filiales. (https://www.zonebourse.com/actualite-bourse/zest-reduit-sa-dette-et-ses-couts-sur-neuf-mois-chiffre-da-affaires-en-baisse-de-13--ce785ed8d88afe20)
+- Zest S.p.A. (DM) Chiffre d'affaires - Investing.com : Jun 22, 2025 · Le minimum en termes de chiffre d'affaires pour Zest sur les 5 dernières années a été atteint en décembre 2020 à 2,612 millions. La performance de Zest en termes de chiffre d'affaires... (https://fr.investing.com/pro/XMIL:DM/explorer/total_rev)

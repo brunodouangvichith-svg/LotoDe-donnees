@@ -1,6 +1,6 @@
 # Colruyt Group N.V. (COLR.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 30,000
 - Devise : EUR
-- Capitalisation : 4,368,395,264
-- PER (12 mois) : 13.121429
-- PER (prévu) : 12.882775
-- Cours / valeur comptable : 1.3439661
+- Capitalisation : 4,430,222,848
+- PER (12 mois) : 11.980707
+- PER (prévu) : 13.480219
+- Cours / valeur comptable : 1.346001
 - Marge nette : 3.3%
 - Marge opérationnelle : 4.7%
 - ROE : 11.7%
 - Dette / capitaux propres (%) : 24.352
 - Liquidité générale : 0.904
-- Rendement du dividende (%) : 3.77
+- Rendement du dividende (%) : 3.7
 - Bêta : 0.296
 - Plus haut 52 sem. : 39.86
 - Plus bas 52 sem. : 30.1
@@ -57,24 +57,30 @@ Ratios calculés :
 | ROE | 9.3% | 10.6% | 33.1% | 8.0% |
 | Croissance du CA | 3.1% | -5.5% | 11.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-06-15
+
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
+- 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
+- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
 - 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
-- 2026-12-21 · Zacks · Can Lithium Americas Capitalize on America's Lithium Opportunity?
-- 2026-12-20 · Simply Wall St. · What Denka (TSE:4061)'s New Sales Unit Means For Shareholders
-- 2026-12-20 · Simply Wall St. · 3 Utility Stocks for Germany’s Power Gap Including Uniper Stock
 
 ## Recherche web : secteur et parts de marché
 
 - Colruyt Group NV (PK) (CUYTF) Comparaison des Concurrents ... : Nov 15, 2026 · Colruyt Group NV (PK) (CUYTF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/CUYTF/concurrents)
-- Key figures  Colruyt Group : Mar 31, 2026 · Introduction to Colruyt Group and key figures Discover more about Colruyt Group in the general presentation for investors: view pdf Discover Colruyt Group in a few figures (status on 31 March 2026). (https://www.colruytgroup.com/en/investor-relations/key-figures)
 - Top Colruyt Group Competitors and Alternatives  Craft.co : Colruyt Group's main competitors include Rallye, Coop Group, B&M European Value Retail and DIA (Distribuidora Internacional de Alimentacion). Compare Colruyt Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/colruyt/competitors)
-- Analyse Colruyt Group de la part de marché pour juillet 2025 : Consultez les performances de Colruyt Group pendant juillet 2025, analysez l'état des actions Colruyt Group et la situation financière, découvrez les principaux concurrents de Colruyt Group, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/colruytgroup.com/)
+- Key figures  Colruyt Group : Mar 31, 2026 · Discover Colruyt Group in a few key figures. (https://www.colruytgroup.com/en/investor-relations/key-figures)
+- Chiffres clés  Colruyt Group : Mar 31, 2026 · Combien de magasins possède Colruyt Group ? Combien de collaborateurs y travaillent ? À combien s'élève le chiffre d'affaires ? Voici nos chiffres clés. (https://www.colruytgroup.com/fr/investor-relations/chiffres-cles)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Colruyt Group : Jul 31, 2025 · Colruyt Group's annual reports of the last ten financial years. (https://www.colruytgroup.com/en/investor-relations/annual-reports)
-- Comptes et résultats Colruyt : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Colruyt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/colruyt-BE0974256852-comptes.html)
-- Colruyt Group N.V. publie ses résultats annuels pour l ... : Jun 18, 2025 · Colruyt Group N.V. a publié ses résultats financiers pour l'exercice annuel clos le 31 mars 2025. Sur l'ensemble de l'année, le groupe a enregistré un chiffre d'affaires de 10 963,4 millions d ... (https://www.zonebourse.com/cours/action/COLRUYT-GROUP-NV-5976/actualite/Colruyt-Group-N-V-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-mars-2025-50268827/)
-- Colruyt Group N.V. publie ses résultats annuels pour l ... : Jun 17, 2026 · Colruyt Group N.V. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 mars 2026. Sur la période, la société a enregistré un chiffre d'affaires de 10 568 millions ... (https://www.zonebourse.com/actualite-bourse/colruyt-group-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-mars-2026-ce7f5edadc8df224)
+- Rapports annuels - Colruyt Group : Jul 31, 2021 · Rapports annuels Vous trouverez ci-dessous nos rapports annuels des dix derniers exercices. Vous pouvez les consulter en format pdf. (https://www.colruytgroup.com/fr/investor-relations/rapports-annuels)
+- Annual reports - Colruyt Group : Colruyt Group's annual reports of the last ten financial years. (https://www.colruytgroup.com/en/investor-relations/annual-reports)
+- Colruyt : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Colruyt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/colruyt-BE0974256852-comptes.html)
+- Colruyt Group (0400.378.485) : Chiffre d'affaires & dirigeants : Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour des application (https://www.pappers.be/fr/company/colruyt-group-0400378485)

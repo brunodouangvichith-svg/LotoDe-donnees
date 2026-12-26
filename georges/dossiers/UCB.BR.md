@@ -1,6 +1,6 @@
 # UCB SA (UCB.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Belgium
 - Effectif : 9,000
 - Devise : EUR
-- Capitalisation : 56,016,662,528
-- PER (12 mois) : 25.954063
-- PER (prévu) : 18.349506
-- Cours / valeur comptable : 4.8066225
+- Capitalisation : 57,008,111,616
+- PER (12 mois) : 26.413427
+- PER (prévu) : 18.738634
+- Cours / valeur comptable : 4.8916955
 - Marge nette : 25.7%
 - Marge opérationnelle : 29.5%
 - ROE : 20.6%
 - Dette / capitaux propres (%) : 30.788
 - Liquidité générale : 1.203
-- Rendement du dividende (%) : 0.5
+- Rendement du dividende (%) : 0.48
 - Bêta : 0.095
 - Plus haut 52 sem. : 313.0
 - Plus bas 52 sem. : 197.45
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 14.3% | 10.6% | 3.8% | 4.6% |
 | Croissance du CA | 25.8% | 17.1% | -4.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-12-11 · Zacks · UCB (UCBJY) Upgraded to Strong Buy: What Does It Mean for the Stock?
@@ -67,11 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- UCB SA (UNC) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · UCB SA (UNC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/UNC/concurrents)
+- UCB SA Peers & Key Competitors - GlobalData : Discover information and data insights on UCB SA's key competitors and market peers. (https://www.globaldata.com/company-profile/ucb-sa/competitors/)
+- UCB SA : Performances sectorielles - Biopharmacies : Comparaison sectorielle UCB SA Biopharmacies (Santé) - Performances sectorielles UCBJY: (https://www.zonebourse.com/cours/action/UCB-SA-120792535/secteur/)
+- UCB SA : Comparaison sectorielle par Notation Surperformance© : Jul 29, 2026 · Comparaison sectorielle UCB SA Biopharmacies (Santé) - Performances sectorielles UCBJY: (https://www.zonebourse.com/cours/action/UCB-SA-120792535/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats entreprise UCB, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de UCB UCB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-UCB/)
-- Performance - UCB : UCB is committed to aligning with the Task Force on Climate-related Financial Disclosures (TCFD), an initiative created by the Financial Stability Board. Please find our disclosures as of December 31st, 2022 here. (https://www.ucb.com/investors/performance)
-- Comptes et résultats UCB : chiffre d'affaires, résultat net ... : 1 day ago · Retrouvez les comptes consolidés IFRS d'UCB : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ucb-BE0003739530-comptes.html)
+- Comptes et résultats UCB : chiffre d'affaires, résultat net ... : 5 days ago · Retrouvez les comptes consolidés IFRS d'UCB : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ucb-BE0003739530-comptes.html)
 - UCB SA publie ses résultats annuels pour l'exercice clos le ... : Feb 27, 2026 · UCB SA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 7,388 millions d'euros contre... (https://www.zonebourse.com/actualite-bourse/ucb-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdedb8ef22d)
+- UCB Annual Report 2025 - Rapport financier annuel… (FR) : Feb 26, 2026 · La solidité de nos résultats en 2025 s'est traduite par des perspectives financières pour 2026 prévoyant, à taux de change constants, une croissance du chiffre d'affaires à un chiffre élevé, voire à deux chiffres. (https://financialfilings.com/filings/ucb/annual-report/2026/42931641/)

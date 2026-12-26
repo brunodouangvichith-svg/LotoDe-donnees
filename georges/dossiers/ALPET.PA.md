@@ -1,6 +1,6 @@
 # Pet Service Holding N.V. (ALPET.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Internet Retail
 - Pays : Netherlands
 - Devise : EUR
-- Capitalisation : 12,172,384
-- PER (prévu) : -100.0
+- Capitalisation : 11,198,593
+- PER (prévu) : -7.0769234
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Rendement du dividende (%) : 0.0
@@ -50,20 +50,24 @@ Ratios calculés :
 | ROE | -1337.4% | 8.6% | -109.1% | -60.4% |
 | Croissance du CA | 6.8% | 953.3% | -34.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Petservice Holding : Pet Service Holding N.V. bundelt groothandel voor dierenartsen, webshops en de BudgetPets-winkels in één groep. Genoteerd aan Euronext Growth Parijs. (https://petserviceholding.com/)
-- PET SERVICE  NL0015001HZ9  Euronext exchange Live quotes : 4 days ago · Pet Service Holding annonce une nouvelle date pour la publication de son activité du troisième tr... (https://live.euronext.com/nl/product/equities/NL0015001HZ9-XMLI)
-- Pet Service Holding NV lists on Euronext Growth : Jul 28, 2025 · Pet Service Holding is the only listed company on Euronext Growth in Europe fully dedicated to pet health and well-being. With a strong, integrated model including veterinary pharmacies, wholesalers, online shops, and digital platforms (https://www.euronext.com/en/about/media/euronext-press-releases/pet-service-holding-nv-lists-euronext-growth)
-- Pet Service Holding renforce sa position sur le marché des ... : Pet Service Holding NV est un acteur de premier plan dans le domaine des soins aux animaux aux Pays-Bas. Nous visons à nous distinguer sur ce marché concurrentiel en rassemblant une large gamme de services et en tirant parti de notre expérience et de (https://petserviceholding.com/fr/pet-service-holding-strengthens-position-in-pet-market-with-acquisition-petlux-nl)
+- Pet Service Holding N.V. reports +15% revenue growth in the ... : May 18, 2026 · Pet Service Holding NV is a leading player in the pet care sector in the Netherlands. The company distinguishes itself in this competitive market by bringing together a broad range of... (https://finance.yahoo.com/markets/stocks/articles/pet-holding-n-v-reports-053000282.html?fr=sycsrp_catchall)
+- Pet Service Holding N.V. : Comparaison sectorielle par ... : Principaux concurrents ... Détaillants d'animaux domestiques et de fournitures pour animaux (https://www.zonebourse.com/cours/action/PET-SERVICE-HOLDING-N-V-156737114/secteur-notations/)
+- Pet Service Holding Provides Q3 2026 Business Update and Outlook : Dec 2, 2026 · In July 2026, Pet Service Holding acquired the business operations of RHR Concepts B.V. The transaction included a substantial inventory of cat trees and related products, acquired for €325,000. (https://finance.yahoo.com/markets/stocks/articles/pet-holding-provides-q3-2026-164500745.html?fr=sycsrp_catchall)
+- Relations avec les investisseurs - petserviceholding.com : Dans un marché dynamique, nous avons une nouvelle fois réalisé une croissance du chiffre d’affaires, élargi nos activités grâce à l’acquisition de Petlux et développé de nouveaux piliers de croissance, notamment BudgetPets et le partenariat avec Figo (https://petserviceholding.com/fr/relations-avec-les-investisseurs)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Pet Service : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Pet Service : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/pet-service-NL0015001HZ9-comptes.html)
 - Chiffre d'affaires et résultat Pet Service Holding, comptes ... : Consultez les comptes détaillés de la société Pet Service Holding. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/pet-service-holding-NL0015001HZ9,FR.html)
-- Pet Service Holding annonce des résultats semestriels 2026 en ... : Oct 30, 2026 · Pet Service Holding a généré un chiffre d’affaires de 7,4 M€ au cours des six premiers mois de 2026. Les ventes de marchandises ont augmenté de 7,4%. La marge brute sur les ventes de ... (https://www.businesswire.com/news/home/20261030736244/fr)
+- Relations avec les investisseurs - petserviceholding.com : Dans un marché dynamique, nous avons une nouvelle fois réalisé une croissance du chiffre d’affaires, élargi nos activités grâce à l’acquisition de Petlux et développé de nouveaux piliers de croissance, notamment BudgetPets et le partenariat avec Figo (https://petserviceholding.com/fr/relations-avec-les-investisseurs)
 - Pet Service Holding renforce sa structure financière et ... : Perspectives Sur la base de l’activité commerciale observée au quatrième trimestre 2026, Pet Service Holding reste confiante quant à la réalisation d’un chiffre d’affaires annuel de 13 M€ en 2026, objectif révisé et communiqué par la Société début dé (https://petserviceholding.com/storage/documents/cp-psh-22-12-2026-business-update-fr.pdf)

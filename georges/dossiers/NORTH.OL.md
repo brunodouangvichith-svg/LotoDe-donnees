@@ -1,6 +1,6 @@
 # North Energy ASA (NORTH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 3
 - Devise : NOK
-- Capitalisation : 263,816,080
-- PER (prévu) : -2.419355
-- Cours / valeur comptable : 1.0288066
+- Capitalisation : 264,988,592
+- PER (prévu) : -2.4301076
+- Cours / valeur comptable : 1.0333791
 - Marge nette : 0.0%
 - Marge opérationnelle : -25197.8%
 - ROE : -20.7%
 - Dette / capitaux propres (%) : 25.413
 - Liquidité générale : 1.912
-- Rendement du dividende (%) : 5.63
+- Rendement du dividende (%) : 5.75
 - Bêta : 0.272
 - Plus haut 52 sem. : 3.0
 - Plus bas 52 sem. : 2.13
@@ -55,6 +55,15 @@ Ratios calculés :
 | ROE | -13.0% | 15.8% | 7.7% | -4.2% |
 | Croissance du CA | 0.0% | 25.0% | -36.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 0 | 0 | 0 | 0 |
+| Résultat opérationnel | n/d | -8 | 4 | -12 |
+| Résultat net | n/d | 11 | -28 | -23 |
+| Croissance du CA sur un an | n/d | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
@@ -63,12 +72,12 @@ Ratios calculés :
 
 - North Energy ASA competitors and similar companies  Seedtable : Who North Energy ASA competes with and the companies most like it, including Eam Solar ASA, AcouBatt, Compass Gás e Energia, on Seedtable. (https://seedtable.com/companies/north-energy-asa/competitors)
 - Les marques concurrente de North Energy ASA : Créée en 2000 (Norvège), North Energy ASA possède 1413 marques concurrentes. North Energy ASA appartient à North Energy ASA, cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est NO0010550056. North Energy ASA appartient au secteur (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-north-energy-asa-40000014654-no0010550056/marques-concurrentes/)
-- North Energy ASA - Company Profile and News - Bloomberg MarketsSecteur North Energy ASA - Zonebourse.comNorth Energy ASA : Nov 1, 2007 · North Energy ASA operates as an investment company. The Company focuses on industrial holdings and financial investments. North Energy serves customers worldwide. Comparaison sectorielle North Energy ASA Services et équipements liés au  (https://www.bloomberg.com/profile/company/NORTH:SS)
-- Secteur North Energy ASA - Zonebourse.com : Comparaison sectorielle North Energy ASA Services et équipements liés au pétrole - Autres (Energie) - Performances sectorielles NORTH: (https://www.zonebourse.com/cours/action/NORTH-ENERGY-ASA-5966130/secteur/)
+- Compare North Energy ASA (NORTH) vs. Competitors : Find North Energy ASA Stock competitors. Compare other Stocks that are similar to NORTH in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:north/similar-stocks)
+- Secteur North Energy ASA - Zonebourse.com : Services et équipements liés au pétrole - Autres Bourse Actions Action NORTH Secteur North Energy ASA (https://www.zonebourse.com/cours/action/NORTH-ENERGY-ASA-5966130/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports & Calendar - North Energy : Financial Reports & Calendar Financial year 2026 1st quarter results: 13 May 2026 2nd quarter results: 19 August 2026 3rd quarter results: 18 November 2026 4th quarter results: 18 February 2027 Annual report: 23 March 2026 Annual General meeting: 14  (https://northenergy.no/investor-relations/financial-reports-calendar/)
+- Annual Reports - North Energy : Annual Report 2009 Annual Report 2008 (In norwegian only) Annual Report 2008 IFRS Annual Report 2007 (In norwegian only) Payment Reports: North Energy ASA – Payment report 2018 North Energy ASA – Payment report 2017 North Energy ASA – Payment report  (https://northenergy.no/investor-relations/financial-reports-calendar/annual-reports/)
+- Financial Reports & Calendar - North Energy : © North Energy ASA 2026  Guidelines for the protection of privacy  Digital solution by Screenpartner AS. (https://northenergy.no/investor-relations/financial-reports-calendar/)
 - North Energy ASA 2026 filings — annual reports & disclosures : All 29 regulatory filings released by North Energy ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/north-energy-asa/2026/)
-- North Energy ASA publie ses résultats annuels pour l'exercice ... : Feb 18, 2026 · North Energy ASA a publié ses résultats financiers pour l'année complète se terminant le 31 décembre 2025. Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 0 ... (https://www.zonebourse.com/actualite-bourse/north-energy-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ddedf88f125)
 - North Energy ASA 2025 filings — annual reports & disclosures : All 29 regulatory filings released by North Energy ASA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/north-energy-asa/2025/)

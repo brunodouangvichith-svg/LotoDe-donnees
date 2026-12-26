@@ -1,6 +1,6 @@
 # Avantium N.V. (AVTX.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 245
 - Devise : EUR
-- Capitalisation : 70,694,512
-- PER (prévu) : -1.9918419
-- Cours / valeur comptable : 0.3664003
+- Capitalisation : 63,549,856
+- PER (prévu) : -1.9990773
+- Cours / valeur comptable : 0.3293705
 - Marge nette : -280.1%
 - Marge opérationnelle : -342.0%
 - ROE : -42.3%
@@ -55,6 +55,10 @@ Ratios calculés :
 | ROE | -14.8% | -28.0% | -68.0% | -34.1% |
 | Croissance du CA | -30.6% | 6.8% | 10.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-10 · Pharmaceutical Technology · VC funding in Europe falls short at early-stage investment hurdles
@@ -63,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Avantium N.V. (AVTXF) Stock Competitors & Similar Stocks ...Avantium NV (AVTXF) Competitors 2026 - GuruFocusTop Avantium : Avantium N.V. (AVTXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Avantium NV (AVTXF) to competitors with price, technicals, performance, and funda (https://seekingalpha.com/symbol/AVTXF/peers/comparison)
-- Avantium NV (AVTXF) Competitors 2026 - GuruFocus : Compare Avantium NV (AVTXF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/AVTXF/analysis)
-- Top Avantium Alternatives, Competitors - CB Insights : Avantium 's alternatives and competitors See how Avantium compares to similar products. Avantium 's top competitors include Swan-H, Austrianova, and Mattiq. (https://www.cbinsights.com/company/avantium-technologies/alternatives-competitors)
-- Concurrents de AVANTIUM - FranceEnvironnement : Concurrents potentiels de AVANTIUM Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à AVANTIUM. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/avantium-400035578/concurrents)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Performance & Annual Reports - Avantium Corporate : Aug 19, 2026 · Discover Avantium's financial results. Home Financial Performance & Annual Reports (https://avantium.com/financial-performance-annual-reports/)
-- 2025 Annual report - avantium.com : Reporting Structure This Annual Report provides information on how Avantium creates long-term sustainable value for its stakeholders. We start by describing how our vision, mission, and strategy drive positive impact (About Avantium on page 4), befor (https://avantium.com/wp-content/uploads/2026/03/Avantium-2025-Annual-report.pdf)
-- Avantium N.V. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Avantium N.V. de 2020 à 2025 Rapport annuel 2025 Langue: Anglais Voir le rapport annuel (https://companiesmarketcap.com/fr/avantium/rapports-annuels/)
-- Avantium N.V. 2026 filings — annual reports & disclosures : Jul 8, 2026 · All 58 regulatory filings released by Avantium N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/avantium-nv/2026/)
+- Financial Performance & Annual Reports - Avantium Corporate : Aug 19, 2026 · Discover Avantium's financial results. (https://avantium.com/financial-performance-annual-reports/)
+- 2025 Annual report - avantium.com : The Consolidated Financial Statements of Avantium N.V. have been prepared in accordance with the International Financial Reporting Standards (IFRS) as adopted by the European Union (EU). (https://avantium.com/wp-content/uploads/2026/03/Avantium-2025-Annual-report.pdf)
+- Avantium N.V. 2026 filings — annual reports & disclosures : Jul 8, 2026 · All 59 regulatory filings released by Avantium N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/avantium-nv/2026/)
+- Avantium N.V. - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🧪 Chimie Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/avantium/rapports-annuels/)

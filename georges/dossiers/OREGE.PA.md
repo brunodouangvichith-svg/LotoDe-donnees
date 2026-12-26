@@ -1,6 +1,6 @@
 # Orege Société Anonyme (OREGE.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 43
 - Devise : EUR
-- Capitalisation : 12,704,611
-- PER (prévu) : -1.575
-- Cours / valeur comptable : -0.18461539
+- Capitalisation : 12,452,535
+- PER (prévu) : -1.54375
+- Cours / valeur comptable : -0.18095237
 - Marge nette : -278.6%
 - Marge opérationnelle : -200.1%
 - Liquidité générale : 2.459
@@ -54,20 +54,24 @@ Ratios calculés :
 | ROE | 23.0% | 17.1% | 25.4% | 20.6% |
 | Croissance du CA | -1.5% | 141.9% | -63.7% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Orege SA, OREGE:PAR profile - FT.com - Financial Times : 1 day ago · Orege SA is a France-based company active in the environmental industry. The Company offers solutions of the treatment of effluents, such as wastewater and sludge, for industrials in the oil and... (https://markets.ft.com/data/equities/tearsheet/profile?s=OREGE:PAR)
 - Orege  Mobile Wastewater Treatment Solutions : From dairy and poultry to pulp & paper, pharmaceuticals, and municipal facilities, we adapt our solutions to each site's wastewater challenges. With decades of field experience, Orege helps industrial and municipal operators improve wastewater treatm (https://www.orege.com/)
+- Orege SA, OREGE:PAR profile - FT.com - Financial Times : 2 days ago · Orege SA is a France-based company active in the environmental industry. The Company offers solutions of the treatment of effluents, such as wastewater and sludge, for industrials in the oil and... (https://markets.ft.com/data/equities/tearsheet/profile?s=OREGE:PAR)
+- Concurrents de OREGE - FranceEnvironnement : Concurrents de la société OREGE. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/orege-400030352/concurrents)
 - Orege Société Anonyme (OREGE) - List of Industry Peers and ... : See the industry peers and competitors for Orege Société Anonyme (OREGE). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/ENXTPA-OREGE/industry/)
-- OREGE Cours Action OREGE, Cotation Bourse ... - Boursorama : Jun 15, 2013 · Le cours de l'action OREGE OREGE en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPOREGE/)
 
 ## Recherche web : résultats et perspectives
 
 - Communication financière  Orège - orege.com : Communication financière Orège : résultats semestriels et annuels, présentations investisseurs et communiqués de presse. (https://www.orege.com/fr/informations-financieres/communication-financiere)
 - Financial Communication  Orege : Oct 2, 2025 · Orege financial communications: half-year and annual results, investor presentations, and press releases. (https://www.orege.com/en/informations-financieres/communication-financiere)
-- Orège : comptes, chiffre d'affaires, résultat net et bilan : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Orège : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/orege-FR0010609206-comptes.html)
 - Société OREGE (479301079) : Chiffre d'affaires, statuts ... : Chimie; métallurgie  Traitement de OREGE à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/orege-479301079)
+- Orège : comptes, chiffre d'affaires, résultat net et bilan : 4 days ago · Retrouvez les comptes consolidés IFRS d'Orège : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/orege-FR0010609206-comptes.html)

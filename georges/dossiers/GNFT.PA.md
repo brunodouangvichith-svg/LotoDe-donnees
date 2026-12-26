@@ -1,6 +1,6 @@
 # Genfit S.A. (GNFT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 180
 - Devise : EUR
-- Capitalisation : 514,038,240
-- PER (prévu) : 14.25
-- Cours / valeur comptable : -10.577319
+- Capitalisation : 524,058,464
+- PER (prévu) : 14.527778
+- Cours / valeur comptable : -10.7835045
 - Marge nette : -171.7%
 - Marge opérationnelle : -104.8%
 - ROE : -5189.6%
@@ -19,7 +19,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.189
 - Plus haut 52 sem. : 15.48
-- Plus bas 52 sem. : 5.025
+- Plus bas 52 sem. : 5.05
 
 ## Activité (Yahoo Finance)
 
@@ -54,20 +54,26 @@ Ratios calculés :
 | ROE | 381.5% | 2.2% | -42.5% | -25.1% |
 | Croissance du CA | -2.3% | 134.6% | 41.4% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-04-05
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents potentiels de GENFIT : Concurrents potentiels de GENFIT Découvrez les entreprises qui peuvent aussi proposer des prestations de Pharmacologie, similaires à GENFIT. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas (https://www.francebiotechnologies.fr/entreprise/genfit-loos/concurrents)
-- Genfit S.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GENFIT-S-A-56358429/secteur-notations/)
-- Genfit (GNFT) Comparaison des Concurrents Déclarés ... : Genfit (GNFT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/genfit-GNFT/concurrents)
+- Genfit — Wikipédia : Genfit est une société de biotechnologie française 2. Ses recherches et essais cliniques, dans les domaines des maladies cardio-vasculaires et des maladies du foie, notamment d'origine métabolique 3, n'ont pas permis, depuis 1999, la mise sur le marc (https://fr.wikipedia.org/wiki/Genfit)
 - Homepage - Genfit : Today, GENFIT focuses on Acute on-chronic Liver Failure (ACLF) and associated conditions such as acute decompensation (AD) and hepatic encephalopathy (HE). It develops therapeutic assets which have complementary mechanisms of action, selected to addr (https://www.genfit.com/)
+- Genfit (GNFT) Comparaison des Concurrents Déclarés ... : Genfit (GNFT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/genfit-GNFT/concurrents)
+- Concurrents potentiels de GENFIT : Concurrents potentiels de GENFIT Découvrez les entreprises qui peuvent aussi proposer des prestations de Pharmacologie, similaires à GENFIT. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas (https://www.francebiotechnologies.fr/entreprise/genfit-loos/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Genfit : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Genfit : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/genfit-FR0004163111-comptes.html)
-- Société SA GENFIT : Chiffre d'affaires, statuts, extrait d ... : Feb 12, 2022 · SA GENFIT à LOOS (59120) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/sa-genfit-424341907)
 - Résultats entreprise GENFIT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GENFIT GNFT Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPGNFT/)
-- Résultats entreprise GENFIT, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GENFIT FR0004163111 After Hours : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/6rPFR0004163111/)
+- Société SA GENFIT : Chiffre d'affaires, statuts, extrait d ... : Feb 12, 2022 · SA GENFIT à LOOS (59120) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/sa-genfit-424341907)
+- Chiffre d'affaires et résultat Genfit, comptes détaillés ... : Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/genfit-FR0004163111,FR.html)

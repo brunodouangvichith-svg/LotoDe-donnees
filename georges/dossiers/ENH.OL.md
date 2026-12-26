@@ -1,6 +1,6 @@
 # SED Energy Holdings Plc (ENH.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Cyprus
 - Effectif : 394
 - Devise : NOK
-- Capitalisation : 4,826,269,696
-- PER (12 mois) : 6.168224
-- PER (prévu) : 13.826912
-- Cours / valeur comptable : 1.5623853
+- Capitalisation : 4,833,582,592
+- PER (12 mois) : 6.17757
+- PER (prévu) : 13.847862
+- Cours / valeur comptable : 1.5647527
 - Marge nette : 32.9%
 - Marge opérationnelle : 38.6%
 - ROE : 25.8%
 - Dette / capitaux propres (%) : 20.201
 - Liquidité générale : 1.715
-- Rendement du dividende (%) : 18.49
+- Rendement du dividende (%) : 18.32
 - Plus haut 52 sem. : 10.25
 - Plus bas 52 sem. : 6.11
 
@@ -56,6 +56,15 @@ Ratios calculés :
 | ROE | 10.9% | 9.3% | 1.3% | -44.7% |
 | Croissance du CA | 58.9% | 286.1% | 71.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 66 | 72 | 70 | 61 |
+| Résultat opérationnel | n/d | 32 | 28 | 20 |
+| Résultat net | n/d | 26 | 22 | 13 |
+| Croissance du CA sur un an | 30.9% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-11 · Offshore Technology · Energy Holdings plans $1bn combination with Ventura Offshore
@@ -66,13 +75,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - SED Energy Holdings Plc (SBDXF) Stock Competitors & Similar ... : SED Energy Holdings Plc (SBDXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SBDXF/peers/comparison)
-- Cours SED Energy Holdings Plc - Zonebourse.com : 4 days ago · Sed Energy Holdings PLC est une société basée à Chypre qui exerce principalement ses activités dans le secteur pétrolier et gazier. Par l'intermédiaire de sa filiale, SeaBird Exploration ... (https://www.zonebourse.com/cours/action/SED-ENERGY-HOLDINGS-PLC-1413266/)
-- SED Energy Holdings Plc : Comparaison sectorielle par ... : Principaux concurrents ... Services liés au pétrole - topographie et cartographie Bourse Actions (https://www.zonebourse.com/cours/action/SED-ENERGY-HOLDINGS-PLC-5839432/secteur-notations/)
-- Energy Holdings I Creating Superior Returns in the Energy ... : Headquartered in Singapore, Energy Drilling is a leading provider of tender assisted drilling services. It controls approximately 38% of the world’s actively marketed tender rigs, strategically positioned to address Southeast Asia’s growing demand fo (https://www.energyholdings.cy/)
+- Sed Energy Holdings Plc Compare against Competitors : Compare Sed Energy Holdings Plc against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:ENH/compare/OB:AKERDB:5CFADB:R8MDB:TD9BST:0DV1)
+- Sed Energy Holdings PLC, ENH:OSL profile - FT.com : 3 days ago · Sed Energy Holdings PLC is a Cyprus-based holding company primarily engaged in the offshore energy services sector. The Company invests in and operates businesses providing offshore... (https://markets.ft.com/data/equities/tearsheet/profile?s=ENH:OSL)
+- SED Energy Holdings Plc : Comparaison sectorielle par ... : Comparaison sectorielle SED Energy Holdings Plc Services liés au pétrole - topographie et cartographie (Energie) - Performances sectorielles ENH: (https://www.zonebourse.com/cours/action/SED-ENERGY-HOLDINGS-PLC-1413266/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - energyholdings.cy : The consolidated financial statements of Energy Holdings reflect a continuation of Energy Drilling’s financials and include SeaBird Exploration’s results from the transaction closing date, 26 May 2025. (https://www.energyholdings.cy/files/General-meeting/2026/20260622/sed-energy-holdings-plc--annual-report-2025.pdf)
-- Société SED ENERGY : Chiffre d'affaires, statuts, extrait d ... : Sep 1, 2022 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/sed-energy-918858275)
-- SED Energy Holdings PLC Annual Report 2025 - financialfilings.com : Apr 30, 2026 · 2025 was a pivotal year for Energy Holdings, marked by strong operational execution and strategic delivery, with high utilization supporting attractive and consistent shareholder returns. (https://financialfilings.com/filings/seabird-explorat/annual-report/2026/39054759/)
-- SED Energy Holdings (OSL:ENH) Revenue - Stock Analysis : 1 day ago · Current and historical revenue information for SED Energy Holdings Plc (OSL:ENH) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ENH/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

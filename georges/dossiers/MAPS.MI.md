@@ -1,6 +1,6 @@
 # Maps S.p.A. (MAPS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Software - Application
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 32,359,520
-- PER (12 mois) : 83.0
-- PER (prévu) : 9.205175
-- Cours / valeur comptable : 2.1521177
+- Capitalisation : 33,529,140
+- PER (12 mois) : 86.0
+- PER (prévu) : 9.537892
+- Cours / valeur comptable : 2.229905
 - Marge nette : 1.4%
 - Marge opérationnelle : 5.7%
 - ROE : 1.4%
@@ -54,6 +54,10 @@ Ratios calculés :
 | ROE | 2.2% | 7.4% | 4.1% | 12.8% |
 | Croissance du CA | 13.4% | -4.8% | 18.1% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-19 · Simply Wall St. · Unveiling European Penny Stocks To Watch In May 2026
@@ -61,14 +65,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Maps SpA (MAPS) Comparaison des Concurrents Déclarés ... : Maps SpA (MAPS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MAPS/concurrents)
-- Maps S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Maps S.p.A. Services et conseil en informatique - Autres (Technologie) - Performances sectorielles MAPS:BIT (https://www.zonebourse.com/cours/action/MAPS-S-P-A-55644189/secteur-valorisation/)
-- Maps S.p.A. : Performances sectorielles - Services et conseil ... : Services et conseil en informatique - Autres Bourse Actions Action MAPS Secteur Maps S.p.A. (https://www.zonebourse.com/cours/action/MAPS-S-P-A-55644189/secteur/)
-- MAPS SPA Company Profile  ROVERETO, TRENTO  Competitors ... : Find company research, competitor information, contact details & financial data for MAPS SPA of ROVERETO, TRENTO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.maps_spa.5bf7082cd40534cea9af355112cff86b.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations  Financial statements and reports  Maps ... : Access Maps Group’s financial statements and reports, including annual results, earnings releases, and corporate financial insights (https://mapsgroup.eu/investors/financial-statements-and-reports/)
-- Investor Relations  Maps Group: Financial Data & Corporate Info : Oct 2, 2021 · Explore Maps Group’s Investors Area for financial reports, corporate governance, stock information, and the latest investor updates. (https://mapsgroup.eu/investors/)
-- Société MAPS (851159228) : Chiffre d'affaires, statuts ... : May 28, 2019 · MAPS à PARIS (75009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/maps-851159228)
-- MAPS SA (825392434) : Chiffre d'affaires, statuts, extrait d ...Résultats entreprise MAPS, chiffre d'affaires (CA) et bi : Jan 2, 2017 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Consultez les données financièr (https://www.pappers.fr/entreprise/maps-sa-825392434)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

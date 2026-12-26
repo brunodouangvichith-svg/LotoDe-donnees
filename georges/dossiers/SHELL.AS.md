@@ -1,6 +1,6 @@
 # Shell plc (SHELL.AS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : United Kingdom
 - Effectif : 84,000
 - Devise : EUR
-- Capitalisation : 255,879,806,976
-- PER (12 mois) : 9.245951
-- PER (prévu) : 8.954385
-- Cours / valeur comptable : 1.4815559
+- Capitalisation : 256,527,450,112
+- PER (12 mois) : 9.2348795
+- PER (prévu) : 8.979871
+- Cours / valeur comptable : 1.4857727
 - Marge nette : 10.2%
 - Marge opérationnelle : 15.2%
 - ROE : 17.4%
 - Dette / capitaux propres (%) : 38.13
 - Liquidité générale : 1.377
-- Rendement du dividende (%) : 3.41
+- Rendement du dividende (%) : 3.19
 - Bêta : -0.209
 - Plus haut 52 sem. : 49.335
 - Plus bas 52 sem. : 29.55
@@ -57,24 +57,32 @@ Ratios calculés :
 | ROE | 10.2% | 9.0% | 10.4% | 22.2% |
 | Croissance du CA | -6.1% | -10.2% | -17.0% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 92,848 | 94,664 | 69,691 | 64,093 |
+| Résultat opérationnel | 17,421 | 15,177 | 10,366 | 3,159 |
+| Résultat net | 12,057 | 10,821 | 5,694 | 4,134 |
+| Croissance du CA sur un an | 36.2% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-04
+
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-22 · MT Newswires · Sector Update: Energy Stocks Gain Late Afternoon
-- 2026-12-22 · GuruFocus.com · Shell Strikes $1.46 Billion Solar Deal With Apollo
-- 2026-12-22 · MT Newswires · Sector Update: Energy Stocks Rise Tuesday Afternoon
-- 2026-12-22 · MT Newswires · Shell to Sell Entire Silicon Ranch Stake to Apollo Funds for $1.46 Billion
-- 2026-12-22 · MT Newswires · Top Midday Stories: Intel Reportedly Secures Major Chip Commitments From Chinese Firms; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion
+- 2026-12-25 · Zacks · Shell (SHEL) Is Up 1.16% in One Week: What You Should Know
+- 2026-12-25 · Zacks · Are Investors Undervaluing OMV (OMVKY) Right Now?
+- 2026-12-25 · InvestorsHub · Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion
+- 2026-12-24 · Zacks · 4 Integrated Energy Stocks Backed by Favorable Industry Trends
+- 2026-12-24 · Simply Wall St. · Why Is Chevron (CVX) Exploring Gas In Kazakhstan With Global Partners?
 
 ## Recherche web : secteur et parts de marché
 
-- Top Shell (SHEL) Competitors 2026  MarketBeat : 22 hours ago · Is Shell (LON:SHEL) the best stock in the Oil, Gas & Consumable Fuels industry? Compare SHEL to competitors like BP and BP.B with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/SHEL/competitors-and-alternatives/)
-- Shell Plc Competitors: Market Share & Financial Comparison ... : 3 days ago · Shell Plc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Shell Plc (SHEL) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus each p (https://csimarket.com/stocks/SHEL-Competitors)
-- Shell Plc (SHEL) Comparaison des Concurrents Déclarés ... : Shell Plc (SHEL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/SHEL/concurrents)
-- Shell plc (SHEL) Stock Competitors & Similar Stocks ...Top 25 SHELL Competitors & Alternatives in 2026 - Marketing91Shel : Shell plc (SHEL) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Nov 28, 2024 · The top SHELL competitors are ExxonMobil, Saudi Aramco, BP, Chevron, TotalEnerg (https://seekingalpha.com/symbol/SHEL/peers/comparison)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
+- Comptes et résultats Shell : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Shell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/shell-plc-GB00BP6MXD84-comptes.html)
 - Annual Report and Accounts 2025 - Shell Global : Jun 26, 2026 · The Annual Report and Accounts presents Shell’s financial, operational, strategic and sustainability performance for the year to December 31, 2025. (https://www.shell.com/investors/results-and-reporting/annual-report)
 - Annual Reports archive - Shell Global : Apr 1, 2026 · View and download Shell’s Annual Reports as published since 2001. (https://www.shell.com/investors/results-and-reporting/annual-report-archive.html)
-- Comptes et résultats Shell : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Shell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/shell-plc-GB00BP6MXD84-comptes.html)
 - Résultats entreprise SHELL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SHELL SHEL LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uSHEL.L/)

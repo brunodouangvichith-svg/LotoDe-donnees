@@ -1,6 +1,6 @@
 # LightOn SA (ALTAI.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,20 +55,24 @@ Ratios calculés :
 | ROE | -181.2% | -42.0% | 76.8% | -18.0% |
 | Croissance du CA | 54.1% | -85.8% | 331.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- LightOn — Wikipédia : LightOn a été fondée en 2016 à Paris par les ingénieurs et entrepreneurs français Igor Carron, Laurent Daudet, Florent Krzakala et Sylvain Gigan 2. Les fondateurs, avec des antécédents en optique et en IA, avaient pour objectif de développer des solu (https://fr.wikipedia.org/wiki/LightOn)
-- Concurrents de lighton.ai - Top sites comme lighton.ai ... : Téléchargez-le maintenant Les 10 concurrents lighton.ai les plus visités Les 10 sites les plus performants comme lighton.ai en mai 2026 sont classés par leur affinité avec lighton.ai en termes de trafic de mots-clés, de ciblage d'audience et de cheva (https://www.similarweb.com/fr/website/lighton.ai/competitors/)
+- Best LightOn Alternatives & Competitors (2026)  CompWorth : Similar companies Best LightOn Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/lighton/alternatives)
+- Concurrents de lighton.ai - Top sites comme lighton.ai ... : Les 10 sites les plus performants comme lighton.ai en mai 2026 sont classés par leur affinité avec lighton.ai en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/lighton.ai/competitors/)
 - Investors — LightOn : Nov 26, 2024 · LightOn investor relations: press releases, regulated information, financial information, shareholders' meetings, governance and contacts. Listed on Euronext Growth Paris (ALTAI). (https://www.lighton.ai/investors)
-- Lighton : secteur d’activité, comparables et performances ... : Lighton et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Lighton fait partie du secteur Logiciels et services informatiques, qui regroupe 102 sociétés cotées suivies par ABC Bourse. Elle (https://www.abcbourse.com/marches/secteur/ALTAIp)
+- Lighton : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALTAIp)
 
 ## Recherche web : résultats et perspectives
 
-- LIGHTON_CP_Chiffre_d_affaires_12.2025.docx - Google Docs : Chiffre d’affaires annuel 2025 en hausse de 54% LightOn (FR0013230950 - ALTAI), acteur européen de premier plan de l'IA générative pour les entreprises et le secteur public, publie ce jour son chiffre d'affaires de l'exercice 2025. (https://www.lighton.ai/investors/documents/2026-02-04-chiffre-d-affaires-annuel-2025-en-hausse-de-54.pdf)
-- LIGHTON CP RÃ©sultats 12.2025.docx - Google Docs : Résultats annuels 2025 · Chiffre d'affaires en hausse de +54%, porté par les ventes de licences Paradigm multipliées par près de 3 · Des résultats intégrant les investissements liés au déploiement commercial et à la poursuite de l'innovation et impac (https://www.lighton.ai/investors/documents/2026-03-31-resultats-annuels-2025.pdf)
-- Société LIGHTON (821100690) : Chiffre d'affaires, statuts ... : Conception, développement, mise à jour et maintenance de logiciels d'intelligence artificielle ; développement et programmation d'agents virtuels personnalisés pour automatiser les tâches d'entreprise ; fourniture de plateformes en ligne permettant l (https://www.pappers.fr/entreprise/lighton-821100690)
-- Chiffre d'affaires et résultat Lighton, comptes détaillés ... : Consultez les comptes détaillés de la société Lighton. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/lighton-FR0013230950,FR.html)
+- Information financière — Investisseurs LightOn : Feb 4, 2026 · Toute l’information financière de LightOn, de la plus récente à la plus ancienne. (https://www.lighton.ai/fr/investors/financial-information)
+- LIGHTON CP RÃ©sultats 12.2025.docx - Google Docs : Au cours de l'exercice 2025, le dynamisme commercial de LightOn et l'intérêt confirmé pour sa plateforme Paradigm et sa solution Enterprise Search & Reason ont permis une croissance du pipeline commercial. (https://www.lighton.ai/investors/documents/2026-03-31-resultats-annuels-2025.pdf)
+- LightOn 2026 filings — annual reports & disclosures : All 115 regulatory filings released by LightOn in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lighton/2026/)
+- Société LIGHTON (821100690) : Chiffre d'affaires, statuts ... : LIGHTON à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/lighton-821100690)

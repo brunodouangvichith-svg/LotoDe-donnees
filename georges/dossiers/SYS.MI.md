@@ -1,6 +1,6 @@
 # SYS-DAT S.p.A. (SYS.MI)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 708
 - Devise : EUR
-- Capitalisation : 218,192,256
-- PER (12 mois) : 30.666668
-- PER (prévu) : 19.447748
-- Cours / valeur comptable : 3.6910734
+- Capitalisation : 221,156,816
+- PER (12 mois) : 32.434784
+- PER (prévu) : 19.711983
+- Cours / valeur comptable : 3.7412238
 - Marge nette : 7.2%
 - Marge opérationnelle : 10.7%
 - ROE : 11.8%
 - Dette / capitaux propres (%) : 14.415
 - Liquidité générale : 1.691
-- Rendement du dividende (%) : 0.53
+- Rendement du dividende (%) : 0.54
 - Bêta : -0.209
 - Plus haut 52 sem. : 9.0
 - Plus bas 52 sem. : 4.28
@@ -56,20 +56,29 @@ Ratios calculés :
 | ROE | 11.1% | 10.9% | 22.1% | 23.1% |
 | Croissance du CA | 55.9% | 23.7% | 22.3% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 24 | 26 | 26 | 24 |
+| Résultat opérationnel | 2 | 3 | 3 | 3 |
+| Résultat net | 1 | 2 | 2 | 2 |
+| Croissance du CA sur un an | 16.3% | n/d | n/d | n/d |
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-05-04 · Simply Wall St. · European Penny Stocks To Watch In May 2026
 
 ## Recherche web : secteur et parts de marché
 
-- Sys Dat SpA (SYS) Comparaison des Concurrents Déclarés ... : Oct 12, 2026 · Sys Dat SpA (SYS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/SYS/concurrents)
 - Sys Dat SpA (SYS) Publicly Disclosed Competitors Comparison ... : Sys Dat SpA (SYS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/SYS/competitors)
+- Sys Dat SpA (SYS) Comparaison des Concurrents Déclarés ... : Oct 12, 2026 · Sys Dat SpA (SYS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/SYS/concurrents)
 - Top 10 Alternatives et concurrents de Sys-Dat S.P.A. - Sys ... : Basé sur les données des évaluateurs, vous pouvez voir comment Sys-Dat S.P.A. - Sys-Dat Group se compare à la concurrence et trouver le meilleur produit pour votre entreprise. (https://www.g2.com/fr/products/sys-dat-s-p-a-sys-dat-group/competitors/alternatives)
-- SYS-DAT S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle SYS-DAT S.p.A. Logiciel d'entreprise (Technologie) - Performances sectorielles SYS:BIT (https://www.zonebourse.com/cours/action/SYS-DAT-S-P-A-171989439/secteur-valorisation/)
+- Top 10 Sys-Dat S.P.A. - Sys-Dat Group Alternatives ... - G2 : The best Sys-Dat S.P.A. - Sys-Dat Group alternatives in November 2026: Accenture, VistaVu Solutions, and Deloitte Consulting. Compare verified reviews, pricing, and features. (https://www.g2.com/products/sys-dat-s-p-a-sys-dat-group/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements and periodic reports - SYS-DAT Group : Mar 31, 2026 · SYS-DAT Group financial statements and periodic reports: H1 2026 half-year report and Q1 2026 interim management report. (https://www.sys-datgroup.com/en/corporate/investors/financial-statements-and-periodic-reports/)
-- SYS-DAT 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 161 regulatory filings released by SYS-DAT in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sys-dat-spa/2026/)
-- Résultats entreprise SYS-DAT, chiffre d'affaires (CA) et ... : Consultez les données financières de SYS-DAT SYS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSYS/)
+- SYS-DAT 2026 filings: annual reports & disclosures : Jun 30, 2026 · All 161 regulatory filings released by SYS-DAT in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sys-dat-spa/2026/)
 - SYS-DAT S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 11, 2026 · Le chiffre d'affaires sétablit à 89,62 millions d'euros, comparativement aux 57,48 millions d'euros de l'exercice antérieur. (https://www.zonebourse.com/actualite-bourse/sys-dat-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fdddb8ef021)
+- Sys-Dat SpA (SYS.MI) Annual Report, Segments & Filings : Nov 20, 2026 · Sys-Dat SpA (SYS.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/sys-mi/annual-report/)

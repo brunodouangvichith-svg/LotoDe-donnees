@@ -1,6 +1,6 @@
 # SA Catana Group (ALCAT.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,13 +8,13 @@
 - Industrie : Recreational Vehicles
 - Pays : France
 - Devise : EUR
-- Capitalisation : 40,488,980
-- PER (12 mois) : 6.4545455
-- PER (prévu) : 4.5073643
-- Cours / valeur comptable : 0.41900265
+- Capitalisation : 41,116,276
+- PER (12 mois) : 6.5545454
+- PER (prévu) : 4.5771966
+- Cours / valeur comptable : 0.42549425
 - Marge nette : 0.3%
 - Marge opérationnelle : -1.4%
-- Rendement du dividende (%) : 8.67
+- Rendement du dividende (%) : 9.02
 - Bêta : 0.615
 - Plus haut 52 sem. : 3.04
 - Plus bas 52 sem. : 1.396
@@ -53,20 +53,21 @@ Ratios calculés :
 | ROE | 13.5% | 31.7% | 26.6% | 26.9% |
 | Croissance du CA | -23.8% | 10.7% | 39.5% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - aucune
 
 ## Recherche web : secteur et parts de marché
 
-- SA Catana Group (EPA:ALCAT) Stock Price, Chart & NewsCatana Group SA, ALCAT:PAR profile - FT.com - Financial TimesSA Cat : Dec 11, 2026 · Get the latest SA Catana Group (EPA:ALCAT) stock price quote with financials, statistics, dividends, charts, historical data and more. 1 day ago · Catana Group SA (ALCAT:PAR) company profile with history, revenue, mergers & acquisition (https://stockanalysis.com/quote/epa/ALCAT/)
-- Catana Group SA, ALCAT:PAR profile - FT.com - Financial Times : 1 day ago · Catana Group SA (ALCAT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALCAT:PAR)
-- SA Catana Group (ALCAT.PA) Stock Price, News, Quote & History ... : Find the latest SA Catana Group (ALCAT.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALCAT.PA/?fr=sycsrp_catchall)
-- Résultats entreprise CATANA GROUP, chiffre d'affaires (CA) et ... : secteur (niv. 2) Biens de consommation ouverture 1,4600 clôture veille 1,4600 + haut 1,4600 + bas 1,4200 volume 34 851 capital échangé 0,11% valorisation 44 M EUR dernier échange 22/12/2026 15 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALCAT/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Catana Group : chiffre d'affaires ... : Dec 9, 2026 · Retrouvez les comptes consolidés IFRS de Catana Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/catana-group-FR0010193052-comptes.html)
-- CATANA GROUP : RESULTATS ANNUELS 2025 2026 - Yahoo Finance : Dec 9, 2026 · Sur l'exercice 2025/2026, le chiffre d'affaires du Groupe ressort à 162,0 M€. Retraité de la cession technique et sans marge de 17,0 M€ de stocks et d'en-cours liée au déploiement du nouvel ERP, le chiffre d'affaires ordinaire s'établit (https://fr.finance.yahoo.com/actualites/catana-group-resultats-annuels-2025-170000617.html)
-- Résultats entreprise CATANA GROUP, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALCAT/)
+- CATANA GROUP : RESULTATS ANNUELS 2025 2026 - Yahoo Finance : Dec 9, 2026 · Sur l'exercice 2025/2026, le chiffre d'affaires du Groupe ressort à 162,0 M€. Retraité de la cession technique et sans marge de 17,0 M€ de stocks et d'en-cours liée au déploiement du nouvel... (https://fr.finance.yahoo.com/actualites/catana-group-resultats-annuels-2025-170000617.html)
+- Catana Group 2026 filings — annual reports & disclosures : All 17 regulatory filings released by Catana Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/catana-group/2026/)
+- Comptes et résultats Catana Group : chiffre d'affaires ... : Dec 9, 2026 · Retrouvez les comptes consolidés IFRS de Catana Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/catana-group-FR0010193052-comptes.html)
 - Chiffre d'affaires et résultat Catana Group, comptes ... : Consultez les comptes détaillés de la société Catana Group. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/catana-group-FR0010193052,FR.html)

@@ -1,6 +1,6 @@
 # Elis SA (ELIS.PA)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : France
 - Effectif : 58,445
 - Devise : EUR
-- Capitalisation : 6,254,633,472
-- PER (12 mois) : 17.09804
-- PER (prévu) : 12.017034
-- Cours / valeur comptable : 1.6260568
+- Capitalisation : 6,278,542,336
+- PER (12 mois) : 17.163399
+- PER (prévu) : 12.06297
+- Cours / valeur comptable : 1.6322726
 - Marge nette : 7.7%
 - Marge opérationnelle : 13.0%
 - ROE : 10.7%
 - Dette / capitaux propres (%) : 138.656
 - Liquidité générale : 0.774
-- Rendement du dividende (%) : 1.03
+- Rendement du dividende (%) : 0.99
 - Bêta : 1.175
 - Plus haut 52 sem. : 28.34
 - Plus bas 52 sem. : 20.88
@@ -57,6 +57,12 @@ Ratios calculés :
 | ROE | 9.6% | 9.4% | 7.5% | 6.3% |
 | Croissance du CA | 4.9% | 6.1% | 12.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
+Prochaine publication de résultats : 2027-03-04
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-26 · Simply Wall St. · Elis (ENXTPA:ELIS) Stock Looks Undervalued Despite Its 88% Five Year Run
@@ -67,11 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Elis SA Peers & Key Competitors - GlobalData : Discover information and data insights on Elis SA's key competitors and market peers. Elis SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/elis-sa/competitors/)
+- Top Elis Competitors and Alternatives  Craft.co : Elis's main competitors include Johnson Service Group, Elior Group and Orapi. Compare Elis to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/elis/competitors)
+- Les marques concurrente de ELIS : ELIS, créée en 1969 (France), a 120 marques sœurs et 1035 marques concurrentes. ELIS appartient à Elis, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0012435121. ELIS fait partie du secteur d’activité Services aux entreprises (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-elis-10116640500-fr0012435121/marques-concurrentes/)
+- Elis. (ELIS) Comparaison des Concurrents Déclarés ... : Elis. (ELIS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/elis-ELIS/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Elis - Chiffre d'affaires annuel 2025 : « En 2025, Elis a réalisé un chiffre d'affaires record de près de 4,8 milliards d'euros, en hausse de +4,9% par rapport à 2024, et de +5,5% à taux de change constant. Sur une base organique, le Groupe affiche une croissance annuelle de +3,8%, avec +4 (https://fr.elis.com/sites/fr.elis.com/files/2026/01/29/20260129+-+Elis+-+Chiffre+d'affaires+annuel+2025.pdf)
+- Comptes et résultats Elis : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Elis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/elis-FR0012435121-comptes.html)
 - Communiqué de presse 11 mars 2026 - fr.elis.com : Comme annoncé le 29 janvier 2026, Elis a réalisé en 2025 un chiffre d'affaires record de 4 796,8 millions d'euros, en croissance de +4,9%, dont +3,8% de croissance organique, +1,8% d'effet périmètre et -0,7% d'effet de change. (https://fr.elis.com/sites/fr.elis.com/files/2026/03/11/20260311+-+Elis+-+Résultats+annuels+2025.pdf)
-- Comptes et résultats Elis : chiffre d'affaires, résultat net ... : 22 hours ago · Retrouvez les comptes consolidés IFRS d'Elis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/elis-FR0012435121-comptes.html)
 - Elis : bilan financier 2025 et perspectives 2026 : Mar 11, 2026 · Les résultats annuels publiés par Elis le 11 mars 2026 font apparaître une progression du chiffre d’affaires, de la rentabilité opérationnelle et du bénéfice net. (https://www.dualfinances.fr/elis-bilan-financier-2025/)
