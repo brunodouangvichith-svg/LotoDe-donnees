@@ -1,6 +1,4 @@
 yfinance
 pandas
 numpy
-finta
 ddgs
-scikit-learn
