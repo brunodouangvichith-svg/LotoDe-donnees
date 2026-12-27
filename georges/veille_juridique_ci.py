@@ -1,7 +1,7 @@
 """Veille juridique : nouvelles lois et contraintes qui touchent la gestion d'entreprise, la stratégie et les contrats.
 Flux officiels, bibliothèque standard seulement. Écrit georges/data/veille_juridique.json et .md (les nouveautés s'ajoutent, 120 jours gardés).
 Le tri par mots-clés est indicatif : il signale ce qu'il faut lire, il n'analyse pas les conséquences. Contenu externe stocké tel quel, jamais exécuté."""
-import gzip, html, json, os, re, sys, time, urllib.parse, urllib.request
+import gzip, html, io, json, os, re, sys, tarfile, time, urllib.parse, urllib.request
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 
@@ -15,7 +15,10 @@ FLUX = {
 # Droit de l'UE : EUR-Lex bloque les robots, on interroge l'Office des publications (SPARQL), actes des 30 derniers jours.
 # shortcut: le serveur renvoie parfois une réponse partielle (89 à 107 lignes constatées) ; la fenêtre de 30 jours relue chaque jour rattrape. Paginer si des actes manquent.
 UE = "Union européenne (EUR-Lex)"
-AUTRES = "Autres textes de l'UE"
+AUTRES = "Autres textes officiels (UE et Journal officiel)"
+# Journal officiel « Lois et décrets » : données ouvertes de la DILA (Légifrance bloque les robots).
+JO = "Journal officiel"
+JORF = "https://echanges.dila.gouv.fr/OPENDATA/JORF/"
 SPARQL = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 SELECT DISTINCT ?celex ?date ?titre WHERE {
   ?w cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?date .
@@ -65,6 +68,32 @@ def lire_ue(brut):
         yield {"source": UE, "titre": titre[:300], "url": f"https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:{celex}",
                "extrait": "", "themes": themes(titre) or [AUTRES], "publie": b["date"]["value"][:10]}
 
+def jour(n, forme="%Y-%m-%d"):
+    """Date d'il y a n jours."""
+    return time.strftime(forme, time.gmtime(time.time() - n * 86400))
+
+def lire_jo(archive, depuis):
+    """Lois, ordonnances et décrets numérotés d'une archive. Les mesures individuelles (nominations), sans numéro, sont écartées."""
+    with tarfile.open(fileobj=io.BytesIO(archive)) as t:  # lu en mémoire, rien n'est extrait sur le disque
+        for m in t:
+            if not (m.isfile() and "/texte/version/" in m.name):
+                continue
+            x = ET.fromstring(t.extractfile(m).read())
+            ident, titre = x.findtext(".//ID") or "", texte(x.findtext(".//TITREFULL"))
+            publie = x.findtext(".//DATE_PUBLI") or ""
+            if x.findtext(".//NATURE") not in ("LOI", "ORDONNANCE", "DECRET") or not re.search(r"n[°º]", titre) or publie < depuis:
+                continue
+            yield {"source": JO, "titre": titre[:300], "url": f"https://www.legifrance.gouv.fr/jorf/id/{ident}",
+                   "extrait": "", "themes": themes(titre) or [AUTRES], "publie": publie}
+
+def archives_jo(index, jours):
+    noms = sorted(set(re.findall(r'href="(JORF_(\d{8})-\d{6}\.tar\.gz)"', index.decode("utf-8", "replace"))))
+    if not noms:
+        raise ValueError("aucune archive dans l'index")
+    for nom, d in noms:
+        if d >= jour(jours, "%Y%m%d"):
+            yield from lire_jo(telecharge(JORF + nom), jour(30))
+
 def telecharge(url):
     req = urllib.request.Request(url, headers={"User-Agent": "veille-juridique/1.0", "Accept-Encoding": "gzip"})
     with urllib.request.urlopen(req, timeout=90) as r:
@@ -89,6 +118,14 @@ def test():
     u = list(lire_ue(json.dumps({"results": {"bindings": [b("32026R0001", "Règlement d’exécution (UE) 2026/1 de la Commission"),
         b("32026L0002", "Directive (UE) 2026/2 du Conseil sur les contrats (Texte présentant de l’intérêt pour l’EEE)"), b("32026R0003", "Règlement (UE) 2026/3 sur les abeilles")]}})))
     assert [(x["titre"], x["themes"]) for x in u] == [("Directive (UE) 2026/2 du Conseil sur les contrats", ["Contrats"]), ("Règlement (UE) 2026/3 sur les abeilles", [AUTRES])], u
+    tampon = io.BytesIO()
+    with tarfile.open(fileobj=tampon, mode="w:gz") as t:
+        for n, (nature, titre) in enumerate([("DECRET", "Décret n° 2026-1 relatif aux contrats"), ("DECRET", "Décret du 1er mai portant nomination"), ("ARRETE", "Arrêté n° 2")]):
+            x = f"<T><ID>JORFTEXT{n}</ID><NATURE>{nature}</NATURE><DATE_PUBLI>2026-12-24</DATE_PUBLI><TITREFULL>{titre}</TITREFULL></T>".encode()
+            info = tarfile.TarInfo(f"a/jorf/global/texte/version/{n}.xml"); info.size = len(x)
+            t.addfile(info, io.BytesIO(x))
+    d = list(lire_jo(tampon.getvalue(), "2026-12-01"))
+    assert [(x["url"][-9:], x["themes"]) for x in d] == [("JORFTEXT0", ["Contrats"])], d
     assert themes("Le débat sur la corrida") == []
 
 def main():
@@ -96,12 +133,13 @@ def main():
     chemin = os.path.join(OUT, "veille_juridique.json")
     anc = json.load(open(chemin, encoding="utf-8")) if os.path.exists(chemin) else {}
     date = time.strftime("%Y-%m-%d")
-    limite = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 120 * 86400))
+    limite = jour(120)
     vus = anc.get("vus", {})  # url -> dernier jour présente dans un flux
     items, nouveaux, pannes = anc.get("items", []), [], []
-    depuis = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 30 * 86400))
+    depuis = jour(30)
+    jours_jo = 7 if any(x["source"] == JO for x in items) else 30  # premier passage : un mois de rattrapage
     ue = "https://publications.europa.eu/webapi/rdf/sparql?" + urllib.parse.urlencode({"query": SPARQL % depuis, "format": "application/sparql-results+json"})
-    sources = [(s, u, lambda b, s=s: lire(s, b)) for s, u in FLUX.items()] + [(UE, ue, lire_ue)]
+    sources = [(s, u, lambda b, s=s: lire(s, b)) for s, u in FLUX.items()] + [(UE, ue, lire_ue), (JO, JORF, lambda b: archives_jo(b, jours_jo))]
     for source, url, parse in sources:
         try:
             for x in parse(telecharge(url)):
