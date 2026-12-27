@@ -19,6 +19,8 @@ AUTRES = "Autres textes officiels (UE et Journal officiel)"
 # Journal officiel « Lois et décrets » : données ouvertes de la DILA (Légifrance bloque les robots).
 JO = "Journal officiel"
 JORF = "https://echanges.dila.gouv.fr/OPENDATA/JORF/"
+# Arrêtés sans portée pour une entreprise : personnes, concours, signatures.
+INDIVIDUEL = r"nomination|délégation de (?:signature|gestion)|cessation de fonctions|tableau d.avancement|liste d.aptitude|concours|vacance d|à la retraite|portant promotion|examen professionnel|taux de promotion|dans l.emploi d|officiers publics ou ministériels"
 SPARQL = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 SELECT DISTINCT ?celex ?date ?titre WHERE {
   ?w cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?date .
@@ -30,7 +32,7 @@ SELECT DISTINCT ?celex ?date ?titre WHERE {
 # Débuts de mots : « contrat » couvre « contrats » et « contractuel » a sa propre entrée.
 THEMES = {
     "Contrats": r"contrat|contractuel|bail|baux|clause|conditions générales|fournisseur|sous-trait|facturation|facture|créance|recouvrement|délais? de paiement|consommat|commande publique|marchés? publics?|résiliation|garantie",
-    "Gestion d'entreprise": r"entreprise|employeur|salari|travail|paie\b|cotisation|urssaf|impôt|fiscal|tva\b|comptab|déclaration|obligation|dirigeant|société|micro-entrepr|données personnelles|rgpd|cybersécurité|sanction",
+    "Gestion d'entreprise": r"entreprise|employeur|salari|travail|paie\b|conventions? collectives?|accords? collectifs?|cotisation|urssaf|impôt|fiscal|tva\b|comptab|déclaration|obligation|dirigeant|société|micro-entrepr|données personnelles|rgpd|cybersécurité|sanction",
     "Stratégie": r"concurrence|investissement|subvention|aides? (aux|à l)|export|douan|environnement|climat|carbone|durabilité|csrd|énergie|émissions|antidumping|contingents? tarifaires?|intelligence artificielle|numérique|souveraineté|fusion|acquisition|reprise|transmission",
 }
 
@@ -73,7 +75,7 @@ def jour(n, forme="%Y-%m-%d"):
     return time.strftime(forme, time.gmtime(time.time() - n * 86400))
 
 def lire_jo(archive, depuis):
-    """Lois, ordonnances et décrets numérotés d'une archive. Les mesures individuelles (nominations), sans numéro, sont écartées."""
+    """Lois, ordonnances et décrets numérotés, plus les arrêtés qui touchent un thème (trop nombreux pour les garder tous)."""
     with tarfile.open(fileobj=io.BytesIO(archive)) as t:  # lu en mémoire, rien n'est extrait sur le disque
         for m in t:
             if not (m.isfile() and "/texte/version/" in m.name):
@@ -81,10 +83,15 @@ def lire_jo(archive, depuis):
             x = ET.fromstring(t.extractfile(m).read())
             ident, titre = x.findtext(".//ID") or "", texte(x.findtext(".//TITREFULL"))
             publie = x.findtext(".//DATE_PUBLI") or ""
-            if x.findtext(".//NATURE") not in ("LOI", "ORDONNANCE", "DECRET") or not re.search(r"n[°º]", titre) or publie < depuis:
+            nature, th = x.findtext(".//NATURE"), themes(titre)
+            if nature == "ARRETE":
+                garde = th and not re.search(INDIVIDUEL, titre, re.I)
+            else:
+                garde = nature in ("LOI", "ORDONNANCE", "DECRET") and re.search(r"n[°º]", titre)
+            if not garde or publie < depuis:
                 continue
             yield {"source": JO, "titre": titre[:300], "url": f"https://www.legifrance.gouv.fr/jorf/id/{ident}",
-                   "extrait": "", "themes": themes(titre) or [AUTRES], "publie": publie}
+                   "extrait": "", "themes": th or [AUTRES], "publie": publie}
 
 def archives_jo(index, jours):
     noms = sorted(set(re.findall(r'href="(JORF_(\d{8})-\d{6}\.tar\.gz)"', index.decode("utf-8", "replace"))))
@@ -120,12 +127,12 @@ def test():
     assert [(x["titre"], x["themes"]) for x in u] == [("Directive (UE) 2026/2 du Conseil sur les contrats", ["Contrats"]), ("Règlement (UE) 2026/3 sur les abeilles", [AUTRES])], u
     tampon = io.BytesIO()
     with tarfile.open(fileobj=tampon, mode="w:gz") as t:
-        for n, (nature, titre) in enumerate([("DECRET", "Décret n° 2026-1 relatif aux contrats"), ("DECRET", "Décret du 1er mai portant nomination"), ("ARRETE", "Arrêté n° 2")]):
+        for n, (nature, titre) in enumerate([("DECRET", "Décret n° 2026-1 relatif aux contrats"), ("DECRET", "Décret du 1er mai portant nomination"), ("ARRETE", "Arrêté du 2 mai sur la TVA"), ("ARRETE", "Arrêté portant nomination au ministère du travail"), ("ARRETE", "Arrêté relatif aux abeilles")]):
             x = f"<T><ID>JORFTEXT{n}</ID><NATURE>{nature}</NATURE><DATE_PUBLI>2026-12-24</DATE_PUBLI><TITREFULL>{titre}</TITREFULL></T>".encode()
             info = tarfile.TarInfo(f"a/jorf/global/texte/version/{n}.xml"); info.size = len(x)
             t.addfile(info, io.BytesIO(x))
     d = list(lire_jo(tampon.getvalue(), "2026-12-01"))
-    assert [(x["url"][-9:], x["themes"]) for x in d] == [("JORFTEXT0", ["Contrats"])], d
+    assert [(x["url"][-9:], x["themes"]) for x in d] == [("JORFTEXT0", ["Contrats"]), ("JORFTEXT2", ["Gestion d'entreprise"])], d
     assert themes("Le débat sur la corrida") == []
 
 def main():
@@ -137,7 +144,7 @@ def main():
     vus = anc.get("vus", {})  # url -> dernier jour présente dans un flux
     items, nouveaux, pannes = anc.get("items", []), [], []
     depuis = jour(30)
-    jours_jo = 7 if any(x["source"] == JO for x in items) else 30  # premier passage : un mois de rattrapage
+    jours_jo = 7 if any(x["source"] == JO and x["titre"].startswith("Arrêté") for x in items) else 30  # premier passage : un mois de rattrapage
     ue = "https://publications.europa.eu/webapi/rdf/sparql?" + urllib.parse.urlencode({"query": SPARQL % depuis, "format": "application/sparql-results+json"})
     sources = [(s, u, lambda b, s=s: lire(s, b)) for s, u in FLUX.items()] + [(UE, ue, lire_ue), (JO, JORF, lambda b: archives_jo(b, jours_jo))]
     for source, url, parse in sources:
