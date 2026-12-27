@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2026-12-27",
-   "heure": "15:15",
-   "lieu": "Vincennes",
-   "nom": "Prix Tenor De Baune-Amerique Races Q4",
-   "discipline": "trot attelé",
-   "distance": 2700,
-   "partants": 18
-  },
-  {
    "date": "2026-12-28",
    "heure": "13:55",
    "lieu": "Pau",
