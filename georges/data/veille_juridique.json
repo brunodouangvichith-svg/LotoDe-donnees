@@ -1,8 +1,1983 @@
 {
  "date": "2026-12-27",
- "nouveaux": 0,
+ "nouveaux": 179,
  "pannes": [],
  "items": [
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1085 du 26 novembre 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement d'Antigua-et-Barbuda relatif aux services aériens (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150044",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1086 du 26 novembre 2026 visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150046",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1087 du 26 novembre 2026 relatif à l'autorité de référence de l'intelligence artificielle et du numérique de l'Etat",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150073",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1088 du 26 novembre 2026 relatif à la direction interministérielle de la communication publique et complétant les missions de la direction des services administratifs et financier du Premier ministre",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150104",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1089 du 26 novembre 2026 modifiant l'article R. 841-2 du code de la sécurité intérieure et le décret n° 2007-914 du 15 mai 2007 pris pour l'application du I de l'article 33 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150127",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1090 du 24 novembre 2026 relatif aux diverses dispositions relatives aux déclarations de changement de situation des demandeurs d'emploi, à leur disponibilité et au renouvellement périodique de leur demande d'emploi",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150180",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1091 du 26 novembre 2026 portant renouvellement de classement du parc naturel régional du Vexin français (région Ile-de-France)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150233",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1092 du 25 novembre 2026 relatif aux modalités d'intervention du Défenseur des droits en matière de lutte contre les discriminations",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150314",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1093 du 24 novembre 2026 portant modification de la partie réglementaire du code des impositions sur les biens et services afférente aux taxes sur les déplacements routiers et à la taxe sur les biens des industries de l'habillement",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150334",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1094 du 25 novembre 2026 modifiant le décret n° 2016-10 du 8 janvier 2016 relatif au label « investissement socialement responsable »",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150370",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1095 du 26 novembre 2026 modifiant les règles de calcul de la participation restant à la charge des bénéficiaires de l'allocation personnalisée d'autonomie à domicile et augmentant la participation de certains bénéficiaires",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150598",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1096 du 26 novembre 2026 relatif à la direction interministérielle de la transformation et des services publics et au comité interministériel de la transformation publique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150719",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1097 du 27 novembre 2026 visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158801",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1098 du 27 novembre 2026 portant interdiction de vente et d'utilisation d'engins pyrotechniques et d'artifices de divertissement",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158821",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1099 du 27 novembre 2026 fixant les conditions d'octroi des avances du Trésor consenties dans les collectivités d'outre-mer régies par l'article 74 de la Constitution et en Nouvelle-Calédonie",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159033",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1100 du 26 novembre 2026 portant publication de l'accord entre le Gouvernement de la République française et le Gouvernement de la République du Bénin relatif à la création de l'Académie des frontières, signé à Cotonou le 12 janvier 2026 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159156",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1101 du 25 novembre 2026 relatif aux qualifications des personnels chargés de l'encadrement des enfants au sein des micro-crèches",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159191",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1102 du 27 novembre 2026 portant création d'une prime exceptionnelle pour certains agents contractuels du ministère de la culture et de certains de ses établissements publics",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159250",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2025-872 du 1er septembre 2025 fixant la valeur du seuil mentionné au 2° du IV de l'article R. 302-14 du code de la construction et de l'habitation pour la période triennale 2026-2028 (rectificatif)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159292",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-11-28",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1103 du 30 novembre 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République unie de Tanzanie relatif aux services aériens (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055167886",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1104 du 30 novembre 2026 visant à exercer l'accès à l'emploi, à pérenniser et à étendre progressivement l'expérimentation « territoires zéro chômeur de longue durée » comme solution de retour à l'emploi pour les personnes privées durablement d'emploi (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055167888",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1105 du 30 novembre 2026 modifiant le décret n° 2008-680 du 9 juillet 2008 portant organisation de l'administration centrale des ministères chargés de la transition écologique, de la cohésion des territoires et de la mer",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055167932",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1106 du 30 novembre 2026 relatif à la mise à disposition et au détachement d'agents hospitaliers auprès d'un groupement territorial social et médico-social",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168257",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1107 du 27 novembre 2026 relatif à la direction générale de l'administration et de la fonction publique et à la politique de ressources humaines dans la fonction publique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168486",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1108 du 30 novembre 2026 modifiant le décret n° 2006-742 du 27 juin 2006 portant création d'une aide à la sécurité des débits de tabac et modifiant l'article 281 de l'annexe II au code général des impôts",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168540",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise",
+    "Stratégie"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1109 du 30 novembre 2026 modifiant le décret n° 2014-133 du 17 février 2014 fixant l'organisation de l'administration centrale des ministères de l'éducation nationale, de la jeunesse et des sports et de l'enseignement supérieur et de la recherche",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168583",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-01",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1110 du 30 novembre 2026 relatif à la commission chargée du conseil en évolution professionnelle et à la prévention des conflits d'intérêts au sein de France compétences",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175139",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-02",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1111 du 1er décembre 2026 portant renouvellement de classement du parc naturel régional du Pilat (région Auvergne-Rhône-Alpes)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175160",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-02",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1112 du 3 décembre 2026 de finances de fin de gestion pour 2026 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181774",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1113 du 2 décembre 2026 modifiant le statut particulier des délégués au permis de conduire et à la sécurité routière",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181810",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1114 du 2 décembre 2026 relatif au statut d'emploi de chef de mission de l'agriculture et de l'environnement",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181894",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1115 du 2 décembre 2026 relatif aux pharmacies à usage intérieur des titulaires de l'autorisation d'activité de médecine nucléaire",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181948",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1116 du 2 décembre 2026 modifiant l'article D. 5143-8 du code de la santé publique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181958",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1117 du 2 décembre 2026 relatif aux modalités de transmission des informations permettant le calcul de l'assiette et du montant remboursé par l'assurance maladie en application de l'article L. 138-11 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181968",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1118 du 2 décembre 2026 modifiant le décret n° 2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182143",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-04",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2025-568 du 23 juin 2025 visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (rectificatif)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194343",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1119 du 3 décembre 2026 relatif à l'attribution des qualifications en santé appliquées aux armées",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194411",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1120 du 4 décembre 2026 relatif à l'inscription des demandeurs d'emploi auprès de l'opérateur France Travail",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194463",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1121 du 3 décembre 2026 relatif à la participation de magistrats aux audiences et délibérés des juridictions de Saint-Pierre-et-Miquelon par un moyen de communication audiovisuelle",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194473",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1122 du 3 décembre 2026 visant à compléter la procédure de règlement des différends commerciaux agricoles",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194524",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1123 du 2 décembre 2026 modifiant le décret n° 2014-133 du 17 février 2014 fixant l'organisation de l'administration centrale des ministères de l'éducation nationale, de la jeunesse et des sports et de l'enseignement supérieur et de la recherche",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194608",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1124 du 3 décembre 2026 relatif à la prise en charge dérogatoire temporaire de certains dispositifs médicaux à usage individuel par l'assurance maladie en cas de rupture d'approvisionnement",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194632",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1125 du 3 décembre 2026 relatif aux locaux accueillant des enfants de moins de trois ans confiés au titre de la protection de l'enfance en pouponnière à caractère social autonome ou au sein d'un autre établissement social et médico-social",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194647",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1126 du 3 décembre 2026 modifiant les dispositions relatives à la transmission d'échantillons de biologie médicale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194684",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1127 du 4 décembre 2026 relatif à la composition de diverses instances du système de santé",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194694",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1128 du 2 décembre 2026 relatif à la restitution de biens culturels ayant fait l'objet d'une appropriation illicite",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194729",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1129 du 2 décembre 2026 incluant la contribution de l'employeur aux garanties complémentaires des salariés dans les revenus professionnels pris en compte pour déterminer le montant du revenu de solidarité active et de la prime d'activité",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799",
+   "extrait": "",
+   "themes": [
+    "Contrats",
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1130 du 30 novembre 2026 relatif à la compensation en temps ou à l'indemnisation des astreintes, des interventions au cours des astreintes et des contraintes particulières de travail au bénéfice des personnels ingénieurs et techniques des établissements publics à caractère scientifiqu",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194832",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-05",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1131 du 7 décembre 2026 autorisant la création des installations nucléaires de base dénommées Penly 3 et Penly 4, comportant chacune un réacteur nucléaire de type EPR2, sur le site de Penly (Seine-Maritime)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201842",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-08",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1132 du 7 décembre 2026 modifiant le décret n° 2014-812 du 16 juillet 2014 pris pour l'application du second alinéa du 2 de l'article 200 quater du code général des impôts et du dernier alinéa du 2 du I de l'article 244 quater U du code général des impôts",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202225",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-08",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1133 du 7 décembre 2026 relatif à l'autorité compétente en matière de gestion des données issues de la déclaration annuelle des substances à l'état nanoparticulaire",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207665",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-09",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1134 du 7 décembre 2026 relatif à la fusion-absorption du centre hospitalier de Cayenne, du centre hospitalier de l'ouest guyanais et du centre hospitalier de Kourou par le centre hospitalier régional de Guyane",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207823",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-09",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1135 du 7 décembre 2026 relatif au règlement disciplinaire type des fédérations sportives agréées",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208008",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-09",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1136 du 8 décembre 2026 approuvant la convention de concession passée entre l'Etat et la société AREL pour la liaison autoroutière A154-A120 ainsi que le cahier des charges annexé à cette convention",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208062",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-09",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1137 du 9 décembre 2026 relatif à l'élection du Président de la République et au vote par procuration",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222133",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1138 du 7 décembre 2026 modifiant certaines dispositions du code de la défense relatives aux commandements de forces françaises à l'étranger",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222188",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1139 du 8 décembre 2026 modifiant le décret n° 2026-995 du 27 octobre 2026 portant création d'une aide exceptionnelle à destination des entreprises de moins de deux cent cinquante salariés ayant subi des dommages lors des troubles urbains intervenus en marge des manifestations des 17 ",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222197",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1140 du 8 décembre 2026 relatif aux modalités de détention, transport et conservation des armes de service remises à certains agents affectés dans les équipes de sécurité pénitentiaire",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222329",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1141 du 8 décembre 2026 modifiant le décret n° 84-966 du 22 octobre 1984 instituant le répertoire des entreprises contrôlées majoritairement par l'Etat",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222381",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1142 du 9 décembre 2026 pris pour l'application de l'article L. 312-70 du code des impositions sur les biens et services",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1143 du 8 décembre 2026 portant publication des résolutions 2024-I-11 et 2024-I-12, adoptées le 13 juin 2024 et de la résolution 2025-II-11, adoptée le 4 décembre 2025 de la Commission centrale pour la navigation du Rhin (CCNR) relatives au Règlement de police pour la navigation du Rh",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222716",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1144 du 8 décembre 2026 relatif au recouvrement des pensions alimentaires mises en œuvre par les organismes débiteurs de prestations familiales",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222730",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1145 du 8 décembre 2026 relatif au dossier médical partagé et autorisant une catégorie de traitement de données comportant le numéro d'inscription au répertoire national d'identification des personnes physiques",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222748",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1146 du 8 décembre 2026 portant création d'un traitement de données à caractère personnel dénommé « Plateforme de coordination nationale sur les violences en santé - Plateforme CNVS »",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222785",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1147 du 8 décembre 2026 portant changement du nom de communes",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222909",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1148 du 9 décembre 2026 portant virement de crédits",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222920",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1149 du 9 décembre 2026 portant transfert de crédits",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222929",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1150 du 9 décembre 2026 portant virement de crédits",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222940",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1151 du 9 décembre 2026 portant transfert de crédits",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222950",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1152 du 9 décembre 2026 portant transfert de crédits",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222959",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1153 du 9 décembre 2026 pris en application de l'article 44 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances au titre de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 et de la loi n° 2026-1112 du 3 décembre 2026 de finances de fin de gestion",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222966",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1154 du 9 décembre 2026 portant virement de crédits",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223006",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1155 du 8 décembre 2026 relatif aux délégations de signature et de pouvoir de l'administrateur du Collège de France",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223074",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1156 du 9 décembre 2026 portant adaptation du régime de dispense de formalités d'urbanisme applicable aux constructions nécessaires au relogement d'urgence des personnes victimes d'un sinistre ou d'une catastrophe naturelle ou technologique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223119",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-10",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1157 du 9 décembre 2026 relatif à la création du répertoire départemental unique et portant modification de la composition du comité régional de l'installation et de la transmission en agriculture",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233510",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-11",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1158 du 11 décembre 2026 visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240167",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-12",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1159 du 11 décembre 2026 relatif à la compétence des commissions pluridisciplinaires des mesures de sûretés en matière d'avis préalable à l'octroi d'une libération conditionnelle à certains condamnés",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240372",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-12",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1145 du 8 décembre 2026 relatif au dossier médical partagé et autorisant une catégorie de traitement de données comportant le numéro d'inscription au répertoire national d'identification des personnes physiques (rectificatif)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240558",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-12",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1160 du 11 décembre 2026 approuvant le troisième avenant au contrat de concession de travaux passé entre l'Etat et la société mentionnée à l'article L. 2111-3 du code des transports pour la conception, le financement, la réalisation ou l'aménagement, l'exploitation ainsi que la mainte",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240659",
+   "extrait": "",
+   "themes": [
+    "Contrats",
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-12",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1161 du 11 décembre 2026 portant création de la délégation au monde combattant, à la mémoire et à la culture et tirant les conséquences de cette création",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241144",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1162 du 12 décembre 2026 portant attribution d'une aide exceptionnelle de fin d'année aux bénéficiaires du revenu de solidarité active et aux bénéficiaires de l'allocation de solidarité spécifique, de la prime forfaitaire pour reprise d'activité et de l'allocation équivalent retraite",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241327",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1163 du 12 décembre 2026 portant attribution d'une aide exceptionnelle de fin d'année spécifique à Mayotte destinée aux bénéficiaires du revenu de solidarité active et aux bénéficiaires de l'allocation de solidarité spécifique et de la prime forfaitaire pour reprise d'activité",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241367",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1164 du 9 décembre 2026 modifiant le décret n° 2022-1165 du 20 août 2022 portant création et organisation de l'inspection générale de l'environnement et du développement durable",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241416",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1165 du 11 décembre 2026 relatif à l'usage des caméras embarquées par les personnels de surveillance de l'administration pénitentiaire dans le cadre de leurs missions de transfèrement et d'extraction",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241510",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1166 du 11 décembre 2026 relatif à la composition du Conseil supérieur de l'éducation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241607",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1167 du 12 décembre 2026 relatif à l'établissement public du Mont-Saint-Michel et au Centre des monuments nationaux",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241670",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1168 du 11 décembre 2026 relatif à la réserve opérationnelle de l'administration des douanes",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241734",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1169 du 11 décembre 2026 relatif à l'indemnisation des réservistes de l'administration des douanes",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241738",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n°°2026-1170 du 11 décembre 2026 modifiant le code des transports en matière de suivi et de contrôle de la durée du travail des personnels roulants du transport routier",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241832",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1171 du 11 décembre 2026 modifiant diverses dispositions relatives aux autorisations d'urbanisme",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241874",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-13",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1172 du 14 décembre 2026 relatif au Fichier national automatisé des empreintes génétiques et au fichier automatisé des empreintes digitales",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253077",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-15",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1173 du 14 décembre 2026 modifiant le décret n° 2025-1072 du 7 novembre 2025 relatif à l'attribution d'une fraction des quotas du produit de la mise aux enchères des quotas d'émission de gaz à effet de serre aux autorités organisatrices de la mobilité",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253362",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-15",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1174 du 14 décembre 2026 portant prorogation des mandats des membres du Conseil national de l'habitat",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-15",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1175 du 14 décembre 2026 portant diverses mesures dans le domaine des armes",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259531",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1176 du 14 décembre 2026 modifiant le décret n° 2014-206 du 21 février 2014 portant délimitation des cantons dans le département du Cher",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259667",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1177 du 11 décembre 2026 relatif à la direction de l'immobilier et de l'infrastructure de défense et portant délégation de pouvoirs du ministre de la défense en matière environnementale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259719",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1178 du 11 décembre 2026 portant création de la direction de l'immobilier et de l'infrastructure de défense et tirant ses conséquences sur divers décrets",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259734",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1179 du 15 décembre 2026 modifiant le taux de cotisation du régime de prestations maladie en espèces des professionnels libéraux et fixant pour 2026 les paramètres des régimes d'assurance vieillesse complémentaire et d'assurance invalidité-décès des professionnels libéraux et des arti",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1180 du 14 décembre 2026 relatif à la protection du champ de vue d'un établissement de signalisation maritime implanté sur la commune de Plouarzel (Finistère)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260133",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1181 du 14 décembre 2026 supprimant de la partie réglementaire du code rural et de la pêche maritime la durée minimale d'adhésion aux organisations de producteurs et à leurs associations dans le secteur du lait et des produits laitiers",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260276",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1182 du 11 décembre 2026 relatif à l'aide à l'insonorisation des logements des riverains des aérodromes mentionnés à l'article L. 6360-1 du code des transports",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260784",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-16",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1183 du 16 décembre 2026 autorisant l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs et l'approbation de l'addendum à l'accord multilatéral entre autorités c",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272698",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1184 du 16 décembre 2026 autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272701",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272703",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1186 du 16 décembre 2026 portant délégation de pouvoir en matière disciplinaire à l'égard de personnels de la police nationale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272765",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1187 du 14 décembre 2026 relatif à la procédure d'approbation du projet de répartition des contributions de l'association chargée de la gestion du fonds de développement pour l'insertion professionnelle des handicapés",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272880",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1188 du 16 décembre 2026 relatif à l'usage des caméras installées sur des aéronefs par les services de l'administration pénitentiaire dans le cadre de leurs missions",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272911",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1189 du 16 décembre 2026 abrogeant le décret n° 2013-626 du 16 juillet 2013 autorisant un traitement automatisé de données à caractère personnel dénommé Harmonie relatif à la gestion des ressources humaines du ministère de la justice",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272941",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1190 du 16 décembre 2026 modifiant le décret n° 2016-793 du 14 juin 2016 autorisant le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) à créer une installation nucléaire de base dénommée DIADEM sur le site de Marcoule, dans la commune de Chusclan (Gard)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272996",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1191 du 16 décembre 2026 portant publication de l'accord entre le Gouvernement de la République française et l'Agence spatiale européenne relatif au Centre spatial guyanais et aux prestations associées (période 2023-2035), signé à Paris le 22 mars 2023 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273121",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1192 du 16 décembre 2026 portant publication de l'accord entre le Gouvernement de la République française et l'Agence spatiale européenne concernant les installations de l'Agence spatiale européenne en France, signé à Paris le 22 mars 2023 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273137",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-17",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1193 du 17 décembre 2026 autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses Etats membres, d'une part, et la République socialiste du Vietnam, d'autre part (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279246",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1194 du 17 décembre 2026 autorisant l'approbation de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement de la République de l'Inde du 29 septembre 1992 en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts ",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279248",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1195 du 17 décembre 2026 relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du r",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279250",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1196 du 17 décembre 2026 portant relèvement du salaire minimum de croissance à Mayotte",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1197 du 16 décembre 2026 concernant les indications géographiques relatives au vin, aux boissons spiritueuses et aux produits agricoles, les indications géographiques relatives aux produits artisanaux et industriels, ainsi que les spécialités traditionnelles garanties et les mentions ",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279523",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1198 du 16 décembre 2026 relatif aux conditions de nomination à la commission d'immatriculation de l'organisme en charge de la tenue du registre unique des intermédiaires en assurance, banque et finance",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279536",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Ordonnance n° 2026-1199 du 17 décembre 2026 modifiant diverses dispositions relatives aux piégeurs agréés, aux vétérinaires et aux médicaments vétérinaires",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279669",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Ordonnance n° 2026-1200 du 17 décembre 2026 relative au renforcement et à l'amélioration des contrôles en matière de santé et de protection des végétaux",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279703",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1201 du 16 décembre 2026 modifiant le décret n° 2015-1261 du 9 octobre 2015 fixant la liste des vins de base destinés à l'élaboration de vins mousseux ou pétillants, des vins rosés tranquilles, des vins rouges tranquilles et des vins blancs tranquilles bénéficiant d'une appellation d'",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279763",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1202 du 16 décembre 2026 portant prolongation de l'expérimentation relative aux conditions de constitution d'un volume complémentaire individuel et d'un volume substituable individuel pour les vins bénéficiant d'une appellation d'origine protégée",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279776",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1203 du 16 décembre 2026 portant publication du protocole portant amendement de l'accord de coopération culturelle et technique entre le Gouvernement de la République française et le gouvernement de la République de Corée, signé à Séoul le 3 avril 2026 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279813",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1204 du 16 décembre 2026 modifiant le décret n° 2019-381 du 29 avril 2019 fixant la liste des professions mentionnées au I de l'article 7 de l'ordonnance n° 2016-1809 du 22 décembre 2016 relative à la reconnaissance des qualifications professionnelles de professions réglementées",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279821",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1205 du 16 décembre 2026 relatif à la réduction de la durée minimale d'exercice préalable requise pour exercer comme infirmier en pratique avancée",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279834",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Ordonnance n° 2026-1206 du 17 décembre 2026 relative aux mesures relevant du domaine de la loi nécessaires pour la mise en œuvre dans le droit interne des principes du code mondial antidopage et portant diverses modifications du code du sport relatives à la lutte contre le dopage",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280277",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1207 du 17 décembre 2026 relatif à la mise en œuvre des principes du code mondial antidopage applicable en 2027 et à la rationalisation des dispositions en matière de prévention et de lutte contre le dopage humain",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280429",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1208 du 16 décembre 2026 portant création d'un traitement de données à caractère personnel dénommé « DossierFacile »",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280667",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-18",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1185 du 16 décembre 2026 visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (rectificatif)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055295782",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-12-19",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1209 du 16 décembre 2026 portant modification des limites territoriales de communes et de cantons du département de la Loire-Atlantique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055295791",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-19",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1018 du 27 octobre 2026 portant classement, parmi les sites des départements du Cher et de la Nièvre, du site de la butte de Sancerre et de son écrin, sur les communes de Bannay, Bué, Crézancy-en-Sancerre, Menetou-Râtel, Ménétréol-sous-Sancerre, Sainte-Gemme-en-Sancerrois, Saint-Satur",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296043",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-19",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1210 du 16 décembre 2026 portant diverses dispositions relatives au financement des établissements de santé",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-19",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1211 du 16 décembre 2026 portant ajout d'informations mises à disposition du Comité social économique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297516",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-20",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1212 du 18 décembre 2026 portant publication du sixième avenant à la Convention du 19 janvier 1967, modifiée par l'avenant du 6 juillet 1971, entre le Gouvernement de la République française et le Gouvernement de la République fédérale d'Allemagne sur la construction et l'exploitation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297878",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-20",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1213 du 18 décembre 2026 relatif aux modalités de mise en œuvre du prélèvement direct par les plateformes numériques des cotisations et contributions sociales dues par les micro-entrepreneurs et à la lutte contre la fraude aux cotisations sociales",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise",
+    "Stratégie"
+   ],
+   "publie": "2026-12-20",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1214 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-22",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1215 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-22",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1216 du 21 décembre 2026 portant abrogation du décret n° 99-443 du 28 mai 1999 relatif au cahier des clauses techniques générales applicables aux marchés publics de contrôle technique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309345",
+   "extrait": "",
+   "themes": [
+    "Contrats"
+   ],
+   "publie": "2026-12-22",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1217 du 21 décembre 2026 relatif à la composition et au fonctionnement du conseil de la simplification pour les entreprises",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309397",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-22",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1218 du 22 décembre 2026 modifiant le décret n° 2023-584 du 11 juillet 2023 relatif à la prise en charge, à titre expérimental, des frais de changement de résidence des agents publics nommés sur un emploi de préfet ou de sous-préfet",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055317901",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1219 du 22 décembre 2026 relatif aux caractéristiques du portail numérique des droits sociaux",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318077",
+   "extrait": "",
+   "themes": [
+    "Stratégie"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1220 du 22 décembre 2026 relatif à la coordination et à l'animation de la réserve d'ingénierie destinée à fournir un appui technique et administratif aux communes sinistrées ou particulièrement exposées aux inondations",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318106",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1221 du 21 décembre 2026 modifiant le statut d'emploi de directeur fonctionnel des services de greffe judiciaires",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318152",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1222 du 21 décembre 2026 modifiant le décret n° 2015-1277 du 13 octobre 2015 fixant l'échelonnement indiciaire applicable aux membres du corps des directeurs des services de greffe judiciaires, aux emplois de directeur fonctionnel des services de greffe judiciaires, aux membres du cor",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318182",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1223 du 21 décembre 2026 déterminant l'autorité administrative compétente pour prononcer les sanctions et définissant les modalités de publicité des sanctions et mesures d'injonction prises en application des articles L. 631-25 et L. 631-26 du code rural et de la pêche maritime",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318213",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1224 du 21 décembre 2026 relatif à l'assurance des risques résultant d'émeutes et à la gestion financière de certains fonds administrés par la caisse centrale de réassurance",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318233",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1225 du 21 décembre 2026 d'application de l'article 29 de la loi n° 2026-403 du 26 mai 2026 de simplification de la vie économique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318300",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1226 du 21 décembre 2026 relatif à la dissolution de l'établissement de gestion extinctive de la caisse municipale de Rouen",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318313",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1227 du 21 décembre 2026 relatif aux contestations de l'usage par une société d'aménagement foncier et d'établissement rural de son droit d'opposition à la conclusion ou à la cession d'un bail emphytéotique",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318340",
+   "extrait": "",
+   "themes": [
+    "Contrats",
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1228 du 21 décembre 2026 relatif à l'organisation de l'Office national d'information sur les enseignements et les professions (ONISEP)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318427",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1229 du 21 décembre 2026 portant extension à la Polynésie française, à la Nouvelle-Calédonie et aux îles Wallis et Futuna de diverses dispositions relatives aux recherches cliniques",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318515",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1230 du 21 décembre 2026 relatif au classement dans la catégorie des médicaments à prescription réservée à certains médecins",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318902",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-23",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1231 du 23 décembre 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République de Moldova relatif à la coopération dans le domaine de la défense (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332457",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1232 du 23 décembre 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République de Moldavie dans le domaine de la sécurité sociale (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332459",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1233 du 23 décembre 2026 visant à conforter la filière cinématographique en France (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332461",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332485",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1235 du 23 décembre 2026 visant à mettre fin au devoir conjugal (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332761",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1236 du 23 décembre 2026 visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332764",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1237 du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332794",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1238 du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1239 du 22 décembre 2026 relatif au contrôle des activités exercées pour le compte d'une entité étrangère et visant à éviter les détournements à des fins de terrorisme ou de prolifération",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332890",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1240 du 22 décembre 2026 révisant le barème des saisies et cessions des rémunérations",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333168",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1241 du 22 décembre 2026 relatif au recouvrement des indus de prestations de vieillesse des personnes non salariées des professions agricoles",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333295",
+   "extrait": "",
+   "themes": [
+    "Contrats",
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1242 du 22 décembre 2026 portant publication de l'amendement à l'annexe I de la convention internationale contre le dopage dans le sport, adopté à Paris le 15 novembre 2026 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333443",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1243 du 22 décembre 2026 portant publication de l'Accord multilatéral entre autorités compétentes portant sur l'échange des informations GloBE, signé à Paris le 9 juillet 2025 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333454",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1244 du 22 décembre 2026 relatif aux recrutements réservés exceptionnels prévus par l'article 13 de la loi n° 2024-450 du 21 mai 2024 relative à l'organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333683",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1245 du 22 décembre 2026 portant création d'une indemnité de maintien de la rémunération des fonctionnaires affectés au sein de l'Autorité de sûreté nucléaire et de radioprotection à l'issue d'un recrutement réservé exceptionnel",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333703",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1246 du 22 décembre 2026 portant création de l'Agence de mutualisation pour les bibliothèques, la recherche et l'enseignement supérieur (AMBRE)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333841",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1247 du 22 décembre 2026 approuvant l'avenant n° 1 à la convention de concession de la zone civile de l'aérodrome de Lorient-Lann-Bihoué",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333939",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1248 du 21 décembre 2026 relatif à la gouvernance de l'Agence nationale de l'habitat",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055334019",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-24",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1249 du 22 décembre 2026 portant suppression des dispositions réglementaires relatives au Conseil supérieur de la réserve militaire",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345876",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-26",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1250 du 22 décembre 2026 relatif aux motifs légitimes justifiant l'absence du titulaire du compte personnel de formation aux évaluations et épreuves d'examen mentionnées au troisième alinéa du I de l'article L. 6323-6 du code du travail",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-26",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Ordonnance n° 2026-648 du 22 juillet 2026 relative à la sécurité sociale à Saint-Pierre-et-Miquelon (rectificatif)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345921",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-26",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1251 du 22 décembre 2026 relatif aux modalités d'agrément et d'assermentation des agents des gestionnaires des réseaux publics de distribution d'électricité et de gaz naturel habilités à constater les destructions, dégradations ou détériorations légères sur les dispositifs de comptage",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346010",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-26",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1252 du 22 décembre 2026 relatif à la représentativité des syndicats professionnels des entreprises du médicament pour l'application de l'article L. 162-17-4 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346266",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-26",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1253 du 25 décembre 2026 relatif à l'obligation de vigilance du maître de l'ouvrage en matière de travail dissimulé",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346401",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-26",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1254 du 25 décembre 2026 relatif au modèle et au contenu minimal de la convention prévue à l'article L. 146-9 du code de l'action sociale et des familles entre la maison départementale des personnes handicapées, l'opérateur France Travail et les organismes mentionnés à l'article L. 52",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347349",
+   "extrait": "",
+   "themes": [
+    "Gestion d'entreprise"
+   ],
+   "publie": "2026-12-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1255 du 22 décembre 2026 opérationnalisant le nouveau cas de déblocage anticipé du PER introduit par l'article 4 de la loi n° 2026-492 du 12 juin 2026",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347649",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1256 du 25 décembre 2026 relatif aux contributions dues à l'Autorité des marchés financiers",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347676",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-27",
+   "vu_le": "2026-12-27"
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1257 du 21 décembre 2026 relatif à l'amélioration de l'identification par les organismes de sécurité sociale des vendeurs ou prestataires effectuant des opérations par le biais d'un opérateur de plateforme",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347962",
+   "extrait": "",
+   "themes": [
+    "Autres textes officiels (UE et Journal officiel)"
+   ],
+   "publie": "2026-12-27",
+   "vu_le": "2026-12-27"
+  },
   {
    "source": "Union européenne (EUR-Lex)",
    "titre": "Règlement (UE) 2026/2846 du Conseil du 17 décembre 2026 modifiant le règlement (UE) n° 833/2014 concernant des mesures restrictives eu égard aux actions de la Russie déstabilisant la situation en Ukraine",
@@ -2381,6 +4356,185 @@
   "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2706": "2026-12-27",
   "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2776": "2026-12-27",
   "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2694": "2026-12-27",
-  "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2653": "2026-12-27"
+  "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026L2653": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150044": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150046": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150073": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150104": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150127": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150180": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150233": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150314": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150334": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150370": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150598": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150719": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158801": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055158821": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159033": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159156": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159191": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159250": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159292": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055167886": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055167888": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055167932": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168257": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168486": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168540": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168583": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175139": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175160": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181774": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181810": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181894": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181948": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181958": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181968": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182143": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194343": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194411": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194463": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194473": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194524": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194608": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194632": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194647": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194684": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194694": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194729": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194799": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194832": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201842": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202225": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207665": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055207823": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208008": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055208062": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222133": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222188": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222197": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222329": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222381": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222394": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222716": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222730": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222748": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222785": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222909": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222920": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222929": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222940": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222950": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222959": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222966": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223006": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223074": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223119": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233510": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240167": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240372": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240558": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240659": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241144": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241327": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241367": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241416": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241510": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241607": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241670": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241734": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241738": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241832": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241874": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253077": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253362": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259531": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259667": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259719": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259734": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260043": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260133": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260276": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260784": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272698": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272701": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272703": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272765": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272880": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272911": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272941": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272996": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273121": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273137": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279246": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279248": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279250": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279332": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279523": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279536": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279669": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279703": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279763": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279776": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279813": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279821": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279834": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280277": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280429": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055280667": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055295782": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055295791": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296043": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297516": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297878": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309345": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309397": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055317901": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318077": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318106": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318152": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318182": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318213": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318233": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318300": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318313": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318340": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318427": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318515": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318902": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332457": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332459": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332461": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332485": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332761": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332764": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332794": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332890": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333168": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333295": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333443": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333454": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333683": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333703": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333841": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333939": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055334019": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345876": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345921": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346010": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346266": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346401": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347349": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347649": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347676": "2026-12-27",
+  "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347962": "2026-12-27"
  }
 }
