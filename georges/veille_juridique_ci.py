@@ -13,6 +13,7 @@ FLUX = {
     "CNIL": "https://www.cnil.fr/fr/rss.xml",
 }
 # Droit de l'UE : EUR-Lex bloque les robots, on interroge l'Office des publications (SPARQL), actes des 30 derniers jours.
+# shortcut: le serveur renvoie parfois une réponse partielle (89 à 107 lignes constatées) ; la fenêtre de 30 jours relue chaque jour rattrape. Paginer si des actes manquent.
 UE = "Union européenne (EUR-Lex)"
 AUTRES = "Autres textes de l'UE"
 SPARQL = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
