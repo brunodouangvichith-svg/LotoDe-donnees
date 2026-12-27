@@ -118,6 +118,51 @@
      "cote": 14.0
     }
    ]
+  },
+  "2026-12-27": {
+   "releve": "27/12 à 13 h 58",
+   "chevaux": [
+    {
+     "num": 18,
+     "nom": "FRANK GIO",
+     "cote": 4.3
+    },
+    {
+     "num": 17,
+     "nom": "DREAM MINE",
+     "cote": 5.6
+    },
+    {
+     "num": 8,
+     "nom": "LIBERTE DE CHOISEL",
+     "cote": 7.9
+    },
+    {
+     "num": 11,
+     "nom": "LIZA JOSSELYN",
+     "cote": 8.9
+    },
+    {
+     "num": 4,
+     "nom": "LORD DU BASSIN",
+     "cote": 10.0
+    },
+    {
+     "num": 7,
+     "nom": "L'AS DESBOIS",
+     "cote": 11.0
+    },
+    {
+     "num": 15,
+     "nom": "FREE TIME JEPSON",
+     "cote": 16.0
+    },
+    {
+     "num": 14,
+     "nom": "KEEP ASKING",
+     "cote": 18.0
+    }
+   ]
   }
  }
 }
