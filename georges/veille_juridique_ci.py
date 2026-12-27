@@ -1,7 +1,7 @@
 """Veille juridique : nouvelles lois et contraintes qui touchent la gestion d'entreprise, la stratégie et les contrats.
 Flux officiels, bibliothèque standard seulement. Écrit georges/data/veille_juridique.json et .md (les nouveautés s'ajoutent, 120 jours gardés).
 Le tri par mots-clés est indicatif : il signale ce qu'il faut lire, il n'analyse pas les conséquences. Contenu externe stocké tel quel, jamais exécuté."""
-import gzip, html, json, os, re, sys, time, urllib.request
+import gzip, html, json, os, re, sys, time, urllib.parse, urllib.request
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 
@@ -12,11 +12,22 @@ FLUX = {
     "Ministère de l'Économie": "https://www.economie.gouv.fr/rss/toutesactualites",
     "CNIL": "https://www.cnil.fr/fr/rss.xml",
 }
+# Droit de l'UE : EUR-Lex bloque les robots, on interroge l'Office des publications (SPARQL), actes des 30 derniers jours.
+UE = "Union européenne (EUR-Lex)"
+AUTRES = "Autres textes de l'UE"
+SPARQL = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?celex ?date ?titre WHERE {
+  ?w cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?date .
+  ?e cdm:expression_belongs_to_work ?w ; cdm:expression_title ?titre ;
+     cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/FRA> .
+  FILTER(?date >= "%s"^^<http://www.w3.org/2001/XMLSchema#date>)
+  FILTER(REGEX(STR(?celex), "^3[0-9]{4}[LR][0-9]{4}$"))
+} ORDER BY DESC(?date) LIMIT 2000"""
 # Débuts de mots : « contrat » couvre « contrats » et « contractuel » a sa propre entrée.
 THEMES = {
     "Contrats": r"contrat|contractuel|bail|baux|clause|conditions générales|fournisseur|sous-trait|facturation|facture|créance|recouvrement|délais? de paiement|consommat|commande publique|marchés? publics?|résiliation|garantie",
     "Gestion d'entreprise": r"entreprise|employeur|salari|travail|paie\b|cotisation|urssaf|impôt|fiscal|tva\b|comptab|déclaration|obligation|dirigeant|société|micro-entrepr|données personnelles|rgpd|cybersécurité|sanction",
-    "Stratégie": r"concurrence|investissement|subvention|aides? (aux|à l)|export|douan|environnement|climat|carbone|durabilité|csrd|énergie|intelligence artificielle|numérique|souveraineté|fusion|acquisition|reprise|transmission",
+    "Stratégie": r"concurrence|investissement|subvention|aides? (aux|à l)|export|douan|environnement|climat|carbone|durabilité|csrd|énergie|émissions|antidumping|contingents? tarifaires?|intelligence artificielle|numérique|souveraineté|fusion|acquisition|reprise|transmission",
 }
 
 def texte(s):
@@ -43,17 +54,27 @@ def lire(source, xml):
         if th:
             yield {"source": source, "titre": titre[:200], "url": url, "extrait": extrait, "themes": th, "publie": date_pub(i)}
 
+def lire_ue(brut):
+    """Règlements et directives. Les actes d'exécution (très techniques) sont écartés."""
+    for b in json.loads(brut)["results"]["bindings"]:
+        celex, titre = b["celex"]["value"], texte(b["titre"]["value"])
+        if re.search(r"d[’']exécution", titre.split(" du ")[0]):
+            continue
+        titre = re.sub(r"\s*\(Texte présentant de l[’']intérêt pour l[’']EEE\.?\)", "", titre)
+        yield {"source": UE, "titre": titre[:300], "url": f"https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:{celex}",
+               "extrait": "", "themes": themes(titre) or [AUTRES], "publie": b["date"]["value"][:10]}
+
 def telecharge(url):
     req = urllib.request.Request(url, headers={"User-Agent": "veille-juridique/1.0", "Accept-Encoding": "gzip"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=90) as r:
         b = r.read()
     return gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
 
 def markdown(date, items):
     L = [f"# Veille juridique entreprise : {date}", "", "*Tri automatique par mots-clés à partir de flux officiels : à vérifier sur le texte source, ce n'est pas un avis juridique.*", ""]
-    for th in THEMES:
+    for th in [*THEMES, AUTRES]:
         L += [f"## {th}", ""]
-        L += [f"- {x['publie'] or 'repéré le ' + x['vu_le']} · [{x['titre'].replace('[', '(').replace(']', ')')}]({x['url'].replace(')', '%29')}) ({x['source']}) : {x['extrait'][:200].replace('<', '&lt;')}" for x in sorted(items, key=lambda x: x["publie"] or x["vu_le"], reverse=True) if th in x["themes"]] or ["Rien à signaler."]
+        L += [f"- {x['publie'] or 'repéré le ' + x['vu_le']} · [{x['titre'].replace('[', '(').replace(']', ')')}]({x['url'].replace(')', '%29')}) ({x['source']})" + (f" : {x['extrait'][:200]}".replace("<", "&lt;") if x["extrait"] else "") for x in sorted(items, key=lambda x: x["publie"] or x["vu_le"], reverse=True) if th in x["themes"]] or ["Rien à signaler."]
         L.append("")
     return "\n".join(L)
 
@@ -63,6 +84,10 @@ def test():
     r = list(lire("t", xml))
     assert [(x["url"], x["extrait"], x["themes"]) for x in r] == [("https://x.fr/a", "Pour les entreprises", ["Contrats", "Gestion d'entreprise"])], r
     assert r[0]["publie"] == "2026-12-21"
+    b = lambda c, t: {"celex": {"value": c}, "date": {"value": "2026-12-01"}, "titre": {"value": t}}
+    u = list(lire_ue(json.dumps({"results": {"bindings": [b("32026R0001", "Règlement d’exécution (UE) 2026/1 de la Commission"),
+        b("32026L0002", "Directive (UE) 2026/2 du Conseil sur les contrats (Texte présentant de l’intérêt pour l’EEE)"), b("32026R0003", "Règlement (UE) 2026/3 sur les abeilles")]}})))
+    assert [(x["titre"], x["themes"]) for x in u] == [("Directive (UE) 2026/2 du Conseil sur les contrats", ["Contrats"]), ("Règlement (UE) 2026/3 sur les abeilles", [AUTRES])], u
     assert themes("Le débat sur la corrida") == []
 
 def main():
@@ -73,16 +98,19 @@ def main():
     limite = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 120 * 86400))
     vus = anc.get("vus", {})  # url -> dernier jour présente dans un flux
     items, nouveaux, pannes = anc.get("items", []), [], []
-    for source, url in FLUX.items():
+    depuis = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 30 * 86400))
+    ue = "https://publications.europa.eu/webapi/rdf/sparql?" + urllib.parse.urlencode({"query": SPARQL % depuis, "format": "application/sparql-results+json"})
+    sources = [(s, u, lambda b, s=s: lire(s, b)) for s, u in FLUX.items()] + [(UE, ue, lire_ue)]
+    for source, url, parse in sources:
         try:
-            for x in lire(source, telecharge(url)):
+            for x in parse(telecharge(url)):
                 if x["url"] not in vus:
                     nouveaux.append({**x, "vu_le": date})
                 vus[x["url"]] = date
         except Exception as e:
             pannes.append(source)
             print(f"::warning::{source} indisponible : {str(e)[:100]}", flush=True)
-    if len(pannes) == len(FLUX):
+    if len(pannes) == len(sources):
         raise SystemExit("abandon : aucun flux lisible, rien n'est écrit")
     j = {"date": date, "nouveaux": len(nouveaux), "pannes": pannes,
          "items": nouveaux + [x for x in items if x["vu_le"] >= limite],
