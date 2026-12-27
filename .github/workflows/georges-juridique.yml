@@ -1,0 +1,33 @@
+name: Georges, veille juridique entreprise
+
+# Chaque jour à 6 h 30 UTC : nouvelles lois et contraintes (gestion, stratégie, contrats). Lancement manuel possible.
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georges-juridique
+
+jobs:
+  juridique:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Veille juridique
+        run: python -X utf8 georges/veille_juridique_ci.py
+      - name: Enregistrer la veille
+        run: |
+          git add georges/data/veille_juridique.json georges/data/veille_juridique.md
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Veille juridique du $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((RANDOM % 12 + 3)); done
+          exit 1
