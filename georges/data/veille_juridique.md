@@ -1,4 +1,4 @@
-# Veille juridique entreprise : 2026-12-27
+# Veille juridique entreprise : 2026-12-28
 
 *Tri automatique par mots-clés à partir de flux officiels : à vérifier sur le texte source, ce n'est pas un avis juridique.*
 
