@@ -1,6 +1,6 @@
 # Dossiers Georges : 2026-12-28
 
-*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. 1322 valeurs.*
+*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. 1325 valeurs.*
 
 | Valeur | Société | Secteur |
 |---|---|---|
@@ -708,6 +708,7 @@
 | [HSHP.OL](HSHP.OL.md) | Himalaya Shipping Ltd. | Industrials |
 | [HSPG.OL](HSPG.OL.md) | Høland og Setskog Sparebank | Financial Services |
 | [HUDL.OL](HUDL.OL.md) | Huddlestock Fintech AS | Technology |
+| [HUGOO.OL](HUGOO.OL.md) | 5th Planet Games A/S |  |
 | [HUNT.OL](HUNT.OL.md) | Hunter Group ASA | Energy |
 | [HYDRA.AS](HYDRA.AS.md) | Hydratec Industries NV | Industrials |
 | [HYL.BR](HYL.BR.md) | Hyloris Pharmaceuticals SA | Healthcare |
@@ -879,6 +880,7 @@
 | [MLODT.PA](MLODT.PA.md) | Odiot S.A. | Consumer Cyclical |
 | [MLPTZ.PA](MLPTZ.PA.md) | Reboost Blockchain Corp. | Financial Services |
 | [MLROT.PA](MLROT.PA.md) | Roth Mions S.A. | Industrials |
+| [MLSRP.PA](MLSRP.PA.md) | Speed Rabbit Pizza SA | Consumer Cyclical |
 | [MLVIN.PA](MLVIN.PA.md) | Foncière Vindi Société Anonyme | Real Estate |
 | [MLZAM.PA](MLZAM.PA.md) | ZCCM Investments Holdings Plc | Basic Materials |
 | [MMB.PA](MMB.PA.md) | Lagardere SA | Consumer Cyclical |
@@ -1320,6 +1322,7 @@
 | [YAR.OL](YAR.OL.md) | Yara International ASA | Basic Materials |
 | [YKY.MI](YKY.MI.md) | Yakkyo S.p.A. | Industrials |
 | [YOUNI.PA](YOUNI.PA.md) | Younited Financial S.A. | Financial Services |
+| [YRM.MI](YRM.MI.md) | Rosetti Marino SpA | Industrials |
 | [ZAP.OL](ZAP.OL.md) | Zaptec ASA | Industrials |
 | [ZEN.BR](ZEN.BR.md) | Immo-Zenobe Gramme SA | Real Estate |
 | [ZENA.OL](ZENA.OL.md) | Zenith Energy Ltd. | Energy |
