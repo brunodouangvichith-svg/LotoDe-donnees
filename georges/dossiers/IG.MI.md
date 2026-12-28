@@ -1,6 +1,6 @@
 # Italgas S.p.A. (IG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 6,234
 - Devise : EUR
-- Capitalisation : 9,420,112,896
-- PER (12 mois) : 13.605882
-- PER (prévu) : 11.992067
-- Cours / valeur comptable : 2.373525
+- Capitalisation : 9,448,621,056
+- PER (12 mois) : 13.6470585
+- PER (prévu) : 11.785473
+- Cours / valeur comptable : 2.380708
 - Marge nette : 19.5%
 - Marge opérationnelle : 35.1%
 - ROE : 18.1%
@@ -77,14 +77,8 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Italgas S.p.A ... : Voir les performances de Italgas S.p.A. en mars 2024, analyser l'état des actions et la situation financière de Italgas S.p.A., découvrir les principaux concurrents de Italgas S.p.A., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/italgas.it/)
-- Italgas S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Italgas S.p.A. Distribution de gaz naturel (Services aux collectivités) - Performances sectorielles ITGGF: (https://www.zonebourse.com/cours/action/ITALGAS-S-P-A-119074836/secteur-notations/)
-- Italgas S.p.A. : Comparaison Sectorielle (Distribution de gaz ... : Comparaison sectorielle Italgas S.p.A. Distribution de gaz naturel (Services aux collectivités) - Performances sectorielles IGm: (https://www.zonebourse.com/cours/action/ITALGAS-S-P-A-111967331/secteur-consensus/)
-- Les marques concurrente de ITALGAS : La marque ITALGAS, fondée en 2011 (Italie), a 176 marques sœurs et 2129 marques concurrentes. La marque ITALGAS est détenue par ENI, société cotée à Milan. Le code ISIN de ENI (numéro mondial de société cotée) est IT0003132476. ITALGAS fait partie du (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-italgas-21043944600-it0003132476/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results and Presentations  Italgas : Nov 9, 2026 · View Italgas' financial statements, quarterly results, and presentations from 2016, available to investors, analysts, and stakeholders. (https://www.italgas.it/en/investors/reports-and-presentations/)
-- Risultati e presentazioni - Italgas.it : Nov 9, 2026 · Tutto quello che devi sapere sull'aspetto finanziario di Italgas: bilanci, presentazioni, relazioni finanziarie e risultati. (https://www.italgas.it/investitori/risultati-e-presentazioni/)
-- Résultats entreprise ITALGAS, chiffre d'affaires (CA) et ... : Consultez les données financières de ITALGAS IG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gIG/)
-- Italgas - Annual Reports - CompaniesMarketCap.com : Italgas S.p.A. is an Italian gas distribution company based in Turin. It runs local natural gas networks in Italy and Greece under concessions. It also manages water services in Italy and provides energy efficiency and digital services. (https://companiesmarketcap.com/italgas/annual-reports/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

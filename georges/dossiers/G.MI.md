@@ -1,6 +1,6 @@
 # Assicurazioni Generali S.p.A. (G.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 88,255
 - Devise : EUR
-- Capitalisation : 68,880,965,632
-- PER (12 mois) : 15.562712
-- PER (prévu) : 13.392024
-- Cours / valeur comptable : 2.1624038
+- Capitalisation : 69,061,009,408
+- PER (12 mois) : 15.603389
+- PER (prévu) : 13.427028
+- Cours / valeur comptable : 2.168056
 - Marge nette : 7.7%
 - Marge opérationnelle : 12.9%
 - ROE : 15.1%
@@ -67,4 +67,4 @@ Prochaine publication de résultats : 2027-03-09
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

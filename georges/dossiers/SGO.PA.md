@@ -1,6 +1,6 @@
 # Compagnie de Saint-Gobain S.A. (SGO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 155,544
 - Devise : EUR
-- Capitalisation : 35,845,804,032
-- PER (12 mois) : 13.666049
-- PER (prévu) : 11.388568
-- Cours / valeur comptable : 1.4191586
+- Capitalisation : 35,602,485,248
+- PER (12 mois) : 13.573285
+- PER (prévu) : 11.311263
+- Cours / valeur comptable : 1.4095254
 - Marge nette : 5.8%
 - Marge opérationnelle : 10.8%
 - ROE : 11.0%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Saint-Gobain  Similarweb : Voir les performances de Saint-Gobain en novembre 2026, analyser l'état des actions et la situation financière de Saint-Gobain, découvrir les principaux concurrents de Saint-Gobain, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/saint-gobain.com/)
-- Saint-Gobain – Analyse du groupe et chiffres clés - Xerfi : Aug 31, 2026 · Toutefois, l’Asie et les pays émergents sont devenus d’importants relais de croissance depuis quelques années. Saint-Gobain est en concurrence avec plusieurs acteurs de poids et d’envergure internationale, comme Asahi Glass (Japon), Kn (https://www.xerfi.com/presentationetude/saint-gobain-etude-groupe_ent20)
-- Les marques concurrente de SAINT-GOBAIN : La marque SAINT-GOBAIN, fondée en 1666 (France), a 1418 marques sœurs et 2956 marques concurrentes. SAINT-GOBAIN est une marque de la société SAINT-GOBAIN, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-saint-gobain-20155285000-fr0000125007/marques-concurrentes/)
-- Cie de SaintGobain (SGO) Comparaison des Concurrents Déclarés ... : Cie de SaintGobain (SGO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/cie-de-saintgobain-SGO/concurrents)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - Saint-Gobain : Feb 26, 2026 · Résultats financiers. (https://www.saint-gobain.com/fr/finance/resultats-financiers)
-- Comptes et résultats Saint-Gobain : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Saint-Gobain : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/saint-gobain-FR0000125007-comptes.html)
-- Résultats entreprise SAINT-GOBAIN, chiffre d'affaires (CA) et ... : Consultez les données financières de SAINT-GOBAIN SGO Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSGO/)
-- Saint-Gobain : chiffre d’affaires et résultats 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Saint-Gobain sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. (https://www.getinvestiq.com/fr/companies/saint-gobain)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

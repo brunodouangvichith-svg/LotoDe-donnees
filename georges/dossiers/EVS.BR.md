@@ -1,6 +1,6 @@
 # EVS SA (EVS.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 832
 - Devise : EUR
-- Capitalisation : 208,463,808
-- PER (12 mois) : 5.256757
-- PER (prévu) : 9.495158
-- Cours / valeur comptable : 0.8663698
+- Capitalisation : 207,124,064
+- PER (12 mois) : 5.222973
+- PER (prévu) : 9.4341345
+- Cours / valeur comptable : 0.8608018
 - Marge nette : 18.7%
 - Marge opérationnelle : 19.8%
 - ROE : 18.2%
@@ -72,4 +72,4 @@ Prochaine publication de résultats : 2027-02-22
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

@@ -1,6 +1,6 @@
 # HITECHPROS Société anonyme (ALHIT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 18
 - Devise : EUR
-- Capitalisation : 18,440,598
-- PER (12 mois) : 12.47191
-- Cours / valeur comptable : 4.109589
+- Capitalisation : 18,274,464
+- PER (12 mois) : 12.35955
+- Cours / valeur comptable : 4.0725656
 - Marge nette : 5.7%
 - Marge opérationnelle : 5.9%
 - ROE : 32.5%
@@ -67,7 +67,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Investisseurs - HiTechPros : Découvrez l'espace investisseurs de HiTechPros. Accédez aux informations financières, rapports annuels, communiqués de presse… (https://www.hitechpros.com/investisseurs/)
-- Hitechpros (Antony) : chiffre d'affaires, santé financière ... : Dec 9, 2026 · Hitechpros : entreprise de services informatiques, 26,6 M€ de chiffre d'affaires en 2025, rentable (1,61 M€ de bénéfice). Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/hitechpros-440280162)
-- Société HITECHPROS : Chiffre d'affaires, statuts, extrait d ... : Description : HITECHPROS Société anonyme à Conseil d’administration au capital de 657 391,20 euros Siège social : 15/17 boulevard du Général de Gaulle – 92120 Montrouge 440 280 162 RCS Nanterre Avis de réunion valant avis de convocation à une Assembl (https://www.pappers.fr/entreprise/hitechpros-440280162)
-- Société HITECHPROS à ANTONY (92160). Chiffre d'affaires ... : Jul 1, 2025 · HITECHPROS à ANTONY (92160). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 440280162 (https://www.societe.com/societe/hitechpros-440280162.html)
+- recherche indisponible (No results found.)

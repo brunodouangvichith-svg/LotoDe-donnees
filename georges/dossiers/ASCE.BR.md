@@ -1,6 +1,6 @@
 # Ascencio SA (ASCE.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : REIT - Retail
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 388,874,688
-- PER (12 mois) : 7.9184246
-- PER (prévu) : 9.879238
-- Cours / valeur comptable : 0.80537874
+- Capitalisation : 393,019,008
+- PER (12 mois) : 8.002813
+- PER (prévu) : 9.984523
+- Cours / valeur comptable : 0.81396186
 - Marge nette : 83.7%
 - Marge opérationnelle : 81.7%
 - ROE : 10.2%
@@ -19,7 +19,7 @@
 - Liquidité générale : 0.158
 - Rendement du dividende (%) : 8.08
 - Bêta : 0.373
-- Plus haut 52 sem. : 56.6
+- Plus haut 52 sem. : 56.9
 - Plus bas 52 sem. : 48.3
 
 ## Activité (Yahoo Finance)
@@ -68,14 +68,8 @@ Prochaine publication de résultats : 2027-02-03
 
 ## Recherche web : secteur et parts de marché
 
-- Ascencio SA : Comparaison Sectorielle (Autres sociétés de ... : Comparaison sectorielle Ascencio SA Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ASCE:EBR (https://www.zonebourse.com/cours/action/ASCENCIO-SA-43102/secteur-consensus/)
-- Ascencio SA, ASCE:BRU profile - FT.com - Financial Times : 4 days ago · Ascencio SA (ASCE:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ASCE:BRU)
-- Ascencio SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Ascencio SA Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ZYY: (https://www.zonebourse.com/cours/action/ASCENCIO-SA-50915637/secteur-valorisation/)
-- Accueil  Ascencio : Ascencio est une SIR cotée sur Euronext Bruxelles spécialisée dans l’investissement en surfaces commerciales en périphérie des villes (supermarchés et r (https://www.ascencio.be/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Ascencio : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ascencio : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ascencio-BE0003856730-comptes.html)
-- Ascencio -Annual Report FY2026 - Rapport financier annuel… : 3 days ago · Notre Résultat EPRA progresse de 3,1 % et le conseil d'administration proposera à l'assemblée générale un dividende de 4,55 euros par action. Ces résultats sont le fruit d'un engagement collectif. (https://financialfilings.com/filings/ascencio/annual-report/2026/77759141/)
-- Ascencio Annual Report FY2026 (HTML) - financialfilings.com : 3 days ago · Pour la première fois dans l’histoire d’Ascencio, nous avons réalisé une augmentation de capital accélérée, complétée par un placement privé, renforçant ainsi notre capacité à accompagner nos ambitions. Nous clôturons cet exercice annive (https://financialfilings.com/filings/ascencio/annual-report/2026/77759140/)
-- Société ASCENCIO : Chiffre d'affaires, statuts, extrait d ... : Jan 28, 2025 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. Cette entreprise s'est opposée à l'utilisation de ses données à des fins de pro (https://www.pappers.fr/entreprise/ascencio-940257819)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Com.Tel S.p.A. (CMTL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 276
 - Devise : EUR
-- Capitalisation : 34,264,920
-- PER (12 mois) : 9.789474
-- PER (prévu) : 9.323309
-- Cours / valeur comptable : 3.5496185
+- Capitalisation : 35,554,460
+- PER (12 mois) : 10.157894
+- PER (prévu) : 9.674186
+- Cours / valeur comptable : 3.683206
 - Marge nette : 4.0%
 - Marge opérationnelle : 2.0%
 - ROE : 52.8%
@@ -70,11 +70,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Com.Tel S.p.A. Financials  CMTL  Barron's : Dec 4, 2026 · Com.Tel S.p.A. detailed financials by Barron's. View CMTL business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/cmtl/financials?countrycode=it)
-- Com.Tel S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Le chiffre d'affaires s'est établi à 83,83 millions d'euros. Le résultat net s'est élevé à 3,87 millions d'euros. (https://www.zonebourse.com/actualite-bourse/com-tel-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e50dbdb88f024)
-- CMTL.IT  Com.Tel S.p.A. Annual Income Statement - WSJ : Com.Tel S.p.A. annual income statement. View CMTL.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/CMTL/financials/annual/income-statement)
-- Investor Relations — Comtel : Sep 30, 2026 · Tecnologie, competenze e servizi per infrastrutture digitali connesse, sicure e resilienti. (https://www.comtelitalia.it/investor-relations)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

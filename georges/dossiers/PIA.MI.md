@@ -1,6 +1,6 @@
 # Piaggio & C. SpA (PIA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 5,621
 - Devise : EUR
-- Capitalisation : 801,258,752
-- PER (12 mois) : 20.709091
-- PER (prévu) : 13.887704
-- Cours / valeur comptable : 1.9126786
+- Capitalisation : 798,444,800
+- PER (12 mois) : 20.636364
+- PER (prévu) : 13.838932
+- Cours / valeur comptable : 1.9059614
 - Marge nette : 2.6%
 - Marge opérationnelle : 7.8%
 - ROE : 9.7%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Piaggio & C. SpA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Piaggio & C. SpA Motos et scouters (Consommation cyclique) - Performances sectorielles PIA:BIT (https://www.zonebourse.com/cours/action/PIAGGIO-C-SPA-169480/secteur-notations/)
-- Piaggio & C. SpA : Comparaison Sectorielle (Motos et scouters ... : Comparaison sectorielle Piaggio & C. SpA Motos et scouters (Consommation cyclique) - Performances sectorielles PIA:BIT (https://www.zonebourse.com/cours/action/PIAGGIO-C-SPA-169480/secteur-consensus/)
-- Piaggio & C SpA (PIA) Publicly Disclosed Competitors ... - ADVFN : Piaggio & C SpA (PIA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/PIA/competitors)
-- Piaggio & C. SpA: Sector Comparison (Motorcycles & Scooters ... : Sector comparison Piaggio & C. SpA Motorcycles & Scooters (Consumer Cyclicals) - Sector performance PIA:BIT (https://www.marketscreener.com/quote/stock/PIAGGIO-C-SPA-169480/sector-consensus/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - Piaggio Group : Aug 7, 2026 · Follow us on our social channels to stay updated on the latest news from the Piaggio Group world. How can we help you? Contact us to receive assistance from our team. (https://www.piaggiogroup.com/en/archive/investor/financial-reports)
-- Résultats entreprise PIAGGIO & C, chiffre d'affaires (CA) et ... : Consultez les données financières de PIAGGIO & C PIA MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPIA/)
-- Piaggio & C Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Piaggio & C investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/piaggio-c/)
-- Piaggio & C. SpA: Financial Data Forecasts Estimates and ... : 3 days ago · Piaggio & C. SpA: Forcasts, revenue, earnings, analysts expectations, ratios for Piaggio & C. SpA Stock  PIA  IT0003073266 (https://www.marketscreener.com/quote/stock/PIAGGIO-C-SPA-169480/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

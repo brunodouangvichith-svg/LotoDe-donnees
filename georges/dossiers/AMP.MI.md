@@ -1,6 +1,6 @@
 # Amplifon S.p.A. (AMP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 11,792
 - Devise : EUR
-- Capitalisation : 4,224,557,056
-- PER (12 mois) : 42.35484
-- PER (prévu) : 14.765086
-- Cours / valeur comptable : 2.270448
+- Capitalisation : 4,290,515,456
+- PER (12 mois) : 41.671875
+- PER (prévu) : 14.971203
+- Cours / valeur comptable : 2.3058965
 - Marge nette : 3.1%
 - Marge opérationnelle : 10.7%
 - ROE : 6.0%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de a amplifon : La marque a amplifon, fondée en 2008 (Italie), a 21 marques sœurs et 3057 marques concurrentes. a amplifon appartient à AMPLIFON S.P.A., cotée à la bourse de Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-a-amplifon-20727439200-it0004056880/marques-concurrentes/)
-- Amplifon Competitors - Comparably : Amplifon Competitors Amplifon competitors include Miracle-Ear, Sonova Holding, Coltene Holding and SuperVista. Amplifon ranks 2nd in CEO Score on Comparably vs its competitors. (https://www.comparably.com/companies/amplifon/competitors)
-- Amplifon S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Equipement, fournitures et distribution médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/AMPLIFON-S-P-A-111964726/secteur-notations/)
-- Les marques concurrente de amplifon Satisfaction you can hear : La marque amplifon Satisfaction you can hear, fondée en 2007 (Italie), a 21 marques sœurs et 4473 marques concurrentes. amplifon Satisfaction you can hear est une marque de la société AMPLIFON S.P.A., cotée à la bourse de Milan. L'ISIN, code boursier (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-amplifon-satisfaction-you-can-hear-20626075600-it0004056880/marques-concurrentes/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Key financial data  Amplifon Corporate : Amplifon's constant growth and success are expressed by our financial data: discover the record results reached in 2018. (https://corporate.amplifon.com/en/investors/financial-highlights)
-- Société AMPLIFON SPA : Chiffre d'affaires, statuts, extrait d ... : Jan 31, 2026 · Cette entreprise s'est opposée à l'utilisation de ses données à des fins de prospection. AMPLIFON SPA à ITALIE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, S (https://www.pappers.fr/entreprise/amplifon-spa-420747289)
-- Résultats entreprise AMPLIFON, chiffre d'affaires (CA) et ... : Consultez les données financières de AMPLIFON AMP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gAMP/)
-- Amplifon S.p.A Financial Statements 2018-2026  AMFPF : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for Amplifon S.p.A (AMFPF). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/AMFPF/amplifon-spa/financial-statements)
+- recherche indisponible (No results found.)

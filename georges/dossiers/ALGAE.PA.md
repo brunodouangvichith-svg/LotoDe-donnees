@@ -1,6 +1,6 @@
 # Fermentalg SA (ALGAE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 62
 - Devise : EUR
-- Capitalisation : 40,978,728
-- PER (prévu) : -6.218182
-- Cours / valeur comptable : 1.117647
+- Capitalisation : 40,739,088
+- PER (prévu) : -6.1818185
+- Cours / valeur comptable : 1.1111112
 - Marge nette : -70.6%
 - Marge opérationnelle : -82.5%
 - ROE : -29.9%
@@ -71,7 +71,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Investors - Financial Reports & Strategy  Fermentalg : Access Fermentalg's investor relations: annual reports, financial presentations, press releases, and strategic performance information. (https://www.fermentalg.com/investors)
-- Comptes et résultats Fermentalg : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Fermentalg : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fermentalg-FR0011271600-comptes.html)
-- Chiffre d'affaires et résultat Fermentalg, comptes détaillés ... : Consultez les comptes détaillés de la société Fermentalg. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/fermentalg-FR0011271600,FR.html)
-- Fermentalg 2026 filings — annual reports & disclosures : All 48 regulatory filings released by Fermentalg in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fermentalg/2026/)
+- recherche indisponible (No results found.)

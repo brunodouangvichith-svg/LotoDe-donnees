@@ -1,6 +1,6 @@
 # Delfingen Société Anonyme (ALDEL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,840
 - Devise : EUR
-- Capitalisation : 91,261,328
-- PER (12 mois) : 5.6796117
-- PER (prévu) : 5.7509584
-- Cours / valeur comptable : 0.5997539
+- Capitalisation : 92,041,352
+- PER (12 mois) : 5.7281556
+- PER (prévu) : 5.8001127
+- Cours / valeur comptable : 0.6048801
 - Marge nette : 4.2%
 - Marge opérationnelle : 8.3%
 - ROE : 10.9%
@@ -63,22 +63,16 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Delfingen — Wikipédia : Delfingen acquiert également le Groupe Drossbach North America avec une usine à Trenton (Ontario, Canada) et un entrepôt à Stow (Ohio, États-Unis) réf. nécessaire. À la fin de 2020, Delfingen reprend les actifs Europe et Afrique de son principal conc (https://fr.wikipedia.org/wiki/Delfingen)
-- Accueil  DELFINGEN : DELFINGEN, un équipementier automobile mondial, leader dans les solutions de protection des réseaux embarqués et les tubes pour transfert de fluides. (https://delfingen.com/)
-- Home  DELFINGEN : DELFINGEN, a global automotive supplier and a leading manufacturer of on-board networks protection solutions and fluid transfer tubing. (https://delfingen.com/en/)
-- DELFINGEN  FR0000054132  Company information - Euronext Live : Dec 18, 2026 · DELFINGEN is a global automotive supplier and a leading manufacturer of on-board networks protection solutions and fluid transfer tubing. Net sales (before intragroup eliminations) break down by market into Automotive (84%) and Industr (https://live.euronext.com/en/product/equities/FR0000054132-ALXP/company-information)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Publications - DELFINGEN : 10 mai 2019 : Chiffre d’affaires du 1er trimestre 2019 29 avril 2019 : Descriptif du programme de rachat d’actions propres autorisé par l’Assemblée Générale Ordinaire des actionnaires du 6 juin 2018 29 avril 2019 : Mise en oeuvre d’un nouveau contrat (https://delfingen.com/publications-financieres/)
-- Comptes et résultats Delfingen : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Delfingen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/delfingen-FR0000054132-comptes.html)
-- Société DELFINGEN : Chiffre d'affaires, statuts, extrait d ... : Jul 4, 2025 · DELFINGEN à ANTEUIL (25340) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/delfingen-354013575)
-- Société DELFINGEN à ANTEUIL (25340). Chiffre d'affaires ... : Oct 4, 2024 · DELFINGEN à ANTEUIL (25340). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 354013575 (https://www.societe.com/societe/delfingen-354013575.html)
+- recherche indisponible (No results found.)

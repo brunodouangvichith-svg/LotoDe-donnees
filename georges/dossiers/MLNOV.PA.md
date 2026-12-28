@@ -1,6 +1,6 @@
 # Novatech Industries (MLNOV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,22 +60,16 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Novatech : Novatech est un groupe français spécialisé dans la conception, l’industrialisation, et la fabrication de cartes et systèmes électroniques complexes pour les secteurs de l’aéronautique, du spatial, de la défense, du naval, de la mobilité, de l’énergie (https://www.novatech-groupe.com/)
-- Société NOVATECH INDUSTRIES : Chiffre d'affaires, statuts ... : NOVATECH INDUSTRIES à LANNION (22300) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/novatech-industries-415003748)
-- NOVATECH INDUSTRIES Cours Action MLNOV, Cotation Bourse ... : Le cours de l'action NOVATECH INDUSTRIES MLNOV en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations... (https://www.boursorama.com/cours/1rPMLNOV-OTC/)
-- Novatech Industries (FR0000185464) : cours, analyse ... : Dec 11, 2026 · Cette page centralise les principales données de marché et financières de Novatech Industries : le cours de Bourse, la variation, la valorisation, le dividende et les résultats publiés. (https://www.ideal-investisseur.fr/actions/novatech-ind-FR0000185464.html)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Novatech Industries : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Novatech Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/novatech-ind-FR0000185464-comptes.html)
-- Société NOVATECH INDUSTRIES : Chiffre d'affaires, statuts ... : Information générée automatiquement à partir des actes publiés par les sociétés NOVATECH INDUSTRIES et GROUPEMENT AGRICOLE D'EXPLOITATION EN COMMUN TOUDIC JORAND (https://www.pappers.fr/entreprise/novatech-industries-415003748)
-- Novatech Industries : chiffre d'affaires, santé financière ... : Dec 5, 2026 · Novatech Industries : entreprise industrielle, 11,6 M€ de chiffre d'affaires en 2025, à l'équilibre et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/novatech-industries-415003748)
-- NOVATECH INDUSTRIES Société Anonyme Siège Social : 1 rue Paul ... : En exécution de la mission qui nous a été confiée par vos Assemblées Générales, nous avons effectué l’audit des comptes annuels de la société NOVATECH INDUSTRIES relatifs à l’exercice clos le 31 décembre 2025, tels qu’ils sont joints au présent rappo (https://www.pappers.fr/entreprise/novatech-industries-415003748/comptes/NOVATECH+INDUSTRIES+-+Comptes+sociaux+2025+27-07-2026.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Acanthe Développement (ACAN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,22 +55,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- ACANTHE DEVELOPPEMENT - Products, Competitors, Financials ... : Sep 30, 2026 · ACANTHE DEVELOPPEMENT Frequently Asked Questions (FAQ) Where is ACANTHE DEVELOPPEMENT's headquarters? ACANTHE DEVELOPPEMENT's headquarters is located at 2 Rue De Bassano, Paris. Who are ACANTHE DEVELOPPEMENT's competitors? Competitors  (https://www.cbinsights.com/company/acanthe-developpement)
-- Acanthe Developpement : Au 31 décembre 2025, Acanthe Développement détient un portefeuille immobilier situé pour l’essentiel dans le Quartier Central des Affaires de Paris. Son patrimoine représente une surface totale de 9 374 m², composé de 4 immeubles. Situé à 96,1 % en v (https://www.acanthedeveloppement.fr/)
-- Acanthe Developpement SE, ACAN:PAR profile - FT.com : 2 days ago · Acanthe Developpement SE (ACAN:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ACAN:PAR)
-- Société ACANTHE DEVELOPPEMENT : Chiffre d'affaires, statuts ... : ACANTHE DEVELOPPEMENT à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/acanthe-developpement-735620205)
+- Action Acanthe developpement - Guide bourse complet : 8. Acanthe developpement et son secteur d'activité : SCPI : biens immobiliers industriels etbureautiques 
+- Acanthe Développement SE : Performances sectorielles - Sociétés de placement immobilier de bureau : Nom: BXP, INC. Marché Fermé - Euronext Paris 17:55:00 22/12/2026 · Varia. 5j. · Varia. 1 janv. 
+- Acanthe Developpement - Marque - Cours - Action - Bourse : L'ISIN, code boursier de la société, est FR0000064602. Acanthe Developpement appartient au secteur d’activité FPI. 
+- Les marques concurrente de Acanthe Developpement : L'ISIN, code boursier de la société, est FR0000064602. Acanthe Developpement appartient au secteur d’activité FPI. 
 
 ## Recherche web : résultats et perspectives
 
-- Acanthe Développement : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Acanthe Développement : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/acanthe-dev-FR0000064602-comptes.html)
-- RESULTATS ANNUELS 2025 - acanthedeveloppement.fr : Au 31 décembre 2025, le chiffre d'affaires est en baisse et s'établit à 3,4 M€ (dont 3,0 M€ de revenus locatifs et 0,4 M€ de charges locatives). Cette baisse intervient suite au départ de locataires pour un montant de -0,8 M€, ces départs n'étant pas (https://www.acanthedeveloppement.fr/wp-content/uploads/2026/04/Acanthe-Developpement-Communiquee-sur-les-reesultats-2025.pdf)
-- Acanthe_Developpement_RA_2025 : Elle reflète une bonne résistance opérationnelle, avec un chiffre d'affaires consolidé à 3,39 M€, un patrimoine immobilier à la juste valeur de 108,3 M€, en très légère diminution de 1,01 %, dans un marché en repli, tout en intégrant les ajustements  (https://www.acanthedeveloppement.fr/wp-content/uploads/2026/05/Acanthe-Developpement-Rapport-Financier-2025.pdf)
-- Société ACANTHE DEVELOPPEMENT : Chiffre d'affaires, statuts ... : Description : ACANTHE DEVELOPPEMENT Société Européenne au capital de 22 468 153 euros Siège social : 55, rue Pierre Charron - 75008 Paris 735 620 205 RCS PARIS DROIT DE VOTE A L'ASSEMBLEE GENERALE MIXTE DU 16 JUIN 2026 L'Assemblée Générale Mixte de l (https://www.pappers.fr/entreprise/acanthe-developpement-735620205)
+- Acanthe Developpement : Communiqué sur les résultats 2025  Le Devoir : April 23, 2026 - Au 31 décembre 2025, le chiffre d’affaires est en baisse et s’établit à 3,4 M€ (dont 3,0 M€ de revenus locatifs et 0,4 M€ de charges… 
+- Acanthe Developpement : Communiqué sur les résultats 2025 : April 23, 2026 - Le résultat social 2025 de la société ACANTHE DEVELOPPEMENT s’élève à +7,5 M€ tenant compte d’un résultat financier de +6,9 M€… 
+- Acanthe Développement : Communiqué sur les résultats 2024 : April 25, 2025 - Au 31 décembre 2024, le chiffre d’affaires est quasi stable et s’établit à 3.9 M€ (dont 3,4 M€ de revenus locatifs et 0,5 M€ de charges… 
+- Acanthe Developpement : Communiqué sur les résultats 2025 : April 23, 2026 - Au 31 décembre 2025, le chiffre d'affaires est en baisse et s'établit à 3,4 M€ (dont 3,0 M€ de revenus locatifs et 0,4 M€ de charges… 

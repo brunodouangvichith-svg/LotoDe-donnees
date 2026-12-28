@@ -1,6 +1,6 @@
 # Bohus ASA (BOHUS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 1,300
 - Devise : NOK
-- Capitalisation : 4,342,480,896
-- PER (12 mois) : 13.172205
-- PER (prévu) : 11.9288645
-- Cours / valeur comptable : 3.8883436
+- Capitalisation : 4,392,279,552
+- PER (12 mois) : 13.323262
+- PER (prévu) : 12.065663
+- Cours / valeur comptable : 3.9329348
 - Marge nette : 6.2%
 - Marge opérationnelle : 10.9%
 - Dette / capitaux propres (%) : 157.418
 - Liquidité générale : 0.6
 - Rendement du dividende (%) : 0.0
-- Plus haut 52 sem. : 44.2
+- Plus haut 52 sem. : 44.6
 - Plus bas 52 sem. : 32.06
 
 ## Activité (Yahoo Finance)
@@ -70,11 +70,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Bohus ASA 2026 filings — annual reports & disclosures : Oct 8, 2026 · All 22 regulatory filings released by Bohus ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bohus-asa/2026/)
-- BOHUS.NO  Bohus ASA Financial Statements - WSJ : Bohus ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BOHUS.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/BOHUS/financials)
-- Bohus ASA Investor Relations — Annual Reports & Filings ... : Sep 30, 2026 · Bohus ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/bohus-asa/)
-- Bohus ASA (OSL:BOHUS) Income Statement - Stock Analysis : Dec 31, 2023 · Detailed annual and quarterly income statement for Bohus ASA (OSL:BOHUS). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/osl/BOHUS/financials/income-statement/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

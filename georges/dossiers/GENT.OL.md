@@ -1,6 +1,6 @@
 # Gentian Diagnostics ASA (GENT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 63
 - Devise : NOK
-- Capitalisation : 703,367,424
-- PER (prévu) : 17.5
-- Cours / valeur comptable : 3.6851056
+- Capitalisation : 709,550,848
+- PER (prévu) : 17.653847
+- Cours / valeur comptable : 3.7175024
 - Marge nette : -2.6%
 - Marge opérationnelle : 14.7%
 - ROE : -2.6%
@@ -69,7 +69,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 

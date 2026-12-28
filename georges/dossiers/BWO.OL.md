@@ -1,6 +1,6 @@
 # BW Offshore Limited (BWO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Bermuda
 - Effectif : 900
 - Devise : NOK
-- Capitalisation : 8,462,774,784
-- PER (prévu) : 14.097631
-- Cours / valeur comptable : 0.8265637
+- Capitalisation : 8,399,348,736
+- PER (prévu) : 13.991974
+- Cours / valeur comptable : 0.8203688
 - Marge nette : -1.7%
 - Marge opérationnelle : 26.6%
 - ROE : -0.8%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- BW Offshore - Wikipedia : BW Offshore Limited is a global owner and operator of floating production storage and offloading (FPSO) vessels. The company is listed on Oslo Stock Exchange. The company has its headquarters in Singapore and Oslo, Norway but operates internationally (https://en.wikipedia.org/wiki/BW_Offshore)
-- BW Offshore Limited (BWOSF) Stock Competitors & Similar ...BW Offshore - WikipediaBW Offshore Limited, BWO:OSL profile - : BW Offshore Limited (BWOSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. BW Offshore Limited is a global owner and operator of floating production storage a (https://seekingalpha.com/symbol/BWOSF/peers/comparison)
-- BW Offshore Limited, BWO:OSL profile - FT.com : 3 days ago · BW Offshore Limited (BWO:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BWO:OSL)
-- BWOSF - BW Offshore Limited Related Stocks Valuation : 3 days ago · BW Offshore Limited (BWOSF) related stocks - discover similar stocks and their valuation, compare dividends and return. Compare momentum and price performance. (https://seekingalpha.com/symbol/BWOSF/peers/related-stocks)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations  BW Offshore (BWO) : Share data, dividend history, analyst coverage, and financial calendar for BW Offshore. Listed on Oslo Bors under ticker BWO. (https://bwoffshore.com/financials)
-- BW Offshore France : chiffre d'affaires, santé financière, bilans : Dec 11, 2026 · BW Offshore France (La Ciotat) : société financière, 70,1 M€ de chiffre d'affaires en 2025, rentable (1,31 M€ de bénéfice). Bilans 2020-2025, statuts et actes. (https://www.lescomptes.com/entreprise/bw-offshore-france-884698242)
-- BW Offshore Ltd (OB:BWO) Revenue - Investing.com : 4 days ago · BW Offshore's latest twelve months revenue is 5.749 billion. View BW Offshore Ltd's (OB:BWO) Revenue trends, charts, and more. (https://www.investing.com/pro/OB:BWO/explorer/total_rev)
-- BW Offshore - 2025 annual report : BW Offshore Limited is a Bermuda limited liability company listed on Oslo Børs (the ‘Oslo Stock Exchange’ – part of Euronext). BW Offshore Limited (‘BW Offshore’ or ‘Company’) and its activities are primarily governed by the Bermuda Companies Act, it (https://bw-offshore.s3.eu-north-1.amazonaws.com/BW-Offshore-Annual-report-2025.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

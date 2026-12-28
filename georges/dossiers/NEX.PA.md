@@ -1,6 +1,6 @@
 # Nexans S.A. (NEX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 25,700
 - Devise : EUR
-- Capitalisation : 4,487,598,592
-- PER (prévu) : 11.01728
-- Cours / valeur comptable : 2.113384
+- Capitalisation : 4,505,026,560
+- PER (prévu) : 11.060065
+- Cours / valeur comptable : 2.1215916
 - Marge nette : 1.0%
 - Marge opérationnelle : 5.9%
 - ROE : 9.8%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Nexans (NEX) Analyse et présentation de la part de marché ... : Vous pouvez consulter ci-dessous les performances des actions Nexans au cours des 12 derniers mois jusqu'à novembre 2026. Comprendre la part de marché et la portée potentielle du marché de Nexans. Analyser les métriques d'engagement Nexans. (https://www.similarweb.com/fr/company/nexans.co/)
-- Nexans (NEX) Comparaison des Concurrents Déclarés ... : Nexans (NEX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nexans-NEX/concurrents)
-- Top Nexans Competitors and Alternatives  Craft.co : Nexans's main competitors include General Cable Technologies, Bekaert, Elsewedy Electric, Prysmian, Belden, Furukawa Electric Group and Fujikura. Compare Nexans to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/nexans/competitors)
-- Nexans (NEX) Analyse et présentation de la part de marché ... : Consultez les performances de Nexans pendant mars 2025, analysez l'état des actions Nexans et la situation financière, découvrez les principaux concurrents de Nexans, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/nexans.cl/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - Nexans : Ce rapport souligne notre engagement fort envers la RSE, nos initiatives stratégiques et nos objectifs financiers ambitieux. Découvrez comment Nexans tire parti des mégatendances et mène la transition énergétique, avec un fort accent porté sur l’inno (https://www.nexans.com/fr/finance/informations-financieres/resultats-financiers/)
-- Résultats financiers 2025 - Nexans : Feb 19, 2026 · En 2025, le chiffre d’affaires standard s’est élevé à 6,1 milliards d’euros (chiffre d’affaires courant de 7,8 milliards d’euros), avec une croissance organique forte de +8,3 %, nettement supérieure à nos objectifs à moyen terme. (https://www.nexans.com/fr/information-reglementee/resultats-financiers-2025/)
-- Comptes et résultats Nexans : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Nexans : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nexans-FR0000044448-comptes.html)
-- Résultats entreprise NEXANS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NEXANS NEX Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNEX/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

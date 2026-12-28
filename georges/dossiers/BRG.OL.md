@@ -1,6 +1,6 @@
 # Borregaard ASA (BRG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,193
 - Devise : NOK
-- Capitalisation : 16,162,352,128
-- PER (12 mois) : 60.297394
-- PER (prévu) : 15.990488
-- Cours / valeur comptable : 2.6622024
+- Capitalisation : 16,222,139,392
+- PER (12 mois) : 60.520447
+- PER (prévu) : 16.04964
+- Cours / valeur comptable : 2.6720502
 - Marge nette : 3.4%
 - Marge opérationnelle : 16.2%
 - ROE : 4.3%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-02-03
 
 ## Recherche web : secteur et parts de marché
 
-- Borregaard - Wikipedia : Borregaard is a Norwegian company established in 1889 in the southeastern town of Sarpsborg in Østfold county. Its main products were traditionally pulp and paper. (https://en.wikipedia.org/wiki/Borregaard)
-- Borregaard ASA (BRRDF) Stock Competitors & Similar Stocks ... : Borregaard ASA (BRRDF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BRRDF/peers/comparison)
-- Borregaard ASA : Comparaison Sectorielle (Industrie de chimie ... : Comparaison sectorielle Borregaard ASA Industrie de chimie biotechnologique (Matériaux de base) - Performances sectorielles BO4:FRA (https://www.zonebourse.com/cours/action/BORREGAARD-ASA-11782434/secteur-consensus/)
-- Borregaard ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Borregaard ASA Industrie de chimie biotechnologique (Matériaux de base) - Performances sectorielles 0QB7:LON (https://www.zonebourse.com/cours/action/BORREGAARD-ASA-11979261/secteur-valorisation/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Borregaard : Mar 23, 2021 · Annual reports - Borregaard ... Annual reports (https://www.borregaard.com/investors/reports-presentations/annual-reports/)
-- Borregaard 2026 filings — annual reports & disclosures : All 91 regulatory filings released by Borregaard in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/borregaard/2026/)
-- Borregaard Annual Report 2025 - Borregaard ASA: Annual… (PDF) : Mar 26, 2026 · Borregaard (BRG · NO0010657505) Annual Report 2025 (PDF), published March 26, 2026. Covers: climate change (ESRS E1), pollution (ESRS E2), biodiversity (ESRS E4), own workforce (ESRS S1). (https://financialfilings.com/filings/borregaard/annual-report/2026/33045251/)
-- Résultats entreprise BORREGAARD, chiffre d'affaires (CA) et ... : Consultez les données financières de BORREGAARD 0QB7 LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/2u0QB7.LQ/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

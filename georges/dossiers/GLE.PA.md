@@ -1,6 +1,6 @@
 # Société Générale Société anonyme (GLE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 110,000
 - Devise : EUR
-- Capitalisation : 50,152,570,880
-- PER (12 mois) : 8.586504
-- PER (prévu) : 7.5242543
-- Cours / valeur comptable : 0.6836388
+- Capitalisation : 50,510,905,344
+- PER (12 mois) : 8.647854
+- PER (prévu) : 7.5780144
+- Cours / valeur comptable : 0.68852335
 - Marge nette : 25.6%
 - Marge opérationnelle : 35.9%
 - ROE : 9.6%
@@ -62,8 +62,8 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

@@ -1,6 +1,6 @@
 # LNA Santé SA (LNA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 8,777
 - Devise : EUR
-- Capitalisation : 319,174,464
-- PER (12 mois) : 11.923078
-- PER (prévu) : 9.717564
-- Cours / valeur comptable : 0.9569083
+- Capitalisation : 315,056,064
+- PER (12 mois) : 12.388664
+- PER (prévu) : 9.260408
+- Cours / valeur comptable : 0.94456106
 - Marge nette : 2.7%
 - Marge opérationnelle : 7.9%
 - ROE : 8.0%
@@ -71,7 +71,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Résultats LNA Santé : communiqués, rapports et URD : Vous y découvrirez également toute la communication financière liée aux présentations SFAF mettant en avant les résultats annuels et semestriels ainsi que les perspectives de l’entreprise. (https://www.lna-sante.com/finance/informations-financieres/)
-- LNA Santé investisseurs : chiffres clés et agenda financier : Nov 5, 2026 · Chiffres clés, agenda financier, dernières publications et regard de Damien Billard : l'espace investisseurs de LNA Santé, cotée sur Euronext Paris. (https://www.lna-sante.com/finance/)
-- Comptes et résultats LNA Santé : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de LNA Santé : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lna-sante-FR0004170017-comptes.html)
-- Société LNA SANTÉ : Chiffre d'affaires, statuts, extrait d ... : Nous certifions que les comptes annuels sont, au regard des règles et principes comptables français, réguliers et sincères et donnent une image fidèle du résultat des opérations de l’exercice écoulé ainsi que de la situation financière et du patrimoi (https://www.pappers.fr/entreprise/lna-sante-388359531)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

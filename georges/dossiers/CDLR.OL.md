@@ -1,6 +1,6 @@
 # Cadeler plc (CDLR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 1,241
 - Devise : NOK
-- Capitalisation : 19,472,631,808
-- PER (12 mois) : 9.414089
-- PER (prévu) : 4.758644
-- Cours / valeur comptable : 1.0859036
+- Capitalisation : 20,197,656,576
+- PER (12 mois) : 9.764605
+- PER (prévu) : 4.935823
+- Cours / valeur comptable : 1.1263353
 - Marge nette : 23.0%
 - Marge opérationnelle : 31.3%
 - ROE : 11.6%
@@ -70,22 +70,16 @@ Prochaine publication de résultats : 2027-03-23
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Cadeler stock rises after winning €200-300M wind foundation deal
 - 2026-12-26 · Simply Wall St. · 3 European Offshore Wind Stocks Worth Watching After Ørsted Hornsea 3 First Power
 - 2026-11-28 · Simply Wall St. · How Investors Are Reacting To Cadeler (OB:CDLR) Full Year Guidance Kept
 - 2026-11-23 · GuruFocus.com · Cadeler AS (CDLR) (Q3 2026) Earnings Call Highlights: Revenue Jumps 65% as Menck Integration Begins
 - 2026-11-23 · MarketBeat · Cadeler A/S Q3 Earnings Call Highlights
-- 2026-11-16 · GuruFocus.com · ETFs Are Buying Cadeler (CDLR) on Thursday
 
 ## Recherche web : secteur et parts de marché
 
-- Top Cadeler A/S (CDLR) Competitors 2026  MarketBeat : 2 days ago · Is Cadeler A/S (NYSE:CDLR) the best stock in the Construction & Engineering industry? Compare CDLR to competitors like AMRC and ITG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/CDLR/competitors-and-alternatives/)
-- Cadeler plc (CDLR) Stock Competitors & Similar Stocks ...Cadeler plc : Performances sectorielles - Construction d ...Cad : Cadeler plc (CDLR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Comparaison sectorielle Cadeler plc Construction d'infrastructures éléctriques  (https://seekingalpha.com/symbol/CDLR/peers/comparison)
-- Cadeler plc : Performances sectorielles - Construction d ... : 4 days ago · Comparaison sectorielle Cadeler plc Construction d'infrastructures éléctriques (Valeurs industrielles) - Performances sectorielles CDLR: (https://www.zonebourse.com/cours/action/CADELER-PLC-219845401/secteur/)
-- Cadeler AS (CDLR) Comparaison des Concurrents Déclarés ... : Cadeler AS (CDLR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NYSE/CDLR/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results :: Cadeler plc (CDLR) : Sep 30, 2026 · Financial Results Shareholders can receive hard copies of Cadeler's complete audited financial statements for any year identified below, free of charge, upon request by email to Cadeler at investorrelations@cadeler.com. (https://ir.cadeler.com/financials/financial-results)
-- Annual Report 2025: Cadeler Delivers Strong Financial Results ... : Mar 24, 2026 · COPENHAGEN, Denmark-- (BUSINESS WIRE)-- Today, Cadeler (Cadeler A/S and, together with its subsidiaries, the "Group") has published its Annual Report for 2025, reporting strong financial and operational performance for a year in which  (https://ir.cadeler.com/press-releases/detail/104/annual-report-2025-cadeler-delivers-strong-financial-results-while-doubling-fleet-capacity)
-- Annual Report 2025: Cadeler delivers strong financial results ... : Mar 24, 2026 · Copenhagen, 24 March 2026 – Today, Cadeler has published its Annual Report for 2025, reporting strong financial and operational performance for a year in which it took delivery of five vessels, doubling its operational fleet capacity.  (https://www.cadeler.com/news/annual-report-2025-cadeler-delivers-strong-financial-results-while-doubling-fleet-capacity)
-- Cadeler A/S_2025-06-30 : Jun 30, 2025 · Cadeler is well-positioned in this evolving landscape, supported by a strong order backlog, expanding fleet, and continued strategic focus including a dedicated O&M offering. Cadeler’s guidance for 2025 is subject to risks and uncertai (https://www.sec.gov/Archives/edgar/data/1978867/000141057825001895/cdlr-20250630xex99d1.htm)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

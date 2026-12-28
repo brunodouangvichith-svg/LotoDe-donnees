@@ -1,6 +1,6 @@
 # Interparfums SA (ITP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 393
 - Devise : EUR
-- Capitalisation : 3,024,194,304
-- PER (12 mois) : 25.496294
-- PER (prévu) : 24.019539
-- Cours / valeur comptable : 4.257793
+- Capitalisation : 3,040,009,216
+- PER (12 mois) : 26.015036
+- PER (prévu) : 24.14515
+- Cours / valeur comptable : 4.2800593
 - Marge nette : 13.7%
 - Marge opérationnelle : 18.3%
 - ROE : 17.1%
@@ -64,22 +64,16 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Interparfums — Wikipédia : Interparfums, Inc. est une entreprise américaine, située à New York (États-Unis), qui fabrique et qui distribue des parfums. Elle est dirigée par Jean Madar. Elle possède Interparfums SA (France) à hauteur de 72,36 %. Interparfums Inc. gère plus part (https://fr.wikipedia.org/wiki/Interparfums)
-- Les marques concurrente de INTERPARFUMS : La marque INTERPARFUMS est détenue par INTERPARFUMS, société cotée à Paris. Le code ISIN de INTERPARFUMS (numéro mondial de société cotée) est FR0004024222. INTERPARFUMS fait partie du secteur d’activité Biens de consommation emballés. INTERPARFUMS e (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-interparfums-40000000132-fr0004024222/marques-concurrentes/)
-- Interparfums, Inc. (IPAR) Stock Competitors & Similar Stocks ...Interparfums SA, ITP:PAR profile - FT.com - Financial Ti : Interparfums, Inc. (IPAR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Interparfums SA (ITP:PAR) company profile with history, revenue, mergers (https://seekingalpha.com/symbol/IPAR/peers/comparison)
-- Interparfums SA, ITP:PAR profile - FT.com - Financial Times : 2 days ago · Interparfums SA (ITP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ITP:PAR)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Publications financières - Interparfums Finance : Jul 23, 2026 · Consultez nos publications financières pour tout savoir sur les performances de l'entreprise Interparfums finances (https://www.interparfums-finance.fr/informations-financieres/publications-rapports/publications-financieres/)
-- Comptes et résultats Interparfums : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Interparfums : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/interparfums-FR0004024222-comptes.html)
-- Interparfums Finance : Consulter le dernier rapport annuel Interparfums, ses résultats chiffres clés et perspectives. (https://www.interparfums-finance.fr/)
-- Interparfums relève ses perspectives pour 2026 et s'attend à ... : Nov 19, 2026 · Pour l'année 2027, Interparfums s'attend à «une année de forte croissance», et table sur un chiffre d'affaires à hauteur de 960 millions d'euros, ce qui représenterait une hausse de 9 % par... (https://www.lefigaro.fr/flash-eco/interparfums-releve-ses-perspectives-pour-2026-et-s-attend-a-une-forte-croissance-en-2027-20261119)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

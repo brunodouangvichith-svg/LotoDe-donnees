@@ -1,6 +1,6 @@
 # ISPD Network, S.A. (ALISP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- ISPD NETWORK SA (938923497) : Chiffre d'affaires, statuts ...ISPD Network : secteur d’activité, comparables et ...Shareh : May 21, 2025 · ISPD NETWORK SA à 28036 MADRID (99000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... ISPD Network évolue au sein du secteur Médias. Cette page permet de compa (https://www.pappers.fr/entreprise/ispd-network-sa-938923497)
-- ISPD Network : secteur d’activité, comparables et ... : ISPD Network évolue au sein du secteur Médias. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/ALISPp)
-- Shareholders & Investors  ISPD : ISPD is a cognitive marketing group redefining how people and brands relate. We blend cognitive science and creativity to provide our customers with end-to-end capabilities across our network of agencies. (https://ispd.com/investors/)
-- Société ISPD NETWORK SA (938923497) à MADRID (99000). : ISPD NETWORK SA à MADRID (99000). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 938923497 (https://www.societe.com/societe/ispd-network-sa-938923497.html)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- ISPD Network S.A. 2025 filings — annual reports & disclosures : All 85 regulatory filings released by ISPD Network S.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ispd-network-sa/2025/)
-- ISPD NETWORK SA (938923497) : Chiffre d'affaires, statuts ...ISPD Network, S.A.ISPD Network, S.A.ISPD Network SA (via Pu : May 21, 2025 · ISPD NETWORK SA à 28036 MADRID (99000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... ISPD NETWORK S.A. ET SOCIÉTÉS DÉPENDANTES COMPTE DE RÉSULTAT CONSOLIDÉ AU (https://www.pappers.fr/entreprise/ispd-network-sa-938923497)
-- ISPD Network, S.A. : ISPD NETWORK S.A. ET SOCIÉTÉS DÉPENDANTES COMPTE DE RÉSULTAT CONSOLIDÉ AU 30 JUIN 2026 (Exprimé en euros) PÉRTE ET GAINS Chiffre d'affaires net Autres recettes Travaux réalisés par l'entreprise et portés à son actif Imputation des subventions TOTAL D (https://ispd.com/wp-content/uploads/2026/03/FR-ISPD-Network-S.A.-Memoria-Consolidada.pdf)
-- ISPD Network, S.A. : Les comptes annuels correspondant à l'exercice clos le 31 décembre 2025 ont été établis à partir des registres comptables de la Société et ont été élaborés conformément à la législation commerciale en vigueur et aux normes établies dans le Plan génér (https://ispd.com/wp-content/uploads/2026/03/FR-ISPD_NETWORK_Memoria-Individual-31.12.25.pdf)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Promotica S.p.A. (PMT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 119
 - Devise : EUR
-- Capitalisation : 41,680,936
-- PER (12 mois) : 9.461539
-- PER (prévu) : 4.1
-- Cours / valeur comptable : 1.5289
+- Capitalisation : 43,375,284
+- PER (12 mois) : 9.846154
+- PER (prévu) : 4.2666664
+- Cours / valeur comptable : 1.5910504
 - Marge nette : 3.4%
 - Marge opérationnelle : 6.9%
 - ROE : 18.0%
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse comparative pour Promotica Spa. Comparez la ... : Comprenez rapidement comment les performances financières de Promotica Spa se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/BIT:PMT/compare/BIT:BF,BIT:CLE,BIT:TLS,BIT:BWZ,BIT:RCS)
-- Home - Promotica S.p.A. : Promotica signs a new, significant partnership with Goodify the first Italian fintech company dedicated to social goodness, that unites thousands ... Partnership signed with Goodify (https://www.promotica.it/en/)
-- PROMOTICA SPA Company Profile  MILANO, MILANO, Italy ... : Find company research, competitor information, contact details & financial data for PROMOTICA SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.promotica_spa.06ffd285d16f719ae9bf71d63b274657.html)
-- PROMOTICA SPA Company Profile  SAREZZO, BRESCIA, Italy ... : Find company research, competitor information, contact details & financial data for PROMOTICA SPA of SAREZZO, BRESCIA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.promotica_spa.10cbc9fd7e39f019ed8110f463a25616.html)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Promotica 2026 filings: annual reports & disclosures : All 55 regulatory filings released by Promotica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/promotica/2026/)
-- Investor Relations - Promotica S.p.A. : Dec 9, 2026 · Benvenuto nella sezione Investor Relations di Promotica S.p.A. Quest’area è organizzata per rispondere in modo efficiente e trasparente alle esigenze informative dell’intera comunità finanziaria. (https://www.promotica.it/investor-relations/)
-- Promotica S.p.A.: Financial Data Forecasts Estimates and ... : Dec 4, 2026 · Promotica S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Promotica S.p.A. Stock  PMT  IT0005425365 (https://www.marketscreener.com/quote/stock/PROMOTICA-S-P-A-115787341/finances/)
-- Promotica : le chiffre d'affaires consolidé préliminaire s ... : Mar 31, 2026 · Promotica SpA : A fait état lundi d'un chiffre d'affaires consolidé préliminaire de 137,4 millions d'euros au titre de l'exercice annuel. ... (https://www.zonebourse.com/actualite-bourse/promotica-le-chiffre-d-affaires-consolide-preliminaire-s-eleve-a-137-4-millions-d-euros-pour-l-exe-ce7e51d9d08dff21)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

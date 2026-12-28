@@ -1,6 +1,6 @@
 # Retail Estates N.V. (RET.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 46
 - Devise : EUR
-- Capitalisation : 1,057,856,448
-- PER (12 mois) : 8.564477
-- PER (prévu) : 11.326596
-- Cours / valeur comptable : 0.82677627
+- Capitalisation : 1,054,851,136
+- PER (12 mois) : 8.540145
+- PER (prévu) : 11.294417
+- Cours / valeur comptable : 0.8244274
 - Marge nette : 100.7%
 - Marge opérationnelle : 84.2%
 - ROE : 11.8%
@@ -59,22 +59,16 @@ Prochaine publication de résultats : 2027-02-22
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Key Figures - Retail Estates : Mar 31, 2022 · The financial year of Retail Estates starts on 1 April and ends on 31 March, The key figures below are consolidated figures incorporating the subsidiaries. The figures at 30 September are the half-year figures. (https://www.retailestates.com/en/investors/key-figures)
-- Home  Retail Estates : Retail Estates seeks to have as many different retail sectors as possible represented in its list of tenants, with a preference for sectors known to have valuable retail outlets. In times of economic hardship, not all retail sectors are equally affec (https://www.retailestates.com/)
-- RETAIL ESTATES Cours Action RET, Cotation Bourse Euronext ... : Le cours de l'action RETAIL ESTATES RET sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-RET/)
-- RETAIL ESTATES  BE0003720340  Company information : 2 days ago · Retail Estates sa est spécialisé dans la détention, l'acquisition et la gestion d’actifs immobiliers commerciaux (principalement des magasins situés en périphérie des villes) en Belgique et aux Pays-Bas. (https://live.euronext.com/fr/product/equities/BE0003720340-XBRU/company-information)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Retail Estates : Jun 15, 2026 · Annual reports, Retail Estates. (https://www.retailestates.com/en/press-publications/annual-reports)
-- Rapports annuels - Retail Estates : Jun 15, 2026 · Rapports annuels, Retail Estates. (https://www.retailestates.com/fr/press-publications/annual-reports)
-- Chiffres clés  Retail Estates : Réparation géographique Type d'immeubles Croissance du portefeuille Activités commerciales des locataires L'exercice comptable de Retail Estates commence le 1er avril et se termine le 31 mars. Les chiffres clés sont consolidés avec les filiales. (https://retailestatescom.webhosting.be/fr/investors/key-figures)
-- Comptes et résultats Retail Estates : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Retail Estates : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/retail-estates-BE0003720340-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

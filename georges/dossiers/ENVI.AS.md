@@ -1,6 +1,6 @@
 # Envipco Holding N.V. (ENVI.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 531
 - Devise : EUR
-- Capitalisation : 207,381,408
-- PER (prévu) : 5.8523474
-- Cours / valeur comptable : 2.010909
+- Capitalisation : 212,631,552
+- PER (prévu) : 6.000508
+- Cours / valeur comptable : 2.0618181
 - Marge nette : -15.2%
 - Marge opérationnelle : -17.0%
 - ROE : -14.9%
@@ -79,4 +79,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

@@ -1,6 +1,6 @@
 # Sport Lisboa e Benfica - Futebol, SAD (SLBEN.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Portugal
 - Effectif : 380
 - Devise : EUR
-- Capitalisation : 147,200,000
-- PER (12 mois) : 7.7108436
-- Cours / valeur comptable : 1.0862186
+- Capitalisation : 146,740,000
+- PER (12 mois) : 7.686747
+- Cours / valeur comptable : 1.0828241
 - Marge nette : 8.9%
 - Marge opérationnelle : -32.0%
 - ROE : 15.2%
@@ -64,14 +64,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Sport Lisboa e Benfica-Futebol : Comparaison sectorielle de ... : Comparaison sectorielle Sport Lisboa e Benfica-Futebol Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles M0W:FRA (https://www.zonebourse.com/cours/action/SPORT-LISBOA-E-BENFICA-FU-144232248/secteur-finances/)
-- Sport Lisboa e Benfica-Futebol : Comparaison sectorielle de ... : Comparaison sectorielle Sport Lisboa e Benfica-Futebol Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles SLBEN:ELI (https://www.zonebourse.com/cours/action/SPORT-LISBOA-E-BENFICA-FU-51092/secteur-finances/)
-- Sport Lisboa e Benfica - Futebol, SAD (DB:M0W) Market Cap : Sport Lisboa e Benfica - Futebol, SAD (DB:M0W) Market Cap as of today is 144.9 M. Compare the current Market Cap against historical performance and benchmark the M0W Market Cap against competitors. (https://www.investing.com/pro/DB:M0W/explorer/marketcap)
-- Sport Lisboa e Benfica - Futebol, SAD (0M7V) Capitalisation : Nous avons identifié les entreprises suivantes comme étant similaires à Sport Lisboa e Benfica - Futebol, SAD car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/LSE:0M7V/explorer/marketcap)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- SL Benfica SAD - Prestação de Contas Anuais - SL Benfica : Sep 28, 2023 · Veja mais acerca das Prestações de Contas anuais da SL Benfica - Futebol, SAD. Mais informações no Site Oficial do SL Benfica. (https://www.slbenfica.pt/pt-pt/instituicao/sad/prestacao-de-contas/contas-anuais)
-- Benfica SAD Relatório Contas Exercício 2024/25 - SL Benfica : Sep 9, 2025 · A Sport Lisboa e Benfica – Futebol, SAD comunicou à Comissão do Mercado de Valores Mobiliários (CMVM) o Relatório e Contas anual do exercício 2024/25, nesta terça-feira, 9 de setembro. O resultado líquido ascende a 34,4 milhões de euros (https://www.slbenfica.pt/pt-pt/agora/noticias/2025/09/09/clube-benfica-sad-relatorio-e-contas-exercicio-2024-25-comunicacao-cmvm)
-- Sport Lisboa e Benfica - Futebol, SAD (ELI:SLBEN) Financials ... : 3 days ago · Financials overview for Sport Lisboa e Benfica - Futebol, SAD (ELI:SLBEN) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/eli/SLBEN/financials/)
-- Sport Lisboa e Benfica - Futebol, SAD (SLBEN.LS) Income ... : Get the detailed quarterly/annual income statement for Sport Lisboa e Benfica - Futebol, SAD (SLBEN.LS). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/SLBEN.LS/financials/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

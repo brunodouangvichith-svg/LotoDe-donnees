@@ -1,6 +1,6 @@
 # FinecoBank Banca Fineco S.p.A. (FBK.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,529
 - Devise : EUR
-- Capitalisation : 13,258,122,240
-- PER (12 mois) : 19.699999
-- PER (prévu) : 16.783876
-- Cours / valeur comptable : 5.1472683
+- Capitalisation : 13,300,948,992
+- PER (12 mois) : 19.763636
+- PER (prévu) : 16.838093
+- Cours / valeur comptable : 5.1638956
 - Marge nette : 48.7%
 - Marge opérationnelle : 72.3%
 - ROE : 28.0%
@@ -64,4 +64,4 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

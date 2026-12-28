@@ -1,6 +1,6 @@
 # Måsøval AS (MAS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -75,7 +75,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Måsøval AS – Annual report 31.12.2025 – Måsøval : Apr 16, 2026 · Måsøval is a fully integrated producer of Atlantic salmon with more than 50 years of operational experience. Based on the island of Frøya in Central Norway, the company controls the entire value chain -from smolt production to sea-base (https://www.masoval.no/announcements/masoval-as-annual-report-31-12-2025/)
-- Måsøval - 2026 Company Profile, Team & Financials  The ... : Aug 17, 2026 · Måsøval was established in 1972 within the seafood sector. Operations are centered on the production and supply of seafood products, with a focus on processing and distribution. (https://www.thecompanycheck.com/company/b/masoval/sgebppj0dfvtwupgv)
-- Måsøval AS (OSL:MAS) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Måsøval AS (OSL:MAS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MAS/revenue/)
-- MÅSØVAL AS - Org.nr. 933 792 854 - Sistranda - Se Regnskap ... : Se selskapsinformasjon for MÅSØVAL AS. Oversikt med kontaktinfo, regnskapstall, ledelse, styre, eiere og kunngjøringer. (https://www.proff.no/selskap/måsøval-as/sistranda/akvakultur/IFFYF6E000M)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

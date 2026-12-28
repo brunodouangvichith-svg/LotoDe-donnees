@@ -1,6 +1,6 @@
 # Ion Beam Applications SA (IBAB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 2,264
 - Devise : EUR
-- Capitalisation : 436,184,000
-- PER (12 mois) : 18.317074
-- PER (prévu) : 13.396003
-- Cours / valeur comptable : 3.7031558
+- Capitalisation : 431,537,536
+- PER (12 mois) : 18.12195
+- PER (prévu) : 13.253302
+- Cours / valeur comptable : 3.6637077
 - Marge nette : 3.9%
 - Marge opérationnelle : 6.4%
 - ROE : 20.7%
@@ -69,14 +69,8 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- Ion Beam Applications SA (PK) (IOBCF) Comparaison des ... : Dec 13, 2026 · Ion Beam Applications SA (PK) (IOBCF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/IOBCF/concurrents)
-- Ion Beam Applications SA (IOB) Comparaison des Concurrents ... : Ion Beam Applications SA (IOB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/IOB/concurrents)
-- Ion Beam Applications SA Peers & Key Competitors - GlobalData : Discover information and data insights on Ion Beam Applications SA key competitors and market peers. (https://www.globaldata.com/company-profile/ion-beam-applications-sa/competitors/)
-- Ion Beam Applications, SA : Comparaison Sectorielle ... : Comparaison sectorielle Ion Beam Applications, SA Equipement et technologie médicale de pointe - Autres (Santé) - Performances sectorielles IOB: (https://www.zonebourse.com/cours/action/ION-BEAM-APPLICATIONS-SA-113278556/secteur-revisions/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Société ION BEAM APPLICATIONS SA : Chiffre d'affaires ... : Mar 18, 2025 · ION BEAM APPLICATIONS SA à CHEMIN DU CYCLOTRON () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/ion-beam-applications-sa-391640679)
-- Ion Beam Applications (0428.750.985) : Chiffre d'affaires ... : Dec 18, 2026 · Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour  (https://www.pappers.be/fr/company/ion-beam-applications-0428750985)
-- Ion Beam Applications, SA 2026 filings — annual reports ... : Jun 11, 2026 · All 89 regulatory filings released by Ion Beam Applications, SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ion-beam-applications-sa/2026/)
-- Bilans d'Ion Beam Applications 2008–2025 – BCE 0428.750.985 : Comptes annuels d'Ion Beam Applications (BCE 0428.750.985) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 440 M€… (https://be.welipro.com/c/ion-beam-applications-sa-iba-21520171/comptes)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

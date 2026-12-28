@@ -1,6 +1,6 @@
 # Eiffage SA (FGR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 87,000
 - Devise : EUR
-- Capitalisation : 10,998,514,688
-- PER (12 mois) : 10.309654
-- PER (prévu) : 9.585373
-- Cours / valeur comptable : 1.4429941
+- Capitalisation : 10,969,366,528
+- PER (12 mois) : 10.282332
+- PER (prévu) : 9.559971
+- Cours / valeur comptable : 1.43917
 - Marge nette : 4.0%
 - Marge opérationnelle : 9.9%
 - ROE : 17.7%
@@ -77,4 +77,4 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

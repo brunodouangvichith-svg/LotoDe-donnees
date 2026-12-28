@@ -1,6 +1,6 @@
 # Odfjell SE (ODFB.OL)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,15 +9,15 @@
 - Pays : Norway
 - Effectif : 2,300
 - Devise : NOK
-- Capitalisation : 10,215,725,056
-- PER (12 mois) : 6.4243026
-- Cours / valeur comptable : 1.0451869
+- Capitalisation : 10,469,137,408
+- PER (12 mois) : 6.5836654
+- Cours / valeur comptable : 1.071114
 - Marge nette : 13.7%
 - Marge opérationnelle : 17.7%
 - ROE : 16.4%
 - Dette / capitaux propres (%) : 109.708
 - Liquidité générale : 1.739
-- Rendement du dividende (%) : 7.54
+- Rendement du dividende (%) : 7.53
 - Bêta : -0.268
 - Plus haut 52 sem. : 134.6
 - Plus bas 52 sem. : 99.9
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | 15.6% | 29.9% | 25.5% | 20.3% |
 | Croissance du CA | -10.7% | 4.6% | -8.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 328 | 337 | 266 | 270 |
+| Résultat opérationnel | 56 | 66 | 38 | 51 |
+| Résultat net | 40 | 54 | 32 | 38 |
+| Croissance du CA sur un an | 14.4% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-10
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-06 · GuruFocus.com · Odfjell SE (ODJBF) (Q3 2026) Earnings Call Highlights: Solid Time Charter Earnings of $192 ...
@@ -65,14 +76,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Odfjell SE (0J78) Comparaison des Concurrents Déclarés ... : Odfjell SE (0J78) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J78/concurrents)
-- Odfjell SE : Comparaison sectorielle de la santé financière ... : Sep 18, 2026 · Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles O7F1:FRA (https://www.zonebourse.com/cours/action/ODFJELL-SE-3009993/secteur-finances/)
-- Odfjell SE : Comparaison Sectorielle (Pétroliers) par ... : Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles ODFO:STO (https://www.zonebourse.com/cours/action/ODFJELL-SE-61747346/secteur-consensus/)
-- Our organization  Odfjell : Organization Odfjell SE is the ultimate parent company of the Odfjell Group, consisting of Odfjell Tankers, Odfjell Terminals and other subsidiaries/joint ventures. (https://www.odfjell.com/about/our-organization/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual report 2025  Odfjell : Jul 4, 2026 · Odfjell SE has today published its annual report for 2025. The report reflects the company's solid results and performance through a year marked by softer markets and geopolitical volatility. (https://www.odfjell.com/about/news/annual-report-2025)
-- Investors  Odfjell : Investor relations at Odfjell SE: latest results and webcasts, stock market notices, reports, share information, general meetings and bonds. (https://www.odfjell.com/investors/)
-- Financial statements - annual2025.odfjell.com : Odfjell is still in the process of assessing the impact of IFRS 18 with respect to the structure of the Group's primary financial statements, statement of cash flows and additional disclosures of MPM. (https://annual2025.odfjell.com/reports/financial-statements)
-- Annual report 2025 - annual2025.odfjell.com : In a year defined by global uncertainty, Odfjell maintained strong performance while continuing to deliver on our core purpose. Through our global operations, we provide safe and reliable transport and storage of chemicals essential to industries and (https://annual2025.odfjell.com/reports/annual-report-2025/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

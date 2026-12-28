@@ -1,6 +1,6 @@
 # Onward Medical N.V. (ONWD.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 137
 - Devise : EUR
-- Capitalisation : 139,057,568
-- PER (prévu) : -2.8341458
-- Cours / valeur comptable : 1.9323672
+- Capitalisation : 145,315,152
+- PER (prévu) : -2.961682
+- Cours / valeur comptable : 2.0193236
 - Marge nette : 0.0%
 - Marge opérationnelle : -525.4%
 - ROE : -90.9%
@@ -69,14 +69,8 @@ Prochaine publication de résultats : 2027-03-30
 
 ## Recherche web : secteur et parts de marché
 
-- Onward Medical N.V. : Comparaison Sectorielle (Equipement ... : Comparaison sectorielle Onward Medical N.V. Equipement médical (Santé) - Performances sectorielles ONWRF: (https://www.zonebourse.com/cours/action/ONWARD-MEDICAL-N-V-139374471/secteur-consensus/)
-- Onward Medical N.V. : Comparaison Sectorielle (Equipement ... : Comparaison sectorielle Onward Medical N.V. Equipement médical (Santé) - Performances sectorielles 63E:FRA (https://www.zonebourse.com/cours/action/ONWARD-MEDICAL-N-V-128798359/secteur-consensus/)
-- Onward Medical N.V. (ONWRF) Stock Competitors & Similar ...Onward Medical : analyse, chiffres clés et valorisationSecteu : Onward Medical N.V. (ONWRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Onward Medical : analyse de l'action, chiffres clés (chiffre d'affaire (https://seekingalpha.com/symbol/ONWRF/peers/comparison)
-- Onward Medical : analyse, chiffres clés et valorisation : 2 days ago · Onward Medical : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/onward-medical-NL0015000HT4.html)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Onward Medical : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Onward Medical : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/onward-medical-NL0015000HT4-comptes.html)
-- Onward Medical : analyse, chiffres clés et valorisation : 2 days ago · Onward Medical : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/onward-medical-NL0015000HT4.html)
-- Onward Medical N.V. 2026 filings — annual reports ... : Aug 7, 2026 · All 40 regulatory filings released by Onward Medical N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/onward-medical-nv/2026/)
-- Résultats entreprise ONWARD MEDICAL, chiffre d'affaires (CA ... : Consultez les données financières de ONWARD MEDICAL ONWD Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-ONWD/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

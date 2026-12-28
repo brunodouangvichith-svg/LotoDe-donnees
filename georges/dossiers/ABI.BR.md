@@ -1,6 +1,6 @@
 # Anheuser-Busch InBev SA/NV (ABI.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 137,000
 - Devise : EUR
-- Capitalisation : 138,705,453,056
-- PER (12 mois) : 16.652483
-- PER (prévu) : 16.448803
-- Cours / valeur comptable : 1.6686425
+- Capitalisation : 138,469,146,624
+- PER (12 mois) : 16.624113
+- PER (prévu) : 16.433077
+- Cours / valeur comptable : 1.6657999
 - Marge nette : 15.4%
 - Marge opérationnelle : 26.7%
 - Dette / capitaux propres (%) : 71.88
@@ -80,7 +80,4 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : résultats et perspectives
 
-- Anheuser-Busch InBev SA/NV: Prévisions et Estimations des Analystes  ABI  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 54 304; 2022: 57 786; 2023: 59 380; 2024: 59 768; 2025: 59 320; 2026: 64 771… 
-- Données financières Anheuser-Busch InBev SA/NV (ABI.BR) : Le chiffre d'affaires 2025 de la société Anheuser-Busch InBev SA/NV est de 59.32 Mrd (EUR), en diminution de -0.75%. 
-- AB Inbev : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires; 2021: 54 304 000; 2022: 57 786 000; 2023: 59 380 000; 2024: 59 768 000; 2025: 59 320 000 
-- AB InBev (FY2025): $59.32B Revenue & Results : 2 weeks ago - AB InBev FY2025 revenue reached $59.32B with $6.84B profit attributable to equity holders and $14.88B operating cash flow, per… 
+- recherche indisponible (No results found.)

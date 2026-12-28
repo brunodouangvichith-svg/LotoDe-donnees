@@ -1,6 +1,6 @@
 # Lumi Education Group AS (LUMI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 230
 - Devise : NOK
-- Capitalisation : 937,022,016
-- PER (12 mois) : 21.6
-- PER (prévu) : 14.400001
-- Cours / valeur comptable : 1.7296605
+- Capitalisation : 954,374,272
+- PER (12 mois) : 22.0
+- PER (prévu) : 14.666667
+- Cours / valeur comptable : 1.7616912
 - Marge nette : 7.9%
 - Marge opérationnelle : 15.7%
 - ROE : 8.4%
@@ -69,14 +69,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Lumi Education Group : Aug 27, 2026 · Lumi Gruppen is Norway’s leading private educational institution. We focus on each student and have a broad range of education programs both on-campus and online, from high school to vocational and university college. (https://lumiinvestor.com/)
-- Lumi Education Group AS (OSL:LUMI) Stock Price, Chart & NewsLumi Education Group – Reports and presentationsLumi Educati : 3 days ago · Get the latest Lumi Education Group AS (OSL:LUMI) stock price quote with financials, statistics, dividends, charts, historical data and more. Martin Prytz CFO and Head of Investor Relations IR@lumigruppen.no +47 480 14 078 4 days ago · L (https://stockanalysis.com/quote/osl/LUMI/)
-- Lumi Education Group – Reports and presentations : Martin Prytz CFO and Head of Investor Relations IR@lumigruppen.no +47 480 14 078 (https://lumiinvestor.com/reports-and-presentations)
-- Lumi Education Group AS, LUMI:OSL summary - FT.comLumi Education Group (OB:LUMI) Stock Forecast & Analyst ...Lumi Educat : 4 days ago · Latest Lumi Education Group AS (LUMI:OSL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Discover Lumi Education Group's earnings and revenue growth rates, forecasts, a (https://markets.ft.com/data/equities/tearsheet/summary?s=LUMI:OSL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Lumi Education Group – Reports and presentations : See all reports and presentations from Lumi Education Group (https://lumiinvestor.com/financial-reports)
-- Lumi Education Group AS 2026 filings — annual reports ... : All 18 regulatory filings released by Lumi Education Group AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lumi-gruppen-as/2026/)
-- Lumi Education Group AS 2025 filings — annual reports ... : All 47 regulatory filings released by Lumi Education Group AS in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lumi-gruppen-as/2025/)
-- Lumi Education Group : Aug 27, 2026 · The Group delivered all-time high first-half revenue and strong margin expansion, with 17% revenue growth and 54% adj. EBITA growth, concluding the 2025/26 academic year with 16% revenue growth and a 20% adjusted EBITA margin. (https://lumiinvestor.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

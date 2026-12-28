@@ -1,6 +1,6 @@
 # KME Group S.p.A. (KMER.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,11 +65,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- KME Group SpA (MIL:KME) Competitors 2026 - GuruFocus : Compare KME Group SpA (MIL:KME) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/IT006G/analysis)
-- KME Group S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle KME Group S.p.A. Métaux non ferreux - Autres (Matériaux de base) - Performances sectorielles MTJ3: (https://www.zonebourse.com/cours/action/KME-GROUP-S-P-A-50916973/secteur-notations/)
-- KME Group S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle KME Group S.p.A. Métaux non ferreux - Autres (Matériaux de base) - Performances sectorielles MTJ3:FRA (https://www.zonebourse.com/cours/action/KME-GROUP-S-P-A-45031900/secteur-notations/)
-- KME Group SpA, KME:MIL profile - FT.com - Financial Times : 3 days ago · KME Group SpA, formerly Intek Group SpA, is an Italy-based holding company operating in production and distribution sectors through its subsidiaries. The Company’s business activities are... (https://markets.ft.com/data/equities/tearsheet/profile?s=KME:MIL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

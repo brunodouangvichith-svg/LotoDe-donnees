@@ -1,6 +1,6 @@
 # Mincon Group plc (MIO.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Mincon Group Plc Company Profile — SWOT, Financials & Market ... : Un profil de renseignement de niveau analyste prêt à télécharger Mincon Group Plc — finances, crédit et risque, dirigeants, stratégie, SWOT et analyse comparative concurrentielle, tirés de notre base de données de plus de 10 millions de données d'ent (https://www.marketresearchintellect.com/fr/companies/mincon-group-plc)
-- Mincon Group PLC, MCON:LSE profile - FT.com : 3 days ago · Mincon Group PLC (MCON:LSE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MCON:LSE)
-- Investor Relations - Mincon Group plc : Information for Mincon Group plc shareholders and the investment community: reports, RNS announcements, governance and shareholder information. (https://corporate.mincon.com/investors/)
-- Mincon Group (MCON) Share Price, News & AnalysisAction Mincon Group plc  Cours MCON Bourse London S.E ...Mincon Group PL : 2 days ago · Should You Buy or Sell Mincon Group Stock? Get The Latest MCON Stock Analysis, Price Target, Dividend Info, and Headlines at MarketBeat. Mincon Group plc: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, a (https://www.marketbeat.com/stocks/LON/MCON/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2025 - corporate.mincon.com : Mincon Group Plc (“Mincon” “the Company” or “the Group”) is an Irish engineering group whose shares trade on the AIM market of the London Stock Exchange and the Euronext Growth Market. (https://corporate.mincon.com/wp-content/uploads/2026/03/Mincon-Annual-Report-2025.pdf)
-- Mincon Group Plc - AnnualReports.comThe Driller’s Choice Worldwide MINCON ANNUAL REPORT ...MCON - Mincon Group PLC Finan : Mincon specialises in the design, manufacture, sales, and service of a comprehensive range of rock-drilling solutions, for the mining, construction, water-well, geothermal, exploration, and horizontal directional drilling industries. While the Group  (https://www.annualreports.com/Company/mincon-group-plc)
-- The Driller’s Choice Worldwide MINCON ANNUAL REPORT ... : While the Group has weathered the cyclical downturn reasonably well, showing the defensive characteristics of the market position and products, still we will expect to see price pressure, increasing competition, and a demand for rapid delivery of con (https://www.mincon.com/wp-content/uploads/2020/05/2016_MinconGroup_PLC_AnnualReport.pdf)
-- MCON - Mincon Group PLC Financials  Morningstar : Dec 16, 2026 · Review quarterly and annual revenue, net income, and cash flow for Mincon Group PLC (MCON:XLON) stock through the last fiscal year. (https://www.morningstar.com/stocks/xlon/mcon/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

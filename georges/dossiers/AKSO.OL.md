@@ -1,6 +1,6 @@
 # Aker Solutions ASA (AKSO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 11,585
 - Devise : NOK
-- Capitalisation : 18,310,682,624
-- PER (12 mois) : 5.634731
-- PER (prévu) : 10.265165
-- Cours / valeur comptable : 1.9712999
+- Capitalisation : 18,709,585,920
+- PER (12 mois) : 5.757485
+- PER (prévu) : 10.488795
+- Cours / valeur comptable : 2.0142453
 - Marge nette : 5.5%
 - Marge opérationnelle : 4.5%
 - ROE : 31.4%
@@ -68,22 +68,19 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · MT Newswires · Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday
+- 2026-12-28 · Oilprice.com · Aker Solutions Wins Equinor Gas Tie-Back Contract in Norwegian Sea
 - 2026-12-16 · Offshore Technology · ExxonMobil awards Longtail umbilical contract to SLB OneSubsea
 - 2026-12-14 · Offshore Technology · Aker Solutions wins five-year Brunei brownfield contract
 - 2026-12-02 · Simply Wall St. · Aker Solutions (OB:AKSO) Stock Looks About Right On Fresh Contract News
-- 2026-11-18 · Offshore Technology · Aker Solutions secures LoI for Statfjord A topside recycling
-- 2026-11-17 · MT Newswires · Sector Update: Energy Stocks Advance Premarket Tuesday
 
 ## Recherche web : secteur et parts de marché
 
-- Aker Solutions ASA Peers & Key Competitors - GlobalData : Aker Solutions ASA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/aker-solutions-asa/competitors/)
-- Aker Solutions ASA, AKRTF:PKL profile - FT.com : Dec 8, 2026 · Aker Solutions ASA is a Norway-based provider of integrated solutions, products and services to the global energy industry. The Company owns and manages the group’s subsidiaries. (https://markets.ft.com/data/equities/tearsheet/profile?s=AKRTF:PKL)
-- Aker Solutions ASA (PK) (AKRYY) Comparaison des Concurrents ... : Aker Solutions ASA (PK) (AKRYY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AKRYY/concurrents)
-- Aker Solutions ASA : Comparaison Sectorielle (Services liés ... : Comparaison sectorielle Aker Solutions ASA Services liés au pétrole (Energie) - Performances sectorielles AKSO: (https://www.zonebourse.com/cours/action/AKER-SOLUTIONS-ASA-18088137/secteur-consensus/)
+- Aker Solutions (AKSO) Competitors & Peer Analysis  Macroaxis : August 14, 2026 - The set below is sector-level rather than industry-level - the closest available comparison group for Aker Solutions: Prosafe… 
+- Aker Solutions Asa SupplierIQ Procurement Profile  IBISWorld : The 2026 report identifies all NAICS-coded product and service markets Aker Solutions Asa participates in, including market share… 
+- Aker Solutions in the Carbon Capture, Utilization, And Storage Market:Company Profile & Analysis : November 23, 2026 - According to Marketsandmarkets Research, With revenue of 59,238 and 11,731 employees, Aker Solutions sits in the upper tier of… 
+- Aker Solutions ASA (1AKA) vs. Competitors: Compare Ratings, Earnings & Price - TipRanks.com : Name: NO:AKAST Akastor ASA; Price: $10.66; Market Cap: $2.92B; P/E Ratio: 38.23; Yearly Gain: -2.91%; Analyst Consensus: ―… 
 
 ## Recherche web : résultats et perspectives
 
-- Fourth-quarter and full-year 2025 results  Aker Solutions : February 6, 2026 - Aker Solutions expects revenues in 2026 to be between NOK 45 and 50 billion. 
-- Le chiffre d’affaires d’Aker Solutions dépasse les prévisions mais les perspectives 2026 s’assombrissent Par Investing.c : February 6, 2026 - Aker Solutions prévoit un chiffre d’affaires 2026 de 45 milliards à 50 milliards NOK, en baisse par rapport à l’année précédente, et vise… 
-- Transcription de l’alerte résultats : Aker Solutions au T4 2025 enregistre un chiffre d’affaires record, l’action s’envo : February 6, 2026 - Aker Solutions a établi une prévision de chiffre d’affaires de 45-50 milliards NOK pour 2026, avec une prévision de marge d’EBITDA de… 
-- Aker Solutions ASA: Prévisions et Estimations des Analystes  AKSOO  Zonebourse : Période Fiscale : December: Chiffre d'affaires ^ 1; 2020: 29 396; 2021: 29 473; 2022: 41 417; 2023: 36 262; 2024: 53 201; 2025: 63 202; 2026: 49 145… 
+- recherche indisponible (No results found.)

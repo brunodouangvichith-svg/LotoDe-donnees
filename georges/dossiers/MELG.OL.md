@@ -1,6 +1,6 @@
 # Melhus Sparebank (MELG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 70
 - Devise : NOK
-- Capitalisation : 528,017,792
-- PER (12 mois) : 15.717822
-- PER (prévu) : 16.623037
-- Cours / valeur comptable : 0.3175513
+- Capitalisation : 521,365,632
+- PER (12 mois) : 15.519803
+- PER (prévu) : 14.683841
+- Cours / valeur comptable : 0.32780656
 - Marge nette : 38.3%
 - Marge opérationnelle : 48.3%
 - ROE : 7.2%
@@ -55,22 +55,16 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Melhus Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles MELGo: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-111962866/secteur-valorisation/)
-- Melhus Sparebank : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Melhus Sparebank Banques - Autres (Services Financiers) - Performances sectorielles K15: (https://www.zonebourse.com/cours/action/MELHUS-SPAREBANK-151626387/secteur-consensus/)
-- Melhus Sparebank: Sectoral Comparison (Other Banks ) by ... : Sector comparison Melhus Sparebank Other Banks (Financials) - Sector performance MELG: (https://www.marketscreener.com/quote/stock/MELHUS-SPAREBANK-9984081/sector-revisions/)
-- Melhus Sparebank (MELG) - List of Industry Peers and ... : See the industry peers and competitors for Melhus Sparebank (MELG). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/OB-MELG/industry/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Melhus Sparebank 2026 filings — annual reports & disclosures : Sep 3, 2026 · All 132 regulatory filings released by Melhus Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/melhus-sparebank/2026/)
-- Melhus Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Melhus Sparebank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/melhus-sparebank/)
-- Résultats entreprise MELHUS SPAREBANK, chiffre d'affaires (CA ... : Consultez les données financières de MELHUS SPAREBANK 0F84 LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1u0F84.L/)
-- Melhus Sparebank (MELG.OL) Annual Report, Segments & Filings : Dec 10, 2026 · Melhus Sparebank (MELG.OL) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/melg-ol/annual-report/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

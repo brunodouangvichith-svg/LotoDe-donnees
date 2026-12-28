@@ -1,6 +1,6 @@
 # A2A S.p.A. (A2A.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 14,959
 - Devise : EUR
-- Capitalisation : 6,860,103,680
-- PER (12 mois) : 10.452381
-- PER (prévu) : 10.949269
-- Cours / valeur comptable : 1.3270857
+- Capitalisation : 6,910,108,672
+- PER (12 mois) : 10.528571
+- PER (prévu) : 11.029081
+- Cours / valeur comptable : 1.3367593
 - Marge nette : 3.7%
 - Marge opérationnelle : 6.4%
 - ROE : 10.7%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- What is Competitive Landscape of A2A Company? – MatrixBCG.com : March 14, 2026 - Enel is A2A’s most formidable competitor, with a global renewables pipeline and scale that pressures A2A’s domestic expansion. 
-- A2A (OTCPK:AEMM.Y) - Stock Analysis - Simply Wall St : 6 days ago - Research A2A's (OTCPK:AEMM.Y) fundamentals, past performance, valuation, dividends and more. 
-- A2A S.p.A. company overview 2026: revenue €12.64B, Cyborg Score 7/10  AskCyborg : Major Italian and European utility competitors include Enel, Terna, and Hera, though A2A's focus on circular economy integration and… 
-- A2A Competitors: Complete List & Market Landscape : 1 day ago - List of A2A competitors: Company icon Plenitude Renewables, energy retail and electric vehicle charging eniplenitude.com 
+- What is Competitive Landscape of A2A Company? – Pestel-analysis.com : September 20, 2025 - This places it behind the leading operator, Enel Group, which held a substantial 33.8% share. ... A2A has demonstrated a strong focus on expanding its customer base. The company reported an 18% increase in retail customers within 
+- What is Competitive Landscape of A2A Company? – MatrixBCG.com : March 14, 2026 - A2A grew via mergers and waste-to-energy innovations to become Italy’s second-largest producer by capacity and top waste treater, balancing legacy municipal scale with ambitions to outcompete global utilities and digital disruptors. 
+- A2A SpA (BIT:A2A) Market Cap - Investing.com : A2A SpA's Market Cap of 8.478 B ranks in the 81.2% percentile for the Sector. 
+- Market Cap For A2A SpA (A2A) : A2A SpA's Market Cap of 7.256 B ranks in the 78.3% percentile for the sector. 
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements, statements and reports  A2A - Gruppo A2A : Read the latest documents and A2A's historical performance archive. (https://www.gruppoa2a.it/en/investors/financial-sustainability-documents)
-- Résultats entreprise A2A, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de A2A A2A MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gA2A/)
-- A2A (A2A.MI) - Aperçu financier - CompaniesMarketCap.com : A2A Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/a2a/apercu/)
-- A2a 2026 filings — annual reports & disclosures : All 87 regulatory filings released by A2a in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/a2a/2026/)
+- Données financières A2A S.p.A. (A2A.MI) : Le chiffre d'affaires 2025 de la société A2A S.p. A. est de 13.74 Mrd (EUR), en augmentation de 9.3%. 
+- Société  A2A  A2A  Profil société, Dirigeants, Agenda, actionnaires, Résultats  A2A SpA  IT0001233417  Euronext Milan  L : Chiffre d’affaires: 6 904 · 6 769 · 13 465 · 7 397 · Chiffre d'affaires annuel 
+- Société Actions A2A - 0N54 IT0001233417 - Investir : 13 739 · Profil société de l’action A2A SpA - 0N54 - IT0001233417 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués financiers, l’agenda, les… 
+- Société  A2A  EAM  Profil société, Dirigeants, Agenda, actionnaires, Résultats  A2A SpA  IT0001233417  Bourse de Francfo : Chiffre d’affaires: 6 769 · 13 465 · 7 397 · 3 681 · Chiffre d'affaires annuel 

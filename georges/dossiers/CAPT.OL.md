@@ -1,6 +1,6 @@
 # Capital Tankers Corp. (CAPT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Marine Shipping
 - Pays : Greece
 - Devise : NOK
-- Capitalisation : 25,385,549,824
-- PER (12 mois) : 34.649635
-- PER (prévu) : 6.194146
-- Cours / valeur comptable : 1.2724178
+- Capitalisation : 26,062,034,944
+- PER (12 mois) : 35.572994
+- PER (prévu) : 6.35921
+- Cours / valeur comptable : 1.3063257
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Dette / capitaux propres (%) : 32.611
@@ -66,11 +66,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Capital Tankers Corp. (CPTKF) Stock Financials: Annual Income ... : Oct 20, 2026 · Get Capital Tankers Corp. (CPTKF) income statement. Up to 10 years of financial statements. Quarterly or annual. View as % YoY growth or as % of revenue. (https://seekingalpha.com/symbol/CPTKF/income-statement)
-- CPTKF  Capital Tankers Corp. Annual Income Statement - WSJ : Capital Tankers Corp. annual income statement. View CPTKF financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/CPTKF/financials/annual/income-statement)
-- Financial Calendar  Capital Tankers Corp. : Financial Calendar Upcoming Events Capital Tankers Corp. Results Announcement Q4 /FY 2026 March 2, 2027 1:27 PM CET Add to Outlook Add to Google Calendar (https://www.capitaltankers.com/financial-calendar)
-- OL:CAPT Financials  Capital Tankers Corp - Investing.com : Explore the OL:CAPT financials. Find the Capital Tankers financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/capital-tankers-corp-financial-summary)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

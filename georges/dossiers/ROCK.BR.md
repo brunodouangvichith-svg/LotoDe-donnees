@@ -1,6 +1,6 @@
 # Whitestone Group SA (ROCK.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Specialty Business Services
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 165,584,528
-- Cours / valeur comptable : 2.5049043
+- Capitalisation : 163,589,520
+- Cours / valeur comptable : 2.4747245
 - Marge nette : 0.3%
 - Marge opérationnelle : 0.3%
 - ROE : 0.9%
@@ -60,10 +60,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Whitestone Group SA, ROCK:BRU profile - FT.com : 2 days ago · Whitestone Group SA (ROCK:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ROCK:BRU)
-- Secteur Whitestone Group SA - Zonebourse.com : Comparaison sectorielle Whitestone Group SA Services d'imprimeries- Autres (Valeurs industrielles) - Performances sectorielles ROCK:EBR (https://www.zonebourse.com/cours/action/WHITESTONE-GROUP-SA-29423299/secteur/)
-- Whitestone Group - Accueil : Découvrez les solutions d'investissement de Whitestone Group, le cours de bourse de l'action ainsi que nos dernières actualités. (https://www.whitestone.eu/en/home/)
-- Whitestone Group SA: Actionnaires Dirigeants et Profil ... : Apr 1, 2012 · Whitestone Group est spécialisé dans la gestion d'actifs cotés (actions et obligations) et dans la prise de participations dans des PMEs non cotées. Le groupe est actuellement actif dans ... (https://www.zonebourse.com/cours/action/WHITESTONE-GROUP-SA-29423299/societe/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 

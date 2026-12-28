@@ -1,6 +1,6 @@
 # Société Marseillaise du Tunnel Prado Carénage (ALTPC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 58
 - Devise : EUR
-- Capitalisation : 115,582,496
-- PER (12 mois) : 10.7027025
-- PER (prévu) : 8.684211
-- Cours / valeur comptable : 1.8357128
+- Capitalisation : 114,706,872
+- PER (12 mois) : 10.621621
+- PER (prévu) : 8.618421
+- Cours / valeur comptable : 1.821806
 - Marge nette : 27.4%
 - Marge opérationnelle : 30.7%
 - ROE : 16.8%
@@ -66,10 +66,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Tunnels Prado Carénage et Prado Sud : les bonnes affaires des ... : Apr 30, 2025 · Telle est l’une des principales conclusions d’un rapport de la Chambre régionale des comptes Provence-Alpes-Côte d’Azur qui s’est penchée, pour la période 2016-2022, sur les deux contrats de concession liant la Métropole Aix-Marseille- (https://gomet.net/tunnels-prado-carenage-et-prado-sud-les-bonnes-affaires-des-societes-eiffage-et-vinci/)
-- Société Marseillaise du Tunnel Prado-Carénage : Comparaison ... : Comparaison sectorielle Société Marseillaise du Tunnel Prado-Carénage Compagnies autoroutières (Valeurs industrielles) - Performances sectorielles 9P4. (https://ch.zonebourse.com/cours/action/SOCIETE-MARSEILLAISE-DU-T-121986202/secteur-valorisation/)
-- Prado-Carénage tunnel - VINCI Concessions : The contract covers the design, construction, financing, operation and maintenance of the 2.5 km urban tunnel that connects the southern districts of the city of Marseille and the east highway to the city center and to the north via the Vieux Port tu (https://www.vinci-concessions.com/en/infrastructure/prado-carenage-tunnel)
-- RAPPORT ANNUEL - Tunnels Prado : Les tableaux ci-dessous présentent les extraits des comptes de résultat, des bilans et des flux de trésorerie de la Société Marseillaise du Tunnel Prado Carénage pour les exercices clos au 31 décembre 2021 et au 31 décembre 2022. (https://www.tunnelsprado.com/build/ressources/report/SMTPC_Rapport+annuel+2022_VF_page+par+page.pdf)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # Obiz S.A. (ALBIZ.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 127
 - Devise : EUR
-- Capitalisation : 15,117,203
-- PER (prévu) : 7.90909
-- Cours / valeur comptable : 2.187762
+- Capitalisation : 15,406,806
+- PER (prévu) : 8.060606
+- Cours / valeur comptable : 2.2296731
 - Marge nette : -4.7%
 - Marge opérationnelle : -2.9%
 - Dette / capitaux propres (%) : 340.202
@@ -65,14 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de Obiz SA : Créée en (France), Obiz SA possède 842 marques concurrentes. Obiz SA est une marque de la société Obiz SA, cotée à la bourse de Paris. Le code ISIN de Obiz SA (numéro mondial de société cotée) est FR0014003711. Obiz SA appartient au secteur d’activit (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-obiz-sa-40000033640-fr0014003711/marques-concurrentes/)
-- Le Groupe Obiz©  Obiz© : L’histoire d’Obiz©, en référence aux hobbies, débute en 2010 avec pour mission d’accompagner les entreprises dans leurs enjeux de fidélisation, grâce à des solutions technologiques, tout en impactant positivement le pouvoir d’achat, le bien-être et l (https://obiz-concept.fr/le-groupe-obiz/)
-- Obiz SA, ALBIZ:PAR profile - FT.com - Financial Times : Nov 27, 2026 · Obiz SA is a France-based company which provides relationship marketing solution services. The Company provides an array of solutions which include tailor-made platform, data driven marketing, technology, and support & advice. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBIZ:PAR)
-- Obiz : secteur d’activité, comparables et performances ...Obiz S.A. (EPA:ALBIZ) Company Profile & DescriptionObiz: Share : Obiz et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Obiz fait partie du secteur Logiciels et services informatiques, qui regroupe 102 sociétés cotées suivies par ABC Bourse. Elle se cl (https://www.abcbourse.com/marches/secteur/ALBIZp)
+- Obiz : Comparaison Sectorielle (Loisirs et détente) par Consensus des Analystes : Comparaison sectorielle Obiz Loisirs et détente (Consommation cyclique) - Performances sectorielles ALBIZ:EPA 
+- 1 Internet / Média INITIATION DE COUVERTURE OBIZ Croissance, récurrence & : Les marchés de la publicité et du marketing interactifs sur lesquels · intervient Obiz sont fortement concurrentiels. Néanmoins, Obiz occupe actuellement une position concurrentielle 
+- Obiz (Loisirs et détente) : Comparaisons des Dividendes & Rendements : 07/09 · Obiz poursuit sa dynamique commerciale avec plusieurs nouveaux contrats · Zonebourse 
+- OBIZ Société anonyme à Conseil d’administration au capital de 155 568,00 euros : groupes internationaux à de plus petits acteurs opérant sur des marchés locaux. Toutefois, OBIZ opère sur un sous-segment qui est celui du marketing relationnels/affinitaires. 
 
 ## Recherche web : résultats et perspectives
 
-- Obiz SA (via Public) / Résultats annuels 2025 - Perspectives : Feb 3, 2026 · Chiffre d'affaires annuel de 99,7 M€, en croissance de +17% par rapport à la même période un an plus tôt Marge brute de 12,1 M€, contre 11,1 M€ un an plus tôt Mise en œuvre du plan d'actions destiné à adapter l'organisation de l'entrepr (https://www.publicnow.com/view/257424890363AB56C32D1AC78801723A40B93B2A)
-- OBIZ : Résultats annuels 2025 - Perspectives - 03/02/2026 à ... : Feb 3, 2026 · Chiffre d'affaires annuel de 99,7 M€, en croissance de +17% par rapport à la même période un an plus tôt Marge brute de 12,1 M€, contre 11,1 M€ un an plus tôt Mise en œuvre du plan d ... (https://www.boursorama.com/bourse/actualites/obiz-resultats-annuels-2025-perspectives-4530f050db8d96a16a2fc63f35f1456f)
-- Documents Financiers  Obiz© : Mar 5, 2026 · Consultez et téléchargez les documents financiers d'Obiz© : rapports annuels, présentations de résultats et analyses financières. (https://obiz-concept.fr/documents-financiers/)
-- Comptes et résultats Obiz : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Obiz : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/obiz-FR0014003711-comptes.html)
+- recherche indisponible (No results found.)

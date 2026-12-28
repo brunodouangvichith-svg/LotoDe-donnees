@@ -1,6 +1,6 @@
 # Econocom Group SE (ECONB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 8,526
 - Devise : EUR
-- Capitalisation : 196,937,360
-- PER (12 mois) : 5.173077
-- PER (prévu) : 3.367467
-- Cours / valeur comptable : 0.47359157
+- Capitalisation : 216,470,672
+- PER (12 mois) : 4.9259257
+- PER (prévu) : 3.3299117
+- Cours / valeur comptable : 0.46830988
 - Marge nette : 0.2%
 - Marge opérationnelle : 3.1%
 - ROE : 10.0%
@@ -71,11 +71,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Econocom - Wikipedia : Econocom provides digital transformation services to private companies and public sector organizations. Its activities include the supply, integration, management and financing of IT and audiovisual equipment, as well as associated services such as m (https://en.wikipedia.org/wiki/Econocom)
-- Les marques concurrente de ECONOCOM : ECONOCOM, créée en 1974 (Belgique), a 8 marques sœurs et 2355 marques concurrentes. La marque ECONOCOM est détenue par ECONOCOM GROUP, société cotée à Bruxelles. L'ISIN, code boursier de la société, est BE0974313455. Le secteur de ECONOCOM est Logici (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-econocom-40000008777-be0974313455/marques-concurrentes/)
-- Meilleures alternatives et concurrents de 10 Econocom ... - G2 : Top 10 Alternatives à Econocom Products & Solutions S.A.U. récemment évaluées par la communauté G2 Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment Econocom Products & Solutions S.A.U. se compare à la c (https://www.g2.com/fr/products/econocom-products-solutions-s-a-u/competitors/alternatives)
-- Meilleures alternatives et concurrents de 10 Econocom en ... - G2 : Basé sur les données d'évaluation de G2, Econocom est le plus couramment utilisé dans des industries comme Fournisseur de services de conseil Databricks, Services de conseil UKG, Services d'ingénierie de produits. Comparez les évaluations des utilisa (https://www.g2.com/fr/products/econocom/competitors/alternatives)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

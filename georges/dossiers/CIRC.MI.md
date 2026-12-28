@@ -1,6 +1,6 @@
 # Circle S.p.A. (CIRC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Information Technology Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 85,808,336
-- PER (12 mois) : 30.508476
-- PER (prévu) : 21.400038
-- Cours / valeur comptable : 6.0975614
+- Capitalisation : 87,000,120
+- PER (12 mois) : 31.465519
+- PER (prévu) : 21.69726
+- Cours / valeur comptable : 6.1822495
 - Marge nette : 11.0%
 - Marge opérationnelle : 15.3%
 - ROE : 15.5%
@@ -60,14 +60,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Circle S.p.A. Financials  CIRC  Barron's : Dec 11, 2026 · Circle S.p.A. detailed financials by Barron's. View CIRC business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/circ/financials?countrycode=it)
-- Circle SpA (CIRC) Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Circle pour les douze derniers mois est de 24,871 millions. Consulter tendances, graphiques du Chiffre d'affaires de Circle SpA et plus. (https://fr.investing.com/pro/BIT:CIRC/explorer/total_rev)
-- Circle S.p.A. : Performances sectorielles - Services de ... : Comparaison sectorielle Circle S.p.A. Services de conseils en management (Valeurs industrielles) - Performances sectorielles CIRC:BIT (https://www.zonebourse.com/cours/action/CIRCLE-S-P-A-46844058/secteur/)
-- Top Circle Competitors and Alternatives  Craft.co : Circle's main competitors include Ethereum, Blockchain, Coinbase and Remitly. Compare Circle to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/circle/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- CIRC.IT  Circle S.p.A. Annual Income Statement - WSJ : Circle S.p.A. annual income statement. View CIRC.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/CIRC/financials/annual/income-statement)
-- Circle SpA (CIRC) Financial Summary - Investing.com AU : This page provides a brief financial summary of Circle SpA as well as the most significant critical numbers from each of its financial reports. (https://au.investing.com/equities/circle-financial-summary)
-- CIRC.IT  Circle S.p.A. Financial Statements - WSJ : Circle S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CIRC.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/CIRC/financials)
-- Société CIRCLE (877986992) : Chiffre d'affaires, statuts ... : Sep 19, 2019 · Description : CIRCLE Société par actions simplifiée Au capital de 2.908.778,20 euros Siège social : 55 rue La Boétie 75008 Paris 877 986 992 R.C.S. Paris Aux termes des délibérations de l'assemblée générale mixte en date du 11 juillet  (https://www.pappers.fr/entreprise/circle-877986992)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

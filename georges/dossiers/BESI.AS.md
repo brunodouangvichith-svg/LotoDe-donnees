@@ -1,6 +1,6 @@
 # BE Semiconductor Industries N.V. (BESI.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 2,001
 - Devise : EUR
-- Capitalisation : 11,104,227,328
-- PER (12 mois) : 38.705235
-- PER (prévu) : 21.707056
-- Cours / valeur comptable : 17.144602
+- Capitalisation : 11,143,744,512
+- PER (12 mois) : 38.842976
+- PER (prévu) : 21.784306
+- Cours / valeur comptable : 17.205614
 - Marge nette : 32.9%
 - Marge opérationnelle : 40.5%
 - ROE : 56.8%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- BE Semiconductor Industries N.V. (BESIY) Stock Competitors ...BE Semiconductor Industries NV (PK) (BESIY) Comparaison de : BE Semiconductor Industries N.V. (BESIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions ... BE Semiconductor Industries NV (PK) (BESIY) comparaison des indicateurs - comparez les  (https://seekingalpha.com/symbol/BESIY/peers/comparison)
-- BE Semiconductor Industries NV (PK) (BESIY) Comparaison des ... : BE Semiconductor Industries NV (PK) (BESIY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BESIY/concurrents)
-- BE Semiconductor Industries N.V. (BESVF) Stock Competitors ... : BE Semiconductor Industries N.V. (BESVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions ... (https://seekingalpha.com/symbol/BESVF/peers/comparison)
-- BE Semiconductor Industries NV (XAMS:BESI) Competitors 2026 : Compare BE Semiconductor Industries NV (XAMS:BESI) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XAMS:BESI/analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- BE Semiconductor Industries : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de BE Semiconductor Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/be-semiconductor-NL0012866412-comptes.html)
-- BE Semiconductor Industries N.V. Announces Q4-25 and Full ... : Feb 19, 2026 · Duiven, the Netherlands, February 19, 2026 - BE Semiconductor Industries N.V. (the “Company" or "Besi") (Euronext Amsterdam: BESI; OTC markets: BESIY), a leading manufacturer of assembly equipment for the semiconductor industry, today  (https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-q4-25-and-full-year-2025-results/)
-- BE Semiconductor Industries N.V. Annual Report 2025 : Feb 27, 2026 · BE Semiconductor Industries N.V. (“Besi” or the “Company”) is engaged in one line of business: the development, manufacturing, marketing, sales and service of a broad portfolio of advanced packaging solutions to the semiconductor and e (https://financialfilings.com/filings/be-semiconductor-industries-nv/annual-report/2026/32847126/)
-- BESI - BE Semiconductor Industries NV Financials  Morningstar : 2 days ago · Review quarterly and annual revenue, net income, and cash flow for BE Semiconductor Industries NV (BESI:XAMS) stock through the last fiscal year. (https://www.morningstar.com/stocks/xams/besi/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

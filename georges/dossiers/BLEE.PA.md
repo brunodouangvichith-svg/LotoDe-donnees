@@ -1,6 +1,6 @@
 # Bleecker Société Anonyme (BLEE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : REIT - Diversified
 - Pays : France
 - Devise : EUR
-- Capitalisation : 102,346,424
-- Cours / valeur comptable : 0.4564996
+- Capitalisation : 115,842,656
+- Cours / valeur comptable : 0.6507373
 - Marge nette : -178.8%
 - Marge opérationnelle : 39.7%
 - ROE : -22.5%
@@ -61,14 +61,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Bleecker  Révéler la pierre  Accueil : Bleecker est une société foncière spécialisée dans l'immobilier d'entreprise, notamment les locaux d'activités, les bureaux et les plateformes logistiques. Bénéficiant du statut SIIC, elle offre une gestion efficace et responsable de son portefeuille (https://www.bleecker.fr/)
-- BLEECKER: Actionnaires Dirigeants et Profil Société  BLEE ... : 2 days ago · BLEECKER: Présentation de la société BLEECKER, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/BLEECKER-5737/societe/)
-- Société BLEECKER : Chiffre d'affaires, statuts, extrait d ... : Description : BLEECKER Société Anonyme à Directoire et Conseil de surveillance Au capital de 20.787.356,70 € Siège social : 39, avenue George V – PARIS (75008) 572 920 650 RCS PARIS AVIS DE RÉUNION Les actionnaires de la société BLEECKER sont convoqu (https://www.pappers.fr/entreprise/bleecker-572920650)
-- Société BLEECKER à PARIS (75008). Chiffre d'affaires ... : 718688 BLEECKER Société Anonyme à Directoire et Conseil de surveillance Au capital de 20.787.356,70 Siege social : 39, avenue George V PARIS (75008) 572 920 650 RCS PARIS AVIS DE CONVOCATION Les actionnaires de la société BLEECKER sont convoqués en a (https://www.societe.com/societe/bleecker-572920650.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Bleecker  Investisseurs : Accédez aux informations clés pour les investisseurs de Bleecker comme l'agenda des publications, les détails de la cotation en bourse, et les coordonnées de contact. (https://www.bleecker.fr/en/investisseurs)
-- Bleecker : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Bleecker : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/bleecker-FR0000062150-comptes.html)
-- Société BLEECKER : Chiffre d'affaires, statuts, extrait d ... : Description : BLEECKER Société Anonyme à Directoire et Conseil de surveillance Au capital de 20.787.356,70 € Siège social : 39, avenue George V – paris (75008) 572 920 650 RCS PARIS AVIS DE CONVOCATION Les actionnaires de la société BLEECKER sont con (https://www.pappers.fr/entreprise/bleecker-572920650)
-- Bleecker (BLEE) : chiffre d’affaires 2026 de 26 M ... : Bleecker 2026 : chiffre d’affaires 26 M€, résultat net −48,1 M€, capitaux propres 178 M€. Compte de résultat, bilan et trésorerie 2021-2026. ISIN FR0000062150. (https://vitela.ai/fr/bleecker/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

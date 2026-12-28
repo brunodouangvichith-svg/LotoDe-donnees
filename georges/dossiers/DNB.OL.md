@@ -1,6 +1,6 @@
 # DNB Bank ASA (DNB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 11,182
 - Devise : NOK
-- Capitalisation : 451,796,631,552
-- PER (12 mois) : 11.777286
-- PER (prévu) : 11.10018
-- Cours / valeur comptable : 1.7557361
+- Capitalisation : 451,655,172,096
+- PER (12 mois) : 11.773598
+- PER (prévu) : 11.090452
+- Cours / valeur comptable : 1.7551863
 - Marge nette : 47.2%
 - Marge opérationnelle : 59.5%
 - ROE : 14.4%
@@ -63,8 +63,8 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (DecodeError: DecodeError('error decoding response body  requ)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

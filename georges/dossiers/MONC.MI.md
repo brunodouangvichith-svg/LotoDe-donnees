@@ -1,6 +1,6 @@
 # Moncler S.p.A. (MONC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 8,032
 - Devise : EUR
-- Capitalisation : 9,764,431,872
-- PER (12 mois) : 15.276597
-- PER (prévu) : 14.9636965
-- Cours / valeur comptable : 2.6761088
+- Capitalisation : 9,818,828,800
+- PER (12 mois) : 15.361702
+- PER (prévu) : 15.047059
+- Cours / valeur comptable : 2.6910174
 - Marge nette : 20.0%
 - Marge opérationnelle : 29.0%
 - ROE : 18.1%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Recherche web : secteur et parts de marché
 
-- Moncler SPA (MONC) Comparaison des Concurrents Déclarés ... : Moncler SPA (MONC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MONC/concurrents)
-- Moncler S.p.A. : Comparaison Sectorielle (Habillement et ... : Sep 18, 2026 · Comparaison sectorielle Moncler S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles MOV: (https://www.zonebourse.com/cours/action/MONCLER-S-P-A-16421020/secteur-consensus/)
-- Moncler S.p.A. : Comparaison Sectorielle (Habillement et ... : Comparaison sectorielle Moncler S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles MONC:VIE (https://www.zonebourse.com/cours/action/MONCLER-S-P-A-37958124/secteur-consensus/)
-- Les marques concurrente de MONCLER : Créée en 1952 (France), MONCLER possède 12 marques sœurs et 502 marques concurrentes. La marque MONCLER est détenue par MONCLER S.P.A., société cotée à Milan. Son code de société cotée dit ISIN est IT0004965148. MONCLER appartient au secteur d’activi (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-moncler-21259739900-it0004965148/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations Documents & Reports  Moncler Group : Access all official Investor Relations documents for Moncler Group. Download annual reports, quarterly results, presentations, and financial statements. (https://www.monclergroup.com/en/investor-relations/publications)
-- Moncler Annual Report 2025 : Mar 25, 2026 · Moncler (MONC · IT0004965148) Annual Report 2025, published March 25, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), business conduct (ESRS G1). (https://financialfilings.com/filings/moncler/annual-report/2026/33041993/)
-- Moncler-Group-Annual-Report-2025 : Moncler launched a new chapter, evolving the brand into three dimensions: Moncler Collection, Moncler Grenoble and Moncler Genius. In the same year, Moncler celebrated the 70th anniversary with an extraordinary event in the most iconic place in Milan (https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/blt422f41b55fbbc129/69c4220e88fb37f904abf900/Moncler-Group-Annual-Report-2025.pdf)
-- MONC.IT  Moncler S.p.A. Annual Balance Sheet - WSJ : Moncler S.p.A. annual balance sheet for MONC.IT company financials. (https://www.wsj.com/market-data/quotes/IT/XMIL/MONC/financials/annual/balance-sheet)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

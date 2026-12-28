@@ -1,6 +1,6 @@
 # ageas SA/NV (AGS.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,8 @@
 - Pays : Belgium
 - Effectif : 19,116
 - Devise : EUR
-- Capitalisation : 16,152,374,272
 - PER (12 mois) : 7.942386
-- PER (prévu) : 9.071606
+- PER (prévu) : 9.080003
 - Cours / valeur comptable : 1.5799922
 - Marge nette : 17.7%
 - Marge opérationnelle : 8.8%
@@ -63,14 +62,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Ageas NV (PK) (AGESF) Comparaison des Concurrents Déclarés ... : Ageas NV (PK) (AGESF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AGESF/concurrents)
-- Ageas NV (PK) (AGESF) Publicly Disclosed Competitors ... - ADVFN : Ageas NV (PK) (AGESF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/AGESF/competitors)
-- ageas SA/NV (AGESY) Stock Competitors & Similar Stocks ...ageas (EBR:AGS) Revenue - Stock AnalysisAnalyse & Aperçu des p : ageas SA/NV (AGESY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Current and historical revenue information for ageas SA/NV (EBR:AGS) stock, in (https://seekingalpha.com/symbol/AGESY/peers/comparison)
-- ageas (EBR:AGS) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for ageas SA/NV (EBR:AGS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/AGS/revenue/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- ageas SA/NV: Agenda Calendrier Financier et Publications de Résultats  AGS  BE0974264930  Zonebourse : August 23, 2020 - Période Fiscale: Chiffre d'affairesMillions EUR; Décembre: PubliéPrévisionEcart; 2023: 0,007 130-; 2024: 18… 
-- ageas SA/NV: Prévisions et Estimations des Analystes  AGS N  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 8 978; 2022: 8 930; 2024: 18 488; 2025: 19 622; 2026: 12 197; 2027: 12 523; 2028: 12 917 
-- Ageas bien orienté après des résultats annuels solides  Zonebourse : February 25, 2026 - En termes de perspectives, Ageas estime que son résultat opérationnel net pour 2026 devrait dépasser 1,5 MdEUR, "sous réserve de l'impact… 
-- ageas SA/NV: Prévisions et Estimations des Analystes  AGS  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2020: 8 435; 2021: 8 978; 2022: 8 930; 2024: 18 488; 2025: 11 568; 2026: 12 080; 2027: 12 466 
+- recherche indisponible (No results found.)

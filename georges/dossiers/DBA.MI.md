@@ -1,6 +1,6 @@
 # DBA Group S.p.A. (DBA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 890
 - Devise : EUR
-- Capitalisation : 44,668,528
-- PER (12 mois) : 9.295455
-- PER (prévu) : 7.4621425
-- Cours / valeur comptable : 1.602037
+- Capitalisation : 44,996,168
+- PER (12 mois) : 9.363636
+- PER (prévu) : 7.516876
+- Cours / valeur comptable : 1.6137877
 - Marge nette : 3.4%
 - Marge opérationnelle : 6.3%
 - ROE : 19.6%
@@ -67,11 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - DBA Group : Jun 30, 2026 · DBA Group S.p.A.  Viale G. G. Felissent, 20D - 31020 Villorba (TV)  Tel +39 0422 693511  PEC dbagroup@pec.it  P. IVA 04489820268 – Reg. Imp. 04489820268 R.E.A. TV n.354338 – Capitale Sociale € 3.243.734,48 i.v. (https://www.dbagroup.it/investors/financial-reports)
-- Financial Reports - DBA Group : Jun 30, 2024 · Engineering, Architecture, Project Management & ICT: we design the infrastructures of the future DBA Group S.p.A.  Viale G. G. Felissent, 20D - 31020 Villorba (TV)  Tel +39 0422 693511  PEC dbagroup@pec.it  VAT 04489820268 – Company Re (https://www.dbagroup.it/en-GB/investors/financial-reports)
-- DBA Group S.p.A. publie ses résultats annuels pour l'exercice ... : May 28, 2026 · DBA Group S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/dba-group-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5dd9da8bf324)
-- Société DBA GROUPE : Chiffre d'affaires, statuts, extrait d ... : DBA GROUPE à PARIS (75001) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/dba-groupe-482021334)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

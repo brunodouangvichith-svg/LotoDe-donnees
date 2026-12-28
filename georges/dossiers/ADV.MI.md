@@ -1,6 +1,6 @@
 # Adventure S.p.A. (ADV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 46
 - Devise : EUR
-- Capitalisation : 352,917,888
-- PER (prévu) : 300.0
-- Cours / valeur comptable : 57.692307
+- Capitalisation : 336,448,384
+- PER (prévu) : 286.0
+- Cours / valeur comptable : 54.999996
 - Marge nette : -13.8%
 - Marge opérationnelle : -11.0%
 - ROE : -40.4%
@@ -66,14 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Société ADVENTURES à PARIS (75008). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnair : 20/11/2026 le marché des montres de luxe Cette étude fournit une analyse détaillée du marché de l'horlogerie de luxe en France : évolution… 
-- Adventure - Multiples.vc - Public Comps and Valuation Multiples : October 26, 2025 - · Adventure main competitors include Groupon, GA Technologies, Maoyan Entertainment, Wirtualna Polska, eDreams ODIGEO, Stitch… 
-- A.S. Adventure – Competitors, Buyers & Valuation – Tablestat : A.S. Adventure's competitors and similar companies include Tile Shop, Kate Spade New York, Eurekakids, Sabon, and Beales. 
-- Adventure S.p.A. Stock (ADV) - Quote Borsa Italiana- MarketScreener : Adventure SpA is an Italy-based company primarily engaged in the digital services sector. 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Société ADVENTURE à SOUSTONS (40140). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionna : Chiffre d'affaires 182500,00 NC - · Résultats net 113200,00 NC - · Marge brute 146500,00 NC - · Résultats d'exploitation 145200,00 NC - 
 - Société ADVENTURE à LIMOGES (87000). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnai : Chiffre d'affaires NC NC - · Résultats net 149200,00 113300,00 32 % · Marge brute NC NC - · Résultats d'exploitation NC NC - · Ebitda NC NC - 
-- ADVENTURE à Coignieres  Chiffre d'Affaires, Statuts : ADVENTURE est une entreprise radiée depuis le 04/09/2024. Chiffre d'affaires 1.71 M € 2016 · Effectif NC - Marge brute 270.67 K € 2016 
-- Adventure S.p.A.  ADV  Azione : Analizza il titolo Adventure S.p.A. ADV con i dati relativi al fatturato trimestrale e annuale, all'utile netto e all'andamento del flusso di cassa dell'ultimo esercizio fiscale. 
+- Société ADVENTURE GROUP à SAINTE-FOY-LES-LYON (69110). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, : ADVENTURE GROUP à SAINTE-FOY-LES-LYON (484016324). RCS, K-BIS, RNE, SIREN, SIRET, bilans, statuts, chiffre d'affaires, valeur… 
+- ADVENTURE à Coignieres  Chiffre d'Affaires, Statuts : Chiffre d'affaires 1.71 M € 2016 · Effectif NC - Marge brute 270.67 K € 2016 

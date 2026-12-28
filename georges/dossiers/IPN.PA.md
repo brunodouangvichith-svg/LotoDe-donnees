@@ -1,6 +1,6 @@
 # Ipsen S.A. (IPN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,535
 - Devise : EUR
-- Capitalisation : 14,706,461,696
-- PER (12 mois) : 28.867313
-- PER (prévu) : 12.103638
-- Cours / valeur comptable : 3.121883
+- Capitalisation : 14,665,244,672
+- PER (12 mois) : 28.786407
+- PER (prévu) : 12.069715
+- Cours / valeur comptable : 3.1131332
 - Marge nette : 11.9%
 - Marge opérationnelle : 27.4%
 - ROE : 11.4%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Ipsen Competitors: Complete List & Market Landscape : The complete competitive landscape for Ipsen, including Novartis, Sobi, Jazz, Recordati, UCB, Pierre Fabre, Lundbeck, Merz, Chiesi, and Servier. (https://www.distillintelligence.com/competitors/ipsen)
-- Ipsen SA (IPN) Comparaison des Concurrents Déclarés ... : Ipsen SA (IPN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ipsen-IPN/concurrents)
-- Ipsen SA (IPN) Publicly Disclosed Competitors Comparison  ADVFN : Ipsen SA (IPN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/IPN/competitors)
-- Top Ipsen Competitors and Alternatives  Craft.co : Ipsen's main competitors include Zentiva, Idorsia, Genentech and Cipla. Compare Ipsen to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ipsen/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers d’Ipsen  Présentation détaillée de la ... : Oct 22, 2026 · Découvrez les derniers résultats financiers d'Ipsen et accédez à l'historique des données financières du Groupe. Analysez notre performance financière au fil des années grâce à des rapports complets. (https://www.ipsen.com/fr/investisseurs/resultats-financiers/)
-- Ipsen : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Ipsen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ipsen-FR0010259150-comptes.html)
-- Ipsen : Notre rapport annuel intégré : Nous avons obtenu d’importantes autorisations réglementaire, présenté de nouveaux résultats cliniques, et renforcé notre portefeuille et notre pipeline grâce à des partenariats et une acquisition. (https://www.ipsen.com/annualreport/fr/)
-- IPSEN INNOVATION SAS Comptes annuels 2025 - Pappers : En exécution de la mission qui nous a été confiée par l'associé unique, nous avons effectué l’audit des comptes annuels de la société IPSEN INNOVATION S.A.S. relatifs à l’exercice clos le 31 décembre 2025, tels qu’ils sont joints au présent rapport. (https://www.pappers.fr/entreprise/ipsen-innovation-408342616/comptes/IPSEN+INNOVATION+-+Comptes+sociaux+2025+29-07-2026.pdf)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

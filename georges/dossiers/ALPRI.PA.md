@@ -1,6 +1,6 @@
 # Prismaflex International, S.A. (ALPRI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 354
 - Devise : EUR
-- Capitalisation : 10,309,233
-- PER (12 mois) : 26.206898
-- PER (prévu) : 3.7254903
-- Cours / valeur comptable : 0.8974964
+- Capitalisation : 10,254,974
+- PER (12 mois) : 26.068966
+- PER (prévu) : 3.7058823
+- Cours / valeur comptable : 0.89277273
 - Marge nette : 0.8%
 - Marge opérationnelle : 2.2%
 - ROE : 4.3%
@@ -63,11 +63,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
@@ -75,7 +75,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025-2026 : EBITDA à 5,7% du chiffre d'affaires : Chiffre d’affaires en recul de -6,6% sous l’effet de la baisse de l’activité « Hardware » après sa forte croissance en 2024-2025, tandis que l’activité « Print » reste résiliente avec une légère progression à taux de change constants. (https://www.prismaflex.com/files/2026/06/pri-230626-ra-25-26-fr.pdf)
-- Prismaflex International : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Prismaflex International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/prismaflex-intl-FR0004044600-comptes.html)
-- Prismaflex International : Résultats annuels 2025-2026 : Jun 23, 2026 · Prismaflex International est spécialisé dans la fabrication et la commercialisation de mobilier urbain et de panneaux d'affichage à destination des afficheurs, de la collectivité et des acteurs... (https://www.zonebourse.com/actualite-bourse/prismaflex-international-resultats-annuels-2025-2026-ebitda-a-5-7-du-chiffre-d-affaires-f-ce7f5fdad18ff62c)
-- Prismaflex International : Chiffre d’affaires annuel 2025 ... : May 12, 2026 · Prismaflex International est spécialisé dans la fabrication et la commercialisation de mobilier urbain et de panneaux d'affichage à destination des afficheurs, de la collectivité et des acteurs... (https://www.zonebourse.com/actualite-bourse/prismaflex-international-chiffre-d-affaires-annuel-2025-2026-de-51-2-m-eur-en-repli-de-6-6--ce7f5bdede8ff325)
+- recherche indisponible (No results found.)

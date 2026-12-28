@@ -1,6 +1,6 @@
 # Safran SA (SAF.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 103,710
 - Devise : EUR
-- Capitalisation : 137,227,157,504
-- PER (12 mois) : 35.57465
-- PER (prévu) : 26.416899
-- Cours / valeur comptable : 9.461506
+- Capitalisation : 136,465,186,816
+- PER (12 mois) : 35.477978
+- PER (prévu) : 26.345112
+- Cours / valeur comptable : 9.435794
 - Marge nette : 11.6%
 - Marge opérationnelle : 13.9%
 - ROE : 27.5%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- Safran SA (SAF) Comparaison des Concurrents Déclarés ... : Safran SA (SAF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/safran-SAF/concurrents)
-- Safran : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Safran est issu de la fusion en 2005 des groupes Sagem et Snecma. Le groupe est aujourd’hui l’un des principaux acteurs mondiaux dans les domaines de l’aéronautique, de l’espace et de la défense. (https://www.xerfi.com/presentationetude/safran-etude-groupe_ent62)
-- Les marques concurrente de SAFRAN : Créée en 2005 (France), SAFRAN fait partie du Top 50 Croissance Web Aérospatial et Défense, possède 258 marques sœurs et 2173 marques concurrentes. SAFRAN est une marque de la société SAFRAN, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-safran-20453520900-fr0000073272/marques-concurrentes/)
-- Top Safran Competitors and Alternatives  Craft.co : Safran's main competitors include BAE Systems, Boeing, Thales and RocketStar. Compare Safran to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/safran/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Safran publie ses résultats annuels 2024  Safran : Feb 14, 2025 · Le Conseil d'administration de Safran (Euronext Paris : SAF), présidé par Ross McInnes, lors de sa réunion tenue à Paris le 13 février 2025, a arrêté et autorisé la publication des comptes consolidés de Safran et celle du compte de rés (https://www.safran-group.com/fr/espace-presse/safran-publie-ses-resultats-annuels-2024-2025-02-14)
-- Publications et résultats  Safran : Découvrez l’ensemble des publications (document d’enregistrement universel, rapport intégré) ainsi que les présentations des résultats et présentations thématiques (conférences investisseurs, capital markets day et roadshows). (https://www.safran-group.com/fr/finance/publications-resultats)
-- Comptes et résultats Safran : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Safran : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/safran-FR0000073272-comptes.html)
-- Résultats entreprise SAFRAN, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SAFRAN SAF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSAF/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

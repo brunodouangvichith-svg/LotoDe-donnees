@@ -1,6 +1,6 @@
 # CTP N.V. (CTPNV.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 924
 - Devise : EUR
-- Capitalisation : 6,505,722,880
-- PER (12 mois) : 12.090909
-- PER (prévu) : 12.049176
-- Cours / valeur comptable : 0.7328228
+- Capitalisation : 6,535,071,744
+- PER (12 mois) : 12.036036
+- PER (prévu) : 12.080003
+- Cours / valeur comptable : 0.7361287
 - Marge nette : 50.9%
 - Marge opérationnelle : 67.5%
 - ROE : 6.3%
@@ -78,11 +78,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de CTP NV  Similarweb : Voir les performances de CTP NV en juillet 2026, analyser l'état des actions et la situation financière de CTP NV, découvrir les principaux concurrents de CTP NV, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ctp.eu/)
-- CTP N.V. (CTPVF) Stock Competitors & Similar Stocks ...CTP NV (CTPVF) Competitors 2026 - GuruFocusCTP NV (CTPNV) Compara : CTP N.V. (CTPVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare CTP NV (CTPVF) to competitors with price, technicals, performance, and fundamentals co (https://seekingalpha.com/symbol/CTPVF/peers/comparison)
-- CTP NV (CTPVF) Competitors 2026 - GuruFocus : Compare CTP NV (CTPVF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/CTPVF/analysis)
-- CTP NV (CTPNV) Comparaison des Concurrents Déclarés ... : Sep 22, 2026 · CTP NV (CTPNV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ctp-nv-CTPNV/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

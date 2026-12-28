@@ -1,6 +1,6 @@
 # Fnac Darty SA (FNAC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 28,475
 - Devise : EUR
-- Capitalisation : 640,261,632
-- PER (prévu) : 7.183647
-- Cours / valeur comptable : 0.48292056
+- Capitalisation : 637,324,672
+- PER (prévu) : 7.1506953
+- Cours / valeur comptable : 0.48070535
 - Marge nette : -1.6%
 - Marge opérationnelle : 2.0%
 - ROE : -5.0%
@@ -75,4 +75,4 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
