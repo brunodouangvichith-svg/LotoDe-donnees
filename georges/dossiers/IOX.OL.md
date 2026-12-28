@@ -1,6 +1,6 @@
 # Interoil Exploration and Production ASA (IOX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,9 @@
 - Pays : Norway
 - Effectif : 45
 - Devise : NOK
-- Cours / valeur comptable : -0.045681413
+- Capitalisation : 32,013,742
+- PER (prévu) : 159.0
+- Cours / valeur comptable : -0.05502534
 - Marge nette : 33.7%
 - Marge opérationnelle : -21.6%
 - Liquidité générale : 0.184
@@ -65,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- InterOil Exploration ASA - Research and Markets : View market research reports for InterOil Exploration ASA containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/interoil-exploration-asa)
-- Interoil Exploration and Production ASA : In August Interoil Colombia Exploration and Production ("ICEP") reached an agreement with the Colombian National Hydrocarbons Agency -Agencia Nacional de Hidrocarburos- (the "ANH") for a partial termination of the Exploration and Production contract  (https://interoil.no/wp-content/uploads/pdfs/reports/interoil-q3-2024-final.pdf)
-- Interoil Exploration and Production ASA : Comparaison ... : Comparaison sectorielle Interoil Exploration and Production ASA Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles ZB_189859281:NASDAQ (https://www.zonebourse.com/cours/action/INTEROIL-EXPLORATION-AND--189859281/secteur-finances/)
-- ANNUAL REPORT - interoil.no : The Board of Directors of Interoil Exploration and Production ASA hereby submits its statement on remuneration to management following the Public Limited Company Act § 6-16 A. (https://interoil.no/wp-content/uploads/pdfs/reports/interoil-annual-report-2024.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - Interoil : In accordance with Norwegian Public Limited Liability Companies Act Chapter 5 General meeting, the annual general meeting will be held within six months from the end of each financial year, i.e. for Interoil Exploration and Production ASA on or befor (https://interoil.no/investors/)
-- Interoil : Aug 12, 2026 · Oslo, 12 August 2026: Interoil Exploration and Production ASA (OSE:IOX) today published the company's audited Annual Report for 2025 as PDF and in European Single Electronic Format (ESEF), and the Annual Statement of Reserves as of 31  (https://interoil.no/news/interoil-publishes-annual-report-2025-and-annual-statement-of-reserves/)
-- Interoil Annual report 2024 published - newsweb.oslobors.no : The company publishes its annual financial statements also in European Single Electronic Format (ESEF), available in a zip file named Interoil-Exploration-and-Production-2024-12-31-en as an attachment to this release. This information is subject to t (https://newsweb.oslobors.no/message/649164)
-- Interoil Exploration and Production ASA publie ses résultats ... : Aug 13, 2026 · Interoil Exploration and Production ASA a communiqué ses résultats financiers pour l'exercice complet achevé le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un ... (https://www.zonebourse.com/actualite-bourse/interoil-exploration-and-production-asa-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-202-ce7859dedf80f023)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

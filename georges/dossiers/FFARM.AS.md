@@ -1,6 +1,6 @@
 # ForFarmers N.V. (FFARM.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 2,854
 - Devise : EUR
-- Capitalisation : 560,262,336
-- PER (12 mois) : 10.7627125
-- PER (prévu) : 10.294403
-- Cours / valeur comptable : 1.5667406
+- Capitalisation : 559,380,032
+- PER (12 mois) : 10.745764
+- PER (prévu) : 10.2781925
+- Cours / valeur comptable : 1.5642735
 - Marge nette : 1.7%
 - Marge opérationnelle : 3.1%
 - ROE : 14.3%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Top ForFarmers Competitors and Alternatives  Craft.co : ForFarmers's main competitors include Cargill Belgium, Amatheon Agri, Verde Beef Processing and Beretta Farms. Compare ForFarmers to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/forfarmers/competitors)
-- ForFarmers Group - Discover the results of ForFarmers : Nov 5, 2026 · Find ForFarmers’ most recent financial results, reports and key performance indicators in one place. (https://www.forfarmersgroup.eu/en/results)
-- Action ForFarmers N.V.  Cours FFARM Bourse Euronext ...ForFarmers N.V. : Comparaison Sectorielle (Alimentation ...ForFar : May 14, 2025 · La société a des activités de production aux Pays-Bas (siège social), en Allemagne, en Pologne et au Royaume-Uni, et exporte vers divers pays à l'intérieur et à l'extérieur de l'Europe. Comparaison sectorielle ForFarmers N.V. Alimentat (https://www.zonebourse.com/cours/action/FORFARMERS-N-V-27753904/)
-- ForFarmers N.V. : Comparaison Sectorielle (Alimentation ... : Comparaison sectorielle ForFarmers N.V. Alimentation animale (Consommation non cyclique) - Performances sectorielles FFARM:AMS (https://www.zonebourse.com/cours/action/FORFARMERS-N-V-27753904/secteur-revisions/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- ForFarmers Group - Annual reports : Annual reports Direct links Share price Vision & Mission Strategy Policy & Documents Contact Contact Register press release ForFarmers Group Kwinkweerd 12 ... +31 (0)573 28 88 00 info@forfarmers.eu (https://www.forfarmersgroup.eu/en/annual-reports)
-- ForFarmers Group - Discover the results of ForFarmers : Nov 5, 2026 · Find ForFarmers’ most recent financial results, reports and key performance indicators in one place. (https://www.forfarmersgroup.eu/en/results)
-- Comptes et résultats ForFarmers : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de ForFarmers : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/forfarmers-NL0011832811-comptes.html)
-- ForFarmers Annual Report 2025 : This copy of the 2025 annual report of ForFarmers N.V. is not the ESEF document as required by the European Commission (Regulation (EU) 2019/815). The ESEF report is available on our website. This annual report, including the financial statements, is (https://d3bozysj9qkbnw.cloudfront.net/webuploads/Group-ForFarmers/Resultaten_PDF-bestanden/260219_Annual-report-ForFarmers-2025.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

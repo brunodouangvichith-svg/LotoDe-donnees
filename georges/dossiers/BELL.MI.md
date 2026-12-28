@@ -1,6 +1,6 @@
 # Bellini Nautica S.p.A. (BELL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -64,14 +64,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Bellini Nautica S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Bellini Nautica S.p.A. Commerce de gros de produits de loisirs (Consommation cyclique) - Performances sectorielles F2F:FRA (https://www.zonebourse.com/cours/action/BELLINI-NAUTICA-S-P-A-139989557/secteur-notations/)
-- Bellini Nautica S.p.A. : Comparaison Sectorielle (Commerce de ... : Comparaison sectorielle Bellini Nautica S.p.A. Commerce de gros de produits de loisirs (Consommation cyclique) - Performances sectorielles BELL:BIT (https://www.zonebourse.com/cours/action/BELLINI-NAUTICA-S-P-A-139456616/secteur-consensus/)
-- Bellini Nautica S.p.A.: Sector Comparison (Leisure Products ... : Sector comparison Bellini Nautica S.p.A. Leisure Products Wholesale (Consumer Cyclicals) - Sector performance BELL:BIT (https://www.marketscreener.com/quote/stock/BELLINI-NAUTICA-S-P-A-139456616/sector-consensus/)
-- BELLINI NAUTICA SPA Company Profile  ISEO, BRESCIA, Italy ... : Find company research, competitor information, contact details & financial data for BELLINI NAUTICA SPA of ISEO, BRESCIA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.bellini_nautica_spa.dcefa4c0f9fc2534950d63e5b504f0f2.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - Bellini Nautica : Dec 31, 2023 · 2025 Bellini Nautica spa Bilancio consolidato al 31.12.2025 Bellini Nautica spa Bilancio di esercizio al 31.12.2025 Bellini-Nautica_Relazione di revisione bilancio semestrale al 30.06.2025 Bellini-Nautica_Fascicolo-bilancio-semestrale (https://bellininautica.it/investor-relations/financial-reports/)
-- Bellini Nautica 2026 filings — annual reports & disclosures : All 64 regulatory filings released by Bellini Nautica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bellini-nautica/2026/)
-- Investor relations - Bellini Nautica : La sezione Investor Relations conterrà tutte le comunicazioni e i documenti utili agli investitori e agli analisti a conoscere Bellini Nautica, il suo modello di business e i suoi risultati economico-finanziari. L’obiettivo è quello di garantire tras (https://bellininautica.it/investor-relations/)
-- BELL.IT  Bellini Nautica S.p.A. Financial Statements - WSJ : Bellini Nautica S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BELL.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/BELL/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

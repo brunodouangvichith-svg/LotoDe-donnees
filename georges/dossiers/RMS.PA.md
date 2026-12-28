@@ -1,6 +1,6 @@
 # Hermès International Société en commandite par actions (RMS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 27,107
 - Devise : EUR
-- Capitalisation : 125,956,603,904
-- PER (12 mois) : 28.326683
-- PER (prévu) : 25.466902
-- Cours / valeur comptable : 6.6458173
+- Capitalisation : 126,321,844,224
+- PER (12 mois) : 28.408823
+- PER (prévu) : 25.540749
+- Cours / valeur comptable : 6.665088
 - Marge nette : 28.0%
 - Marge opérationnelle : 41.8%
 - ROE : 25.5%
@@ -76,7 +76,4 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Recherche web : résultats et perspectives
 
-- Hermès financial information  Hermès Finance : 2 days ago · Retrouvez toutes les actualités et communications financières sur le site finance de la maison Hermès. (https://finance.hermes.com/)
-- Hermès - CP Résultats annuels 2024 : HERMES INTERNATIONAL, Société en Commandite par Actions au capital de 53 840 400,12 €, Immatriculée sous le n° 572 076 396 RCS PARIS, dont le siège social est fixé au 24, rue du Faubourg Saint-Honoré 75008 PARIS (https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-02/1739473955/hermes_20250214_cp_resultatsannuels2024_vf.pdf)
-- Hermès International : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Hermès International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hermes-intl-FR0000052292-comptes.html)
-- Rapport D'activité 2024 - Hermès : Apr 10, 2025 · HERMÈS INTERNATIONAL SOCIÉTÉ EN COMMANDITE PAR ACTIONS AU CAPITAL DE 53 840 400, 12 EUROS 572076396 RCS PARIS SIÈGE SOCIAL : 24, RUE DU FAUBOURG-SAINT-HONORÉ 75008 PARIS +33 (o)1 40 17 44 37 (https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-04/1744266882/hermes_20250410_rapportdactivite2024-fr.pdf?VersionId=UZILOleHtfTkt2fb7Ksx5sYCtDUYmGjE)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

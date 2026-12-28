@@ -1,6 +1,6 @@
 # Softlab S.p.A. (SFT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 337
 - Devise : EUR
-- Capitalisation : 20,518,058
-- PER (12 mois) : 30.5
-- Cours / valeur comptable : 2.0976615
+- Capitalisation : 21,392,598
+- PER (12 mois) : 31.800001
+- Cours / valeur comptable : 2.1870701
 - Marge nette : 1.6%
 - Marge opérationnelle : 4.3%
 - ROE : 6.5%
@@ -62,18 +62,15 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Softlab Tech S.p.A. Alternatives & Competitors : While Softlab Tech S.p.A. is a leading solution in Google Consulting Services, it's frequently compared with similar tools that offer different strengths. In most cases, users compare alternatives based on reliability and ease of use. (https://www.g2.com/products/softlab-tech-s-p-a/competitors/alternatives)
-- Top 10 Alternatives et concurrents de Softlab Tech S.p.A. - G2 : Les meilleures alternatives à Softlab Tech S.p.A. sont SmartBug MediaetSHIetAccenture. Trouvez des applications gratuites et payantes de premier plan similaires à Softlab Tech S.p.A. pour vos besoins en Services de conseil Google. Lisez les derniers  (https://www.g2.com/fr/products/softlab-tech-s-p-a/competitors/alternatives)
-- Softlab S.p.A. : Performances sectorielles - Services et ... : Comparaison sectorielle Softlab S.p.A. Services et conseil en informatique - Autres (Technologie) - Performances sectorielles SFT:BIT (https://www.zonebourse.com/cours/action/SOFTLAB-S-P-A-71278/secteur/)
-- Les marques concurrente de softlab : softlab, créée en 1988 (Allemagne), a 77 marques sœurs et 3024 marques concurrentes. La marque softlab est détenue par NTT Data Co., société cotée à Francfort. Le code ISIN de NTT Data Co. (numéro mondial de société cotée) est JP3165700000. softlab a (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-softlab-20376455200-jp3165700000/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

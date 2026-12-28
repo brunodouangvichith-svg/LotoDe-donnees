@@ -1,6 +1,6 @@
 # Pioneer Property Group ASA (PPG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 5
 - Devise : NOK
-- PER (12 mois) : 5.829847
-- Cours / valeur comptable : 0.89768916
+- PER (12 mois) : 5.885635
+- Cours / valeur comptable : 0.9062795
 - Marge nette : 36.7%
 - Marge opérationnelle : 72.4%
 - ROE : 5.5%

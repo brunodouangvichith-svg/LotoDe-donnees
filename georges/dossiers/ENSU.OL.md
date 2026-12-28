@@ -1,6 +1,6 @@
 # Ensurge Micropower ASA (ENSU.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 41
 - Devise : NOK
-- Capitalisation : 359,861,888
-- Cours / valeur comptable : 9.875577
+- Capitalisation : 374,937,184
+- Cours / valeur comptable : 10.289284
 - Marge nette : 0.0%
 - Marge opérationnelle : -10737.6%
 - ROE : -328.2%
@@ -67,14 +67,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Ensurge Micropower ASA (ENMPF) Stock Competitors & Similar ...Ensurge Micropower ASA (0JI9) Comparaison des Concurrents  : Ensurge Micropower ASA (ENMPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Ensurge Micropower ASA (0JI9) comparaison des indicateurs - comparez les concurr (https://seekingalpha.com/symbol/ENMPF/peers/comparison)
-- Ensurge Micropower ASA (0JI9) Comparaison des Concurrents ... : Ensurge Micropower ASA (0JI9) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0JI9/concurrents)
-- Ensurge Micropower ASA : Performances sectorielles - Semi ... : Comparaison sectorielle Ensurge Micropower ASA Semi-conducteurs - Autres (Technologie) - Performances sectorielles ENMPY: (https://www.zonebourse.com/cours/action/ENSURGE-MICROPOWER-ASA-120795844/secteur/)
-- Secteur Ensurge Micropower ASA Deutsche Boerse AG : Comparaison sectorielle Ensurge Micropower ASA Semi-conducteurs - Autres (Technologie) - Performances sectorielles B7X:FRA (https://www.zonebourse.com/cours/action/ENSURGE-MICROPOWER-ASA-38481013/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Ensurge Micropower ASA Investor Relations — Annual Reports ... : Ensurge Micropower ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ensurge-micropower-asa/)
-- Investors - EnsurgeEnsurge Micropower ASA (OSL:ENSU) Revenue - Stock AnalysisEnsurge Micropower Annual Report 2025 - Ann : Ensurge Micropower ASA is a public company listed on the Oslo Stock Exchange (ticker: ENSU). Communication with shareholders, investors, and analysts is a priority for Ensurge. 3 days ago · Current and historical revenue information for Ensurge Micro (https://www.ensurge.com/investors)
-- Ensurge Micropower ASA (OSL:ENSU) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Ensurge Micropower ASA (OSL:ENSU) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ENSU/revenue/)
-- Ensurge Micropower Annual Report 2025 - Annual Report 2025… : Apr 10, 2026 · Ensurge Micropower ASA (ENSU · NO0013186460) Annual Report 2025, published April 10, 2026. "Annual Report 2025 - Attachment: Ensurge AR 2025" (https://financialfilings.com/filings/ensurge-micropower-asa/annual-report/2026/33975282/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

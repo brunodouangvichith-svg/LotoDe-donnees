@@ -1,6 +1,6 @@
 # Lectra SA (LSS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,700
 - Devise : EUR
-- Capitalisation : 783,146,944
-- PER (12 mois) : 31.014492
-- PER (prévu) : 19.092653
-- Cours / valeur comptable : 2.3454626
+- Capitalisation : 773,998,016
+- PER (12 mois) : 30.652174
+- PER (prévu) : 18.869608
+- Cours / valeur comptable : 2.3180623
 - Marge nette : 5.4%
 - Marge opérationnelle : 7.3%
 - ROE : 7.9%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : secteur et parts de marché
 
-- Lectra — Wikipédia : Lectra conçoit et commercialise des solutions technologiques d'intelligence industrielle, combinant des logiciels en mode SaaS, des équipements de coupe, des données et des services complémentaires 14 (maintenance, support, formation, conseil). Les a (https://fr.wikipedia.org/wiki/Lectra)
-- Lectra SA (LSS) Comparaison des Concurrents Déclarés ... : Lectra SA (LSS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lectra-LSS/concurrents)
-- Lectra - 2026 Company Profile, Team & Competitors - TracxnLectra SA Peers & Key Competitors - GlobalDataLectra SA (LCTSF : Mar 9, 2026 · Lectra is an acqui-hired company based in Paris (France), founded in 2003 by Darioush Nikpour. It operates as a Provider of product design software solutions for brands. The company has 126 active competitors, including 13 funded and 10 (https://tracxn.com/d/companies/lectra/__4Lk2fp02zyFWV0ONDdmYXjc3xstwzaGjZi7FISEJhjg)
-- Lectra SA Peers & Key Competitors - GlobalData : Discover information and data insights on Lectra SA key competitors and market peers. (https://www.globaldata.com/company-profile/lectra-sa/competitors/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels  Lectra : Dec 31, 2025 · 2023 2023 : recul du chiffre d’affaires et de l’EBITDA courant dans un environnement très dégradé. Forte amélioration des fondamentaux du Groupe Le Conseil d’administration de Lectra, réuni ce jour sous la présidence de Daniel Harari,  (https://www.lectra.com/fr/investisseurs/resultats-et-presentations/resultats-annuels)
-- Rapports financiers annuels - Lectra : Mar 29, 2024 · Téléchargez les rapports financiers annuels Téléchargez les derniers rapports annuels disponibles en anglais et en français. Cliquez sur l'année de votre choix. (https://www.lectra.com/fr/investisseurs/information-financiere/publications/rapports-financiers-annuels)
-- Comptes et résultats Lectra : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Lectra : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lectra-FR0000065484-comptes.html)
-- Chiffre d'affaires et résultat Lectra, comptes détaillés ... : Consultez les comptes détaillés de la société Lectra. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/lectra-FR0000065484,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

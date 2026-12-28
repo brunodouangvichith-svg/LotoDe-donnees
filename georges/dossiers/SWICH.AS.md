@@ -1,6 +1,6 @@
 # SWI Capital Holding Ltd. (SWICH.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur SWI Capital Holding Ltd. - Zonebourse.com : Comparaison sectorielle SWI Capital Holding Ltd. Gestion des placements (Services Financiers) - Performances sectorielles SWICH:AMS (https://www.zonebourse.com/cours/action/SWI-CAPITAL-HOLDING-LTD-204232431/secteur/)
-- Segments d'Activités SWI Capital Holding Ltd. : Comprendre l'activité et la répartition du chiffre d'affaires de SWI Capital Holding Ltd. (SWICH). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/SWI-CAPITAL-HOLDING-LTD-204232431/finances-segments/)
-- Swi Capital Holding Income Statement - Investing.com : Analyze the Swi Capital Holding Ltd income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/swi-capital-holding-ltd-income-statement)
-- Investor Relations - SWI Group : Access SWI Group Investor Relations for financial reports, presentations, governance updates and shareholder information to stay informed on our performance. (https://swi.com/investor-relations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- SWI Capital : Dear Shareholders, The financial year 2025 was a pivotal year for our Group — our first complete year of operations following the consolidation under the same holding entity in 2024, and the one during which the foundations of a truly institutional p (https://docs.swi.com/SWI-Capital-Holding-LTD-Annual-Report-FS-2025.pdf)
-- SWICH.NL  SWI Capital Holding Ltd. Annual Income Statement - WSJ : SWI Capital Holding Ltd. annual income statement. View SWICH.NL financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NL/SWICH/financials/annual/income-statement)
-- SWI Capital Holding Ltd. presents its results for 2025, a ... : SWI Capital Holding Ltd. presents its results for 2025, a pivotal year marked by acceleration of AI and digital infrastructure strategy and integration of investment manager Stoneweg SINGAPORE - SWI Capital Holding Ltd. (SWICH or the Company) announc (https://docs.swi.com/Press-release-Annual-Report-1.pdf)
-- SWI Capital Holding Ltd. presents its results for 2025, a ... : Apr 30, 2026 · Commenting on the results, SWI's CEO Max-Hervé George: "The financial year 2025 was a pivotal year for our Group, during which the foundations of a truly institutional platform were laid. (https://www.prnewswire.com/news-releases/swi-capital-holding-ltd-presents-its-results-for-2025-a-pivotal-year-marked-by-acceleration-of-ai-and-digital-infrastructure-strategy-and-integration-of-investment-manager-stoneweg-302758608.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

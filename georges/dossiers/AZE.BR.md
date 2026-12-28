@@ -1,6 +1,6 @@
 # Azelis Group NV (AZE.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 3,998
 - Devise : EUR
-- Capitalisation : 2,874,311,936
-- PER (12 mois) : 25.12766
-- PER (prévu) : 13.014061
-- Cours / valeur comptable : 1.0146921
+- Capitalisation : 2,879,179,520
+- PER (12 mois) : 25.170212
+- PER (prévu) : 13.036099
+- Cours / valeur comptable : 1.0164104
 - Marge nette : 2.7%
 - Marge opérationnelle : 7.8%
 - ROE : 4.1%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Azelis Group - Wikipedia : Azelis Group is a Belgium-based distributor specializing in food ingredients and specialty chemicals, headquartered in Antwerp. 12 It has been listed on Euronext since 2021 and has presence in Europe, the Middle East and Africa, Asia-Pacific, and the (https://en.wikipedia.org/wiki/Azelis_Group)
-- Top Azelis Alternatives, Competitors - CB Insights : Azelis 's alternatives and competitors See how Azelis compares to similar products. Azelis 's top competitors include WVT Industries, Cornelius, and Kronox Lab Sciences. (https://www.cbinsights.com/company/azelis/alternatives-competitors)
-- Top Azelis Competitors and Alternatives  Craft.co : Azelis's main competitors include Nexeo Plastics, allnex, Golden Falcon and IMCD US. Compare Azelis to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/azelis/competitors)
-- Azelis Group NV (AZLGF) Stock Competitors & Similar Stocks ...Azelis Group - WikipediaAzelis Competitors and Alternative : Azelis Group NV (AZLGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Azelis Group is a Belgium-based distributor specializing in food ingredients and specia (https://seekingalpha.com/symbol/AZLGF/peers/comparison)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Key financials - Azelis : Key financials ... 1 Total financials of Azelis Group includes Group Holding & Other 2 Adjusted EBITDA = Operating profit or loss before amortization, depreciation and impairment of intangible assets and excluding adjustments 3 Adjusted EBITA = Opera (https://www.azelis.com/en/key-financials)
-- Comptes et résultats Azelis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Azelis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/azelis-group-BE0974400328-comptes.html)
-- Azelis Group NV Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Azelis Group NV is a leading global innovation service provider and specialty distributor for the chemicals and food ingredients sectors. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 y (https://financialfilings.com/companies/azelis-group-nv/)
-- AZE.BE  Azelis Group N.V. Annual Income Statement - WSJAZE.BE  Azelis Group N.V. Financial Statements - WSJAzelis Group  : Azelis Group N.V. annual income statement. View AZE.BE financial statements in full, including balance sheets and ratios. Azelis Group N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View AZE.BE financial sta (https://www.wsj.com/market-data/quotes/BE/XBRU/AZE/financials/annual/income-statement)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

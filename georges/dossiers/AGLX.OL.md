@@ -1,6 +1,6 @@
 # Agilyx ASA (AGLX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 25
 - Devise : NOK
-- Capitalisation : 1,637,396,224
-- PER (prévu) : -22.505579
-- Cours / valeur comptable : 5.565049
+- Capitalisation : 1,587,014,784
+- PER (prévu) : -21.813099
+- Cours / valeur comptable : 5.393817
 - Marge nette : -131.8%
 - Marge opérationnelle : -14.2%
 - ROE : -108.0%
@@ -67,14 +67,14 @@ Prochaine publication de résultats : 2027-04-29
 
 ## Recherche web : secteur et parts de marché
 
-- Agilyx ASA (AGYXY) Stock Competitors & Similar Stocks ... : Agilyx ASA (AGYXY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/AGYXY/peers/comparison)
-- Agilyx ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Agilyx ASA Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles AGYXY: (https://www.zonebourse.com/cours/action/AGILYX-ASA-214788469/secteur-notations/)
-- Financials  Agilyx ASA : These analysts follow Agilyx and monitor our performance. Agilyx ASA's financial reports and presentations: annual and half-year results, corporate presentations, the financial calendar and analyst coverage. (https://www.agilyx.com/financials)
-- Agilyx ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Gestion des déchets, services de recyclage et d'élimination des déchets Bourse Actions (https://www.zonebourse.com/cours/action/AGILYX-ASA-113170532/secteur-valorisation/)
+- Agilyx AS (AGLX) Capitalisation - Investing.com : Nom: Iveda Solutions Inc; Ticker: NASDAQCM:IVDA; Capitalisation: 3,373 M · Le Capitalisation actuel de Agilyx AS est de 2,731 B. Comparez le… 
+- Agilyx Competition Analysis  OTC Stocks: AGXXF - Macroaxis : The company classifies itself under Food Products sector and is part of Consumer Staples industry. 
+- Agilyx ASA (AGXXF) & Its Peers Head to Head Comparison - Ticker Report : August 30, 2026 - Agilyx ASA’s competitors have higher revenue and earnings than Agilyx ASA. 
+- Reviewing Agilyx ASA (AGXXF) and Its Peers - Daily Political : August 30, 2026 - Agilyx ASA is trading at a lower price-to-earnings ratio than its peers, indicating that it is currently more affordable than other… 
 
 ## Recherche web : résultats et perspectives
 
-- Financials  Agilyx ASA : Agilyx ASA's financial reports and presentations: annual and half-year results, corporate presentations, the financial calendar and analyst coverage. (https://www.agilyx.com/financials)
-- Report Archive  Agilyx ASA : Agilyx ASA's document archive: annual reports from 2020 to 2025, half-year reports, corporate presentations, prospectuses and bond offering materials. (https://www.agilyx.com/report-archive)
-- Agilyx ASA (OSL:AGLX) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Agilyx ASA (OSL:AGLX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AGLX/revenue/)
-- Agilyx ASA (OSL:AGLX) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Agilyx ASA (OSL:AGLX) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/AGLX/financials/)
+- Agilyx ASA Financial Reports and Results : Agilyx ASA's financial reports and presentations: annual and half-year results, corporate presentations, the financial calendar and analyst… 
+- Agilyx ASA's Full Document and Report Archive : Agilyx ASA's document archive: annual reports from 2020 to 2025, half-year reports, corporate presentations, prospectuses and bond offering… 
+- Agilyx  Our latest financial reports and presentations : October 26, 2023 - Access the latest reports, presentations, and webcasts from Agilyx ASA and stay updated on our progress in the helping solve… 
+- Agilyx ASA (OSL:AGLX) Transcript: Status Update : Full transcript and audio for the event "Status Update" from Agilyx ASA (OSL:AGLX), with commentary from Ranjeet Bhatia (CEO) and Bertrand… 

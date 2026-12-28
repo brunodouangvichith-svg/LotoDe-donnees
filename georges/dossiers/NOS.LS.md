@@ -1,6 +1,6 @@
 # NOS, S.G.P.S., S.A. (NOS.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 3,134
 - Devise : EUR
-- Capitalisation : 3,391,228,928
-- PER (12 mois) : 11.830358
-- PER (prévu) : 14.199979
-- Cours / valeur comptable : 3.0292637
+- Capitalisation : 3,350,278,400
+- PER (12 mois) : 11.6875
+- PER (prévu) : 14.028507
+- Cours / valeur comptable : 2.9926841
 - Marge nette : 15.5%
 - Marge opérationnelle : 18.1%
 - ROE : 26.6%
@@ -81,7 +81,4 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : résultats et perspectives
 
-- Results and Presentations  NOS Institucional : Stay informed on NOS financial results and performance. Access our latest reports, presentations, and results. results NOS. (https://www.nos.pt/en/institutional/investors/results-and-presentations)
-- Comptes et résultats NOS : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de NOS : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nos-sgps-PTZON0AM0006-comptes.html)
-- NOS, S.G.P.S. : résultats, chiffre d'affaires et PER : Consultez les données financières de NOS, S.G.P.S. (ELI NOS) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/nos-nos-sgps/finances)
-- Our Investors  NOS institutional : Discover the latest investor information at NOS. Stay informed on our performance, strategy, and financial results. (https://www.nos.pt/en/institutional/investors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

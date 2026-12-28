@@ -1,6 +1,6 @@
 # Unibail-Rodamco-Westfield SE (URW.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,933
 - Devise : EUR
-- Capitalisation : 13,902,252,032
-- PER (12 mois) : 8.903704
-- PER (prévu) : 10.223751
-- Cours / valeur comptable : 0.84620327
+- Capitalisation : 13,957,189,632
+- PER (12 mois) : 8.938889
+- PER (prévu) : 10.264153
+- Cours / valeur comptable : 0.84954727
 - Marge nette : 44.6%
 - Marge opérationnelle : 64.7%
 - ROE : 8.6%

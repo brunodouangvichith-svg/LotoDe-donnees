@@ -1,6 +1,6 @@
 # NSC Groupe SA (ALNSC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,11 +61,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
@@ -73,7 +73,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- NSC GROUPE : Le chiffre d’affaires est en repli de 5% par rapport à 2024 et traduit le ralentissement des entrées de commandes constaté dans de nombreux secteurs d’activité depuis l’été 2025. (https://www.nsc-groupe.com/wp-content/uploads/2026/06/NSC-GROUPE_Rapport_Annuel_2025-publie-1.pdf)
-- Comptes et résultats NSC Groupe : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de NSC Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nsc-groupe-FR0000064529-comptes.html)
-- Société N.S.C. NSC GROUPE : Chiffre d'affaires, statuts ... : Description : NSC GROUPE SA au capital de 6.672.048€ Siège social : 170 RUE DE LA REPUBLIQUE, 68500 GUEBWILLER 915 420 491 RCS de COLMAR. Le 21/05/2026, l'AGO a pris acte de la fin du mandat d'administrateur de : Mme SONIA ISMAN SIKORAV. (https://www.pappers.fr/entreprise/nsc-nsc-groupe-915420491)
-- N.schlumberger : chiffre d'affaires, santé financière, bilans : Dec 14, 2026 · N.schlumberger : entreprise de fabrication de machines, 37,9 M€ de chiffre d'affaires en 2025, rentable (3,64 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/nschlumberger-479861619)
+- recherche indisponible (No results found.)

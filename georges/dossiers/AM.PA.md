@@ -1,6 +1,6 @@
 # Dassault Aviation société anonyme (AM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 14,564
 - Devise : EUR
-- Capitalisation : 28,290,648,064
-- PER (12 mois) : 28.768396
-- PER (prévu) : 20.081406
-- Cours / valeur comptable : 4.3653545
+- Capitalisation : 28,351,588,352
+- PER (12 mois) : 28.564852
+- PER (prévu) : 20.05429
+- Cours / valeur comptable : 4.374758
 - Marge nette : 11.3%
 - Marge opérationnelle : 8.7%
 - ROE : 15.7%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.048
 - Rendement du dividende (%) : 1.29
 - Bêta : 0.4
-- Plus haut 52 sem. : 373.0
+- Plus haut 52 sem. : 373.6
 - Plus bas 52 sem. : 269.0
 
 ## Activité (Yahoo Finance)
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Dassault Aviation : toujours plus haut grâce à la défense : Dans l'aviation civile, Dassault est en concurrence avec Gulfstream et Bombardier sur le marché des avions d'affaires à long rayon d'action et à large… 
-- Dassault Aviation : un dernier vol en Bourse avant des turbulences majeures ? - Capital.fr : March 12, 2024 - …de l’entreprise, celle d’un environnement concurrentiel dans lequel Dassault Aviation semble être en perte de vitesse», dénonce… 
-- Dassault Aviation - Wikipedia : 1 week ago - On 10 November 1945, at an ... Anonyme des Avions Marcel Bloch the company voted to change its form to a limited liability entity… 
-- Dassault Aviation société anonyme (ENXTPA:AM) - Stock Analysis - Simply Wall St : November 23, 2026 - Research Dassault Aviation société anonyme's (ENXTPA:AM) fundamentals, past performance, valuation, dividends and more. 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Tous les rapports annuels - Dassault Aviation : Retrouvez tous les rapports annuels de Dassault Aviation, de 2012 à aujourd'hui. (https://www.dassault-aviation.com/fr/groupe/finance/archives-rapport-annuel/)
-- Chiffres clés 2025 du Groupe Dassault Aviation : Prises de commandes, livraisons, chiffre d'affaires, carnet de commandes, et résultat net ajusté du Groupe Dassault Aviation. (https://www.dassault-aviation.com/fr/groupe/finance/chiffres-cles-du-groupe/)
-- Comptes et résultats Dassault Aviation : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Dassault Aviation : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/dassault-aviation-FR0014004L86-comptes.html)
-- Société DASSAULT AVIATION : Chiffre d'affaires, statuts ... : Description : DASSAULT AVIATION Société anonyme au capital de 62 170 196,80 € Siège social : 78 Quai Marcel Dassault, 92210 Saint-Cloud 712 042 456 RCS Nanterre Aux termes du PV en date du 13/05/2026, il a été décidé de nommer en qualité de commissai (https://www.pappers.fr/entreprise/dassault-aviation-712042456)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Cegedim SA (ALCGM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 6,492
 - Devise : EUR
-- Capitalisation : 137,395,808
-- PER (12 mois) : 10.702128
-- PER (prévu) : 5.568256
-- Cours / valeur comptable : 0.49219632
+- Capitalisation : 136,576,352
+- PER (12 mois) : 10.526316
+- PER (prévu) : 5.535045
+- Cours / valeur comptable : 0.48926073
 - Marge nette : 2.1%
 - Marge opérationnelle : 6.0%
 - ROE : 4.3%
@@ -65,22 +65,16 @@ Prochaine publication de résultats : 2027-03-24
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Cegedim — Wikipédia : En juin 2014, la société IMS Health fait une proposition de rachat 9 pour 50 % des activités de Cegedim, soit toute la division « CRM et données stratégiques » et les services informatiques, pour un montant de 385 millions d' euros. (https://fr.wikipedia.org/wiki/Cegedim)
-- Concurrents de cegedim.com - Top sites comme cegedim.com ... : Les 10 sites les plus performants comme cegedim.com en octobre 2025 sont classés par leur affinité avec cegedim.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/cegedim.com/competitors/)
-- Cegedim (ALCGM) Publicly Disclosed Competitors Comparison  ADVFN : 2 days ago · Cegedim (ALCGM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/ALCGM/competitors)
-- Concurrents de cegedim-srh.net - Top sites comme cegedim-srh ... : Les 10 sites les plus performants comme cegedim-srh.net en août 2024 sont classés par leur affinité avec cegedim-srh.net en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/cegedim-srh.net/competitors/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Présentations financières - Cegedim : Oct 22, 2026 · Acquisition de la société ASP Line en France. Une opération qui permet de renforcer ses positions sur le marché français de l’informatique officinale. CEGEDIM : ACQUISITION D’UN DES PRINCIPAUX FOURNISSEURS DE DONNEES SANTE AUX ETATS-UN (https://www.cegedim.fr/finance/documentation/Pages/presentations.aspx)
-- Résultats Annuels - cegedim.fr : • Chiffre d'affaires : en croissance sur les trois métiers, en particulier Logiciels (diversification clientèle) et Facture et Achats (réforme de la facture électronique en septembre 2026). (https://www.cegedim.fr/Communique/Cegedim_slidesResultats_2025_FR.pdf)
-- Financial presentation - Cegedim : Oct 22, 2026 · Cegedim signs investment agreement and enters first-of-its-kind strategic industrial partnership with Malakoff Humanis group, Groupe VYV, and PRO BTP Group 2022 - March 01 Exclusive talks regarding the acquisition of an equity stake in (https://www.cegedim.com/finance/documentation/Pages/presentations.aspx)
-- Comptes et résultats Cegedim : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Cegedim : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cegedim-FR0000053506-comptes.html)
+- recherche indisponible (No results found.)

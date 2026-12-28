@@ -1,6 +1,6 @@
 # Cmb.Tech NV (CMBTO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Oil & Gas Midstream
 - Pays : Belgium
 - Devise : NOK
-- Capitalisation : 58,324,123,648
-- PER (12 mois) : 4.958066
-- Cours / valeur comptable : 1.7815993
+- Capitalisation : 59,774,971,904
+- PER (12 mois) : 5.081401
+- Cours / valeur comptable : 1.8259176
 - Marge nette : 45.7%
 - Marge opérationnelle : 37.5%
 - ROE : 39.6%
@@ -18,7 +18,7 @@
 - Liquidité générale : 1.161
 - Rendement du dividende (%) : 10.17
 - Bêta : 0.145
-- Plus haut 52 sem. : 204.0
+- Plus haut 52 sem. : 206.0
 - Plus bas 52 sem. : 95.0
 
 ## Activité (Yahoo Finance)
@@ -76,14 +76,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- CMB.TECH NV (CMBT) Stock Competitors & Similar Stocks ...CMB.TECH NV : Comparaison sectorielle par Notation ...Cmb.Tech  : CMB.TECH NV (CMBT) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle CMB.TECH NV Pétrole et gaz - services de transport - Autres (Energie (https://seekingalpha.com/symbol/CMBT/peers/comparison)
-- CMB.TECH NV : Comparaison sectorielle par Notation ... : Comparaison sectorielle CMB.TECH NV Pétrole et gaz - services de transport - Autres (Energie) - Performances sectorielles CMBTO O:STO (https://www.zonebourse.com/cours/action/CMB-TECH-NV-194104631/secteur-notations/)
-- Cmb.Tech NV (CMBT) Competitive Analysis & Comparison (2026) : Apr 14, 2026 · Competition analysis of Cmb.Tech NV (CMBT). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NYSE/CMBT/competition)
-- CMB.TECH NV : Comparaison Sectorielle (Pétrole et gaz ... : Comparaison sectorielle CMB.TECH NV Pétrole et gaz - services de transport - Autres (Energie) - Performances sectorielles CMBT:NYSE (https://www.zonebourse.com/cours/action/CMB-TECH-NV-22148861/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- CMB.TECH  CMB.TECH annual and financial reports : Aug 28, 2025 · On this page, you can find all CMB.TECH annual and financial (half) year reports. Stay updated with our latest corporate information! (https://cmb.tech/investors/financial-information/annual-financial-reports)
-- CMB.TECH : comptes, chiffre d'affaires, résultat net et bilan : 3 days ago · Retrouvez les comptes consolidés U.S. GAAP de CMB.TECH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cmb-tech-BE0003816338-comptes.html)
-- Financial Report 2025 - cmb.tech : Following the acquisition of CMB.TECH Enterprises in February 2024, the markets in which the Group operates have expanded. Consequently, the Group has decided to update its segment reporting to reflect these changes. (https://cmb.tech/public/Financial-Report-2025-EN_interactief.pdf)
-- CMB.TECH Nv Financial Statements 2016-2026  CMBT - Macrotrends : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for CMB.TECH Nv (CMBT). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/CMBT/cmbtech-nv/financial-statements)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Accor SA (AC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 17,337
 - Devise : EUR
-- Capitalisation : 11,436,132,352
-- PER (12 mois) : 44.2807
-- PER (prévu) : 19.110716
-- Cours / valeur comptable : 3.858442
+- Capitalisation : 11,313,796,096
+- PER (12 mois) : 43.80702
+- PER (prévu) : 18.906282
+- Cours / valeur comptable : 3.817167
 - Marge nette : 5.8%
 - Marge opérationnelle : 15.6%
 - ROE : 8.0%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · UBS Names Top 5 European Hotel Stocks With Room to Grow in 2027
 - 2026-12-22 · Hotel Management Network · Accor signs deal for first TRIBE hotel in India
 - 2026-12-21 · Hotel Management Network · Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia
 - 2026-12-17 · Hotel Management Network · Accor to add Myconian Ambassador to Emblems Collection in Greece
 - 2026-12-15 · Hotel Management Network · Accor consolidates social media and care operations on Emplifi platform
-- 2026-12-11 · Simply Wall St. · Accor (ENXTPA:AC) Stock May Be 39% Undervalued After Buyback Launch
 
 ## Recherche web : secteur et parts de marché
 
-- Accor — Wikipédia : Il possède un portefeuille de quarante-cinq marques dans les segments luxe (Raffles, Fairmont, Sofitel …), premium (Adagio Premium, MGallery, Pullman, Swissôtel …), milieu de gamme (Novotel, Mercure, Adagio Original …) et économique (Ibis, hôtel F1,  (https://fr.wikipedia.org/wiki/Accor)
-- Le groupe hôtelier AccorHotels face à la concurrence mondiale ... : C’est cette culture du numérique partagée qui permettra à notre groupe de se positionner comme un leader du digital auprès de ses clients, de ses collaborateurs et de ses partenaires, et de s’imposer comme un acteur incontournable du secteur hôtelier (https://shs.cairn.info/revue-realites-industrielles-2015-3-page-68?lang=fr)
-- Qui sont les concurrents de la chaine Accor ? - Voyage aux ... : Oct 9, 2026 · Découvrez les principaux concurrents de la chaîne Accor, notamment Global Hyatt, Hilton et Marriott, et leur impact sur le secteur hôtelier mondial. (https://www.voyageaupaysdesmerveilles.com/qui-sont-les-concurrents-de-la-chaine-accor/)
-- Top Accor Competitors and Alternatives  Craft.co : Accor's main competitors include Hilton Grand Vacations, Hilton, Hyatt Hotels, Pierre Vacances and Marriott International. Compare Accor to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/accor/competitors)
+- Analyse SWOT d'Accor (2026) : forces et faiblesses : 1 month ago - Marriott et Hilton suivent le même modèle sans murs, avec un marché intérieur immense. 
+- Acheter des actions Accor (EPA: AC) → Comment investir ? : Bien que partiellement intégrée dans un partenariat avec Accor (via InterGlobe), Treebo peut également être perçue comme un concurrent… 
+- Accor vs Marriott & Hilton: Competitive Strategy : 2 weeks ago - Accor competes globally against Marriott International, Hilton Worldwide, and alternative accommodation platforms such as Airbnb. 
+- Accor : chiffres clés, concurrents, SWOT : Découvrez maintenant l'étude Xerfi Groupes sur Accor : chiffres clés, concurrents, SWOT sortie le 13 Février 2023 
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - Finance  Groupe Accor : Mar 8, 2019 · Découvrez les résultats financiers de Accor : rapports trimestriels, annuels et indicateurs clés. (https://group.accor.com/fr/finance/financial-results)
-- Financial result - Finance  Accor Group : Discover Accor's financial results: quarterly and annual reports, key performance indicators and press releases. (https://group.accor.com/en/finance/financial-results)
-- Accor : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Accor : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/accor-FR0000120404-comptes.html)
-- Résultats Annuels 2025 Des résultats supérieurs aux objectifs ... : Feb 19, 2026 · Pour l'exercice 2025, le Groupe enregistre un chiffre d'affaires de 5 639 millions d'euros en hausse de 4,5% à taux de change constant par rapport à l'exercice 2024. (https://press.accor.com/des-resultats-superieurs-aux-objectifs-2025/?lang=fra)
+- Résultats Annuels 2025 Des résultats supérieurs aux objectifs 2025  Accor : …entre 3% et 5% (CAGR 2023-27) Une croissance du chiffre d'affaires M&F entre 6% et 10% à taux de change constant (CAGR 2023-27… 
+- Résultats Annuels 2024 Une nouvelle année record  Accor : July 30, 2025 - …* * REVPAR EN HAUSSE DE 5,7% CHIFFRE D’AFFAIRES EN HAUSSE DE 11% À 5 606 M€ EXCÉDENT BRUT D’EXPLOITATION COURANTEN HAUSSE DE… 
+- Résultats Annuels 2025 Des résultats supérieurs aux objectifs 2025 : February 19, 2026 - Le chiffre d’affaires des activités de Ventes, Marketing, Distribution et Fidélisation 
+- Accor: Agenda Calendrier Financier et Publications de Résultats  ACMC  FR0000120404  Zonebourse : Période Fiscale: Chiffre d'affairesMillions EUR; Décembre: PubliéPrévisionEcart; 2023: 5 0565 109-1.03%; 2024: 5… 

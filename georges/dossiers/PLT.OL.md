@@ -1,6 +1,6 @@
 # poLight ASA (PLT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 27
 - Devise : NOK
-- Capitalisation : 2,987,975,680
-- Cours / valeur comptable : 11.019108
+- Capitalisation : 2,849,803,264
+- Cours / valeur comptable : 10.509554
 - Marge nette : 0.0%
 - Marge opérationnelle : -367.2%
 - ROE : -36.2%

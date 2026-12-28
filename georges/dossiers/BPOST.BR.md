@@ -1,6 +1,6 @@
 # bpost NV/SA (BPOST.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 34,193
 - Devise : EUR
-- Capitalisation : 160,000,752
-- PER (prévu) : 2.3529413
-- Cours / valeur comptable : 0.22605255
+- Capitalisation : 158,200,752
+- PER (prévu) : 2.3264706
+- Cours / valeur comptable : 0.23285252
 - Marge nette : -1.2%
 - Marge opérationnelle : 0.5%
 - ROE : -7.4%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-03-05
 
 ## Recherche web : secteur et parts de marché
 
-- bpost SA/NV: Industry and Sector Chart  BPOST  BE0974268972  MarketScreener : bpost SA/NV: Industry and sector chart comparison Freight & Logistics Services Stock bpost SA/NV  BPOST  BE0974268972  Euronext Bruxelles 
-- bpost SA/NV Peers & Key Competitors - GlobalData : bpost SA/NV peers and key competitor information including headquarters, annual revenue and number of employees. 
-- Données boursières BPost: equity research, derniers conseils des analystes  Bourse24.be : Année: 2023; Chiffre d'affaires: 4,258; Total du secteur: 1,059,843; Part de marché: 0.40 % 
-- bpost SA/NV : Actionnaires, composition de l'Actionnariat - Zonebourse : Retrouvez la répartition par types d'actionnaires de bpost SA/NV cotée à la bourse de Euronext Bruxelles. 
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- bpost SA/NV: Prévisions et Estimations des Analystes  BPOST  Zonebourse : Chiffre d'affaires · 1 020 · 1 038 · 977,6 · 1 300 · 1 038 · 1 036 · 1 022 · 1 302 · 1 049 · 1 028 · 978,5 · 1 217 · 993 
-- bpost SA/NV: Agenda Calendrier Financier et Publications de Résultats  BPOST  BE0974268972  Zonebourse : Période Fiscale: Chiffre d'affairesMillions EUR; Juin: PubliéPrévisionEcart; 2024 Q4: 1 3351 365-2.2%; 2025 Q3: 
-- Données financières bpost NV/SA (BPOST.BR) : Le chiffre d'affaires 2025 de la société bpost NV/SA est de 4.47 Mrd (EUR), en augmentation de 3.22%. 
-- bpost NV/SA : Compte de Résultat publiés (10 ans) - Données financières BPOS Bourse Wiener Boerse  Zonebourse : Total Chiffre d'affaires · 4,29 Md · 4,37 Md · 4,26 Md · 4,33 Md · 4,47 Md · Retrouvez le Compte de résultats de bpost NV/SA sur 10 ans. 
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

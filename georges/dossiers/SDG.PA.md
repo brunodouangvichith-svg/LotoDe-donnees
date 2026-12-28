@@ -1,6 +1,6 @@
 # Synergie SE (SDG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,700
 - Devise : EUR
-- Capitalisation : 613,851,200
-- PER (12 mois) : 11.929825
-- PER (prévu) : 9.46087
-- Cours / valeur comptable : 0.8143712
+- Capitalisation : 607,080,768
+- PER (12 mois) : 11.798245
+- PER (prévu) : 9.356522
+- Cours / valeur comptable : 0.80538917
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.5%
 - ROE : 6.9%
@@ -64,18 +64,15 @@ Prochaine publication de résultats : 2027-03-31
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Sectorielle & Concurrentielle : la synergie gagnante ... : Si l’analyse sectorielle seule est pertinente pour comprendre son entourage, sa combinaison avec l'analyse concurrentielle transforme la vision en une compréhension totale du marché. L'une définit le terrain, l'autre observe les mouvements des acteur (https://www.iesegconseil.fr/la-synergie-strategique-entre-lanalyse-sectorielle-et-lanalyse-concurrentielle)
-- Pourquoi les concurrents se regroupent au même endroit : Aug 7, 2026 · S’installer près de ses concurrents : le modèle de Hotelling, quand le regroupement attire des clients, quand il les partage, et comment le mesurer. (https://www.urban-metrics.io/blog/pourquoi-regrouper-concurrents-synergie-commerciale/)
-- Analyse du secteur comment comparer et comparer une ... : Aug 25, 2026 · Informations sur la part de marché : l'analyse de la part de marché des concurrents fournit un aperçu de la dynamique du secteur. Qui domine le marché et existe-t-il des opportunités pour vous de gagner des parts ? (https://fastercapital.com/fr/contenu/Analyse-du-secteur---comment-comparer-et-comparer-une-entreprise-a-ses-pairs-et-a-ses-concurrents.html)
-- La synergie : concept utile ou fausse justification ?  Cairn ... : Jun 6, 2017 · A condition que ce marché soit concurrentiel, Chang montre que la synergie générée par la fusion peut être mesurée par la prime d’acquisition augmentée de la différence entre coût de remplacement et valeur de marché de la firme absorbée (https://shs.cairn.info/revue-questions-de-management-2017-1-page-103?lang=fr)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

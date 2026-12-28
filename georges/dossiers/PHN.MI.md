@@ -1,6 +1,6 @@
 # Pharmanutra S.p.A. (PHN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 146
 - Devise : EUR
-- Capitalisation : 868,427,840
-- PER (12 mois) : 38.15126
-- PER (prévu) : 27.473526
-- Cours / valeur comptable : 11.365628
+- Capitalisation : 873,209,920
+- PER (12 mois) : 38.361343
+- PER (prévu) : 27.624811
+- Cours / valeur comptable : 11.428214
 - Marge nette : 15.4%
 - Marge opérationnelle : 22.0%
 - ROE : 32.4%
@@ -74,10 +74,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Pharmanutra de la part de marché pour avril 2026 : May 20, 2026 · Voir les performances de Pharmanutra en avril 2026, analyser l'état des actions et la situation financière de Pharmanutra, découvrir les principaux concurrents de Pharmanutra, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/pharmanutra.it/)
-- Pharmanutra SpA (PHN) Publicly Disclosed Competitors ... - ADVFN : Pharmanutra SpA (PHN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/PHN/competitors)
-- Pharmanutra SpA (PHN) Comparaison des Concurrents Déclarés ... : Pharmanutra SpA (PHN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/PHN/concurrents)
-- Financial statements and reports - PharmaNutra Spa : Dec 31, 2024 · PharmaNutra Spa Registered office ... Phone +39 050 7846500 Electronic billing code SUBM70N C.F. / P.Iva / Reg. Impr. 01679440501 Share capital € 1.123.097,70 I.V.  REA 146259 Group NEWSLETTER (https://pharmanutragroup.com/en/financial-statements-and-reports/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

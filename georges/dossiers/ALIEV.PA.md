@@ -1,6 +1,6 @@
 # IEVA Group S.A. (ALIEV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 260
 - Devise : EUR
-- Capitalisation : 67,054,312
-- Cours / valeur comptable : 4.3257
+- Capitalisation : 66,659,876
+- Cours / valeur comptable : 4.3002543
 - Marge nette : -8.1%
 - Marge opérationnelle : -3.1%
 - ROE : -27.6%
@@ -63,14 +63,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Ieva Group : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALIEVp)
-- Société IEVA GROUP : Chiffre d'affaires, statuts, extrait d ... : La prise d'intérêts, de participations ou de contrôle en France et à l'étranger de toutes sociétés, groupements d'intérêts économiques, entreprises commerciales, industrielles, mobilières, immobilières ou financières constituées ou à constituer. (https://www.pappers.fr/entreprise/ieva-group-881983589)
-- Investisseurs Ieva Group : résultats et publications : Informations investisseurs Ieva Group : résultats, publications, gouvernance et action. Cotée sur Euronext Growth Paris. (https://ievagroup.com/investisseurs/)
-- IEVA Group : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle IEVA Group Magasins de produits de beauté (Consommation cyclique) - Performances sectorielles ALIEV:EPA (https://www.zonebourse.com/cours/action/IEVA-GROUP-205825967/secteur-finances/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports financiers Ieva Group : résultats et publications : Apr 29, 2026 · Consultez les rapports financiers d’Ieva Group : résultats, publications et documents officiels. Société cotée sur Euronext Growth Paris. (https://ievagroup.com/rapports-financiers/)
-- Investisseurs Ieva Group : résultats et publications : Informations investisseurs Ieva Group : résultats, publications, gouvernance et action. Cotée sur Euronext Growth Paris. (https://ievagroup.com/investisseurs/)
-- Société IEVA GROUP : Chiffre d'affaires, statuts, extrait d ... : IEVA GROUP à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/ieva-group-881983589)
-- Iéva : comptes, chiffre d'affaires, résultat net et bilan : 3 days ago · Retrouvez les comptes consolidés IFRS d'Iéva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ieva-group-FR0014015ND9-comptes.html)
+- recherche indisponible (No results found.)

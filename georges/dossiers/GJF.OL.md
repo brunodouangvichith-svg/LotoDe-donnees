@@ -1,6 +1,6 @@
 # Gjensidige Forsikring ASA (GJF.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,10 @@
 - Pays : Norway
 - Effectif : 4,176
 - Devise : NOK
-- PER (12 mois) : 21.315979
-- PER (prévu) : 16.83843
-- Cours / valeur comptable : 6.5062895
+- Capitalisation : 147,689,406,464
+- PER (12 mois) : 21.359364
+- PER (prévu) : 16.872702
+- Cours / valeur comptable : 6.5195317
 - Marge nette : 15.4%
 - Marge opérationnelle : 21.1%
 - ROE : 27.2%
@@ -63,10 +64,7 @@ Prochaine publication de résultats : 2027-01-26
 
 ## Recherche web : secteur et parts de marché
 
-- Gjensidige Forsikring ASA : Comparaison Sectorielle ... : Comparaison sectorielle Gjensidige Forsikring ASA Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles GJF: (https://www.zonebourse.com/cours/action/GJENSIDIGE-FORSIKRING-ASA-6996809/secteur-consensus/)
-- Gjensidige Forsikring ASA, GJF:OSL profile - FT.com : 3 days ago · It is the parent company within the Gjensidige group. Its product portfolio comprises such types of insurance, as car, home, vacation home, personal property, boat, valuables, life and health,... (https://markets.ft.com/data/equities/tearsheet/profile?s=GJF:OSL)
-- Gjensidige Forsikring ASA (GJNSY) Stock Competitors & Similar ...Compare Gjensidige Forsikring ASA (GJF) vs. Competitors : Gjensidige Forsikring ASA (GJNSY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Find Gjensidige Forsikring ASA Stock competitors. Compare other Stocks that are sim (https://seekingalpha.com/symbol/GJNSY/peers/comparison)
-- Compare Gjensidige Forsikring ASA (GJF) vs. Competitors : Find Gjensidige Forsikring ASA Stock competitors. Compare other Stocks that are similar to GJF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:gjf/similar-stocks)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

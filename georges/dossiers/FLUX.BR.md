@@ -1,6 +1,6 @@
 # Fluxys Belgium SA (FLUX.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 1,002
 - Devise : EUR
-- Capitalisation : 1,419,322,880
-- PER (12 mois) : 16.16
-- PER (prévu) : 17.480247
-- Cours / valeur comptable : 2.6436331
+- Capitalisation : 1,433,375,488
+- PER (12 mois) : 16.32
+- PER (prévu) : 17.653168
+- Cours / valeur comptable : 2.6698077
 - Marge nette : 11.9%
 - Marge opérationnelle : 20.1%
 - ROE : 16.2%
@@ -65,14 +65,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Fluxys — Wikipédia : Les participations de Fluxys étaient détenues à l'époque par Belgian Shell, Tractebel (filiale de Suez), Fluxhold et Publigaz (holding de communes belges), tandis que 16,71 % des parts sont listées sur le Premier Marché de Euronext Brussels. (https://fr.wikipedia.org/wiki/Fluxys)
-- Analyse & Aperçu des parts de marché de Fluxys  Similarweb : Voir les performances de Fluxys en juillet 2026, analyser l'état des actions et la situation financière de Fluxys, découvrir les principaux concurrents de Fluxys, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fluxys.com/)
-- Fluxys Belgium SA, FLUX:BRU summary - FT.comRapport annuel Fluxys Belgium 2025Fluxys Belgium (EBR:FLUX) Stock Price, Cha : 2 days ago · Latest Fluxys Belgium SA (FLUX:BRU) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Vous pouvez consultez et télécharger le rapport annuel intégré 2025 de Fluxys Belgium (https://markets.ft.com/data/equities/tearsheet/summary?s=FLUX)
-- Rapport annuel Fluxys Belgium 2025 : Vous pouvez consultez et télécharger le rapport annuel intégré 2025 de Fluxys Belgium pour en savoir plus sur la stratégie de notre entreprise, les faits marquants de l'année, les performances ESG, la gouvernance et la situation financière. (https://www.fluxys.com/fr/about-us/fluxys-belgium/annual-report)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Informations réglementées : Fluxys Belgium résultats annuels 2025 : Mar 31, 2026 · Le chiffre d’affaires du groupe Fluxys Belgium s’élève à 650,5 millions EUR en 2025, soit une augmentation de 41,7 millions d’euros par rapport à 2024 (608,8 millions EUR). Cette évolution s’explique principalement par l’évolution des  (https://www.fluxys.com/fr/press-releases/fluxys-belgium/2026/260331_press_2025-annual-results-fluxys-belgium)
-- Informations financières - Fluxys : Découvrez les résultats clés pour 2025 et le rapport annuel complet de Fluxys Group. (https://www.fluxys.com/fr/about-us/fluxys-group/financial-information)
-- Comptes et résultats Fluxys Belgium : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Fluxys Belgium : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fluxys-belgium-d-BE0974265945-comptes.html)
-- Fluxys Belgium SA 2026 filings — annual reports & disclosures : All 41 regulatory filings released by Fluxys Belgium SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fluxys-belgium-sa/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

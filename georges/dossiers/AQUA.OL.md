@@ -1,6 +1,6 @@
 # Aqualis ASA (AQUA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : United Kingdom
 - Effectif : 1,944
 - Devise : NOK
-- Capitalisation : 1,075,408,512
-- PER (prévu) : 6.3590736
-- Cours / valeur comptable : 1.3198004
+- Capitalisation : 1,064,734,464
+- PER (prévu) : 6.295956
+- Cours / valeur comptable : 1.3067005
 - Marge nette : -0.7%
 - Marge opérationnelle : 1.8%
 - ROE : -2.6%
@@ -71,14 +71,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de Aqualis ASA : La marque Aqualis ASA, fondée en 2000 (Norvège), a 254 marques concurrentes. Aqualis ASA est une marque de la société ABL GROUP ASA, cotée à la bourse de Francfort. Son code de société cotée dit ISIN est NO0010715394. Aqualis ASA fait partie du secte (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-aqualis-asa-40000014670-no0010715394/marques-concurrentes/)
-- Analyse & Aperçu des parts de marché de AQUALIS  Similarweb : Voir les performances de AQUALIS en mai 2026, analyser l'état des actions et la situation financière de AQUALIS, découvrir les principaux concurrents de AQUALIS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/aqualisco.com/)
-- Concurrents de AQUALIS - FranceEnvironnement : Concurrents potentiels de AQUALIS Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à AQUALIS. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/aqualis-400031937/concurrents)
-- Aqualis ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Aqualis ASA (AQUA). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/AQUALIS-ASA-17491259/finances-segments/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Aqualis ASA: Q2 2026 financial results - Aqualis ASA : Aug 20, 2026 · Aqualis (OSE: Aqualis ASA – ticker code “AQUA”) is a leading independent global consultancy delivering energy, marine, engineering and digital solutions to drive safety and sustainability in renewables, maritime and oil and gas sectors (https://aqualis-group.com/investor-news/aqualis-asa-q2-2026-financial-results/)
-- Aqualis ASA: Q3 2026 financial results - Aqualis ASA : Oct 29, 2026 · Explore the Aqualis Q3 2026 Results showcasing revenues of USD 83.8 million and strong quarterly performance. (https://aqualis-group.com/investor-news/aqualis-asa-q3-2026-financial-results/)
-- Bilans d'AQUALIS 2005–2025 – BCE 0465.435.890 : Comptes annuels d'AQUALIS (BCE 0465.435.890) : bilan, compte de résultats et bilan social, exercice par exercice. Chiffre d'affaires 1,4 M€ en 2025. (https://be.welipro.com/c/aqualis-17366294/comptes)
-- Aqualis ASA 2026 filings — annual reports & disclosures : All 69 regulatory filings released by Aqualis ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/abl-group/2026/)
+- recherche indisponible (No results found.)

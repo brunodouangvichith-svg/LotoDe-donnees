@@ -1,6 +1,6 @@
 # Poste Italiane S.p.A. (PST.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 119,500
 - Devise : EUR
-- Capitalisation : 39,831,851,008
-- PER (12 mois) : 7.390532
-- PER (prévu) : 12.943071
-- Cours / valeur comptable : 1.7706265
+- Capitalisation : 39,672,397,824
+- PER (12 mois) : 7.274853
+- PER (prévu) : 12.874314
+- Cours / valeur comptable : 1.7635384
 - Marge nette : 27.1%
 - Marge opérationnelle : 24.2%
 - ROE : 20.4%

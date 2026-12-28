@@ -1,6 +1,6 @@
 # Directa Sim S.p.A. (D.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 105
 - Devise : EUR
-- Capitalisation : 102,750,000
-- PER (12 mois) : 8.30303
-- PER (prévu) : 6.682927
-- Cours / valeur comptable : 2.1174653
+- Capitalisation : 102,375,000
+- PER (12 mois) : 8.53125
+- PER (prévu) : 6.658537
+- Cours / valeur comptable : 2.1097372
 - Marge nette : 25.5%
 - Marge opérationnelle : 36.6%
 - ROE : 26.4%
@@ -60,11 +60,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Directa Sim SpA (D) Publicly Disclosed Competitors ... - ADVFN : Directa Sim SpA (D) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/D/competitors)
-- Directa Sim S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Directa Sim S.p.A. Banque d'investissement (Services Financiers) - Performances sectorielles ZP7:FRA (https://www.zonebourse.com/cours/action/DIRECTA-SIM-S-P-A-131235469/secteur-notations/)
-- DIRECTA SIM  IT0001463063  Euronext exchange Live quotesDirecta Sim S.p.A. : Comparaison Sectorielle (Banque d ...Direct : 3 days ago · Stock DIRECTA SIM Common Stock IT0001463063 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news 29/06 MI.MO.SE. a acquis des actions Directa SIM pour plus de 60 000 EUR AN 22/06 Mi.Mo.Se. a acquis  (https://live.euronext.com/en/product/equities/IT0001463063-EXGM)
-- Directa Sim S.p.A. : Comparaison Sectorielle (Banque d ... : 29/06 MI.MO.SE. a acquis des actions Directa SIM pour plus de 60 000 EUR AN 22/06 Mi.Mo.Se. a acquis 3 000 actions de Directa SIM pour 21 000 EUR AN ... (https://www.zonebourse.com/cours/action/DIRECTA-SIM-S-P-A-131014704/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Charwood Energy SA (ALCWE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,7 +69,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Communiqué de presse Charwood Energy publie des résultats ... : Croissance du chiffre d'affaires de +86% Charwood Energy enregistre un chiffre d'affaires consolidé de 9,3 M€ pour l'exercice 2025, en progression de + 86% par rapport à 2024. (https://charwood.energy/wp-content/uploads/2026/04/20260427_CP_Charwood-Energy_RA-2025.pdf)
-- Charwood Energy : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Charwood Energy : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/charwood-energy-FR001400AJ60-comptes.html)
-- Charwood Energy S.A. 2026 filings — annual reports ... : All 62 regulatory filings released by Charwood Energy S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/charwood-energy-sa/2026/)
-- Société CHARWOOD ENERGY : Chiffre d'affaires, statuts ... : CHARWOOD ENERGY à SAINT-NOLFF (56250) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/charwood-energy-751660341)
+- recherche indisponible (No results found.)

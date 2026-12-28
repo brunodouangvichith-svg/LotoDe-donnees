@@ -1,6 +1,6 @@
 # IDNTT SA (IDNTT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Switzerland
 - Effectif : 136
 - Devise : EUR
-- Capitalisation : 25,840,810
-- PER (12 mois) : 35.0
-- PER (prévu) : 9.878982
-- Cours / valeur comptable : 2.017291
+- Capitalisation : 25,287,080
+- PER (12 mois) : 34.25
+- PER (prévu) : 9.66729
+- Cours / valeur comptable : 1.9740634
 - Marge nette : 2.7%
 - Marge opérationnelle : 5.7%
 - ROE : 7.1%
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- IDNTT SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle IDNTT SA Production de divertissement (Consommation cyclique) - Performances sectorielles IDNTT:BIT (https://www.zonebourse.com/cours/action/IDNTT-SA-124498357/secteur-valorisation/)
-- IDNTT SA : Comparaison Sectorielle (Production de ... : Comparaison sectorielle IDNTT SA Production de divertissement (Consommation cyclique) - Performances sectorielles N7W:FRA (https://www.zonebourse.com/cours/action/IDNTT-SA-155736231/secteur-consensus/)
-- Compare IDNTT SA (IDNTT) vs. Competitors - TipRanks : Find IDNTT SA Stock competitors. Compare other Stocks that are similar to IDNTT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:idntt/similar-stocks)
-- IDNTT SA: Financial Data Forecasts Estimates and Expectations ... : 3 days ago · IDNTT SA: Forcasts, revenue, earnings, analysts expectations, ratios for IDNTT SA Stock  IDNTT  CH1118852594 (https://www.marketscreener.com/quote/stock/IDNTT-SA-124498357/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- IDNTT 2026 filings — annual reports & disclosures : All 48 regulatory filings released by IDNTT in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/idntt/2026/)
-- Bilanci e Relazioni - IDNTT : Accedi ai bilanci consolidati, relazioni finanziarie semestrali e documenti d'esercizio di IDNTT. Trasparenza e informazioni complete per gli investitori. (https://www.ir.idntt.ch/investor-relations/bilanci-e-relazioni)
-- IDNTT SA: Financial Data Forecasts Estimates and Expectations ... : 3 days ago · IDNTT SA: Forcasts, revenue, earnings, analysts expectations, ratios for IDNTT SA Stock  IDNTT  CH1118852594 (https://www.marketscreener.com/quote/stock/IDNTT-SA-124498357/finances/)
-- IDNTT Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · IDNTT is a Martech Content Factory specializing in the design, production, and distribution of data-driven, omnichannel digital content. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 ye (https://financialfilings.com/companies/idntt/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

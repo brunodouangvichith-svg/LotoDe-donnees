@@ -1,6 +1,6 @@
 # The Magnum Ice Cream Company N.V. (MICC.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 19,000
 - Devise : EUR
-- Capitalisation : 11,473,037,312
-- PER (12 mois) : 45.2381
-- PER (prévu) : 17.387644
-- Cours / valeur comptable : 10.758777
+- Capitalisation : 11,462,168,576
+- PER (12 mois) : 45.19524
+- PER (prévu) : 17.529667
+- Cours / valeur comptable : 10.748585
 - Marge nette : 2.2%
 - Marge opérationnelle : 11.5%
 - ROE : 9.6%
@@ -64,22 +64,16 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · InvestorsHub · Ice Cream Sector Attracts Takeover Interest as Consumer Demand and Private-Label Growth Support Investment Activity
 - 2026-12-15 · Investing.com · Deutsche Bank upgrades Nestle, L’Oreal and cuts Danone in EU Staples rejig
 - 2026-12-11 · MT Newswires · Sector Update: Consumer Stocks Rise Friday Afternoon
 - 2026-12-11 · Moby · Private Equity Wants a Bigger Scoop of Magnum
 - 2026-12-11 · Bloomberg · Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss  Stock Movers
-- 2026-12-11 · Investing.com · Magnum hits record high as Blackstone, CD&R reportedly weigh bids
 
 ## Recherche web : secteur et parts de marché
 
-- The Magnum Ice Cream Company - Wikipedia : The Magnum Ice Cream Company N.V. is a Dutch multinational ice cream company headquartered in Amsterdam, Netherlands. Incorporating several major ice cream brands and having about 21% of global market share, the Magnum Ice Cream Company is the world' (https://en.wikipedia.org/wiki/The_Magnum_Ice_Cream_Company)
-- Top Magnum Ice Cream (MICC) Competitors 2026  MarketBeat : 3 days ago · Is Magnum Ice Cream (NYSE:MICC) the best stock in the Food Products industry? Compare MICC to competitors like HSY and KHC with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/MICC/competitors-and-alternatives/)
-- Magnum Ice Cream : Comparaison Sectorielle (Industrie ... : Comparaison sectorielle Magnum Ice Cream Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles 7RM: (https://www.zonebourse.com/cours/action/MAGNUM-ICE-CREAM-200355655/secteur-consensus/)
-- Magnum Ice Cream Company NV (MICC) Comparaison des ... : Magnum Ice Cream Company NV (MICC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/magnum-ice-cream-company-MICC/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results and presentations  The Magnum Ice Cream Company : Access information about our financial results and investor presentations. Here you can also find our event materials, other reports and much more below. All documents are available for download. (https://corporate.magnumicecream.com/en/investors/results-and-presentations.html)
-- 2025 Full Year Results - news.magnumicecream.com : Feb 12, 2026 · The transfer of the ice cream business in Indonesia was completed on 8 December 2025 and the results relating to Indonesia for the full year were included in the Group financials as well as in the comparatives. The acquisition of Portu (https://news.magnumicecream.com/2025-full-year-results/)
-- The Magnum Ice Cream Company : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de The Magnum Ice Cream Company : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/magnum-NL0015002MS2-comptes.html)
-- Magnum Ice Cream Company : chiffre d'affaires de 1,770 ... : Apr 30, 2026 · Magnum Ice Cream Company NV : Magnum Ice Cream Company NV - Chiffre d'affaires du T1 2026 à 1,770 milliard d'euros, croissance organique de 4,5% en glissement annuel Magnum Ice Cream Company NV -... (https://www.zonebourse.com/actualite-bourse/magnum-ice-cream-company-chiffre-d-affaires-de-1-770-milliard-d-euros-au-t1-2026-croissance-organ-ce7f58dbda8ef225)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

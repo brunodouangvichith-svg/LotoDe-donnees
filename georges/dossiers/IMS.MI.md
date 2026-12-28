@@ -1,6 +1,6 @@
 # Immsi S.p.A. (IMS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 6,009
 - Devise : EUR
-- Capitalisation : 181,502,480
-- PER (12 mois) : 53.3
-- PER (prévu) : 17.766666
-- Cours / valeur comptable : 0.46919012
+- Capitalisation : 181,843,008
+- PER (12 mois) : 53.399998
+- PER (prévu) : 17.8
+- Cours / valeur comptable : 0.4700704
 - Marge nette : 0.3%
 - Marge opérationnelle : 7.2%
 - ROE : 5.0%
@@ -68,11 +68,11 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
@@ -80,7 +80,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - Immsi : Mar 31, 2026 · Immsi S.p.A. is the holding company of a Group of over 40 companies which operates in real estate sector, industrial sector and naval sector. The Group aims to enhance its investments, current and future, through the revival of busines (https://www.immsi.it/en/investors/financial-reports)
-- Bilanci e relazioni  Immsi : Mar 31, 2026 · Immsi S.p.A. è la holding di un Gruppo cui fanno capo oltre 40 società operative nei settori immobiliare, industriale e navale. Il Gruppo mira alla valorizzazione dei propri investimenti, attuali e futuri, anche attraverso il rilancio  (https://www.immsi.it/it/investors/financial-reports)
-- Immsi 2026 filings — annual reports & disclosures : All 61 regulatory filings released by Immsi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/immsi/2026/)
-- Immsi SpA (IMS.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Immsi SpA (IMS.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ims-mi/annual-report/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Comer Industries S.p.A. (COM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 4,098
 - Devise : EUR
-- Capitalisation : 1,400,481,152
-- PER (12 mois) : 19.758064
-- PER (prévu) : 13.3601265
-- Cours / valeur comptable : 2.5358381
+- Capitalisation : 1,411,913,728
+- PER (12 mois) : 19.919355
+- PER (prévu) : 13.469189
+- Cours / valeur comptable : 2.5565388
 - Marge nette : 6.3%
 - Marge opérationnelle : 9.6%
 - ROE : 13.0%
@@ -70,14 +70,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de comerindustries.com - Top sites comme ... : Les 10 sites les plus performants comme comerindustries.com en avril 2024 sont classés par leur affinité avec comerindustries.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/comerindustries.com/competitors/)
-- Comer Industries S.p.A., COM:MIL profile - FT.com : 3 days ago · Comer Industries S.p.A. (COM:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=COM:MIL)
-- Comer Industries SpA (COM) Capitalisation - Investing.com : Nov 2, 2026 · La section suivante rassemble les informations en termes de Capitalisation pour Comer Industries SpA : Nous avons identifié les entreprises suivantes comme étant similaires à Comer... (https://fr.investing.com/pro/BIT:COM/explorer/marketcap)
-- Investor relations - Comer Industries : Today, Comer Industries is a broader, more integrated and more international group, with a portfolio of solutions encompassing mechanics, electronics and hydraulics in pursuit of an increasingly synergistic approach. (https://www.comerindustries.com/en/investors/investor-relations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - Comer Industries : Today, Comer Industries’ Shareholders’ Meeting approved the Company’s Financial Statement 2025 and acknowledged the Consolidated Financial Statement, which outlines the results achieved and the key strategic directions adopted in a complex and consta (https://www.comerindustries.com/en/news-and-events/annual-report-2025/)
-- COMER INDUSTRIES SPA : Chiffre d'affaires, statuts ... - Pappers : COMER INDUSTRIES SPA à 42046 REGGIOLO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/comer-industries-spa-879820447)
-- Investor relations - Comer Industries : Today, Comer Industries is a broader, more integrated and more international group, with a portfolio of solutions encompassing mechanics, electronics and hydraulics in pursuit of an increasingly synergistic approach. (https://www.comerindustries.com/en/investors/investor-relations/)
-- Comer Industries S.p.A. publie ses résultats pour l'exercice ... : Mar 16, 2026 · Comer Industries S.p.A. a communiqué ses résultats financiers pour l'exercice complet terminé le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre... (https://www.zonebourse.com/actualite-bourse/comer-industries-s-p-a-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edbdf8cf427)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

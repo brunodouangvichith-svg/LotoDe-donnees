@@ -1,6 +1,6 @@
 # Randstad N.V. (RAND.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 38,000
 - Devise : EUR
-- Capitalisation : 7,551,396,352
-- PER (12 mois) : 22.30052
-- PER (prévu) : 14.726009
-- Cours / valeur comptable : 1.8763624
+- Capitalisation : 7,604,031,488
+- PER (12 mois) : 22.45596
+- PER (prévu) : 14.828653
+- Cours / valeur comptable : 1.8894411
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.4%
 - ROE : 8.8%
@@ -82,7 +82,4 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Randstad : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Randstad : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/randstad-nv-NL0000379121-comptes.html)
-- Randstad N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Randstad N.V. is a global leader in the human resources (HR) services industry, operating as a partner for talent acquisition and management. Investor relations documents and filings, free to read, in your AI assistant and by API, plus (https://financialfilings.com/companies/randstad-nv/)
-- Randstad N.V. 2026 filings — annual reports & disclosures : All 23 regulatory filings released by Randstad N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/randstad-nv/2026/)
-- RAND.NL  Randstad N.V. Annual Income Statement - WSJ : Randstad N.V. annual income statement. View RAND.NL financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NL/XAMS/RAND/financials/annual/income-statement)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Dellia Group ASA (DELIA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 36
 - Devise : NOK
-- Capitalisation : 671,190,720
-- PER (12 mois) : 11.184616
-- PER (prévu) : 7.4973574
-- Cours / valeur comptable : 1.4067336
+- Capitalisation : 698,887,744
+- PER (12 mois) : 11.646154
+- PER (prévu) : 7.8067393
+- Cours / valeur comptable : 1.4647833
 - Marge nette : 7.1%
 - Marge opérationnelle : 10.9%
 - ROE : 17.0%
@@ -74,14 +74,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Information for Dellia Group investors : Aug 28, 2026 · Here you will find Dellia Group ASA’s prospectus in connection with the public offering of shares in the company and the listing of the company’s shares on Euronext Oslo Børs. (https://www.dellia.com/en/investors)
-- Dellia Group ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Dellia Group ASA Industrie agroalimentaire - Autres (Consommation non cyclique) - Performances sectorielles DELIA: (https://www.zonebourse.com/cours/action/DELLIA-GROUP-ASA-195897774/secteur-notations/)
-- Dellia Group Asa (DELIA) Capitalisation - Investing.com : Nov 29, 2026 · Le Capitalisation actuel de Dellia Group Asa est de 792,4 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de DELIA à ses concurrents. (https://fr.investing.com/pro/OB:DELIA/explorer/marketcap)
-- Dellia Group ASA, DELIA:OSL profile - FT.com : 3 days ago · Dellia Group ASA (DELIA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DELIA:OSL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Information for Dellia Group investors : Aug 28, 2026 · Here you will find Dellia Group ASA’s prospectus in connection with the public offering of shares in the company and the listing of the company’s shares on Euronext Oslo Børs. (https://www.dellia.com/en/investors)
-- Dellia Group ASA 2026 filings — annual reports & disclosures : Dec 31, 2025 · All 52 regulatory filings released by Dellia Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/dellia-group-asa/2026/)
-- Dellia Group ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Dellia Group ASA is a Nordic consumer goods company focused on the Fast-Moving Consumer Goods (FMCG) sector. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 2 years of figures from the repo (https://financialfilings.com/companies/dellia-group-asa/)
-- Informations pour les investisseurs du groupe Dellia : May 29, 2026 · Les pages destinées aux investisseurs contiennent des informations publiques essentielles concernant votre investissement dans Dellia Group AS, ainsi que les principaux chiffres de l'entreprise et un aperçu des actionnaires. (https://www.dellia.com/fr/investisseurs)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

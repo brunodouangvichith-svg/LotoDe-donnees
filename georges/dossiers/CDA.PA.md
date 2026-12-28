@@ -1,6 +1,6 @@
 # Compagnie des Alpes SA (CDA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Leisure
 - Pays : France
 - Devise : EUR
-- Capitalisation : 972,597,184
-- PER (12 mois) : 8.321739
-- PER (prévu) : 8.798866
-- Cours / valeur comptable : 0.81913894
+- Capitalisation : 976,662,336
+- PER (12 mois) : 8.356522
+- PER (prévu) : 8.835644
+- Cours / valeur comptable : 0.8225627
 - Marge nette : 8.0%
 - Marge opérationnelle : 15.4%
 - Rendement du dividende (%) : 5.75
@@ -65,11 +65,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025-2026 – Compagnie des Alpes : Dec 1, 2026 · La Compagnie des Alpes a enregistré au cours de l'exercice 2025/26 un chiffre d'affaires consolidé de 1 433 M€, en hausse de 2,6% par rapport à l'exercice 2024/25. (https://news.compagniedesalpes.com/resultats-annuels-2025-2026/)
-- Finance - Compagnie des Alpes : Jul 28, 2026 · La Compagnie des Alpes a présenté, ce mardi 1er décembre 2026, ses Résultats annuels pour l’exercice 2025-2026. Nouvelle... Au cours de l’exercice 2025/26, la CDA a enregistré un chiffre d’affaires de 1 433,2 M€, en progression de 2,6% (https://www.compagniedesalpes.com/finance)
-- Chiffre d'affaires de l'exercice 2025-2026 - Compagnie des Alpes : Oct 27, 2026 · Au cours de l’exercice 2025/26, la CDA a enregistré un chiffre d’affaires de 1 433,2 M€, en progression de 2,6% par rapport à 2024/25 qui était déjà un exercice record. A périmètre comparable, la croissance atteint 2,2%. (https://news.compagniedesalpes.com/chiffre-affaires-2025-2026/)
-- PUBLICATIONS ET COMMUNIQUÉS - Compagnie des Alpes : Accédez aux publications, résultats et événements financiers de la Compagnie des Alpes. (https://www.compagniedesalpes.com/publications-et-communiques)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

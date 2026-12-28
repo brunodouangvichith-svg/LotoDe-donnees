@@ -1,6 +1,6 @@
 # Vantiva S.A. (ALVAN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,8 @@
 - Pays : France
 - Effectif : 1,544
 - Devise : EUR
-- PER (prévu) : -5.044326
+- PER (prévu) : -5.106383
+- Cours / valeur comptable : -0.026978923
 - Marge nette : -10.3%
 - Marge opérationnelle : 2.5%
 - Liquidité générale : 0.57
@@ -41,7 +42,4 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : résultats et perspectives
 
-- Financial results - Vantiva : Oct 28, 2026 · Consultez tous nos résultats financiers à date. (https://www.vantiva.com/investor-center/financial-results/)
-- Vantiva - Résultats annuels 2025 - Repousser les limites : Apr 23, 2026 · Communiqué de Presse Résultats annuels 2025 CHIFFRE D’AFFAIRES : 1 736 M€ contre 1 865 M€ en 2024 EBITDA AJUSTÉ : 145 M€ contre 109 M€ en 2024 EBITA AJUSTÉ : 76 M€ contre 46 M€ en 2024 FREE CASH-FLOW POSITIF : 62 M€ contre -25 M€ en 20 (https://www.vantiva.com/fr/investor-center/regulated-information/vantiva-resultats-annuels-2025/)
-- Comptes et résultats Vantiva : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vantiva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vantiva-FR0013505062-comptes.html)
-- Société VANTIVA (333773174) : Chiffre d'affaires, statuts ... : VANTIVA à PARIS (75015) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/vantiva-333773174)
+- recherche indisponible (No results found.)

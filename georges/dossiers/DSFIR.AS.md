@@ -1,6 +1,6 @@
 # DSM-Firmenich AG (DSFIR.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Switzerland
 - Effectif : 20,786
 - Devise : EUR
-- Capitalisation : 29,017,899,008
-- PER (prévu) : 28.094208
-- Cours / valeur comptable : 1.6667368
+- Capitalisation : 29,115,643,904
+- PER (prévu) : 28.123503
+- Cours / valeur comptable : 1.6723511
 - Marge nette : -15.2%
 - Marge opérationnelle : 6.8%
 - ROE : 1.9%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse dsm-firmenich AG de la part de marché pour mai 2026 : Consultez les performances de dsm-firmenich AG pendant mai 2026, analysez l'état des actions dsm-firmenich AG et la situation financière, découvrez les principaux concurrents de dsm-firmenich AG, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/dsm-firmenich.com/)
-- DSM-Firmenich AG Peers & Key Competitors - GlobalData : DSM-Firmenich AG - Company Profile Powered by All the sales intelligence you need on DSM-Firmenich AG in one solution. (https://www.globaldata.com/company-profile/royal-dsm-nv/competitors/)
-- Top dsm-firmenich Alternatives, Competitors - CB Insights : dsm-firmenich 's alternatives and competitors See how dsm-firmenich compares to similar products. dsm-firmenich 's top competitors include BIOVIT, NutriScience Innovations, and SiYo. (https://www.cbinsights.com/company/dsm-firmenich/alternatives-competitors)
-- DSM-Firmenich AG (DSMFF) Stock Competitors & Similar Stocks ...DSM Firmenich AG (DSFIR) Comparaison des Concurrents Décl : DSM-Firmenich AG (DSMFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. DSM Firmenich AG (DSFIR) comparaison des indicateurs - comparez les concurrents par ca (https://seekingalpha.com/symbol/DSMFF/peers/comparison)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial results & presentations - investors.dsm-firmenich.com : Mar 12, 2026 · All the key financial performance information published dsm-firmenich (https://investors.dsm-firmenich.com/en/investors/results-center/financial-results-presentations.html)
-- Comptes et résultats DSM-Firmenich : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de DSM-Firmenich : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/dsm-firmenich-ag-CH1216478797-comptes.html)
-- Downloads - dsm-firmenich Integrated Annual Report 2025 : Feb 20, 2026 · Consolidated Financial Statements Statutory Auditor’s Report Parent Company Financial Statements Balance sheet of DSM-Firmenich AG at December 31 Parent Company Financial Statements Income statement of DSM-Firmenich AG Parent Company F (https://annualreport.dsm-firmenich.com/2025/services/downloads.html)
-- Consolidated Financial Statements - dsm-firmenich Integrated ... : Feb 20, 2026 · The financial statements of dsm-firmenich include both the Consolidated Financial Statements and the Parent Company Financial Statements. The Group’s parent company, DSM-Firmenich AG, is domiciled in Kaiseraugst (Switzerland) and liste (https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

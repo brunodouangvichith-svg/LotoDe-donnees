@@ -1,6 +1,6 @@
 # Eurocommercial Properties N.V. (ECMPA.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 98
 - Devise : EUR
-- Capitalisation : 1,719,870,848
-- PER (12 mois) : 8.573573
-- PER (prévu) : 11.110203
-- Cours / valeur comptable : 0.71753496
+- Capitalisation : 1,722,883,072
+- PER (12 mois) : 8.588589
+- PER (prévu) : 11.129661
+- Cours / valeur comptable : 0.7187916
 - Marge nette : 62.5%
 - Marge opérationnelle : 67.8%
 - ROE : 8.5%
@@ -77,14 +77,8 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : secteur et parts de marché
 
-- Eurocommercial Properties N.V. (ECMPF) Stock Competitors ... : Eurocommercial Properties N.V. (ECMPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions ... (https://seekingalpha.com/symbol/ECMPF/peers/comparison)
-- Eurocommercial Properties NV Peers & Key Competitors - GlobalData : Eurocommercial Properties NV - Company Profile Powered by All the sales intelligence you need on Eurocommercial Properties NV in one solution. (https://www.globaldata.com/company-profile/eurocommercial-properties-nv/competitors/)
-- Eurocommercial Properties NV (ECMPA) Publicly Disclosed ... : Eurocommercial Properties NV (ECMPA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ECMPA/competitors)
-- Secteur Eurocommercial Properties N.V. - Zonebourse.com : 2 days ago · Comparaison sectorielle Eurocommercial Properties N.V. Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ECMPA:AMS (https://www.zonebourse.com/cours/action/EUROCOMMERCIAL-PROPERTIES-27314/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Eurocommercial Properties : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Eurocommercial Properties : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/eurocommercial-NL0015000K93-comptes.html)
-- Société EUROCOMMERCIAL PROPERTIES N V : Chiffre d'affaires ... : Jun 2, 2005 · EUROCOMMERCIAL PROPERTIES N V à 1017 BS AMSTERDAM () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/eurocommercial-properties-n-v-482738846)
-- Société EUROCOMMERCIAL PROPERTIES FRANCE SAS : Chiffre d ... : EUROCOMMERCIAL PROPERTIES FRANCE SAS à PARIS (75009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/eurocommercial-properties-france-sas-387582604)
-- Eurocommercial Properties (AMS:ECMPA) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Eurocommercial Properties N.V. (AMS:ECMPA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/ECMPA/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

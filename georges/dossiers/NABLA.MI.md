@@ -1,6 +1,6 @@
 # NABLA (NABLA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Household & Personal Products
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 17,221,050
-- PER (12 mois) : 11.454545
-- PER (prévu) : 10.08
+- Capitalisation : 17,904,424
+- PER (12 mois) : 11.90909
+- PER (prévu) : 10.48
 - Marge nette : 9.6%
 - Marge opérationnelle : 8.2%
 - Dette / capitaux propres (%) : 18.419
@@ -61,14 +61,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Alternatives et concurrents de NABLA Mobility - G2 : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment NABLA Mobility se compare à la concurrence et trouver le meilleur p (https://www.g2.com/fr/products/nabla-mobility/competitors/alternatives)
-- Nabla - 2026 Company Profile & Competitors - TracxnNabla - 2026 Company Profile, Team, Funding, Competitors ...Startups  : Feb 19, 2026 · Who are the top competitors of Nabla? Nabla's top competitors include Olas, Azilen and BIPROGY. Among them, Eightco secured the most recent funding round in September, 2025. Where is Nabla located? Nabla is headquartered in Milano, Ita (https://tracxn.com/d/companies/nabla/__VWE-P3R-5KAqApP7BfKWLRMlFCp1PD_UPIRdV0UhevI)
-- Nabla - 2026 Company Profile, Team, Funding, Competitors ... : Mar 24, 2026 · Explore Nabla's in-depth company profile, including funding details, key investors, leadership, and competitors. (https://tracxn.com/d/companies/nabla/__9HH3-1wWpzD4sdQ2lByXePi71KyKD3MkB_6kBcu2pQw)
-- Startups IA : Legora, Nabla et autres dominent le marché avec ... : Oct 22, 2026 · La bataille se joue donc sur deux fronts : d’une part, gagner en parts de marché avant que les concurrents ne se rapprochent ; d’autre part, prouver que ces outils génèrent une valeur suffisante pour justifier leur coût. (https://cybercanal.fr/2026/10/22/l-essor-fulgurant-des-startups-ia-comment-legora-nabla-et-autres-capte/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Société NABLA TECHNOLOGIES : Chiffre d'affaires, statuts ... : Aug 31, 2020 · Descriptif : Les comptes annuels sont accompagnés d'une présentation simplifiée du bilan et de l'annexe ainsi que d'une déclaration de publication simplifiée en application du troisième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/nabla-technologies-838878155)
-- Société NABLA (522800986) : Chiffre d'affaires, statuts ... : NABLA à BORDEAUX (33800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/nabla-522800986)
-- Données Financières BIT: NABLA  Récapitulatif financier ... : Cette page fournit une brève analyse des performances financières de Nabla SpA ainsi que les éléments clés de ses résultats financiers (Données financières BIT: NABLA). (https://fr.investing.com/equities/nabla-financial-summary)
-- Résultats entreprise NABLA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NABLA NABDD MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gNABDD/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

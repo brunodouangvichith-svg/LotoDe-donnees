@@ -1,6 +1,6 @@
 # Elopak ASA (ELO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- Elopak ASA (ELPKF) Stock Competitors & Similar Stocks ...Elopak ASA : Comparaison Sectorielle (Emballages papier ...Elop : Elopak ASA (ELPKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Elopak ASA Emballages papier - Autres (Matériaux de base) - Performa (https://seekingalpha.com/symbol/ELPKF/peers/comparison)
-- Elopak ASA : Comparaison Sectorielle (Emballages papier ... : Comparaison sectorielle Elopak ASA Emballages papier - Autres (Matériaux de base) - Performances sectorielles 9J7:FRA (https://www.zonebourse.com/cours/action/ELOPAK-ASA-124120270/secteur-consensus/)
-- Elopak ASA : Performances sectorielles - Emballages papier ... : Comparaison sectorielle Elopak ASA Emballages papier - Autres (Matériaux de base) - Performances sectorielles ELO: (https://www.zonebourse.com/cours/action/ELOPAK-ASA-123776297/secteur/)
-- Elopak ASA, ELO:OSL profile - FT.com - Financial Times : 3 days ago · Elopak ASA (ELO:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ELO:OSL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Elopak : Our annual report for 2025 2025 was a year of continued progress for Elopak, where we delivered strong financial results and remained a dependable partner to our customers. We continued to execute our Repackaging Tomorrow strategy with focus and conf (https://www.elopak.com/investor-relations/reports-and-presentations/annual-reports/)
-- Dernier rapport annuel - elopak.com : Notre rapport annuel pour 2025 est disponible ! 2025 a été une année de progrès continu pour Elopak, où nous avons enregistré de solides résultats financiers et sommes restés un partenaire fiable pour nos clients. (https://www.elopak.com/fr/durabilite/rapports-annuels/latest-annual-report/)
-- Elopak ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Elopak ASA is a global supplier of paper-based packaging solutions and filling equipment for liquid food. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports (https://financialfilings.com/companies/elopak-asa/)
-- Elopak ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Elopak ASA de 2021 à 2025 (https://companiesmarketcap.com/fr/elopak-asa/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

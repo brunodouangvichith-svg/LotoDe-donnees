@@ -1,6 +1,6 @@
 # CSG N.V. (CSG.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Aerospace & Defense
 - Pays : Czech Republic
 - Devise : EUR
-- Capitalisation : 8,645,000,192
-- PER (12 mois) : 8.821429
-- PER (prévu) : 7.9973736
-- Cours / valeur comptable : 2.595317
+- Capitalisation : 8,770,000,896
+- PER (12 mois) : 8.683168
+- PER (prévu) : 8.18181
+- Cours / valeur comptable : 2.632843
 - Marge nette : 12.9%
 - Marge opérationnelle : 23.4%
 - Dette / capitaux propres (%) : 135.163
@@ -71,11 +71,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- CSG Investor Relations  Reports and Results : Nov 4, 2026 · Discover CSG’s financial performance and strategic direction. In this section, you can view the development of financial results of the Group and its two divisions - CSG Defence Systems and CSG Ammo+. (https://investors.csg.com/en/reports)
-- Comptes et résultats CSG : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de CSG : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/csg-NL0015073TS8-comptes.html)
-- CSG N.V. 2026 filings — annual reports & disclosures : All 58 regulatory filings released by CSG N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/csg-nv/2026/)
-- CSG (AMS CSG) : résultats, chiffre d'affaires et PER : Consultez les données financières de CSG (AMS CSG, NL0015073TS8) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/csg-csg-n-v/finances)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

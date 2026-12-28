@@ -1,6 +1,6 @@
 # Confinvest Oro S.p.A. (CFV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Confinvest Oro S.p.A. : Performances sectorielles - Services ... : Comparaison sectorielle Confinvest Oro S.p.A. Services de courtage (Services Financiers) - Performances sectorielles CFV:BIT (https://www.zonebourse.com/cours/action/CONFINVEST-ORO-S-P-A-63216166/secteur/)
-- Confinvest Oro S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Confinvest Oro S.p.A. Services de courtage (Services Financiers) - Performances sectorielles CFV:BIT (https://www.zonebourse.com/cours/action/CONFINVEST-ORO-S-P-A-63216166/secteur-notations/)
-- Confinvest Oro S.p.A. (CFV) - List of Industry Peers ... : View the list of industry peers and competitors for Confinvest Oro S.p.A. (CFV). (https://fiscal.ai/company/BIT-CFV/industry/)
-- Confinvest Oro SpA Analysis & Opinion (CFVT) - Investing.com : This page contains all of the latest analysis and reports for the Confinvest Oro SpA stock. (https://www.investing.com/equities/confinvest-opinion)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Confinvest Oro S.p.A.: Financial Data Forecasts Estimates and ... : 4 days ago · Confinvest Oro S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Confinvest Oro S.p.A. Stock  CFV  IT0005379604 (https://www.marketscreener.com/quote/stock/CONFINVEST-ORO-S-P-A-63216166/finances/)
-- CONFINVEST ORO S.P.A. (07094690158) - Bilancio, Fatturato ... : CONFINVEST ORO S.P.A. con sede a Milano (Milano) ha registrato tra il 2024 e il 2025 una crescita del 152,9% del fatturato. Il fatturato è passato da €32 milioni nel 2024 (in forte calo, -21,1%) a €80,9 milioni nel 2025 (in crescita molto significati (https://www.reportaziende.it/confinvest_fl_spa_mi_07094690158)
-- Confinvest Oro : résultats, chiffre d'affaires et PER : Consultez les données financières de Confinvest Oro (BIT CFV, IT0005379604) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/cfv-confinvest/finances)
-- Confinvest 2026 filings — annual reports & disclosures : All 59 regulatory filings released by Confinvest in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/confinvest/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

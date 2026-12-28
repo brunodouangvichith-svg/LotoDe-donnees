@@ -1,6 +1,6 @@
 # Sonae, SGPS, S.A. (SON.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 44,478
 - Devise : EUR
-- Capitalisation : 4,725,810,688
-- PER (12 mois) : 10.565217
-- PER (prévu) : 15.3476925
-- Cours / valeur comptable : 1.4144354
+- Capitalisation : 4,706,363,392
+- PER (12 mois) : 10.521739
+- PER (prévu) : 15.2845335
+- Cours / valeur comptable : 1.4086146
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.6%
 - ROE : 9.1%
@@ -62,22 +62,16 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Sonae SGPS SA (SON) Publicly Disclosed Competitors ... - ADVFN : 2 days ago · Sonae SGPS SA (SON) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/SON/competitors)
-- Action Sonae - SGPS, SA  Cours SON Bourse Euronext Lisbonne ...Sonae - SGPS, SA : Comparaison Sectorielle (Supermarchés  : Jun 16, 2025 · Sonae - SGPS, SA est une société multinationale qui gère un portefeuille diversifié d'entreprises opérant dans les secteurs de la grande distribution, des services financiers, de la ... 04/05 Sonae, SGPS, S.A. annonce le versement d'un (https://www.zonebourse.com/cours/action/SONAE-SGPS-SA-5837/)
-- Sonae - SGPS, SA : Comparaison Sectorielle (Supermarchés et ... : 04/05 Sonae, SGPS, S.A. annonce le versement d'un dividende annuel le 13 mai 2026 CI 20/03 Sonae, SGPS, S.A. publie ses résultats pour le quatrième trimestre et l'exercice clos au 31 décembre ... (https://www.zonebourse.com/cours/action/SONAE-SGPS-SA-3024083/secteur-consensus/)
-- Sonae SGPS SA, SON:LIS profile - FT.com - Financial Times : 2 days ago · Sonae SGPS SA (SON:LIS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SON:LIS)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Sonae financial results  Reports and performance : Nov 30, 2026 · Explore Sonae’s financial results, presentations, accounts and performance indicators for each reporting period. (https://www.sonae.pt/en/investors/financial-information/financial-data)
-- Comptes et résultats Sonae : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Sonae : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sonae-PTSON0AM0001-comptes.html)
-- Integrated Annual Report 2025 - mc.sonae.pt : Integrated Annual Report 2025 This document is a PDF translation of the original Portuguese version of the 2025 Annual Integrated Report of Sonae SGPS, S.A., submitted to the CMVM on April 1, 2026, in ESEF format. It has been prepared for convenience (https://mc.sonae.pt/wp-content/uploads/2026/04/Sonae-SGPS_Annual-Report-2025_EN.pdf)
-- Investors - Sonae : Nov 19, 2026 · Sonae is a holding company committed to creating long-term economic, social and natural value. It invests as a long-term strategic shareholder, favouring controlling or significant minority stakes that enable it to actively shape strat (https://www.sonae.pt/en/investors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

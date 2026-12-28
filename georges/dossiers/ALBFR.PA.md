@@ -1,6 +1,6 @@
 # Sidetrade SA (ALBFR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 421
 - Devise : EUR
-- Capitalisation : 283,340,992
-- PER (12 mois) : 31.642742
-- PER (prévu) : 24.224665
-- Cours / valeur comptable : 5.1317863
+- Capitalisation : 283,626,624
+- PER (12 mois) : 31.674643
+- PER (prévu) : 24.249086
+- Cours / valeur comptable : 5.13696
 - Marge nette : 14.3%
 - Marge opérationnelle : 11.9%
 - ROE : 19.6%
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Sidetrade — Wikipédia : En avril 2021, Sidetrade annonce l’acquisition d’Amalto 3, éditeur spécialisé dans la dématérialisation des transactions financières inter-entreprises, opérant principalement en Amérique du Nord. (https://fr.wikipedia.org/wiki/Sidetrade)
-- Sidetrade’s Competitors, Revenue, Number of Employees ... : Sidetrade is a France-based SaaS platform that provides solutions such as credit risk management and business intelligence reporting for sectors including retail and finance. Sidetrade’s primary competitors include InvoiceCloud, HighRadius, Axway and (https://www.owler.com/company/sidetrade)
-- Sidetrade SA, ALBFR:PAR profile - FT.com - Financial Times : 4 days ago · Sidetrade SA (ALBFR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBFR:PAR)
-- Financial and Investors News about Sidetrade : Aug 4, 2026 · Sidetrade's investor relations webpage details its financial, reporting and event information. View our official stock and trading materials. (https://www.sidetrade.com/company/investors/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 - sidetrade.com : Sur l'exercice 2025, Sidetrade enregistre un chiffre d'affaires consolidé de 61,4 M€, en progression de +14% à taux de change constant (+12% en données publiées). (https://www.sidetrade.com/wp-content/uploads/2026/03/PR_2025_Results_FR.pdf)
-- AR Automation and Cash Collection: Résultats annuels 2025 ... : Mar 30, 2026 · Sur l’exercice 2025, Sidetrade enregistre un chiffre d’affaires consolidé de 61,4 M€, en progression de + 14% à taux de change constant (+12% en données publiées). (https://www.sidetrade.com/fr/news/resultats-annuels-2025/)
-- Comptes et résultats Sidetrade : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Sidetrade : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sidetrade-FR0010202606-comptes.html)
-- Sidetrade SA publie ses résultats annuels pour l'exercice ... : Apr 23, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 61,42 millions d'euros, contre 54,98 millions d'euros un an plus tôt. Le résultat net s'est établi à 9,02 millions d'euros,... (https://www.zonebourse.com/actualite-bourse/sidetrade-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59dfdf88f520)
+- recherche indisponible (No results found.)

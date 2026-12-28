@@ -1,6 +1,6 @@
 # Kerry Group plc (KRZ.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Recherche web : secteur et parts de marché
 
-- Top Kerry Group Competitors and Alternatives  Craft.co : Kerry Group's main competitors include Glanbia, Nestle, DuPont, Conagra Brands, General Mills and Kraft Heinz. Compare Kerry Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/kerry-group/competitors)
-- Kerry Group plc Peers & Key Competitors - GlobalData : Kerry Group plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kerry-group-plc/competitors/)
-- Top Kerry Group (KYGA) Competitors 2026  MarketBeat : 2 days ago · Is Kerry Group (LON:KYGA) the best stock in the Food Products industry? Compare KYGA to competitors like TOT and HFG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/KYGA/competitors-and-alternatives/)
-- Segmental Analysis - Kerry : Kerry Group is a leader in global food ingredients, bringing technology leadership and sustainable growth to the food and beverage industries. (https://www.kerry.com/investors/financial-highlights/segmental-analysis)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Kerry Group - Annual Report 2025 : Read Kerry Group’s 2025 Annual Report covering financial performance, sustainability progress, innovation in taste and nutrition, and global growth strategy. (https://www.kerry.com/annual-report/)
-- Kerry Group PLC (KRZI) Chiffre d'affaires - Investing.com : 4 days ago · Le chiffre d'affaires de Kerry pour les douze derniers mois est de 6,631 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Kerry Group PLC et plus. (https://fr.investing.com/pro/BATS-CHIXE:KRZI/explorer/total_rev)
-- Kerry Group shares fall after 2025 revenues, profits dip - RTÉ : Feb 17, 2026 · Shares in food technology and ingredients company Kerry Group fell today after it reported lower revenues and profits for 2025. (https://www.rte.ie/news/business/2026/0217/1558879-kerry-groups-annual-results/)
-- Résultats entreprise KERRY GRP-A-, chiffre d'affaires (CA) et ... : Consultez les données financières de KERRY GRP-A- KYGA LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uKYGA.L/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

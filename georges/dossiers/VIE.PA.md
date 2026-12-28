@@ -1,6 +1,6 @@
 # Veolia Environnement SA (VIE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 203,100
 - Devise : EUR
-- Capitalisation : 26,395,854,848
-- PER (12 mois) : 20.724138
-- PER (prévu) : 13.793367
-- Cours / valeur comptable : 3.700739
+- Capitalisation : 26,439,772,160
+- PER (12 mois) : 20.999998
+- PER (prévu) : 13.816318
+- Cours / valeur comptable : 3.7068963
 - Marge nette : 2.8%
 - Marge opérationnelle : 7.9%
 - ROE : 13.4%
@@ -77,7 +77,4 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 du Groupe  Veolia : Feb 26, 2026 · Veolia Environnement (Paris Euronext : VIE, Fortune 500, SBF 120) a réalisé, en 2025, un chiffre d’affaires consolidé de 44,4 milliards d’euros. (https://www.veolia.com/fr/nos-medias/nos-communiques-presse/resultats-annuels-2025)
-- Publications financières - Veolia : Retrouvez toutes les publications financières de Veolia Commentaires sur les résultats - Comptes consolidés au 30 septembre 2026 (https://www.veolia.com/fr/groupe/finance/analystes-investisseurs/presentations-groupe-resultats)
-- Comptes et résultats Veolia : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Veolia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/veolia-environ-FR0000124141-comptes.html)
-- Résultats et chiffres clés  Veolia : VIGIE SA S1 2019 : CROISSANCE ORGANIQUE EN LIGNE AVEC NOS ATTENTES CONFIRMATION DES OBJECTIFS 2019 (507.71 Ko) VIGIE SA 9M 2019 : BONNE PERFORMANCE RELÈVEMENT DE L’OBJECTIF DE CROISSANCE DU CHIFFRE D’AFFAIRES ANNUEL EN HAUT DE NOTRE INTERVALLE CIBLE  (https://www.vigie-sa.veolia.com/fr/resultats-chiffres-cles)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

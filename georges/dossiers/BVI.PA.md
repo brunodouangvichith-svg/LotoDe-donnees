@@ -1,6 +1,6 @@
 # Bureau Veritas SA (BVI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 78,849
 - Devise : EUR
-- Capitalisation : 14,502,729,728
-- PER (12 mois) : 29.276787
-- PER (prévu) : 20.432453
-- Cours / valeur comptable : 8.78382
+- Capitalisation : 14,515,997,696
+- PER (12 mois) : 29.044249
+- PER (prévu) : 20.451147
+- Cours / valeur comptable : 8.791856
 - Marge nette : 7.5%
 - Marge opérationnelle : 15.6%
 - ROE : 32.9%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- What is Competitive Landscape of Bureau Veritas Company? – MatrixBCG.com : April 16, 2026 - SGS remains the largest TIC provider by revenue at over 7 billion CHF, outcompeting Bureau Veritas in minerals and life sciences testing… 
-- Bureau Veritas - Market Share, Competitor Insights in Other Vertical Tech : The top three of Bureau Veritas’s competitors in the Other Vertical Tech category are LabVIEW with 49.80%, National Instruments with 8.90%, Protege… 
-- Bureau Veritas SA Peers & Key Competitors - GlobalData : Bureau Veritas SA peers and key competitor information including headquarters, annual revenue and number of employees. 
-- Bureau Veritas Competitors and Alternatives - Owler : Bureau Veritas's top 3 competitors are SGS, Intertek, ALS. Are Bureau Veritas and SGS competitors? Yes, SGS is one of Bureau Veritas’s top competitors. 
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés  Bureau Veritas : Chiffres clés Principaux éléments consolidés ... information sur le titre Bureau Veritas ... * Division par 4 de la valeur nominale des actions de la Société intervenue le 21 juin 2013. Chiffre d'affaires par division ... Résultat opérationnel ajusté (https://group.bureauveritas.com/fr/investisseurs/notre-profil/chiffres-cles)
-- Comptes et résultats Bureau Veritas : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Bureau Veritas : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bureau-veritas-FR0006174348-comptes.html)
-- La stratégie LEAP  28 de Bureau Veritas affiche des ... : Feb 25, 2025 · Dès sa première année, nous avons obtenu des résultats tangibles, conformément à notre engagement de franchir une nouvelle étape en matière de croissance et de rendement. (https://www.bureauveritas.fr/newsroom/la-strategie-leap-28-de-bureau-veritas-affiche-des-resultats-remarquables-en-2024)
-- Bureau Veritas revoit à la hausse ses perspectives pour 2026 : Jul 29, 2026 · Avec un chiffre d'affaires en progression et sa stratégie de recentrage, Bureau Veritas revoit ses ambitions à la hausse pour 2026. (https://www.lesechos.fr/industrie-services/services-conseils/bureau-veritas-revoit-a-la-hausse-ses-perspectives-pour-2026-2245002)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

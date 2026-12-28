@@ -1,6 +1,6 @@
 # Ocean GeoLoop AS (OCEAN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 50
 - Devise : NOK
-- Capitalisation : 58,649,812
-- Cours / valeur comptable : 0.39752832
+- Capitalisation : 60,473,120
+- Cours / valeur comptable : 0.40988672
 - Marge nette : -65.7%
 - Marge opérationnelle : -35.8%
 - ROE : -181.1%
@@ -64,14 +64,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Ocean-Geoloop AS (OCEAN) vs. Competitors : Find Ocean-Geoloop AS Stock competitors. Compare other Stocks that are similar to OCEAN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:ocean/similar-stocks)
-- Ocean GeoLoop AS (OSL:OCEAN) Stock Price, Chart & NewsOCEAN GEOLOOP  NO0010914641  Euronext exchange Live quotesOcean Ge : 3 days ago · Get the latest Ocean GeoLoop AS (OSL:OCEAN) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · Stock OCEAN GEOLOOP ASA Common Stock NO0010914641 MERK Euronext Growth Oslo Live Euronex (https://stockanalysis.com/quote/osl/OCEAN/)
-- OCEAN GEOLOOP  NO0010914641  Euronext exchange Live quotesOcean GeoLoop AS (OCEAN.OL) Stock Price, News, Quote ...OCEAN  : 3 days ago · Stock OCEAN GEOLOOP ASA Common Stock NO0010914641 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news Find the latest Ocean GeoLoop AS (OCEAN.OL) stock quote, history, news and other vital informati (https://live.euronext.com/en/product/equities/NO0010914641-MERK)
-- Ocean GeoLoop AS (OCEAN.OL) Stock Price, News, Quote ... : Find the latest Ocean GeoLoop AS (OCEAN.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/OCEAN.OL/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Ocean GeoLoop: Annual report and 2025 financial results : May 21, 2026 · Ocean GeoLoop: Annual report and 2025 financial results (Verdal, 21 May 2026) Ocean GeoLoop AS (Ocean GeoLoop, OSE: OCEAN) today announces 2025 revenues of NOK 204.9 million, compared to NOK 235,7 million in 2024. (https://oceangeoloop.com/2026/05/ocean-geoloop-annual-report-and-2025-financial-results/)
-- 2025 - oceangeoloop.com : Ocean GeoLoop continued to build on the technical achievements reported in 2024, including the development of its water-based carbon capture process and related work on energy efficiency and process optimisation. (https://oceangeoloop.com/wp-content/uploads/2026/05/ocean_geoloop_annual_report_2025.pdf)
-- Ocean GeoLoop AS 2026 filings — annual reports & disclosures : Jun 23, 2026 · All 70 regulatory filings released by Ocean GeoLoop AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ocean-geoloop-as/2026/)
-- Ocean GeoLoop AS 2025 filings — annual reports & disclosures : All 27 regulatory filings released by Ocean GeoLoop AS in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/ocean-geoloop-as/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

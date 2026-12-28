@@ -1,6 +1,6 @@
 # d'Amico International Shipping S.A. (DIS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Luxembourg
 - Effectif : 618
 - Devise : EUR
-- Capitalisation : 967,050,240
-- PER (12 mois) : 8.458333
-- PER (prévu) : 7.898667
-- Cours / valeur comptable : 1.2848127
+- Capitalisation : 984,319,040
+- PER (12 mois) : 8.609376
+- PER (prévu) : 8.039715
+- Cours / valeur comptable : 1.3077558
 - Marge nette : 37.2%
 - Marge opérationnelle : 38.6%
 - ROE : 16.5%
@@ -75,14 +75,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Financial Publications - DIS - d'Amico International Shipping : 4 days ago · The e-mail alert service allows you to be updated in real time about the availability of documents, notes, reports, information and news about d'Amico International Shipping. (https://investorrelations.damicointernationalshipping.com/en/financial-publications)
-- DIS - d'Amico International Shipping : About DIS d’Amico International Shipping S.A. (DIS) is the d’Amico division operating in the Product Tanker sector, listed since 2007 on the Milan Stock Exchange and traded on the OTCQX Best Market in the US since 2023. It has a modern fleet speciali (https://en.damicointernationalshipping.com/)
-- Cours d'Amico International Shipping S.A. - Zonebourse.comd'Amico International Shipping S.A.: Shareholders Board ...D'A : Apr 23, 2024 · d'Amico International Shipping S.A.: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action d'Amico International Shipping ... Feb 22, 2007 · Business description: d (https://www.zonebourse.com/cours/action/D-AMICO-INTERNATIONAL-SHI-253502/)
-- d'Amico International Shipping S.A.: Shareholders Board ... : Feb 22, 2007 · Business description: d'Amico International Shipping S.A. d'Amico International Shipping SA is a Luxemburg-based international marine transportation company. d'Amico International Shipping SA is a part of the dâ€™Amico Group. (https://www.marketscreener.com/quote/stock/D-AMICO-INTERNATIONAL-SHI-253502/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Publications - DIS - d'Amico International Shipping : 4 days ago · The e-mail alert service allows you to be updated in real time about the availability of documents, notes, reports, information and news about d'Amico International Shipping. (https://investorrelations.damicointernationalshipping.com/en/financial-publications)
-- d'Amico International Shipping S.A. 2026 filings — annual ... : All 130 regulatory filings released by d'Amico International Shipping S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/damico/2026/)
-- Annual Report - en.damicoship.com : Group Profile ESRS 2 SBM-1 d’Amico International Shipping S.A. (referred to individually as the “Company” or “d’Amico International Shipping” and, collectively with its subsidiaries, as “DIS”, “DIS Group” or “the Group”) is an international marine tr (https://en.damicoship.com/media/10510/dis-2025-annual-report_en.pdf)
-- d'Amico International Shipping S.A. Investor Relations ... : Dec 31, 2025 · d'Amico International Shipping S.A. is an international marine transportation company operating in the product tanker sector. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figu (https://financialfilings.com/companies/damico/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

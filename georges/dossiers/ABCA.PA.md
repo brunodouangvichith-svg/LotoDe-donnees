@@ -1,6 +1,6 @@
 # ABC arbitrage SA (ABCA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 119
 - Devise : EUR
-- Capitalisation : 364,918,112
-- PER (12 mois) : 10.781817
-- PER (prévu) : 9.584612
-- Cours / valeur comptable : 1.869483
+- Capitalisation : 367,379,616
+- PER (12 mois) : 10.854545
+- PER (prévu) : 9.649263
+- Cours / valeur comptable : 1.8820933
 - Marge nette : 44.8%
 - Marge opérationnelle : 44.3%
 - ROE : 18.4%
@@ -53,19 +53,19 @@ Prochaine publication de résultats : 2027-03-23
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- ABC Arbitrage — Wikipédia : La société ABC Arbitrage, créée en mars 1995, vend ses conseils dans le domaine boursier aux investisseurs institutionnels. Depuis 1997, elle gère ses fonds propres sur les marchés financiers européens et américains. (https://fr.wikipedia.org/wiki/ABC_Arbitrage)
-- ABC Arbitrage SA, ABCA:PAR profile - FT.com : 2 days ago · ABC Arbitrage SA (ABCA:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ABCA:PAR)
-- Abc Arbitrage : secteur d’activité, comparables et ...» Chiffres clés  ABC arbitrageABC Arbitrage — WikipédiaAbc Arbitra : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ABCAp)
-- » Chiffres clés  ABC arbitrage : Les titres de la société ABC arbitrage sont négociables sur le compartiment B d'Euronext Paris. Ces titres sont inscrits par défaut au porteur, sur le compte de l'actionnaire. (https://www.abc-arbitrage.com/fr/chiffres-cles/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- ABC arbitrage : Résultats annuels 2025 : March 24, 2026 - Perspectives – Avec 2025, ABC arbitrage cumule 31 années consécutives avec un ROE moyen supérieur à 15%. 
+- ABC arbitrage: Prévisions et Estimations des Analystes  ABCA  Zonebourse : Chiffre d'affaires ^ 1 · - · 39,3 · 51,2 · 59,7 · 95,94 · 85,67 · 94,84 · ABC arbitrage : Retrouvez le Compte de Résultat Prévisionnel, Bilan… 
+- » Informations financières  ABC arbitrage : 2025: Rapport Financier Annuel 2025Le 21 avril 2026 Consulter · Présentation des résultats annuels 2021Le 22 mars 2022 Consulter 
+- ABC ARBITRAGE FR0004040608 · ABCA · Euronext Paris · Capitalisation 344 M€ · : September 22, 2026 - 23/03/2027  Résultats annuels 2026  rythme d'activité du début 2027 · début juin 2027 

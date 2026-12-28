@@ -1,6 +1,6 @@
 # GPI S.p.A. (GPI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 6,803
 - Devise : EUR
-- Capitalisation : 421,772,512
-- PER (12 mois) : 25.614037
-- PER (prévu) : 14.122109
-- Cours / valeur comptable : 1.433903
+- Capitalisation : 435,061,248
+- PER (12 mois) : 26.421053
+- PER (prévu) : 14.567052
+- Cours / valeur comptable : 1.4790808
 - Marge nette : 3.0%
 - Marge opérationnelle : 9.0%
 - ROE : 5.2%
@@ -71,7 +71,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci e relazioni - GPI : Dec 9, 2026 · GPI - Bilanci e relazioni: visita il sito e scopri tutti i documenti. (https://www.gpigroup.com/investors/reports/)
-- GPI S.p.A. (GPI.MI) - Aperçu financier - CompaniesMarketCap.com : GPI S.p.A. Aperçu : historique annuel et trimestriel issu des rapports de l'entreprise. (https://companiesmarketcap.com/fr/gpi-spa/apercu/)
-- GPI SpA (GPI.MI) Annual Report, Segments & Filings : Dec 7, 2026 · GPI SpA (GPI.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/gpi-mi/annual-report/)
-- GPI S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 30, 2026 · Le chiffre d'affaires s'est établi à 546,18 millions d'euros, comparativement aux 510,34 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/gpi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51deda8df724)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

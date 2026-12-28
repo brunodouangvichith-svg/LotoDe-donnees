@@ -1,6 +1,6 @@
 # Amoéba S.A. (ALMIB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 23
 - Devise : EUR
-- Capitalisation : 47,547,336
-- PER (prévu) : 36.600002
-- Cours / valeur comptable : -4.357143
+- Capitalisation : 45,079,032
+- PER (prévu) : 34.7
+- Cours / valeur comptable : -4.1309524
 - Marge nette : 0.0%
 - Marge opérationnelle : -1120.0%
 - Liquidité générale : 1.865
@@ -67,7 +67,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Amoeba : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Amoeba : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/amoeba-FR0011051598-comptes.html)
-- Chiffre d'affaires et résultat Amoeba, comptes détaillés ... : Consultez les comptes détaillés de la société Amoeba. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/amoeba-FR0011051598,FR.html)
-- Société AMOEBA (523877215) : Chiffre d'affaires, statuts ... : AMOEBA à CHASSIEU (69680) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/amoeba-523877215)
-- Amoéba S.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Amoéba S.A. de 2016 à 2025 Amoéba S.A. ALMIB.PA 10454 Rang €32.99 M Capitalisation boursière 🇫🇷 France Pays 0,26 € Prix de l'action -6.75% Changement (1 jour) -73.67% Changement (1 an) 🧬 Biotechnologie Catégories Capitalisation bours (https://companiesmarketcap.com/fr/amoeba-sa/rapports-annuels/)
+- recherche indisponible (No results found.)

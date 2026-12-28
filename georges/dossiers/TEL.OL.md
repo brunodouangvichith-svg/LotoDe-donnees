@@ -1,6 +1,6 @@
 # Telenor ASA (TEL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 9,819
 - Devise : NOK
-- Capitalisation : 188,988,489,728
-- PER (12 mois) : 8.249557
-- PER (prévu) : 15.190733
-- Cours / valeur comptable : 2.6634846
+- Capitalisation : 188,853,010,432
+- PER (12 mois) : 8.243643
+- PER (prévu) : 15.179843
+- Cours / valeur comptable : 2.661575
 - Marge nette : 25.0%
 - Marge opérationnelle : 23.7%
 - ROE : 32.9%
@@ -82,7 +82,4 @@ Prochaine publication de résultats : 2027-02-03
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - Telenor Group : Telenor’s Annual Report for 2025 covers financial statements, sustainability reporting, an overview of 2025 performance and the company’s strategy. (https://www.telenor.com/investors/reports-and-information/annual/annual-report-2025/)
-- Reports and information - Telenor Group : Here you will find an overview of Telenor’s financial reporting, key figures and useful information. (https://www.telenor.com/investors/reports-and-information/)
-- Telenor ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Telenor ASA is an international telecommunications company providing a comprehensive suite of communication services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from (https://financialfilings.com/companies/telenor-asa/)
-- Key figures - Telenor Group : Key figures from the most recent quarter for Telenor Group. (https://www.telenor.com/investors/company-overview/key-figures/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

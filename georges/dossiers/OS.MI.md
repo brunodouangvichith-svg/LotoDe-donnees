@@ -1,6 +1,6 @@
 # Officina Stellare S.p.A. (OS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Aerospace & Defense
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 885,478,720
-- PER (prévu) : 78.92611
-- Cours / valeur comptable : 30.256104
+- Capitalisation : 875,020,352
+- PER (prévu) : 77.99391
+- Cours / valeur comptable : 29.89875
 - Marge nette : -8.6%
 - Marge opérationnelle : -6.7%
 - ROE : -4.3%
@@ -62,14 +62,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Officina Stellare  Space, Aerospace, Defense & Security : Space Officina Stellare designs, manufactures, and delivers integrated, complex opto-electronic systems to accelerate knowledge, enhance defense, and secure communication on Earth. (https://www.officinastellare.com/)
-- Officina Stellare S.p.A. Stock (OS) - Quote Borsa Italiana ... : Oct 7, 2015 · Officina Stellare SpA is an Italy-based company specialized in the design and production of optical and aerospace instrumentation for ground and space-based applications. (https://www.marketscreener.com/quote/stock/OFFICINA-STELLARE-S-P-A-60546422/)
-- Officina Stellare S.p.A. Company & People  OS  Barron's : 4 days ago · About Officina Stellare S.p.A. Officina Stellare SpA engages in the designing, manufacturing and delivering opto electronic systems. (https://www.barrons.com/market-data/stocks/os/company-people?countrycode=it)
-- Officina Stellare SpA, OS:MIL profile - FT.com : 3 days ago · Officina Stellare SpA (OS:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OS:MIL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Report Finanziari - Officina Stellare : Jun 30, 2026 · Report finanziari di Officina Stellare S.p.A.: bilanci d'esercizio e consolidati, relazioni semestrali e documenti periodici in PDF. (https://www.officinastellare.com/investors/report-finanziari/)
-- Archivio Report Finanziari - Officina Stellare : Archivio dei report finanziari di Officina Stellare S.p.A. dal 2018 al 2023: bilanci, relazioni semestrali e documenti periodici in PDF. (https://www.officinastellare.com/investors/report-finanziari/archivio-report-finanziari/)
-- Officina Stellare 2026 filings — annual reports & disclosures : All 150 regulatory filings released by Officina Stellare in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/officina-stellare/2026/)
-- OFFICINA STELLARE S.P.A. (03546780242) - Bilancio, Fatturato ... : OFFICINA STELLARE S.P.A. (Sarcedo, VI) - Fatturato € 13,63 Mln nel 2025 (Utile € 1,50 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/officina_stellare_spa_vi_03546780242)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

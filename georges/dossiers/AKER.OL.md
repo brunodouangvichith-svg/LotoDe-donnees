@@ -1,6 +1,6 @@
 # Aker ASA (AKER.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 2,799
 - Devise : NOK
-- Capitalisation : 75,474,124,800
-- PER (12 mois) : 2.6813755
-- PER (prévu) : 38.70476
-- Cours / valeur comptable : 1.1155629
+- Capitalisation : 75,919,835,136
+- PER (12 mois) : 2.6972103
+- PER (prévu) : 38.933334
+- Cours / valeur comptable : 1.1221509
 - Marge nette : 69.3%
 - Marge opérationnelle : 68.2%
 - ROE : 45.1%
@@ -73,14 +73,11 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Recherche web : secteur et parts de marché
 
-- Aker ASA - Wikipedia : Aker ASA is a Norwegian industrial investment company with ownership interests concentrated in oil and gas, renewable energy and green technologies, industrial software, seafood and marine biotechnology sectors. The company is listed on Oslo Stock Ex (https://en.wikipedia.org/wiki/Aker_ASA)
-- Aker ASA : Performances sectorielles - Pétrole - exploration ... : Dec 17, 2026 · Comparaison sectorielle Aker ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles AKER: (https://www.zonebourse.com/cours/action/AKER-ASA-1413076/secteur/)
-- Aker ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Aker ASA Pétrole - exploration / production - maritime (Energie) - Performances sectorielles AKER: (https://www.zonebourse.com/cours/action/AKER-ASA-1413076/secteur-notations/)
-- Aker ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Aker ASA key competitors and market peers. (https://www.globaldata.com/company-profile/aker-asa/competitors/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- 20 Annual 25 Report - akerasa.com : Aker ASA’s overall objective is to create value for shareholders through an attractive total return in the form of dividend payments and growth in share value over time. (https://www.akerasa.com/~/media/Files/A/aker-corp/results-and-presentations/Aker+ASA+Annual+Report+2025.pdf)
-- Aker ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏙 Conglomérats Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/aker-asa/rapports-annuels/)
-- Reports & Presentations – Aker ASA : Access Aker ASA's financial reports and presentations for detailed insights into the company's performance and strategic initiatives. (https://aker-corp.dev.cd.invdcloud-is.co.uk/investors/report-and-presentations?page=/en/report/aker-asa-reports-third-quarter-results-2026)
-- Aker ASA : Combining industrial expertise with global megatrends, Aker invests in market-leading companies with growth potential. Proven track record and positioned for continued growth. (https://www.akerasa.com/)
+- Aker BP ASA (FRA ARC) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Aker BP ASA est de 10.7 Mrd (EUR), en diminution de -12.61%. 
+- Action Aker (AKER) → analyse boursière, avis, ratios et dividendes  Les Investisseurs Heureux : February 23, 2026 - Chiffre d’affaires; 2020: 3 711; 2021: 5 678; 2022: 9 660; 2023: 5 804; 2024: 12 217; 20-21: +53,0%; 21-22: +70,1%; 22-23: -39,9%; 23-24: +110,5% 
+- OL:AKER Financials  Aker - Investing.com : Earnings: 327.42 / -- · Revenue / Forecast · 27.97B / -- · EPS Revisions · Access OL:AKER financials, view the annual report and financial statements… 
+- Transcription de l’alerte résultats : Aker Solutions au T4 2025 enregistre un chiffre d’affaires record, l’action s’envo : February 6, 2026 - …de la société, déclarant : "Depuis 2020, notre chiffre d’affaires est passé d’environ 20 milliards NOK à plus de 60 milliards NOK." 

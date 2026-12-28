@@ -1,6 +1,6 @@
 # MPC Energy Solutions N.V. (MPCES.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : secteur et parts de marché
 
-- MPC Energy Solutions NV Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à MPC Energy Solutions NV car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu... (https://fr.investing.com/pro/OB:MPCES/explorer/marketcap)
-- Reports & Presentations - MPC Energy Solutions : Nov 5, 2026 · Financial Reports and Presentations Find MPC Energy Solutions current releases (https://www.mpc-energysolutions.com/investors/reports-presentations)
-- MPC Energy Solutions : We are a global provider of sustainable energy and primarily focus on low-carbon energy infrastructure. (https://www.mpc-energysolutions.com/)
-- MPC Energy Solutions N.V. : Comparaison Sectorielle (Services ... : Comparaison sectorielle MPC Energy Solutions N.V. Services d'électricité alternative (Services aux collectivités) - Performances sectorielles MPCES: (https://www.zonebourse.com/cours/action/MPC-ENERGY-SOLUTIONS-N-V-118010472/secteur-revisions/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Reports & Presentations - MPC Energy Solutions : Nov 5, 2026 · Financial Reports and Presentations Find MPC Energy Solutions current releases (https://www.mpc-energysolutions.com/investors/reports-presentations)
-- MPC Energy Solutions N.V. 2026 filings — annual reports ... : All 73 regulatory filings released by MPC Energy Solutions N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mpc-energy-solutions-nv/2026/)
-- MPC Energy Solutions N.V. 2025 filings — annual reports ... : All 55 regulatory filings released by MPC Energy Solutions N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mpc-energy-solutions-nv/2025/)
-- MPC Energy Solutions NV (MPCES) Chiffre d'affaires : Dec 26, 2024 · Le maximum en termes de chiffre d'affaires pour MPC Energy Solutions sur les 5 dernières années a été atteint en septembre 2024 à 117,3 millions. La performance de MPC Energy... (https://fr.investing.com/pro/OB:MPCES/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

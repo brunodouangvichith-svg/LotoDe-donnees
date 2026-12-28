@@ -1,6 +1,6 @@
 # Theon International Plc (THEON.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Cyprus
 - Effectif : 767
 - Devise : EUR
-- Capitalisation : 3,460,583,168
-- PER (12 mois) : 26.86747
-- PER (prévu) : 25.340908
-- Cours / valeur comptable : 7.223842
+- Capitalisation : 3,454,375,936
+- PER (12 mois) : 26.819279
+- PER (prévu) : 25.295454
+- Cours / valeur comptable : 7.2108846
 - Marge nette : 27.0%
 - Marge opérationnelle : 24.4%
 - ROE : 32.5%
@@ -20,7 +20,7 @@
 - Liquidité générale : 3.103
 - Rendement du dividende (%) : 0.7
 - Bêta : 1.07
-- Plus haut 52 sem. : 44.62
+- Plus haut 52 sem. : 44.66
 - Plus bas 52 sem. : 24.84
 
 ## Activité (Yahoo Finance)
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-04-19
 
 ## Recherche web : secteur et parts de marché
 
-- Theon International Plc (TNIPF) Stock Competitors & Similar ...Theon International Plc (THEON) Comparaison des Concurren : Theon International Plc (TNIPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sep 17, 2026 · Theon International Plc (THEON) comparaison des indicateurs - co (https://seekingalpha.com/symbol/TNIPF/peers/comparison)
-- Theon International Plc (THEON) Comparaison des Concurrents ... : Sep 17, 2026 · Theon International Plc (THEON) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/theon-THEON/concurrents)
-- Theon International Plc : Comparaison Sectorielle de la ... : Sep 14, 2026 · Comparaison sectorielle Theon International Plc Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles THEON:AMS (https://www.zonebourse.com/cours/action/THEON-INTERNATIONAL-PLC-164990265/secteur-valorisation/)
-- Secteur Theon International Plc - Zonebourse.com : Oct 7, 2026 · Comparaison sectorielle Theon International Plc Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles THEON:AMS (https://www.zonebourse.com/cours/action/THEON-INTERNATIONAL-PLC-164990265/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - theon.com : May 12, 2026 · Press Release THEON Announces Q3 2026 / 9M 2026 Trading Update Download November 9, 2026 (https://theon.com/en/investors/financial-overview/reports-presentations)
-- Theon International : comptes, chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Theon International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/theon-internat-CY0200751713-comptes.html)
-- THEON Publication of 2025 Annual Report & Corporate Updates : 20 April 2026 – Theon International Plc (THEON) is pleased to publish its 2025 Annual Report in respect of the 12 months ended 31 December 2025. To access the report, click here. (https://theon.com/en/news/2026/theon-publication-of-2025-annual-report-corporate-updates)
-- Theon International Income Statement - Investing.com : Analyze the Theon International Plc income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/theon-international-as-income-statement)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

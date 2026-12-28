@@ -1,6 +1,6 @@
 # Nusco S.p.A. (NUS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 322
 - Devise : EUR
-- Capitalisation : 14,206,496
-- PER (12 mois) : 10.55
-- Cours / valeur comptable : 0.2613003
+- Capitalisation : 13,937,179
+- PER (12 mois) : 10.35
+- Cours / valeur comptable : 0.25634676
 - Marge nette : 1.5%
 - Marge opérationnelle : 4.7%
 - ROE : 1.7%
@@ -70,7 +70,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Financial highlights  Investor  Nusco S.p.A. : I principali dati economici, patrimoniali e gli indicatori del Gruppo Nusco dal 2019 al 2023, in migliaia di euro. (https://nuscospa.com/investor/financial-highlights/)
-- Comunicati stampa  Investor  Nusco S.p.A. : Nov 24, 2026 · Il CdA di Nusco S.p.A. approva la proposta di aumento di capitale riservato fino a euro 3 milioni a euro 1,35 per azione, con un premio del 214% sulla media di mercato a 90 giorni (https://nuscospa.com/investor/comunicati/)
-- Nusco Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Nusco investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/nusco/)
-- Nusco (BIT NUS) : résultats, chiffre d'affaires et PER : Consultez les données financières de Nusco (BIT NUS, IT0005453110) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/nus-nusco/finances)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

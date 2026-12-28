@@ -1,6 +1,6 @@
 # Bevest ASA (BINT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 3,208
 - Devise : NOK
-- Capitalisation : 2,002,275,072
-- Cours / valeur comptable : 0.10394564
+- Capitalisation : 1,981,633,152
+- Cours / valeur comptable : 0.10287405
 - Marge nette : -3.2%
 - Marge opérationnelle : 2.8%
 - ROE : -4.5%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Bevest ASA, BINT:OSL profile - FT.com - Financial Times : 4 days ago · Bevest ASA (BINT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BINT:OSL)
-- Bevest ASA (OSL:BINT) Company Profile & Description : 3 days ago · Bevest ASA operates as an investment firm, primarily investing in companies within industrial production, seafood, and property sectors. (https://stockanalysis.com/quote/osl/BINT/company/)
-- Bevest ASA (OSL:BINT) Statistics & Valuation Metrics : 5 days ago · Detailed statistics for Bevest ASA (OSL:BINT) stock, including valuation metrics, financial numbers, share information and more. (https://stockanalysis.com/quote/osl/BINT/statistics/)
-- Bevest ASA : Performances sectorielles - Développement de l ... : Jun 26, 2026 · Comparaison sectorielle Bevest ASA Développement de l'immobilier de bureau (Immobilier) - Performances sectorielles BINT: (https://www.zonebourse.com/cours/action/BEVEST-ASA-6368884/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - ir.bevest.com : Creating value for society and owners BEVEST is a committed and responsible owner with a long-term perspective. We invest in companies operating in the industrial manufacturing, seafood and real estate sectors. (https://ir.bevest.com/reports-and-presentations)
-- Bevest ASA (OSL:BINT) Revenue - Stock Analysis : Dec 4, 2026 · Current and historical revenue information for Bevest ASA (OSL:BINT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BINT/revenue/)
-- Bevest ASA (BINT) Chiffre d'affaires - Investing.com : La performance de Bevest en termes de chiffre d'affaires a baissé en 2023 (9,712 milliards, -10,4%) et 2024 (9,353 milliards, -3,7%) et a augmenté en 2022 (10,844 milliards, +41,2%). (https://fr.investing.com/pro/OB:BINT/explorer/total_rev)
-- Bevest ASA (OSL:BINT) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Bevest ASA (OSL:BINT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BINT/financials/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

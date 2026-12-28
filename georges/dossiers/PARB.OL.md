@@ -1,6 +1,6 @@
 # Pareto Bank ASA (PARB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 68
 - Devise : NOK
-- Capitalisation : 3,839,121,152
-- PER (12 mois) : 18.315018
-- PER (prévu) : 9.764118
-- Cours / valeur comptable : 0.73321307
+- Capitalisation : 3,835,282,176
+- PER (12 mois) : 18.296703
+- PER (prévu) : 9.7543545
+- Cours / valeur comptable : 0.7324799
 - Marge nette : 47.9%
 - Marge opérationnelle : 60.7%
 - ROE : 4.8%
@@ -60,14 +60,8 @@ Prochaine publication de résultats : 2027-01-28
 
 ## Recherche web : secteur et parts de marché
 
-- Pareto Bank ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Pareto Bank ASA Banques - Autres (Services Financiers) - Performances sectorielles PARB: (https://www.zonebourse.com/cours/action/PARETO-BANK-ASA-27783216/secteur-notations/)
-- Pareto Bank ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Pareto Bank ASA Banques - Autres (Services Financiers) - Performances sectorielles PARB: (https://www.zonebourse.com/cours/action/PARETO-BANK-ASA-27783216/secteur-finances/)
-- Compare Pareto Bank ASA (8PB) vs. Competitors - TipRanks : Find Pareto Bank ASA Stock competitors. Compare other Stocks that are similar to 8PB in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:8pb/similar-stocks)
-- Pareto Bank ASA, 8PB:DUS profile - FT.com - Financial Times : 3 days ago · Pareto Bank ASA is a Norway-based bank that focuses on medium-sized Norwegian enterprises. The Bank offers financing primarily to medium-sized corporate customers within three business areas: real estate financing, corporate financing an (https://markets.ft.com/data/equities/tearsheet/profile?s=8PB:DUS)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Pareto Bank  Publications : For bedrifter som vil skape noe, finnes det en bank som vil det samme. (https://paretobank.no/ir/publikasjoner)
-- Reports  Pareto : Annual reports and statement according to the Transparency Act STATEMENT ACCORDING TO THE TRANSPARENCY ACT - JUNE 2026 (NORWEGIAN) Pareto annual report 2025 Pareto annual report 2024 (https://www.pareto.no/en/reports)
-- Pareto Bank  Investor Relations : Financial Results Q3 2026 Pareto Bank’s profits after tax for the third quarter of 2026 were NOK 27.7 mill., corresponding to a ROE after tax of 1.2 %. (https://paretobank.no/ir)
-- Pareto Bank Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Pareto Bank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/pareto-bank/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

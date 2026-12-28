@@ -1,6 +1,6 @@
 # Cambi ASA (CAMBI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 185
 - Devise : NOK
-- Capitalisation : 3,936,632,064
-- PER (12 mois) : 82.0
-- PER (prévu) : 19.857927
-- Cours / valeur comptable : 8.468159
+- Capitalisation : 3,968,637,184
+- PER (12 mois) : 82.666664
+- PER (prévu) : 20.019373
+- Cours / valeur comptable : 8.537005
 - Marge nette : 5.5%
 - Marge opérationnelle : 11.2%
 - ROE : 10.6%
@@ -74,14 +74,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Cambi ASA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Cambi ASA (3W7). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/CAMBI-ASA-122370008/finances-segments/)
-- Segments d'Activités Cambi ASA - Zonebourse.com : Comprendre l'activité et la répartition du chiffre d'affaires de Cambi ASA (CAMBI). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/CAMBI-ASA-118683105/finances-segments/)
-- Results and reports - Cambi : Third-quarter results Recording of Cambi ASA's third-quarter 2022 results presentation from CambiTHP on Vimeo (https://www.investors.cambi.com/results-and-reports)
-- Cambi ASA Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Cambi ASA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/OB:CAMBI/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results and reports - Cambi : Fourth-quarter and full-year results Recording of Cambi ASA's fourth-quarter 2022 results presentation from CambiTHP on Vimeo (https://www.investors.cambi.com/results-and-reports)
-- Annual Report 2025 - investors.cambi.com : The Board of Directors has reviewed Cambi ASA’s outlook, financial plans, and key risk factors and considers the company to be well positioned to meet its obligations. (https://www.investors.cambi.com/hubfs/Investors/IR-results-and-reports/cambi-asa-annual-report-2025.pdf)
-- Cambi ASA 2026 filings — annual reports & disclosures : All 74 regulatory filings released by Cambi ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cambi-asa/2026/)
-- Cambi ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Cambi ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/cambi-asa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

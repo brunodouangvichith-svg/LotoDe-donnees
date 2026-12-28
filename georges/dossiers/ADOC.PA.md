@@ -1,6 +1,6 @@
 # Adocia SA (ADOC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 80
 - Devise : EUR
-- Capitalisation : 72,172,088
-- PER (prévu) : -0.4273558
-- Cours / valeur comptable : -13.336244
+- Capitalisation : 71,935,768
+- PER (prévu) : -0.4259565
+- Cours / valeur comptable : -13.292576
 - Marge nette : 0.0%
 - Marge opérationnelle : -495.5%
 - Liquidité générale : 0.884
@@ -63,14 +63,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de ADOCIA SA - Fourni-Labo : Concurrents potentiels de ADOCIA SA Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ADOCIA SA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.fourni-labo.fr/entreprise/adocia-sa-500046825/concurrents)
-- Adocia SA, ADOC:PAR profile - FT.com - Financial Times : 2 days ago · Adocia SA (ADOC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ADOC:PAR)
-- Adocia: Shareholders Board Members Managers and Company ... : 3 days ago · Adocia is a biotechnology company specializing in the discovery and development of therapeutic solutions in the field of metabolic diseases, primarily diabetes and obesity. (https://www.marketscreener.com/quote/stock/ADOCIA-9894600/company/)
-- Adocia: Objectif de Cours et Consensus des Analystes  ADOC ... : 2 days ago · Adocia: Evolution du consensus et de l'objectif de cours des analystes Action Adocia  ADOC  FR0011184241  Euronext Paris (https://www.zonebourse.com/cours/action/ADOCIA-9894600/consensus/)
+- Adocia : cours de l'action et cotation en bourse en direct  ABC Bourse : Ses concurrents indirects sont les sociétés développant des traitements métaboliques, notamment Novo Nordisk, Eli Lilly, Sanofi et les… 
+- Acheter des actions Adocia (EPA: ADOC) → Comment investir ? : Même si l’action Adocia semble particulièrement bien placée sur le secteur de la biotechnologies et biopharmaceutiques et notamment en ce… 
+- Adocia (Médicaments bio-thérapeutiques) : Comparaisons des Dividendes & Rendements :   REMEGEN CO., LTD. Comparaison sectorielle Adocia Médicaments bio-thérapeutiques (Santé) - Performances sectorielles ADOC:EPA 
+- Adocia : chiffres clés, résultats et profil de la société  ABC Bourse : Adocia est basée à Lyon et vise surtout les marchés mondiaux du diabète et de l’obésité, avec une présence opérationnelle et des partenariats notamment en Chine. 
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Adocia : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Adocia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/adocia-FR0011184241-comptes.html)
-- ADOCIA annonce ses résultats annuels 2025 et fait le point ... : ADOCIA annonce ses résultats annuels 2025 et fait le point sur ses activités et sa situation financière Article précédent ADOCIA et Vester Finance signent une convention d’avance en compte courant d’actionnaire permettant à ADOCIA d’étendre son horiz (https://www.adocia.com/fr/medias-publications/adocia-annonce-ses-resultats-annuels-2025-et-fait-le-point-sur-ses-activites-et-sa-situation-financiere/)
-- Société ADOCIA (487647737) : Chiffre d'affaires, statuts ... : ADOCIA à LYON (69003) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/adocia-487647737)
-- ADOCIA annonce ses résultats annuels 2025 et fait le point ... : En 2025, Adocia a continué à développer son portefeuille d'actifs cliniques et précliniques tout en réalisant des progrès significatifs sur l'ensemble de ses principales plateformes technologiques. (http://www.aortc.com/composants/uploads/2026/04/ADOCIA-CP-RESULTATS-FINANCIERS-ANNUELS-2025.pdf)
+- recherche indisponible (No results found.)
