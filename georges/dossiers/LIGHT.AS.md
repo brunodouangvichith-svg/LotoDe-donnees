@@ -1,6 +1,6 @@
 # Signify N.V. (LIGHT.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 24,961
 - Devise : EUR
-- Capitalisation : 1,747,474,304
-- PER (12 mois) : 10.45
-- PER (prévu) : 8.3765135
-- Cours / valeur comptable : 0.6467156
+- Capitalisation : 1,728,796,800
+- PER (12 mois) : 10.543478
+- PER (prévu) : 8.330709
+- Cours / valeur comptable : 0.64317924
 - Marge nette : 3.1%
 - Marge opérationnelle : 7.1%
 - ROE : 6.2%
@@ -79,13 +79,13 @@ Prochaine publication de résultats : 2027-02-05
 ## Recherche web : secteur et parts de marché
 
 - Signify NV (LIGHT) Comparaison des Concurrents Déclarés ... : Signify NV (LIGHT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/signify-nv-LIGHT/concurrents)
-- Top Signify Competitors & Alternatives 2026 - Gartner : Check out real reviews verified by Gartner to see how Signify compares to its competitors and find the best software or service for your organization. (https://www.gartner.com/reviews/market/indoor-location-application-platforms/vendor/signify-philips/alternatives)
+- Signify NV (LIGHT) Publicly Disclosed Competitors ... - ADVFN : Signify NV (LIGHT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/LIGHT/competitors)
 - Signify N.V. (G14) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of Signify N.V. (G14). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/G14/competition)
 - Top Signify Competitors and Alternatives  Craft.co : Signify's main competitors include HELLA, ams OSRAM, Acuity and Enomoto. Compare Signify to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/signify/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Signify : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Signify : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/signify-nv-NL0011821392-comptes.html)
-- Signify affiche un chiffre d'affaires de 5,8 milliards d ... : Jan 30, 2026 · Le spécialiste mondial de l'éclairage Signify a publié ses résultats annuels 2025 marqués par une performance mixte face à la réduction de la demande et aux pressions tarifaires. (https://www.ideal-investisseur.fr/actions-b/signify-affiche-un-chiffre-daffaires-de-58-milliards-deuros-en-2025-avec-une-profitabilit-oprationnelle-de-89/13158.html)
-- Signify - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💡 Fabricants d'éclairage LED 🏭 Fabrication Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Rapports annuels Plus (https://companiesmarketcap.com/fr/signify/rapports-annuels/)
-- Résultats entreprise SIGNIFY, chiffre d'affaires (CA) et ... : Consultez les données financières de SIGNIFY LIGHT Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rALIGHT/)
+- Signify's fourth quarter and full-year results 2025  Signify : Jan 30, 2026 · “Signify's performance in 2025 highlighted the resilience of our business as we responded to reduced demand, the ripple effect of tariffs, and price pressure in our trade channels. In this context, our full-year results were mixed. Our (https://www.signify.com/global/our-company/news/press-releases/2026/20260130-signify-fourth-quarter-and-full-year-results-2025)
+- Press Release - assets.signify.com : Feb 24, 2026 · Eindhoven, The Netherlands - Signify (Euronext: LIGHT), the world leader in light, today published its 2025 Annual Report, containing the company's financial and sustainability statements. (https://www.assets.signify.com/is/content/Signify/Assets/signify/global/news/2026/20260224-signify-publishes-annual-report-2025.pdf)
+- Quarterly results  Signify Company Website : Signify has adapted its segment reporting as of the second quarter of 2024. Please view the document for the explanation of the changes and the effects to financial reporting. (https://www.signify.com/global/our-company/investors/financial-reports/quarterly-results)

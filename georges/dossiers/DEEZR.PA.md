@@ -1,6 +1,6 @@
 # Deezer S.A. (DEEZR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 537
 - Devise : EUR
-- Capitalisation : 136,232,240
-- PER (12 mois) : 6.8437505
-- PER (prévu) : 13.720085
-- Cours / valeur comptable : -0.600329
+- Capitalisation : 143,074,944
+- PER (12 mois) : 7.1875
+- PER (prévu) : 14.409222
+- Cours / valeur comptable : -0.63048244
 - Marge nette : 4.3%
 - Marge opérationnelle : 2.7%
 - Liquidité générale : 0.433
@@ -68,10 +68,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Statistiques Deezer : le champion français face à Spotify : May 28, 2026 · Plusieurs études sectorielles estiment sa part de marché française autour de 25 %, soit nettement plus que sa part mondiale, à comparer à un peu plus de 50 % pour Spotify et à une position plus modeste pour Apple Music et YouTube Music (https://chansonminute.fr/blog/deezer-statistiques/)
-- Concurrents de deezer.com - Top sites comme deezer.com ... : Les 10 sites les plus performants comme deezer.com en novembre 2026 sont classés par leur affinité avec deezer.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/deezer.com/competitors/)
-- Comparatif 2025 des parts de marché Spotify Apple Music ... : Apr 16, 2026 · Où en sont réellement les parts de marché de Spotify, Apple Music et Deezer en 2025 pour les labels indépendants français ? Dans ce dossier, décryptage des dernières tendances, chiffres clés et stratégies gagnantes du streaming musical (https://www.playfm.fr/comparatif-2025-parts-marche-spotify-apple-music-deezer-labels-independants-francais.html)
-- Top 5 des concurrents de deezer.com et de ses alternatives : Découvrez la liste complète des concurrents de deezer.com et ses alternatives. Analysez gratuitement des sites web comme deezer.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs de  (https://fr.semrush.com/website/deezer.com/competitors/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

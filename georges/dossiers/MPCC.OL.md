@@ -1,6 +1,6 @@
 # MPC Container Ships ASA (MPCC.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 40
 - Devise : NOK
-- Capitalisation : 11,103,599,616
-- PER (12 mois) : 5.327869
-- PER (prévu) : 7.147695
-- Cours / valeur comptable : 1.0388615
+- Capitalisation : 11,254,900,736
+- PER (12 mois) : 5.4004683
+- PER (prévu) : 7.2450924
+- Cours / valeur comptable : 1.0530175
 - Marge nette : 42.3%
 - Marge opérationnelle : 37.7%
 - ROE : 19.6%
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Recherche web : secteur et parts de marché
 
-- MPC Container Ships ASA: Financial Data Forecasts Estimates ... : 3 days ago · MPC Container Ships ASA: Forcasts, revenue, earnings, analysts expectations, ratios for MPC Container Ships ASA Stock  MPCC  NO0010791353 (https://www.marketscreener.com/quote/stock/MPC-CONTAINER-SHIPS-ASA-40531046/finances/)
-- MPC Container Ships ASA (OSL:MPCC) Stock Price, Chart & NewsMPC Container Ships ASA : Comparaison sectorielle par ...Sec : Dec 18, 2026 · Get the latest MPC Container Ships ASA (OSL:MPCC) stock price quote with financials, statistics, dividends, charts, historical data and more. Comparaison sectorielle MPC Container Ships ASA Fret en haute mer (Valeurs industrielles) - P (https://stockanalysis.com/quote/osl/MPCC/)
-- MPC Container Ships ASA : Comparaison sectorielle par ... : Comparaison sectorielle MPC Container Ships ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles MPCC: (https://www.zonebourse.com/cours/action/MPC-CONTAINER-SHIPS-ASA-40531046/secteur-notations/)
+- Home – MPC Container Ships ASA : Nov 25, 2026 · MPC Container Ships is a leading owner of small and mid-size container vessels, the ships that connect regional ports to the global trade network. Our fleet is chartered on fixed-rate contracts to the world’s leading liner companies. (https://www.mpc-container.com/)
+- MPC Container Ships ASA (MPZZF) Stock Competitors & Similar ...Secteur MPC Container Ships ASA OTC MarketsMPC Container  : MPC Container Ships ASA (MPZZF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle MPC Container Ships ASA Fret en haute mer (Valeurs indu (https://seekingalpha.com/symbol/MPZZF/peers/comparison)
 - Secteur MPC Container Ships ASA OTC Markets : Comparaison sectorielle MPC Container Ships ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles MPZZF: (https://www.zonebourse.com/cours/action/MPC-CONTAINER-SHIPS-ASA-120796933/secteur/)
+- MPC Container Ships ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle MPC Container Ships ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles MPCCO:STO (https://www.zonebourse.com/cours/action/MPC-CONTAINER-SHIPS-ASA-61747327/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Investors – MPC Container Ships ASA : MPC Container Ships is a leading container tonnage provider focusing on small to mid-size container ships. Our main activity is to own and operate a portfolio of container ships serving intra-regional trade lanes on fixed-rate charters. (https://www.mpc-container.com/investors/)
-- MPCC - MPC Container Ships ASA Financials  Morningstar : 5 days ago · Review quarterly and annual revenue, net income, and cash flow for MPC Container Ships ASA (MPCC:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/mpcc/financials)
-- MPC Container Ships ASA (OSL:MPCC) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for MPC Container Ships ASA (OSL:MPCC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MPCC/revenue/)
-- MPCC.NO  MPC Container Ships ASA Financial Statements - WSJ : MPC Container Ships ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View MPCC.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/MPCC/financials)
+- MPC Container Ships ASA 2026 filings — annual reports ... : All 62 regulatory filings released by MPC Container Ships ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mpc-container-ships-asa/2026/)
+- MPC Container Income Statement - Investing.com : Explore the detailed MPC Container Ships ASA income statement, offering a comprehensive view of the company’s financial performance. Review essential metrics such as revenue, gross profit,... (https://www.investing.com/equities/mpc-container-income-statement)
+- OL:MPCC Financials  MPC Container Ships ASA - Investing.com : Find the MPC Container financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including... (https://www.investing.com/equities/mpc-container-financial-summary)

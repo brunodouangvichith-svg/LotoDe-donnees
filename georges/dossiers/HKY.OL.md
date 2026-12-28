@@ -1,6 +1,6 @@
 # Havila Kystruten AS (HKY.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -72,13 +72,13 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : secteur et parts de marché
 
 - Havila Kystruten - Wikipedia : Havila Kystruten AS (known as Havila Voyages internationally) is a Norwegian shipping company that operates 4 out of 11 ships on the coastal route Bergen - Kirkenes -Bergen (commonly known as Hurtigruten). (https://en.wikipedia.org/wiki/Havila_Kystruten)
-- Top Havila Kystruten Alternatives, Competitors - CB Insights : Explore Havila Kystruten's alternatives and competitors. Netgain specializes in digitalizing and automating processes within the technology and management consulting sector. The company offers services that enhance user experiences and streamline bus (https://www.cbinsights.com/company/havila-voyages/alternatives-competitors)
+- Top Havila Kystruten Alternatives, Competitors - CB Insights : Havila Kystruten 's alternatives and competitors See how Havila Kystruten compares to similar products. Havila Kystruten 's top competitors include NORRIQ, Manag-E Nordic, and Viking Line. NORRIQ Unclaimed (https://www.cbinsights.com/company/havila-voyages/alternatives-competitors)
+- Compare Havila Kystruten AS (HKY) vs. Competitors : Find Havila Kystruten AS Stock competitors. Compare other Stocks that are similar to HKY in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:hky/similar-stocks)
 - Havila Kystruten : Performances sectorielles - Transport ... : Comparaison sectorielle Havila Kystruten Transport maritime de passagers (Valeurs industrielles) - Performances sectorielles HKY: (https://www.zonebourse.com/cours/action/HAVILA-KYSTRUTEN-125277845/secteur/)
-- Havila Kystruten : Performances sectorielles - Transport ... : Comparaison sectorielle Havila Kystruten Transport maritime de passagers (Valeurs industrielles) - Performances sectorielles 6FZ0:FRA (https://www.zonebourse.com/cours/action/HAVILA-KYSTRUTEN-126256559/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Financials  Havila Kystruten : With deep roots in maritime operations, transport and tourism, Havila Holding brings sector experience and continuity to the company’s development. Its involvement also provides important context for Havila Kystruten’s ownership, financing structure  (https://investor.havilavoyages.com/financials)
+- Financials  Havila Kystruten : Havila Kystruten's financial hub: reports, financial calendar, EBITDA targets, covering analysts and capital structure, including a MEUR 456 facility. (https://investor.havilavoyages.com/financials)
 - Report Archive  Havila Kystruten : Every Havila Kystruten annual report, quarterly report, investor presentation and trading update since 2022, in one archive, with direct PDF downloads. (https://investor.havilavoyages.com/report-archive)
-- Havila Kystruten AS (OSL:HKY) Revenue - Stock Analysis : 3 days ago · Havila Kystruten AS had revenue of 577.61M NOK in the quarter ending September 30, 2026, a decrease of 10.94%. This brings the company's total for the last twelve months to 1.81B, down 0.48% year-over-year. In the year 2025, Havila Kystr (https://stockanalysis.com/quote/osl/HKY/revenue/)
-- Havila Kystruten AS publie ses résultats pour le troisième ... : Nov 26, 2026 · Havila Kystruten AS a publié ses résultats pour le troisième trimestre et les neuf mois clos le 30 septembre 2026. Au troisième trimestre, le chiffre d’affaires s’est établi à 576.3 ... (https://www.zonebourse.com/actualite-bourse/havila-kystruten-as-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-30-sep-ce7851d9da81f427)
+- Havila Kystruten AS 2026 filings: annual reports & disclosures : All 49 regulatory filings released by Havila Kystruten AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/havila-kystruten-as/2026/)
+- Havila Kystruten AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Havila Kystruten AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/havila-kystruten-as/)

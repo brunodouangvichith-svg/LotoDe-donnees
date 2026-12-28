@@ -1,6 +1,6 @@
 # Kingspan Group plc (KRX.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 27,450
 - Devise : EUR
 - Capitalisation : 16,846,058,496
-- PER (12 mois) : 24.547873
+- PER (12 mois) : 24.679146
 - PER (prévu) : 15.808288
 - Cours / valeur comptable : 3.4931688
 - Marge nette : 7.2%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-02-19
 
 ## Recherche web : secteur et parts de marché
 
-- Kingspan Group Plc Peers & Key Competitors - GlobalData : Discover information and data insights on Kingspan Group Plc's key competitors and market peers. Kingspan Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kingspan-group-plc/competitors/)
+- Kingspan Group plc (KGSPF) Stock Competitors & Similar Stocks ...Top Kingspan Group Competitors and Alternatives  Craft. : Kingspan Group plc (KGSPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Kingspan Group's main competitors include Etex Group, Centrotec, Builders FirstSourc (https://seekingalpha.com/symbol/KGSPF/peers/comparison)
 - Top Kingspan Group Competitors and Alternatives  Craft.co : Kingspan Group's main competitors include Etex Group, Centrotec, Builders FirstSource, Knauf, Mohawk Industries and DuPont. Compare Kingspan Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/kingspan-group/competitors)
+- Kingspan Group Plc Peers & Key Competitors - GlobalData : Discover information and data insights on Kingspan Group Plc's key competitors and market peers. Kingspan Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kingspan-group-plc/competitors/)
 - Analyse & Aperçu des parts de marché de Kingspan Group ... : Voir les performances de Kingspan Group en décembre 2024, analyser l'état des actions et la situation financière de Kingspan Group, découvrir les principaux concurrents de Kingspan Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/kingspangroup.com/)
-- Kingspan Group Competitors - Comparably : Kingspan Group competitors include Vulcan Materials Company, CRH, Granite Construction, and Summit Materials. (https://www.comparably.com/companies/kingspan-group/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Kingspan Annual Report 2025 : Explore the Kingspan Annual Report: detailed insights into financial performance, strategic priorities, sustainability commitments, and innovation in high-performance building solutions. (https://annual-report.kingspan.com/)
-- Kingspan Group Full Year Results 2025 : Feb 20, 2026 · Read Kingspan Group's 2025 results: €9.2bn revenue, €955m trading profit, €1.22bn EBITDA and continued investment supporting future growth. (https://www.kingspan.com/en/news-and-insights/kingspan-group-full-year-results-2025)
-- Financials & Governance - Kingspan Annual Report 2025 : 2025 was another year of great progress at Kingspan, as we put in place the building blocks for our next wave of growth. In the year itself revenue reached a record €9.2bn, and trading profit hit €955m, also a record. (https://annual-report.kingspan.com/financials-governance/)
 - AGM & EGM Information  Kingspan Group : The latest results and presentations can be found below. Access Kingspan Group AGM and EGM information and downloads, including current and historical shareholder meeting materials from 2012 to 2026. (https://www.kingspan.com/en/investors/reports-and-presentations)
+- Latest Results  Kingspan Group : View Kingspan's latest results for the half year ending June 2026, including growth in revenue, EBITDA, trading profit, margin and EPS. (https://www.kingspan.com/en/investors/latest-results)
+- Kingspan Group Plc Investor Relations — Annual Reports ... : Dec 31, 2025 · Kingspan Group Plc investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/kingspan-group-plc/)

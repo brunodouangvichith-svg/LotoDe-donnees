@@ -1,6 +1,6 @@
 # Younited Financial S.A. (YOUNI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Luxembourg
 - Effectif : 479
 - Devise : EUR
-- Capitalisation : 204,443,280
-- PER (prévu) : -60.402683
-- Cours / valeur comptable : 0.8614089
+- Capitalisation : 186,270,544
+- PER (prévu) : -55.033554
+- Cours / valeur comptable : 0.7848392
 - Marge nette : 9.7%
 - Marge opérationnelle : -6.3%
 - ROE : 4.2%
@@ -19,7 +19,7 @@
 - Liquidité générale : 1.366
 - Rendement du dividende (%) : 0.0
 - Plus haut 52 sem. : 6.1
-- Plus bas 52 sem. : 4.3
+- Plus bas 52 sem. : 4.1
 
 ## Activité (Yahoo Finance)
 
@@ -64,14 +64,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Younited Financial SA (YOUNI) Comparaison des Concurrents ... : La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités commerciales. Si les sociétés comparables (pairs) sont utiles po (https://fr.advfn.com/bourses/EURONEXT/younited-financial-YOUNI/concurrents)
+- Younited Financial SA (YOUNI) Comparaison des Concurrents ... : Younited Financial SA (YOUNI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/younited-financial-YOUNI/concurrents)
 - Younited Financial SA (YOUNI) Publicly Disclosed ... - ADVFN : Younited Financial SA (YOUNI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/YOUNI/competitors)
-- Younited Financial SA Market Cap - Investing.com : Younited Financial SA (ENXTAM:YOUNI) Market Cap as of today is 406.6 M. Compare the current Market Cap against historical performance and benchmark the YOUNI Market Cap against competitors. (https://www.investing.com/pro/ENXTAM:YOUNI/explorer/marketcap)
-- Younited Financial S.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Younited Financial S.A. Services d'assistances aux entreprises (Valeurs industrielles) - Performances sectorielles YOUNI:EPA (https://www.zonebourse.com/cours/action/YOUNITED-FINANCIAL-S-A-181439827/secteur-valorisation/)
+- Younited Financial SA Market Cap - Investing.com : We've identified the following companies as similar to Younited Financial SA because they operate in a related industry or sector. (https://www.investing.com/pro/ENXTAM:YOUNI/explorer/marketcap)
+- Younited Financial SA, YOUNI:PAR profile - FT.com : 15 hours ago · Younited Financial SA (YOUNI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=YOUNI:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Younited Financial S.A. 2025 Annual Report Consolidated : Mar 26, 2026 · Younited offers credit and credit payment products online and in-store. Financing is subject to Younited’s final acceptance of your application. You have a right of withdrawal of 14 full calendar days from the date you sign the credit  (https://younited.com/group/en/document/younited-financial-s-a-2025-annual-report-consolidated/)
-- YOUNITED FINANCIAL : Net gains (losses) on financial instruments derecognized Net gains (losses) on financial instruments derecognized consist of the difference between the carrying amount of a financial instrument derecognized and the consideration paid or received (inc (https://younited.com/app/uploads/sites/4/2026/05/younited-financial-s.a.-2025-annual-report-standalone-1.pdf)
+- Younited Financial S.A. 2025 Annual Report Consolidated : Mar 26, 2026 · Younited Financial S.A. is a Luxembourg public limited company (registration number B 292237), listed on Euronext Paris and Amsterdam (ticker: YOUNI), whose sole purpose is to hold shares in Younited S.A. (https://younited.com/group/en/document/younited-financial-s-a-2025-annual-report-consolidated/)
+- Annual Report - younited.com : Financial Highlights Despite a tough environment, Younited delivered, as expected, the following, strong results in 2024: (https://younited.com/app/uploads/sites/4/2026/05/younited-financial-s.a.-annual-report-consolidation-31.12.2024.pdf)
+- Younited Financial : comptes, chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS d'Younited Financial : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/younited-financial-FR001401C6M2-comptes.html)
 - Younited Financial S.A. 2026 filings — annual reports ... : All 51 regulatory filings released by Younited Financial S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/younited-financial-sa/2026/)
-- Société YOUNITED FINANCIAL : Chiffre d'affaires, statuts ... : YOUNITED FINANCIAL à PARIS (75009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/younited-financial-131862997)

@@ -1,6 +1,6 @@
 # ABC Company S.p.A. (ABC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -64,13 +64,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - ABC - Marque - Cours - Action - Bourse : La marque ABC est détenue par PPG Industries, société cotée à New York. Le secteur de ABC est Produits chimiques. 
-- ABC Companies: Revenue, Worth, Valuation & Competitors 2026 : Top competitors of ABC Companies includes Emco Wheaton - A Gardner Denver Product, Allstate Peterbilt Group and Nuss Truck Group. 
 - ABC Companies’s Competitors, Revenue, Number of Employees, Funding, Acquisitions & News - Owler Company Profile : …and heavy duty equipment to the transportation industry. ABC Companies’s primary competitors include Ch Bus Sales, MCI, National Bus Sales and 9 more. 
 - Action ABC Company S.p.A.  Cours CDR Bourse Borsa Italiana - Zonebourse : Elle se concentre sur deux domaines d'activité : Le secteur de l'investissement, qui se concentre sur la promotion de véhicules et d'instruments… 
+- ABC Companies: Revenue, Worth, Valuation & Competitors 2026 : Top competitors of ABC Companies includes Emco Wheaton - A Gardner Denver Product, Allstate Peterbilt Group and Nuss Truck Group. 
 
 ## Recherche web : résultats et perspectives
 
-- ABC COMPANY S.P.A. : La presente Relazione sulla gestione illustra i risultati esposti nel Bilancio d’esercizio al 31 dicembre 2025 e nella relazione finanziaria annuale consolidata al 31 dicembre 2025 del Gruppo di imprese facente capo ad ABC Company S.p.A. – Società Be (https://abccompany.it/wp-content/uploads/2025/06/Relazione-finanziaria-annuale-2025-Gruppo-ABC-Company.pdf)
-- Données financières ABC Company S.p.A. (ABC.MI) : Consultez les données financières de ABC Company S.p.A. (ABC.MI) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/abc-abc-company/finances)
-- ABC COMPANY S.P.A. SOCIETA' BENEFIT : In ragione delle quote di capitale detenuta nelle sopra citate società, ABC Company rappresenta, al 31 dicembre 2024, la capogruppo del gruppo di imprese composto dalla stessa ABC Company, dalle tre sub-holding ABC Medtech, ABC Meccanica e ABC Food ( (https://abccompany.it/wp-content/uploads/2025/06/Relazione-finanziaria-annuale-2024-gruppo-ABC-Company.pdf)
-- Société ABC GROUP : Chiffre d'affaires, statuts, extrait d ... : Jun 12, 2023 · La liste complète des actionnaires est disponible sur Pappers Pro. Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/abc-group-833450042)
+- ABC Arbitrage (ABCA.PA) Annual Report, Segments & Filings : Nov 27, 2026 · ABC Arbitrage (ABCA.PA) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/abca-pa/annual-report/)
+- RÉSULTATS ANNUELS 2025 - Barbara Bui - ABC Bourse : Apr 29, 2026 · L'activité Retail affiche une performance particulièrement solide, avec un chiffre d'affaires de 8,2 M€, en progression de 20% sur un an. Cette dynamique est portée par le réseau de boutiques parisiennes, dont l'activité enregistre une (https://www.abcbourse.com/marches/resultats-annuels-2025_695980)
+- ABC Company (BIT:ABC) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for ABC Company S.p.A. (BIT:ABC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/ABC/revenue/)
+- ABC Company S.p.A. (ABC.MI) Income Statement - Yahoo Finance : Get the detailed quarterly/annual income statement for ABC Company S.p.A. (ABC.MI). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/ABC.MI/financials/?fr=sycsrp_catchall)

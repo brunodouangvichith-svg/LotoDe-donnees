@@ -1,6 +1,6 @@
 # AXA SA (CS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 107,756
 - Devise : EUR
-- Capitalisation : 99,156,361,216
-- PER (12 mois) : 13.13477
-- PER (prévu) : 10.862538
-- Cours / valeur comptable : 2.2058756
+- Capitalisation : 99,522,633,728
+- PER (12 mois) : 13.183289
+- PER (prévu) : 10.891155
+- Cours / valeur comptable : 2.2140238
 - Marge nette : 10.4%
 - Marge opérationnelle : 11.3%
 - ROE : 14.9%
@@ -20,7 +20,7 @@
 - Liquidité générale : 11.53
 - Rendement du dividende (%) : 4.76
 - Bêta : 0.551
-- Plus haut 52 sem. : 48.75
+- Plus haut 52 sem. : 48.92
 - Plus bas 52 sem. : 36.55
 
 ## Activité (Yahoo Finance)
@@ -66,14 +66,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Axa (CS) Comparaison des Concurrents Déclarés Publiquement ... : Axa (CS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/axa-CS/concurrents)
-- Marché Axa Sa : Tendances et opportunités 2032  WiseGuyReports : Le marché mondial d'AXA SA se caractérise par un paysage complexe de concurrents s'efforçant de s'assurer une plus grande part du secteur diversifié des services financiers et d'assurance. (https://www.wiseguyreports.com/fr/reports/axa-sa-market)
-- AXA : analyse, chiffres clés et valorisation : 2 days ago · AXA : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/axa-FR0000120628.html)
-- AXA’s Competitors, Revenue, Number of Employees, Funding ... : AXA is a France-based insurance company that provides services such as asset management and property-casualty insurance products for individuals and businesses. AXA’s primary competitors include Allianz, Prudential Financial, Zurich and 13 more. (https://www.owler.com/company/axa)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels et semestriels - AXA : Retouvez ici les dernières publications financières du groupe AXA. (https://www.axa.com/fr/investisseurs/rapports-annuels-et-semestriels)
-- resultats  AXA : Retrouvez dans cette page l’ensemble de l’information financière du Groupe AXA : les indicateurs d’activité trimestriels à 3 et 9 mois ainsi que les résultats semestriels et annuels. (https://www.axa.com/fr/investisseurs/resultats)
-- Comptes et résultats AXA : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'AXA : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/axa-FR0000120628-comptes.html)
-- Chiffres Clés AXA : Retrouvez sur cette page toutes les informations et chiffres clés sur le groupe AXA. (https://www.axa.fr/particuliers/qui-sommes-nous/chiffres-cles.html)
+- recherche indisponible (No results found.)

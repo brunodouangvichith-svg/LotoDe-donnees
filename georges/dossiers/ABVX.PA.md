@@ -1,6 +1,6 @@
 # ABIVAX Société Anonyme (ABVX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 92
 - Devise : EUR
-- Capitalisation : 6,689,233,408
-- PER (prévu) : -26.370289
-- Cours / valeur comptable : 6.137532
+- Capitalisation : 6,601,677,824
+- PER (prévu) : -26.025127
+- Cours / valeur comptable : 16.430593
 - Marge nette : 0.0%
 - Marge opérationnelle : -5907.2%
 - ROE : -40.0%
@@ -83,6 +83,6 @@ Prochaine publication de résultats : 2027-03-22
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Abivax : Apr 7, 2026 · Investor Contact Patrick Malloy Head of Investor Relations Email investors@abivax.com Phone +1 847 987 4878 Subscribe to our Email Alerts Subscribe (https://ir.abivax.com/financial-information/financial-reports/)
+- Rapports financiers  Abivax : The Investor Relations website contains information about Abivax's business for stockholders, potential investors, and financial analysts. (https://ir.abivax.com/fr/financial-information/financial-reports)
 - Société ABIVAX (799363718) : Chiffre d'affaires, statuts ... : ABIVAX à PARIS (75009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/abivax-799363718)
 - Comptes et résultats Abivax : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Abivax : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/abivax-FR0012333284-comptes.html)
-- Investor Relations  Abivax : 3 days ago · The Investor Relations website contains information about Abivax's business for stockholders, potential investors, and financial analysts. (https://ir.abivax.com/investor-relations)

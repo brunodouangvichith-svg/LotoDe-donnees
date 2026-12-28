@@ -1,6 +1,6 @@
 # Vusion S.A. (VU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,200
 - Devise : EUR
-- Capitalisation : 2,756,188,672
-- PER (12 mois) : 10.334596
-- PER (prévu) : 14.560378
-- Cours / valeur comptable : 5.045928
+- Capitalisation : 2,711,389,440
+- PER (12 mois) : 10.252524
+- PER (prévu) : 14.444749
+- Cours / valeur comptable : 5.005856
 - Marge nette : 17.0%
 - Marge opérationnelle : 10.0%
 - ROE : 76.7%
@@ -73,8 +73,14 @@ Prochaine publication de résultats : 2027-03-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Vusion — Wikipédia : Vusion (anciennement VusionGroup) 4 est une entreprise internationale cotée en bourse au SBF 120 spécialisée dans les solutions IoT et de données pour le commerce physique. (https://fr.wikipedia.org/wiki/Vusion)
+- Vusion (VU) Comparaison des Concurrents Déclarés Publiquement ... : Vusion (VU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/vusion-VU/concurrents)
+- Vusion Competitors and Alternatives - Owler : Vusion's top competitors include Pricer, Displaydata and E Ink. See the full list of Vusion alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/vusion1/competitors)
+- Top Vusion Alternatives, Competitors - CB Insights : Vusion 's top competitors include Site Bionics, Zensors, and Focal Systems. Site Bionics specializes in analytics for physical retail environments within the technology domain. The company offers a platform that transforms camera footage into a… (https://www.cbinsights.com/company/vusion/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025 de Vusion  Vusion : Feb 26, 2026 · Découvrez nos derniers résultats annuels pour l'année 2025 et comment Vusion maintient sa forte croissance. (https://www.vusion.com/fr/newsroom/resultats-annuels-2025-vusion-forte-croissance-du-chiffre-daffaires-et-de-la-rentabilite)
+- Vusion - Relations investisseurs : 4 days ago · Vusion a franchi en 2025 le cap du milliard et demi d'euros de chiffre d’affaires ajusté, avec une nouvelle année de forte croissance organique (+51 %) en ligne avec notre croissance moyenne depuis plus d’une décennie. (https://investor.vusion.com/French/vue-d-ensemble/default.aspx)
+- Comptes et résultats Vusion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vusion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vusiongroup-FR0010282822-comptes.html)
+- Résultats annuels 2025 de Vusion : Forte croissance du ... : Le chiffre d’affaires des VAS2 a doublé en 2025 pour atteindre 211 M€. Sur l’ensemble de l’année, le chiffre d’affaires des VAS aura représenté environ 14% du chiffre d’affaires total du Groupe, en nette progression par rapport aux 10% de 2024. (https://s203.q4cdn.com/882900163/files/doc_financials/2025/q4/Vusion_CP_Resultats-2025_vFR-3.pdf)

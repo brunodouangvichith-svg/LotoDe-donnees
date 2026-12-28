@@ -1,6 +1,6 @@
 # Cofle S.p.A. (CFL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 432
 - Devise : EUR
-- Capitalisation : 10,745,339
-- PER (prévu) : 6.037415
-- Cours / valeur comptable : 0.6105951
+- Capitalisation : 10,442,653
+- PER (prévu) : 5.8673472
+- Cours / valeur comptable : 0.59339523
 - Marge nette : -9.8%
 - Marge opérationnelle : -3.8%
 - ROE : -24.2%
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Part de marché — Wikipédia : La part de marché d'un produit, d'un service, ou d'une entreprise d'un marché donné est le pourcentage de ses ventes sur ce marché par rapport au total des ventes de ce produit faites par ses concurrents et elle-même. (https://fr.wikipedia.org/wiki/Part_de_marché)
+- Cofle - 2026 Company Profile & Competitors - TracxnCofle Spa (CFL) Peers & Similar Stocks Comparison  ADVFNCofle S.p.A.  : Jul 1, 2026 · Its top competitor s include companies like Airxcel, Worksport and Nivel Parts. Cofle is a global company operating in the agricultural, earthmoving, commercial vehicles, and premium automotive sectors, offering a diverse range of produ (https://tracxn.com/d/companies/cofle/__OOLeyTSNO896hV_0bd8wgK5aid5x5_oR8y97HgGO4rg)
+- Cofle Spa (CFL) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Cofle Spa (CFL)? The main peers of Cofle Spa (CFL) are Execus S.p.A., Delfingen Société Anonyme, PWO AG, Landi Renzo S.p.A. and High Quality Food... (https://www.advfn.com/stock-market/BIT/CFL/peers-comparison)
+- Cofle S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Cofle S.p.A. Produits industriels en caoutchouc (Consommation cyclique) - Performances sectorielles CFL:BIT (https://www.zonebourse.com/cours/action/COFLE-S-P-A-129330264/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Cofle S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 10, 2026 · Cofle S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/cofle-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cd9da8af223)
-- Cofle S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 10, 2026 · Cofle S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 48,57 millions... (https://ch.zonebourse.com/actualite-bourse/cofle-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cd9da8af223)
+- Cofle SpA (CFL.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Cofle SpA (CFL.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/cfl-mi/annual-report/)
 - Cofle 2025 filings — annual reports & disclosures : All 21 regulatory filings released by Cofle in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cofle/2025/)
-- Société COFLE FRANCE : Chiffre d'affaires, statuts, extrait d ... : Sep 1, 2022 · Les déclarations de comptes de COFLE FRANCE nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à 350 000 € en 2022. (https://www.pappers.fr/entreprise/cofle-france-918293937)
+- CFL.IT  Cofle S.p.A. Financial Statements - WSJ : Cofle S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CFL.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/CFL/financials)

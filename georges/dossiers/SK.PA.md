@@ -1,6 +1,6 @@
 # SEB SA (SK.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 32,000
 - Devise : EUR
-- Capitalisation : 2,968,433,408
-- PER (12 mois) : 24.816513
-- PER (prévu) : 7.3615456
-- Cours / valeur comptable : 0.9702121
+- Capitalisation : 2,973,920,512
+- PER (12 mois) : 24.862385
+- PER (prévu) : 7.375153
+- Cours / valeur comptable : 0.9720055
 - Marge nette : 1.5%
 - Marge opérationnelle : 7.3%
 - ROE : 4.9%

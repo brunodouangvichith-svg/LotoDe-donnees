@@ -1,6 +1,6 @@
 # Ayvens (AYV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 7,964,790,272
-- PER (12 mois) : 8.766666
-- PER (prévu) : 7.816738
-- Cours / valeur comptable : 0.7904426
+- Capitalisation : 7,960,577,536
+- PER (12 mois) : 8.816667
+- PER (prévu) : 7.86132
+- Cours / valeur comptable : 0.7949508
 - Marge nette : 3.9%
 - Marge opérationnelle : 12.3%
 - ROE : 8.8%
@@ -72,12 +72,12 @@ Prochaine publication de résultats : 2027-02-04
 
 - Analyse & Aperçu des parts de marché de Ayvens  Similarweb : Voir les performances de Ayvens en mars 2026, analyser l'état des actions et la situation financière de Ayvens, découvrir les principaux concurrents de Ayvens, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ayvens.com/)
 - Ayvens (AYV) Comparaison des Concurrents Déclarés ... : Quelles sociétés sont les principaux concurrents de Ayvens (AYV) ? Les principaux concurrents de Ayvens (AYV) sont Toyota Motor Corporation, Stellantis N.V. et Volkswagen Leasing GmbH. (https://fr.advfn.com/bourses/EURONEXT/ayvens-AYV/concurrents)
-- Ayvens : secteur d’activité, comparables et performances ...Document d'Enregistrement Universel - ayvens.comAyvens - 202 : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/AYVp)
-- Document d'Enregistrement Universel - ayvens.com : May 14, 2025 · Ayvens est le leader de la location de véhicules longue durée en Europe et gère plus de 3,3 millions de véhicules au sein de 41 pays dans le monde. Grâce à un vaste réseau international, Ayvens fournit aux clients une flexibilité total (https://www.ayvens.com/-/media/ayvens/public/fr/documents/ayvens_2024_urd_fr.pdf?rev=4c63cc4a3bcc4aa3b9766e08f6196e16)
+- Ayvens : secteur d’activité, comparables et performances ...Ayvens - 2026 Company Profile & Team - TracxnTop Ayvens Comp : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/AYVp)
+- Ayvens - 2026 Company Profile & Team - Tracxn : Dec 18, 2026 · Explore Ayvens' in-depth company profile, including leadership, competitors, shareholding structure, and acquisitions. (https://tracxn.com/d/companies/ayvens/__GKb61TlPtcWdG7p2gBI9-lqkeV0_1bqAN7gObJh7nRA)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Ayvens : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ayvens : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ayvens-FR0013258662-comptes.html)
-- Investor homepage  Ayvens : Access Ayvens’ quarterly and annual results, earnings presentations, and key financial disclosures. Find all useful information related to the Ayvens share. Access Ayvens’ credit ratings, bond documentation, and regulatory disclosures to support info (https://www.ayvens.com/en-cp/investors/)
+- Comptes et résultats Ayvens : chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS d'Ayvens : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ayvens-FR0013258662-comptes.html)
+- Ayvens (AYV.PA) Annual Report, Segments & Filings : Ayvens (AYV.PA) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ayv-pa/annual-report/)
+- Chiffre d'affaires et résultat Ayvens (ex ALD), comptes ... : Consultez les comptes détaillés de la société Ayvens (ex ALD). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/ayvens-ex-ald-FR0013258662,FR.html)
 - Résultats entreprise AYVENS (ex ALD), chiffre d'affaires (CA ... : Consultez les données financières de AYVENS (ex ALD) AYV Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPAYV/)
-- Société AYVENS (417689395) : Chiffre d'affaires, statuts ... : AYVENS à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/ayvens-417689395)

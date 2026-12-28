@@ -1,6 +1,6 @@
 # Arkema S.A. (AKE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 20,700
 - Devise : EUR
-- Capitalisation : 4,210,891,264
-- PER (12 mois) : 100.090904
-- PER (prévu) : 11.344527
-- Cours / valeur comptable : 0.6769552
+- Capitalisation : 4,222,365,184
+- PER (12 mois) : 100.36363
+- PER (prévu) : 11.507815
+- Cours / valeur comptable : 0.6787998
 - Marge nette : 0.9%
 - Marge opérationnelle : 4.6%
 - ROE : 1.2%
@@ -79,13 +79,13 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : secteur et parts de marché
 
 - Arkema (AKE) Comparaison des Concurrents Déclarés ... : Arkema (AKE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arkema-AKE/concurrents)
-- Analyse & Aperçu des parts de marché de Arkema S.A.  Similarweb : Voir les performances de Arkema S.A. en décembre 2025, analyser l'état des actions et la situation financière de Arkema S.A., découvrir les principaux concurrents de Arkema S.A., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/arkema.com/)
 - Top Arkema Competitors and Alternatives  Craft.co : Arkema's main competitors include Dow, Evonik Industries, DuPont, H.B. Fuller and LANXESS. Compare Arkema to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/arkema/competitors)
-- Concurrents de ARKEMA - FranceEnvironnement : Concurrents potentiels de ARKEMA Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ARKEMA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/arkema-400030856/concurrents)
+- Analyse & Aperçu des parts de marché de Arkema S.A.  Similarweb : Voir les performances de Arkema S.A. en décembre 2025, analyser l'état des actions et la situation financière de Arkema S.A., découvrir les principaux concurrents de Arkema S.A., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/arkema.com/)
+- Top Arkema Alternatives, Competitors - CB Insights : Arkema 's top competitors include Lakril Technologies, Solstice Advanced Materials, and Cornelius. Lakril Technologies focuses on enhancing sustainability in chemical processes within the chemical industry. The company offers acrylic acid and acrylat (https://www.cbinsights.com/company/arkema-group/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- ARKEMA : RÉSULTATS ANNUELS 2025 : February 26, 2026 - Chiffre d'affaires · 2 737 · 3 376 · 1 542 · 1 380 · 33 · 9 068 · Forte génération de cash grâce à une gestion stricte des opérations dans un environnement macroéconomique… 
-- Colombes, le 27 février 2025 ARKEMA : RÉSULTATS ANNUELS 2024 : prenantes. Le Groupe a réalisé un chiffre d’affaires d’environ 9,5 milliards d’euros en 202 4 et est présent dans près de 55 pays avec 21 150 collaborateurs. 
-- Paris La Défense, le 26 février 2026 ARKEMA : RÉSULTATS ANNUELS 2025 : Poursuite de la dynamique avec + 16 % de croissance du chiffre d’affaires par rapport à l’an dernier 
-- ARKEMA : RÉSULTATS ANNUELS 2025  Zonebourse : February 26, 2026 - …d'Arkema se confirme avec un chiffre d’affaires en hausse de 16 % en moyenne par rapport à l'an dernier dans les batteries, le… 
+- ARKEMA : RÉSULTATS ANNUELS 2025 : La dynamique observée dans plusieurs marchés clés attractifs au cœur de la stratégie de croissance et d'innovation d'Arkema se confirme avec un chiffre d'affaires en hausse de 16 % en moyenne par rapport à l'an dernier dans les batteries, le sport, l (https://www.arkema.com/files/live/sites/shared_arkema/files/downloads/investorrelations/fr/finance/arkema-communique-de-presse-resultats-t4-2025.pdf)
+- Résultats annuels 2025  Arkema Global : Feb 26, 2026 · Poursuite de la dynamique avec + 16 % de croissance du chiffre d’affaires par rapport à l’an dernier dans des marchés clés attractifs, tels que les batteries, le sport, l'impression 3D, la santé et les spécialités fluorées (https://www.arkema.com/global/fr/media/newslist/news/global/investorrelations/2026/20260226-arkema-2025-full-year-results/)
+- Comptes et résultats Arkema : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Arkema : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/arkema-FR0010313833-comptes.html)
+- Arkema relève son chiffre d’affaires de 8,1% au 3T 2026 et ... : Nov 5, 2026 · Arkema a publié une progression de 8,1% de son chiffre d’affaires au troisième trimestre 2026, à 2.364,2 millions d’euros, dans un environnement de demande… (https://www.abcbourse.com/marches/arkema-releve-son-chiffre-daffaires-de-8-1-au-3t-2026-et-confirme-ses-perspect_705638)

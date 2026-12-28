@@ -1,6 +1,6 @@
 # Petrolia SE (PSE.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Cyprus
 - Effectif : 214
 - Devise : NOK
-- Capitalisation : 363,057,792
-- PER (12 mois) : 6.9886365
-- Cours / valeur comptable : 0.7807283
+- Capitalisation : 348,299,328
+- PER (12 mois) : 6.7045455
+- Cours / valeur comptable : 0.7489914
 - Marge nette : 8.2%
 - Marge opérationnelle : 2.6%
 - ROE : 10.4%
@@ -65,14 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Petrolia SE : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Petrolia SE (PSE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/finances-segments/)
 - Petrolia SE : Performances sectorielles - Services et ... : Services et équipements liés au pétrole - Autres Bourse Actions Action PSE Secteur Petrolia SE (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/secteur/)
-- Petrolia SE (0QAB) Peers & Similar Stocks Comparison  ADVFN : Petrolia SE (0QAB) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/london/petrolia-0QAB/peers-comparison)
-- Petrolia SE: Shareholders Board Members Managers and Company ... : Feb 28, 1997 · Business description: Petrolia SE Petrolia E&P Holdings Plc is a Cyprus-based company active within the oil and gas industry. It operates three business segments, namely Oil & Gas, Drilling & Well Technology and Oilfield Services. Its  (https://www.marketscreener.com/quote/stock/PETROLIA-SE-1413239/company/)
+- Petrolia SE : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Petrolia SE (PSE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/PETROLIA-SE-1413239/finances-segments/)
+- Petrolia SE (PSE) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Petrolia SE car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/OB:PSE/explorer/marketcap)
+- Profil de l'entreprise Petrolia SE (PSE) - Investing.com : Cette page affiche le profil détaillé de Petrolia SE, dont un aperçu général des activités de l'entreprise ainsi que des détails sur PSE filiales. (https://fr.investing.com/equities/petrolia-company-profile)
 
 ## Recherche web : résultats et perspectives
 
-- PETROLIA SE ANNUAL REPORT 25 : The consolidated financial statements of Petrolia SE have been prepared in compli-ance with IFRS Accounting Standards as endorsed by the EU and the requirements of the Cyprus Companies Law, Cap.113. (https://petrolia.eu/wp-content/uploads/2026/04/PSE-2025.pdf)
-- Petrolia SE 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Petrolia SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/petrolia-as/2026/)
-- Petrolia SE Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Petrolia SE investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/petrolia-as/)
-- Petrolia SE (OSL:PSE) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Petrolia SE (OSL:PSE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PSE/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Uniphar plc (UPR.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,8 +69,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Uniphar (UPR) Competitors 2026  MarketBeat : 4 days ago · Is Uniphar (LON:UPR) the best stock in the Healthcare Providers & Services industry? Compare UPR to competitors like UDG and SPI with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/UPR/competitors-and-alternatives/)
+- Uniphar Plc (UPR) Publicly Disclosed Competitors Comparison ... : Dec 11, 2026 · Uniphar Plc (UPR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/uniphar-UPR/competitors)
+- Uniphar PLC (DUB:UPR) Competitors 2025 - GuruFocus : Compare Uniphar PLC (DUB:UPR) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/DUB:UPR/analysis)
+- Top Uniphar Group Competitors and Alternatives  Craft.co : Uniphar Group's main competitors include Tanner Pharma, Dishman Group, OUTiCO and Cenfarte. Compare Uniphar Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/uniphar-group/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors - 2025 Results  Uniphar : Uniphar are trusted global partners to pharma & medtech manufacturers, working to improve patient access to medicines in Europe & worldwide. (https://www.uniphar.ie/static/investors/results-centre/2025-results/)
+- Uniphar's 2025 revenue up 11%, beating estimates - RTÉ : Feb 24, 2026 · Uniphar said its revenues rose by 11% to €3.075 billion, while profit before tax - excluding expectations - was up 17.4% to €71.79m from €61.13m the previous year. (https://www.rte.ie/news/business/2026/0224/1560092-uniphar-annual-results/)
+- Uniphar (UPR.IR) Annual Report, Segments & Filings : Nov 27, 2026 · Uniphar (UPR.IR) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/upr-ir/annual-report/)
+- Uniphar PLC 2026 filings: annual reports & disclosures : All 39 regulatory filings released by Uniphar PLC in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/uniphar-plc/2026/)

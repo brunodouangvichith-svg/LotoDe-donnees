@@ -1,6 +1,6 @@
 # Pozzi Milano S.p.A. (POZ.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -68,12 +68,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Top Pozzi Milano Alternatives, Competitors - CB Insights : Pozzi Milano 's top competitors include Snaidero, Legami, and Compagnie europeenne de luxe et traditions. Snaidero specializes in kitchen design, rooted in the tradition of Italian design. The company offers kitchen furnishings that combine aesthetic (https://www.cbinsights.com/company/pozzi-milano/alternatives-competitors)
 - Pozzi Milano Spa (POZ) Peers & Similar Stocks Comparison  ADVFN : Pozzi Milano Spa (POZ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/POZ/peers-comparison)
+- Pozzi Milano S.p.A. (7TL) Capitalisation - Investing.com : Mar 5, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à Pozzi Milano S.p.A. car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte... (https://fr.investing.com/pro/XFRA:7TL/explorer/marketcap)
 - Pozzi Milano S.p.A. : Comparaison Sectorielle (Publicité ... : Comparaison sectorielle Pozzi Milano S.p.A. Publicité extérieure (Consommation cyclique) - Performances sectorielles POZ:BIT (https://www.zonebourse.com/cours/action/POZZI-MILANO-S-P-A-141140530/secteur-consensus/)
-- Pozzi Milano S.p.A. : Performances sectorielles - Publicité ... : Comparaison sectorielle Pozzi Milano S.p.A. Publicité extérieure (Consommation cyclique) - Performances sectorielles POZ:BIT (https://www.zonebourse.com/cours/action/POZZI-MILANO-S-P-A-141140530/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Pozzi Milano 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 71 regulatory filings released by Pozzi Milano in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pozzi-milano/2026/)
 - Investor relations – Pozzi Milano : Feb 20, 2025 · Investor relations Welcome to the Investor Relations Section of Pozzi Milano S.p.A.. This area is designed to efficiently and transparently meet the informational needs of the entire financial community. (https://www.pozzimilano.it/en/investor-relations/)
+- Pozzi Milano 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 71 regulatory filings released by Pozzi Milano in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pozzi-milano/2026/)
 - Pozzi Milano 2025 filings — annual reports & disclosures : All 33 regulatory filings released by Pozzi Milano in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/pozzi-milano/2025/)
 - Résultats entreprise POZZI MILANO, chiffre d'affaires (CA) et ... : Consultez les données financières de POZZI MILANO POZ MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gPOZ/)

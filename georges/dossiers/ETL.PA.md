@@ -1,6 +1,6 @@
 # Eutelsat Communications S.A. (ETL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,726
 - Devise : EUR
-- Capitalisation : 2,115,364,992
-- PER (prévu) : -9.453627
-- Cours / valeur comptable : 0.58425504
+- Capitalisation : 2,094,753,152
+- PER (prévu) : -9.361511
+- Cours / valeur comptable : 0.57856214
 - Marge nette : -37.0%
 - Marge opérationnelle : -5.3%
 - ROE : -14.5%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Recherche web : secteur et parts de marché
 
+- Eutelsat — Wikipédia : Eutelsat ou Eutelsat Group (coté en bourse sous le nom Eutelsat Communications S.A.) est un opérateur français de satellites dont le siège est situé à Issy-les-Moulineaux (Hauts-de-Seine). (https://fr.wikipedia.org/wiki/Eutelsat)
 - Eutelsat Communications (ETL) Comparaison des Concurrents ... : Eutelsat Communications (ETL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/ETL/concurrents)
-- Eutelsat Communications : Comparaison Sectorielle (Opérateurs ... : Comparaison sectorielle Eutelsat Communications Opérateurs de services satellitaires (Technologie) - Performances sectorielles E3B:FRA (https://www.zonebourse.com/cours/action/EUTELSAT-COMMUNICATIONS-477067/secteur-consensus/)
 - Eutelsat Communications (ETL) Publicly Disclosed Competitors ... : Eutelsat Communications (ETL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ETL/competitors)
-- Eutelsat Communications SA (ETL) PER - Investing.com : Nov 4, 2026 · Le per de Eutelsat Communications pour les douze derniers mois est de -4,7x. Consulter tendances, graphiques du PER de Eutelsat Communications SA et plus. (https://fr.investing.com/pro/WBAG:ETL/explorer/pe_ltm)
+- Eutelsat (ETL) Analyse et présentation de la part de marché ... : Consultez les performances de Eutelsat pendant septembre 2026, analysez l'état des actions Eutelsat et la situation financière, découvrez les principaux concurrents de Eutelsat, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/eutelsat.com/)
 
 ## Recherche web : résultats et perspectives
 
 - FINANCIAL INFORMATION  Eutelsat : Dec 31, 2024 · Access Eutelsat’s financial results, reports, presentations, investor information and Universal Registration Documents. (https://www.eutelsat.com/investors/financial-information)
 - INFORMATIONS FINANCIÈRES  Eutelsat : Dec 31, 2024 · Consultez les résultats financiers d'Eutelsat, incluant les rapports annuels, trimestriels et les présentations aux investisseurs. (https://www.eutelsat.com/fr/investisseurs/informations-financieres)
 - Eutelsat : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Eutelsat : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/eutelsat-communic-FR0010221234-comptes.html)
-- EUTELSAT COMMUNICATIONS : RÉSULTATS ANNUELS 2025-26 : Aug 7, 2026 · Résultats de l’exercice 2025-26 conformes aux objectifs, avec un chiffre d’affaires des Activités Opérationnelles de 1 197 millions d’euros et une marge d’EBITDA ajusté de 51,2 % (https://www.businesswire.com/news/home/20260806443017/fr)
+- EUTELSAT COMMUNICATIONS : RÉSULTATS ANNUELS 2025-26 : Aug 7, 2026 · Ainsi, Eutelsat prévoit une légère hausse du chiffre d'affaires issu de ses quatre activités opérationnelles et une marge d’EBITDA globalement au même niveau que l’exercice précédent. (https://www.businesswire.com/news/home/20260806443017/fr)

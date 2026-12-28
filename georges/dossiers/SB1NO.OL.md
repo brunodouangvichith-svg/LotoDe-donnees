@@ -1,6 +1,6 @@
 # SpareBank 1 Sør-Norge ASA (SB1NO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,844
 - Devise : NOK
-- Capitalisation : 82,765,864,960
-- PER (12 mois) : 13.258693
-- PER (prévu) : 11.984659
-- Cours / valeur comptable : 1.6367327
+- Capitalisation : 82,581,938,176
+- PER (12 mois) : 13.229229
+- PER (prévu) : 11.958027
+- Cours / valeur comptable : 1.6330955
 - Marge nette : 49.5%
 - Marge opérationnelle : 62.8%
 - ROE : 12.2%
@@ -65,4 +65,7 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports  SpareBank 1 Sør-Norge : Here you will find the reports for SpareBank 1 Sør-Norge and the former SpareBank 1 SR-Bank. Debt investor presentation 30. September 2026. Debt investor presentation 30. June 2026. Debt investor presentation 31. March 2026. (https://www.sparebank1.no/en/sor-norge/about-us/investor/financial-info/reports.html)
+- Rapporter  SpareBank 1 Sør-Norge : Her finner du rapportene for SpareBank 1 Sør-Norge og tidligere SpareBank 1 SR-Bank. (https://www.sparebank1.no/nb/sor-norge/om-oss/investor/finansiell-info/kvartals-og-aarsrapporter.html)
+- SpareBank 1 Sør-Norge ASA 2026 filings — annual reports ... : All 659 regulatory filings released by SpareBank 1 Sør-Norge ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-sr-bank/2026/)
+- SpareBank 1 Sør-Norge ASA (OSL:SB1NO) Financial Ratios : Dec 31, 2022 · Financial ratios for SpareBank 1 Sør-Norge ASA (OSL:SB1NO). Includes annual, quarterly and trailing numbers with history and charts. (https://stockanalysis.com/quote/osl/SB1NO/financials/ratios/)

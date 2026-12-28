@@ -1,6 +1,6 @@
 # EnergyVision NV (ENRGY.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 217
 - Devise : EUR
-- Capitalisation : 1,364,746,624
-- PER (12 mois) : 70.3125
-- PER (prévu) : 26.785715
-- Cours / valeur comptable : 9.702458
+- Capitalisation : 1,385,976,064
+- PER (12 mois) : 71.40625
+- PER (prévu) : 27.202383
+- Cours / valeur comptable : 9.853385
 - Marge nette : 8.6%
 - Marge opérationnelle : 11.9%
 - ROE : 16.0%
@@ -74,11 +74,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Analyse EnergyVision de la part de marché pour janvier 2026 : Voir les performances de EnergyVision en janvier 2026, analyser l'état des actions et la situation financière de EnergyVision, découvrir les principaux concurrents de EnergyVision, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/energyvision.be/)
+- EnergyVision NV : Comparaison Sectorielle (Services d ... : Comparaison sectorielle EnergyVision NV Services d'électricité solaire (Services aux collectivités) - Performances sectorielles ENRGY:EBR (https://www.zonebourse.com/cours/action/ENERGYVISION-NV-191151942/secteur-consensus/)
+- EnergyVision - 2025 Company Profile & Team - TracxnEnergyVision NV : Performances sectorielles - Services d ...EnergyVis : Jul 10, 2025 · Explore EnergyVision's in-depth company profile, including leadership and competitors. Comparaison sectorielle EnergyVision NV Services d'électricité solaire (Services aux collectivités) - Performances sectorielles ENRGY:EBR 3 days ago (https://tracxn.com/d/companies/energyvision/__bjck1xHp_HzrZW41wNSv5Hh-N8GQxVMrU-6poIIo1X8)
+- EnergyVision NV : Performances sectorielles - Services d ... : Comparaison sectorielle EnergyVision NV Services d'électricité solaire (Services aux collectivités) - Performances sectorielles ENRGY:EBR (https://www.zonebourse.com/cours/action/ENERGYVISION-NV-191151942/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels d'EnergyVision  EnergyVision : Le chiffre d'affaires consolidé d'EnergyVision a augmenté de 32 % pour atteindre 117 millions d'euros, l'EBITDA consolidé a augmenté de 84 % pour atteindre jusqu'à 26,7 millions d'euros, dont la majeure partie est récurrente. Nous avons enregistré un (https://www.energyvision.be/fr-be/a-propos-de-nous/informations-sur-lentreprise/rapports-annuels-denergyvision)
-- Annual reports - EnergyVision : In 2024, the EnergyVision team also laid the foundations for the next 10 years to gain an even greater market share, support even more customers and, yes, to become the benchmark business for the energy transition in our country. 2024 was a memorable (https://www.energyvision.be/en/energyvision-annual-reports)
-- Comptes et résultats Energyvision : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Energyvision : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/energyvision-BE0974499312-comptes.html)
-- Information réglementée – Résultats annuels 2025 5 mars 2026 ... : EnergyVision clôture son année d’IPO 2025 avec un chiffre d’affaires et un bénéfice records GAND – EnergyVision a le plaisir de présenter ses premiers résultats annuels en tant que société cotée. L’exercice 2025, année de l’introduction en bourse, s’ (https://investors.energyvision.be/sites/default/files/inline-files/Communiqué+de+presse+-+EnergyVision+Résultats+annuels+2025.pdf)
+- Rapports annuels d'EnergyVision  EnergyVision : Les résultats parlent d'eux-mêmes : notre chiffre d'affaires a augmenté de plus de 70%, notre EBITDA de plus de 85%, notre bénéfice net de plus de 40%. Nous avons accueilli 21 nouveaux employés. (https://www.energyvision.be/fr-be/a-propos-de-nous/informations-sur-lentreprise/rapports-annuels-denergyvision)
+- Annual reports - EnergyVision : EnergyVision's consolidated turnover increased by 32% to EUR 117 million, consolidated EBITDA rose by 84% to EUR 26,7 million, most of it recurring. We recorded growth in all countries and in all segments. (https://www.energyvision.be/en/energyvision-annual-reports)
+- Comptes et résultats Energyvision : chiffre d'affaires ... : 6 days ago · Retrouvez les comptes consolidés IFRS d'Energyvision : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/energyvision-BE0974499312-comptes.html)
+- EnergyVision NV (EBR:ENRGY) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for EnergyVision NV (EBR:ENRGY) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/ENRGY/revenue/)

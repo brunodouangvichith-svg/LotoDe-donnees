@@ -1,6 +1,6 @@
 # S.T. Dupont S.A. (DPT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 249
 - Devise : EUR
-- Capitalisation : 67,946,624
-- Cours / valeur comptable : 2.4827585
+- Capitalisation : 65,304,260
+- Cours / valeur comptable : 2.386207
 - Marge nette : 1.8%
 - Marge opérationnelle : 4.2%
 - ROE : 3.6%
@@ -61,22 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- DuPont Competitors: Complete List & Market Landscape : The complete competitive landscape for DuPont, including 3M, Amcor, Celanese, Eastman, Toray, Syensqo, Nitto, Arkema, and LANXESS. (https://www.distillintelligence.com/competitors/dupont)
-- St Dupont SA, DPT:PAR profile - FT.com - Financial Times : Dec 11, 2026 · St Dupont SA (DPT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DPT:PAR)
 - ST Dupont (DPT) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · ST Dupont (DPT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/st-dupont-DPT/concurrents)
-- S.T. Dupont (EPA:DPT) Stock Price, Chart & NewsDPT Stock Price (XPAR) & Analyst Rating  MorningstarSt Dupont SA, 7EK:STU : 2 days ago · Get the latest S.T. Dupont S.A. (EPA:DPT) stock price quote with financials, statistics, dividends, charts, historical data and more. 2 days ago · Morningstar analysts do not currently cover DPT, but with our powerful screener, you can f (https://stockanalysis.com/quote/epa/DPT/)
+- St Dupont SA, DPT:PAR profile - FT.com - Financial Times : Dec 11, 2026 · St Dupont SA (DPT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DPT:PAR)
+- Dupont De Nemours (DD) Competitors: Peer Stocks Compared : 2 days ago · Dupont De Nemours (DD) competitors: 12 similar companies, including PPG Industries, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/DD/competitors/)
+- ST Dupont (0E6R) Peers & Similar Stocks Comparison  ADVFN : 4 days ago · ST Dupont (0E6R) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/london/st-dupont-0E6R/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats S.T. Dupont : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de S.T. Dupont : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/st-dupont-FR0000054199-comptes.html)
 - ST Dupont Annual Report FY2026 - Document d’Enregistrement… : Jul 31, 2026 · Ce règlement s'appliquant aux exercices ouverts à compter du 1er janvier 2025, et l'exercice de la Société S.T. Dupont S.A ayant été ouvert le 1er avril 2025, les comptes annuels sont présentés pour la première fois selon les nouveaux  (https://financialfilings.com/filings/st-dupont/annual-report/2026/49853776/)
-- Société ST DUPONT : Chiffre d'affaires, statuts, extrait d ... : Adresse : 414 RUE SAINT-HONORE, 75008 PARIS Date de création : 04/12/2023 Enseigne : S.T. DUPONT Nom commercial : S.T. DUPONT Établissement secondaire Actif N°SIRET : 572 230 829 00192 (https://www.pappers.fr/entreprise/st-dupont-572230829)
-- Résultats entreprise ST DUPONT, chiffre d'affaires (CA) et ... : Consultez les données financières de ST DUPONT DPT Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPDPT/)
+- St Dupont (DPT.PA) Annual Report, Segments & Filings : Nov 27, 2026 · St Dupont (DPT.PA) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/dpt-pa/annual-report/)
+- Chiffre d'affaires et résultat ST Dupont, comptes détaillés ... : Consultez les comptes détaillés de la société ST Dupont. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/st-dupont-FR0000054199,FR.html)

@@ -1,6 +1,6 @@
 # VGP NV (VGP.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 452
 - Devise : EUR
-- Capitalisation : 1,960,451,456
-- PER (12 mois) : 7.792521
-- PER (prévu) : 14.371524
-- Cours / valeur comptable : 0.6819741
+- Capitalisation : 1,963,486,080
+- PER (12 mois) : 7.8045835
+- PER (prévu) : 14.39377
+- Cours / valeur comptable : 0.68302983
 - Marge nette : 109.9%
 - Marge opérationnelle : 68.4%
 - ROE : 8.6%
@@ -71,8 +71,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- VGP NV (VGPBF) Stock Competitors & Similar Stocks Comparison ...VGP NV: Actionnaires Dirigeants et Profil Société  VGP . : VGP NV (VGPBF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Description de l'Activité: VGP NV VGP NV est spécialisé dans la détention, le dével (https://seekingalpha.com/symbol/VGPBF/peers/comparison)
+- VGP NV: Actionnaires Dirigeants et Profil Société  VGP ... : 4 days ago · Description de l'Activité: VGP NV VGP NV est spécialisé dans la détention, le développement et la gestion d'actifs immobiliers semi-industriels situés en Europe centrale et en Allemagne. (https://www.zonebourse.com/cours/action/VGP-NV-418007/societe/)
+- VGP NV (VGP.BR) Stock Price, News, Quote & History - Yahoo ... : VGP NV, together with its subsidiaries, develops, owns, and manages logistics and semi-industrial real estate, and ancillary offices. The company operates through three segments: Investment,... (https://finance.yahoo.com/quote/VGP.BR/?fr=sycsrp_catchall)
+- VGP NV : Comparaison Sectorielle (Autre développement et ... : Sep 25, 2026 · Comparaison sectorielle VGP NV Autre développement et opérations immobilières (Immobilier) - Performances sectorielles VGPb: (https://www.zonebourse.com/cours/action/VGP-NV-111965278/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports - VGP : VGP reports results for first half 2020 – Press Release (including notes) – 24.08.2020 .pdf (https://www.vgpparks.eu/investors/reports/)
+- Comptes et résultats VGP : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de VGP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vgp-BE0003878957-comptes.html)
+- VGP NV (EBR:VGP) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for VGP NV (EBR:VGP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/VGP/revenue/)
+- VGP NV (VGP.BR) - Aperçu financier - CompaniesMarketCap.com : Ces chiffres proviennent des rapports annuels et intermédiaires de VGP NV. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les périodes. (https://companiesmarketcap.com/fr/vgp-nv/apercu/)

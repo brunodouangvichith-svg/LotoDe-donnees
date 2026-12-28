@@ -1,6 +1,6 @@
 # Wereldhave N.V. (WHA.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 104
 - Devise : EUR
-- Capitalisation : 824,630,656
-- PER (12 mois) : 12.277778
-- PER (prévu) : 9.3321295
-- Cours / valeur comptable : 0.76869565
+- Capitalisation : 819,966,400
+- PER (12 mois) : 12.208333
+- PER (prévu) : 9.279346
+- Cours / valeur comptable : 0.76434785
 - Marge nette : 30.1%
 - Marge opérationnelle : 64.2%
 - ROE : 6.3%
@@ -64,16 +64,22 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Wereldhave NV (WHA) Publicly Disclosed Competitors ... - ADVFN : Wereldhave NV (WHA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/WHA/competitors)
+- Wereldhave NV (WHA) Peers & Similar Stocks Comparison  ADVFN : Wereldhave NV (WHA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/WHA/peers-comparison)
+- Wereldhave N.V. (WRDEF) Stock Competitors & Similar Stocks ...Financial reports - WereldhaveWereldhave NV SWOT Analysis  : Wereldhave N.V. (WRDEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Wereldhave enhances daily life by investing in Full Service Platforms, offering shoppin (https://seekingalpha.com/symbol/WRDEF/peers/comparison)
+- Financial reports - Wereldhave : Wereldhave enhances daily life by investing in Full Service Platforms, offering shopping, dining, wellness, work, and community spaces sustainably. (https://www.wereldhave.com/investor-relations/financial-reports)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial reports - Wereldhave : Wereldhave enhances daily life by investing in Full Service Platforms, offering shopping, dining, wellness, work, and community spaces sustainably. (https://www.wereldhave.com/investor-relations/financial-reports)
+- Financial Reports - Wereldhave Belgium : Wereldhave enhances daily life by investing in Full Service Platforms, offering shopping, dining, wellness, work, and community spaces sustainably. (https://www.wereldhavebelgium.com/en/investors/reports-publications/financial-reports)
+- Comptes et résultats Wereldhave : chiffre d'affaires ... : Dec 17, 2026 · Retrouvez les comptes consolidés IFRS de Wereldhave : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/wereldhave-NL0000289213-comptes.html)
+- Investor presentations - Wereldhave : Apr 20, 2026 · Wereldhave enhances daily life by investing in Full Service Platforms, offering shopping, dining, wellness, work, and community spaces sustainably. (https://www.wereldhave.com/investor-relations/presentations)

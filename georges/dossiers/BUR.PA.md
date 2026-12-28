@@ -1,6 +1,6 @@
 # Burelle SA (BUR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 26,832
 - Devise : EUR
-- Capitalisation : 576,766,272
-- PER (12 mois) : 4.404284
-- Cours / valeur comptable : 0.32566777
+- Capitalisation : 566,247,744
+- PER (12 mois) : 4.3239627
+- Cours / valeur comptable : 0.31972855
 - Marge nette : 1.3%
 - Marge opérationnelle : 4.1%
 - ROE : 8.2%
@@ -64,22 +64,19 @@ Prochaine publication de résultats : 2027-03-08
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Burelle - Wikipedia : Burelle Participations, fully owned by Burelle SA, is a private equity investor focused on medium-sized companies outside the automotive sector. Its net asset value grew 11% in 2024, reaching €144 million, with new investment commitments totaling €39 (https://en.wikipedia.org/wiki/Burelle)
+- Burelle SA, BUR:PAR profile - FT.com - Financial Times : 4 days ago · Burelle SA is a France-based holding company active in three areas: Industry and Services, through its subsidiary Compagnie Plastic Omnium SA, investment in other businesses through Burelle... (https://markets.ft.com/data/equities/tearsheet/profile?s=BUR:PAR)
 - Burelle SA SWOT Analysis 2026: Strengths, Risks and Rivals : Burelle, headquartered in Quebec, Canada, was founded in 1941. It is a global plastics company, producing a broad range of plastic products and services for multiple markets, including automotive, medical, and industrial. (https://www.platformexecutive.com/swot_analysis/burelle/)
-- Burelle SA, BUR:PAR profile - FT.com - Financial Times : 3 days ago · Burelle SA is a France-based holding company active in three areas: Industry and Services, through its subsidiary Compagnie Plastic Omnium SA, investment in other businesses through Burelle... (https://markets.ft.com/data/equities/tearsheet/profile?s=BUR:PAR)
 - Accueil - Burelle SA : Holding familiale cotée en Bourse, Burelle SA contrôle et anime trois filiales opérant dans des secteurs différents, avec une même ambition de croissance et un même esprit de transmission. (https://burelle.fr/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 - Burelle SA : Feb 25, 2026 · Résultats 2025 Marge opérationnelle en progression de +11,4% à 490 M€ et EBITDA en hausse de +7,7% à 1 001 M€, portés par une très bonne exécution opérationnelle (https://burelle.fr/publications/categorie-actualites/resultats-annuels-2025/)
-- Comptes et résultats Burelle : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Burelle : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/burelle-FR0000061137-comptes.html)
-- Société BURELLE SA : Chiffre d'affaires, statuts, extrait d ... : BURELLE SA à LYON (69007) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/burelle-sa-785386319)
-- Société BURELLE (785386319) : Chiffre d'affaires, statuts ... : BURELLE à LYON (69007) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/burelle-785386319)
+- recherche indisponible (No results found.)

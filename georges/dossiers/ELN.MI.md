@@ -1,6 +1,6 @@
 # EL.En. S.p.A. (ELN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,459
 - Devise : EUR
-- Capitalisation : 1,464,535,936
-- PER (12 mois) : 22.530865
-- PER (prévu) : 20.694426
-- Cours / valeur comptable : 3.4834893
+- Capitalisation : 1,487,005,568
+- PER (12 mois) : 22.876543
+- PER (prévu) : 21.01193
+- Cours / valeur comptable : 3.5369349
 - Marge nette : 10.2%
 - Marge opérationnelle : 14.7%
 - Dette / capitaux propres (%) : 2.512
@@ -74,11 +74,14 @@ Prochaine publication de résultats : 2027-03-15
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- ElEn SpA (ELN) Comparaison des Concurrents Déclarés ... : ElEn SpA (ELN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ELN/concurrents)
+- EL EN SPA Firenze (PK) (ELEAF) Comparaison des Concurrents ... : EL EN SPA Firenze (PK) (ELEAF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/ELEAF/concurrents)
+- Enel SpA et son secteur d’activité en bourse : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ENELi)
+- EL EN SPA Firenze (PK) (ELEAF) - ADVFN : EL EN SPA Firenze (PK) (ELEAF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ELEAF/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- EL.En. S.p.A. (Elen Group) - Rapports annuels : El.En. S.p.A. est un fabricant italien de systèmes laser basé à Calenzano. Il est surtout connu pour ses lasers médicaux et esthétiques vendus sous des marques comme Deka, Quanta System et Asclepion. Il fabrique aussi des lasers industriels pour la d (https://companiesmarketcap.com/fr/elen-group/rapports-annuels/)
 - Reports and financial statements - El.En Group : Learn about the group's financial activities: reports and financial statements. Clear and comprehensive insights into financial performance. (https://elengroup.com/en/reports-financial-statements/)
 - Enel Financial Reports, Results & Key Data  Enel Group ... : Discover all updated financial data and information for Enel Group: reports, results, ratios and key indicators for investors. (https://www.enel.com/investors/financials)
 - Investor kit - El.En. Group : Sep 30, 2025 · In this section El.En. Group makes available an extract of useful documents for investors, such as statements, reports or presentation of results (https://elengroup.com/en/investor-kit/)
+- El.En. Investor Relations: Annual Reports & Filings ... : Dec 31, 2025 · El.En. investor relations: annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/elen/)

@@ -1,6 +1,6 @@
 # Davide Campari-Milano N.V. (CPR.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 4,935
 - Devise : EUR
-- Capitalisation : 8,405,130,752
-- PER (12 mois) : 43.8
-- PER (prévu) : 19.79717
-- Cours / valeur comptable : 2.1057692
+- Capitalisation : 8,294,789,632
+- PER (12 mois) : 43.225
+- PER (prévu) : 19.537275
+- Cours / valeur comptable : 2.078125
 - Marge nette : 8.9%
 - Marge opérationnelle : 18.1%
 - ROE : 6.7%
@@ -78,9 +78,9 @@ Prochaine publication de résultats : 2027-03-03
 ## Recherche web : secteur et parts de marché
 
 - Campari Group - Wikipedia : Davide Campari-Milano N.V., trading as Campari Group, is an Italian company active since 1860 in the branded beverage industry. It produces spirits, wines, and non-alcoholic apéritifs. (https://en.wikipedia.org/wiki/Campari_Group)
-- Davide Campari Milano NV, CPR:MIL profile - FT.com : 3 days ago · Davide Campari Milano NV, incorporated in the Netherlands, is a company active in the branded spirits industry. It owns an extensive and varied product portfolio of over 50 brands,... (https://markets.ft.com/data/equities/tearsheet/profile?s=CPR:MIL)
-- Investors  Campari Group : Aug 4, 2026 · The Campari Shareholder Centre contains detailed information on the Group’s current and historical share performance as well as details on policy such as dividends and loyalty shares (https://www.camparigroup.com/en/page/investors)
-- Davide Campari-Milano NV - Company Profile and SWOT Analysis : Davide Campari-Milano NV (Campari) is a manufacturer, distributor, and marketer of alcoholic and non-alcoholic beverages. The company's product portfolio includes aperitifs, whisky, tequila, champagne, cognac, vodka, rum, sparkling wines, gin, liqueu (https://www.researchandmarkets.com/reports/5610661/davide-campari-milano-nv-company-profile-and)
+- Davide Campari-Milano N.V. (DVCMY) Stock Competitors ...Campari Group - WikipediaDavide Campari Milano NV, CPR:MIL profi : Davide Campari-Milano N.V. (DVCMY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Davide Campari-Milano N.V., trading as Campari Group, is an Italian company active (https://seekingalpha.com/symbol/DVCMY/peers/comparison)
+- Davide Campari Milano NV, CPR:MIL profile - FT.com : 15 hours ago · Davide Campari Milano NV, incorporated in the Netherlands, is a company active in the branded spirits industry. It owns an extensive and varied product portfolio of over 50 brands,... (https://markets.ft.com/data/equities/tearsheet/profile?s=CPR:MIL)
+- Davide Campari-Milano NV - Company Profile and SWOT Analysis : May 21, 2026 · Davide Campari-Milano NV (Campari) is a manufacturer, distributor, and marketer of alcoholic and non-alcoholic beverages. (https://www.marketresearch.com/MarketLine-v3883/Davide-Campari-Milano-NV-Company-45602664/)
 
 ## Recherche web : résultats et perspectives
 

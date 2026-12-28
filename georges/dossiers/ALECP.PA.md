@@ -1,6 +1,6 @@
 # EuropaCorp (ALECP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 24
 - Devise : EUR
-- Capitalisation : 20,679,894
-- PER (prévu) : 3.6561048
-- Cours / valeur comptable : -4.714286
+- Capitalisation : 20,617,226
+- PER (prévu) : 3.6450255
+- Cours / valeur comptable : -4.7
 - Marge nette : -0.9%
 - Marge opérationnelle : 2.0%
 - Liquidité générale : 0.713
@@ -64,14 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- EuropaCorp - Wikipedia : EuropaCorp founded EuropaCorp Japan, a subsidiary of EuropaCorp based in Tokyo, with its core business distribution of feature films in Japan. It is a joint-venture with three Japanese companies: Asmik Ace, Sumitomo Corporation and Kadokawa Shoten. (https://en.wikipedia.org/wiki/EuropaCorp)
-- Chiffres clés - EuropaCorp : Au rang des premiers studios de cinéma européens, EuropaCorp a été fondé en 1999 par le cinéaste, scénariste et producteur français, Luc Besson. Au cours de ces dernières années, EuropaCorp s’est recentré sur son cœur de métier qu’est la production d (https://europacorp.com/fr/espace-investisseurs/chiffres-cles)
-- EuropaCorp : secteur d’activité, comparables et performances ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/ALECPp)
-- Analyse & Aperçu des parts de marché de Europcar  Similarweb : Voir les performances de Europcar en décembre 2025, analyser l'état des actions et la situation financière de Europcar, découvrir les principaux concurrents de Europcar, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/europcar.co.cr/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés - EuropaCorp : Au rang des premiers studios de cinéma européens, EuropaCorp a été fondé en 1999 par le cinéaste, scénariste et producteur français, Luc Besson. Au cours de ces dernières années, EuropaCorp s’est recentré sur son cœur de métier qu’est la production d (https://europacorp.com/fr/espace-investisseurs/chiffres-cles)
 - Europacorp (Paris 8e) : chiffre d'affaires, santé financière ... : Dec 9, 2026 · Une société de production audiovisuelle rentable et en recul : 22,3 M€ de ventes (−33 %) pour 1,33 M€ de bénéfice. Société mère d'un groupe : comptes consolidés 2024, 35,3 M€ de chiffre d'affaires (−5,8 %), résultat net de 866 k€, dont  (https://www.lescomptes.com/entreprise/europacorp-384824041)
+- Chiffres clés - EuropaCorp : Au rang des premiers studios de cinéma européens, EuropaCorp a été fondé en 1999 par le cinéaste, scénariste et producteur français, Luc Besson. Au cours de ces dernières années, EuropaCorp s’est recentré sur son cœur de métier qu’est la production d (https://europacorp.com/fr/espace-investisseurs/chiffres-cles)
 - Comptes et résultats EuropaCorp : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'EuropaCorp : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/europacorp-FR0010490920-comptes.html)
-- Société EUROPACORP : Chiffre d'affaires, statuts, extrait d ... : A titre indicatif, au 31 mars 2026, la Société détenait 112 187 actions, représentant 0,09% de son capital social, évaluées à 42 182 euros sur la base du cours de clôture de l’action EuropaCorp le 31 mars 2026. (https://www.pappers.fr/entreprise/europacorp-384824041)
+- 250625 CP résultats annuels 2024-25 - europacorp.com : Paris, le 25 juin 2025 – EuropaCorp, l’un des tout premiers studios de cinéma indépendants en Europe, producteur et distributeur d’œuvres cinématographiques, annonce ses résultats annuels consolidés au 31 mars 2025, approuvés par le Conseil d’adminis (https://europacorp.com/storage/211/250625_CP_résultats_annuels_2024-25.pdf)

@@ -1,6 +1,6 @@
 # Theraclion SA (ALTHE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 34
 - Devise : EUR
-- Capitalisation : 39,416,640
-- PER (prévu) : -5.2426267
-- Cours / valeur comptable : -103.600006
+- Capitalisation : 42,156,020
+- PER (prévu) : -5.6069794
+- Cours / valeur comptable : -110.8
 - Marge nette : 0.0%
 - Marge opérationnelle : -1840.8%
 - Liquidité générale : 3.175
@@ -63,11 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Theraclion : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALTHEp)
-- Consensus des analystes Theraclion, objectif cours action ... : Découvrez le consensus Bourse des analystes financiers pour l'action Theraclion. Les derniers avis et recommandations des brokers, les objectifs de cours et les prévisions financières. (https://www.boursier.com/actions/consensus/theraclion-FR0010120402,FR.html)
-- Theraclion: Actionnaires Dirigeants et Profil Société  ALTHE ... : 3 days ago · Theraclion est spécialisé dans le développement, la fabrication et la commercialisation d'équipements médicaux d'échothérapie associant thérapie par ultrasons focalisés (HIFU) et monitoring par... (https://www.zonebourse.com/cours/action/THERACLION-16421462/societe/)
-- Theraclion – Performance Metrics & Competitor Intelligence – 2026 : Theraclion reports estimated revenue of $14.8M, team of around 50+ employees, located in Malakoff, as part of its current growth phase. (https://compworth.com/company/theraclion)
+- Theraclion (OTCPK:TCLI.F) - Stock Analysis - Simply Wall St : July 6, 2026 - Research Theraclion's (OTCPK:TCLI.F) fundamentals, past performance, valuation, dividends and more. 
+- THERACLION Malakoff: startup Médical (levées de fonds & présentation entreprise) : April 10, 2026 - THERACLION fait partie des écosystèmes BioTech / HealthTech / MedTech / EdTech / DeepTech / French Tech Grand Paris 
+- Theraclion: Actionnaires Dirigeants et Profil Société  ALTHE  FR0010120402  Zonebourse : Theraclion est spécialisé dans le développement, la fabrication et la commercialisation d'équipements médicaux d'échothérapie associant… 
+- Profil société Theraclion, activité, actionnaires et dirigeants de l'entreprise ALTHE - FR0010120402 - Boursier.com : Consultez le profil de la société Theraclion. Accédez au descriptif des secteurs d'activité, à la liste des dirigeants et des actionnaires ainsi qu'aux caractéristiques boursières de la valeur. 
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Annual Financial Report 2025* - theraclion.com : We have called this meeting to report on the activities of Theraclion (hereinafter the "Company") during the fiscal year ended 31 December 2025, and to submit for your approval the annual financial statements of the Company for that fiscal year. (https://www.theraclion.com/wp-content/uploads/2026/06/Theraclion_Annual-Financial-Report_2025_ENG.pdf)
+- Comptes et résultats Theraclion : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Theraclion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/theraclion-FR0010120402-comptes.html)
+- Theraclion SA (ALTHE) Annual Reports & Filings : Theraclion SA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/theraclion/)
+- Theraclion SA 2025 filings — annual reports & disclosures : All 32 regulatory filings released by Theraclion SA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/theraclion/2025/)

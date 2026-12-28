@@ -1,6 +1,6 @@
 # Ryanair Holdings plc (RYA.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,8 +10,8 @@
 - Effectif : 35,000
 - Devise : EUR
 - Capitalisation : 27,895,382,016
-- PER (12 mois) : 15.748538
-- PER (prévu) : 17.7737
+- PER (12 mois) : 16.12575
+- PER (prévu) : 18.227352
 - Cours / valeur comptable : 2.4012482
 - Marge nette : 11.3%
 - Marge opérationnelle : 12.1%
@@ -69,16 +69,22 @@ Prochaine publication de résultats : 2027-01-25
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Zacks · RYAAY to Exit Oslo Gardermoen in March 2027 Amid Rising Airport Charges
+- 2026-12-28 · Investing.com · Airline, cruise stocks fall premarket after U.S. attacks Cuba
+- 2026-12-27 · TheStreet · Ryanair exits major market
 - 2026-12-23 · Zacks · Should Investors Buy Allegiant Stock Despite Its Higher Valuation?
 - 2026-12-23 · Investing.com · Raymond James sees improving European airline pricing, favours this stock
-- 2026-12-22 · Zacks · Ryanair Expands Vitoria Summer 2027 Schedule With 20% More Seats
-- 2026-12-21 · Zacks · Ryanair Expands Dublin Operations With Record 2027 Schedule
-- 2026-12-21 · Sky News · 'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ryanair - Wikipedia : It is widely considered to be the cheapest airline operating in Europe. 8 The airline was founded in 1984 by Christopher Ryan and Tony Ryan, from whom it takes its name. Today, the parent company, Ryanair Holdings Plc, operates airline subsidiaries R (https://en.wikipedia.org/wiki/Ryanair)
+- Top Ryanair (RYAAY) Competitors 2026  MarketBeat : 3 days ago · Is Ryanair (NASDAQ:RYAAY) the best stock in the Passenger Airlines industry? Compare RYAAY to competitors like DAL and UAL with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/RYAAY/competitors-and-alternatives/)
+- Ryanair Holdings PLC ADR Competitors: RYAAY Peers Compared : Ryanair Holdings PLC ADR (RYAAY) competitors: 12 peers include UAL and LUV. Compare the companies on market cap, P/E, margins and growth. (https://www.gngresearch.com/stock/RYAAY/competitors/)
+- Ryanair Holdings plc (RYAAY) Stock Competitors & Similar ...Ryanair Holdings PLC ADR (NASDAQGS:RYAAY) Market CapRyanair  : Ryanair Holdings plc (RYAAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 6 days ago · Ryanair Holdings PLC ADR (NASDAQGS:RYAAY) Market Cap as of today is 2 (https://seekingalpha.com/symbol/RYAAY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ryanair  Report : April 2025 September 2024 April 2024 Ryanair CMD – Sep. 23 September 2023 Boeing Order – May. 23 April 2023 (https://investor.ryanair.com/results-centre/)
+- Ryanair  Reports & Presentations : 2026 © Ryanair Group. All rights reserved. (https://investor.ryanair.com/results-/)
+- Ryanair - Annual Reports - CompaniesMarketCap.com : Ryanair Holdings plc is an Irish airline group based in Swords, County Dublin. It is best known for Ryanair, a low-fare airline flying short-haul routes across Europe. Its other airlines are Buzz, Lauda, Malta Air and Ryanair UK. (https://companiesmarketcap.com/ryanair/annual-reports/)
+- Ryanair Holdings Financial Statements 2017-2026  RYAAY : Mar 31, 2026 · Ten years of quarterly and annual financial statements and annual report data for Ryanair Holdings (RYAAY). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/RYAAY/ryanair-holdings/financial-statements)

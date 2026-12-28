@@ -1,6 +1,6 @@
 # Colt CZ Group SE (COLT.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Czech Republic
 - Effectif : 3,938
 - Devise : EUR
-- PER (12 mois) : 25.60227
-- PER (prévu) : 0.42648914
+- PER (12 mois) : 24.598484
+- PER (prévu) : 0.4097678
 - Marge nette : 6.3%
 - Marge opérationnelle : 0.0%
 - ROE : 12.1%
@@ -73,13 +73,13 @@ Prochaine publication de résultats : 2027-03-24
 ## Recherche web : secteur et parts de marché
 
 - Colt CZ Group SE (COLT) Comparaison des Concurrents Déclarés ... : Colt CZ Group SE (COLT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/colt-cz-COLT/concurrents)
-- Colt CZ Group SE (COLT) Peers & Similar Stocks Comparison  ADVFN : Colt CZ Group SE (COLT) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/COLT/peers-comparison)
 - Les marques concurrente de Colt CZ Group SE : Créée en (République Tchèque), Colt CZ Group SE possède 2173 marques concurrentes. Colt CZ Group SE est une marque de la société Colt CZ Group SE, cotée à la bourse de Etats-Unis. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-colt-cz-group-se-40000036279-cz0009008942/marques-concurrentes/)
-- Colt CZ Group SE : Comparaison sectorielle par Notation ... : Comparaison sectorielle Colt CZ Group SE Fabrication d'armes et munitions (Valeurs industrielles) - Performances sectorielles COLT:AMS (https://www.zonebourse.com/cours/action/COLT-CZ-GROUP-SE-207888830/secteur-notations/)
+- Colt CZ Group SE : Comparaison Sectorielle (Fabrication d ... : Comparaison sectorielle Colt CZ Group SE Fabrication d'armes et munitions (Valeurs industrielles) - Performances sectorielles 6QS: (https://www.zonebourse.com/cours/action/COLT-CZ-GROUP-SE-129100748/secteur-consensus/)
+- Colt CZ Group SE (COLT) Capitalisation - Investing.com : Nov 12, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Colt CZ Group SE car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/SEP:CZG/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results and Presentations - COLT CZ GROUP : Access financial results, annual reports, investor presentations, and other key documents from Colt CZ Group. (https://www.coltczgroup.com/en/investors/financial-results-and-presentations)
+- Colt CZ Group SE 2026 filings — annual reports & disclosures : All 53 regulatory filings released by Colt CZ Group SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/colt-cz-group-se/2026/)
 - Comptes et résultats Colt : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Colt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/colt-CZ0009008942-comptes.html)
-- Colt CZ Group SE (COLT) Chiffre d'affaires - Investing.com : Nov 18, 2026 · Le minimum en termes de chiffre d'affaires pour Colt CZ sur les 5 dernières années a été atteint en décembre 2021 à 10,721 milliards. La chiffre d'affaires de Colt CZ a augmenté au... (https://fr.investing.com/pro/SEP:CZG/explorer/total_rev)
-- Colt CZ Group SE: Financial Data Forecasts Estimates and ... : 4 days ago · Colt CZ Group SE: Forcasts, revenue, earnings, analysts expectations, ratios for Colt CZ Group SE Stock  COLT  CZ0009008942 (https://www.marketscreener.com/quote/stock/COLT-CZ-GROUP-SE-119082312/finances/)
+- Colt CZ Group SE (PRA:COLT) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Colt CZ Group SE (PRA:COLT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/pra/COLT/financials/)

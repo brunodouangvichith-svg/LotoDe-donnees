@@ -1,6 +1,6 @@
 # SpareBank 1 Nordmøre (SNOR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 221
 - Devise : NOK
-- Capitalisation : 1,667,378,048
-- PER (12 mois) : 11.358025
-- PER (prévu) : 9.897795
-- Cours / valeur comptable : 0.38163823
+- Capitalisation : 1,681,876,992
+- PER (12 mois) : 11.45679
+- PER (prévu) : 9.983863
+- Cours / valeur comptable : 0.38495684
 - Marge nette : 44.1%
 - Marge opérationnelle : 53.3%
 - ROE : 9.9%
@@ -57,8 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Best SpareBank 1 Nordmøre Alternatives & Competitors (2026) : How SpareBank 1 Nordmøre compares in its market SpareBank 1 Nordmøre operates in banking and serves businesses in 6509 Kristiansund, Norway. Below is a curated list of companies that buyers most often evaluate alongside SpareBank 1 Nordmøre, with qui (https://compworth.com/company/sparebank-1-nordmore/alternatives)
+- SpareBank 1 Nordmøre: Revenue, Competitors, Alternatives : SpareBank 1 Nordmøre top competitors are Bank Norwegian, OBOS-banken and Bulder and they have annual revenue of $34.2M and 148 employees. (https://growjo.com/company/SpareBank_1_Nordmøre)
+- SpareBank 1 Nordmøre : Comparaison Sectorielle (Banques ... : Comparaison sectorielle SpareBank 1 Nordmøre Banques - Autres (Services Financiers) - Performances sectorielles MZ3: (https://www.zonebourse.com/cours/action/SPAREBANK-1-NORDMORE-151443383/secteur-consensus/)
+- SpareBank 1 Nordmore (0TD0) Peers & Similar Stocks Comparison ... : SpareBank 1 Nordmore (0TD0) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://ca.advfn.com/stock-market/london/0TD0/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapporter  SpareBank 1 Nordmøre : SpareBank 1 Nordmøre presenterer alternative resultatmål (APM'er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standards) og er nødvendigvis ikke direkte sammenlignbare med an (https://www.sparebank1.no/nb/nordmore/om-oss/investor/finansiell-info/rapporter.html)
+- SpareBank 1 Nordmøre 2025 filings — annual reports ... : All 256 regulatory filings released by SpareBank 1 Nordmøre in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-nordmre/2025/)
+- SpareBank 1 Nordmøre (OSL:SNOR) Financial Ratios : Dec 31, 2022 · Financial ratios for SpareBank 1 Nordmøre (OSL:SNOR). Includes annual, quarterly and trailing numbers with history and charts. (https://stockanalysis.com/quote/osl/SNOR/financials/ratios/)
+- SpareBank 1 Nordmøre (SNOR) Annual Reports & Filings : SpareBank 1 Nordmøre annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-nordmre/)

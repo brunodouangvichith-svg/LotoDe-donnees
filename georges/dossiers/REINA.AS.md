@@ -1,6 +1,6 @@
 # Reinet Investments S.C.A. (REINA.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Asset Management
 - Pays : Luxembourg
 - Devise : EUR
-- Capitalisation : 4,331,824,640
-- PER (12 mois) : 42.50862
-- Cours / valeur comptable : 0.6799316
+- Capitalisation : 4,309,862,400
+- PER (12 mois) : 42.293106
+- Cours / valeur comptable : 0.67648435
 - Marge nette : 95.2%
 - Marge opérationnelle : 95.2%
 - ROE : 1.5%
@@ -59,4 +59,7 @@ Prochaine publication de résultats : 2027-05-26
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reinet Investments : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Reinet Investments : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/reinet-investments-LU0383812293-comptes.html)
+- Reinet Annual Report 2026 available on reinet.com : Jul 2, 2026 · Copies of the Annual Report may be obtained from the registered office of the Company at the address below or by contacting info@reinet.com. The Annual Report reflects the information which was released in the Company's annual results a (https://www.listcorp.com/jse/rni/reinet-investments/news/reinet-annual-report-2026-available-on-reinet-com-3372806.html)
+- Reinet Investments SCA (via Public) / Reinet Annual Report ... : Feb 7, 2026 · Reinet Investments SCA published this content on July 02, 2026, and is solely responsible for the information contained herein. Distributed via Public Technologies (PUBT), unedited and unaltered, on July 02, 2026 at 05:31 UTC. (https://www.publicnow.com/view/8162C9D12B7377E3327F4949F1C5F8D631922248)
+- Reinet Annual Report 2025 available on reinet.com - CentralCharts : Jul 3, 2025 · Copies of the Annual Report may be obtained from the registered office of the Company at the address below or by contacting info@reinet.com. The Annual Report reflects the information which was released in the Company’s annual results a (https://www.centralcharts.com/en/434898-reinet-investments/news/5181160-reinet-annual-report-2025-available-on-reinet-com)

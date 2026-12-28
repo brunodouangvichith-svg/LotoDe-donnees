@@ -1,6 +1,6 @@
 # Gefran S.p.A. (GE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 741
 - Devise : EUR
-- Capitalisation : 167,578,816
-- PER (12 mois) : 16.857143
-- PER (prévu) : 15.424837
-- Cours / valeur comptable : 1.5915835
+- Capitalisation : 166,868,736
+- PER (12 mois) : 16.785715
+- PER (prévu) : 15.359477
+- Cours / valeur comptable : 1.5848395
 - Marge nette : 7.1%
 - Marge opérationnelle : 9.7%
 - ROE : 9.8%
@@ -67,22 +67,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Chiffres par secteur - Gefran s.p.a. : Gefran - Beyond Technology Contacts Giovanna Franceschetti Chargé (e) de relations investisseurs Contacts Téléphone +39 030 9888 1 (https://www.gefran.fr/indicateurs-financiers/chiffres-par-secteur/)
-- Information by sector - Gefran spa : Dec 31, 2024 · Gefran - Beyond Technology Subscribe to the Mail Alert, to receive Gefran's latest financial news. Sign up (https://www.gefran.com/key-financials/information-by-sector/)
-- Top Gefran Alternatives, Competitors - CB Insights : Gefran 's alternatives and competitors See how Gefran compares to similar products. Gefran 's top competitors include Zerynth, Eurotherm, and Zensor. (https://www.cbinsights.com/company/gefran/alternatives-competitors)
+- Top Gefran Alternatives, Competitors - CB Insights : See how Gefran compares to similar products. Gefran 's top competitors include Zerynth, Eurotherm, and Zensor. Zerynth is a company involved in industrial digitalization, providing solutions in the manufacturing sector with a focus on AI and Industri (https://www.cbinsights.com/company/gefran/alternatives-competitors)
+- Top Gefran Competitors and Alternatives  Craft.co : Gefran's main competitors include Measurement Specialties, Crouzet, RM2 and Process Sensors. Compare Gefran to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/gefran/competitors)
 - Gefran S.p.A. : Comparaison Sectorielle (Composants ... : Comparaison sectorielle Gefran S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles GF7:FRA (https://www.zonebourse.com/cours/action/GEFRAN-S-P-A-45013422/secteur-consensus/)
+- Gefran Competitors and Alternatives - Owler : Gefran's top competitors include AZO, 126 and Honeywell. See the full list of Gefran alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/gefran/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Statement of financial position - Gefran spa : Dec 31, 2024 · Gefran - Beyond Technology Subscribe to the Mail Alert, to receive Gefran's latest financial news. (https://www.gefran.com/key-financials/statement-of-financial-position/)
+- Statement of financial position - Gefran spa : Dec 31, 2024 · Subscribe to the Mail Alert, to receive Gefran's latest financial news. (https://www.gefran.com/key-financials/statement-of-financial-position/)
 - Key financials - Gefran spa : Invest in Gefran Key consolidated figures Information by sector Statement of financial position Statement of profit (loss) Cash flow statement Management Corporate bodies Shareholders’ Meetings Documents, procedures and shareholders’ agreements Inter (https://www.gefran.com/key-financials/)
-- Gefran S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 12, 2026 · Gefran S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 141,19 millions ... (https://www.zonebourse.com/actualite-bourse/gefran-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d18af621)
-- Key financials - Gefran s.p.a. : Gefran SpA - Via Sebina, 74, 25050 Provaglio d'Iseo, Brescia - Italia (https://www.gefran.it/key-financials/)
+- Comptes annuels - Gefran s.p.a. : Subscribe to the Mail Alert, to receive Gefran's latest financial news. Copyright © 2025 - All rights reserved. (https://www.gefran.fr/indicateurs-financiers/comptes-annuels/)
+- Gefran SpA (GE.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Gefran SpA (GE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ge-mi/annual-report/)

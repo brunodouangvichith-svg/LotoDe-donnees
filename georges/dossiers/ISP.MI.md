@@ -1,6 +1,6 @@
 # Intesa Sanpaolo S.p.A. (ISP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -55,22 +55,22 @@ Prochaine publication de résultats : 2027-02-08
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Simply Wall St. · UniCredit Stock And 2 Italian Bank Shares Tied to Sovereign Spreads
 - 2026-12-21 · Investing.com · Technoprobe launches buyback program, shares jump
 - 2026-12-15 · Oilprice.com · Eni-Backed Hergo Secures €70 Million for Italian Solar Projects
 - 2026-12-03 · Retail Banker International · Intesa gains Italian antitrust clearance for Monte Paschi takeover
 - 2026-12-03 · Simply Wall St. · 3 European Bank Stocks With The Most To Gain From Consolidation
-- 2026-12-02 · Euronews · Italian antitrust clears Intesa Sanpaolo's takeover of Monte dei Paschi with strict conditions
 
 ## Recherche web : secteur et parts de marché
 
-- Intesa Sanpaolo Competitors and Alternatives (2026) : 2 days ago · Intesa Sanpaolo competitors by business: UniCredit, Banco BPM and BPER in Italy, Mediolanum and Fineco in advice, Generali, Revolut and Satispay. (https://www.bankingnewsai.com/banks/intesa-sanpaolo/competitors)
-- Intesa Sanpaolo S.p.A. (IITSF) Stock Competitors & Similar ...Intesa Sanpaolo SPA (ID) (IITSF) Comparaison des Concurren : Intesa Sanpaolo S.p.A. (IITSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Intesa Sanpaolo SPA (ID) (IITSF) comparaison des indicateurs - comparez les conc (https://seekingalpha.com/symbol/IITSF/peers/comparison)
-- Intesa Sanpaolo SPA (ID) (IITSF) Comparaison des Concurrents ... : Intesa Sanpaolo SPA (ID) (IITSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/IITSF/concurrents)
+- Intesa Sanpaolo - Wikipedia : As part of the authorization of the merger, the Italian Competition Authority (AGCM) forbid Intesa Sanpaolo to open any new branches for two years in the provinces of Udine and Gorizia (Friuli – Venezia Giulia region), provinces of Rovigo and Padua ( (https://en.wikipedia.org/wiki/Intesa_Sanpaolo)
+- Intesa Sanpaolo Competitors and Alternatives (2026) : 4 days ago · Intesa Sanpaolo competitors by business: UniCredit, Banco BPM and BPER in Italy, Mediolanum and Fineco in advice, Generali, Revolut and Satispay. (https://www.bankingnewsai.com/banks/intesa-sanpaolo/competitors)
 - Top Intesa Sanpaolo Competitors and Alternatives  Craft.co : Intesa Sanpaolo's main competitors include Credito Emiliano, Azimut, Odeabank and Money Dashboard. Compare Intesa Sanpaolo to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/intesa-sanpaolo/competitors)
+- Intesa Sanpaolo SpA : secteur d’activité, comparables et ... : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ISPi)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - Intesa Sanpaolo : 4 days ago · This section contains the annual and interim reports of Intesa Sanpaolo and its Subsidiaries, published after 1 January 2007, that is the date when the merger between Banca Intesa and Sanpaolo IMI took effect. (https://group.intesasanpaolo.com/en/investor-relations/financial-reports)
-- Société INTESA SANPAOLO SPA : Chiffre d'affaires, statuts ... : INTESA SANPAOLO SPA à TURIN () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/intesa-sanpaolo-spa-478952955)
-- Résultats entreprise INTESA SANPAOLO, chiffre d'affaires (CA ... : Consultez les données financières de INTESA SANPAOLO ISP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gISP/)
-- Résultats entreprise INTESA SANPAOLO, chiffre d'affaires (CA ... : Consultez les données financières de INTESA SANPAOLO IES Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTIES/)
+- Financial reports - Intesa Sanpaolo : 6 days ago · This section contains the annual and interim reports of Intesa Sanpaolo and its Subsidiaries, published after 1 January 2007, that is the date when the merger between Banca Intesa and Sanpaolo IMI took effect. (https://group.intesasanpaolo.com/en/investor-relations/financial-reports)
+- Intesa Sanpaolo Annual Report 2025 - financialfilings.com : Apr 3, 2026 · The Italian original is available on group.intesasanpaolo.com. This document contains certain forward-looking statements, projections, objectives, estimates and forecasts reflecting the Intesa Sanpaolo management's current views with re (https://financialfilings.com/filings/intesa-sanpaolo/annual-report/2026/33272828/)
+- Intesa Sanpaolo SpA (ISP.MI) Financial Statements & Ratios : 5 days ago · Intesa Sanpaolo SpA (ISP.MI) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/isp-mi/financials/)
+- BIT:ISP Financials  Intesa Sanpaolo SpA - Investing.com : This summary highlights critical numbers from key financial reports, including the Intesa Sanpaolo annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/intesa-sanpaolo-financial-summary)

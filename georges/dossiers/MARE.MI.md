@@ -1,6 +1,6 @@
 # Mare Group S.p.A. (MARE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 706
 - Devise : EUR
-- Capitalisation : 157,092,960
-- PER (prévu) : 13.076354
-- Cours / valeur comptable : 3.5900104
+- Capitalisation : 148,441,472
+- PER (prévu) : 12.356207
+- Cours / valeur comptable : 3.3922997
 - Marge nette : -7.0%
 - Marge opérationnelle : 1.6%
 - ROE : -11.7%
@@ -70,11 +70,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Mare Group S.p.A. : Comparaison Sectorielle (Services et ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Consensus sectoriel (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-consensus/)
-- Mare Group S.p.A. : Comparaison Sectorielle de la ... : Services et conseil en informatique - Autres Bourse Actions Action MARE Secteur Mare Group S.p.A. Valorisations sectorielles (https://www.zonebourse.com/cours/action/MARE-GROUP-S-P-A-170520600/secteur-valorisation/)
-- Mare Engineering Group SpA, MARE:MIL profile - FT.com : 3 days ago · Mare Engineering Group SpA is an Italy-based company. The Company is engaged in design and implement technological innovation for Industry, SMEs and Public Administration. (https://markets.ft.com/data/equities/tearsheet/profile?s=MARE:MIL)
-- Mare Group S.p.A.: Financial Data Forecasts Estimates and ... : Mar 27, 2025 · Mare Group S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Mare Group S.p.A. Stock  MARE  IT0005588626 (https://www.marketscreener.com/quote/stock/MARE-GROUP-S-P-A-170520600/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- MARE.IT  Mare Engineering Group S.p.A. Financial Statements ... : Mare Engineering Group S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View MARE.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/MARE/financials)
+- Mare Group (BIT:MARE) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Mare Group (BIT:MARE) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/MARE/financials/)
+- Résultats entreprise MARE GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de MARE GROUP MARE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gMARE/)
+- Annual Reports - Marex : Download Marex Group plc’s annual reports and financial statements, with insight into our financial performance, strategy and growth. Archive back to 2018. (https://www.marex.com/investors/annual-reports)

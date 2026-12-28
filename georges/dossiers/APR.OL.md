@@ -1,6 +1,6 @@
 # Appear ASA (APR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 242
 - Devise : NOK
-- Capitalisation : 1,688,785,024
-- PER (12 mois) : 29.928057
-- PER (prévu) : 13.706754
-- Cours / valeur comptable : 2.6724913
+- Capitalisation : 1,676,606,336
+- PER (12 mois) : 29.71223
+- PER (prévu) : 13.607907
+- Cours / valeur comptable : 2.6532185
 - Marge nette : 7.3%
 - Marge opérationnelle : 9.3%
 - ROE : 11.2%
@@ -73,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Appear ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Appear ASA Equipement de radiodiffusion (Technologie) - Performances sectorielles APR: (https://www.zonebourse.com/cours/action/APPEAR-ASA-198083077/secteur-notations/)
-- Appear ASA : Comparaison Sectorielle (Equipement de ... : Comparaison sectorielle Appear ASA Equipement de radiodiffusion (Technologie) - Performances sectorielles APR: (https://www.zonebourse.com/cours/action/APPEAR-ASA-198083077/secteur-consensus/)
-- Analyse SWOT : définition, étapes et exemples 2026 • AsanaAppear ASA : Comparaison Sectorielle de la Valorisation ...Ana : L’analyse SWOT est une technique utilisée pour identifier les forces, les faiblesses, les opportunités et les menaces qui entourent votre entreprise, mais elle peut tout aussi bien s’appliquer à un projet unique. Par ailleurs, bien qu’elle soit major (https://asana.com/fr/resources/swot-analysis)
-- Appear ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Appear ASA Equipement de radiodiffusion (Technologie) - Performances sectorielles APR: (https://ch.zonebourse.com/cours/action/APPEAR-ASA-198083077/secteur-valorisation/)
+- Appear ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Appear ASA Equipement de radiodiffusion (Technologie) - Performances sectorielles 69R: (https://www.zonebourse.com/cours/action/APPEAR-ASA-199165728/secteur-notations/)
+- Appear ASA : Comparaison Sectorielle (Equipement de ... : Comparaison sectorielle Appear ASA Equipement de radiodiffusion (Technologie) - Performances sectorielles APR O:STO (https://www.zonebourse.com/cours/action/APPEAR-ASA-198481767/secteur-revisions/)
+- Analyse concurrentielle comment comparer votre part de marche ... : L'analyse concurrentielle est un aspect crucial de la stratégie commerciale qui implique d'évaluer et de comparer votre part de marché à celle de vos concurrents. (https://fastercapital.com/fr/contenu/Analyse-concurrentielle---comment-comparer-votre-part-de-marche-a-celle-de-vos-concurrents.html)
+- Appear ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Appear ASA Equipement de radiodiffusion (Technologie) - Performances sectorielles APR: (https://ch.zonebourse.com/cours/action/APPEAR-ASA-198083077/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Le nouveau venu en Bourse Appear affiche une forte croissance de son chiffre d'affaires et de son résultat opérationnel  : November 25, 2025 - L'entreprise maintient ses perspectives annuelles, tablant sur un chiffre d'affaires d'environ 800 millions de couronnes norvégiennes… 
-- Compte rendu d’appel sur les résultats : Appear creuse ses pertes au T3 2026, l’action gagne 5,6% Par Investing.com : October 29, 2026 - Appear a maintenu ses prévisions de chiffre d’affaires annuel 2026 entre 880 millions et 920 millions NOK, ce qui implique une croissance… 
-- Appear ASA: Results for the fourth quarter and full year 2025  Appear : For 2026, Appear guides for full-year revenue of approximately NOK 1.0 billion, implying year-on year growth of 25% compared to 2025. 
-- Appear ASA: Results for the fourth quarter and full year 2025 - Inderes : For 2026, Appear guides for full-year revenue of approximately NOK 1.0 billion, implying year-on year growth of 25% compared to 2025. 
+- Investors  Appear : View upcoming financial reporting dates and significant events relevant to shareholders. This section provides access to all of Appear ’s regulatory announcements. Discover our latest announcements, press releases, and customers stories. (https://www.appear.net/investors/)
+- Appear ASA 2026 filings — annual reports & disclosures : Oct 29, 2026 · All 46 regulatory filings released by Appear ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/appear-asa/2026/)
+- Appear ASA (OSL:APR) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Appear ASA (OSL:APR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/APR/revenue/)
+- OL:APR Financials  Appear ASA - Investing.com : Find the Appear financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Appear... (https://www.investing.com/equities/appear-financial-summary)

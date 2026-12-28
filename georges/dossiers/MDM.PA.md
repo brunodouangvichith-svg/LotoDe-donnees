@@ -1,6 +1,6 @@
 # Maisons du Monde S.A. (MDM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 6,034
 - Devise : EUR
-- Capitalisation : 133,446,104
-- PER (prévu) : -1.4818182
-- Cours / valeur comptable : 0.27166665
+- Capitalisation : 129,843,880
+- PER (prévu) : -1.4418182
+- Cours / valeur comptable : 0.26433334
 - Marge nette : -42.0%
 - Marge opérationnelle : -5.2%
 - ROE : -185.4%
@@ -72,7 +72,7 @@ Prochaine publication de résultats : 2027-03-08
 
 ## Recherche web : résultats et perspectives
 
-- Résultats et Chiffres d'affaire  Corporate Maisons du monde : Jul 25, 2025 · Présentation des résultats annuels 2024 et perspectives 2025-2026 (en anglais uniquement) pdf / 3.66 Mo 04 février 2025 (https://corporate.maisonsdumonde.com/fr/finance/resultats-et-chiffres-daffaire?filter=2025)
-- Comptes et résultats Maisons du Monde : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Maisons du Monde : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/maisons-du-monde-FR0013153541-comptes.html)
+- Comptes et résultats Maisons du Monde : chiffre d'affaires ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Maisons du Monde : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/maisons-du-monde-FR0013153541-comptes.html)
+- Maisons du Monde (MDM.PA) Annual Report, Segments & Filings : 1 day ago · Maisons du Monde (MDM.PA) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/mdm-pa/annual-report/)
 - Chiffre d'affaires et résultat Maisons du Monde, comptes ... : Consultez les comptes détaillés de la société Maisons du Monde. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/maisons-du-monde-FR0013153541,FR.html)
-- Maisons du Monde : chiffres clés, résultats et profil de la ... : Retrouvez les chiffres clés Maisons du Monde et l’analyse financière de la société : résultats, bilan, compte de résultat et principaux ratios pour évaluer la performance et la solidité du groupe. (https://www.abcbourse.com/analyses/chiffres/MDMp)
+- Maisons du Monde (EPA:MDM) Revenue - Stock Analysis : 2 hours ago · Maisons du Monde had revenue of 423.18M EUR in the half year ending June 30, 2026, a decrease of 16.34%. This brings the company's total for the last twelve months to 939.64M, down 4.23% year-over-year. In the year 2025, Maisons du Mond (https://stockanalysis.com/quote/epa/MDM/revenue/)

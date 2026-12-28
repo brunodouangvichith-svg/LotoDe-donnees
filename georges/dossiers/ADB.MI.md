@@ -1,6 +1,6 @@
 # Aeroporto Guglielmo Marconi di Bologna S.p.A. (ADB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 673
 - Devise : EUR
-- Capitalisation : 329,466,048
-- PER (12 mois) : 13.028571
-- PER (prévu) : 21.233992
-- Cours / valeur comptable : 1.393643
+- Capitalisation : 328,021,024
+- PER (12 mois) : 12.971429
+- PER (prévu) : 21.644815
+- Cours / valeur comptable : 1.3875306
 - Marge nette : 12.8%
 - Marge opérationnelle : 18.8%
 - ROE : 11.0%
@@ -80,5 +80,5 @@ Ratios calculés :
 
 - Airport G. Marconi Bologna BLQ - Financial Statements & Reports : All the documents relating to the financial statements: reports and updated reports on the performance of the Airport G. Marconi Bologna BLQ. (https://www.bologna-airport.it/en/investor-relations/documents/financial-statements-e-reports/?idC=62620)
 - AdB Group 2025 Annual Report - bologna-airport.it : 2025 was a year of growth and consolidation for Bologna's Guglielmo Marconi Airport, within a complex macroeconomic and geopolitical environment - although one in which demand for air mobility continued to demonstrate resilience. (https://www.bologna-airport.it/System/3312949/AdB-Group-2025-Annual-Report.pdf)
-- Aeroporto Guglielmo Marconi di Bologna S.p.A. présente ses ... : Mar 16, 2026 · Pour l'année complète, la société a affiché un chiffre d'affaires de 181,41 millions d'euros, contre 166,05 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/aeroporto-guglielmo-marconi-di-bologna-s-p-a-presente-ses-resultats-annuels-pour-l-exercice-clos-le-ce7e5ed9dd8df722)
 - ADB.IT  Aeroporto Guglielmo Marconi di Bologna S.p.A ... : Aeroporto Guglielmo Marconi di Bologna S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ADB.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/ADB/financials)
+- 169.DE  Aeroporto Guglielmo Marconi di Bologna S.p.A ...Aeroporto Guglielmo Marconi di Bologna S.p.A. présente ses ...Ae : Aeroporto Guglielmo Marconi di Bologna S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View 169.DE financial statements in full. Mar 16, 2026 · Pour l'année complète, la société a affiché un chiffre d'affai (https://www.wsj.com/market-data/quotes/DE/XFRA/169/financials)

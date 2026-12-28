@@ -1,6 +1,6 @@
 # Storebrand ASA (STB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 2,490
 - Devise : NOK
-- Capitalisation : 86,519,947,264
-- PER (12 mois) : 20.0
-- PER (prévu) : 15.28673
-- Cours / valeur comptable : 2.6607938
+- Capitalisation : 86,853,042,176
+- PER (12 mois) : 19.923592
+- PER (prévu) : 15.345582
+- Cours / valeur comptable : 2.6710374
 - Marge nette : 4.6%
 - Marge opérationnelle : 82.8%
 - ROE : 13.7%
@@ -64,8 +64,14 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Storebrand — Wikipédia : Storebrand est une société de services financiers en Norvège. En volume, les principales activités de l'entreprise sont liées à l' assurance-vie. Cependant, la société a également des divisions importantes travaillant sur les produits d' investisseme (https://fr.wikipedia.org/wiki/Storebrand)
+- Compare Storebrand ASA (STB) vs. Competitors - TipRanks : Find Storebrand ASA Stock competitors. Compare other Stocks that are similar to STB in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:stb/similar-stocks)
+- Storebrand Asa Nk 5 (PK) (SREDF) Comparaison des Concurrents ... : Sep 24, 2026 · Storebrand Asa Nk 5 (PK) (SREDF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SREDF/concurrents)
+- The Storebrand Group : The Storebrand Group is a leading player in the Nordic market for long-term savings and insurance. We manage more than NOK 1000 billion, making Storebrand Norway's largest asset manager. (https://www.storebrand.no/en/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual reports for the Storebrand group - Storebrand : Here you find the Storebrand group's annual reports with results, strategy and plan for long-term value creation. (https://www.storebrand.com/welcome/investor-relations/annual-reports-archive)
+- Storebrand ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Storebrand ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. (https://financialfilings.com/companies/storebrand/)
+- Storebrand Investor Relations : Get an overview of the Storebrand affairs. Here you can find our strategies, reports and presentations, news and more. (https://www.storebrand.com/welcome/investor-relations)
+- Storebrand ASA 2026 filings: annual reports & disclosures : All 508 regulatory filings released by Storebrand ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/storebrand/2026/)

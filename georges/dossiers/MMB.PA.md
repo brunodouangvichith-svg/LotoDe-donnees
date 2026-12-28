@@ -1,6 +1,6 @@
 # Lagardere SA (MMB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 33,000
 - Devise : EUR
-- Capitalisation : 2,686,013,440
-- PER (12 mois) : 12.789115
-- PER (prévu) : 7.88756
-- Cours / valeur comptable : 3.0698888
+- Capitalisation : 2,754,592,512
+- PER (12 mois) : 13.115646
+- PER (prévu) : 8.088944
+- Cours / valeur comptable : 3.1482692
 - Marge nette : 2.2%
 - Marge opérationnelle : 6.8%
 - ROE : 27.8%
@@ -73,9 +73,9 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : secteur et parts de marché
 
 - Lagardère (entreprise) — Wikipédia : Le groupe est fondé en 1992 par Jean-Luc Lagardère, dirigeant de l'équipementier Matra que l'homme d'affaires transforme en conglomérat, se diversifiant dans l’armement, les transports, les télécoms et les médias. (https://fr.wikipedia.org/wiki/Lagardère_(entreprise))
+- Lagardere SA (LGDDF) Stock Competitors & Similar Stocks ...Analyse Lagardere Group de la part de marché pour février 202 : Lagardere SA (LGDDF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Lagardere Group en février 2026, analyser l'état des actions et l (https://seekingalpha.com/symbol/LGDDF/peers/comparison)
 - Analyse Lagardere Group de la part de marché pour février 2026 : Voir les performances de Lagardere Group en février 2026, analyser l'état des actions et la situation financière de Lagardere Group, découvrir les principaux concurrents de Lagardere Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lagardere.com/)
-- Lagardere SA, MMB:PAR profile - FT.com - Financial Times : 3 days ago · Lagardere SA (MMB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MMB:PAR)
-- Lagardère S.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Lagardère S.A. (LAG). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LAGARDERE-S-A-438440/finances-segments/)
+- Lagardere SA, MMB:PAR profile - FT.com - Financial Times : 5 days ago · Lagardere SA (MMB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MMB:PAR)
 
 ## Recherche web : résultats et perspectives
 

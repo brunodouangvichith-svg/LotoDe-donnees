@@ -1,6 +1,6 @@
 # Ecomembrane S.p.A. (ECMB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,12 +67,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Ecomembrane S.p.A. : Comparaison Sectorielle (Construction d ... : Comparaison sectorielle Ecomembrane S.p.A. Construction d'infrastructures gazières (Valeurs industrielles) - Performances sectorielles ECMB:BIT (https://www.zonebourse.com/cours/action/ECOMEMBRANE-S-P-A-153890383/secteur-consensus/)
 - Ecomembrane S.p.A. : Performances sectorielles - Construction ... : Comparaison sectorielle Ecomembrane S.p.A. Construction d'infrastructures gazières (Valeurs industrielles) - Performances sectorielles IY0:FRA (https://www.zonebourse.com/cours/action/ECOMEMBRANE-S-P-A-154346723/secteur/)
+- ECMB Ecomembrane spa (ECMB) Peers Comparison - ADVFN : What companies are the main peers of Ecomembrane spa (ECMB)? The main peers of Ecomembrane spa (ECMB) are BIO-UV Group S.A., Esautomotion S.p.A., Aumann AG, Hydrogen-Refueling-Solutions SA... (https://uk.advfn.com/stock-market/BIT/ECMB/peers-comparison)
 - Ecomembrane – I Gasometri dell'era moderna : We are specialist manufacturers of gasholders, gasholder domes and PVC-coated fabric membrane covers, guaranteed by top-performing and safe welding systems. Ecomembrane is first and foremost competent and methodical. (https://www.ecomembrane.com/en/)
-- Ecomembrane S.p.A.: Shareholders Board Members Managers and ... : Aug 31, 2021 · Business description: Ecomembrane S.p.A. Ecomembrane specializes in the design and development of components for biogas power plants and thermal energy production. (https://www.marketscreener.com/quote/stock/ECOMEMBRANE-S-P-A-153890383/company/)
 
 ## Recherche web : résultats et perspectives
 
 - Bilanci e Relazioni Periodiche – Ecomembrane : Ecomembrane_Relazione bilancio separato 2023_BDO DOWNLOAD 08/04/2024 Ecomembrane_Relazione bilancio consolidato_ 2023_BDO DOWNLOAD 08/04/2024 Bilancio di esercizio al 31 12 2023 (https://www.ecomembrane.com/investors/bilanci-e-relazioni-periodiche/)
 - Ecomembrane 2025 filings — annual reports & disclosures : All 30 regulatory filings released by Ecomembrane in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ecomembrane/2025/)
 - Ecomembrane S.p.A. publie ses résultats annuels pour l ... : Apr 3, 2026 · Ecomembrane S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de... (https://ch.zonebourse.com/actualite-bourse/ecomembrane-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d3da8ef423)
-- Résultats entreprise ECOMEMBRANE, chiffre d'affaires (CA) et ... : Consultez les données financières de ECOMEMBRANE ECMB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gECMB/)
+- BIT:ECMB Financials  Ecomembrane SpA - Investing.com : Find the Ecomembrane financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/ecomembrane-financial-summary)

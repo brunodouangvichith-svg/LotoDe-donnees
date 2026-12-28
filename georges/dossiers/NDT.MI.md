@@ -1,6 +1,6 @@
 # Neodecortech S.p.A. (NDT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 447
 - Devise : EUR
-- Capitalisation : 61,853,736
-- PER (12 mois) : 4.826087
-- PER (prévu) : 5.8395696
-- Cours / valeur comptable : 0.6310404
+- Capitalisation : 61,157,180
+- PER (12 mois) : 4.771739
+- PER (prévu) : 5.7738085
+- Cours / valeur comptable : 0.62393403
 - Marge nette : 6.6%
 - Marge opérationnelle : 8.3%
 - ROE : 14.1%
@@ -78,4 +78,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements and Company Documents - Neodecortech : Mar 31, 2026 · Neodecortech Spa Annual Report at 31.12.2021 with opinion – ESEF Format 12.11.2021 (https://www.neodecortech.it/en/investors/investor-relations/financial-statements-and-company-documents/)
+- Bilanci e Relazioni - Neodecortech : Mar 31, 2026 · Neodecortech S.p.A.: Relazione Finanziaria Consolidata al 31 dicembre 2019 20.12.2019 (https://www.neodecortech.it/investors/investor-relations/bilanci-e-relazioni/)
+- Neodecortech 2026 filings — annual reports & disclosures : All 171 regulatory filings released by Neodecortech in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/neodecortech/2026/)
+- Neodecortech SpA (NDT.MI) Annual Report, Segments & Filings : Dec 8, 2026 · Neodecortech SpA (NDT.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ndt-mi/annual-report/)

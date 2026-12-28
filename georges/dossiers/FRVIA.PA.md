@@ -1,6 +1,6 @@
 # Forvia SE (FRVIA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 103,434
 - Devise : EUR
-- Capitalisation : 1,689,944,576
-- PER (prévu) : 3.7475052
-- Cours / valeur comptable : 0.8333011
+- Capitalisation : 1,680,945,152
+- PER (prévu) : 3.7275486
+- Cours / valeur comptable : 0.82886356
 - Marge nette : -8.7%
 - Marge opérationnelle : 5.3%
 - ROE : -25.7%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : secteur et parts de marché
 
-- Forvia — Wikipédia : Forvia (anciennement Faurecia jusqu'en 2022) est un groupe français d'ingénierie et de production d' équipements automobiles. L’entreprise développe, fabrique et commercialise des équipements destinés aux constructeurs automobiles : sièges, systèmes  (https://fr.wikipedia.org/wiki/Forvia)
+- Forvia — Wikipédia : Forvia (anciennement Faurecia jusqu'en 2022) est un groupe français d'ingénierie et de production d' équipements automobiles. (https://fr.wikipedia.org/wiki/Forvia)
 - Top Forvia Competitors and Alternatives  Craft.co : Forvia's main competitors include Magna International, Adient, Marelli, Tenneco, Valeo and Lear Corporation. Compare Forvia to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/forvia/competitors)
-- Forvia SE (FRVIA) Comparaison des Concurrents Déclarés ... : Forvia SE (FRVIA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/forvia-FRVIA/concurrents)
 - Top Forvia Alternatives, Competitors - CB Insights : Forvia 's alternatives and competitors See how Forvia compares to similar products. Forvia 's top competitors include Noble Gas Systems, FICOSA, and Yutaka Giken. (https://www.cbinsights.com/company/faurecia/alternatives-competitors)
+- FORVIA Competitors  Companies like FORVIA - RocketReach : View FORVIA's top competitors like Aptiv, Bosch, and Faurecia. Johnson Controls is a global leader in thermal management, mission-critical building systems, energy efficiency and decarbonization. (https://rocketreach.co/forvia-competitors_b7e9ac5ec2a844f3)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025  FORVIA : Feb 24, 2026 · Les résultats 2025 témoignent d'une amélioration continue des marges et d'un désendettement soutenu par une forte génération de cash-flow (Les chiffres présentés sont avant l'application de la norme IFRS 5, sauf indication contraire) C (https://www.forvia.com/fr/presse/resultats-annuels-2025)
 - Résultats financiers  FORVIA : Retrouvez l'ensemble de nos résultats financiers ainsi que nos documents de référence, publiés trimestriellement. (https://www.forvia.com/fr/investisseurs/investisseurs-et-analystes/resultats-financiers)
+- Résultats annuels 2025  FORVIA : Feb 24, 2026 · Les résultats 2025 témoignent d'une amélioration continue des marges et d'un désendettement soutenu par une forte génération de cash-flow (Les chiffres présentés sont avant l'application de la norme IFRS 5, sauf indication contraire) (https://www.forvia.com/fr/presse/resultats-annuels-2025)
 - Comptes et résultats Forvia : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Forvia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/forvia-FR0000121147-comptes.html)
-- Résultats entreprise FORVIA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FORVIA FRVIA Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPFRVIA/)
+- Forvia SE (via Public) / 2025 annual results : Feb 23, 2026 · " Rigorous execution on our three strategic priorities - delivering performance, driving business transformation and invigorating our culture - has delivered tangible results in 2025 and laid a solid foundation as we start a new chapte (https://www.publicnow.com/view/F3F5A82D11D6CA1F94BD036071091F2F2A948CD8)

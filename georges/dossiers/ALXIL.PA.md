@@ -1,6 +1,6 @@
 # Xilam Animation (ALXIL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de XILAM : La marque XILAM, fondée en 1995 (France), a 15 marques sœurs et 3043 marques concurrentes. XILAM est une marque de la société Xilam Animation, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0004034072. XILAM fait partie du sec (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-xilam-40000000943-fr0004034072/marques-concurrentes/)
-- Reports – Xilam animation : FY Financial Report L’admission des actions ordinaires de la société XILAM ANIMATION sur le marché Euronext Growth 17 September 2025 Half Year Financial Report First-half financial report 2025 15 October 2025 Financial presentations (https://xilam.com/en/reports/)
-- Xilam Animation : secteur d’activité, comparables et ... : Xilam Animation et son secteur Médias : comparaison avec 55 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ALXILp)
-- Xilam Animation : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Production et distribution de films et téléfilms Bourse Actions (https://www.zonebourse.com/cours/action/XILAM-ANIMATION-5124/secteur-valorisation/)
+- Xilam - Wikipedia : Xilam Animation is a French animation studio which specializes in making animated television series and feature films. (https://en.wikipedia.org/wiki/Xilam)
+- Xilam animation : Studio majeur de l’animation européenne, Xilam crée, produit et distribue des programmes originaux destinés aux enfants et aux adultes. (https://xilam.com/)
+- Xilam animation : A major player in animation, Xilam is an integrated studio that creates, produces and distributes original programmes for both children and adult audiences. (https://xilam.com/en/)
+- Xilam Animation Annual Report 2025 - financialfilings.com : Dec 15, 2026 · Xilam Animation (FR0004034072) Annual Report 2025, published Dec. 15, 2026. "Comptes annuels 2025" (https://financialfilings.com/filings/xilam-animation/annual-report/2026/77754917/)
 
 ## Recherche web : résultats et perspectives
 
-- 1 Communiqué de presse Paris, 27 mars 2025 Résultats annuels 2024 : March 27, 2025 - Le chiffre d’affaires 2024 ressort à 23,5 M€ (-41%) et traduit, comme annoncé, la contraction des 
-- Xilam Animation : Résultats annuels 2024 : March 27, 2025 - Le chiffre d’affaires 2024 ressort à 23,5 M€ (-41%) et traduit, comme annoncé, la contraction des commandes des plateformes… 
-- Xilam Animation : Résultats annuels 2025 : April 2, 2026 - Le chiffre d'affaires catalogue s'élève à 4,1 M€, doublement pénalisé par un marché atone et par un effet de cycle sur les… 
-- Xilam Animation : Résultats annuels 2025 : April 2, 2026 - Le chiffre d’affaires 2025 ressort à 10,4 M€ et traduit le basculement de l’activité, orientée ces dernières années autour de la prestation, vers le segment de la production propriétaire. 
+- Communiqués financiers – Xilam animation : Xilam Animation conclut un contrat avec Disney pour la production d’une série d’animation Chip ‘n’ Dale, d’après les deux célèbres personnages du catalogue Disney. Cette série est destinée à sa nouvelle plateforme Disney+. (https://xilam.com/communiques-financiers/)
+- Rapport financier annuel – Xilam animation : Résultats annuels 2025 2026, Communiqués financiers, Rapport financier annuel Par Cathy Leclère 2 avril 2026 L’admission des actions ordinaires de la société XILAM ANIMATION sur le marché Euronext Growth 2025, 2025-bis, Documents financiers, Rapport  (https://xilam.com/category/rapport-financier-annuel/)
+- Xilam Animation : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Xilam Animation : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/xilam-animation-FR0004034072-comptes.html)
+- Chiffre d'affaires et résultat Xilam Animation, comptes ... : Consultez les comptes détaillés de la société Xilam Animation. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/xilam-animation-FR0004034072,FR.html)

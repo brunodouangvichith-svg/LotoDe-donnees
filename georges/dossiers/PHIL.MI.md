@@ -1,6 +1,6 @@
 # Philogen S.p.A. (PHIL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 230
 - Devise : EUR
-- Capitalisation : 890,452,864
-- PER (12 mois) : 3.9605737
-- PER (prévu) : -44.29213
-- Cours / valeur comptable : 2.6817133
+- Capitalisation : 884,409,088
+- PER (12 mois) : 3.933692
+- PER (prévu) : -43.991505
+- Cours / valeur comptable : 2.6635118
 - Marge nette : 71.4%
 - Marge opérationnelle : 79.1%
 - ROE : 98.4%
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Best Philogen S.p.A. Alternatives & Competitors (2026) : How Philogen S.p.A. compares in its market Philogen S.p.A. operates in pharmaceuticals and serves businesses in Sovicille. Below is a curated list of companies that buyers most often evaluate alongside Philogen S.p.A., with quick access to revenue, t (https://compworth.com/company/philogen-s-p-a/alternatives)
-- Top Philogen Alternatives, Competitors - CB Insights : Explore Philogen's alternatives and competitors. Optherion Optherion is a company focused on molecular diagnostics and point of care testing within the healthcare sector. Its main offerings include nucleic acid testing, polymerase chain reaction, and (https://www.cbinsights.com/company/philogen-spa/alternatives-competitors)
-- Philogen Spa (PHIL) Peers & Similar Stocks Comparison  ADVFN : Philogen Spa (PHIL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/PHIL/peers-comparison)
-- Philogen S.p.A.: Revenue, Competitors, Alternatives : What Is Philogen S.p.A.? Philogen is a Swiss-Italian integrated biotechnology company founded in 1996, with the mission to develop innovative biopharmaceuticals for the treatment of angiogenesis-related disorders. Angiogenesis, i.e. the formation of  (https://growjo.com/company/Philogen_S.p.A.)
+- Best Philogen S.p.A. Alternatives & Competitors (2026) : Below is a curated list of companies that buyers most often evaluate alongside Philogen S.p.A., with quick access to revenue, team size, location and links to detailed comparison pages. (https://compworth.com/company/philogen-s-p-a/alternatives)
+- Top Philogen Competitors and Alternatives  Craft.co : Philogen's main competitors include UCB, Genentech, Cipla and Alembic Pharmaceuticals. Compare Philogen to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/philogen/competitors)
+- Compare Philogen SpA (PHIL) vs. Competitors - TipRanks : Find Philogen SpA Stock competitors. Compare other Stocks that are similar to PHIL in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:phil/similar-stocks)
+- Philogen S.p.A.: Revenue, Competitors, Alternatives : Philogen S.p.A. top competitors are Imaging Endpoints, Southern Scripts and Alfasigma USA and they have annual revenue of $27.7M and 138 employees. (https://growjo.com/company/Philogen_S.p.A.)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations — Philogen : General investor-relations documents. In the Investor Relations section, aimed primarily at investors and analysts, relevant communications regarding the Philogen Group will be made available, including financial results and business development acti (https://www.philogen.com/investors/investor-relations/)
-- Philogen S.p.A. publie ses résultats annuels pour l'exercice ... : Apr 9, 2026 · Philogen S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré des ventes de 314,33 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/philogen-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d8dc89f424)
 - Philogen SpA (PHIL.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Philogen SpA (PHIL.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/phil-mi/annual-report/)
-- Philogen 2026 filings — annual reports & disclosures : All 81 regulatory filings released by Philogen in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/philogen/2026/)
+- Investor Relations — Philogen : In the Investor Relations section, aimed primarily at investors and analysts, relevant communications regarding the Philogen Group will be made available, including financial results and business development activities. (https://www.philogen.com/investors/investor-relations/)
+- Philogen SpA (PHIL.MI) Financial Statements & Ratios : Nov 27, 2026 · Philogen SpA (PHIL.MI) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/phil-mi/financials/)
+- BIT:PHIL Financials  Philogen SpA - Investing.com : Find the Philogen SpA financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/philogen-spa-financial-summary)

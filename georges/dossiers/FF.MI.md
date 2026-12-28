@@ -1,6 +1,6 @@
 # Fine Foods & Pharmaceuticals N.T.M. S.p.A. (FF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 834
 - Devise : EUR
-- Capitalisation : 120,884,144
-- PER (prévu) : 13.562911
-- Cours / valeur comptable : 0.96105754
+- Capitalisation : 119,985,384
+- PER (prévu) : 13.462071
+- Cours / valeur comptable : 0.95391214
 - Marge nette : -1.0%
 - Marge opérationnelle : 2.7%
 - ROE : -2.0%
@@ -71,11 +71,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fine Foods & Pharmaceuticals N.T.M. S.p.A. Competitors : View Fine Foods & Pharmaceuticals N.T.M. S.p.A.'s top competitors like AMRI (Albany Molecular Research Inc.), Boehringer Ingelheim, and Cambrex. (https://rocketreach.co/fine-foods-pharmaceuticals-ntm-spa-competitors_b44fa8e3fd8a6aba)
+- Fine Foods & Pharmaceuticals NTM SpA (FF) - ADVFN : Fine Foods & Pharmaceuticals NTM SpA (FF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/FF/peers-comparison)
+- Fine Foods and Pharmaceuticals NTM - Company Profile : Mar 9, 2026 · Explore Fine Foods and Pharmaceuticals NTM's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/finefoodsandpharmaceuticalsntm/__qmN24562K2cpKCUwHHxhelIAtGwcGUC9_PzwDNXKNTs)
+- FINE FOODS & PHARMACEUTICALS N.T.M. S.p.A. : Since October 2021, Euro Cosmetic has been part of Fine Foods & Pharmaceuticals N.T.M. S.p.A., driving growth and innovation while ensuring increased production capacity, enhanced cross-functional expertise, and a broader range of solutions. (https://finefoods.it/wp-content/uploads/2025/03/Annual-Financial-Report-as-of-31.12.2024-with-opinion.pdf)
 
 ## Recherche web : résultats et perspectives
 
 - FINE FOODS & PHARMACEUTICALS N.T.M. S.p.A. : The 2024 revenue of the Parent Company Fine Foods & Pharmaceuticals N.T.M. S.p.A. were €218 million, compared to €220.4 million in the previous year, with a slight decrease of -1.1%. (https://finefoods.it/wp-content/uploads/2025/03/Annual-Financial-Report-as-of-31.12.2024-with-opinion.pdf)
-- Fine Foods & Pharmaceuticals NTM SpA, FF:MIL profile - FT.com : 3 days ago · Fine Foods & Pharmaceuticals NTM SpA (FF:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=FF:MIL)
+- Fine Foods & Pharmaceuticals Ntm FY2025 Earnings Release (IT) : Mar 12, 2026 · In questo contesto, Fine Foods & Pharmaceuticals N.T.M. S.p.A. intende rafforzare la propria posizione competitiva ampliando le proprie quote di mercato attraverso lo sviluppo del business lungo le tre direttrici principali - Nutra, Ph (https://financialfilings.com/filings/fine-foods-pharmaceuticals-ntm/earnings-release/2026/32936846/)
 - Fine Foods & Pharmaceuticals Ntm 2026 filings — annual ... : All 113 regulatory filings released by Fine Foods & Pharmaceuticals Ntm in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/fine-foods-pharmaceuticals-ntm/2026/)
-- Fine Foods & Pharmaceuticals N.T.M. S.p.A. Reports Earnings ... : Mar 12, 2026 · Fine Foods & Pharmaceuticals NTM SpA, formerly Innova Italy 1 SpA, is an Italy-based pharmaceutical company. It is specialized in the manufacturing of pharmaceutical products for third parties. (https://in.marketscreener.com/news/fine-foods-pharmaceuticals-n-t-m-s-p-a-reports-earnings-results-for-the-full-year-ended-december-ce7e5edada8bf123)
+- Fine Foods & Pharmaceuticals NTM SpA, FF:MIL profile - FT.com : 15 hours ago · Fine Foods & Pharmaceuticals NTM SpA (FF:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=FF:MIL)

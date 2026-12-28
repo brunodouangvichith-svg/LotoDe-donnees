@@ -1,6 +1,6 @@
 # Arcure S.A. (ALCUR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 54
 - Devise : EUR
-- Capitalisation : 11,486,646
-- PER (prévu) : 3.063492
-- Cours / valeur comptable : 2.2546728
+- Capitalisation : 11,278,339
+- PER (prévu) : 3.0079365
+- Cours / valeur comptable : 2.213785
 - Marge nette : -14.9%
 - Marge opérationnelle : -16.3%
 - ROE : -35.3%
@@ -65,10 +65,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Arcure : secteur d’activité, comparables et performances ...Société ARCURE (519060131) : Chiffre d'affaires, statuts ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALCURp)
-- Société ARCURE (519060131) : Chiffre d'affaires, statuts ... : Il est toutefois précisé que dans l’hypothèse de l’admission des actions de la Société sur un marché réglementé, le prix minimum dont il est fait référence aux trois alinéas ci-dessus devra être au moins égal au prix minimum prévu par les disposition (https://www.pappers.fr/entreprise/arcure-519060131)
-- Arcure SA, ALCUR:PAR profile - FT.com - Financial Times : 4 days ago · Arcure SA serves companies operating within construction, transport, tunnels or urban cleanup, logistics and the mining sector. Its portfolio includes two main products: Blaxtair and Omega. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALCUR:PAR)
-- Arcure SA (ALCUR) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Arcure SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/ENXTPA:ALCUR/explorer/total_rev)
+- Compare Arcure SA (ALCUR) vs. Competitors - TipRanks : Find Arcure SA Stock competitors. Compare other Stocks that are similar to ALCUR in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:alcur/similar-stocks)
+- Arcure : secteur d’activité, comparables et performances ...Arcure SA, ALCUR:PAR profile - FT.com - Financial TimesARCUR : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALCURp)
+- Arcure SA, ALCUR:PAR profile - FT.com - Financial Times : 6 days ago · Arcure SA serves companies operating within construction, transport, tunnels or urban cleanup, logistics and the mining sector. Its portfolio includes two main products: Blaxtair and Omega. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALCUR:PAR)
+- ARCURE Cours Action ALCUR, Cotation Bourse ... - Boursorama : Le cours de l'action ARCURE ALCUR en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALCUR/)
 
 ## Recherche web : résultats et perspectives
 

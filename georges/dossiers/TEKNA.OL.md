@@ -1,6 +1,6 @@
 # Tekna Holding ASA (TEKNA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Canada
 - Effectif : 203
 - Devise : NOK
-- Capitalisation : 1,932,578,944
-- PER (prévu) : -84.6
-- Cours / valeur comptable : 5.6374125
+- Capitalisation : 2,110,759,936
+- PER (prévu) : -92.399994
+- Cours / valeur comptable : 6.157174
 - Marge nette : -16.4%
 - Marge opérationnelle : -2.9%
 - ROE : -20.8%
@@ -74,4 +74,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 2025 Annual Report - Tekna : Apr 9, 2026 · Tekna (OSE: TEKNA), a world-leading provider of plasma technology and advanced materials to industry, today published its 2025 Annual Report. The Annual Report contains the Sustainability Report for 2025, including Carbon Accounting, EU (https://www.tekna.com/tekna-2025-annual-report/)
+- Tekna Holding ASA 2026 filings — annual reports & disclosures : All 75 regulatory filings released by Tekna Holding ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tekna-holding-asa/2026/)
+- Tekna Holding ASA (TEKNA) Annual Reports & Filings : Tekna Holding ASA annual reports, interim results, earnings releases and regulatory filings. (https://financialfilings.com/companies/tekna-holding-asa/)
+- Årsberetninger - Tekna : Her finner du Teknas årsberetninger og rapporter for de seneste årene. (https://www.tekna.no/om-tekna/arsberetninger/)

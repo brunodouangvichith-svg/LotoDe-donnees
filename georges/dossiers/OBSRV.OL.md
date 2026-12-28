@@ -1,6 +1,6 @@
 # Observe Medical ASA (OBSRV.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 5
 - Devise : NOK
-- Capitalisation : 117,087,640
-- Cours / valeur comptable : 4.0758295
+- Capitalisation : 118,993,720
+- Cours / valeur comptable : 4.1421804
 - Marge nette : -109.7%
 - Marge opérationnelle : -148.2%
 - ROE : -145.5%
@@ -67,12 +67,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Best Observe Medical ASA Alternatives & Competitors (2026) : Below is a curated list of companies that buyers most often evaluate alongside Observe Medical ASA, with quick access to revenue, team size, location and links to detailed comparison pages. (https://compworth.com/company/observe-medical-asa/alternatives)
 - Closed-System Urine Output Monitoring  Observe Medical : Observe Medical develops CE-marked closed-system urine meters for hourly diuresis monitoring in intensive care. Explore the UnoMeter range. (https://observemedical.com/)
-- Secteur Observe Medical ASA Nasdaq Stockholm : Comparaison sectorielle Observe Medical ASA Equipement, fournitures et distribution médicale - Autres (Santé) - Performances sectorielles OBSRVO.STO (https://www.zonebourse.com/cours/action/OBSERVE-MEDICAL-ASA-75581715/secteur/)
-- Observe Medical ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Observe Medical ASA (OBSRV). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/OBSERVE-MEDICAL-ASA-74800575/finances-segments/)
+- Observe Medical ASA (OSL:OBSRV) Stock Price, Chart & NewsObserve Medical ASA : Comparaison sectorielle de la santé ...In : Dec 18, 2026 · Observe Medical ASA develops and commercialize medical technology products for patients, healthcare professionals, and hospitals in Europe, Asia, and the Americas. Comparaison sectorielle Observe Medical ASA Equipement, fournitures et  (https://stockanalysis.com/quote/osl/OBSRV/)
+- Observe Medical ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Observe Medical ASA Equipement, fournitures et distribution médicale - Autres (Santé) - Performances sectorielles OBSRV: (https://www.zonebourse.com/cours/action/OBSERVE-MEDICAL-ASA-74800575/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Observe Medical ASA (OSL:OBSRV) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Observe Medical ASA (OSL:OBSRV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OBSRV/revenue/)
-- Le chiffre d'affaires annuel d'Observe Medical atteint 18,8 ... : Feb 27, 2026 · Observe Medical ASA est une société de technologie médicale basée en Norvège qui développe, commercialise et vend des produits de technologie médicale pour le marché mondial. (https://www.zonebourse.com/actualite-bourse/le-chiffre-d-affaires-annuel-d-observe-medical-atteint-18-8-millions-de-nok-ce7e5cded080f424)
-- Observe Medical Asa (OBSRV) Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Observe Medical pour les douze derniers mois est de 29,179 millions. Consulter tendances, graphiques du Chiffre d'affaires de Observe Medical Asa et plus. (https://fr.investing.com/pro/OB:OBSRV/explorer/total_rev)
-- Observe Medical 2026 filings — annual reports & disclosures : All 57 regulatory filings released by Observe Medical in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/observe-medical/2026/)
+- OL:OBSRV Financials  Observe Medical Asa - Investing.com : This summary highlights critical numbers from key financial reports, including the Observe Medical annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/observe-medical-asa-financial-summary)
+- Observe Medical ASA (OSL:OBSRV) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Observe Medical ASA (OSL:OBSRV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OBSRV/revenue/)
+- Observe Medical Asa (OBSRV) - Investing.com ZA : This page provides a brief financial summary of Observe Medical Asa as well as the most significant critical numbers from each of its financial reports. (https://za.investing.com/equities/observe-medical-asa-financial-summary)
+- Le chiffre d'affaires annuel d'Observe Medical atteint 18,8 ... : Feb 27, 2026 · Observe Medical ASA est une société de technologie médicale basée en Norvège qui développe, commercialise et vend des produits de technologie médicale pour le marché mondial. (https://ch.zonebourse.com/actualite-bourse/le-chiffre-d-affaires-annuel-d-observe-medical-atteint-18-8-millions-de-nok-ce7e5cded080f424)

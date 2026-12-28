@@ -1,6 +1,6 @@
 # FAE Technology S.p.A. (FAE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 288
 - Devise : EUR
-- Capitalisation : 78,847,224
-- PER (12 mois) : 39.999996
-- PER (prévu) : 14.4
-- Cours / valeur comptable : 2.3346303
+- Capitalisation : 81,913,512
+- PER (12 mois) : 41.555553
+- PER (prévu) : 14.96
+- Cours / valeur comptable : 2.4254215
 - Marge nette : 2.6%
 - Marge opérationnelle : 4.6%
 - ROE : 6.3%
@@ -67,14 +67,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Top FAE Technology Alternatives, Competitors - CB Insights : FAE Technology 's alternatives and competitors See how FAE Technology compares to similar products. FAE Technology 's top competitors include Applied Micro Electronics, Calltronics, and Atex Industries. (https://www.cbinsights.com/company/fae-technology/alternatives-competitors)
-- Compare Fae Technology S.P.A (FAE) vs. Competitors : Find Fae Technology S.P.A Stock competitors. Compare other Stocks that are similar to FAE in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:fae/similar-stocks)
-- FAE Technology S.p.A. : Comparaison Sectorielle (Réparation ... : Comparaison sectorielle FAE Technology S.p.A. Réparation et entretien de matériel électronique (Technologie) - Performances sectorielles FAE:BIT (https://www.zonebourse.com/cours/action/FAE-TECHNOLOGY-S-P-A-146737003/secteur-consensus/)
-- FAE Technology S.p.A. (FAE.MI) Stock Price, News, Quote ... : Find the latest FAE Technology S.p.A. (FAE.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/FAE.MI/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Investor relations, information for investors  FAE Group : Nov 16, 2022 · FAE Group Investor Relations provides financial information, corporate governance updates and official documents for investors and stakeholders. (https://fae.technology/investor-relations)
-- FAE GROUP SPA (481239127) : Chiffre d'affaires, statuts ... : Aug 4, 2004 · FAE GROUP SPA à 38013 FONDO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fae-group-spa-481239127)
-- Fae Technology 2025 filings — annual reports & disclosures : All 116 regulatory filings released by Fae Technology in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fae-technology/2025/)
-- FAE S.P.A. (01942570225) - Bilancio, Fatturato, Visure ... : FAE S.P.A. (Borgo d'Anaunia, TN) - Fatturato € 155,30 Mln nel 2025 (Utile € 23,61 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/fae_group_spa_tn_01942570225)
+- Investor relations, information for investors  FAE Group : Nov 16, 2022 · The following table presents the shareholder structure, according to the results of the shareholders’ register, in addition to other information available to FAE Technology S.p.A. – Benefit Company. (https://fae.technology/investor-relations)
+- Fae Technology 2026 filings — annual reports & disclosures : All 75 regulatory filings released by Fae Technology in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fae-technology/2026/)
+- FAE.IT  FAE Technology S.p.A. Annual Income Statement - WSJ : FAE Technology S.p.A. annual income statement. View FAE.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/FAE/financials/annual/income-statement)
+- FAE.IT  FAE Technology S.p.A. Financial Statements - WSJ : FAE Technology S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View FAE.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/FAE/financials)

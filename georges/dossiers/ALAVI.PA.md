@@ -1,6 +1,6 @@
 # AdVini S.A. (ALAVI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 892
 - Devise : EUR
-- Capitalisation : 69,063,016
-- PER (12 mois) : 8.398058
-- PER (prévu) : 66.53846
-- Cours / valeur comptable : 0.7697784
+- Capitalisation : 69,462,224
+- PER (12 mois) : 8.487804
+- PER (prévu) : 66.92308
+- Cours / valeur comptable : 0.774228
 - Marge nette : 2.9%
 - Marge opérationnelle : 2.4%
 - ROE : 9.7%
@@ -63,18 +63,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- AdVini - résultats semestriels 2026 : October 6, 2026 - …sur le semestre et conforte sa stratégie de marchés, autant que la part export progressant de 11%, soit +6 pts vs S1 25. 
-- Page 1 sur 573 ADVINI Société anonyme au capital de 31 534 680 euros : B. La concurrence sur le marché des vins · Bien qu’AdVini n’ait pas de concurrent établi sur le même modèle économique combinant 
-- AdVini - résultats semestriels 2026 : October 6, 2026 - …positions de leader dans bon nombre de pays et régions viticoles, est un socle très solide pour prendre de nouvelles parts de… 
-- AdVini: Shareholders Board Members Managers and Company Profile  FR0000053043  MarketScreener : AdVini specializes in producing, growing, and trading high range wines. 
+- Chiffres clés - Advini : Que vous soyez actionnaire, investisseur ou analyste financier, retrouvez tous les chiffres clés du groupe AdVini. (https://www.advini.com/finance/chiffres-cles/)
+- Les marques concurrente de ADVINI : La marque ADVINI, fondée en 2009 (France), a 47 marques sœurs et 2906 marques concurrentes. ADVINI appartient à ADVINI, cotée à la bourse de Paris. Le code ISIN de ADVINI (numéro mondial de société cotée) est FR0000053043. Le secteur de ADVINI est Bo (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-advini-20867278400-fr0000053043/marques-concurrentes/)
+- RESULTATS S1 2026 - advini.com : La Grande Distribution française affiche une baisse d'activité en valeur (-15,0%) de même que l'EDMP1 (-10%). En revanche, les marchés du On Trade2 Europe, sur lesquels AdVini poursuit sa politique de valorisation de ses marques Maisons de Vin, sont  (https://www.advini.com/wp-content/uploads/2026/10/2026_10_05-AdVini-Communique-Resultats-S1-2026.pdf)
+- AdVini: Shareholders Board Members Managers and Company ... : 6 hours ago · AdVini specializes in producing, growing, and trading high range wines. Net sales break down by activity as follows: - production and trading of wine (97.7%): wines mainly from the Languedoc-Roussillon region, Chablis, Chile and South A (https://www.marketscreener.com/quote/stock/ADVINI-5356/company/)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # TraWell Co S.p.A. (TWL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 202
 - Devise : EUR
-- Capitalisation : 11,183,073
-- PER (prévu) : 21.346155
-- Cours / valeur comptable : 1.9470268
+- Capitalisation : 11,283,821
+- PER (prévu) : 21.538462
+- Cours / valeur comptable : 1.9645675
 - Marge nette : -4.7%
 - Marge opérationnelle : 10.3%
 - ROE : -2.8%
@@ -66,8 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- TraWell Co SpA Compare against Competitors - Investing.com : Compare TraWell Co SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:TWL/compare/DB:N9Z1DB:83S2BIT:AUTMEBIT:ADBDB:XGR2)
+- TraWell Co SpA (TWL) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of TraWell Co SpA (TWL)? The main peers of TraWell Co SpA (TWL) are Leone Film Group S.p.A., Lucisano Media Group S.p.A., SIT S.p.A., Seri... (https://www.advfn.com/stock-market/BIT/TWL/peers-comparison)
+- Investors - TraWell Co : 6 days ago · Pursuant to the AIM Italia Issuer Regulations, anyone party at least 5% of any category of financial instruments within Safe Bag S.p.A is a “Significant Shareholder”. (https://www.trawellco.com/investors/)
+- TraWell Co (BIT:TWL) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for TraWell Co S.p.A. (BIT:TWL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/TWL/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Trawell - financial statement 2025 26 : The Parent Company TraWell Co S.p.A. ended 2025 with Revenues of €9,9 million (-€0,05 million compared to 2024), Ebitda of +€3,3 million (+€0,3 million compared to 2024) and Net Profit of €0,5 million (+€0,3 million compared to 2024). (https://www.trawellco.com/wp-content/uploads/2026/10/Trawell-financial-statement-2025-26.05.26-signed.pdf)
+- Trawell Co 2026 filings — annual reports & disclosures : Jul 6, 2026 · All 21 regulatory filings released by Trawell Co in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/trawell-co/2026/)
+- TRAWELL CO GROUP REPORT AS OF 30 JUNE 2025 : In the first half of 2025, our customer satisfaction continued to be our most important indicator of success. Thanks to the constant commitment of our team in over 46 airports around the world, TraWell Co has received outstanding ratings on the main  (https://www.trawellco.com/wp-content/uploads/2025/10/TraWell-Group-Financial-Statement-30.06.25-signed.pdf)
+- TraWell Co (BIT:TWL) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for TraWell Co S.p.A. (BIT:TWL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/TWL/revenue/)

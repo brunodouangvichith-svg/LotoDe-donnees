@@ -1,6 +1,6 @@
 # Crypto Blockchain Industries (ALCBI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,14 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Taille, Part Et Prévisions Du Marché De La Blockchain Jusqu ...Blockchain Technology Market Size Report, 2026-2033Quelle : Explorez la taille, la part, les tendances et le paysage concurrentiel du marché mondial de la blockchain. Analyse complète et prévisions de l’industrie jusqu’en 2032. The blockchain technology market continues to benefit from increasing demand for s (https://www.databridgemarketresearch.com/fr/reports/global-blockchain-market)
+- Taille, Part Et Prévisions Du Marché De La Blockchain Jusqu ...Cryptocurrency Market Size & Share  Industry Report, 2033 : Explorez la taille, la part, les tendances et le paysage concurrentiel du marché mondial de la blockchain. Analyse complète et prévisions de l’industrie jusqu’en 2032. Blockchain transactions are validated and verified as part of the mining process.  (https://www.databridgemarketresearch.com/fr/reports/global-blockchain-market)
+- Cryptocurrency Market Size & Share  Industry Report, 2033 : Blockchain transactions are validated and verified as part of the mining process. New coins are added to the current supply chain through mining activities. To provide cryptocurrency miners with a better mining experience, many businesses around the  (https://www.grandviewresearch.com/industry-analysis/cryptocurrency-market-report)
 - Blockchain Technology Market Size Report, 2026-2033 : The blockchain technology market continues to benefit from increasing demand for secure, transparent, and tamper-proof digital transaction systems across industries such as finance, supply chain, and government. (https://www.grandviewresearch.com/industry-analysis/blockchain-technology-market)
-- Taille, part, tendances et rapport de recherche du marché de ... : La concurrence est intense mais encore fragmentée, ce qui permet aux partenariats entre géants du logiciel et fournisseurs spécialisés de définir des normes techniques tout en permettant aux petits prestataires de répondre à des problématiques vertic (https://www.mordorintelligence.com/fr/industry-reports/blockchain-technology-market)
 - Blockchain Market Size, Share & Forecast 2026-2031 : Dec 18, 2026 · Increasing adoption of blockchain over BFSI, government, and retail & commerce sectors is driving the market for tokenization, decentralized identity, smart contracts, and blockchain-based payment infrastructure. (https://www.marketsandmarkets.com/Market-Reports/blockchain-technology-market-90100890.html)
 
 ## Recherche web : résultats et perspectives
 
 - Crypto Blockchain Industries : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Crypto Blockchain Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cbi-FR0014007LW0-comptes.html)
-- Société CBI CRYPTO BLOCKCHAIN INDUSTRIES : Chiffre d'affaires ... : CBI CRYPTO BLOCKCHAIN INDUSTRIES à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/cbi-crypto-blockchain-industries-894283126)
+- Crypto-Blockchain Industries SA 2026 filings — annual reports ... : All 58 regulatory filings released by Crypto-Blockchain Industries SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/crypto-blockchain-industries-sa/2026/)
+- Crypto Blockchain Industries Annual Report  EPA:ALCBI ... : View the Crypto Blockchain Industries financial summary, including income statement, balance sheet and cash flow highlights plus key EPA:ALCBI ratios. (https://uk.investing.com/equities/crypto-blockchain-industries-financial-summary)
 - Résultats Financiers Annuels 2025-2026  CBI : Résultats Financiers Annuels 2025-2026. Download. Previous. Next. Privacy Policy. contact@cbicorp.io. 38 rue de Berri. 75008 Paris, France. Copyright @2026 Crypto Blockchain Industries, SA. Follow us : bottom of page. (https://www.cbicorp.io/elements/résultats-financiers-annuels-2025-2026)
-- Chiffre d'affaires et résultat Crypto Blockchain Industries ... : Consultez les comptes détaillés de la société Crypto Blockchain Industries. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/crypto-blockchain-industries-FR0014007LW0,FR.html)

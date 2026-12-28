@@ -1,6 +1,6 @@
 # NV Bekaert SA (BEKB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 19,000
 - Devise : EUR
-- Capitalisation : 2,283,762,432
-- PER (12 mois) : 28.734941
-- PER (prévu) : 9.632083
-- Cours / valeur comptable : 1.1124326
+- Capitalisation : 2,271,793,152
+- PER (12 mois) : 28.58434
+- PER (prévu) : 9.5816
+- Cours / valeur comptable : 1.1066023
 - Marge nette : 2.2%
 - Marge opérationnelle : 7.8%
 - ROE : 3.6%
@@ -65,22 +65,19 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Bekaert - Wikipedia : N.V. Bekaert S.A. (Euronext Brussels: BEKB) is a global company with headquarters in Belgium, employing 28,000 people worldwide. Its primary business is steel wire transformation and coatings. (https://en.wikipedia.org/wiki/Bekaert)
-- NV Bekaert SA Peers & Key Competitors - GlobalData : Discover information and data insights on NV Bekaert SA's key competitors and market peers. (https://www.globaldata.com/company-profile/nv-bekaert-sa/competitors/)
-- NV Bekaert SA (BEKAY) Stock Competitors & Similar Stocks ...Bekaert’s Competitors, Revenue, Number of Employees ... - Ow : NV Bekaert SA (BEKAY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Bekaert is a Belgium-based industrial company that manufactures products such as exhaust  (https://seekingalpha.com/symbol/BEKAY/peers/comparison)
-- Bekaert’s Competitors, Revenue, Number of Employees ... - Owler : Bekaert is a Belgium-based industrial company that manufactures products such as exhaust systems and textile machinery for sectors including construction and automotive. Bekaert’s primary competitors include CertainTeed, Saint-Gobain, Betafence and 8 (https://www.owler.com/company/bekaert)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Financial results - Bekaert.com : Jan 21, 2026 · Bekaert successfully completes €250 million ESG-linked financing transaction 13 May 2026 (https://www.bekaert.com/en/about-us/news-room/financial-results)
-- NV BEKAERT SA (429849649) : Chiffre d'affaires, statuts ...Comptes et résultats Bekaert : chiffre d'affaires, résultat . : Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Retrouvez les comptes consolidés IFRS de Beka (https://www.pappers.fr/entreprise/nv-bekaert-sa-429849649)
-- Comptes et résultats Bekaert : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Bekaert : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bekaert-BE0974258874-comptes.html)
-- NV BEKAERT SA (0405.388.536) : Chiffre d'affaires & dirigeants : Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour des application (https://www.pappers.be/fr/company/nv-bekaert-sa-0405388536)
+- EBR:BEKB Financials  Bekaert - Investing.com : Find the Bekaert financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Bekaert... (https://www.investing.com/equities/bekaert-financial-summary)
+- Bekaert NV Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Bekaert is a global market and technology leader in material science, specializing in steel wire transformation and coating technologies. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 y (https://financialfilings.com/companies/bekaert-nv/)
+- Bekaert (BEKB) Earnings Date & Report - Investing.com : Nov 26, 2026 · Get the latest Bekaert earnings report, revenues and EPS as well as upcoming BEKB earnings dates. (https://www.investing.com/equities/bekaert-earnings)

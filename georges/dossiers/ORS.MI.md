@@ -1,6 +1,6 @@
 # Orsero S.p.A. (ORS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,452
 - Devise : EUR
-- Capitalisation : 257,051,696
-- PER (12 mois) : 13.888888
-- PER (prévu) : 9.25349
-- Cours / valeur comptable : 0.9283327
+- Capitalisation : 256,366,224
+- PER (12 mois) : 13.851851
+- PER (prévu) : 9.228814
+- Cours / valeur comptable : 0.9258571
 - Marge nette : 1.4%
 - Marge opérationnelle : 2.7%
 - ROE : 9.3%
@@ -72,11 +72,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Orsero Competitors and Alternatives  Craft.co : Orsero's main competitors include Metcash, SpartanNash, Associated Wholesale Grocers and Choice Market. Compare Orsero to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/orsero/competitors)
+- Orsero S.p.A. : Comparaison Sectorielle (Grossiste de ... : Comparaison sectorielle Orsero S.p.A. Grossiste de produits alimentaires (Consommation non cyclique) - Performances sectorielles ORS:BIT (https://www.zonebourse.com/cours/action/ORSERO-S-P-A-24446344/secteur-consensus/)
+- Orsero S.p.A. : Performances sectorielles - Grossiste de ... : Nov 26, 2026 · Comparaison sectorielle Orsero S.p.A. Grossiste de produits alimentaires (Consommation non cyclique) - Performances sectorielles ORS:BIT (https://www.zonebourse.com/cours/action/ORSERO-S-P-A-24446344/secteur/)
+- ORSERO  IT0005138703  Euronext exchange Live quotes : Stock ORSERO Common Stock IT0005138703 MTAA Euronext Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005138703-MTAA)
 
 ## Recherche web : résultats et perspectives
 
-- Bilancio annuale e relazioni del gruppo  Orsero Group : Mar 31, 2025 · Per le informazioni storiche di Glenalta Food S.p.A. (ora Orsero S.p.A.) visitare il sito: www.glenaltafood.com PRESENTAZIONE RISULTATI ANNUALI 2016 (disponibile solo in inglese) (https://www.orserogroup.it/investor-relations/bilanci-relazioni-e-presentazioni/)
-- Orsero S.p.A. publie ses résultats financiers pour l’ ... : Mar 12, 2026 · Sur l’ensemble de l’année, la société a enregistré un chiffre d’affaires de 1 700,56 millions d’euros, contre 1 571,27 millions d’euros l’année précédente. (https://www.zonebourse.com/actualite-bourse/orsero-s-p-a-publie-ses-resultats-financiers-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd3db81fe27)
-- Orsero 2026 filings — annual reports & disclosures : All 81 regulatory filings released by Orsero in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/orsero/2026/)
-- Le bénéfice d’Orsero recule sur neuf mois ; chiffre d ... : Nov 12, 2026 · Le chiffre d’affaires net a atteint 1,30 milliard d’EUR, en hausse de 2,1 % par rapport aux 1,27 milliard d’EUR enregistrés au cours des neuf premiers mois de 2025. Cette progression a... (https://www.zonebourse.com/actualite-bourse/le-benefice-da-orsero-recule-sur-neuf-mois-chiffre-da-affaires-en-legere-hausse-ce785ed8d08df325)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Groupe LDLC société anonyme (ALLDL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,000
 - Devise : EUR
-- Capitalisation : 71,050,424
-- PER (12 mois) : 7.1851854
-- PER (prévu) : 9.09375
-- Cours / valeur comptable : 0.7081154
+- Capitalisation : 70,195,864
+- PER (12 mois) : 7.012195
+- PER (prévu) : 6.6860466
+- Cours / valeur comptable : 0.6995985
 - Marge nette : 2.0%
 - Marge opérationnelle : 3.2%
 - Rendement du dividende (%) : 6.27
@@ -60,19 +60,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Accueil - Groupe LDLC : RELATION CLIENT : 19,70 / 20* pour LDLC - Toujours la passion et l’envie de bien faire ! (https://www.groupe-ldlc.com/)
-- Groupe LDLC: Actionnaires Dirigeants et Profil Société ... : 2 days ago · Groupe LDLC est spécialisé dans la distribution en ligne de matériel informatique et multimédia destiné au grand public et aux professionnels. Les produits concernent notamment des PC, des ... (https://www.zonebourse.com/cours/action/GROUPE-LDLC-5107/societe/)
-- Groupe LDLC SA, ALLDL:PAR profile - FT.com - Financial Times : 2 days ago · Groupe LDLC SA (ALLDL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALLDL:PAR)
-- Groupe LDLC : chiffres clés et profil de la société : Aujourd'hui acteur majeur du e-commerce sur le marché de l'informatique et du high-tech pour les particuliers comme les professionnels, Groupe LDLC exerce ses activités au travers de 15 sites, dont 8 marchands. Le groupe développe également un réseau (https://www.abcbourse.com/analyses/chiffres/ALLDLp)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Résultats Archives - Groupe LDLC : POURSUITE D’UNE DYNAMIQUE POSITIVE AU 3ÈME TRIMESTRE 2025-2026 : CHIFFRE D’AFFAIRES EN HAUSSE DE +7,6%, À 164,5 M€ – ACTIVITÉ BTOC EN CROISSANCE DE +8,7% ET REPRISE CONFIRMÉE DE L’ACTIVITÉ BTOB (+3,7%) – RETOUR MARQUÉ À LA CROISSANCE DE L’ACTIVITÉ AR (https://www.groupe-ldlc.com/publications-financieres/resultats/)
+- RÉSULTATS ANNUELS 2025-2026 - Groupe LDLC : L’exercice en cours sera très probablement marqué par un recul significatif du chiffre d'affaires, principalement lié au décalage de la sortie de nouveaux produits porteurs vers fin 2027, ainsi qu’à un environnement tarifaire toujours susceptible de  (https://www.groupe-ldlc.com/wp-content/uploads/2026/06/GROUPE-LDLC-110626-RA-25-26-FR.pdf)
+- Comptes et résultats Groupe LDLC : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Groupe LDLC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/groupe-ldlc-FR0000075442-comptes.html)
+- Groupe LDLC SA (via Public) / RÉSULTATS ANNUELS 2025-2026 ... : Jun 11, 2026 · RÉSULTATS ANNUELS 2025-2026 – CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE 3,7% – TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE – ... (https://ebs.publicnow.com/view/BB41269BA58DFF0E1063BD41107C56EB442681AE)

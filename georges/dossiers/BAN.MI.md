@@ -1,6 +1,6 @@
 # BasicNet S.p.A. (BAN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 1,809
 - Devise : EUR
-- Capitalisation : 208,123,008
-- PER (prévu) : 15.928572
-- Cours / valeur comptable : 0.7169265
+- Capitalisation : 201,123,360
+- PER (prévu) : 15.392857
+- Cours / valeur comptable : 0.69281465
 - Marge nette : -2.9%
 - Marge opérationnelle : -0.7%
 - ROE : -3.0%
@@ -62,18 +62,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
+- BasicNet SpA Competitors  Companies like BasicNet SpA : Top BasicNet SpA Employees Alessandro Boglione Chief Executive Officer at BasicNet SpA Turin, IT View (https://rocketreach.co/basicnet-spa-competitors_b5c6faf2f42e0cd0)
 - BasicNet S.p.A. (BAN.MI) Stock Price, News, Quote & History ... : BasicNet S.p.A., together with its subsidiaries, operates in the sports and casual clothing, footwear, and accessories sectors in Europe, the Americas, Asia, Oceania, the Middle East, and... (https://finance.yahoo.com/quote/BAN.MI/?fr=sycsrp_catchall)
 - BasicNet S.p.A.: Actionnaires Dirigeants et Profil Société ... : Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/societe/)
-- BasicNet SpA Competitors  Companies like BasicNet SpA : Top BasicNet SpA Employees Alessandro Boglione Chief Executive Officer at BasicNet SpA Turin, IT View (https://rocketreach.co/basicnet-spa-competitors_b5c6faf2f42e0cd0)
-- BasicNet S.p.A.: Shareholders Board Members Managers and ... : Basic Net SpA is a parent of the BasicNet Group and together with its subsidiaries focuses on distribution and development of branded leisurewear, sportswear, footwear and accessories under various trademarks, including Kappa, Robe di Kappa, Jesus Je (https://www.marketscreener.com/quote/stock/BASICNET-S-P-A-70958/company/)
+- Action BasicNet S.p.A.  Cours BAN Bourse Borsa Italiana ... : Dec 15, 2023 · Basic Net SpA est une société basée en Italie, active dans le secteur de la vente au détail. (https://www.zonebourse.com/cours/action/BASICNET-S-P-A-70958/)
 
 ## Recherche web : résultats et perspectives
 

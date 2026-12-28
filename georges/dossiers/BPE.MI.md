@@ -1,6 +1,6 @@
 # BPER Banca SpA (BPE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 21,924
 - Devise : EUR
-- Capitalisation : 26,394,236,928
-- PER (12 mois) : 11.383928
-- PER (prévu) : 9.675216
-- Cours / valeur comptable : 1.4037212
+- Capitalisation : 26,443,919,360
+- PER (12 mois) : 11.405357
+- PER (prévu) : 9.693428
+- Cours / valeur comptable : 1.4063635
 - Marge nette : 32.4%
 - Marge opérationnelle : 57.3%
 - ROE : 11.4%
@@ -63,14 +63,14 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
+- BPER Banca SpA (BPXXY) Stock Competitors & Similar Stocks ...BPER Banca SpA (BPXXY) Competitors 2026 - GuruFocusAnalyse  : BPER Banca SpA (BPXXY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare BPER Banca SpA (BPXXY) to competitors with price, technicals, performance, and f (https://seekingalpha.com/symbol/BPXXY/peers/comparison)
 - BPER Banca SpA (BPXXY) Competitors 2026 - GuruFocus : Compare BPER Banca SpA (BPXXY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/BPXXY/analysis)
-- BPER Banca SpA (BPXXY) Stock Competitors & Similar Stocks ...Analyse & Aperçu des parts de marché de Bper Banca SpA ...B : BPER Banca SpA (BPXXY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Bper Banca SpA en mars 2024, analyser l'état des actions et la  (https://seekingalpha.com/symbol/BPXXY/peers/comparison)
 - Analyse & Aperçu des parts de marché de Bper Banca SpA ... : Voir les performances de Bper Banca SpA en mars 2024, analyser l'état des actions et la situation financière de Bper Banca SpA, découvrir les principaux concurrents de Bper Banca SpA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/bper.it/)
-- BPER Banca Spa Peers & Key Competitors - GlobalData : Discover information and data insights on BPER Banca Spa's key competitors and market peers. (https://www.globaldata.com/company-profile/bper-banca-spa/competitors/)
+- BPER Banca SpA (4BE) Competitive Analysis & Comparison ... : Oct 21, 2026 · Competition analysis of BPER Banca SpA (4BE). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/4BE/competition)
 
 ## Recherche web : résultats et perspectives
 
 - BPER Banca SpA (BPE.MI) Annual Report, Segments & Filings : Nov 27, 2026 · BPER Banca SpA (BPE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/bpe-mi/annual-report/)
-- BPER Banca Chiffre d'affaires 2011-2025  BPE Historique : De EUR 2,26B en FY2011 à EUR 6,97B en FY2025, le niveau de chiffre d'affaires de BPER Banca a progressé de +8,40% par an en rythme composé. C'est un taux annuel composé, pas la moyenne des variations annuelles : cette moyenne surestime la croissance  (https://marketgenius.app/stocks/quotes/BPE:MTAA/statistics/revenue?lang=fr)
-- Résultats entreprise BPER BANCA, chiffre d'affaires (CA) et ... : Consultez les données financières de BPER BANCA 4BE XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1z4BE/)
-- Présentation des résultats du groupe - Groupe BPCE : Nov 3, 2026 · Vous pouvez retrouver sur cette page les résultats financiers annuels, semestriels et trimestriels du Groupe BPCE depuis l'année 2010. (https://www.groupebpce.com/investisseurs/resultats-et-publications/presentation-des-resultats/)
+- BPER Banca SpA (BPE.MI) Financial Statements & Ratios : Nov 27, 2026 · BPER Banca SpA (BPE.MI) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/bpe-mi/financials/)
+- BPE.IT  BPER Banca S.p.A. Annual Income Statement - WSJBPER Banca S.p.A. (BPERF) Financials - The Wall Street JournalBPE : BPER Banca S.p.A. annual income statement. View BPE.IT financial statements in full, including balance sheets and ratios. 4 days ago · View the latest BPER Banca S.p.A. (BPERF) stock price, news, historical charts, analyst ratings and financial infor (https://www.wsj.com/market-data/quotes/IT/XMIL/BPE/financials/annual/income-statement)
+- BPER Banca S.p.A. (BPERF) Financials - The Wall Street Journal : 4 days ago · View the latest BPER Banca S.p.A. (BPERF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/bperf/financials/income-statement/annual)

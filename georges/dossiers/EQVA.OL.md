@@ -1,6 +1,6 @@
 # Eqva ASA (EQVA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 700
 - Devise : NOK
-- Capitalisation : 186,879,008
-- Cours / valeur comptable : 0.4339739
+- Capitalisation : 189,548,720
+- Cours / valeur comptable : 0.4401736
 - Marge nette : -2.1%
 - Marge opérationnelle : 1.9%
 - ROE : -4.0%
@@ -70,14 +70,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Eqva ASA (0QWR) Peers & Similar Stocks Comparison  ADVFN : Eqva ASA (0QWR) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/0QWR/peers-comparison)
-- Eqva  Leading Sustainable Solutions for Industrial Services : Eqva specializes in acquiring and developing niche industrial companies, delivering safe, sustainable, and efficient services to drive the green transition in industrial sectors. (https://www.eqva.no/)
 - Compare Havyard Group ASA (EQVA) vs. Competitors : Find Havyard Group ASA Stock competitors. Compare other Stocks that are similar to EQVA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:eqva/similar-stocks)
-- Eqva ASA, EQVA:OSL profile - FT.com - Financial Times : 3 days ago · Eqva ASA (EQVA:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EQVA:OSL)
+- Eqva  Leading Sustainable Solutions for Industrial Services : Eqva ASA is a knowledge-based active owner of industrial service companies that contribute to the green transition in maritime, power-intensive, and renewable industries. (https://www.eqva.no/)
+- Top Equinor ASA (EQNR) Competitors 2026  MarketBeat : 4 days ago · Is Equinor ASA (NYSE:EQNR) the best stock in the Oil, Gas & Consumable Fuels industry? Compare EQNR to competitors like SHEL and TTE with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/EQNR/competitors-and-alternatives/)
+- Equinor Asa Competitors: Market Share & Financial Comparison ... : 1 day ago · Equinor Asa's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Equinor Asa (EQNR) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus eac (https://csimarket.com/stocks/EQNR-Competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Eqva Group  Reports and Presentations : Access Eqva Group's reports and presentations. Stay updated on our financial performance, strategic initiatives, and commitment to sustainable growth. (https://www.eqva.no/reports-presentations)
-- Reports - eqva.no : Learn about Eqva ASA, a leader in industrial services driving the green transition. Discover our commitment to sustainability, innovation, and industry excellence. (https://www.eqva.no/reports)
-- Eqva ASA 2026 filings: annual reports & disclosures : Jun 8, 2026 · All 73 regulatory filings released by Eqva ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eqva-asa/2026/)
-- EQVA ASA - ANNUAL REPORT 2025 by cann as - Issuu : Apr 30, 2026 · EQVA views sustainability as part of responsible corporate management, balancing environmental considerations, workforce-related factors and sound governance with financial performance and long ... (https://issuu.com/cannas/docs/eqva_asa_-_annual_report_2025)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Sartorius Stedim Biotech S.A. (DIM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 10,483
 - Devise : EUR
-- Capitalisation : 22,965,149,696
-- PER (12 mois) : 70.87087
-- PER (prévu) : 38.973026
-- Cours / valeur comptable : 5.253083
+- Capitalisation : 23,081,920,512
+- PER (12 mois) : 71.23123
+- PER (prévu) : 39.171196
+- Cours / valeur comptable : 5.2797937
 - Marge nette : 10.6%
 - Marge opérationnelle : 19.2%
 - ROE : 7.7%
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Recherche web : secteur et parts de marché
 
-- Sartorius stedim biotech : évolution et analyse : Dans un marché dominé par des géants américains comme Thermo Fisher Scientific et Danaher, Sartorius Stedim Biotech a su se distinguer par sa spécialisation et son innovation. (https://www.boursefinanceinstitut.com/sartorius-stedim-biotech-evolution-et-analyse-2/)
+- Sartorius Stedim Biotech S.A. (SRTOY) Stock Competitors ...Sartorius Stedim Biotech SA (PK) (SRTOY) Comparaison des ...C : Sartorius Stedim Biotech S.A. (SRTOY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Dec 7, 2026 · Sartorius Stedim Biotech SA (PK) (SRTOY) comparaison des indicate (https://seekingalpha.com/symbol/SRTOY/peers/comparison)
+- Sartorius Stedim Biotech SA (PK) (SRTOY) Comparaison des ... : Dec 7, 2026 · Sartorius Stedim Biotech SA (PK) (SRTOY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SRTOY/concurrents)
 - Concurrents de SARTORIUS STEDIM BIOTECH SA - Fourni-Labo : Concurrents de la société SARTORIUS STEDIM BIOTECH SA. Contactez-les directement ou demandez-leur un devis. (https://www.fourni-labo.fr/entreprise/sartorius-stedim-france--aubagne-cdx-500088712/concurrents)
-- Investor Relations  Sartorius Stedim Biotech S.A. : Les États-Unis sont le premier marché mondial pour les équipements de bioprocédés. Cependant, comme c’est là que se trouvent les principaux concurrents, Sartorius Stedim Biotech avait auparavant une part de marché plus faible dans cette région qu’en  (https://www.sartorius.com/en/company-fr/sartorius-stedim-biotech-sa-investor-relations-fr)
 - Document d Enregistrement Universel 2023 - Sartorius : La part de Biopharma sur le marché pharmaceutique global demeure inchangée à environ 39%. Les principaux fournisseurs de technologies de bioprocidés ont enregistré une baisse des ventes en 2023 et ont continuellement revu à la baisse les prévisions d (https://ir-reports.sartorius.com/fileadmin/2023-jahresbericht/SSB_Rapport_d_activite___2023.pdf)
 
 ## Recherche web : résultats et perspectives
 
 - Document d‘Enregistrement Universel 2025  Sartorius Stedim ... : Pour l'exercice 2026, Sartorius Stedim Biotech prévoit une augmentation de son chiffre d'affaires comprise entre environ 6 et 10 % à taux de change constants, dont une contribution d'environ 1 point de pourcentage provenant des surtaxes douanières am (https://www.sartorius.com/en/company-fr/investor-relations-fr/fy-2025-ssb-fr)
-- Sartorius Stedim Biotech : comptes, chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Sartorius Stedim Biotech : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sartorius-sted-bio-FR0013154002-comptes.html)
+- Sartorius Stedim Biotech : comptes, chiffre d'affaires ... : Dec 21, 2026 · Retrouvez les comptes consolidés IFRS de Sartorius Stedim Biotech : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sartorius-sted-bio-FR0013154002-comptes.html)
 - Sartorius Stedim Biotech S.A. Document d‘Enregistrement ... : Dans ce contexte, l’entreprise entend générer une croissance rentable supérieure au niveau du marché et enregistrer une augmentation modérée de son chiffre d’affaires, qui devrait être portée principalement par ses activités récurrentes dans le domai (https://ir-reports.sartorius.com/fr/ssb/fy-2024/)
-- Sartorius Stedim Biotech publie de bons résultats pour le ... : Apr 23, 2026 · Sartorius Stedim Biotech, l’un des principaux fournisseurs de technologies innovantes pour la fabrication de produits biologiques, a démarré l’exercice conformément aux attentes, poursuivant sa dynamique de croissance avec une progress (https://www.sartorius.com/en/company-fr/newsroom-fr/corporate-news-fr/2026-resultats-de-sartorius-stedim-biotech-pour-le-premier-trimestre-1817724)
+- Chiffre d'affaires Sartorius Stedim Biotech (EPA: DIM) : Sartorius Stedim Biotech a réalisé un chiffre d'affaires de 2 968 M€ pour son exercice 2025, soit 6,7 % de plus qu'en 2024 (2 780 M€). Depuis 2020, son chiffre d'affaires a progressé de 55,4 %, soit une croissance moyenne de 9,2 % par an. (https://celsmar.com/fr/actions/sartorius-stedim-biotech/chiffre-affaires)

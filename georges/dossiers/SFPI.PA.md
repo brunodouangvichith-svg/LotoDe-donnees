@@ -1,6 +1,6 @@
 # GROUPE SFPI SA (SFPI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,926
 - Devise : EUR
-- Capitalisation : 185,332,912
-- PER (12 mois) : 7.7307696
-- PER (prévu) : 11.823529
-- Cours / valeur comptable : 0.6706707
+- Capitalisation : 190,865,232
+- PER (12 mois) : 7.9615383
+- PER (prévu) : 12.17647
+- Cours / valeur comptable : 0.6906907
 - Marge nette : 3.8%
 - Marge opérationnelle : 4.9%
 - ROE : 8.9%
@@ -62,16 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Groupe SFPI SA, SFPI:PAR profile - FT.com - Financial Times : 4 days ago · Groupe SFPI SA is a group of manufacturing companies based in France. Each company of the Group designs, produces and distributes equipment for the construction and manufacturing industries. The Group divides its business activities into (https://markets.ft.com/data/equities/tearsheet/profile?s=SFPI:PAR)
+- Groupe SFPI (SFPI) Peers & Similar Stocks Comparison  ADVFN : Groupe SFPI (SFPI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/SFPI/peers-comparison)
+- Groupe SFPI: Actionnaires Dirigeants et Profil Société  SFPI ... : 4 days ago · Groupe SFPI est spécialisé dans la conception, la fabrication et la commercialisation de biens d'équipement pour le bâtiment et l'industrie. L'activité s'organise autour de 2 secteurs : (https://www.zonebourse.com/cours/action/GROUPE-SFPI-5194/societe/)
+- Groupe SFPI : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GROUPE-SFPI-5194/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats et chiffre d'affaires - sfpi-group.com : Feb 26, 2024 · Résultats et chiffre d'affaires Communiqué des résultats 2025 15/04/2026 Télécharger (https://www.sfpi-group.com/global/fr/investisseurs/communiqués/results)
+- Annual Reports - SFPI Group : May 27, 2020 · About us Investor key figures Sfpi Access Sfpi Air Sfpi Heat Sfpi Home News Contact Legal Notes Data Protection (https://www.sfpi-group.com/global/en/investor-relations/regulated-informations/annual-reports)
+- Groupe SFPI 2026 filings — annual reports & disclosures : All 24 regulatory filings released by Groupe SFPI in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/groupe-sfpi/2026/)
+- Société GROUPE SFPI : Chiffre d'affaires, statuts, extrait d ... : GROUPE SFPI à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/groupe-sfpi-393588595)

@@ -1,6 +1,6 @@
 # Ramada Investimentos e Industria, S.A. (RAM.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 3
 - Devise : EUR
-- Capitalisation : 161,541,200
-- PER (12 mois) : 24.23077
-- PER (prévu) : 24.429968
-- Cours / valeur comptable : 1.6470588
+- Capitalisation : 161,028,368
+- PER (12 mois) : 24.153849
+- PER (prévu) : 24.352413
+- Cours / valeur comptable : 1.6418301
 - Marge nette : 63.0%
 - Marge opérationnelle : 76.9%
 - ROE : 6.1%
@@ -71,7 +71,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ramada Investimentos e Indústria, S.A. : Comparaison ... : Sep 14, 2026 · Comparaison sectorielle Ramada Investimentos e Indústria, S.A. Acier - Autres (Matériaux de base) - Performances sectorielles RAMu: (https://www.zonebourse.com/cours/action/RAMADA-INVESTIMENTOS-E-IN-111965549/secteur-consensus/)
+- Ramada Investimentos e Industria SA, RAM:LIS profile - FT.com : 5 days ago · Ramada Investimentos e Industria SA, formerly F Ramada Investimentos SGPS SA, is a Portugal-based holding company primarily engaged in the production and sale of steel products and... (https://markets.ft.com/data/equities/tearsheet/profile?s=RAM:LIS)
+- Ramada Investimentos e Indústria, S.A. : Comparaison ... : Comparaison sectorielle Ramada Investimentos e Indústria, S.A. Acier - Autres (Matériaux de base) - Performances sectorielles RAM:ELI (https://www.zonebourse.com/cours/action/RAMADA-INVESTIMENTOS-E-IN-3739597/secteur-notations/)
+- Ramada Investimentos e Industria (ENXTLS:RAM) Stock Forecast ... : Nov 26, 2026 · Discover Ramada Investimentos e Industria's earnings and revenue growth rates, forecasts, and the latest analyst predictions while comparing them to its industry peers. (https://simplywall.st/stocks/pt/real-estate-management-and-development/eli-ram/ramada-investimentos-e-industria-shares/future)
 
 ## Recherche web : résultats et perspectives
 

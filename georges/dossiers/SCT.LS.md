@@ -1,6 +1,6 @@
 # Toyota Caetano Portugal, S.A. (SCT.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Portugal
 - Effectif : 1,774
 - Devise : EUR
-- Capitalisation : 264,250,000
-- PER (12 mois) : 8.483147
-- Cours / valeur comptable : 1.2992601
+- Capitalisation : 246,750,000
+- PER (12 mois) : 7.9213486
+- Cours / valeur comptable : 1.2132164
 - Marge nette : 4.4%
 - Marge opérationnelle : 6.4%
 - ROE : 15.8%
@@ -56,15 +56,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Toyota Caetano Portugal SA, SCT:LIS profile - FT.com : 5 days ago · Toyota Caetano is active in the import and distribution of pr oducts under brand names Toyota, Lexus and BT. It operates an industrial plant in the Portuguese city of Ovar. Additionally, the... (https://markets.ft.com/data/equities/tearsheet/profile?s=SCT:LIS)
+- Toyota Caetano Portugal S/A Research & Ratings  SCT  Barron's : 4 days ago · Toyota Caetano Portugal S/A research and ratings by Barron's. View SCT revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/sct/research-ratings?countrycode=pt)
+- Toyota Caetano Portugal SA, SCT:LIS summary - FT.comToyota Caetano Portugal - 2025 Company Profile - TracxnSecteur Toyot : 5 days ago · Latest Toyota Caetano Portugal SA (SCT:LIS) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Explore Toyota Caetano Portugal's in-depth company profile, including leaders (https://markets.ft.com/data/equities/tearsheet/summary?s=SCT:LIS)
+- Toyota Caetano Portugal - 2025 Company Profile - TracxnSecteur Toyota Caetano Portugal, S.A. - Zonebourse.comToyota Caet : Explore Toyota Caetano Portugal's in-depth company profile, including leadership and competitors. Comparaison sectorielle Toyota Caetano Portugal, S.A. Automobiles et véhicules utilitaires (Consommation cyclique) - Performances sectorielles SCT:ELI D (https://tracxn.com/d/companies/toyota-caetano-portugal/__ITPR_rnwMIs1rjcI7Ut4nydDHu20KhauiXNC1qbeQsI)
 
 ## Recherche web : résultats et perspectives
 

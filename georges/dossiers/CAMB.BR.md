@@ -1,6 +1,6 @@
 # Campine NV (CAMB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 307
 - Devise : EUR
-- Capitalisation : 231,750,000
-- PER (12 mois) : 4.5201874
-- Cours / valeur comptable : 1.5223325
+- Capitalisation : 233,250,000
+- PER (12 mois) : 4.549444
+- Cours / valeur comptable : 1.5321858
 - Marge nette : 7.5%
 - Marge opérationnelle : 8.5%
 - ROE : 38.2%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Best Campine Alternatives & Competitors (2026)  CompWorth : Campine operates in manufacturing and serves businesses in Beerse, Belgium. Below is a curated list of companies that buyers most often evaluate alongside Campine, with quick access to revenue, team size, location and links to detailed comparison pag (https://compworth.com/company/campine/alternatives)
-- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
+- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
 - Campine nv (0J0V) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Campine nv (0J0V) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J0V/concurrents)
-- Campine NV, CAMB:BRU profile - FT.com - Financial Times : 2 days ago · Campine NV is a Belgium-based company engaged in fire retardancy and concentrates, masterbatches for plastics, PET catalysts and lead recycling. The Company is organized into three operating... (https://markets.ft.com/data/equities/tearsheet/profile?s=CAMB:BRU)
+- Campine nv : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Campine nv Produits chimiques de spécialité (Matériaux de base) - Performances sectorielles SQ0:FRA (https://www.zonebourse.com/cours/action/CAMPINE-NV-199075843/secteur-finances/)
+- Campine NV, CAMB:BRU summary - FT.com - Financial TimesCampine NV (EBR:CAMB) Market Cap & Net Worth - Stock AnalysisCamp : 4 days ago · Latest Campine NV (CAMB:BRU) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 4 days ago · Current and historical market capitalization for Campine NV (EBR:CAMB) stock, i (https://markets.ft.com/data/equities/tearsheet/summary?s=CAMB:BRU)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Campine : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Campine : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/campine-BE0003825420-comptes.html)
-- Campine nv 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Campine nv in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/campine-nv/2026/)
-- Campine NV (EBR:CAMB) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Campine NV (EBR:CAMB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/CAMB/revenue/)
-- Campine - Annual Reports - CompaniesMarketCap.com : Campine NV is a Belgian recycling and chemicals company with plants in Belgium and France. It recycles used lead-acid batteries into lead, other metals and plastics. (https://companiesmarketcap.com/campine/annual-reports/)
+- Données financières Campine NV (CAMB.BR) : Le chiffre d'affaires 2025 de la société Campine NV est de 766.04 M (EUR), en augmentation de 109.76%. Le résultat net 2025 de la société Campine NV est de 56.62 M (EUR), en augmentation de 34.36 M (EUR). 
+- Campine (BE0003825420): price, analysis, analyst consensus and financial data : November 4, 2026 - Chiffre d'affaires IFRS; Annuels 2025: 766 M€ 
+- Campine nv : Compte de Résultat publiés (10 ans) - Données financières CAMB Bourse Euronext Bruxelles  Zonebourse : July 23, 2024 - 26/03 · Campine : chiffre d'affaires annuel de 766,0 millions d'euros · RE 
+- Campine poursuit sa croissance rentable : March 24, 2025 - 2024. Le chiffre d’affaires s’est établi à 186,9 millions d’euros contre 127,5 millions d’euros (+47 %) 

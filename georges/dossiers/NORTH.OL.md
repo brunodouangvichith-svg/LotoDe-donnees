@@ -1,6 +1,6 @@
 # North Energy ASA (NORTH.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 3
 - Devise : NOK
-- Capitalisation : 264,988,592
-- PER (prévu) : -2.4301076
-- Cours / valeur comptable : 1.0333791
+- Capitalisation : 263,816,080
+- PER (prévu) : -2.419355
+- Cours / valeur comptable : 1.0288066
 - Marge nette : 0.0%
 - Marge opérationnelle : -25197.8%
 - ROE : -20.7%
@@ -71,13 +71,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - North Energy ASA competitors and similar companies  Seedtable : Who North Energy ASA competes with and the companies most like it, including Eam Solar ASA, AcouBatt, Compass Gás e Energia, on Seedtable. (https://seedtable.com/companies/north-energy-asa/competitors)
+- North Energy : North Energy’s vision is to be a successful and respected investment company with focus on long term value creation. The investment strategy and information about the main investments. Here you can find relevant information about the share and our fi (https://northenergy.no/)
 - Les marques concurrente de North Energy ASA : Créée en 2000 (Norvège), North Energy ASA possède 1413 marques concurrentes. North Energy ASA appartient à North Energy ASA, cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est NO0010550056. North Energy ASA appartient au secteur (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-north-energy-asa-40000014654-no0010550056/marques-concurrentes/)
 - Compare North Energy ASA (NORTH) vs. Competitors : Find North Energy ASA Stock competitors. Compare other Stocks that are similar to NORTH in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:north/similar-stocks)
-- Secteur North Energy ASA - Zonebourse.com : Services et équipements liés au pétrole - Autres Bourse Actions Action NORTH Secteur North Energy ASA (https://www.zonebourse.com/cours/action/NORTH-ENERGY-ASA-5966130/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Reports - North Energy : Annual Report 2009 Annual Report 2008 (In norwegian only) Annual Report 2008 IFRS Annual Report 2007 (In norwegian only) Payment Reports: North Energy ASA – Payment report 2018 North Energy ASA – Payment report 2017 North Energy ASA – Payment report  (https://northenergy.no/investor-relations/financial-reports-calendar/annual-reports/)
-- Financial Reports & Calendar - North Energy : © North Energy ASA 2026  Guidelines for the protection of privacy  Digital solution by Screenpartner AS. (https://northenergy.no/investor-relations/financial-reports-calendar/)
-- North Energy ASA 2026 filings — annual reports & disclosures : All 29 regulatory filings released by North Energy ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/north-energy-asa/2026/)
-- North Energy ASA 2025 filings — annual reports & disclosures : All 29 regulatory filings released by North Energy ASA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/north-energy-asa/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
