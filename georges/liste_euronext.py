@@ -41,6 +41,10 @@ def sans_doublon(quotes):
             best[k] = x
     return list(best.values())
 
+# Symboles Yahoo « fantômes » d'Oslo (un seul cours) qui doublent le vrai symbole de la société
+REMPLACE = {f"{a}.OL": f"{b}.OL" for a, b in (p.split(":") for p in
+    "ABGO:ABG ENHO:ENH NYKDO:NYKD ODFBO:ODFB ODFO:ODF ODLO:ODL OETO:OET OTLO:OTL PLSVO:PLSV PUBLIO:PUBLI SNIO:SNI WWIO:WWI".split())}
+
 def liste():
     par = {}
     for ex, nom in BOURSES.items():
@@ -52,7 +56,7 @@ def liste():
                 break
             off += 250
             time.sleep(1)
-        par[nom] = [x["symbol"] for x in sans_doublon(quotes)]
+        par[nom] = list(dict.fromkeys(REMPLACE.get(x["symbol"], x["symbol"]) for x in sans_doublon(quotes)))
     return par
 
 if __name__ == "__main__":

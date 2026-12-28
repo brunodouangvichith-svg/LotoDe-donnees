@@ -1,6 +1,6 @@
-# Dossiers Georges : 2026-12-26
+# Dossiers Georges : 2026-12-28
 
-*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. 1333 valeurs.*
+*Informatif, pas un conseil financier. Un fichier par valeur, généré sans IA. 1322 valeurs.*
 
 | Valeur | Société | Secteur |
 |---|---|---|
@@ -18,7 +18,6 @@
 | [ABCA.PA](ABCA.PA.md) | ABC arbitrage SA | Financial Services |
 | [ABEO.PA](ABEO.PA.md) | Abéo SA | Consumer Cyclical |
 | [ABG.OL](ABG.OL.md) | ABG Sundal Collier Holding ASA | Financial Services |
-| [ABGO.OL](ABGO.OL.md) | ABG Sundal Collier ASA |  |
 | [ABI.BR](ABI.BR.md) | Anheuser-Busch InBev SA/NV | Consumer Defensive |
 | [ABLD.PA](ABLD.PA.md) | ABL Texcell Diagnostics SA | Healthcare |
 | [ABN.AS](ABN.AS.md) | ABN AMRO Bank N.V. | Financial Services |
@@ -554,7 +553,6 @@
 | [ENERG.OL](ENERG.OL.md) | Energeia AS | Technology |
 | [ENGI.PA](ENGI.PA.md) | Engie SA | Utilities |
 | [ENH.OL](ENH.OL.md) | SED Energy Holdings Plc | Energy |
-| [ENHO.OL](ENHO.OL.md) | SED Energy Holding Plc |  |
 | [ENI.MI](ENI.MI.md) | Eni S.p.A. | Energy |
 | [ENRGY.BR](ENRGY.BR.md) | EnergyVision NV | Utilities |
 | [ENSU.OL](ENSU.OL.md) | Ensurge Micropower ASA | Technology |
@@ -965,7 +963,6 @@
 | [NXI.PA](NXI.PA.md) | Nexity SA | Real Estate |
 | [NXT.MI](NXT.MI.md) | Next Geosolutions Europe SpA | Energy |
 | [NYKD.OL](NYKD.OL.md) | Nykode Therapeutics AS | Healthcare |
-| [NYKDO.OL](NYKDO.OL.md) | Nykode Therapeutics ASA |  |
 | [NYR.BR](NYR.BR.md) | Nyrstar NV | Basic Materials |
 | [NYXH.BR](NYXH.BR.md) | Nyxoah SA | Healthcare |
 | [OBEL.BR](OBEL.BR.md) | Orange Belgium S.A. | Communication Services |
@@ -974,12 +971,8 @@
 | [ODET.PA](ODET.PA.md) | Compagnie de l'Odet | Energy |
 | [ODF.OL](ODF.OL.md) | Odfjell SE | Industrials |
 | [ODFB.OL](ODFB.OL.md) | Odfjell SE | Industrials |
-| [ODFBO.OL](ODFBO.OL.md) | Odfjell SE B |  |
-| [ODFO.OL](ODFO.OL.md) | Odfjell SE A |  |
 | [ODL.OL](ODL.OL.md) | Odfjell Drilling Ltd. | Energy |
-| [ODLO.OL](ODLO.OL.md) | Odfjell Drilling Ltd |  |
 | [OET.OL](OET.OL.md) | Okeanis Eco Tankers Corp. | Industrials |
-| [OETO.OL](OETO.OL.md) | Okeanis Eco Tankers Corp |  |
 | [OIZ.IR](OIZ.IR.md) | Origin Enterprises plc | Basic Materials |
 | [OKEA.OL](OKEA.OL.md) | OKEA ASA | Energy |
 | [OLG.PA](OLG.PA.md) | Olympique Lyonnais Groupe Société Anonyme | Communication Services |
@@ -1004,7 +997,6 @@
 | [OSUN.OL](OSUN.OL.md) | Ocean Sun AS | Utilities |
 | [OTEC.OL](OTEC.OL.md) | Otello Corporation ASA | Communication Services |
 | [OTL.OL](OTL.OL.md) | Odfjell Technology Ltd. | Energy |
-| [OTLO.OL](OTLO.OL.md) | Odfjell Technology Ltd |  |
 | [OTO.MI](OTO.MI.md) | Otofarma S.P.A. | Healthcare |
 | [OTOVO.OL](OTOVO.OL.md) | Otovo ASA | Technology |
 | [OUTLT.OL](OUTLT.OL.md) | OUTLET GROUP HOLDING ASA | Consumer Cyclical |
@@ -1036,7 +1028,6 @@
 | [PLN.MI](PLN.MI.md) | Planetel S.p.A. | Communication Services |
 | [PLNW.PA](PLNW.PA.md) | Planisware SAS | Technology |
 | [PLSV.OL](PLSV.OL.md) | Paratus Energy Services Ltd. | Energy |
-| [PLSVO.OL](PLSVO.OL.md) | Paratus Energy Services Ltd |  |
 | [PLT.OL](PLT.OL.md) | poLight ASA | Technology |
 | [PLX.PA](PLX.PA.md) | Pluxee N.V. | Industrials |
 | [PMED.MI](PMED.MI.md) | PiùMedical S.p.A. | Healthcare |
@@ -1067,7 +1058,6 @@
 | [PTSB.IR](PTSB.IR.md) | Permanent TSB Group Holdings plc | Financial Services |
 | [PUB.PA](PUB.PA.md) | Publicis Groupe S.A. | Communication Services |
 | [PUBLI.OL](PUBLI.OL.md) | PPI Public Property Invest AB (publ) | Real Estate |
-| [PUBLIO.OL](PUBLIO.OL.md) | PPI Public Property Invest AB |  |
 | [PWS.MI](PWS.MI.md) | Powersoft S.p.A. | Technology |
 | [PYRUM.OL](PYRUM.OL.md) | Pyrum Innovations AG | Industrials |
 | [QDT.PA](QDT.PA.md) | Quadient S.A. | Technology |
@@ -1168,7 +1158,7 @@
 | [SMCP.PA](SMCP.PA.md) | SMCP S.A. | Consumer Cyclical |
 | [SMOP.OL](SMOP.OL.md) | Smartoptics Group ASA | Technology |
 | [SNC.LS](SNC.LS.md) | Sonaecom, SGPS, S.A. | Communication Services |
-| [SNIO.OL](SNIO.OL.md) | Stolt-Nielsen Ltd. |  |
+| [SNI.OL](SNI.OL.md) | Stolt-Nielsen Limited | Industrials |
 | [SNM.OL](SNM.OL.md) | ShaMaran Petroleum Ltd. | Energy |
 | [SNOR.OL](SNOR.OL.md) | SpareBank 1 Nordmøre | Financial Services |
 | [SNTIA.OL](SNTIA.OL.md) | Sentia ASA | Industrials |
@@ -1323,7 +1313,6 @@
 | [WSTEP.OL](WSTEP.OL.md) | Webstep ASA | Technology |
 | [WWI.OL](WWI.OL.md) | Wilh. Wilhelmsen Holding ASA | Industrials |
 | [WWIB.OL](WWIB.OL.md) | Wilh. Wilhelmsen Holding ASA | Industrials |
-| [WWIO.OL](WWIO.OL.md) | Wilh. Wilhelmsen Holding ASA A |  |
 | [XFAB.PA](XFAB.PA.md) | X-FAB Silicon Foundries SE | Technology |
 | [XIOR.BR](XIOR.BR.md) | Xior Student Housing NV | Real Estate |
 | [XPLRA.OL](XPLRA.OL.md) | Xplora Technologies AS | Consumer Cyclical |
