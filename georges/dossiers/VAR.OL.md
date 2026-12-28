@@ -1,6 +1,6 @@
 # Vår Energi ASA (VAR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,433
 - Devise : NOK
-- Capitalisation : 120,983,158,784
-- PER (12 mois) : 7.5721645
-- PER (prévu) : 7.776292
-- Cours / valeur comptable : 74.68326
+- Capitalisation : 123,700,961,280
+- PER (12 mois) : 8.017794
+- PER (prévu) : 7.663832
+- Cours / valeur comptable : 76.36097
 - Marge nette : 12.7%
 - Marge opérationnelle : 61.4%
 - ROE : 112.4%
@@ -78,11 +78,14 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- Vår Energi - Wikipedia : The company operates several producing fields, including Goliat, the first oil field to start production in the Barents Sea. In addition to its own-operated fields, Vår Energi AS holds interests in several non-operated fields, including Snorre, Grane (https://en.wikipedia.org/wiki/Vår_Energi)
-- Vår Energi ASA (VARRY) Stock Competitors & Similar Stocks ...Vår Energi - WikipediaAnalyse Var Energi ASA de la part de  : Vår Energi ASA (VARRY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. The company operates several producing fields, including Goliat, the first oil field to  (https://seekingalpha.com/symbol/VARRY/peers/comparison)
+- Vår Energi - Wikipedia : Vår Energi AS is a Norwegian oil and gas company headquartered in Stavanger, Norway. The company was established in 2018 following the merger between Eni Norway and Point Resources. (https://en.wikipedia.org/wiki/Vår_Energi)
+- Vår Energi ASA (VARRY) Stock Competitors & Similar Stocks ...Analyse Var Energi ASA de la part de marché pour avril 2026 : Vår Energi ASA (VARRY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Var Energi ASA en avril 2026, analyser l'état des actions et la (https://seekingalpha.com/symbol/VARRY/peers/comparison)
 - Analyse Var Energi ASA de la part de marché pour avril 2026 : Voir les performances de Var Energi ASA en avril 2026, analyser l'état des actions et la situation financière de Var Energi ASA, découvrir les principaux concurrents de Var Energi ASA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/varenergi.no/)
 - Vår Energi - Oil and gas : Vår Energi is one of Norway’s largest exporters of gas and play a vital role in providing reliable and sustainable access to energy. Our activities generate high value for all stakeholders, providing employment and activities in local communities and (https://varenergi.no/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports and presentations - Vår Energi : Access Vår Energi's latest financial reports, presentations, and investor materials. Stay informed about our performance and outlook. (https://varenergi.no/en/investor/reports-presentations/)
+- Vår Energi Annual Report 2025 - mb.cision.com : Vår Energi ASA is a leading independent upstream oil and gas company on the highly attractive NCS. The Company holds strategic positions in some of the most productive and profitable regions across the shelf. (https://mb.cision.com/Main/21086/4323990/3996017.pdf)
+- Vår Energi ASA 2026 filings — annual reports & disclosures : All 150 regulatory filings released by Vår Energi ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/var-energi-asa/2026/)
+- VARo - Var Energi ASA Financials  Morningstar : 3 days ago · Review quarterly and annual revenue, net income, and cash flow for Var Energi ASA (VARo:XSTO) stock through the last fiscal year. (https://www.morningstar.com/stocks/xsto/varo/financials)

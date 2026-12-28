@@ -1,6 +1,6 @@
 # Esautomotion S.p.A. (ESAU.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,14 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Esautomotion S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Esautomotion S.p.A. (ESAU). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/ESAUTOMOTION-S-P-A-44548970/finances-segments/)
 - Esautomotion S.p.A. : Comparaison Sectorielle (Machines et ... : Comparaison sectorielle Esautomotion S.p.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ESAU:BIT (https://www.zonebourse.com/cours/action/ESAUTOMOTION-S-P-A-44548970/secteur-consensus/)
-- Esautomotion S.p.A.: Sector Comparison (Other Industrial ... : Sector consensus Esautomotion S.p.A. Equities ESAU IT0005337107 Industrial Machinery & Equipment ... Summary Quotes (https://www.marketscreener.com/quote/stock/ESAUTOMOTION-S-P-A-44548970/sector-consensus/)
+- Esautomotion S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Esautomotion S.p.A. (ESAU). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/ESAUTOMOTION-S-P-A-44548970/finances-segments/)
+- ESAUTOMOTION  IT0005337107  Euronext exchange Live quotes : Stock ESAUTOMOTION Common Stock IT0005337107 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005337107-EXGM)
 - ESAU  Esautomotion S.p.A. Stock Overview (Italy: Milan ... : Nov 27, 2026 · Complete Esautomotion S.p.A. stock information by Barron's. View real-time ESAU stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/esau?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Documentation - Esautomotion : Bilancio individuale di Esautomotion S.p.A. al 31 dicembre 2019* Read more 31 December 2019 (https://esautomotion.com/investors-relations/financial-documentation/)
-- Esautomotion 2026 filings — annual reports & disclosures : All 32 regulatory filings released by Esautomotion in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/esautomotion/2026/)
+- Esautomotion : chiffre d'affaires préliminaire annuel de 29,6 ... : Feb 20, 2026 · Profil Société Esautomotion SpA est un fabricant de composants électroniques basé en Italie. L'entreprise opère en tant que fournisseur B2B (business-to-business) pour le secteur industriel. (https://www.zonebourse.com/actualite-bourse/esautomotion-chiffre-d-affaires-preliminaire-annuel-de-29-6-millions-d-euros-ce7e5dddd188f320)
 - Esautomotion 2025 filings — annual reports & disclosures : All 36 regulatory filings released by Esautomotion in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/esautomotion/2025/)
-- Esautomotion SpA (ESAU.MI) Financial Statements & Ratios : Dec 9, 2026 · Esautomotion SpA (ESAU.MI) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/esau-mi/financials/)
+- Esautomotion 2026 filings — annual reports & disclosures : All 32 regulatory filings released by Esautomotion in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/esautomotion/2026/)

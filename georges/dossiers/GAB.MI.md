@@ -1,6 +1,6 @@
 # Gabetti Property Solutions S.p.A. (GAB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 303
 - Devise : EUR
-- Capitalisation : 20,272,750
-- Cours / valeur comptable : 0.5884414
+- Capitalisation : 20,695,100
+- Cours / valeur comptable : 0.60070056
 - Marge nette : -1.4%
 - Marge opérationnelle : -18.1%
 - ROE : -4.2%
@@ -70,7 +70,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

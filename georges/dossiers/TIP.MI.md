@@ -1,6 +1,6 @@
 # Tamburi Investment Partners S.p.A. (TIP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 1,494,271,744
-- PER (prévu) : 18.706871
-- Cours / valeur comptable : 0.951222
+- Capitalisation : 1,489,492,608
+- PER (prévu) : 18.647043
+- Cours / valeur comptable : 0.9481797
 - Marge nette : -116.2%
 - Marge opérationnelle : -752.7%
 - ROE : -1.1%
@@ -75,14 +75,14 @@ Prochaine publication de résultats : 2027-03-15
 
 ## Recherche web : secteur et parts de marché
 
-- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 3 days ago · The Company provides services of investment banking and advisory in corporate finance transactions. The Company is also active in the investment activity, including acquisition of minority... (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)
-- Tamburi Investment Partners S.p.A., T1I:DUS profile - FT.com : 3 days ago · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://markets.ft.com/data/equities/tearsheet/profile?s=T1I:DUS)
-- Tamburi Investment Partners S.p.A. (TIP) Stock Price Today - WSJTamburi Investment Partners S.p.A. Stock (TIP) - Quote B : View the latest Tamburi Investment Partners S.p.A. (TIP) stock price, news, historical charts, analyst ratings and financial information from WSJ. Dec 31, 1991 · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial secto (https://www.wsj.com/market-data/quotes/IT/XMIL/TIP)
-- Tamburi Investment Partners S.p.A. Stock (TIP) - Quote Borsa ... : Dec 31, 1991 · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://www.marketscreener.com/quote/stock/TAMBURI-INVESTMENT-PARTNE-165255/)
+- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 14 hours ago · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)
+- Tamburi Investment Partners S.p.A., T1I:DUS profile - FT.com : 5 days ago · Tamburi Investment Partners SpA is an Italy-based company engaged in the financial sector. The Company provides services of investment banking and advisory in corporate finance transactions. (https://markets.ft.com/data/equities/tearsheet/profile?s=T1I:DUS)
+- Tamburi Investment Partners S.p.A.: Target Price Consensus ... : 4 days ago · Tamburi Investment Partners S.p.A. analysts consensus, targets, ratings and recommendations  Borsa Italiana: TIP  Borsa Italiana (https://www.marketscreener.com/quote/stock/TAMBURI-INVESTMENT-PARTNE-165255/consensus/)
+- Tamburi Investment Partners (TIP) Publicly Disclosed ... - ADVFN : Tamburi Investment Partners (TIP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/TIP/competitors)
 
 ## Recherche web : résultats et perspectives
 
+- Annual financial report 2025 Tamburi Investment Partners ... : Annual financial report 2025 Tamburi Investment Partners group Annual Financial Report 2025 Gruppo Tamburi Investment Partners complete with report of the independent auditors and board of statutory auditors – PDF (https://tipspa.it/en/bilancio/annual-financial-report-2025-tamburi-investment-partners-group/)
 - Tamburi Investment Partners 2025 filings — annual reports ... : All 166 regulatory filings released by Tamburi Investment Partners in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tamburi-investment-partners/2025/)
-- Tamburi Investment Partners SpA (TIP.MI) Annual Report : Nov 27, 2026 · Tamburi Investment Partners SpA (TIP.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/tip-mi/annual-report/)
-- Tamburi Investment Partners S.p.A. Reports Earnings Results ... : Mar 16, 2026 · Tamburi Investment Partners S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 2.65 million compared to EUR 1.09 million a year ago. Revenue was EUR 2.75 mi (https://www.marketscreener.com/news/tamburi-investment-partners-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-202-ce7e5ed8df8ff023)
-- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 3 days ago · Tamburi Investment Partners S.p.A. (TIP:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)
+- Tamburi Investment Partners S.p.A., TIP:MIL profile - FT.com : 14 hours ago · Tamburi Investment Partners S.p.A. (TIP:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TIP:MIL)
+- Annual Financial Report 2025 Tamburi Investment Partners Group : Annual Financial Report 2025 Tamburi Investment Partners Group (This annual report constitutes a non-official version which is not compliant with the provisions of the Commission Delegated Regulation (EU) 2019/815. The annual report has been translat (https://docs.publicnow.com/viewDoc?filename=40705\EXT\9420D3BCF5BBC7C8284883A9AD09E757394E09FE_EC378B24F40C096B9386639E49E8C0318C0A971F.PDF)

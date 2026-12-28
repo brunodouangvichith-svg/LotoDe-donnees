@@ -1,6 +1,6 @@
 # Napatech A/S (NAPA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Denmark
 - Effectif : 82
 - Devise : NOK
-- Capitalisation : 4,458,813,952
-- PER (prévu) : 29.296553
-- Cours / valeur comptable : 15.27831
+- Capitalisation : 4,469,960,704
+- PER (prévu) : 29.369793
+- Cours / valeur comptable : 15.316505
 - Marge nette : -19.0%
 - Marge opérationnelle : -20.6%
 - ROE : -19.9%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- Top Napatech Alternatives, Competitors - CB Insights : Napatech 's alternatives and competitors See how Napatech compares to similar products. Napatech 's top competitors include Pensando, Zomojo, and Mellanox Technologies. (https://www.cbinsights.com/company/napatech/alternatives-competitors)
 - Top Napatech Competitors and Alternatives  Craft.co : Napatech's main competitors include VeEX, Firstco, Utel Systems and DCS Technologies. Compare Napatech to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/napatech/competitors)
-- Napatech Competitors and Alternatives - Owler : Napatech's top competitors include Silicom, CODICO and Netronome. See the full list of Napatech alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/napatech/competitors)
-- Napatech Compare against Competitors - Investing.com : Compare Napatech against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:NAPA/compare/DB:S1LDB:82NCPSE:RBLNBCPSE:RTXNasdaqGS:KVHI)
+- Napatech AS (GM) (NPTSF) Publicly Disclosed Competitors ... : 4 days ago · Napatech AS (GM) (NPTSF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/NPTSF/competitors)
+- Top Napatech Alternatives, Competitors - CB Insights : Napatech 's alternatives and competitors See how Napatech compares to similar products. Napatech 's top competitors include Pensando, Zomojo, and Mellanox Technologies. (https://www.cbinsights.com/company/napatech/alternatives-competitors)
+- Napatech’s Competitors, Revenue, Number of ... - Owler : Napatech’s Profile, Revenue and Employees. Napatech is a Denmark-based industrial electronics firm that manufactures products such as smart NICs and IPUs for sectors including finance and telecom. Napatech’s primary competitors include Silicom, CODIC (https://www.owler.com/company/napatech)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and Presentations - Napatech : May 7, 2026 · Napatech Annual reports, Quarterly reports, Presentations and Webcasts... (https://www.napatech.com/investor-relations/reports-and-presentations/)
-- Napatech A/S 2026 filings — annual reports & disclosures : All 71 regulatory filings released by Napatech A/S in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/napatech-as/2026/)
-- Napatech A/S publie ses perspectives de résultats pour l ... : Feb 26, 2026 · Napatech A/S a publié ses perspectives de résultats pour l'ensemble de l'année 2026. Pour cet exercice, la société prévoit un chiffre d'affaires compris entre 200 millions DKK et 240 millions... (https://www.zonebourse.com/actualite-bourse/napatech-a-s-publie-ses-perspectives-de-resultats-pour-l-exercice-2026-ce7e5fdadc8df32c)
-- Napatech A/S - Annual Report 2025  FinancialFilings : Mar 19, 2026 · Management's Review Annual Report 2025 3 CEO PERSPECTIVE Confident, Focused, and Built for the AI Data Center Era 2025 was a pivotal year for Napatech. We entered the year with a bold ambition: to transform Napatech into an indispensab (https://financialfilings.com/filings/napatech-as/annual-report/2026/32988420/)
+- Napatech A/S 2026 filings: annual reports & disclosures : All 71 regulatory filings released by Napatech A/S in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/napatech-as/2026/)
+- Napatech A/S Annual Report 2025 - Annual Report 2025… : Mar 19, 2026 · The Napatech Opportunity Annual Report 2025 5 Turnkey and Frontier Solutions Across Core and AI Infrastructure Napatech's programmable NIC portfolio is strategically positioned across two complementary solution domains: Turnkey Solutio (https://financialfilings.com/filings/napatech-as/annual-report/2026/32988444/)
+- Investor Relations - Napatech : Welcome to the investor relations section of our website. Napatech A/S is listed at the Oslo Stock Exchange with the ticker NAPA. Communication with shareholders, investors and analysts is a high priority... (https://www.napatech.com/investor-relations/)

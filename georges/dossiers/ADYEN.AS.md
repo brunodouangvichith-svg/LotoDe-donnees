@@ -1,6 +1,6 @@
 # Adyen N.V. (ADYEN.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 5,020
 - Devise : EUR
-- Capitalisation : 26,718,035,968
-- PER (12 mois) : 23.788645
-- PER (prévu) : 18.895456
-- Cours / valeur comptable : 4.521754
+- Capitalisation : 26,875,869,184
+- PER (12 mois) : 23.929173
+- PER (prévu) : 19.007078
+- Cours / valeur comptable : 4.5484657
 - Marge nette : 43.6%
 - Marge opérationnelle : 46.5%
 - ROE : 21.3%
@@ -71,14 +71,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Adyen - Market Share, Competitor Insights in Payment Management : The top alternatives for Adyen payment-management tool are Stripe with 34.51%, PayPal with 29.98%, Venmo with 8.70% market share. 
-- Adyen N.V. (1N8) Stock Analysis & Key Metrics  KoalaGains : October 21, 2026 - Adyen competes directly in this segment with legacy merchant acquirers like Worldpay, Fiserv's Clover, and Global Payments, alongside… 
-- Adyen vs Stripe & PayPal: Competitive Strategy : 2 weeks ago - Adyen competes with payment platforms, merchant acquirers, banks, and providers such as Stripe, PayPal, and Block. 
-- What is Competitive Landscape of Adyen Company? – Pestel-analysis.com : September 4, 2025 - The company’s primary direct competitors include prominent names like Stripe, PayPal (specifically its Braintree offering), Worldpay (part… 
+- Adyen NV (ADYEN) Comparaison des Concurrents Déclarés ... : Adyen NV (ADYEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/adyen-nv-ADYEN/concurrents)
+- Concurrents de adyen.com - Top sites comme adyen.com  Similarweb : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/adyen.com/competitors/)
+- Adyen N.V. : Comparaison Sectorielle (Technologie financière ... : Comparaison sectorielle Adyen N.V. Technologie financière (Fintech) - Autres (Technologie) - Performances sectorielles 1N8:SWX (https://www.zonebourse.com/cours/action/ADYEN-N-V-44486791/secteur-consensus/)
+- Adyen BV Peers & Key Competitors - GlobalData : Adyen BV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/adyen-bv/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Financials - Adyen : Download PDF Investors - IPO Prospectus Download PDF Investors - Adyen S&P Global rating (14-09-2026) Download PDF (https://investors.adyen.com/financials)
+- Financials - Adyen : Adyen's financial publications The Adyen way of building an ethical business (https://investors.adyen.com/financials)
 - Adyen : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Adyen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/adyen-NL0012969182-comptes.html)
-- Annual Report 2025 - Adyen : In its first year, Adyen Uplift reinforced our conviction that intelligence, when applied with discipline and control, consistently delivers stronger outcomes for our customers. This is also how we approach emerging models such as agentic commerce. (https://investors.adyen.com/financials/2025)
-- Adyen publishes 2025 Annual Report : Mar 5, 2026 · Adyen N.V. (AMS: ADYEN) today published its 2025 Annual Report, providing stakeholders insight into its business performance, strategy, and key milestones from the past year. (https://www.adyen.com/press-and-media/adyen-publishes-2025-annual-report)
+- Annual Report 2025 - Adyen : The link between these foundational platform choices and measurable customer outcomes is reflected in Adyen Uplift, our AI-optimization product suite. Following a successful pilot in 2024, Adyen Uplift operated at scale for the first time in 2025, de (https://investors.adyen.com/financials/2025)
+- Société ADYEN N.V. : Chiffre d'affaires, statuts, extrait d ... : Nov 15, 2017 · ADYEN N.V. à AMSTERDAM () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/adyen-nv-833559479)

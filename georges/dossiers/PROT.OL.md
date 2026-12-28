@@ -1,6 +1,6 @@
 # Protector Forsikring ASA (PROT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 681
 - Devise : NOK
-- Capitalisation : 43,544,543,232
-- PER (12 mois) : 17.932203
-- PER (prévu) : 18.263422
-- Cours / valeur comptable : 5.981727
+- Capitalisation : 43,421,069,312
+- PER (12 mois) : 17.881355
+- PER (prévu) : 18.211634
+- Cours / valeur comptable : 5.9647655
 - Marge nette : 16.3%
 - Marge opérationnelle : 23.2%
 - ROE : 33.5%
@@ -64,13 +64,13 @@ Prochaine publication de résultats : 2027-01-27
 ## Recherche web : secteur et parts de marché
 
 - Les marques concurrente de Protector Forsikring ASA : Créée en 2000 (Norvège), Protector Forsikring ASA possède 53 marques concurrentes. Protector Forsikring ASA appartient à Protector Forsikring ASA, cotée à la bourse de XOSL. Son code de société cotée dit ISIN est NO0010209331. Protector Forsikring AS (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-protector-forsikring-asa-40000014631-no0010209331/marques-concurrentes/)
-- Société PROTECTOR FORSIKRING ASA : Chiffre d'affaires ... : Mar 1, 2025 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de  (https://www.pappers.fr/entreprise/protector-forsikring-asa-942788191)
-- PROTECTOR FORSIKRING ASA : Chiffre d'affaires, statuts ... : Jun 1, 2018 · Convention collective supposée Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que PROTECTOR FORSIKRING ASA applique soit différente. Avant de placer vos fonds, comparez : rendemen (https://www.pappers.fr/entreprise/protector-forsikring-asa-840761092)
-- Protector Forsikring ASA Competitors  Companies like ... : View Protector Forsikring ASA's top competitors like DNB, Eika, and Frende Forsikring. (https://rocketreach.co/protector-forsikring-asa-competitors_b5c6e680f42e0d20)
+- Société PROTECTOR FORSIKRING ASA : Chiffre d'affaires ... : Mar 1, 2025 · PROTECTOR FORSIKRING ASA à OSLO (0250) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/protector-forsikring-asa-942788191)
+- PROTECTOR FORSIKRING ASA : Chiffre d'affaires, statuts ... : Jun 1, 2018 · PROTECTOR FORSIKRING ASA à 0250 OSLO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/protector-forsikring-asa-840761092)
+- Protector Forsikring ASA : Comparaison sectorielle par ... : Comparaison sectorielle Protector Forsikring ASA Assurance et courtier généraliste - Autres (Services Financiers) - Performances sectorielles PR4:FRA (https://www.zonebourse.com/cours/action/PROTECTOR-FORSIKRING-ASA-54488923/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results  Protector Forsikring Investor Relations : Annual reports, quarterly results, and key financial data for Protector Forsikring (OSE: PROT). Combined ratio, premium growth, and profitability metrics. (https://investor.protectorforsikring.no/financials)
-- All Reports  Protector Forsikring Investor Relations : Complete archive of annual reports, interim reports, and presentations from Protector Forsikring (OSE: PROT). Download financial documents by year. (https://investor.protectorforsikring.no/all-reports)
-- PROTECTOR FORSIKRING ASA : Chiffre d'affaires, statuts ... : Jun 1, 2018 · PROTECTOR FORSIKRING ASA à 0250 OSLO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/protector-forsikring-asa-840761092)
-- Protector Forsikring 2026 filings — annual reports ... : All 163 regulatory filings released by Protector Forsikring in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/protector-forsikring/2026/)
+- Société PROTECTOR FORSIKRING ASA : Chiffre d'affaires ... : Mar 1, 2025 · PROTECTOR FORSIKRING ASA à OSLO (0250) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/protector-forsikring-asa-942788191)
+- All Reports  Protector Forsikring Investor Relations : Full archive of annual and quarterly reports from Protector Forsikring (OSE: PROT). Download financial documents by year. (https://investor.protectorforsikring.no/all-reports)
+- PROTECTOR FORSIKRING ASA : Chiffre d'affaires, statuts ... : Jun 1, 2018 · PROTECTOR FORSIKRING ASA à 0250 OSLO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/protector-forsikring-asa-840761092)

@@ -1,6 +1,6 @@
 # Carel Industries S.p.A. (CRL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,264
 - Devise : EUR
-- Capitalisation : 3,318,539,008
-- PER (12 mois) : 35.97561
-- PER (prévu) : 28.993484
-- Cours / valeur comptable : 6.0874944
+- Capitalisation : 3,307,289,600
+- PER (12 mois) : 35.853657
+- PER (prévu) : 28.693844
+- Cours / valeur comptable : 6.066859
 - Marge nette : 14.0%
 - Marge opérationnelle : 16.7%
 - ROE : 21.1%
@@ -71,14 +71,14 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Recherche web : secteur et parts de marché
 
-- Carel Industries — Wikipédia : Sur le marché de la réfrigération, l’entreprise opère dans la conception, la fabrication et la commercialisation de systèmes de contrôle et d’humidification dans les secteurs de la vente au détail et des produits alimentaires. (https://fr.wikipedia.org/wiki/Carel_Industries)
-- Carel Industries - Wikipedia : Within few years, the company expanded first on the domestic market and then on the European market, initially in the air conditioning and humidification sectors and soon afterwards in the refrigeration sector. (https://en.wikipedia.org/wiki/Carel_Industries)
-- Carel Industries S.P.A Peers & Key Competitors - GlobalData : Discover information and data insights on Carel Industries SPA's key competitors and market peers. Carel Industries S.P.A peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/carel-industries-spa/competitors/)
-- Carel Competitors and Alternatives - Owler : Carel's top competitors include MTA, Euroklimat and Blue Box Group. See the full list of Carel alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/carel/competitors)
+- Carel Industries — Wikipédia : Carel Industries S.p.A. est une multinationale italienne qui conçoit, produit et commercialise des solutions de contrôle électronique pour le secteur du confort aéraulique (« HVAC ») et de réfrigération (« HVAC/R ») 2, 3. (https://fr.wikipedia.org/wiki/Carel_Industries)
+- Carel Industries - Wikipedia : Carel Industries S.p.A. (stylized as CAREL) is an Italian multinational company that designs, manufactures, and markets hardware and software for managing air conditioning, refrigeration, humidification, and evaporative cooling systems. 34 Founded in (https://en.wikipedia.org/wiki/Carel_Industries)
+- Carel Industries S.P.A Peers & Key Competitors - GlobalData : Carel Industries S.P.A peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/carel-industries-spa/competitors/)
+- CAREL Industries S.p.A., CRL:MIL profile - FT.com : 5 days ago · Carel Industries SpA is an Italy-based company, which provides control technology and humidification for air conditioning and refrigeration. It offers energy savings solutions and data-driven services through an internet of things (IoT)  (https://markets.ft.com/data/equities/tearsheet/profile?s=CRL:MIL)
 
 ## Recherche web : résultats et perspectives
 
 - Ir Carel - Financial statements : Ir Carel Half year Financial Report for the period ended June 30th, 2018 (https://ir.carel.com/en/financial-statements/)
-- Financial information and governance  CAREL : CAREL Investor Relations is the official portal for shareholders, analysts and market stakeholders looking for the Group’s financial results and investor documents. (https://corporate.carel.com/financial)
-- Ir Carel - Financial Highlights : Ir Carel (1) Cash (+); Debt (-) (2) (EBITDA - NWC variations - CAPEX)/ (EBITDA) Download xls Revenues breakdown by sector (2025) Revenues breakdown by geographic area ... (https://ir.carel.com/en/highlights-finanziari-2-2-2/)
-- Carel Industries 2026 filings — annual reports & disclosures : All 90 regulatory filings released by Carel Industries in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/carel-industries/2026/)
+- ANNUAL REPORT - ir.carel.com : The scope of consolidation is the same as that used to prepare the consolidated financial statements of the CAREL Group’s (the “Group” or “CAREL”), headed by Carel Industries S.p.A. (the “Parent” or “Carel Industries”). (https://ir.carel.com/php/getFile.php?id=1528)
+- Financial information and governance  CAREL : Financial information at CAREL connects results, governance and long-term value creation, helping shareholders, analysts and stakeholders access reliable data, regulated documents and official corporate resources. (https://corporate.carel.com/financial)
+- Consolidated results of 31 December 2025 - corporate.carel.com : Mar 11, 2026 · The Board of Directors of CAREL INDUSTRIES S.p.A. has approved the consolidated results as of 31 December 2025, confirming another year of strong growth for the Group. In 2025 CAREL’s consolidated revenues reached €629.0 million, an in (https://corporate.carel.com/news-and-press-releases/consolidated-results-of-31-december-2025)

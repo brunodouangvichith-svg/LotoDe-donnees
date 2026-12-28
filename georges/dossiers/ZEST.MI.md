@@ -1,6 +1,6 @@
 # Zest S.p.A. (ZEST.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 57
 - Devise : EUR
-- Capitalisation : 20,194,344
-- PER (prévu) : -12.749999
-- Cours / valeur comptable : 0.47663552
+- Capitalisation : 21,283,256
+- PER (prévu) : -13.4375
+- Cours / valeur comptable : 0.50233644
 - Marge nette : -25.4%
 - Marge opérationnelle : -20.4%
 - ROE : -5.7%
@@ -61,11 +61,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Zest  Similarweb : Voir les performances de Zest en avril 2026, analyser l'état des actions et la situation financière de Zest, découvrir les principaux concurrents de Zest, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/zest.ai/)
+- Zest SpA (ZEST) Chiffre d'affaires - Investing.com : Dec 31, 2021 · Le chiffre d'affaires de Zest pour les douze derniers mois est de 12,185 millions. Consulter tendances, graphiques du Chiffre d'affaires de Zest SpA et plus. (https://fr.investing.com/pro/BIT:ZEST/explorer/total_rev)
+- Meilleures alternatives et concurrents de 10 Zest dans 2026  G2 : Les meilleures alternatives à Zest sont SlacketClickUpetGoogle Analytics. Trouvez des applications gratuites et payantes de premier plan similaires à Zest pour vos besoins en Logiciel d'analyse de contenu. Lisez les derniers avis, détails sur les pri (https://www.g2.com/fr/products/zest-is-zest/competitors/alternatives)
+- ZEST  Zest S.p.A. Stock Overview (Italy: Milan)  Barron's : 5 days ago · Complete Zest S.p.A. stock information by Barron's. View real-time ZEST stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/zest?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- Société ZEST (813901816) : Chiffre d'affaires, statuts ... : Jun 22, 2022 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/zest-813901816)
-- Société ZEST (505294157) : Chiffre d'affaires, statuts ... : Aug 18, 2026 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/zest-505294157)
-- Zest réduit sa dette et ses coûts sur neuf mois ; chiffre d ... : Nov 12, 2026 · Par rapport au plan industriel approuvé le 3 mars 2025, Zest a constaté un ralentissement du chiffre d’affaires de la société mère et de ses principales filiales. (https://www.zonebourse.com/actualite-bourse/zest-reduit-sa-dette-et-ses-couts-sur-neuf-mois-chiffre-da-affaires-en-baisse-de-13--ce785ed8d88afe20)
-- Zest S.p.A. (DM) Chiffre d'affaires - Investing.com : Jun 22, 2025 · Le minimum en termes de chiffre d'affaires pour Zest sur les 5 dernières années a été atteint en décembre 2020 à 2,612 millions. La performance de Zest en termes de chiffre d'affaires... (https://fr.investing.com/pro/XMIL:DM/explorer/total_rev)
+- Société ZEST (505294157) : Chiffre d'affaires, statuts ... : Aug 18, 2026 · ZEST à PARIS (75015) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/zest-505294157)
+- Zest réduit sa dette et ses coûts sur neuf mois ; chiffre d ... : Nov 12, 2026 · (Alliance News) - Zest Spa a annoncé avoir clôturé les neuf premiers mois de 2026 avec un chiffre d’affaires et des produits divers en baisse de 13 %, à 5,8 millions d’euros contre 6,63 ... (https://www.zonebourse.com/actualite-bourse/zest-reduit-sa-dette-et-ses-couts-sur-neuf-mois-chiffre-da-affaires-en-baisse-de-13--ce785ed8d88afe20)
+- Zest SpA (ZEST) Chiffre d'affaires - Investing.com : Dec 31, 2021 · Le chiffre d'affaires de Zest pour les douze derniers mois est de 12,185 millions. Consulter tendances, graphiques du Chiffre d'affaires de Zest SpA et plus. (https://fr.investing.com/pro/BIT:ZEST/explorer/total_rev)
+- Zest S.p.A. (DM) Chiffre d'affaires - Investing.com : Jun 22, 2025 · Le chiffre d'affaires de Zest pour les douze derniers mois est de 4,385 millions. Consulter tendances, graphiques du Chiffre d'affaires de Zest S.p.A. et plus. (https://fr.investing.com/pro/XMIL:DM/explorer/total_rev)

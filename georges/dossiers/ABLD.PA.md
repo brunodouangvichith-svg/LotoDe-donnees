@@ -1,6 +1,6 @@
 # ABL Texcell Diagnostics SA (ABLD.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 25
 - Devise : EUR
-- Capitalisation : 41,486,168
-- PER (12 mois) : 21.5
-- Cours / valeur comptable : 5.4315786
+- Capitalisation : 42,744,488
+- PER (12 mois) : 22.166668
+- Cours / valeur comptable : 5.6000004
 - Marge nette : 17.8%
 - Marge opérationnelle : 13.5%
 - ROE : 28.2%
@@ -65,14 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- ABL Texcell Diagnostics recense 59 partenaires B2B dans 51 ... : Dec 14, 2026 · ABL Texcell Diagnostics indique viser de nouveaux accords de distribution dès le début de 2027. La société souligne la connaissance des marchés locaux ainsi que les capacités commerciales et techniques de ses partenaires comme des atou (https://www.abcbourse.com/marches/abl-texcell-diagnostics-recense-59-partenaires-b2b-dans-51-pays-au-9-decembre-20_707603)
-- ABL Texcell Diagnostics : près de 60 partenaires B2B sur plus ... : Dec 14, 2026 · Au 9 décembre 2026, le périmètre présenté recense 59 partenaires B2B dans 51 pays et territoires, répartis sur 5 continents. Ce recensement cumulé de relations commerciales ne constitue pas un... (https://www.boursier.com/actions/actualites/news/abl-texcell-diagnostics-pres-de-60-partenaires-b2b-sur-plus-de-50-pays-et-territoires-1000249.html)
-- ABL Texcell Diagnostics SA conclut des accords de ... : Dec 14, 2026 · Au 9 décembre 2026, le périmètre présenté comprend 59 partenaires B2B répartis dans 51 pays et territoires sur cinq continents. En 2026, de nouveaux distributeurs ont rejoint le réseau, notamment... (https://www.zonebourse.com/actualite-bourse/abl-texcell-diagnostics-sa-conclut-des-accords-de-distribution-avec-59-partenaires-interentreprises-ce7959dad98afe2c)
+- ABL Texcell Diagnostics recense 59 partenaires B2B dans 51 ... : Dec 14, 2026 · ABL Texcell Diagnostics indique avoir constitué, au 9 décembre 2026, un réseau commercial B2B couvrant 59 partenaires dans 51 pays et territoires, répartis… (https://www.abcbourse.com/marches/abl-texcell-diagnostics-recense-59-partenaires-b2b-dans-51-pays-au-9-decembre-20_707603)
+- ABL Texcell Diagnostics recense 59 partenaires B2B dans 51 ... : Dec 15, 2026 · ABL Texcell Diagnostics présente son réseau commercial B2B, qui compte 59 partenaires dans 51 pays et territoires répartis sur cinq continents au 9 décembre 2026. La société vise de nouveaux ... (https://www.zonebourse.com/actualite-bourse/abl-texcell-diagnostics-recense-59-partenaires-b2b-dans-51-pays-et-territoires-ce7850dedf8af524)
+- Près de 60 partenaires B2B, plus de 50 pays et territoires ... : Dec 14, 2026 · Près de 60 partenaires B2B, plus de 50 pays et territoires : ABL Texcell Diagnostics a construit un réseau commercial mondial sur cinq continents Une empreinte internationale au service du ... (https://www.zonebourse.com/actualite-bourse/pres-de-60-partenaires-b2b-plus-de-50-pays-et-territoires-abl-texcell-diagnostics-a-construit-un-ce7850deda8bf521)
 - ABL Texcell Diagnostics a noué des relations avec 59 ... : Dec 15, 2026 · Dans un communiqué publié le 14 décembre 2026, ABL Texcell Diagnostics a fait le point sur le réseau commercial interentreprises (B2B) qui porte notamment ses gammes DeepChek (génotypage par séquençage) et UltraGene (détection molécula (https://www.ideal-investisseur.fr/actions-b/abl-texcell-diagnostics-a-noue-des-relations-avec-59-partenaires-dans-51-pays-et-territoires/31663.html)
 
 ## Recherche web : résultats et perspectives
 
-- Société ABL TEXCELL DIAGNOSTICS à WOIPPY (57140). Chiffre d ... : Nov 27, 2026 · Vous travaillez pour ABL TEXCELL DIAGNOSTICS ? Prenez-en le contrôle. Associer à mon compte (https://www.societe.com/societe/abl-texcell-diagnostics-552064933.html)
+- Société ABL TEXCELL DIAGNOSTICS à WOIPPY (57140). Chiffre d ... : Nov 27, 2026 · ABL TEXCELL DIAGNOSTICS à WOIPPY (57140). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 552064933 (https://www.societe.com/societe/abl-texcell-diagnostics-552064933.html)
+- ABL TEXCELL DIAGNOSTICS RELÈVE SON OBJECTIF DE CHIFFRE D ... : Résultats du premier semestre 2026 : chiffre d’affaires de 5,415 M€ (+90,0 %), EBITDA de 1,315 M€ et marge d’EBITDA de 24,3 %. Intégration des activités TEXCELL, premier partenariat publié avec ABIONYX Pharma et déploiement d’une offre élargie dans l (https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169596_20261001.pdf)
 - ABL Diagnostics Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · ABL Texcell Diagnostics, known until September 2026 as ABL Diagnostics, is a molecular diagnostics company. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the repor (https://financialfilings.com/companies/abl-diagnostics/)
-- ABL TEXCELL DIAGNOSTICS RELÈVE SON OBJECTIF DE CHIFFRE D ... : À la suite de l'acquisition des activités de TEXCELL, ABL Texcell Diagnostics étend ses activités dans le domaine des sciences de la vie en intégrant des expertises et des services dédiés à la virologie, aux essais de biosécurité et au développement  (https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/10/FCBWR169596_20261001.pdf)
-- ABL Diagnostics —H1 2026 Earnings Release (FR) : Oct 1, 2026 · Le 1er juin 2026, la Société avait communiqué un objectif annuel de chiffre d’affaires de 12,265 M€, soit une croissance ciblée de 76,5 % par rapport aux 6,950 M€ réalisés en 2025. (https://financialfilings.com/filings/abl-diagnostics/earnings-release/2026/64574260/)
+- ABL TEXCELL DIAGNOSTICS RELÈVE SON OBJECTIF DE CHIFFRE D ... : Le 1er juin 2026, la Société avait communiqué un objectif annuel de chiffre d’affaires de 12,265 M€, soit une croissance ciblée de 76,5 % par rapport aux 6,950 M€ réalisés en 2025. (https://www.afp.com/fr/infos/abl-texcell-diagnostics-releve-son-objectif-de-chiffre-daffaires-2026-une-fourchette-de-135)

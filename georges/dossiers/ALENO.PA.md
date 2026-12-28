@@ -1,6 +1,6 @@
 # Enogia SAS (ALENO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 66
 - Devise : EUR
-- Capitalisation : 43,766,032
-- PER (12 mois) : 172.0
-- PER (prévu) : 18.28037
-- Cours / valeur comptable : 5.9464135
+- Capitalisation : 42,112,084
+- PER (12 mois) : 165.5
+- PER (prévu) : 17.589542
+- Cours / valeur comptable : 5.721694
 - Marge nette : 1.8%
 - Marge opérationnelle : 0.3%
 - ROE : 3.4%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de ENOGIA - FranceEnvironnement : Concurrents potentiels de ENOGIA Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ENOGIA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/enogia-400030580/concurrents)
-- Enogia SAS (ALENO) PER - Investing.com : Sep 6, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Enogia SAS car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille,... (https://fr.investing.com/pro/ENXTPA:ALENO/explorer/pe_ltm)
-- en/company - ENOGIA : ENOGIA rapidly expands into the industrial, maritime, and geothermal sectors. ENOGIA is a winner of the Renewable Energy Showcase at the National Eco-Business Forum organized by PEXE and ADEME at the Ministry of Economy and Finance in Bercy. (https://enogia.com/en/company/)
-- Société ENOGIA (514692045) : Chiffre d'affaires, statuts ... : Les objectifs d’un tel programme de rachat d’actions seront, par ordre de priorité, les suivants : favoriser la liquidité et animer le cours des titres de la Société par l’intermédiaire d’un Prestataire de Services d’Investissement agissant de manièr (https://www.pappers.fr/entreprise/enogia-514692045)
+- Concurrents de ENOGIA - FranceEnvironnement : Concurrents de la société ENOGIA. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/enogia-400030580/concurrents)
+- en/company - ENOGIA : ENOGIA conçoit des turbines pour transformer la chaleur en électricité (ORC) et s’appuie sur sa technologie unique pour développer des compresseurs d’air pour pile à combustible (PAC) hydrogène. (https://enogia.com/en/company/)
+- ENOGIA : Segments d'activités et Répartition géographique du ... : Sep 4, 2026 · Comprendre l'activité et la répartition du chiffre d'affaires de ENOGIA (ALENO). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/ENOGIA-124598158/finances-segments/)
+- Accueil - ENOGIA : Enogia fabricant de Cycles de Rankine Organique ORC, chaleur vers électricité pour l'industrie, le maritime, la géothermie, les bio-énergies. (https://enogia.com/)
 
 ## Recherche web : résultats et perspectives
 
 - RAPPORT ANNUEL 2025 - enogia.com : En 2025, le chiffre d’affaires d’ENOGIA a atteint 12,6 M€, en progression 56,7% sur un an, une évolution en ligne avec l’objectif annoncé (50%). La part export s’est accrue à 91% du chiffre d’affaires, portée par une solide dynamique en Asie. (https://enogia.com/wp-content/uploads/2026/05/Enogia-Rapport-Annuel-2025.pdf)
-- Résultats annuels 2025 - enogia.com : En 2025, le chiffre d’affaires d’ENOGIA a atteint 12,6 M€, en progression 56,7% sur un an, une évolution en ligne avec l’objectif annoncé (50%). La part export s’est accrue à 91% du chiffre d’affaires, portée par une solide dynamique en Asie. (https://enogia.com/wp-content/uploads/2026/03/26-0327-CP-ENO-RA-2025-Vdef-FR.pdf)
+- Résultats annuels 2025 - enogia.com : Résultats annuels 2025 Objectifs financiers 2025 atteints : • Chiffre d’affaires en hausse de 57% • Résultat net et Free cash-flow positifs, à 0,2 M€ et 1,1 M€ respectivement Carnet de commandes record de 26,8 M€ à fin 2025 (+85% sur un an) Objectifs (https://enogia.com/wp-content/uploads/2026/03/26-0327-CP-ENO-RA-2025-Vdef-FR.pdf)
 - Comptes et résultats Enogia : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Enogia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/enogia-FR0014004974-comptes.html)
-- ENOGIA 2026 filings — annual reports & disclosures : All 26 regulatory filings released by ENOGIA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/enogia/2026/)
+- Société ENOGIA (514692045) : Chiffre d'affaires, statuts ... : Description : ENOGIA Société Anonyme au capital de 628 753,20 euros Siège social : 19 Avenue Paul Héroult 13015 Marseille 514 692 045 RCS Marseille Le 27 mars 2026, le Conseil d'Administration a décidé de transférer le siège au 43 Avenue de Boisbaudr (https://www.pappers.fr/entreprise/enogia-514692045)

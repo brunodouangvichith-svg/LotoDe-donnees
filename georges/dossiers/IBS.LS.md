@@ -1,6 +1,6 @@
 # Ibersol, S.G.P.S., S.A. (IBS.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 7,584
 - Devise : EUR
-- Capitalisation : 360,984,928
-- PER (12 mois) : 31.517244
-- PER (prévu) : 23.616352
-- Cours / valeur comptable : 1.2353021
+- Capitalisation : 359,800,064
+- PER (12 mois) : 31.413794
+- PER (prévu) : 23.538836
+- Cours / valeur comptable : 1.2312474
 - Marge nette : 2.1%
 - Marge opérationnelle : 6.2%
 - ROE : 3.8%
@@ -62,16 +62,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relation  Grupo Ibersol : Representative To The Market Relations António Pinto de Sousa Phone: 00 351 226 089 708 Fax: 00 351 226 089 757 E-mail: investor.relations@ibersol.com General Contacts: Ibersol S.G.P.S. S.A. Phone.: 00 351 226 089 700 Address: Edifício Península Praç (https://www.ibersol.pt/en/investors/investor-relation/)
+- Ibersol, SGPS, S.A. : Comparaison Sectorielle (Restauration ... : Aug 25, 2026 · 30/05 Ibersol, S.G.P.S., S.A. publie ses résultats pour le premier trimestre clos le 31 mars 2026 CI 29/05 Ibersol : perte nette de 2.5 millions d'euros au premier trimestre RE ... (https://www.zonebourse.com/cours/action/IBERSOL-SGPS-S-A-111965662/secteur-consensus/)
+- Ibersol, S.G.P.S. (ELI:IBS) Revenue - Stock Analysis : 4 days ago · Ibersol, S.G.P.S. had revenue of 154.13M EUR in the quarter ending September 30, 2026, with 4.09% growth. This brings the company's total for the last twelve months to 548.89M, up 5.01% year-over-year. In the year 2025, Ibersol, S.G.P.S. (https://stockanalysis.com/quote/eli/IBS/revenue/)
+- Ibersol, SGPS, S.A. : Comparaison sectorielle par Notation ... : Sep 29, 2026 · Comparaison sectorielle Ibersol, SGPS, S.A. Restauration rapide (Consommation cyclique) - Performances sectorielles IBSu: (https://www.zonebourse.com/cours/action/IBERSOL-SGPS-S-A-111965662/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Ibersol : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Ibersol : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ibersol-sgps-PTIBS0AM0008-comptes.html)
+- Investor Relation  Grupo Ibersol : Representative To The Market Relations António Pinto de Sousa Phone: 00 351 226 089 708 Fax: 00 351 226 089 757 E-mail: investor.relations@ibersol.com General Contacts: Ibersol S.G.P.S. S.A. Phone.: 00 351 226 089 700 Address: Edifício Península Praç (https://www.ibersol.pt/en/investors/investor-relation/)
+- Ibersol, S.G.P.S. (ELI:IBS) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Ibersol, S.G.P.S., S.A. (ELI:IBS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/eli/IBS/revenue/)
+- Ibersol, S.G.P.S. (ELI:IBS) Financials Overview - Stock Analysis : 5 days ago · Financials overview for Ibersol, S.G.P.S. (ELI:IBS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/eli/IBS/financials/)

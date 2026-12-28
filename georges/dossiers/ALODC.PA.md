@@ -1,6 +1,6 @@
 # Omer-Decugis & Cie SA (ALODC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,8 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Actualités financières - Omer-Decugis & Cie : Jun 18, 2026 · Actualités financières Omer-decugis & Cie 03/11/2026 Communiqué de presse Omer-Decugis & Cie poursuit sa trajectoire avec une nouvelle année de croissance à deux chiffres en 2025/26 et affirme ses ambitions 2030 Télécharger (FR) 26/10/ (https://omerdecugis.com/investisseurs/actualites-financieres/)
+- Société OMER - DECUGIS & CIE : Chiffre d'affaires, statuts ... : Description : OMER - DECUGIS & CIE Société anonyme à Conseil d'administration au capital de 8.594.383 Euros Siège social : 1 Place Paul Omer – Decugis, BP 70131 - 94538 Rungis 539 616 672 RCS Créteil AVIS DE CONVOCATION Assemblée Générale Ordinaire a (https://www.pappers.fr/entreprise/omer-decugis-and-cie-539616672)
+- Société OMER - DECUGIS & CIE : Chiffre d'affaires, statuts ... : Jun 18, 2021 · OMER - DECUGIS & CIE à RUNGIS (94150) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/omer-decugis-cie-539616672)
+- Omer-Decugis : "La conquête de parts de marché va se ... : Nov 12, 2025 · Nous interviewons pour la première fois la société Omer-Decugis & Cie, spécialisée dans l'importation, le mûrissage et la distribution BtoB de fruits et légumes frais. Née en 1850 et ... (https://www.zonebourse.com/actualite-bourse/omer-decugis-la-conquete-de-parts-de-marche-va-se-poursuivre-ce7d5fdfd98df425)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Actualités financières - Omer-Decugis & Cie : Jun 18, 2026 · Communiqué de presse Résultats annuels 2024/25 solides et conformes aux objectifs Début 2025/26 : premier trimestre en forte croissance 2025-2030 : Nouvelle trajectoire ambitieuse visant un quasi-doublement du chiffre d’affaires à hori (https://omerdecugis.com/investisseurs/actualites-financieres/)
+- Résultats annuels 2024/25 solides et conformes aux objectifs ... : Rungis, le 26 janvier 2026 – Omer-Decugis & Cie (ISIN : FR0014003T71 – mnémo : ALODC), Groupe international, spécialiste des fruits et légumes frais et exotiques, publie ses résultats annuels au titre de l'exercice 2024/25 (clos le 30 septembre 2025) (https://omerdecugis.com/wp-content/uploads/2026/01/cp-omer-decugis-cie_ra2024_26_t1_25_26_vdef_fr.pdf)
+- Omer-Decugis & Cie porte son chiffre d'affaires annuel 2025/ ... : Nov 3, 2026 · Omer-Decugis & Cie a publié un chiffre d’affaires annuel 2025/26 de 319,0 M€, en hausse de 12,0% sur un an, pour l’exercice allant du 1er octobre 2025 au… (https://www.abcbourse.com/marches/omer-decugis-cie-porte-son-chiffre-d-affaires-annuel-202526-a-319-0-m-12_705529)
+- Comptes et résultats Omer-Decugis : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Omer-Decugis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/omer-decugis-cie-FR0014003T71-comptes.html)

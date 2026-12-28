@@ -1,6 +1,6 @@
 # UCB SA (UCB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 9,000
 - Devise : EUR
-- Capitalisation : 57,008,111,616
-- PER (12 mois) : 26.413427
-- PER (prévu) : 18.738634
-- Cours / valeur comptable : 4.8916955
+- Capitalisation : 57,027,178,496
+- PER (12 mois) : 26.422262
+- PER (prévu) : 18.680523
+- Cours / valeur comptable : 4.8933315
 - Marge nette : 25.7%
 - Marge opérationnelle : 29.5%
 - ROE : 20.6%
@@ -74,13 +74,10 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : secteur et parts de marché
 
 - UCB SA (UNC) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · UCB SA (UNC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/UNC/concurrents)
-- UCB SA Peers & Key Competitors - GlobalData : Discover information and data insights on UCB SA's key competitors and market peers. (https://www.globaldata.com/company-profile/ucb-sa/competitors/)
-- UCB SA : Performances sectorielles - Biopharmacies : Comparaison sectorielle UCB SA Biopharmacies (Santé) - Performances sectorielles UCBJY: (https://www.zonebourse.com/cours/action/UCB-SA-120792535/secteur/)
+- UCB Competitors: Complete List & Market Landscape : UCB competitors View the competitive landscape for UCB, featuring companies like Lilly, Novartis, and Biogen. Mapping a different industry? Browse our competitor database or generate a competitor list for any company. (https://www.distillintelligence.com/competitors/ucb)
+- UCB SA Peers & Key Competitors - GlobalData : Discover information and data insights on UCB SA key competitors and market peers. (https://www.globaldata.com/company-profile/ucb-sa/competitors/)
 - UCB SA : Comparaison sectorielle par Notation Surperformance© : Jul 29, 2026 · Comparaison sectorielle UCB SA Biopharmacies (Santé) - Performances sectorielles UCBJY: (https://www.zonebourse.com/cours/action/UCB-SA-120792535/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise UCB, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de UCB UCB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-UCB/)
-- Comptes et résultats UCB : chiffre d'affaires, résultat net ... : 5 days ago · Retrouvez les comptes consolidés IFRS d'UCB : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ucb-BE0003739530-comptes.html)
-- UCB SA publie ses résultats annuels pour l'exercice clos le ... : Feb 27, 2026 · UCB SA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 7,388 millions d'euros contre... (https://www.zonebourse.com/actualite-bourse/ucb-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdedb8ef22d)
-- UCB Annual Report 2025 - Rapport financier annuel… (FR) : Feb 26, 2026 · La solidité de nos résultats en 2025 s'est traduite par des perspectives financières pour 2026 prévoyant, à taux de change constants, une croissance du chiffre d'affaires à un chiffre élevé, voire à deux chiffres. (https://financialfilings.com/filings/ucb/annual-report/2026/42931641/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

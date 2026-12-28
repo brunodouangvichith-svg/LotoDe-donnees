@@ -1,14 +1,14 @@
 # Compagnie Générale des Établissements Michelin Société en commandite par actions (ML.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Devise : EUR
-- Capitalisation : 22,183,286,784
-- PER (12 mois) : 3.2363281
-- PER (prévu) : 9.522988
-- Cours / valeur comptable : 0.39511648
+- Capitalisation : 22,123,042,816
+- PER (12 mois) : 3.227539
+- PER (prévu) : 9.497127
+- Cours / valeur comptable : 0.39404345
 - Plus haut 52 sem. : 35.72
 - Plus bas 52 sem. : 27.73
 
@@ -58,7 +58,10 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Compagnie Générale des Établissements Michelin SCA : Compagnie Générale des Établissements Michelin SCA ("General Company of the Michelin Enterprises P.L.S."), commonly referred to as Michelin ( MISH-əl-in, MITCH-əl-in, French: miʃlɛ̃), is a French multinational tyre manufacturer based in Clermont-Ferr (https://en.wikipedia.org/wiki/Compagnie_Générale_des_Établissements_Michelin_SCA)
+- Compagnie Générale des Établissements Michelin Société en ... : Find the latest Compagnie Générale des Établissements Michelin Société en commandite par actions (ML.PA) stock quote, history, news and other vital information to help you with your stock ... (https://finance.yahoo.com/quote/ML.PA/?fr=sycsrp_catchall)
+- Compagnie Generale des Etablissements Michelin SCA : 14 hours ago · Compagnie Generale des Etablissements Michelin SCA (ML:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ML:PAR)
+- Compagnie Générale des Établissements Michelin Société en ...Michelin (CGDE) Stock (ML) - Quote Euronext Paris- MarketSc : 5 hours ago · Get the latest Compagnie Générale des Établissements Michelin Société en commandite par actions (EPA:ML) stock price quote with financials, statistics, dividends, charts, historical data and more. 5 hours ago · Last Transcript: Michelin (https://stockanalysis.com/quote/epa/ML/)
+- Michelin (CGDE) Stock (ML) - Quote Euronext Paris- MarketScreenerCompagnie Générale des Établissements Michelin Société  : 5 hours ago · Last Transcript: Michelin (CGDE) Compagnie Générale des Établissements Michelin Société en commandite par actions, Q3 2026 Sales/ Trading Statement Call, Oct 20, 2026 Oct. 21 More transcripts The analyst fair value estimate for Compagni (https://www.marketscreener.com/quote/stock/MICHELIN-CGDE-4672/)
 
 ## Recherche web : résultats et perspectives
 

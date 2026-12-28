@@ -1,6 +1,6 @@
 # Envipco Holding N.V. (ENVIP.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 531
 - Devise : NOK
-- Capitalisation : 2,246,319,360
-- PER (prévu) : 6.3603706
-- Cours / valeur comptable : 2.0700114
+- Capitalisation : 2,257,569,536
+- PER (prévu) : 6.3922257
+- Cours / valeur comptable : 2.0803788
 - Marge nette : -15.2%
 - Marge opérationnelle : -17.0%
 - ROE : -14.9%
@@ -81,4 +81,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials / AGM Publications - Envipco : Financials / AGM Publications Results & Presentations As the innovation leader in the Reverse Vending industry, Envipco has been revolutionising deposit return scheme technology. Working with our partners across the globe, we deliver tailor-made solu (https://www.envipco.com/investors/financials-agm-publications)
+- Comptes et résultats Envipco : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Envipco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/envipco-NL0015000GX8-comptes.html)
+- Envipco Holding N.V. Annual Report 2025 - financialfilings.com : Jul 11, 2026 · Envipco Holding N.V. is the ultimate parent company of Envipco and is listed on Euronext Amsterdam and Euronext Growth Oslo. Envipco Holding N.V. and its subsidiaries listed under Note 3 together form the Company. This report refers to (https://financialfilings.com/filings/envipco-holding-nv/annual-report/2026/49298178/)
+- Envipco Holding N.V. 2026 filings: annual reports & disclosures : Jun 11, 2026 · All 182 regulatory filings released by Envipco Holding N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/envipco-holding-nv/2026/)

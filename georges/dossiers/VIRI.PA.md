@@ -1,6 +1,6 @@
 # Viridien Société anonyme (VIRI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,000
 - Devise : EUR
-- Capitalisation : 831,053,440
-- PER (12 mois) : 255.77779
-- PER (prévu) : 9.503896
-- Cours / valeur comptable : 0.8487351
+- Capitalisation : 813,724,736
+- PER (12 mois) : 250.44444
+- PER (prévu) : 9.305726
+- Cours / valeur comptable : 0.83103776
 - Marge nette : 0.5%
 - Marge opérationnelle : 11.3%
 - ROE : 0.4%
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
+- Viridien Société anonyme (VIRDY) Stock Competitors & Similar ...Analyse & Aperçu des parts de marché de Viridien  Simila : Viridien Société anonyme (VIRDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... Voir les performances de Viridien en août 2026, analyser l'état des actions et la si (https://seekingalpha.com/symbol/VIRDY/peers/comparison)
 - Analyse & Aperçu des parts de marché de Viridien  Similarweb : Voir les performances de Viridien en août 2026, analyser l'état des actions et la situation financière de Viridien, découvrir les principaux concurrents de Viridien, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/viridiengroup.com/)
-- Viridien: an Advanced Technology, Digital and Earth Data company : Dec 4, 2015 · Viridien is an advanced technology, digital and Earth data company that pushes the boundaries of science for a more prosperous and sustainable future. (https://www.viridiengroup.com/)
 - Viridien (VIRI) Comparaison des Concurrents Déclarés ... : Viridien (VIRI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/viridien-VIRI/concurrents)
-- Viridien SA, VIRI:PAR profile - FT.com - Financial Times : 2 days ago · Viridien SA (VIRI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VIRI:PAR)
+- Société VIRIDIEN VIRI Euronext Paris : Secteur d'activité ...Viridien: Actionnaires Dirigeants et Profil Société  VIRI . : 3 days ago · Retrouvez les actionnaires et les dirigeants de la société VIRIDIEN VIRI Euronext Paris, sa capitalisation boursière et ses principales activités sur Boursorama 4 days ago · Viridien: Présentation de la société Viridien, actionnaires, di (https://www.boursorama.com/cours/societe/profil/1rPVIRI/)
 
 ## Recherche web : résultats et perspectives
 
-- Viridien: Résultats et Présentations : Accédez à tous les rapports financiers trimestriels et résultats annuels de Viridien. (https://www.viridiengroup.com/fr/investors/results-publications)
-- Viridien: Results & Publications : Below you will find the group’s quarterly and annual results and presentations. Viridien is a global technology and digital leader. Download our Corporate Presentation for a global view of our strategy and unique portfolio. Access all of Viridien’s Q (https://www.viridiengroup.com/investors/results-publications)
-- Viridien : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés U.S. GAAP de Viridien : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/viridien-FR001400PVN6-comptes.html)
-- Résultats entreprise VIRIDIEN, chiffre d'affaires (CA) et ... : Consultez les données financières de VIRIDIEN VIRI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVIRI/)
+- Viridien annonce ses résultats financiers annuels 2025 : Feb 26, 2026 · Back to Newsroom Viridien annonce ses résultats financiers annuels 2025 Paris, France  26 Feb 2026 Performance solide, forte génération de trésorerie et réduction significative de l’endettement Viridien (ISIN : FR001400PVN6), un leader (https://www.viridiengroup.com/fr/company/newsroom/press-release/viridien-announces-its-2025-annual-financial-results)
+- Viridien : comptes, chiffre d'affaires, résultat net et bilan : 14 hours ago · Retrouvez les comptes consolidés U.S. GAAP de Viridien : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/viridien-FR001400PVN6-comptes.html)
+- Résultats entreprise VIRIDIEN, chiffre d'affaires (CA) et ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPVIRI/)
+- Viridien : chiffres clés, résultats et profil de la société ...Résultats entreprise VIRIDIEN, chiffre d'affaires (CA) et : Viridien : profil de la société (Ingénierie), chiffre d'affaires 2025 de 910 M€. Résultats, bilan, ratios, dirigeants et actionnaires. Consultez les données financières de VIRIDIEN CGPVF OTCBB : compte de résultat, bilan, ratios financiers, CA annuel (https://www.abcbourse.com/analyses/chiffres/VIRIp)

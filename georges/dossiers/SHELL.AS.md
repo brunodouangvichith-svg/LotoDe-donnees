@@ -1,6 +1,6 @@
 # Shell plc (SHELL.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 84,000
 - Devise : EUR
-- Capitalisation : 256,527,450,112
-- PER (12 mois) : 9.2348795
-- PER (prévu) : 8.979871
-- Cours / valeur comptable : 1.4857727
+- Capitalisation : 258,225,160,192
+- PER (12 mois) : 9.337045
+- PER (prévu) : 9.042605
+- Cours / valeur comptable : 1.4961526
 - Marge nette : 10.2%
 - Marge opérationnelle : 15.2%
 - ROE : 17.4%
@@ -70,11 +70,11 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-25 · Zacks · Shell (SHEL) Is Up 1.16% in One Week: What You Should Know
+- 2026-12-28 · Simply Wall St. · Chevron Stock And Other Oil Giants With More Ways To Profit From Crude
+- 2026-12-28 · Zacks · Zacks Industry Outlook Highlights ExxonMobil, Chevron, BP and Shell
+- 2026-12-27 · Simply Wall St. · How Investors Are Reacting To Shopify (SHOP) Shell Launch And Holiday Sales
+- 2026-12-26 · MarketBeat · Shopify’s AI Ambitions Extend Well Beyond the Shopping Cart
 - 2026-12-25 · Zacks · Are Investors Undervaluing OMV (OMVKY) Right Now?
-- 2026-12-25 · InvestorsHub · Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion
-- 2026-12-24 · Zacks · 4 Integrated Energy Stocks Backed by Favorable Industry Trends
-- 2026-12-24 · Simply Wall St. · Why Is Chevron (CVX) Exploring Gas In Kazakhstan With Global Partners?
 
 ## Recherche web : secteur et parts de marché
 
@@ -82,7 +82,7 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Shell : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Shell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/shell-plc-GB00BP6MXD84-comptes.html)
 - Annual Report and Accounts 2025 - Shell Global : Jun 26, 2026 · The Annual Report and Accounts presents Shell’s financial, operational, strategic and sustainability performance for the year to December 31, 2025. (https://www.shell.com/investors/results-and-reporting/annual-report)
+- Comptes et résultats Shell : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP de Shell : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/shell-plc-GB00BP6MXD84-comptes.html)
 - Annual Reports archive - Shell Global : Apr 1, 2026 · View and download Shell’s Annual Reports as published since 2001. (https://www.shell.com/investors/results-and-reporting/annual-report-archive.html)
 - Résultats entreprise SHELL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SHELL SHEL LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uSHEL.L/)

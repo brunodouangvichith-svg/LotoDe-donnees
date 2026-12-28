@@ -1,6 +1,6 @@
 # AHTS Group Ltd. (AHTS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 6
 - Devise : NOK
 - PER (prévu) : Infinity
-- Cours / valeur comptable : 1.3396119
+- Cours / valeur comptable : 1.4410976
 - Marge nette : 89.1%
 - Marge opérationnelle : 92.3%
 - ROE : 267.5%
@@ -61,7 +61,7 @@ Ratios calculés :
 | Résultat net | 30 | 154 | 14 | 10 |
 | Croissance du CA sur un an | -100.0% | n/d | n/d | n/d |
 
-Prochaine publication de résultats : 2026-12-28
+Prochaine publication de résultats : 2026-12-29
 
 ## Actualités récentes (Yahoo Finance)
 
@@ -69,14 +69,14 @@ Prochaine publication de résultats : 2026-12-28
 
 ## Recherche web : secteur et parts de marché
 
-- AHTS Group I Investors : 3 days ago · AHTS Group owns and operates the world’s largest fleet of large anchor handlers with a clear ambition: generate stable cash flows, return excess cash to shareholders, and grow through value-accretive consolidation. (https://www.ahts-group.com/investors/)
+- AHTS Group Ltd. (TTBKF) Stock Competitors & Similar Stocks ...AHTS Group I InvestorsAHTS Group Ltd. : Performances secto : AHTS Group Ltd. (TTBKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · AHTS Group owns and operates the world’s largest fleet of large anchor han (https://seekingalpha.com/symbol/TTBKF/peers/comparison)
+- AHTS Group I Investors : 4 days ago · AHTS Group owns and operates the world’s largest fleet of large anchor handlers with a clear ambition: generate stable cash flows, return excess cash to shareholders, and grow through value-accretive consolidation. (https://www.ahts-group.com/investors/)
 - AHTS Group Ltd. : Performances sectorielles - Fret et ... : Comparaison sectorielle AHTS Group Ltd. Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles 2020: (https://www.zonebourse.com/cours/action/AHTS-GROUP-LTD-61871250/secteur/)
-- AHTS Group Ltd (AHTS) Actions en circulation - Investing.com : Dec 11, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à AHTS Group Ltd car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:AHTS/explorer/shares_out)
-- AHTS Group I About us : AHTS Group Ltd is the world’s leading pure-play tonnage provider of large anchor handling tug suppliers, with a fleet of 15 vessels across all key offshore regions globally. (https://www.ahts-group.com/about-us/)
+- AHTS Group Ltd (AHTS) Actions en circulation - Investing.com : Dec 11, 2026 · Le actions en circulation de AHTS est de 1,228 milliards. Consulter tendances, graphiques du Actions en circulation de AHTS Group Ltd et plus. (https://fr.investing.com/pro/OB:AHTS/explorer/shares_out)
 
 ## Recherche web : résultats et perspectives
 
-- EBITDA of AHTS Group Ltd – OSL:AHTS – TradingView : EBITDA, quarterly and annual stats of AHTS Group Ltd. 
-- AHTS Group (2020) Investor Relations, Earnings Summary & Outlook  Quartr : Logotype for AHTS Group 2020 Q2 2024 Q2 net profit hit $31.5M, driven by vessel sale and strong charter rates; dividends remain high. 
-- AHTS Group Ltd Income Statement – OSL:AHTS – TradingView : Get detailed quarterly and annual income statement data for AHTS Group Ltd. View the latest AHTS revenue, expenses, and profit. 
-- AHTS Group (OB:AHTS) - Stock Analysis - Simply Wall St : 2 weeks ago - Research AHTS Group's (OB:AHTS) fundamentals, past performance, valuation, dividends and more. 
+- AHTS Group I Reports & presentations : Sep 16, 2026 · 2020 Bulkers Ltd. (2020) - Results for the first quarter of 2026 (https://www.ahts-group.com/investors/reports--presentations/)
+- AHTS Group Ltd. (AHTS.OL) Income Statement - Yahoo Finance : Get the detailed quarterly/annual income statement for AHTS Group Ltd. (AHTS.OL). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/AHTS.OL/financials/?fr=sycsrp_catchall)
+- AHTS Group Ltd.: Agenda Calendrier Financier et Publications ... : Dec 11, 2026 · AHTS Group Ltd.: Agenda, historique des publications de résultats et attentes des analystes pour la société AHTS Group Ltd.  Norwegian OTC (https://www.zonebourse.com/cours/action/AHTS-GROUP-LTD-217841467/agenda/)
+- AHTS Group I Investors : 4 days ago · AHTS Group owns and operates the world’s largest fleet of large anchor handlers with a clear ambition: generate stable cash flows, return excess cash to shareholders, and grow through value-accretive consolidation. (https://www.ahts-group.com/investors/)

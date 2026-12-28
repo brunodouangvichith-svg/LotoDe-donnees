@@ -1,6 +1,6 @@
 # Bastogi S.p.A. (B.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 135
 - Devise : EUR
-- Capitalisation : 115,193,128
-- PER (12 mois) : 12.9375
-- Cours / valeur comptable : 0.9358047
+- Capitalisation : 118,532,072
+- PER (12 mois) : 13.312501
+- Cours / valeur comptable : 0.96292955
 - Marge nette : 118.1%
 - Marge opérationnelle : 25.0%
 - ROE : 8.6%
@@ -60,16 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- BASTOGI SPA  IT0004412497  Company information - Euronext Live : Dec 15, 2026 · Bastogi S.p.A. is a holding company organized around 4 areas of activity: organization of shows and sporting events (53.7% of net sales ; Forumnet Holding). Moreover, the group develops entertainment and sports facilities management ac (https://live.euronext.com/en/product/equities/IT0004412497-MTAA/company-information)
+- Bastogi spa - 2025 Company Profile & Competitors - Tracxn : Jun 7, 2025 · Bastogi spa is a public company based in Milano (Italy), founded in 1862. It operates as a Real estate development company. The company has 10442 active competitors, including 183 funded and 1214 that have exited. Its top competitor s i (https://tracxn.com/d/companies/bastogi-spa/__qxsIlOJDFWnZcglyUamf80GK3ASjoSzB6yQlbWhzCUA)
+- FINANCIAL REPORTS - bastogi.com : Bastogi S.p.A., sede legale in Via G.B. Piranesi 10, 20137 Milano - C.F. e Reg. Impr. Milano n. 00410870588, P.IVA: 06563660155 - Capitale sociale: Euro 49.116.015 i.v. (https://www.bastogi.com/en/financial-reports/)
+- STOCK DATA - bastogi.com : STOCK DATA Bastogi S.p.A. was founded in 1862 and has been listed on the stock exchange since 1863, making it the oldest Italian company that is still in business to be listed on the Stock Exchange. (https://www.bastogi.com/en/information/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FINANCIAL REPORTS - bastogi.com : Bastogi S.p.A., sede legale in Via G.B. Piranesi 10, 20137 Milano - C.F. e Reg. Impr. Milano n. 00410870588, P.IVA: 06563660155 - Capitale sociale: Euro 49.116.015 i.v. (https://www.bastogi.com/en/financial-reports/)
+- BILANCI E RELAZIONI - bastogi.com : mappa sito link crediti dove siamo lavora con noi privacy policy Bastogi S.p.A., sede legale in Via G.B. Piranesi 10, 20137 Milano - C.F. e Reg. Impr. Milano n. 00410870588, P.IVA: 06563660155 - Capitale sociale: Euro 49.116.015 i.v. (https://www.bastogi.com/it/Bilanci+e+Relazioni/)
+- Bastogi 2026 filings — annual reports & disclosures : Jun 9, 2026 · All 23 regulatory filings released by Bastogi in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/bastogi/2026/)
+- Bastogi Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Bastogi S.p.A. is a holding company with a diversified portfolio focused on integrated services across several key sectors. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figure (https://financialfilings.com/companies/bastogi/)

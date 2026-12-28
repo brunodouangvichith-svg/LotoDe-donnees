@@ -1,6 +1,6 @@
 # Selvaag Bolig ASA (SBO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 77
 - Devise : NOK
-- Capitalisation : 2,858,666,240
-- PER (12 mois) : 11.213235
-- PER (prévu) : 15.211969
-- Cours / valeur comptable : 1.1733025
+- Capitalisation : 2,872,725,248
+- PER (12 mois) : 11.268382
+- PER (prévu) : 15.286782
+- Cours / valeur comptable : 1.1790729
 - Marge nette : 6.0%
 - Marge opérationnelle : 5.7%
 - ROE : 10.8%
@@ -75,11 +75,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Selvaag Bolig - Wikipedia : Selvaag Bolig ASA is a residential property developer, headquartered in Oslo, Norway. The company was established in 2008 when Selvaag Group's property development activities was separated into a new company. (https://en.wikipedia.org/wiki/Selvaag_Bolig)
+- Analyse Selvaag Bolig ASA de la part de marché pour mai 2026 : Voir les performances de Selvaag Bolig ASA en mai 2026, analyser l'état des actions et la situation financière de Selvaag Bolig ASA, découvrir les principaux concurrents de Selvaag Bolig ASA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/selvaagbolig.no/)
+- Compare Selvaag Bolig ASA (SBO) vs. Competitors - TipRanks : Find Selvaag Bolig ASA Stock competitors. Compare other Stocks that are similar to SBO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:sbo/similar-stocks)
+- Selvaag Bolig ASA (0Q92) Publicly Disclosed Competitors ... : Selvaag Bolig ASA (0Q92) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0Q92/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Selvaag Bolig ASA 2026 filings — annual reports & disclosures : All 113 regulatory filings released by Selvaag Bolig ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/selvaag-bolig-asa/2026/)
-- Annual report 2025 – Selvaag Bolig : Despite fewer deliveries than normal, Selvaag Bolig delivered positive results, gained market share in its core areas and strengthened its project portfolio for the coming year. (https://selvaagbolig.wrep.it/annual-report-2025)
-- Selvaag Bolig ASA Investor Relations — Annual Reports ... : Selvaag Bolig ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/selvaag-bolig-asa/)
-- Selvaag Bolig ASA (OSL:SBO) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Selvaag Bolig ASA (OSL:SBO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SBO/revenue/)
+- Selvaag Bolig ASA 2026 filings: annual reports & disclosures : All 113 regulatory filings released by Selvaag Bolig ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/selvaag-bolig-asa/2026/)
+- Selvaag Bolig ASA 2025 filings — annual reports & disclosures : All 137 regulatory filings released by Selvaag Bolig ASA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/selvaag-bolig-asa/2025/)
+- Annual report 2025 – Selvaag Bolig : Selvaag Bolig sold 466 homes in 2025, and was the best-selling housing developer in Bergen and number two in Eastern Norway. Demand was variable throughout the year, but the company gained market share in its key markets. (https://selvaagbolig.wrep.it/annual-report-2025)
+- Selvaag Bolig Q3 2026: kvartalsrapport, resultat og utbytte : Nov 5, 2026 · Selvaag Bolig la fram kvartalsrapporten for 3. kvartal 2026 den 5. nov 2026. Resultat, nøkkeltall og utbytte fra selskapets egen børsmelding. (https://exday.no/aksjer/SBO/rapporter/)

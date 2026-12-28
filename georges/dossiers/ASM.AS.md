@@ -1,6 +1,6 @@
 # ASM International NV (ASM.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 4,489
 - Devise : EUR
-- Capitalisation : 30,398,724,096
-- PER (12 mois) : 30.684393
-- PER (prévu) : 17.846436
-- Cours / valeur comptable : 6.5079365
+- Capitalisation : 30,349,946,880
+- PER (12 mois) : 30.635157
+- PER (prévu) : 17.817799
+- Cours / valeur comptable : 6.4974937
 - Marge nette : 26.8%
 - Marge opérationnelle : 31.2%
 - ROE : 23.5%
@@ -77,8 +77,14 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (DecodeError: DecodeError('error decoding response body  requ)
+- ASM International NV (ASM) Comparaison des Concurrents ... : ASM International NV (ASM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/asm-international-nv-ASM/concurrents)
+- ASM International NV (ASMIY) Stock Competitors & Similar ...ASM International N.V. : Comparaison Sectorielle de la ...AS : ASM International NV (ASMIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Oct 7, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machin (https://seekingalpha.com/symbol/ASMIY/peers/comparison)
+- ASM International N.V. : Comparaison Sectorielle de la ... : Oct 7, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machines avec semi-conducteurs (Technologie) - Performances sectorielles ASM:AMS (https://www.zonebourse.com/cours/action/ASM-INTERNATIONAL-N-V-6312/secteur-valorisation/)
+- ASM International N.V. : Comparaison Sectorielle (Fabrication ... : Oct 8, 2026 · Comparaison sectorielle ASM International N.V. Fabrication de machines avec semi-conducteurs (Technologie) - Performances sectorielles ASM:AMS (https://www.zonebourse.com/cours/action/ASM-INTERNATIONAL-N-V-6312/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats ASM International : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'ASM International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/asm-international-NL0000334118-comptes.html)
+- Results center  ASM : Review our results center on this page, containing all the relevant information for ASM's investors. (https://www.asm.com/investors/results-center)
+- Annual reports  ASML - Supplying the semiconductor industry : Feb 25, 2026 · ASML Annual reports include financials such as Income Statements, Cash Flow Statements, Balance Sheets, and more investor related information (https://investor.asml.com/annual-reports)
+- Chiffre d'affaires et résultat ASM INTERNATIONAL NV, comptes ... : Consultez les comptes détaillés de la société ASM INTERNATIONAL NV. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/asm-international-nv-NL0000334118,NL.html)

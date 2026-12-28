@@ -1,6 +1,6 @@
 # NX Filtration N.V. (NXFIL.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 156
 - Devise : EUR
-- Capitalisation : 162,582,224
-- PER (prévu) : -12.173913
-- Cours / valeur comptable : 1.9297036
+- Capitalisation : 161,130,608
+- PER (prévu) : -12.065218
+- Cours / valeur comptable : 1.9124743
 - Marge nette : -184.7%
 - Marge opérationnelle : -178.6%
 - ROE : -26.2%
@@ -73,7 +73,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report - nxfiltration.com : Once these OEM customers have worked with NX Filtration’s membrane technology, they become an important element in the further commercial rollout of NX Filtration’s products, leading to repeat orders from existing clients, and periodic module replace (https://nxfiltration.com/app/uploads/NX-Filtration-2025-Annual-Report.pdf)
-- Publications - NX Filtration : Publications Financial reports and presentations Press Release - NX Filtration successfully completes equity offering Download Company Presentation Download (https://nxfiltration.com/investors/publications/)
-- Comptes et résultats NX Filtration : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de NX Filtration : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nx-filtration-NL0015000D50-comptes.html)
-- NX Filtration N.V. 2026 filings — annual reports & disclosures : All 15 regulatory filings released by NX Filtration N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nx-filtration-nv/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Klaveness Combination Carriers ASA (KCC.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 19
 - Devise : NOK
-- Capitalisation : 7,341,729,280
-- PER (12 mois) : 9.825175
-- PER (prévu) : 6.9021187
-- Cours / valeur comptable : 1.8309675
+- Capitalisation : 7,537,682,944
+- PER (12 mois) : 10.087413
+- PER (prévu) : 7.086339
+- Cours / valeur comptable : 1.8798368
 - Marge nette : 22.8%
 - Marge opérationnelle : 26.1%
 - ROE : 18.7%
@@ -81,4 +81,7 @@ Prochaine publication de résultats : 2027-02-19
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Overview — Klaveness Combination Carriers : INVESTOR RELATIONS Welcome to Klaveness Combination Carriers ASA Our aim is to deliver the best risk-adjusted return in dry bulk and tanker shipping KCC 102.2 NOK -5.4% (https://www.combinationcarriers.com/investor-relations/overview)
+- Klaveness Combination Carriers ASA (OSL:KCC) Revenue : 4 days ago · Current and historical revenue information for Klaveness Combination Carriers ASA (OSL:KCC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KCC/revenue/)
+- KLAVENESS COMBINATION CARRIERS ASA Financial Summary  Norway ... : KLAVENESS COMBINATION CARRIERS ASA Financial Summary Key financial ratios and metrics for KLAVENESS COMBINATION CARRIERS ASA, a Norway-based company. This page shows P/E ratio, price-to-book, revenue, net income, margins, return on equity, and other  (https://atlantisdatasolutions.com/europe/klaveness-combination-carriers-asa/summary)
+- Klaveness Combination Carriers ASA (OSL:KCC) Financials Overview : 4 days ago · Financials overview for Klaveness Combination Carriers ASA (OSL:KCC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KCC/financials/)

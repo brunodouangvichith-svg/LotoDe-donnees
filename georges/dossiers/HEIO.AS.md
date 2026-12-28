@@ -1,6 +1,6 @@
 # Heineken Holding N.V. (HEIO.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 85,000
 - Devise : EUR
-- Capitalisation : 21,578,541,056
-- PER (12 mois) : 19.304878
-- PER (prévu) : 12.543582
-- Cours / valeur comptable : 2.373598
+- Capitalisation : 21,551,280,128
+- PER (12 mois) : 19.280489
+- PER (prévu) : 12.527735
+- Cours / valeur comptable : 2.3705993
 - Marge nette : 3.9%
 - Marge opérationnelle : 13.9%
 - ROE : 12.3%
@@ -76,11 +76,11 @@ Prochaine publication de résultats : 2027-02-10
 - Who are Heineken’s Competitors in Food & Beverage Industry? : Dec 10, 2025 · In the mix of global brands, few are as instantly recognizable as Heineken. With its signature green bottle, red star, and the stylized “smiling e,” the Dutch brewing giant has successfully positioned itself as the world’s most interna (https://thebrandhopper.com/brand/who-are-heinekens-competitors-in-food-beverage-industry/)
 - Heineken Holding NV (QX) (HKHHY) Comparaison des Concurrents ... : Heineken Holding NV (QX) (HKHHY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/HKHHY/concurrents)
 - Top Heineken Competitors and Alternatives  Craft.co : Heineken's main competitors include AB InBev, Molson Coors, Diageo, Hopworks Urban Brewery, Societe Commerciale de Brasserie, Greene King and Constellation Brands. Compare Heineken to its competitors by revenue, employee growth and other metrics at C (https://craft.co/heineken/competitors)
-- Heineken NV Peers & Key Competitors - GlobalData : Heineken NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/heineken-nv/competitors/)
+- Heineken Holding N.V. : Comparaison Sectorielle (Brasseurs ... : Comparaison sectorielle Heineken Holding N.V. Brasseurs - Autres (Consommation non cyclique) - Performances sectorielles HKHHF: (https://www.zonebourse.com/cours/action/HEINEKEN-HOLDING-N-V-120788093/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Results, reports, webcasts & presentations  Heineken Holding ... : Oct 28, 2026 · Welcome to the global website for Heineken International. Find information about our company, history, brands, strategy and careers here. (https://www.heinekenholding.com/investors/results-reports-webcasts-presentations)
 - Our 2025 Annual Report the HEINEKEN Company : Feb 11, 2026 · Welcome to the global website for Heineken International. Find information about our company, history, brands, strategy and careers here. (https://www.theheinekencompany.com/our-company/2025-results)
-- Heineken Holding N.V. 2025 Full Year Results : The net result of Heineken Holding N.V.'s participating interest in Heineken N.V. for 2025 amounts to €952 million. (https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-02/heineken-holding-nv-2025-full-year-results.pdf)
-- Heineken : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS d'Heineken : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/heineken-NL0000009165-comptes.html)
+- Results, reports, webcasts & presentations  Heineken Holding ... : Oct 28, 2026 · Welcome to the global website for Heineken International. Find information about our company, history, brands, strategy and careers here. (https://www.heinekenholding.com/investors/results-reports-webcasts-presentations)
+- Heineken N.V. reports 2025 full year results : Feb 11, 2026 · HEINEKEN has a well-balanced geographic footprint with leadership positions in both developed and developing markets. We operate breweries, malteries, cider plants and other production facilities in more than 70 countries. (https://www.theheinekencompany.com/newsroom/heineken-nv-reports-2025-full-year-results/)
+- Heineken Holding NV Annual Report 2025 : Object The object of Heineken Holding N.V. pursuant to its Articles of Association is to manage or supervise the management of the HEINEKEN group and to provide services for Heineken N.V. It seeks to promote the continuity, independence and stability (https://www.heinekenholding.com/sites/heinekenholding-v2/files/2026-02/heineken-holding-nv-annual-report-2025-FINAL.pdf)

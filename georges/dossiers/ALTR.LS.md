@@ -1,6 +1,6 @@
 # Altri, SGPS, S.A. (ALTR.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 835
 - Devise : EUR
-- Capitalisation : 838,988,608
-- PER (12 mois) : 37.18182
-- PER (prévu) : 14.106367
-- Cours / valeur comptable : 2.1895075
+- Capitalisation : 837,962,944
+- PER (12 mois) : 37.136364
+- PER (prévu) : 14.089122
+- Cours / valeur comptable : 2.1868308
 - Marge nette : 3.4%
 - Marge opérationnelle : 2.1%
 - ROE : 5.4%
@@ -70,8 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Altri Sgps SA (ALTR) Comparaison des Concurrents Déclarés ... : Altri Sgps SA (ALTR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/altri-sgps-ALTR/concurrents)
+- Altri Sgps SA (ALTR) Publicly Disclosed Competitors ... - ADVFN : Altri Sgps SA (ALTR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALTR/competitors)
+- Altri (PTALT0AE0002) : cours, analyse, consensus des ... : Dec 14, 2026 · Cours de l'action Altri (PTALT0AE0002), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/altri-sgps-PTALT0AE0002.html)
+- Altri Sgps SA (ALTR) Peers & Similar Stocks Comparison  ADVFN : Altri Sgps SA (ALTR) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALTR/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Données financières Altri, SGPS, S.A. (ALTR.LS) : Le chiffre d'affaires 2025 de la société Altri, SGPS, S.A. est de 676.29 M (EUR), en diminution de -19.29%. 
+- Altri, SGPS, S.A.: Prévisions et Estimations des Analystes  ALTR  Zonebourse : July 23, 2024 - Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 793,4; 2022: 1 066; 2023: 788,2; 2024: 855,3; 2025: 702,8; 2026: 739,9; 2027: 8… 
+- Altri, SGPS, S.A.: Agenda Calendrier Financier et Publications de Résultats  ALTR  PTALT0AE0002  Zonebourse : August 25, 2020 - 19/11 · Altri, SGPS, S.A. publie ses résultats pour le troisième trimestre et les neuf mois clos le 30 septembre 2026 · CI 
+- Altri, SGPS, S.A.: Prévisions et Estimations des Analystes  ACJ  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2020: 615,6; 2021: 793,4; 2022: 1 066; 2023: 788,2; 2024: 855,3; 2025: 862,2; 2026: 885,2; 2027: 998 

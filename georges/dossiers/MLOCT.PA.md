@@ -1,6 +1,6 @@
 # Octopus Biosafety SA (MLOCT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,8 +60,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Octopus Biosafety : secteur d’activité, comparables et ...Octopus Biosafety - 2025 Company Profile - TracxnOctopus Biosa : Octopus Biosafety et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Octopus Biosafety fait partie du secteur Équipements électroniques et électriques, qui regroupe 53 sociétés cotées suiv (https://www.abcbourse.com/marches/secteur/MLOCTp)
+- Octopus Biosafety - 2025 Company Profile - Tracxn : Nov 4, 2025 · Explore Octopus Biosafety's in-depth company profile, including leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/octopus-biosafety/__wGDizF6wzJFS0ZunTSEkvNlYm_KkVPGArdhtWUwywrI)
+- Octopus Biosafety (FR0013310281) : cours, analyse, consensus ... : 4 days ago · Action Octopus Biosafety (FR0013310281) Marché fermé Secteur : Équipements électroniques – Indices : Cette page centralise les principales données de marché et financières de Octopus Biosafety : le cours de Bourse, la variation, la valor (https://www.ideal-investisseur.fr/actions/octopus-biosafety-FR0013310281.html)
+- Octopus Biosafety (MLOCT) Comparaison des Pairs et Actions ... : Octopus Biosafety (MLOCT) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/EURONEXT/octopus-biosafety-MLOCT/comparaison-des-pairs)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Octopus Biosafety : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Octopus Biosafety : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2024. (https://www.ideal-investisseur.fr/actions/octopus-biosafety-FR0013310281-comptes.html)
+- Société OCTOPUS BIOSAFETY : Chiffre d'affaires, statuts ... : Jul 8, 2025 · OCTOPUS BIOSAFETY à AURAY (56400) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/octopus-biosafety-341727014)
+- Société MCAI OCTOPUS BIOSAFETY : Chiffre d'affaires, statuts ... : MCAI OCTOPUS BIOSAFETY à AURAY (56400) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/mcai-octopus-biosafety-341727014)
+- OCTOPUS BIOSAFETY : Il appartient à la direction d’établir des comptes annuels présentant une image fidèle conformément aux règles et principes comptables français ainsi que de mettre en place le contrôle interne qu'elle estime nécessaire à l'établissement de comptes an (https://octopusbiosafety.com/wp-content/uploads/2025/06/OB-Rapport-CAC-sur-les-comptes-annuels-31.12.24.pdf)

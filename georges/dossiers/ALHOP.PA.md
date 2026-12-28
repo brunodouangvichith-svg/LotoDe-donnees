@@ -1,6 +1,6 @@
 # Hopscotch Global PR Group (ALHOP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 751
 - Devise : EUR
-- Capitalisation : 46,823,364
-- PER (prévu) : 7.791878
-- Cours / valeur comptable : 1.7057452
+- Capitalisation : 45,298,172
+- PER (prévu) : 7.538071
+- Cours / valeur comptable : 1.6501834
 - Marge nette : -0.6%
 - Marge opérationnelle : 0.6%
 - ROE : -4.5%
@@ -61,22 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de HOPSCOTCH : La marque HOPSCOTCH, fondée en 1968 (France), a 4 marques sœurs et 845 marques concurrentes. La marque HOPSCOTCH est détenue par HOPSCOTCH GROUPE, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-hopscotch-20960776300-fr0000065278/marques-concurrentes/)
-- HOPSCOTCH Global PR Group 2026 Company Profile: Valuation ...Analyse HOPSCOTCH Groupe de la part de marché pour août 202 : Apr 14, 2016 · Information on acquisition, funding, investors, and executives for HOPSCOTCH Global PR Group. Use the PitchBook Platform to explore the full profile. Comprendre la part de marché et la portée potentielle du marché de HOPSCOTCH Groupe.  (https://pitchbook.com/profiles/company/111488-41)
-- Analyse HOPSCOTCH Groupe de la part de marché pour août 2026 : Comprendre la part de marché et la portée potentielle du marché de HOPSCOTCH Groupe. Analyser les métriques d'engagement HOPSCOTCH Groupe. Découvrez comment HOPSCOTCH Groupe maintenir l'engagement des utilisateurs, nourrir leur intérêt et les encoura (https://www.similarweb.com/fr/company/hopscotchgroupe.com/)
-- Hopscotch Global PR Group (EPA:ALHOP) Company Profile ...Public Relations  Hopscotch USAHopscotch Groupe: Paris Global P : 2 days ago · Company profile for Hopscotch Global PR Group (EPA:ALHOP) with a description, list of executives, contact details and other key facts. Our team brings together local and international PR experts covering everything from strategy to execu (https://stockanalysis.com/quote/epa/ALHOP/company/)
+- Hopscotch Global PR Group (ALHOP) - List of Industry Peers and Competitors - Fiscal.ai : Ticker: Dentsu Group Inc. Website 4324; Market Cap: $4,996.27M; Gross Profit Margin: 83.3%; Forward P/E: 9.9 
+- Hopscotch Global PR Group (LSE:0Q6W) - Stock Price, News & Analysis - Simply Wall St : May 17, 2025 - Research Hopscotch Global PR Group's (LSE:0Q6W) stock price, latest news & stock analysis. 
+- Hopscotch Groupe: Paris Global PR Group, $102.3M Fees  EPR : October 31, 2026 - Hopscotch Groupe is a Paris-based communications group, listed on Euronext Paris, that combines PR, events, influence and digital work… 
+- HOPSCOTCH Global PR Group 2026 Company Profile: Valuation, Investors, Acquisition  PitchBook : One of HOPSCOTCH Global PR Group’s competitors is Wellcom, a Formerly PE-Backed company based in Paris, France. 
 
 ## Recherche web : résultats et perspectives
 
-- HOPSCOTCH GROUPE Résultats annuels 2025 : Sur l’exercice 2025, le chiffre d’affaires consolidé du Groupe s’élève à 270,8 millions d’euros (- 15,1%), et la Marge Brute consolidée à 98,8 millions d’euros (-5,7%). (https://hopscotch.one/wp-content/uploads/2026/03/HOPSCOTCH_CP-Resultats-annuels-2025-1.pdf)
-- Résultats annuels 2025 - hopscotch.one : Le réseau Hopscotch, avec une capacité d'intervention dans plus de 60 pays à travers le monde (https://hopscotch.one/wp-content/uploads/2026/04/Presentation-Resultats-annuels-2025.pdf)
-- Comptes et résultats Hopscotch Groupe : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS d'Hopscotch Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/hopscotch-groupe-FR0000065278-comptes.html)
-- Hopscotch Global PR Group publie ses résultats annuels pour l ... : Mar 31, 2026 · Hopscotch Global PR Group a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires... (https://www.zonebourse.com/actualite-bourse/hopscotch-global-pr-group-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dcda8af72c)
+- HOPSCOTCH GROUPE Résultats annuels 2025 : HOPSCOTCH (Euronext Growth FR0000065278), Groupe de conseil en communication international, acteur majeur du digital, des relations publics et de l'événement, annonce la publication de ses comptes annuels au 31 décembre 2025, arrêtés par le Directoir (https://hopscotch.one/wp-content/uploads/2026/03/HOPSCOTCH_CP-Resultats-annuels-2025-1.pdf)
+- HOPSCOTCH GROUPE : A Very Strong Second Half Continuous Growth Over 5 Years HOPSCOTCH (Euronext Growth FR0000065278), an international communication consulting group, a major player in digital, public relations, and events, announces the publication of its annual finan (https://hopscotch.one/wp-content/uploads/2026/03/Press-release-Annual-Results-1.pdf)
+- Comptes et résultats Hopscotch Groupe : chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS d'Hopscotch Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hopscotch-groupe-FR0000065278-comptes.html)
+- Hopscotch Global PR Group publie ses résultats annuels pour l ... : Mar 31, 2026 · Hopscotch Global PR Group a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 270 ... (https://www.zonebourse.com/actualite-bourse/hopscotch-global-pr-group-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dcda8af72c)

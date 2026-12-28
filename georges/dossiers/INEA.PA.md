@@ -1,6 +1,6 @@
 # Fonciere Inea S.A. (INEA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Real Estate Services
 - Pays : France
 - Devise : EUR
-- Capitalisation : 336,479,040
-- PER (12 mois) : 124.4
-- PER (prévu) : 12.616633
-- Cours / valeur comptable : 0.6692058
+- Capitalisation : 341,888,672
+- PER (12 mois) : 126.4
+- PER (prévu) : 12.819473
+- Cours / valeur comptable : 0.6799647
 - Marge nette : 3.3%
 - Marge opérationnelle : 59.0%
 - ROE : 0.5%
@@ -65,7 +65,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société FONCIERE INEA : Chiffre d'affaires, statuts, extrait ... : FONCIERE INEA à GENNEVILLIERS (92230) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/fonciere-inea-420580508)
+- Fonciere Inea S.A. (INEA) Stock Price Today - WSJFONCIERE INEA Cours Action INEA, Cotation Bourse Euronext ...Actifs - I : View the latest Fonciere Inea S.A. (INEA) stock price, news, historical charts, analyst ratings and financial information from WSJ. Le cours de l'action FONCIERE INEA INEA en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, g (https://www.wsj.com/market-data/quotes/FR/XPAR/INEA)
+- FONCIERE INEA Cours Action INEA, Cotation Bourse Euronext ... : Le cours de l'action FONCIERE INEA INEA en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPINEA/)
+- Actifs - INEA : Jun 30, 2026 · Actifs Archive - INEA Depuis sa création, INEA a constitué un patrimoine neuf, performant et durable, dans les principales métropoles régionales françaises. (https://fonciere-inea.com/actifs/)
 
 ## Recherche web : résultats et perspectives
 

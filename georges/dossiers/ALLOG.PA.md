@@ -1,6 +1,6 @@
 # Logic Instrument S.A. (ALLOG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 102
 - Devise : EUR
-- Capitalisation : 18,924,778
-- PER (12 mois) : 57.333336
-- PER (prévu) : 7.478261
-- Cours / valeur comptable : 1.674781
+- Capitalisation : 19,540,934
+- PER (12 mois) : 59.2
+- PER (prévu) : 7.7217393
+- Cours / valeur comptable : 1.7293087
 - Marge nette : 1.0%
 - Marge opérationnelle : -0.1%
 - ROE : 6.4%
@@ -63,11 +63,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
@@ -75,4 +75,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- LOGIC INSTRUMENT : Très forte croissance de 42% du chiffre d'affaires. Carnet de commandes inédit de plus de 30M EUR . P : March 26, 2026 - …avec une ambition affichée : franchir le cap des 75 M€ de chiffre d'affaires, soit un quasi-doublement de son activité en… 
+- Logic Instrument : Résultats Financiers 2025  Zonebourse Suisse : March 26, 2026 - …de 42% du chiffre d'affaires Carnet de commandes inédit de plus de 30M€ Perspectives de doubler le CA et dépasser 75M€ en 2026… 
+- Logic Instrument : une excellente visibilité : March 26, 2026 - …avec une ambition affichée : franchir le cap des 75 ME de chiffre d'affaires, soit un quasi-doublement de son activité en… 
+- Logic Instrument : Très forte croissance de 42% du chiffre d'affaires. Carnet de commandes inédit de plus de 30M EUR . P : March 26, 2026 - …avec une ambition affichée : franchir le cap des 75 M€ de chiffre d'affaires, soit un quasi-doublement de son activité en… 

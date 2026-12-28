@@ -1,6 +1,6 @@
 # Glintt Global, S.A. (GLINT.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Portugal
 - Effectif : 1,255
 - Devise : EUR
-- Capitalisation : 102,181,360
-- PER (12 mois) : 11.749999
-- Cours / valeur comptable : 1.167992
+- Capitalisation : 102,616,176
+- PER (12 mois) : 11.799999
+- Cours / valeur comptable : 1.1729621
 - Marge nette : 6.0%
 - Marge opérationnelle : 10.0%
 - ROE : 11.1%
@@ -66,19 +66,19 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Glintt Global Competitors and Alternatives  Craft.co : Glintt Global's main competitors include Claranet, Perficient, Marigold Engage+ and NTT DATA Business Solutions. Compare Glintt Global to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/glintt/competitors)
+- Glintt Global SA (GLINT) Peers & Similar Stocks Comparison ... : Sep 21, 2026 · Glintt Global SA (GLINT) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/GLINT/peers-comparison)
+- Glintt Global SA, GLINT:LIS profile - FT.com - Financial Times : 4 days ago · Glintt Global SA (GLINT:LIS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GLINT:LIS)
+- Glintt Global, S.A. : Performances sectorielles - Services et ... : Sep 30, 2026 · Comparaison sectorielle Glintt Global, S.A. Services et conseil en informatique - Autres (Technologie) - Performances sectorielles GLINT:ELI (https://www.zonebourse.com/cours/action/GLINTT-GLOBAL-S-A-56940/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- Información Financiera  Glintt Global : Consulte la información financiera de Glintt Global: informes anuales, resultados trimestrales y documentación ESEF. Glintt Global. we think tech (https://www.glinttglobal.com/es/informacion-financiera/)
-- Comptes et résultats Glintt : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Glintt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/glintt-PTPAD0AM0007-comptes.html)
-- Glintt Global (ELI:GLINT) Revenue - Stock Analysis : 2 days ago · Glintt Global had revenue of 37.34M EUR in the quarter ending September 30, 2026, with 10.61% growth. This brings the company's total for the last twelve months to 150.57M, up 12.71% year-over-year. In the year 2025, Glintt Global had an (https://stockanalysis.com/quote/eli/GLINT/revenue/)
-- Glintt Global (GLINT.LS) Annual Report, Segments & Filings : Nov 27, 2026 · Glintt Global (GLINT.LS) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/glint-ls/annual-report/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

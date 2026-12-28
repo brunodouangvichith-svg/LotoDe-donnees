@@ -1,6 +1,6 @@
 # LU-VE S.p.A. (LUVE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -78,4 +78,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- LU-VE S.p.A. publie ses résultats annuels pour l exercice ... : Mar 13, 2026 · LU-VE S.p.A. a communiqué ses résultats financiers pour l’ensemble de l’exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d’affaires de 605 ... (https://www.zonebourse.com/actualite-bourse/lu-ve-s-p-a-publie-ses-resultats-annuels-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd3d188f024)
+- LU-VE S.p.A. publie ses résultats annuels pour l exercice ... : Mar 13, 2026 · LU-VE S.p.A. a communiqué ses résultats financiers pour l’ensemble de l’exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d’affaires de 605,39 millions d’euros, contre 589,09 millions d’euros l (https://ch.zonebourse.com/actualite-bourse/lu-ve-s-p-a-publie-ses-resultats-annuels-pour-l-146-exercice-clos-le-31-decembre-2025-ce7e5fd3d188f024)
+- LUVE: 2025 results - LUVE : Mar 13, 2026 · Uboldo (Varese), 13 March 2026 – The Board of Directors of LU-VE S.p.A., at its meeting today, has reviewed and approved the Integrated Annual Report as at 31 December 2025. (https://lu-ve.com/news/luve-2025-results/)
+- LUVE LEADERSHIP WITH PASSION - LU-VE Group : Interim financial report as of 30.09.2026 12/11/2026 14:43 (https://investor.luvegroup.com/en/investor-relations/balances-relations/)

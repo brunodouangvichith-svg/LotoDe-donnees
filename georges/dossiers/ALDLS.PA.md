@@ -1,6 +1,6 @@
 # DLSI (ALDLS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,13 +66,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Informations financières - Groupe DLSI : Nov 12, 2026 · Le Groupe DLSI a réalisé au premier semestre 2026 un chiffre d’affaires consolidé de 99,2 M€, en recul de 3,6 % par rapport au premier semestre 2025. Retrouvez l’intégralité du communiqué ci-dessous. (https://groupedlsi.com/c/informations-financieres/)
-- DLSI : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALDLSp)
-- DLSI: Shareholders Board Members Managers and Company Profile ... : Jun 30, 2026 · Business description: DLSI DLSI specializes in temporary work services. The group's activity consists of making skilled and unskilled personnel available to companies. The group is also involved in personnel placement. Net sales are di (https://www.marketscreener.com/quote/stock/DLSI-38927/company/)
-- Dlsi SA, ALDLS:PAR profile - FT.com - Financial Times : Dec 18, 2026 · The Company has a network of agencies located throughout Europe, including France, Luxembourg, Germany, Poland and Switzerland. DLSI provides temporary employees for its clients in a wide variety... (https://markets.ft.com/data/equities/tearsheet/profile?s=ALDLS:PAR)
+- DLSI : secteur d’activité, comparables et performances ... : DLSI et son secteur Services de soutien à l'industrie : comparaison avec 39 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et… (https://www.abcbourse.com/marches/secteur/ALDLSp)
+- Dlsi SA, ALDLS:PAR profile - FT.com - Financial Times : Dec 18, 2026 · Dlsi SA (ALDLS:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALDLS:PAR)
+- Dlsi : Fiche financière, CA et bilans  Xerfi : Dlsi (57600 Oeting) : Chiffre d'affaires, bilan, résultats et effectifs. Découvrez son positionnement dans le secteur 78.20Z (Activités des agences de travail temporaire) avec les études de marché Xerfi. (https://www.xerfi.com/etudes-par-entreprise/dlsi_389486754)
 
 ## Recherche web : résultats et perspectives
 
 - Informations financières - Groupe DLSI : Nov 12, 2026 · Le Groupe DLSI a réalisé au premier semestre 2026 un chiffre d’affaires consolidé de 99,2 M€, en recul de 3,6 % par rapport au premier semestre 2025. Retrouvez l’intégralité du communiqué ci-dessous. (https://groupedlsi.com/c/informations-financieres/)
+- Société DLSI (389486754) : Chiffre d'affaires, statuts ... : A titre ordinaire : Première résolution ( Approbation des comptes annuels relatifs à l’exercice clos le 31 décembre 2025 et quitus aux membres du Directoire et du Conseil de surveillance ) L'Assemblée G énérale, statuant aux conditions de quorum et d (https://www.pappers.fr/entreprise/dlsi-389486754)
 - D.L.S.I. Annual Report 2025 - Groupe DLSI - Comptes… : Apr 30, 2026 · Le chiffre d'affaires figure net de taxe sur la valeur ajoutée. Les produits provenant des prestations de services sont comptabilisés dans le compte de résultat en fonction du degré d'avancement de la prestation à la date de clôture. (https://financialfilings.com/filings/dlsi/annual-report/2026/39072062/)
-- Société DLSI (389486754) : Chiffre d'affaires, statuts ... : DLSI à OETING (57600) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/dlsi-389486754)
-- D.L.S.I. Annual Report 2025 - Groupe DLSI - Comptes sociaux… : Apr 30, 2026 · Les tests de dépréciation reposent principalement sur des hypothèses de chiffre d'affaires, de rendement et de taux d'actualisation issues du plan de la Direction. (https://financialfilings.com/filings/dlsi/annual-report/2026/39072064/)
+- COMMUNIQUE FINANCIER - groupedlsi.com : Chiffre d’affaires de 214 millions d’euros : +1,2 % Résultat opérationnel courant de (598) K€ Résultat net consolidé part du Groupe : (1 124) K€ Le Directoire de DLSI s’est réuni le 25 mars 2026 à 9h30 et a arrêté les comptes annuels du Groupe au tit (https://groupedlsi.com/content/uploads/2026/03/Groupe-DLSI-Resultat-2025.pdf)

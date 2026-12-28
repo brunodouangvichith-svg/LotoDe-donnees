@@ -1,6 +1,6 @@
 # Kenmare Resources plc (KMR.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -70,8 +70,14 @@ Prochaine publication de résultats : 2027-03-16
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Kenmare Resources (KMR) Competitors 2026  MarketBeat : 4 days ago · Is Kenmare Resources (LON:KMR) the best stock in the Metals & Mining industry? Compare KMR to competitors like SOLG and TUN with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/KMR/competitors-and-alternatives/)
+- Kenmare Resources Plc (KMR) Publicly Disclosed Competitors ... : Kenmare Resources Plc (KMR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/KMR/competitors)
+- Kenmare Resources Plc Peers & Key Competitors - GlobalData : Save hours of research time with a comprehensive Sales Intelligence Solution. Understand how Kenmare Resources Plc fits into your total addressable market and Ideal Customer Profile. Gain competitive edge with triggers that tell you when and how to e (https://www.globaldata.com/company-profile/kenmare-resources-plc/competitors/)
+- Kenmare Resources plc : Sector performance - Other Specialty ... : Aug 14, 2026 · Sector comparison Kenmare Resources plc Other Specialty Mining & Metals (Basic Materials) - Sector performance KMR:LON (https://www.marketscreener.com/quote/stock/KENMARE-RESOURCES-PLC-30340902/sector/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial results • Kenmare Resources PLC : Aug 19, 2026 · Access Kenmare’s latest results, reports, and presentations for insights into financial performance, operations, and strategic updates. (https://www.kenmareresources.com/investors/financial-results/)
+- Reports, presentations and webcasts - Kenmare Resources PLC : Access Kenmare’s latest results, reports, and presentations for insights into financial performance, operations, and strategic updates. (https://www.kenmareresources.com/investors/reports-presentations-webcasts/)
+- Kenmare Resources (KMR.L) Annual Report, Segments & Filings : Nov 27, 2026 · Kenmare Resources (KMR.L) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/kmr-l/annual-report/)
+- Kenmare Resources Investor Relations: Annual Reports ... : Dec 31, 2025 · Kenmare Resources is a titanium minerals producer that operates the Moma Titanium Minerals Mine in Mozambique. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the re (https://financialfilings.com/companies/kenmare-resources/)

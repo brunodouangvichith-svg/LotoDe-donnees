@@ -1,6 +1,6 @@
 # Vantea SMART S.p.A. (VNT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 139
 - Devise : EUR
-- Capitalisation : 12,417,856
-- PER (12 mois) : 101.0
-- Cours / valeur comptable : 1.1438278
+- Capitalisation : 12,663,754
+- PER (12 mois) : 103.0
+- Cours / valeur comptable : 1.1664779
 - Marge nette : 1.2%
 - Marge opérationnelle : 9.7%
 - ROE : 0.8%
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Vantea SMART Competitors and Alternatives  Craft.co : Vantea SMART's main competitors include Fortem Information Technology, Jatmon Technology Services, Technology Services Group and New Business Application Systems. Compare Vantea SMART to its competitors by revenue, employee growth and other metrics a (https://craft.co/vantea-smart/competitors)
+- Vantea SMART S.p.A. (VNT.MI) Stock Price, News, Quote ... : Find the latest Vantea SMART S.p.A. (VNT.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/VNT.MI/?fr=sycsrp_catchall)
+- Vantea Smart S.p.A. n 14% % % : Company description Vantea, an innovative SME operating in the Information Technology field, leverages on proprietary technologies to disruptively enter new markets. The company exploits IT to develop a related diversification strategy, operating in: (https://www.vantea.com/wp-content/uploads/2023/01/EN_Vantea-SMART_EQUITY-REPORT_KTPARTNERS_24-10-2022.pdf)
+- VANTEA SMART  IT0005433765  Euronext exchange Live quotes : Stock VANTEA SMART Common Stock IT0005433765 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005433765-EXGM)
 
 ## Recherche web : résultats et perspectives
 
 - Vantea Smart 2026 filings — annual reports & disclosures : All 62 regulatory filings released by Vantea Smart in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vantea-smart/2026/)
-- Investor Relations – Vantea SMART : Ha operato principalmente in piccole e medie imprese, gestendo l’amministrazione di gruppi con fatturati fino a 50 milioni di euro. Entrata in Vantea SMART nel 2013 come CFO, è stata nominata Investor Relations Manager nel 2022 e CEO nell’ottobre 202 (https://www.vantea.com/investor-relations/)
-- Vantea SMART : résultats, chiffre d'affaires et PER : Consultez les données financières de Vantea SMART (BIT VNT, IT0005433765) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/vnt-vantea-smart/finances)
 - Vantea Smart Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Vantea Smart is an Italian information technology company focused on the full lifecycle of cybersecurity. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from the reports (https://financialfilings.com/companies/vantea-smart/)
+- Vantea Smart SpA (VNT.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Vantea Smart SpA (VNT.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/vnt-mi/annual-report/)
+- Vantea Smart S.p.A. n 14% % % : Company description Vantea, an innovative SME operating in the Information Technology field, leverages on proprietary technologies to disruptively enter new markets. The company exploits IT to develop a related diversification strategy, operating in: (https://www.vantea.com/wp-content/uploads/2023/01/EN_Vantea-SMART_EQUITY-REPORT_KTPARTNERS_24-10-2022.pdf)

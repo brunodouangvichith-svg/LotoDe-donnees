@@ -1,6 +1,6 @@
 # Höegh Autoliners ASA (HAUTO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,763
 - Devise : NOK
-- Capitalisation : 33,217,267,712
-- PER (12 mois) : 9.006479
-- PER (prévu) : 7.690643
-- Cours / valeur comptable : 2.4025998
+- Capitalisation : 34,013,845,504
+- PER (12 mois) : 9.222462
+- PER (prévu) : 7.875071
+- Cours / valeur comptable : 2.460216
 - Marge nette : 24.6%
 - Marge opérationnelle : 27.0%
 - ROE : 27.3%
@@ -75,14 +75,11 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Höegh Autoliners ASA (HOEGF) Stock Competitors & Similar ...Analyse & Aperçu des parts de marché de Hoegh Autoliners ... : Höegh Autoliners ASA (HOEGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Hoegh Autoliners en février 2025, analyser l'état des act (https://seekingalpha.com/symbol/HOEGF/peers/comparison)
-- Analyse & Aperçu des parts de marché de Hoegh Autoliners ... : Voir les performances de Hoegh Autoliners en février 2025, analyser l'état des actions et la situation financière de Hoegh Autoliners, découvrir les principaux concurrents de Hoegh Autoliners, son empreinte numérique et bien plus encore - Cliquez ici (https://www.similarweb.com/fr/company/hoeghautoliners.com/)
-- Höegh Autoliners ASA : Comparaison Sectorielle (Fret en haute ... : Comparaison sectorielle Höegh Autoliners ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles V02: (https://www.zonebourse.com/cours/action/HOEGH-AUTOLINERS-ASA-130350769/secteur-consensus/)
-- Höegh Autoliners ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Höegh Autoliners ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles HOEG.F: (https://www.zonebourse.com/cours/action/HOEGH-AUTOLINERS-ASA-130070969/secteur-valorisation/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Hoegh Autoliners ASA 2026 filings — annual reports ... : All 83 regulatory filings released by Hoegh Autoliners ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hoegh-autoliners-asa/2026/)
 - Höegh Autoliners ASA – Annual report 2024 : Apr 25, 2025 · Oslo, 25 April 2025: Höegh Autoliners ASA ("Höegh Autoliners" or the "Company", ticker code “HAUTO”) today publishes the integrated annual report for 2024. Please find the report attached in PDF and European Single Electronic Format (E (https://www.hoeghautoliners.com/investors/ir-news/h-egh-autoliners-asa-annual-report-2024-644389)
-- Hoegh Autoliners ASA Investor Relations — Annual Reports ... : Hoegh Autoliners ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/hoegh-autoliners-asa/)
+- Hoegh Autoliners Annual Report 2025 - Höegh Autoliners ASA ... : Apr 16, 2026 · Hoegh Autoliners ASA (HAUTO · NO0011082075) Annual Report 2025 (PDF), published April 16, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), business conduct (ESRS G1). (https://financialfilings.com/filings/hoegh-autoliners-asa/annual-report/2026/34640502/)
+- HOEGH AUTOLINERS (GENNEVILLIERS) Chiffre d'affaires, résultat ... : Oct 11, 1991 · HOEGH AUTOLINERS à GENNEVILLIERS (327767059) RCS, SIREN, SIRET, bilans, statuts, chiffre d'affaires, dirigeants, cartographie, alertes, annonces légales, enquêtes ... (https://www.societe.com/societe/hoegh-autoliners-327767059.html)
 - Hoegh_Autoliners_Financial_Results_2025_02 : CORPORATE INFORMATION Höegh Autoliners ASA (the “Company”) is a public limited liability company domiciled in Norway. The Company is listed on the Oslo Stock Exchange. The address of the Company’s registered office is Drammensveien 134, N-0277 Oslo,  (https://annualreport2025.hoeghautoliners.com/wp-content/uploads/2026/04/Hoegh_Autoliners_Financial_Results_2025_09.pdf)

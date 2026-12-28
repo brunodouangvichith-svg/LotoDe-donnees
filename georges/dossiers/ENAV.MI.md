@@ -1,6 +1,6 @@
 # ENAV S.p.A. (ENAV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 4,605
 - Devise : EUR
-- Capitalisation : 3,255,459,584
-- PER (12 mois) : 26.195652
-- PER (prévu) : 26.067581
-- Cours / valeur comptable : 2.9636006
+- Capitalisation : 3,247,354,880
+- PER (12 mois) : 26.130436
+- PER (prévu) : 26.002684
+- Cours / valeur comptable : 2.9562225
 - Marge nette : 11.2%
 - Marge opérationnelle : 14.8%
 - ROE : 10.5%
@@ -78,8 +78,14 @@ Prochaine publication de résultats : 2027-03-23
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- ENAV S.p.A. : Comparaison Sectorielle (Exploitants ... : Comparaison sectorielle ENAV S.p.A. Exploitants aéroportuaires (Valeurs industrielles) - Performances sectorielles ENAV:BIT (https://www.zonebourse.com/cours/action/ENAV-S-P-A-30340943/secteur-consensus/)
+- Enav S.p.A., ENAV:MIL profile - FT.com - Financial Times : 5 days ago · Enav S.p.A. (ENAV:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ENAV:MIL)
+- ENAV S.p.A. (EENNF) Stock Competitors & Similar Stocks ... : ENAV S.p.A. (EENNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/EENNF/peers/comparison)
+- ENAV Concurrents MIL - CashStat : ENAV Analyse, ENAV Analyse technique ENAV S.p.A. Bourse: MIL Secteur: industrials 3.882 Tarif dernière séance 3.882 Prix maintenant Devise: EUR Devise de déclaration: ISIN: PLENAP000010 INN: Prix Prévision Graphique Rapport Dividendes Une analyse Con (https://cashstat.net/fr/MIL/ENAV/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- financial statements, presentations and reports  Enav : ENAV's financial and non-financial documentation downloadable in pdf format. (https://www.enav.it/en/investors/financial-statements-presentations-reports)
+- financial statements, presentations and reports  Enav : bilanci, presentazioni, altri documenti La documentazione finanziaria e non finanziaria di ENAV scaricabile in PDF Prospetto IPO Download (https://www.enav.it/investitori/bilanci-presentazioni-documenti)
+- ENAV S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 23, 2026 · ENAV S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires brut de 1.173,11 ... (https://www.zonebourse.com/actualite-bourse/enav-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dadc8bf721)
+- ENAV Chiffre d'affaires 2013-2025  ENAV Historique : ENAV (ENAV) : chiffre d'affaires par an et par trimestre, 2013-2025. En annuel : EUR 982,71M en FY2025. Chaque période en graphique, tableau et comparaison. (https://marketgenius.app/stocks/quotes/ENAV:MTAA/statistics/revenue?lang=fr)

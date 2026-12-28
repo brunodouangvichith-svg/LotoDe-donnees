@@ -1,6 +1,6 @@
 # Monni NV (MONNI.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Belgium
 - Effectif : 45
 - Devise : EUR
-- Capitalisation : 58,865,912
-- Cours / valeur comptable : 0.70394534
+- Capitalisation : 58,400,300
+- Cours / valeur comptable : 0.6983774
 - Marge nette : -14.0%
 - Marge opérationnelle : -16.1%
 - ROE : -11.1%
@@ -64,14 +64,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Monni NV : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Monni NV (MONNI). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/MONNI-NV-68229/finances-segments/)
-- Monni NV (0J0H) Publicly Disclosed Competitors Comparison  ADVFN : Monni NV (0J0H) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0J0H/competitors)
-- Monni NV: Industry and Sector Chart  MONNI  BE0974503352 ... : Monni NV: Industry and sector chart comparison Financial Technology (Fintech) & Infrastructure Stock Monni NV  MONNI  BE0974503352  Euronext Bruxelles (https://www.marketscreener.com/quote/stock/MONNI-NV-68229/graphics-sector/)
-- Monni NV (EBR:MONNI) Revenue - Stock Analysis : Dec 7, 2026 · Current and historical revenue information for Monni NV (EBR:MONNI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MONNI/revenue/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Monni : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Monni : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/monni-BE0974503352-comptes.html)
-- Monni NV (EBR:MONNI) Revenue - Stock Analysis : Dec 7, 2026 · Current and historical revenue information for Monni NV (EBR:MONNI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MONNI/revenue/)
-- Monni Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Monni investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/keyware-technologies-nv/)
-- Monni NV (EBR:MONNI) Financials Overview - Stock Analysis : Dec 15, 2026 · Financials overview for Monni NV (EBR:MONNI) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/MONNI/financials/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Masi Agricola S.p.A. (MASI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 178
 - Devise : EUR
-- Capitalisation : 140,822,064
-- PER (prévu) : 118.98941
-- Cours / valeur comptable : 1.0428572
+- Capitalisation : 141,465,088
+- PER (prévu) : 119.53274
+- Cours / valeur comptable : 1.0476191
 - Marge nette : -4.5%
 - Marge opérationnelle : 0.6%
 - ROE : -2.0%
@@ -66,8 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- MASI AGRICOLA (MASI) Comparaison des Concurrents Déclarés ... : MASI AGRICOLA (MASI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MASI/concurrents)
+- MASI AGRICOLA (MASI) Comparaison des Pairs et Actions ... : MASI AGRICOLA (MASI) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/MASI/comparaison-des-pairs)
+- Secteur Masi Agricola S.p.A. - Zonebourse.com : Comparaison sectorielle Masi Agricola S.p.A. Etablissements vinicoles (Consommation non cyclique) - Performances sectorielles MASI:BIT (https://www.zonebourse.com/cours/action/MASI-AGRICOLA-S-P-A-22753057/secteur/)
+- Masi Agricola S.p.A. : Performances sectorielles ... : Comparaison sectorielle Masi Agricola S.p.A. Etablissements vinicoles (Consommation non cyclique) - Performances sectorielles 0CY:FRA (https://www.zonebourse.com/cours/action/MASI-AGRICOLA-S-P-A-118964858/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements  Masi : Masi Agricola financial statements for the year ending on 31st December 2025 (https://www.masi.it/en/investor-relations/financial-statements/)
+- Masi Agricola 2026 filings — annual reports & disclosures : All 24 regulatory filings released by Masi Agricola in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/masi-agricola/2026/)
+- Investor relations  Masi : A private part of the web dedicated to our shareholders and designed to let them experience the Masi world and its values close up. (https://www.masi.it/en/investor-relations/)
+- Masi Agricola Annual Report 2025 - MASI AGRICOLA SPA… : Mar 25, 2026 · Masi Agricola (MASI · IT0004125677) Annual Report 2025, published March 25, 2026. "MASI AGRICOLA SPA - FASCICOLO BILANCIO CONSOLIDATO 31.12.2025" (https://financialfilings.com/filings/masi-agricola/annual-report/2026/33038826/)

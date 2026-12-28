@@ -1,6 +1,6 @@
 # Wilh. Wilhelmsen Holding ASA (WWI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 19,895
 - Devise : NOK
-- Capitalisation : 40,293,486,592
-- PER (12 mois) : 7.7673783
-- PER (prévu) : 9.894975
-- Cours / valeur comptable : 1.1276106
+- Capitalisation : 40,915,939,328
+- PER (12 mois) : 7.979283
+- PER (prévu) : 10.047832
+- Cours / valeur comptable : 1.1450299
 - Marge nette : 42.8%
 - Marge opérationnelle : 11.2%
 - ROE : 15.2%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.905
 - Rendement du dividende (%) : 2.94
 - Bêta : 0.735
-- Plus haut 52 sem. : 979.0
+- Plus haut 52 sem. : 987.0
 - Plus bas 52 sem. : 571.0
 
 ## Activité (Yahoo Finance)
@@ -81,7 +81,7 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Wilhelmsen : Dec 31, 2025 · Download the PDF of the Annual report 2025 for Wilh. Wilhelmsen Holding ASA: Download the PDF of the Remuneration report 2025 for Wilh. Wilhelmsen Holding ASA: (https://www.wilhelmsen.com/investors/reports-and-presentations/annual-and-sustainability-reports/)
-- Annual report 2025 - Wallenius Wilhelmsen : 2025 was another strong year for Wallenius Wilhelmsen despite geopolitical events impacting our operations during the year. We continued to deliver strong financial performance in the Shipping and Government segments, whilst performance in Logistics  (https://www.walleniuswilhelmsen.com/who-we-are/investors/annual-report)
+- Annual reports - Wilhelmsen : Dec 31, 2025 · Download the PDF of the Remuneration report 2025 for Wilh. Wilhelmsen Holding ASA: WWH Remuneration report 2025.pdf Previous annual reports download Wilhelmsen 2024 annual report page Wilhelmsen 2023 annual report page Wilhelmsen 2022  (https://www.wilhelmsen.com/investors/reports-and-presentations/annual-and-sustainability-reports/)
+- Annual report 2025 - Wallenius Wilhelmsen : Wallenius Wilhelmsen exceeded its over-the-cycle financial targets by a solid margin also in 2025. We continued to make important progress towards our sustainability goals, with improvements in safety statistics. (https://www.walleniuswilhelmsen.com/who-we-are/investors/annual-report)
+- 2025 Annual report working file - wilhelmsen.com : Founded in Norway in 1861, Wilhelmsen is a comprehensive global maritime group. Committed to shaping the maritime industry, through our market-leading products, services, and support, the group also seeks to build industrial positions providing expos (https://www.wilhelmsen.com/globalassets/investor-relations/annual-report/wwh-annual-report-2025-web2.pdf)
 - Wilh. Wilhelmsen ASA 2026 filings — annual reports ... : All 49 regulatory filings released by Wilh. Wilhelmsen ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/wilh-wilhelmsen-asa/2026/)
-- Wilh. Wilhelmsen ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Wilh. Wilhelmsen ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/wilh-wilhelmsen-asa/)

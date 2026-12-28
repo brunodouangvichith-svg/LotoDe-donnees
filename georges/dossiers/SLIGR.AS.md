@@ -1,6 +1,6 @@
 # Sligro Food Group N.V. (SLIGR.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 4,375
 - Devise : EUR
-- Capitalisation : 419,057,504
-- PER (12 mois) : 15.833333
-- PER (prévu) : 19.109306
-- Cours / valeur comptable : 0.85393256
+- Capitalisation : 416,410,816
+- PER (12 mois) : 15.733332
+- PER (prévu) : 18.988615
+- Cours / valeur comptable : 0.8485393
 - Marge nette : 1.0%
 - Marge opérationnelle : 1.7%
 - ROE : 5.7%
@@ -74,11 +74,11 @@ Prochaine publication de résultats : 2027-02-04
 - Sligro Food Group NV (SLIGR) Comparaison des Concurrents ... : Sligro Food Group NV (SLIGR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sligro-food-group-nv-SLIGR/concurrents)
 - Sligro Food Group NV (SLIGR) - ADVFN : Sligro Food Group NV (SLIGR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/SLIGR/competitors)
 - Sligro Food Group N.V. : Comparaison Sectorielle (Grossiste ... : Aug 13, 2026 · Comparaison sectorielle Sligro Food Group N.V. Grossiste de produits alimentaires (Consommation non cyclique) - Performances sectorielles SLIGR: (https://www.zonebourse.com/cours/action/SLIGRO-FOOD-GROUP-N-V-112014229/secteur-consensus/)
-- Top Sligro Food Competitors and Alternatives  Craft.co : Sligro Food's main competitors include Zifty.com, Saturn Freight Systems, Flat World Supply Chain and Jenkins Shipping. Compare Sligro Food to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/sligro-food-group-nv-eur006/competitors)
+- Sligro Food Group N.V. (SIGRF) Stock Competitors & Similar ...Top Sligro Food Competitors and Alternatives  Craft.coSlig : Sligro Food Group N.V. (SIGRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sligro Food's main competitors include Zifty.com, Saturn Freight Systems, Flat W (https://seekingalpha.com/symbol/SIGRF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Sligro Food Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sligro Food Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sligro-food-group-NL0000817179-comptes.html)
-- Home - Annual report Sligro Food Group : Sligro 90 years of entrepeneurship On 17 April 2025, it was exactly 90 years since Abel Slippens, driven by strong entrepreneurial spirit, started his commission trade in margarine in Veghel. (https://annualreport.sligrofoodgroup.nl/)
-- Home - Jaarverslag Sligro Food Group : Sligro 90 jaar ondernemerschap Op 17 april 2025 was het 90 jaar geleden dat Abel Slippens met veel koopmansgeest in Veghel zijn commissiehandel in margarine startte. (https://jaarverslag.sligrofoodgroup.nl/)
-- Sligro Food Group N.V. 2026 filings — annual reports ... : All 79 regulatory filings released by Sligro Food Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sligro-food-group-nv/2026/)
+- Comptes et résultats Sligro Food Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Sligro Food Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sligro-food-group-NL0000817179-comptes.html)
+- Home - Annual report Sligro Food Group : Sligro 90 years of entrepeneurship On 17 April 2025, it was exactly 90 years since Abel Slippens, driven by strong entrepreneurial spirit, started his commission trade in margarine in Veghel. Discover how this simple and transparent business grew int (https://annualreport.sligrofoodgroup.nl/)
+- Home - Jaarverslag Sligro Food Group : E-learning Vertrouwen in Sligro Food Group Doelstelling 2030: 100% Bekijk meer Sligro 90 jaar ondernemerschap Op 17 april 2025 was het 90 jaar geleden dat Abel Slippens met veel koopmansgeest in Veghel zijn commissiehandel in margarine startte. Lees  (https://jaarverslag.sligrofoodgroup.nl/)
+- Sligro Food Group N.V. 2026 filings: annual reports ... : All 79 regulatory filings released by Sligro Food Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sligro-food-group-nv/2026/)

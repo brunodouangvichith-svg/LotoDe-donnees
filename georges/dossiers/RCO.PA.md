@@ -1,6 +1,6 @@
 # Rémy Cointreau SA (RCO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,783
 - Devise : EUR
-- Capitalisation : 2,962,662,656
-- PER (12 mois) : 41.09489
-- PER (prévu) : 25.791615
-- Cours / valeur comptable : 1.5136443
+- Capitalisation : 2,973,187,328
+- PER (12 mois) : 41.240875
+- PER (prévu) : 25.883238
+- Cours / valeur comptable : 1.5190214
 - Marge nette : 7.6%
 - Marge opérationnelle : 19.3%
 - ROE : 3.7%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-06-03
 
 ## Recherche web : secteur et parts de marché
 
-- Remy Cointreau – Analyse du groupe et chiffres clés : Sep 14, 2026 · Le groupe structure ses activités autour de trois pôles : Cognac (Rémy Martin, Louis XIII et Brillet), Liqueurs et spiritueux (Cointreau, Mount Gay, etc.) et Marques partenaires (marques non détenues en propre). En 2025/26, 61% du chif (https://www.xerfi.com/presentationetude/remy-cointreau-etude-groupe_ent15)
 - Analyse & Aperçu des parts de marché de Remy Cointreau ... : Voir les performances de Remy Cointreau en novembre 2025, analyser l'état des actions et la situation financière de Remy Cointreau, découvrir les principaux concurrents de Remy Cointreau, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/remy-cointreau.com/)
-- Rémy Cointreau SA (REMYY) Stock Competitors & Similar Stocks ... : Rémy Cointreau SA (REMYY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/REMYY/peers/comparison)
 - Remy Cointreau SA (RCO) Comparaison des Concurrents Déclarés ... : Remy Cointreau SA (RCO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/remy-cointreau-RCO/concurrents)
+- Rémy Cointreau SA (REMYY) Stock Competitors & Similar Stocks ... : Rémy Cointreau SA (REMYY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/REMYY/peers/comparison)
+- Remy Cointreau – Analyse du groupe et chiffres clés : Sep 14, 2026 · Présentation et chiffres clés Rémy Cointreau est un acteur d’envergure mondiale sur le marché des spiritueux et en particulier sur celui du cognac. Né en 1990 du rapprochement de la maison de cognac Rémy Martin et du producteur de liqu (https://www.xerfi.com/presentationetude/remy-cointreau-etude-groupe_ent15)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats – Rémy Cointreau : Résultats S1 2026-27 & update stratégique Chiffre d’affaires T2 2026-27 Chiffre d’affaires T1 2026-27 Résultats annuels 2025-26 Chiffre d’affaires T4 2025-26 Chiffre d’affaires T3 2025-26 (https://www.remy-cointreau.com/fr/finance/resultats/)
-- Comptes et résultats Rémy Cointreau : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Rémy Cointreau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/remy-cointreau-FR0000130395-comptes.html)
-- Résultats annuels 2025-26  Rémy Cointreau : Rémy Cointreau a réalisé un chiffre d'affaires de 935,3 millions d'euros en 2025-26, en progression de +0,2% en organique, conforme aux objectifs. En données publiées, le chiffre d'affaires a reculé de -5,0%, intégrant un effet de change défavorable  (https://news.remy-cointreau.com/resultats-annuels-2025-26/)
-- 2025-2026 Rapport Intégré - rapport-annuel.remy-cointreau.com : Pour l'année 2026-27, Rémy Cointreau anticipe un retour à une croissance organique durable du chiffre d'affaires, avec une amélioration progressive de la dynamique au cours de l'exercice. (https://rapport-annuel.remy-cointreau.com/2026/wp-content/uploads/2026/07/remy_cointreau_ri_2025-26_accessible_fr-1.pdf)
+- Financial results – Rémy Cointreau : Explore Rémy Cointreau's financial results, including turnover and consolidated statements for various periods, showcasing the company's fiscal performance. (https://www.remy-cointreau.com/en/finance/financial-results/)
+- Résultats – Rémy Cointreau : Résultat consolidé 2007-2008 et Chiffre d’affaires du 1er trimestre (juin 2008) (https://www.remy-cointreau.com/fr/finance/resultats/)
+- Comptes et résultats Rémy Cointreau : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Rémy Cointreau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/remy-cointreau-FR0000130395-comptes.html)
+- Résultats annuels 2025-26  Rémy Cointreau : Résultats annuels 2025-26 Paris, le 4 juin 2026 Résultats annuels en ligne avec les objectifs Plan de Transformation RC Forward : un levier de croissance et de création de valeur (100 M€1 en 3 ans) Objectifs 2026-27 : retour à la croissance et légère (https://news.remy-cointreau.com/resultats-annuels-2025-26/)

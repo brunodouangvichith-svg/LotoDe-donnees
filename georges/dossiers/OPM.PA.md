@@ -1,6 +1,6 @@
 # OPmobility SE (OPM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 28,258
 - Devise : EUR
-- Capitalisation : 1,549,745,664
-- PER (12 mois) : 7.862319
-- PER (prévu) : 7.214528
-- Cours / valeur comptable : 0.7084558
+- Capitalisation : 1,546,888,960
+- PER (12 mois) : 7.847826
+- PER (prévu) : 7.201229
+- Cours / valeur comptable : 0.70714986
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.1%
 - ROE : 9.3%
@@ -73,14 +73,11 @@ Prochaine publication de résultats : 2027-03-01
 
 ## Recherche web : secteur et parts de marché
 
-- OPmobility — Wikipédia : Plastic Omnium est coté à la Bourse de Paris. Plastic Omnium est membre de la Plateforme automobile et de l'association européenne des équipementiers automobiles, le CLEPA. Plastic Omnium est par ailleurs membre du Conseil de l'hydrogène. (https://fr.wikipedia.org/wiki/OPmobility)
-- OPmobility (OPM) Comparaison des Concurrents Déclarés ... : OPmobility (OPM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/opmobility-OPM/concurrents)
-- Top OPmobility Competitors and Alternatives  Craft.co : OPmobility's main competitors include Accuride, Tower International, TRW and Le Belier. Compare OPmobility to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/plastic-omnium/competitors)
-- OPmobility  Une force mondiale, un impact concret : Consultez les chiffres clés, le profil industriel et l’empreinte internationale d’OPmobility au service de la mobilité durable. (https://www.opmobility.com/fr/le-groupe/chiffres-cles/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025  OPmobility : Feb 25, 2026 · Résultats 2025 Marge opérationnelle en progression de +11,4% à 490 M€ et EBITDA en hausse de +7,7% à 1 001 M€, portés par une très bonne exécution opérationnelle (https://www.opmobility.com/fr/resultats-annuels-2025)
-- Résultats financiers  OPmobility : Oct 21, 2026 · Consultez nos résultats et indicateurs en matière de durabilité, d’environnement et de responsabilité sociétale. (https://www.opmobility.com/fr/investisseurs/resultats-financiers)
+- Résultats financiers  OPmobility : Oct 21, 2026 · Télécharger le document Revoir le webcast (EN) - Chiffre d’affaires du 1er trimestre 2026 (21-04-2026) Voir le webcast OPmobility - Résultats annuels 2025 et Gouvernance (25-02-2026) PDF 435.9 Ko Télécharger le document 1 2 3 4 5 … 17 (https://www.opmobility.com/fr/investisseurs/resultats-financiers)
 - Comptes et résultats OPMobility : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'OPMobility : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/opmobility-FR0000124570-comptes.html)
-- OPmobility SE 2026 filings — annual reports & disclosures : All 83 regulatory filings released by OPmobility SE in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/compagnie-plastic-omnium-se/2026/)
+- Société OPMOBILITY SE : Chiffre d'affaires, statuts, extrait ... : OPMOBILITY SE à LYON (69007) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/opmobility-se-955512611)

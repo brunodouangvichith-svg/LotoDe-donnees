@@ -1,6 +1,6 @@
 # Carmila S.A. (CARM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 248
 - Devise : EUR
-- Capitalisation : 2,369,616,384
-- PER (12 mois) : 8.066038
-- PER (prévu) : 8.868605
-- Cours / valeur comptable : 0.69320583
+- Capitalisation : 2,361,302,016
+- PER (12 mois) : 8.037737
+- PER (prévu) : 8.837487
+- Cours / valeur comptable : 0.69077355
 - Marge nette : 52.3%
 - Marge opérationnelle : 61.6%
 - ROE : 8.7%
@@ -71,11 +71,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Profil société Carmila, activité, actionnaires et dirigeants de l'entreprise CARM - FR0010828137 - Boursier.com : Carmila est spécialisé dans la détention et la gestion de centres commerciaux attenants aux magasins Carrefour en France, en Espagne et en Italie. 
+- Action Carmila - Guide bourse complet : Oui, le titre de la société Carmila qui est cotée sur les marchés actions d'Euronext est éligible au dispositif PEA et au PEA-PME depuis le… 
+- Carmila: Actionnaires Dirigeants et Profil Société  CARM  FR0010828137  Zonebourse : Nom: CARMILA 0,47 %; Actions: 658 970; %: 0,47 %; Valorisation: 11 M $ 
+- Carmila : cours de l'action et cotation en bourse en direct  ABC Bourse : October 5, 2026 - Ses concurrents les plus directs sont Klépierre, Unibail-Rodamco-Westfield et Mercialys, sur le marché des centres commerciaux. 
 
 ## Recherche web : résultats et perspectives
 
-- Carmila publie ses résultats annuels 2025  Carmila : Feb 18, 2026 · Perspectives 2026 : poursuite de la croissance du résultat net récurrent par action • EPS attendu à 1,84 €, soit +2 %, porté par une croissance organique soutenue (https://www.carmila.com/actualites/carmila-resultats-annuels-2025)
+- Carmila publie ses résultats annuels 2025  Carmila : Feb 18, 2026 · RÉSULTATS ANNUELS 2025 :une année de croissance rentableEPS en forte hausse à 1,81 € : +8,7%, dépassant les objectifs Perspectives 2026 : poursuite de la dynamique de croissanceTrois moteurs de croissance : loyers nets en hausse de +8, (https://www.carmila.com/actualites/carmila-resultats-annuels-2025)
 - Publications - Carmila : Nov 17, 2026 · Find out more about Carmila Finance. (https://www.carmila.com/en/publications)
-- Comptes et résultats Carmila : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Carmila : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/carmila-FR0010828137-comptes.html)
-- Société CARMILA (381844471) : Chiffre d'affaires, statuts ...Press Release - FY 2025Carmila publie ses résultats annuels : Décision du CA ou du Directoire modification du capital social d’une SA ou d'une SAS Cette croissance annuelle de +8,7 % confirme la trajectoire de croissance de Carmila (CAGR 2020-2025 de +8,6 %) et démontre la capacité du modèle Carmila à générer u (https://www.pappers.fr/entreprise/carmila-381844471)
+- Comptes et résultats Carmila : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Carmila : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/carmila-FR0010828137-comptes.html)
+- CARMILA : RÉSULTATS ANNUELS 2025 - Business Wire : Feb 18, 2026 · Présentation des résultats annuels 2025 La présentation des résultats annuels 2025 de Carmila sera diffusée en direct par webcast le 19 février 2026 à 9h00 (heure de Paris) au lien suivant ... (https://www.businesswire.com/news/home/20260218777625/fr)

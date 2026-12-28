@@ -1,6 +1,6 @@
 # Semapa - Sociedade de Investimento e Gestão, SGPS, S.A. (SEM.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,9 @@
 - Pays : Portugal
 - Effectif : 5,253
 - Devise : EUR
-- Capitalisation : 1,552,660,736
-- PER (12 mois) : 149.53847
-- PER (prévu) : 11.207906
-- Cours / valeur comptable : 0.65618044
+- Capitalisation : 1,554,257,920
+- PER (prévu) : 11.219436
+- Cours / valeur comptable : 0.6497062
 - Marge nette : 29.3%
 - Marge opérationnelle : 4.9%
 - ROE : 3.6%
@@ -69,22 +68,19 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Investors - Semapa : From the fundamental elements that constitute the shareholder structure of the Group to Semapa stock quotations and financial data, including reports and indicators, stay informed. Follow all the information about Semapa Group right here. (https://www.semapa.pt/en/investors/)
-- Semapa Sociedade de Investimento e Gestao SGPS SA (SEM ... : The company allocates capital to startups through its venture capital arm Semapa Next. It has operations in Portugal, Angola, Tunisia, Lebanon, Cape Verde, the Netherlands, Spain and Brazil. (https://www.researchandmarkets.com/reports/3059175/semapa-sociedade-de-investimento-e-gestao-sgps)
-- Semapa - Holding de Investimento líder em Portugal : Conheça a Semapa: uma holding de investimento líder em Portugal, focada em investimento, talento, inovação e desenvolvimento sustentável. (https://www.semapa.pt/)
-- Semapa - Sociedade de Investimento e Gestão, SGPS, S.A. Stock : Jun 16, 2021 · Net sales are distributed geographically as follows: Portugal (13.7%), Europe (60.5%), America (9.5%), Africa (9.3%) and Asia (7%). In March 2026, Semapa completed the sale of its cement and building materials production business (Seci (https://www.marketscreener.com/quote/stock/SEMAPA-SOCIEDADE-DE-INVES-5835/)
+- Semapa Sociedade de Investimento e Gestao SGPS SA (SEM ... : Highlights Semapa Sociedade de Investimento e Gestao SGPS SA (Semapa) is a holding company. It manufactures and supplies paper and paper pulp products such as bleached eucalyptus pulp and uncoated wood free paper. The company also offers cement, conc (https://www.researchandmarkets.com/reports/3059175/semapa-sociedade-de-investimento-e-gestao-sgps)
+- Investors - Semapa : Follow all the information about the shareholder structure of the Group to Semapa stock quotations and financial data, including reports and indicators. (https://www.semapa.pt/en/investors/)
+- SEMAPA Sociedade de Investimento e Gestao SGPS SA : 14 hours ago · About the company Semapa Sociedade de Investimento e Gestao SGPS SA is a Portugal-based holding company engaged in three business segments: Paper and Pulp; Cement and Derivatives, and Environment. (https://markets.ft.com/data/equities/tearsheet/profile?s=SEM:LIS)
+- Semapa - Sociedade de Investimento e Gestão, SGPS, S.A. Stock : Jun 16, 2021 · Semapa - Sociedade de Investimento e Gestão, SGPS, S.A. is a diversified group organized around 2 sectors of activity: - production of paper and pulp (93.1% of net sales); - others (6.9%): primarily environmental services, the manufact (https://www.marketscreener.com/quote/stock/SEMAPA-SOCIEDADE-DE-INVES-5835/)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - Semapa : Follow all the information about the shareholder structure of the Group to Semapa stock quotations and financial data, including reports and indicators. (https://www.semapa.pt/en/investors/)
-- Finacial Information - Semapa : Follow the annual and quarterly reports of the Semapa Group. See the Annual Report regarding the financial year 2025. Learn about Semapa’s main financial indicators. (https://www.semapa.pt/en/investors/financial-information/)
-- Semapa-Sociedade de Investimento e Gestao SGPS S/AComptes et résultats Semapa : chiffre d'affaires, résultat ...Semapa - : Semapa-Sociedade de Investimento e Gestao SGPS S/A balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View SEM.PT financial statements in full. Retrouvez les comptes consolidés IFRS de Semapa : chiffre d'affaires, ré (https://www.wsj.com/market-data/quotes/PT/XLIS/SEM/financials)
-- Comptes et résultats Semapa : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Semapa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/semapa-PTSEM0AM0004-comptes.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

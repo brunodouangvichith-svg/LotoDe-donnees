@@ -1,6 +1,6 @@
 # Archer Limited (ARCH.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 3,831
 - Devise : NOK
-- Capitalisation : 1,669,405,056
-- PER (prévu) : 3.838567
-- Cours / valeur comptable : 1.0207347
+- Capitalisation : 1,675,381,376
+- PER (prévu) : 3.8523088
+- Cours / valeur comptable : 1.0243888
 - Marge nette : -2.4%
 - Marge opérationnelle : 9.2%
 - ROE : -11.4%
@@ -69,11 +69,11 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Trefis · The Easy Case For Archer Stock Misses Midnight
+- 2026-12-27 · Motley Fool · Prediction: Archer Aviation Carries Paying Passengers in 2027. Here's What $1,000 Invested Today Could Be Worth When It Does.
 - 2026-12-24 · GuruFocus.com · Cathie Wood Sees Opportunity in Beaten-Down Air Taxi Stock
 - 2026-12-24 · TIKR · Archer Aviation Just Gained 12% in a Week, and Cathie Wood Keeps Buying. Time to Follow Her?
 - 2026-12-23 · GuruFocus.com · Cathie Wood Just Dropped $2.8 Million on This Flying Taxi Stock
-- 2026-12-23 · Trefis · Did The Market Read Archer Aviation Stock Right?
-- 2026-12-23 · Simply Wall St. · Archer Aviation (ACHR) Stock May Be Reasonable On Fresh UAE Approval
 
 ## Recherche web : secteur et parts de marché
 
@@ -81,4 +81,7 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Archer Limited Publication of Annual Report 2025 - Archer : Apr 24, 2026 · Hamilton, Bermuda (April 24, 2026) Archer Limited (“Archer” or the “Company”) today announces the publication of its Annual Report for 2025, including audited consolidated financial statements. Reference is made to the Company’s prelim (https://archerwell.com/archer-limited-publication-of-annual-report-2025/)
+- Archer Entreprises : chiffre d'affaires, santé financière, bilans : Archer Entreprises : entreprise de services administratifs rentable (127 k€ de bénéfice en 2025) et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/archer-entreprises-384520805)
+- Archer Annual Report 2025 - Archer Limited Publication… (PDF) : Apr 24, 2026 · Archer (ARCH · BMG0451H2087) Annual Report 2025 (PDF), published April 24, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), business conduct (ESRS G1). (https://financialfilings.com/filings/archer/annual-report/2026/36118537/)
+- Archer Limited - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Archer Limited de 2011 à 2025 (https://companiesmarketcap.com/fr/archer-limited/rapports-annuels/)

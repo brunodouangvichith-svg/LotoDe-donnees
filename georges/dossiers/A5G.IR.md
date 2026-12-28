@@ -1,6 +1,6 @@
 # AIB Group plc (A5G.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,14 +60,14 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : secteur et parts de marché
 
-- Top AIB Group (AIBG) Competitors 2026  MarketBeat : 2 days ago · Is AIB Group (LON:AIBG) the best stock in the Banks industry? Compare AIBG to competitors like BGEO and TBCG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/AIBG/competitors-and-alternatives/)
+- Top AIB Group (AIBG) Competitors 2026  MarketBeat : 4 days ago · Is AIB Group (LON:AIBG) the best stock in the Banks industry? Compare AIBG to competitors like BGEO and TBCG with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/AIBG/competitors-and-alternatives/)
 - AIB Group Plc (AIBG) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · AIB Group Plc (AIBG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/AIBG/concurrents)
-- AIB Group Competitors and Alternatives (2026)  BankingNewsAI : Dec 16, 2026 · What does AIB say about its competition? AIB's 2025 Annual Financial Report (published March 4, 2026), Chief Executive's Review: "In a highly competitive mortgage market, the Group retains an overall market share of 30% and is the prim (https://www.bankingnewsai.com/banks/aib/competitors)
+- AIB Group Plc Peers & Key Competitors - GlobalData : AIB Group Plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/aib-group-plc/competitors/)
 - AIB Group PLC (PK) (AIBGY) Comparaison des Concurrents ... : AIB Group PLC (PK) (AIBGY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AIBGY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results Centre, Financial Statements  AIB Investor ... : Lastest and archived financial results announcements from AIB. (https://aib.ie/investorrelations/financial-information/results-centre)
 - AIB Group plc AFR Report 2025 : AIB Group plc Annual Financial Report For the year ended 31 December 2025 AIB Group plc is the holding company for Allied Irish Banks, p.l.c. (AIB). AIB is a financial services group operating predominantly in Ireland and the United Kingdom. (https://aib.ie/content/dam/frontdoor/investorrelations/docs/resultscentre/annualreport/2025/aib-group-plc-afr-report-2025.pdf)
-- AIB Group (A5G.IR) Financial Statements & Ratios : 1 day ago · AIB Group (A5G.IR) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/a5g-ir/financials/)
-- IR:AIBG Financials  AIB Group PLC - Investing.com : Access IR:AIBG financials, view the annual report and financial statements, including income statement, balance sheet, cash flow. (https://www.investing.com/equities/allied-irish-b-financial-summary)
+- AIB Group Plc 2026 filings — annual reports & disclosures : Aug 4, 2026 · All 282 regulatory filings released by AIB Group Plc in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aib-group-plc/2026/)
+- Résultats entreprise AIB GRP, chiffre d'affaires (CA) et ... : Consultez les données financières de AIB GRP AIBG LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1uAIBG.L/)

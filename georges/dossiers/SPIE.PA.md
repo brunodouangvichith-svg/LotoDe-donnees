@@ -1,6 +1,6 @@
 # SPIE SA (SPIE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 54,673
 - Devise : EUR
-- Capitalisation : 8,620,414,976
-- PER (12 mois) : 27.629213
-- PER (prévu) : 14.167971
-- Cours / valeur comptable : 3.9912353
+- Capitalisation : 8,616,909,824
+- PER (12 mois) : 27.617977
+- PER (prévu) : 14.162209
+- Cours / valeur comptable : 3.989612
 - Marge nette : 2.8%
 - Marge opérationnelle : 6.7%
 - ROE : 15.1%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- SPIE Competitors: Complete List & Market Landscape : The complete competitive landscape for SPIE, including VINCI Energies, Apleona, Bilfinger, Eiffage, Dalkia, ENGIE Solutions, and Equans. (https://www.distillintelligence.com/competitors/spie)
-- Concurrents de SPIE - FranceEnvironnement : Saipem est une entreprise d'ingénierie et de construction spécialisée dans les projets énergétiques complexes onshore et offshore, couvrant les secteurs pétrolier, gazier et des énergies renouvelables. (https://www.franceenvironnement.com/entreprise/spie--cergy-pontoise-cdx-400127371/concurrents)
-- Profil & chiffres-clés  SPIE : Une connaissance fine et de longue date des métiers de ses clients tout d’abord : SPIE intervient dans tous les secteurs de l’économie, de l’industrie à la santé en passant par les transports, les infrastructures d’énergie et de télécommunications, o (https://www.spie.com/fr/journalistes/profil-chiffres-cles)
-- Spie (SPIE) Comparaison des Concurrents Déclarés Publiquement ... : Quelles sociétés sont les principaux concurrents de Spie (SPIE) ? Les principaux concurrents de Spie (SPIE) sont Comcast Corporation, Siemens Aktiengesellschaft et Vinci SA. (https://fr.advfn.com/bourses/EURONEXT/spie-SPIE/concurrents)
+- Profil & chiffres-clés  SPIE : Profil & chiffres-clés SPIE est le leader européen indépendant des services multi-techniques dans les domaines de l’énergie et des communications. Avec 55 000 collaborateurs, SPIE s’engage auprès de ses clients pour conduire les transitions énergétiq (https://www.spie.com/fr/journalistes/profil-chiffres-cles)
+- Spie (SPIE) Comparaison des Concurrents Déclarés Publiquement ... : Spie (SPIE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/spie-SPIE/concurrents)
+- Top SPIE Competitors and Alternatives  Craft.co : SPIE's main competitors include Solutions 30, Ferrostaal, Vinci Energies, ISS, G4S, Mitie and ENGIE Energie Services France. Compare SPIE to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/spie/competitors)
+- Concurrents de SPIE - FranceEnvironnement : Concurrents de la société SPIE. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/spie--cergy-pontoise-cdx-400127371/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025  SPIE : Mar 6, 2026 · Alors que la moitié de notre chiffre d’affaires est désormais alignée avec la taxonomie européenne, nous renforçons encore notre position d’acteur clé de la transition énergétique en Europe. (https://www.spie.com/fr/journalistes/actualites/resultats-annuels-2025)
+- Résultats financiers - SPIE : Accueil Investisseurs Résultats financiers Résultats financiers Coté depuis 2015 sur Euronext Paris, le Groupe SPIE s’appuie sur un modèle économique indépendant alliant rentabilité et performance financière. Avec une offre étendue, nous sommes prése (https://www.spie.com/fr/investisseurs/resultats-financiers)
+- Comptes et résultats SPIE : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de SPIE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/spie-FR0012757854-comptes.html)
+- Résultats entreprise SPIE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SPIE SPIE Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSPIE/)

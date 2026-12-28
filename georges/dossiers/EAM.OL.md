@@ -1,6 +1,6 @@
 # EAM Solar AS (EAM.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 4
 - Devise : NOK
-- Capitalisation : 89,946,864
-- PER (12 mois) : 31.600002
-- Cours / valeur comptable : 1.0537094
+- Capitalisation : 88,808,288
+- PER (12 mois) : 31.2
+- Cours / valeur comptable : 1.0403713
 - Marge nette : 120.4%
 - Marge opérationnelle : -40.7%
 - ROE : 32.0%
@@ -69,8 +69,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

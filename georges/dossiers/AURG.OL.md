@@ -1,6 +1,6 @@
 # Aurskog Sparebank (AURG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 81
 - Devise : NOK
-- Capitalisation : 1,224,989,312
-- PER (12 mois) : 14.673311
-- PER (prévu) : 14.480875
-- Cours / valeur comptable : 0.5216505
+- Capitalisation : 1,211,814,784
+- PER (12 mois) : 14.515504
+- PER (prévu) : 14.325137
+- Cours / valeur comptable : 0.51604027
 - Marge nette : 49.6%
 - Marge opérationnelle : 63.5%
 - ROE : 10.5%
@@ -52,16 +52,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Aurskog Sparebank - Wikipedia : Aurskog Sparebank is a Norwegian savings bank, headquartered in Aurskog, Norway. The banks main market is the Romerike district of Akershus. 1 The banks equity certificates was listed on Oslo Stock Exchange in 1998. 2 Aurskog Sparebank is one of the  (https://en.wikipedia.org/wiki/Aurskog_Sparebank)
+- Compare Aurskog Sparebank (AURG) vs. Competitors : Find Aurskog Sparebank Stock competitors. Compare other Stocks that are similar to AURG in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:aurg/similar-stocks)
+- Aurskog Sparebank : Comparaison Sectorielle (Banques - Autres ... : 14/05 Aurskog Sparebank publie ses résultats pour le premier trimestre clos le 31 mars 2026 CI 12/02 Aurskog Sparebank publie ses résultats pour l'exercice clos le 31 décembre 2025 CI ... (https://www.zonebourse.com/cours/action/AURSKOG-SPAREBANK-1413088/secteur-consensus/)
+- Aurskog Sparebank : Comparaison Sectorielle de la ... : Comparaison sectorielle Aurskog Sparebank Banques - Autres (Services Financiers) - Performances sectorielles AURGo: (https://www.zonebourse.com/cours/action/AURSKOG-SPAREBANK-111962865/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Aurskog Sparebank (OSL:AURG) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Aurskog Sparebank (OSL:AURG) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AURG/revenue/)
+- Aurskog Sparebank 2026 filings — annual reports & disclosures : All 169 regulatory filings released by Aurskog Sparebank in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/aurskog-sparebank/2026/)
+- Aurskog Sparebank 2025 filings: annual reports & disclosures : All 199 regulatory filings released by Aurskog Sparebank in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/aurskog-sparebank/2025/)
+- Aurskog Sparebank (AURGO) Chiffre d'affaires - Investing.com : Dec 25, 2025 · Le chiffre d'affaires de Aurskog Sparebank pour les douze derniers mois est de 464,8 millions. Consulter tendances, graphiques du Chiffre d'affaires de Aurskog Sparebank et plus. (https://fr.investing.com/pro/CHIX:AURGO/explorer/total_rev)

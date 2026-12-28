@@ -1,6 +1,6 @@
 # Odfjell Drilling Ltd. (ODL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 1,673
 - Devise : NOK
-- Capitalisation : 26,091,012,096
-- PER (12 mois) : 11.929825
-- PER (prévu) : 8.89828
-- Cours / valeur comptable : 1.9356465
+- Capitalisation : 26,474,702,848
+- PER (12 mois) : 12.105264
+- PER (prévu) : 9.029137
+- Cours / valeur comptable : 1.9641119
 - Marge nette : 19.8%
 - Marge opérationnelle : 29.5%
 - ROE : 15.4%
@@ -78,8 +78,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Odfjell SE (0J78) Comparaison des Concurrents Déclarés ... : Odfjell SE (0J78) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J78/concurrents)
+- Share information - Odfjell DrillingAction Odfjell Drilling Ltd.  Cours ODL Bourse Oslo Bors ...Odfjell Drilling Ltd (PK : Odfjell Drilling Ltd is listed on the Oslo Stock Exchange, and have an obligation to keep an updated lists of primary insiders. Please follow the link to see who are defined as primary insiders of Odfjell Drilling. See full list on odfjelldrilling.co (https://www.odfjelldrilling.com/investor/share-information/)
+- Action Odfjell Drilling Ltd.  Cours ODL Bourse Oslo Bors ...Odfjell Drilling Ltd (PK) (ODFJF) Publicly Disclosed ... - A : Mar 11, 2020 · Odfjell Drilling Ltd.: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Odfjell ... Odfjell Drilling Ltd (PK) (ODFJF) key stats comparison - compare competitor (https://www.zonebourse.com/cours/action/ODFJELL-DRILLING-LTD-14408637/)
+- Odfjell Drilling Ltd (PK) (ODFJF) Publicly Disclosed ... - ADVFN : Odfjell Drilling Ltd (PK) (ODFJF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ODFJF/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Odfjell Drilling Investor Relations — Annual Reports ... : Dec 31, 2025 · Odfjell Drilling is an international offshore drilling contractor with over 50 years of experience. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/odfjell-drilling/)
+- Odfjell Drilling chiffre d'affaires 2025 : 901,2 M $ (+16,2 %) : Sur l'exercice clos en décembre 2025, Odfjell Drilling a réalisé un chiffre d'affaires de 901,2 M $ (+16,18 % sur un an). Le bénéfice net s'est élevé à 167 M $, soit une marge nette de 18,5 %. Chiffre d'affaires, bénéfice net et comptes de Odfjell Dr (https://tickerlandia.com/fr/actions/odfjell-drilling-odl/finances)
+- ODL Odfjell Drilling Ltd Financial Statements  Morningstar ... : Analyze Odfjell Drilling Ltd ODL stock with quarterly and annual revenue, net income, and cash flow trends from the last fiscal year (https://global.morningstar.com/en-nd/investments/stocks/0P0000ZMKR/financials)
+- Odfjell Drilling - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Odfjell Drilling de 2023 à 2025 (https://companiesmarketcap.com/fr/odfjell-drilling/rapports-annuels/)

@@ -1,6 +1,6 @@
 # Northern Ocean Ltd. (NOL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Bermuda
 - Effectif : 7
 - Devise : NOK
-- Capitalisation : 2,748,794,112
-- PER (prévu) : -9.895678
-- Cours / valeur comptable : 0.7573785
+- Capitalisation : 2,781,912,064
+- PER (prévu) : -10.014903
+- Cours / valeur comptable : 0.7665036
 - Marge nette : -69.3%
 - Marge opérationnelle : -48.0%
 - ROE : -32.5%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Northern Ocean Ltd. (NOL) vs. Competitors : Find Northern Ocean Ltd. Stock competitors. Compare other Stocks that are similar to NOL in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:nol/similar-stocks)
-- NTNOF - Northern Ocean Ltd. Related Stocks Valuation : Northern Ocean Ltd. (NTNOF) related stocks - discover similar stocks and their valuation, compare dividends and return. Compare momentum and price performance. (https://seekingalpha.com/symbol/NTNOF/peers/related-stocks)
+- Northern Ocean Ltd. (NTNOF) Stock Competitors & Similar ... : Northern Ocean Ltd. (NTNOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/NTNOF/peers/comparison)
 - Northern Ocean Ltd (NOL) Capitalisation - Investing.com : Le Capitalisation actuel de Northern Ocean Ltd est de 2,665 B. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de NOL à ses concurrents. (https://fr.investing.com/pro/XOSL:NOL/explorer/marketcap)
-- Northern Ocean (OSL:NOL) Stock Price, Chart & NewsAbout Northern Ocean Ltd (NOL) - Investing.comNorthern Ocean Ltd, NOL: : 3 days ago · Get the latest Northern Ocean Ltd. (OSL:NOL) stock price quote with financials, statistics, dividends, charts, historical data and more. This page offers an in-depth profile of Northern Ocean Ltd, including a general overview of the comp (https://stockanalysis.com/quote/osl/NOL/)
+- Northern Ocean (NTNOF) Stock Price, Chart & News : Dec 9, 2026 · Get the latest Northern Ocean Ltd. (NTNOF) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/otc/NTNOF/)
+- Share information – Northern Ocean : Share information Northern Ocean is listed at Oslo Stock Exchange under the ticker “NOL”. www.oslobors.no (https://www.northernocean.no/share-information/)
 
 ## Recherche web : résultats et perspectives
 
 - Northern Ocean Ltd. 2026 filings — annual reports ... : All 45 regulatory filings released by Northern Ocean Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/northern-ocean-ltd/2026/)
-- Northern Ocean Income Statement - Investing.com : Analyze the Northern Ocean Ltd income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/northern-ocean-ltd-income-statement)
-- Northern Ocean Ltd. (NTNOF) Financials - The Wall Street Journal : Dec 9, 2026 · View the latest Northern Ocean Ltd. (NTNOF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/ntnof/financials/income-statement/annual)
-- NOL.NO  Northern Ocean Ltd. Financial Statements - WSJ : Northern Ocean Ltd. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NOL.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/NOL/financials)
+- Northern Ocean Ltd. Annual Report 2025 (PDF) : Apr 30, 2026 · Northern Ocean maintain flexibility to pursue high-value opportunities. Near-term priorities include securing new contracts for Deepsea Mira, continued focus on operational efficiency and cost control, and preparing for refinancing – a (https://financialfilings.com/filings/northern-ocean-ltd/annual-report/2026/39008715/)
+- Northern Ocean (OSL:NOL) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Northern Ocean Ltd. (OSL:NOL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NOL/revenue/)
+- OL:NOL Financials  Northern Ocean Ltd - Investing.com : Explore the OL:NOL financials. Find the Northern Ocean financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/northern-ocean-ltd-financial-summary)

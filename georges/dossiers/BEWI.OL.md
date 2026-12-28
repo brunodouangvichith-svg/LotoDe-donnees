@@ -1,6 +1,6 @@
 # BEWI ASA (BEWI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 2,921
 - Devise : NOK
-- Capitalisation : 4,115,487,744
-- PER (prévu) : 15.501923
-- Cours / valeur comptable : 0.8198265
+- Capitalisation : 4,143,870,720
+- PER (prévu) : 15.608833
+- Cours / valeur comptable : 0.8254805
 - Marge nette : -1.8%
 - Marge opérationnelle : 4.5%
 - ROE : -1.3%
@@ -74,14 +74,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
+- BEWI – Annual report 2025: Solid performance in 2025 ... : Mar 26, 2026 · BEWI ASA today published its integrated annual report for 2025, highlighting solid operational performance, improved profitability and continued progress on strategic priorities. (https://bewi.com/press-releases/bewi-annual-report-2025-solid-performance-in-2025-positioned-for-growth-and-profitability-improvements/)
 - Compare Bewi ASA (BEWI) vs. Competitors - TipRanks : Find Bewi ASA Stock competitors. Compare other Stocks that are similar to BEWI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:bewi/similar-stocks)
-- BEWI ASA : Comparaison Sectorielle (Conteneurs et emballages ... : Principaux concurrents ... Conteneurs et emballages hors papier - Autres Bourse Actions (https://www.zonebourse.com/cours/action/BEWI-ASA-111482993/secteur-consensus/)
-- BEWI ASA : Performances sectorielles - Conteneurs et ... : Comparaison sectorielle BEWI ASA Conteneurs et emballages hors papier - Autres (Matériaux de base) - Performances sectorielles BEWI: (https://www.zonebourse.com/cours/action/BEWI-ASA-111482993/secteur/)
-- BEWi ASA Research & Ratings  BEWI  Barron's : 3 days ago · Bewi ASA engages in the production, marketing, and sale of packaging and insulation solutions. It operates through the following segments: RAW, Packaging and Components, and Insulation. (https://www.barrons.com/market-data/stocks/bewi/research-ratings?countrycode=no)
+- BEWI ASA Annual report 2025 : The BEWI group (“BEWI” or “the group”) comprises BEWI ASA (“the parent company”) and all subsidiaries and associated companies. The parent company, BEWI ASA, is a Norwegian public limited liability company. (https://bewi.com/wp-content/uploads/2026/03/BEWI-Annual-report-2025.pdf)
+- BEWI ASA : Comparaison Sectorielle (Conteneurs et emballages ... : Comparaison sectorielle BEWI ASA Conteneurs et emballages hors papier - Autres (Matériaux de base) - Performances sectorielles BEWI: (https://www.zonebourse.com/cours/action/BEWI-ASA-111482993/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- BEWI ASA (OSL:BEWI) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for BEWI ASA (OSL:BEWI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BEWI/revenue/)
-- BEWi ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 📦 Emballage Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/bewi-asa/rapports-annuels/)
-- BEWI ASA (OSL:BEWI) Financials Overview - Stock Analysis : 3 days ago · Financials overview for BEWI ASA (OSL:BEWI) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BEWI/financials/)
-- OL:BEWI Financials  Bewi Asa - Investing.com : Find the Bewi financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Bewi... (https://www.investing.com/equities/bewi-asa-financial-summary)
+- BEWI ASA Annual report 2025 : The BEWI group (“BEWI” or “the group”) comprises BEWI ASA (“the parent company”) and all subsidiaries and associated companies. The parent company, BEWI ASA, is a Norwegian public limited liability company. (https://bewi.com/wp-content/uploads/2026/03/BEWI-Annual-report-2025.pdf)
+- BEWi ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels BEWi ASA de 2016 à 2025 (https://companiesmarketcap.com/fr/bewi-asa/rapports-annuels/)
+- BEWI ASA (OSL:BEWI) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for BEWI ASA (OSL:BEWI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BEWI/revenue/)
+- BEWI Invest ASA publie ses résultats pour le premier ... : May 28, 2026 · BEWI Invest ASA a publié ses résultats financiers pour le premier trimestre clos le 31 mars 2026. Pour cette période, la société a fait état de ventes s'elevant à 2 454,6 millions de NOK, contre 2 268 millions de NOK un an plus tôt. (https://ch.zonebourse.com/actualite-bourse/bewi-invest-asa-publie-ses-resultats-pour-le-premier-trimestre-clos-le-31-mars-2026-ce7f5dd9d18bf023)

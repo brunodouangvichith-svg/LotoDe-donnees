@@ -1,6 +1,6 @@
 # MEMSCAP, S.A. (MEMS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,8 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- MEMSCAP’s Competitors, Revenue, Number of Employees ... - Owler : Mar 5, 2018 · MEMSCAP’s Profile, Revenue and Employees. MEMSCAP is a contract manufacturer of micro-electromechanical systems for aerospace, defense, optical communications and medical markets. MEMSCAP’s primary competitors include MEMSIC, MEMS, Kion (https://www.owler.com/company/memscap)
+- Memscap : secteur d’activité, comparables et performances ...A Propos - MEMSCAPMEMSCAP  MEMS SENSORS & DEVICES  AEROSPAC : Memscap et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum Memscap fait partie du secteur Matériel et équipement technologiques, qui regroupe 47 sociétés cotées suivies par ABC Bou (https://www.abcbourse.com/marches/secteur/MEMSp)
+- A Propos - MEMSCAP : Memscap est le leader de la conception, de la fabrication et de la commercialisation de composants, de modules, de systèmes et de solutions basés sur des systèmes micro-électro-mécaniques (MEMS). (https://memscap.com/fr/about/)
+- MEMSCAP  MEMS SENSORS & DEVICES  AEROSPACE - MEDICAL - TELECOM : MEMSCAP® provides innovative sensors & devices based on Micro Electro Mechanical Systems, MEMS, for Aerospace, Telecom & Medical applications. Pressure sensor, VOA, high precision products and solutions. (https://memscap.com/en/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Memscap : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Memscap : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/memscap-regpt-FR0010298620-comptes.html)
+- press release - memscap.com : Présentation du chiffre d’affaires consolidé En ligne avec les précédentes publications trimestrielles, le chiffre d’affaires audité du Groupe pour l’exercice 2025 s’établit à 11 987 milliers d’euros contre 12 660 milliers d’euros pour l’exercice 202 (https://memscap.com/wp-content/uploads/2026/03/PR-FY25-FR_25032026.pdf)
+- RAPPORT FINANCIER ANNUEL - memscap.com : Durant les exercices 2012 et 2013, le Groupe MEMSCAP a centré sa stratégie sur la croissance de son chiffre d’affaires qui est passé de 10 millions d’euros (13,9 millions de dollars américains) en 2011 à 13,7 millions d’euros (18,2 millions de dollar (https://memscap.com/wp-content/uploads/2025/04/Rapport-annuel-Memscap-2024-29_04_2025.pdf)
+- Memscap - Résultats annuels 2025 - 25/03/2026 à 18:30 ... : Mar 25, 2026 · CHIFFRE D’AFFAIRES 2025 DE 11 987 K€ EBITDA AJUSTE 2025 DE 1 583 K€ (13,2% DU CHIFFRE D’AFFAIRES) BENEFICE NET 2025 DE 894 K€ (7,5% DU CHIFFRE D’AFFAIRES) LIQUIDITES DISPONIBLES DE 6 ... (https://www.boursorama.com/bourse/actualites/memscap-resultats-annuels-2025-448d45b24ad209d12f33a8e8c73352e3)

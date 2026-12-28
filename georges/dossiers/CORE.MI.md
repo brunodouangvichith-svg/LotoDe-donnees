@@ -1,6 +1,6 @@
 # Allcore S.p.A. (CORE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 140
 - Devise : EUR
-- Capitalisation : 17,613,334
-- PER (prévu) : 35.454544
-- Cours / valeur comptable : 1.21875
+- Capitalisation : 17,989,688
+- PER (prévu) : 36.212124
+- Cours / valeur comptable : 1.2447917
 - Marge nette : -2.8%
 - Marge opérationnelle : -5.8%
 - ROE : -7.7%
@@ -70,11 +70,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Allcore spa (CORE) Peers & Similar Stocks Comparison  ADVFN : Allcore spa (CORE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/CORE/peers-comparison)
+- Allcore spa (CORE) Comparaison des Pairs et Actions ... : Allcore spa (CORE) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/CORE/comparaison-des-pairs)
+- Allcore SpA (CORE) Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Allcore pour les douze derniers mois est de 43,145 millions. Consulter tendances, graphiques du Chiffre d'affaires de Allcore SpA et plus. (https://fr.investing.com/pro/BIT:CORE/explorer/total_rev)
+- Allcore S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Allcore S.p.A. Fournisseurs d'informations juridiques et fiscales (Valeurs industrielles) - Performances sectorielles CORE:BIT (https://www.zonebourse.com/cours/action/ALLCORE-S-P-A-129052343/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Documenti Finanziari - Allcore SpA : Sep 19, 2024 · Fascicolo Bilancio Consolidato e Separato 2022 Gruppo Allcore Fascicolo Bilancio consolidato intermedio al 30.06.22 gruppo Allcore Bilancio Consolidato 2021 Bilancio della Capogruppo SOLUZIONE TASSE SPA al 31.12.2021 Bilancio Consolida (https://allcore.it/investors/documenti-finanziari/)
-- Presentazioni - Allcore SpA : Sep 19, 2024 · Allcore S.p.A. 2016 – 2026 P.IVA: 13812361007 Numero REA: MI-2564912 Cap Sociale: € 301.411,18 i.v Note legali Privacy Policy Email Alert Copyright © 2026 Allcore (https://allcore.it/investors/presentazioni/)
+- ALLCORE S.P.A. (13812361007) - Bilancio, Fatturato, Visure ... : ALLCORE S.P.A. (Milano, MI) - Fatturato € 22,50 Mln nel 2025 (Utile € -636,64 K). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/allcore_spa_mi_13812361007)
+- Résultats entreprise ALLCORE, chiffre d'affaires (CA) et ... : Consultez les données financières de ALLCORE CORE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCORE/)
 - Allcore Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Allcore S.p.A. is the parent company of an Italian group of firms providing consulting services to small and medium-sized enterprises, entrepreneurs and professionals. Investor relations documents and filings, free to read, in your AI  (https://financialfilings.com/companies/allcore/)
-- Allcore 2026 filings — annual reports & disclosures : All 20 regulatory filings released by Allcore in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/allcore/2026/)
+- Allcore S.p.A. publie ses résultats financiers pour l ... : Apr 15, 2025 · Allcore S.p.A. a publié ses résultats financiers pour l'exercice clos le 31 décembre 2024. Pour l'ensemble de l'exercice, la société a déclaré un chiffre d'affaires de 43,17 millions d ... (https://www.zonebourse.com/cours/action/ALLCORE-S-P-A-129052343/actualite/Allcore-S-p-A-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2024-49643951/)

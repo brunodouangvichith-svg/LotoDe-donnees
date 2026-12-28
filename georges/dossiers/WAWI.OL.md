@@ -1,6 +1,6 @@
 # Wallenius Wilhelmsen ASA (WAWI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 12,000
 - Devise : NOK
-- Capitalisation : 75,550,769,152
-- PER (12 mois) : 11.882353
-- PER (prévu) : 8.727899
-- Cours / valeur comptable : 2.2059214
+- Capitalisation : 77,002,825,728
+- PER (12 mois) : 12.110726
+- PER (prévu) : 8.895645
+- Cours / valeur comptable : 2.2483184
 - Marge nette : 12.1%
 - Marge opérationnelle : 16.1%
 - ROE : 21.1%
@@ -78,11 +78,14 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse de la part de marché de Wallenius Wilhelmsen ASA pour ... : Voir les performances de Wallenius Wilhelmsen ASA en mars 2024, analyser l'état des actions et la situation financière de Wallenius Wilhelmsen ASA, découvrir les principaux concurrents de Wallenius Wilhelmsen ASA, son empreinte numérique et bien plus (https://www.similarweb.com/fr/company/walleniuswilhelmsen.com/)
+- Top Wallenius Wilhelmsen Competitors and Alternatives - Craft : Wallenius Wilhelmsen's main competitors include Ocean Network Express, Broekman Logistics, Sealand and DP World UAE. Compare Wallenius Wilhelmsen to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/wallenius-wilhelmsen/competitors)
+- Wallenius Wilhelmsen ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Wallenius Wilhelmsen ASA key competitors and market peers. (https://www.globaldata.com/company-profile/wallenius-wilhelmsen-asa/competitors/)
+- Wallenius Wilhelmsen ASA : Comparaison Sectorielle (Fret en ... : Comparaison sectorielle Wallenius Wilhelmsen ASA Fret en haute mer (Valeurs industrielles) - Performances sectorielles WNL: (https://www.zonebourse.com/cours/action/WALLENIUS-WILHELMSEN-ASA-105958198/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual report 2025 - Wallenius Wilhelmsen : 2025 was another strong year for Wallenius Wilhelmsen despite geopolitical events impacting our operations during the year. We continued to deliver strong financial performance in the Shipping and Government segments, whilst performance in Logistics  (https://www.walleniuswilhelmsen.com/who-we-are/investors/annual-report)
-- Key financial figures - Wilhelmsen : Mar 26, 2026 · *The investment in Wallenius Wilhelmsen, accounte for as investment in associates, has been restated. The comparative figures for 2023 and 2022 are restated. Definitions: 1. Profit for the period after non-controlling interests, divide (https://www.wilhelmsen.com/investors/key-financial-figures/)
-- Wallenius Wilhelmsen ASA Q3 Report 2026 : The consolidated interim financial reporting should be read in conjunction with the annual financial statements for the year ended December 31, 2025 for Wallenius Wilhelmsen ASA group (the group), which have been prepared in accordance with IFRS® Acc (https://www.walleniuswilhelmsen.com/storage/downloads/Wallenius-Wilhelmsen-Quarterly-report-Q3-2026.pdf)
-- Wallenius Wilhelmsen Investor Relations — Annual Reports ... : Dec 31, 2025 · Wallenius Wilhelmsen investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/wallenius-wilhelmsen/)
+- Annual report 2025 - Wallenius Wilhelmsen : Wallenius Wilhelmsen exceeded its over-the-cycle financial targets by a solid margin also in 2025. We continued to make important progress towards our sustainability goals, with improvements in safety statistics. (https://www.walleniuswilhelmsen.com/who-we-are/investors/annual-report)
+- Wallenius Wilhelmsen ASA Q3 Report 2026 : The Wallenius Wilhelmsen 2025 Annual Report provides further details about our key risks. For 2026 and onwards, fleet growth may impact the supply and demand balance. Overall demand for auto and H&H has been recovering slowly, but demand for transpor (https://www.walleniuswilhelmsen.com/storage/downloads/Wallenius-Wilhelmsen-Quarterly-report-Q3-2026.pdf)
+- Wallenius Wilhelmsen - Annual Reports - CompaniesMarketCap.com : Wallenius Wilhelmsen ASA is a Norwegian shipping and logistics company. It is best known for its roll-on/roll-off ships, which carry cars, trucks and heavy equipment worldwide. It also runs vehicle processing centers, terminals and inland transport.  (https://companiesmarketcap.com/wallenius-wilhelmsen/annual-reports/)
+- Wallenius Wilhelmsen Investor Relations — Annual Reports ... : Dec 31, 2025 · Wallenius Wilhelmsen is a market leader in roll-on/roll-off (RoRo) shipping and vehicle logistics. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/wallenius-wilhelmsen/)

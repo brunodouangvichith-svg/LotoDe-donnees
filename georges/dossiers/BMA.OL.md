@@ -1,6 +1,6 @@
 # Byggma ASA (BMA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 660
 - Devise : NOK
-- Capitalisation : 1,927,012,352
-- PER (12 mois) : 38.87324
-- Cours / valeur comptable : 1.793722
+- Capitalisation : 1,815,301,504
+- PER (12 mois) : 36.61972
+- Cours / valeur comptable : 1.689738
 - Marge nette : 2.1%
 - Marge opérationnelle : 5.1%
 - ROE : 4.6%
@@ -69,22 +69,22 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
+- Byggma ASA : Performances sectorielles - Fournitures et ... : Comparaison sectorielle Byggma ASA Fournitures et équipements de construction - Autres (Consommation cyclique) - Performances sectorielles DR5:FRA (https://www.zonebourse.com/cours/action/BYGGMA-ASA-198299490/secteur/)
+- Byggma ASA : Performances sectorielles - Fournitures et ... : Comparaison sectorielle Byggma ASA Fournitures et équipements de construction - Autres (Consommation cyclique) - Performances sectorielles BMA: (https://www.zonebourse.com/cours/action/BYGGMA-ASA-1413098/secteur/)
 - Compare Byggma ASA (BMA) vs. Competitors - TipRanks : Find Byggma ASA Stock competitors. Compare other Stocks that are similar to BMA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:bma/similar-stocks)
-- Byggma ASA : Performances sectorielles - Fournitures et ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/BYGGMA-ASA-198299490/secteur/)
-- Byggma ASA : Performances sectorielles - Fournitures et ... : Fournitures et équipements de construction - Autres Bourse Actions Action BMA Secteur Byggma ASA (https://www.zonebourse.com/cours/action/BYGGMA-ASA-1413098/secteur/)
 - Byggma ASA : Sector performance - Other Construction Supplies ... : Sector comparison Byggma ASA Other Construction Supplies & Fixtures (Consumer Cyclicals) - Sector performance DR5:FRA (https://www.marketscreener.com/quote/stock/BYGGMA-ASA-198299490/sector/)
 
 ## Recherche web : résultats et perspectives
 
-- Byggma ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Byggma ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/byggma-group/)
-- Byggma ASA (OSL:BMA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Byggma ASA (OSL:BMA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BMA/revenue/)
-- Byggma - Investor : Byggma ASA investor information and info of all the brands in the group Financial Reports and Presentations Stock Exchange Releases Largest shareholders (https://byggma.com/investor/)
+- Byggma ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Byggma ASA is a supplier and manufacturer of building materials solutions for the Nordic market. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/byggma-group/)
+- Byggma ASA (OSL:BMA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Byggma ASA (OSL:BMA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BMA/revenue/)
+- Byggma - Investor : Explore Byggma ASA's investor information, financial reports, shareholder details, stock performance, sustainability efforts, and more. Stay informed about the group's brands and activities. (https://byggma.com/investor/)
 - Byggma ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Byggma ASA de 2000 à 2025 (https://companiesmarketcap.com/fr/byggma-asa/rapports-annuels/)

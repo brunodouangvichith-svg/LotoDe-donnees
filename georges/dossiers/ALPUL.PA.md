@@ -1,6 +1,6 @@
 # Pullup Entertainment Société anonyme (ALPUL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 596
 - Devise : EUR
-- Capitalisation : 52,060,924
-- PER (prévu) : -130.0
-- Cours / valeur comptable : 0.41693392
+- Capitalisation : 56,145,708
+- PER (prévu) : -140.2
+- Cours / valeur comptable : 0.44964722
 - Marge nette : -11.4%
 - Marge opérationnelle : -13.2%
 - ROE : -19.2%
@@ -68,8 +68,14 @@ Prochaine publication de résultats : 2027-06-10
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Société PULLUP ENTERTAINMENT à PARIS (75019). Chiffre d ... : PULLUP ENTERTAINMENT à PARIS (75019). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 399856277 (https://www.societe.com/societe/pullup-entertainment-399856277.html)
+- Société PULLUP ENTERTAINMENT : Chiffre d'affaires, statuts ... : PULLUP ENTERTAINMENT à PARIS (75019) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/pullup-entertainment-399856277)
+- Pullup Entertainment (informations sur la société) : Mar 7, 2025 · Actualités et archives de Pullup Entertainment Pullup Entertainment : chiffre d'affaires semestriel en baisse de 23,5 % 22 déc. 2026 - Le groupe enregistre un chiffre d'affaires de 101,5 millions d'euros, contre 132,6 millions d'euros à (https://afjv.com/societe/1443-pullup-entertainment.htm)
+- PULLUP ENTERTAINMENT Cours Action ALPUL, Cotation Bourse ... : Le cours de l'action PULLUP ENTERTAINMENT ALPUL en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations ... (https://www.boursorama.com/cours/1rPALPUL/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Société PULLUP ENTERTAINMENT : Chiffre d'affaires, statuts ... : PULLUP ENTERTAINMENT à PARIS (75019) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/pullup-entertainment-399856277)
+- Résultats et chiffres d’affaires - PulluP Entertainment : Jul 16, 2026 · Accédez à l’ensemble des résultats financiers et chiffres d’affaires de PULLUP Entertainment, classés par trimestre et année. (https://pullupent.com/fr/ir/results-revenue)
+- Results and revenue - PulluP Entertainment : Jul 16, 2026 · Browse all quarterly and annual financial results of PULLUP Entertainment Group, including revenue updates. (https://pullupent.com/en/ir/results-revenue)
+- Société PULLUP ENTERTAINMENT à PARIS (75019). Chiffre d ... : PULLUP ENTERTAINMENT à PARIS (75019). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 399856277 (https://www.societe.com/societe/pullup-entertainment-399856277.html)

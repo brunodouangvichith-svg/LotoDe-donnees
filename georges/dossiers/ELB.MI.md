@@ -1,6 +1,6 @@
 # EdgeLab S.p.A. (ELB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -58,8 +58,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Edgelab (ELB) Comparaison des Concurrents Déclarés ... : Edgelab (ELB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ELB/concurrents)
+- EdgeLab S.p.A. : Performances sectorielles - Machines et ... : Secteur: Valeurs industrielles Biens industriels Machines, equipements et composants Machines et équipements industriels Machines et équipements industriels - Autres (https://www.zonebourse.com/cours/action/EDGELAB-S-P-A-180619537/secteur/)
+- EdgeLab S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle EdgeLab S.p.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ELB:BIT (https://www.zonebourse.com/cours/action/EDGELAB-S-P-A-180619537/secteur-finances/)
+- Top Edgelab Alternatives, Competitors - CB Insights : Edgelab 's alternatives and competitors See how Edgelab compares to similar products. Edgelab 's top competitors include Chronograph, Quant Insight, and SESAMm. (https://www.cbinsights.com/company/edgelab/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

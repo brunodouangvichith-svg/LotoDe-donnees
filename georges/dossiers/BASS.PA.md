@@ -1,6 +1,6 @@
 # BASSAC Société anonyme (BASS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,535
 - Devise : EUR
-- Capitalisation : 552,534,272
-- PER (12 mois) : 5.3499227
-- PER (prévu) : 6.88
-- Cours / valeur comptable : 0.6206586
+- Capitalisation : 549,321,856
+- PER (12 mois) : 5.318818
+- PER (prévu) : 6.84
+- Cours / valeur comptable : 0.6170501
 - Marge nette : 6.0%
 - Marge opérationnelle : 10.3%
 - ROE : 12.3%
@@ -68,8 +68,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bassac SA (BASS) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · Bassac SA (BASS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/bassac-BASS/concurrents)
+- BASSAC — Aperçu : Bassac, holding industrielle de participations cotée sur Euronext Paris depuis 2006. (https://bassac.fr/)
+- Bassac : Comparaison sectorielle par Notation Surperformance© : Sep 15, 2026 · Comparaison sectorielle Bassac Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BASS:EPA (https://www.zonebourse.com/cours/action/BASSAC-36551/secteur-notations/)
+- Société BASSAC (722032778) : Chiffre d'affaires, statuts ... : Description : BASSAC Société Anonyme à Conseil d’Administration au capital de 16.050.945 € Siège social : 113, Avenue de Verdun - 92130 Issy-les-Moulineaux 722 032 778 R.C.S. Nanterre Avis de réunion valant avis de convocation Les actionnaires de la  (https://www.pappers.fr/entreprise/bassac-722032778)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bassac Rapport d’activité 2025 : Après plusieurs années de forte baisse, l'activité de construction de Garages en Allemagne a quant à elle connu un premier rebond commercial en 2025, dont la traduction en chiffre d'affaires devrait intervenir dans le courant de l'année 2026. (https://bassac.fr/__l5e/assets-v1/ad088fa4-9114-4776-b831-d71afd0b20fd/Bassac-Rapport-dactivite-2025-version-definitive.pdf)
+- Comptes et résultats Bassac : chiffre d'affaires, résultat ... : 14 hours ago · Retrouvez les comptes consolidés IFRS de Bassac : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bassac-FR0004023208-comptes.html)
+- Société BASSAC à ISSY-LES-MOULINEAUX (92130). Chiffre d ... : Feb 14, 2020 · Activité principale déclarée la souscription, l'acquisition, la détention, la gestion et la cession de tous titres de participations ou autres valeurs mobilières et toutes participations, dans toutes sociétés existantes ou à créer, ain (https://www.societe.com/societe/bassac-722032778.html)
+- BASSAC (EPA:BASS)  WebDisclosure : Aug 5, 2026 · Bassac communique ses résultats financiers pour le premier semestre 2026 : chiffre d'affaires en hausse de 44% par rapport à 2025. Détails des performances et perspectives clés (https://www.webdisclosure.com/company/bassac)

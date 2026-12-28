@@ -1,6 +1,6 @@
 # EdiliziAcrobatica S.p.A. (EDAC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Specialty Business Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 10,662,532
-- PER (prévu) : 18.142857
-- Cours / valeur comptable : 3.0310261
+- Capitalisation : 10,830,446
+- PER (prévu) : 18.428572
+- Cours / valeur comptable : 3.078759
 - Marge nette : -13.4%
 - Marge opérationnelle : 0.7%
 - ROE : -156.3%
@@ -65,8 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse de la part de marché de Ediliziacrobatica SpA pour ... : Voir les performances de Ediliziacrobatica SpA en février 2024, analyser l'état des actions et la situation financière de Ediliziacrobatica SpA, découvrir les principaux concurrents de Ediliziacrobatica SpA, son empreinte numérique et bien plus encor (https://www.similarweb.com/fr/company/ediliziacrobatica.com/)
+- Ediliziacrobatica SpA (ALEAC) Publicly Disclosed Competitors ... : Ediliziacrobatica SpA (ALEAC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALEAC/competitors)
+- Les marques concurrente de EdiliziAcrobatica SpA : Créée en (Italie), EdiliziAcrobatica SpA possède 1034 marques concurrentes. EdiliziAcrobatica SpA appartient à EdiliziAcrobatica SpA, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est IT0005351504. Le secteur de EdiliziAcrobatica S (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-ediliziacrobatica-spa-40000033654-it0005351504/marques-concurrentes/)
+- Ediliziacrobatica : secteur d’activité, comparables et ...EDILIZIACROBATICA SPA Company Profile  MILANO, MILANO, Italy . : Ediliziacrobatica et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Ediliziacrobatica évolue au sein du secteur Construction et matériaux. Cette page permet de comparer la performance bou (https://www.abcbourse.com/marches/secteur/ALEACp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial statements and assessments - EdiliziAcrobatica : EdiliziAcrobatica S.P.A. Registered office: Via Turati 29 20121, Milan VAT no. 01438360990 REA: MI-1785877 Share capital: € 842,288.50 (https://ediliziacrobatica.com/en/financial-statements-and-assessments/)
+- Société EDILIZIACROBATICA FRANCE : Chiffre d'affaires ... : Description : EDILIZIACROBATICA FRANCE SAS au capital de 550 509 € Siège social : 102 avenue des Champs-Elysées - 75008 Paris 848 861 175 RCS PARIS Par DAU du 28/04/25, il a été décidé (i) de nommer en qualité de Directeur Général M. Emmanuel PEREZ,  (https://www.pappers.fr/entreprise/ediliziacrobatica-france-848861175)
+- EdiliziAcrobatica S.p.A. publie ses résultats pour l'exercice ... : Aug 27, 2026 · EdiliziAcrobatica S.p.A. a communiqué ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 168,19 ... (https://www.zonebourse.com/actualite-bourse/ediliziacrobatica-s-p-a-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7858dede8bf521)
+- Ediliziacrobatica 2026 filings — annual reports & disclosures : All 22 regulatory filings released by Ediliziacrobatica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ediliziacrobatica/2026/)

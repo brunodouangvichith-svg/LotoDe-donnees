@@ -1,6 +1,6 @@
 # Credito Emiliano S.p.A. (CE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 6,818
 - Devise : EUR
-- Capitalisation : 7,162,185,728
-- PER (12 mois) : 11.965909
-- PER (prévu) : 12.434462
-- Cours / valeur comptable : 1.4829941
+- Capitalisation : 7,168,987,648
+- PER (12 mois) : 12.473372
+- PER (prévu) : 12.44627
+- Cours / valeur comptable : 1.4844025
 - Marge nette : 29.9%
 - Marge opérationnelle : 49.2%
 - ROE : 12.2%
@@ -63,14 +63,14 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
-- Credito Emiliano - Wikipedia : Credito Emiliano has received attention from organizations such as Harvard Business School, the USDA Foreign Agricultural Service, and the New York Times, because it holds wheels of Parmigiano Reggiano cheese as collateral for debt. (https://en.wikipedia.org/wiki/Credito_Emiliano)
-- Credito Emiliano SPA (PK) (CDEFF) Comparaison des Concurrents ... : Sep 29, 2026 · Credito Emiliano SPA (PK) (CDEFF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/CDEFF/concurrents)
-- Credito Emiliano SpA, CE:MIL profile - FT.com : 3 days ago · Credito Emiliano SpA (Credem) is an Italy-based holding company, engaged in the banking sector. (https://markets.ft.com/data/equities/tearsheet/profile?s=CE:MIL)
-- Credito Emiliano SpA, CE:MIL summary - FT.com : 3 days ago · Latest Credito Emiliano SpA (CE:MIL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. (https://markets.ft.com/data/equities/tearsheet/summary?s=CE:MIL)
+- Credito Emiliano SPA (PK) (CDEFF) Comparaison des Concurrents ... : Sep 29, 2026 · Credito Emiliano SPA (PK) (CDEFF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute ... (https://fr.advfn.com/bourses/USOTC/CDEFF/concurrents)
+- CDEFF -Credito Emiliano S.p.A.Peers & CompetitorsCredito Emiliano SPA (PK) (CDEFF) Peers & Similar Stocks ...Credito Emi : Credito Emiliano S.p.A. (CDEFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Credito Emiliano SPA (PK) (CDEFF) key stats comparison - compare peers by metri (https://seekingalpha.com/symbol/CDEFF/peers/comparison)
+- Credito Emiliano SPA (PK) (CDEFF) Peers & Similar Stocks ... : Credito Emiliano SPA (PK) (CDEFF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/USOTC/CDEFF/peers-comparison)
+- Credito Emilian (CE) Publicly Disclosed Competitors ... - ADVFN : Credito Emilian (CE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/CE/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Dati finanziari Credito Emiliano  Credem Banca : Leggi la stesura di tutti i dati finanziari documenti contabili e bilanci annuali del Gruppo Credem, Credito Emiliano SpA e tutte le società controllate. (https://www.credem.it/content/credem/it/gruppo-credem/investor-relations/dati-finanziari.html)
-- Credito Emiliano Investor Relations — Annual Reports ... : Dec 31, 2025 · Credito Emiliano investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/credito-emiliano/)
 - Credito Emiliano SpA (CE.MI) Annual Report : Dec 12, 2026 · Credito Emiliano SpA (CE.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/ce-mi/annual-report/)
-- CE.IT  Credito Emiliano S.p.A. Annual Income Statement - WSJ : Credito Emiliano S.p.A. annual income statement. View CE.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/CE/financials/annual/income-statement)
+- Credito Emiliano Investor Relations — Annual Reports ... : Dec 31, 2025 · Credito Emiliano (Credem) is a banking group that provides a range of financial services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/credito-emiliano/)
+- CE.IT  Credito Emiliano S.p.A. Annual Income Statement - WSJCredito Emiliano Annual Report 2025CREDITO EMILIANO SPA fina : Credito Emiliano S.p.A. annual income statement. View CE.IT financial statements in full, including balance sheets and ratios. Apr 8, 2026 · Credito Emiliano (CE · IT0003121677) Annual Report 2025, published April 8, 2026. Covers: climate change (ESR (https://www.wsj.com/market-data/quotes/IT/XMIL/CE/financials/annual/income-statement)

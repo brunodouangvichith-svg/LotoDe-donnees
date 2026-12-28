@@ -1,6 +1,6 @@
 # DNO ASA (DNO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,058
 - Devise : NOK
-- Capitalisation : 20,572,499,968
-- PER (12 mois) : 13.612904
-- PER (prévu) : 4.7929773
-- Cours / valeur comptable : 2.1495223
+- Capitalisation : 20,942,999,552
+- PER (12 mois) : 13.858065
+- PER (prévu) : 4.8792963
+- Cours / valeur comptable : 2.188234
 - Marge nette : 7.0%
 - Marge opérationnelle : 52.5%
 - ROE : 14.2%
@@ -78,8 +78,14 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- DNO ASA (DTNOF) Stock Competitors & Similar Stocks Comparison ...DNO ASA (OSL:DNO) Competitors 2025 - GuruFocusDNO ASA C : DNO ASA (DTNOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare DNO ASA (OSL:DNO) to competitors with price, technicals, performance, and fundamentals  (https://seekingalpha.com/symbol/DTNOF/peers/comparison)
+- DNO ASA (OSL:DNO) Competitors 2025 - GuruFocus : Compare DNO ASA (OSL:DNO) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:DNO/analysis)
+- DNO ASA Compare against Competitors - Investing.com : Compare DNO ASA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OTCPK:DTNOF/compare)
+- DNO ASA (PK) (DTNOY) Publicly Disclosed Competitors ... - ADVFN : DNO ASA (PK) (DTNOY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/DTNOY/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- DNO ASA (DNO.OL) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 1,159 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de DNO ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître c (https://companiesmarketcap.com/fr/dno-asa/apercu/)
+- Dno ASA Chiffre d'affaires - Investing.com : Nov 27, 2024 · Le chiffre d'affaires de Dno pour les douze derniers mois est de 7,274 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Dno ASA et plus. (https://fr.investing.com/pro/OB:DNO/explorer/total_rev)
+- DNO ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels DNO ASA de 1998 à 2025 (https://companiesmarketcap.com/fr/dno-asa/rapports-annuels/)
+- DNO ASA (OSL:DNO) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for DNO ASA (OSL:DNO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/DNO/revenue/)

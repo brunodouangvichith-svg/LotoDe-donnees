@@ -1,6 +1,6 @@
 # Microsoft Corporation (MSFT)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 223,000
 - Devise : USD
-- Capitalisation : 3,465,285,206,016
-- PER (12 mois) : 24.354385
-- PER (prévu) : 19.279236
-- Cours / valeur comptable : 7.3657875
+- Capitalisation : 3,431,941,537,792
+- PER (12 mois) : 24.120043
+- PER (prévu) : 19.074774
+- Cours / valeur comptable : 7.2949123
 - Marge nette : 41.2%
 - Marge opérationnelle : 47.1%
 - ROE : 34.2%
@@ -70,22 +70,19 @@ Prochaine publication de résultats : 2027-01-27
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-26 · 24/7 Wall St. · He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill
-- 2026-12-26 · 24/7 Wall St. · SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016
-- 2026-12-26 · Simply Wall St. · Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools
-- 2026-12-26 · 24/7 Wall St. · Seagate Could Be Sitting on a Major Opportunity as AI Drives Demand for Data Storage
-- 2026-12-26 · 24/7 Wall St. · The Calculator Company Is Beating Every Magnificent Seven Stock in 2026
+- 2026-12-28 · Yahoo Finance · Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy
+- 2026-12-28 · Yahoo Finance Video · OpenAI's AI agents held a virtual wedding, made a 'daughter'
+- 2026-12-28 · Trefis · Inflation Could Fall To Near 2%. Buy Long Bonds?
+- 2026-12-28 · Trefis · For Apple Stock, Memory Costs Matter More Than Demand
+- 2026-12-28 · Yahoo Finance · In 2027, we'll become bot bosses
 
 ## Recherche web : secteur et parts de marché
 
-- Who Are Microsoft's (MSFT) Main Competitors? - Investopedia : Jan 9, 2026 · Are you investing in Microsoft? Learn the main competitors of technology giant Microsoft and the stiff competition facing in this industry leader. (https://www.investopedia.com/ask/answers/120314/who-are-microsofts-msft-main-competitors.asp)
-- Microsoft (4338) Analyse et présentation de la part de marché ... : Analyse Microsoft de la part de marché pour novembre 2026 Microsoft Corporation is an American multinational corporation and technology conglomerate headquartered in Redmond, Washington. (https://www.similarweb.com/fr/company/microsoft365.com/)
 - Microsoft Competitors 2026: Top Rivals, Market Share And ... : May 18, 2026 · Microsoft competitors in 2026 include Amazon AWS, Google Cloud, Oracle, Apple, and NVIDIA. This report compares market share, revenue growth, cloud dominance, AI expansion, and competitive positioning across major technology sectors. (https://www.companieshistory.com/microsoft-competitors/)
-- Top Microsoft (MSFT) Competitors 2026  MarketBeat : 1 day ago · Is Microsoft (NASDAQ:MSFT) the best stock in the Software industry? Compare MSFT to competitors like AAPL and AMD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/MSFT/competitors-and-alternatives/)
+- Microsoft (4338) Analyse et présentation de la part de marché ... : Analyse Microsoft de la part de marché pour novembre 2026 Microsoft Corporation is an American multinational corporation and technology conglomerate headquartered in Redmond, Washington. (https://www.similarweb.com/fr/company/microsoft365.com/)
+- Who Are Microsoft's (MSFT) Main Competitors? - InvestopediaMicrosoft Corporation (MSFT) Comparaison des Concurrents ...A : Jan 9, 2026 · Are you investing in Microsoft? Learn the main competitors of technology giant Microsoft and the stiff competition facing in this industry leader. Microsoft Corporation (MSFT) comparaison des indicateurs - comparez les concurrents par c (https://www.investopedia.com/ask/answers/120314/who-are-microsofts-msft-main-competitors.asp)
+- Microsoft Corporation (MSFT) Comparaison des Concurrents ... : Microsoft Corporation (MSFT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/MSFT/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Microsoft 2025 Annual Report : Microsoft has an immense opportunity and responsibility—not just in building these futures, but in helping shape the world’s future. And I’m confident that together, we can continue to think in decades and execute in quarters on this journey to empow (https://www.microsoft.com/investor/reports/ar25/index.html)
-- Chiffre d'affaires et résultat Microsoft, comptes détaillés ... : Consultez les comptes détaillés de la société Microsoft. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/microsoft-US5949181045,US.html)
-- Microsoft Financial Statements 2017-2026  MSFT - Macrotrends : Jun 30, 2026 · Ten years of quarterly and annual financial statements and annual report data for Microsoft (MSFT). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/MSFT/microsoft/financial-statements)
-- cdn-dynmedia-1.microsoft.com : Microsoft Teams is a comprehensive platform for communication and collaboration, with meetings, calling, chat, file collaboration, and the ability to bring all of the applications teams use into a single place. Microsoft Viva is an employee experienc (https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/2024_Annual_Report)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

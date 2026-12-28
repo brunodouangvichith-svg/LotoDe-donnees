@@ -1,6 +1,6 @@
 # FNM S.p.A. (FNM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,840
 - Devise : EUR
-- Capitalisation : 182,006,720
-- PER (12 mois) : 2.325
-- PER (prévu) : 2.9769528
-- Cours / valeur comptable : 0.35466105
+- Capitalisation : 183,528,880
+- PER (12 mois) : 2.3444443
+- PER (prévu) : 3.0018494
+- Cours / valeur comptable : 0.35762712
 - Marge nette : 8.9%
 - Marge opérationnelle : 9.3%
 - ROE : 15.3%
@@ -72,14 +72,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- FNM S.p.A. : Comparaison Sectorielle (Services de commutation ... : Comparaison sectorielle FNM S.p.A. Services de commutation (Valeurs industrielles) - Performances sectorielles FNM:BIT (https://www.zonebourse.com/cours/action/FNM-S-P-A-76133/secteur-consensus/)
-- FNM S.p.A. (BIT:FNM) Revenue - Stock Analysis : 4 days ago · FNM S.p.A. had revenue of 241.86M EUR in the quarter ending September 30, 2026, with 1.97% growth. This brings the company's total for the last twelve months to 868.23M, down 7.16% year-over-year. (https://stockanalysis.com/quote/bit/FNM/revenue/)
-- FNM S.p.A.: Actionnaires Dirigeants et Profil Société  FNM ... : May 25, 2015 · FNM SpA est une société holding basée en Italie dont l'activité principale est la fourniture de services de transport ferroviaire. La société structure son activité en trois secteurs ... (https://www.zonebourse.com/cours/action/FNM-S-P-A-76133/societe/)
-- FNM SpA, FNM:MIL profile - FT.com - Financial Times : 3 days ago · FNM SpA (FNM:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=FNM:MIL)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements and reports - FNM Group : Aug 4, 2025 · Contacts Talk to the Investor Relations team For inquiries from investors, analysts and stakeholders, the Investor Relations team is available to provide information and support on FNM Group’s financial matters. (https://www.fnmgroup.it/en/financial-statements-and-reports/)
-- FNM S.p.A. (BIT:FNM) Revenue - Stock Analysis : 4 days ago · FNM S.p.A. had revenue of 241.86M EUR in the quarter ending September 30, 2026, with 1.97% growth. This brings the company's total for the last twelve months to 868.23M, down 7.16% year-over-year. (https://stockanalysis.com/quote/bit/FNM/revenue/)
-- Résultats entreprise FNM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de FNM FNM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gFNM/)
-- FNM.IT  FNM S.p.A. Financial Statements - WSJ : FNM S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View FNM.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/FNM/financials)
+- recherche indisponible (No results found.)

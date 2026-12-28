@@ -1,6 +1,6 @@
 # Reti S.p.A. (RETI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 400
 - Devise : EUR
-- Capitalisation : 18,946,200
-- PER (12 mois) : 13.0
-- Cours / valeur comptable : 1.9548872
+- Capitalisation : 19,189,100
+- PER (12 mois) : 13.166667
+- Cours / valeur comptable : 1.97995
 - Marge nette : 3.9%
 - Marge opérationnelle : 5.9%
 - ROE : 15.1%
@@ -60,14 +60,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Reti Spa (RETI) Peers & Similar Stocks Comparison  ADVFN : Reti Spa (RETI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/RETI/peers-comparison)
+- Top 10 Alternatives et concurrents de Reti S.p.A. - G2 : Les meilleures alternatives à Reti S.p.A. sont SmartBug MediaetSHIetAccenture. Trouvez des applications gratuites et payantes de premier plan similaires à Reti S.p.A. pour vos besoins en Services de conseil Google. Lisez les derniers avis, détails su (https://www.g2.com/fr/products/reti-s-p-a/competitors/alternatives)
 - Reti S.p.A. : Comparaison Sectorielle (Services et conseil en ... : Services et conseil en informatique - Autres Bourse Actions Action RETI Secteur Reti S.p.A. Consensus sectoriel (https://www.zonebourse.com/cours/action/RETI-S-P-A-112331498/secteur-consensus/)
-- Top 10 Alternatives et concurrents de Reti S.p.A. - G2 : Explorez les meilleures alternatives à Reti S.p.A. pour les utilisateurs qui ont besoin de nouvelles fonctionnalités logicielles ou qui souhaitent essayer différentes solutions. (https://www.g2.com/fr/products/reti-s-p-a/competitors/alternatives)
-- Reti S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Reti S.p.A. (RETI). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/RETI-S-P-A-112331498/finances-segments/)
+- Reti Spa (RETI) Peers & Similar Stocks Comparison  ADVFN : Reti Spa (RETI) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/RETI/peers-comparison)
+- Reti SpA (RETI) Similar Stocks - TipRanks.com : Find Reti SpA Stock competitors. Compare other Stocks that are similar to RETI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:reti/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
 - Reti S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 16, 2026 · Le chiffre d'affaires s'est établi à 35,89 millions d'euros, comparativement aux 32,56 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/reti-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e50dad08ffe20)
-- Reti Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Reti investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/reti/)
-- Reti S.p.A. (BIT:RETI) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Reti S.p.A. (BIT:RETI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/RETI/revenue/)
-- Reti 2026 filings — annual reports & disclosures : All 44 regulatory filings released by Reti in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/reti/2026/)
+- Reti Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Reti S.p.A. is an Italian IT consulting company specializing in system integration services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the reports. (https://financialfilings.com/companies/reti/)
+- Reti S.p.A. (BIT:RETI) Revenue - Stock Analysis : 5 days ago · Reti S.p.A. had revenue of 18.10M EUR in the half year ending June 30, 2026, with 12.46% growth. This brings the company's total for the last twelve months to 37.08M, up 11.14% year-over-year. In the year 2025, Reti S.p.A. had annual rev (https://stockanalysis.com/quote/bit/RETI/revenue/)
+- Reti (BIT RETI) : résultats, chiffre d'affaires et PER : Consultez les données financières de Reti (BIT RETI, IT0005418204) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/reti-reti/finances)

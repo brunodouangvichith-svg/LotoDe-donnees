@@ -1,6 +1,6 @@
 # Thor Medical ASA (TRMED.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 24
 - Devise : NOK
-- Capitalisation : 1,443,461,760
-- PER (prévu) : -21.34375
-- Cours / valeur comptable : 2.9982438
+- Capitalisation : 1,481,503,360
+- PER (prévu) : -21.906252
+- Cours / valeur comptable : 3.0772607
 - Marge nette : 0.0%
 - Marge opérationnelle : -5055.1%
 - ROE : -18.8%
@@ -65,14 +65,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Thor Medical ASA (XOSL:TRMED) Market Cap - Investing.com : Dec 16, 2026 · We've identified the following companies as similar to Thor Medical ASA because they operate in a related industry or sector. (https://www.investing.com/pro/XOSL:TRMED/explorer/marketcap)
 - Thor Medical : Comparaison sectorielle par Notation ... : Comparaison sectorielle Thor Medical Médicaments bio-thérapeutiques (Santé) - Performances sectorielles NANOVO:STO (https://www.zonebourse.com/cours/action/THOR-MEDICAL-39434430/secteur-notations/)
-- Thor Medical ASA (TRMED) Chiffre d'affaires - Investing.com : Oct 27, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Thor Medical ASA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:TRMED/explorer/total_rev)
-- Thor Medical : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Thor Medical Médicaments bio-thérapeutiques (Santé) - Performances sectorielles NANOV: (https://www.zonebourse.com/cours/action/THOR-MEDICAL-21296150/secteur-valorisation/)
+- Thor Medical : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Thor Medical Médicaments bio-thérapeutiques (Santé) - Performances sectorielles 8NN:FRA (https://www.zonebourse.com/cours/action/THOR-MEDICAL-21342392/secteur-finances/)
+- Thor Medical ASA (TRMED) Chiffre d'affaires - Investing.com : Oct 27, 2026 · Le chiffre d'affaires de Thor Medical pour les douze derniers mois est de 1,639 millions. Consulter tendances, graphiques du Chiffre d'affaires de Thor Medical ASA et plus. (https://fr.investing.com/pro/OB:TRMED/explorer/total_rev)
+- Thor Medical ASA (XOSL:TRMED) Market Cap - Investing.com : 14 hours ago · Thor Medical ASA (XOSL:TRMED) Market Cap as of today is 1.443 B. Compare the current Market Cap against historical performance and benchmark the TRMED Market Cap against competitors. (https://www.investing.com/pro/XOSL:TRMED/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- Thor Medical ASA: Annual Report 2025 : Mar 27, 2026 · Thor Medical ASA has today published its integrated annual report, including the sustainability statement, for the financial year ended 31 December 2025, as well as the remuneration report for 2025. (https://www.thormedical.com/artikler/thor-medical-asa-annual-report-2025)
 - Thor Medical ASA 2026 filings: annual reports & disclosures : All 132 regulatory filings released by Thor Medical ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nordic-nanovector/2026/)
-- Thor Medical ASA publishes Annual report 2024 : Mar 28, 2025 · Oslo, 28 March 2025: Thor Medical ASA has today published its annual report, including the sustanability statement, for the financial year ended 31 December 2024, as well as the Renumeration report for 2024. (https://www.thormedical.com/artikler/thor-medical-asa-publishes-annual-report-2024)
-- Thor Medical ASA (OSL:TRMED) Revenue - Stock Analysis : Dec 17, 2026 · Current and historical revenue information for Thor Medical ASA (OSL:TRMED) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TRMED/revenue/)
+- Thor Medical Annual report 2025 - kommunikasjon.ntb.no : Thor Medical ASA (“Thor Medical” or “the Company”) recorded 2025 as a year characterized by significant operational progress, encouraging market developments and a strengthened organization. (https://kommunikasjon.ntb.no/ir-files/17848634/18847406/6924/Thor+Medical+Annual+Report+2025.pdf)
+- Thor Medical ASA publie ses résultats annuels pour l'exercice ... : Mar 27, 2026 · Thor Medical ASA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état de ventes s'élevant à 0,439 ... (https://www.zonebourse.com/actualite-bourse/thor-medical-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8d88ff224)
+- Thor Medical ASA: Annual Report 2025 - newsweb.oslobors.no : Thor Medical ASA: Annual Report 2025 27.3.2026 08:00:00 CET  Thor Medical ASA  Annual financial and audit reports Thor Medical ASA has today published its integrated annual report, including the sustainability statement, for the financial year ended  (https://newsweb.oslobors.no/message/669563)

@@ -1,6 +1,6 @@
 # Nexi S.p.A. (NEXI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 9,595
 - Devise : EUR
-- Capitalisation : 5,245,848,064
-- PER (prévu) : 6.7587004
-- Cours / valeur comptable : 0.7712904
+- Capitalisation : 5,229,399,552
+- PER (prévu) : 6.737509
+- Cours / valeur comptable : 0.768872
 - Marge nette : -53.0%
 - Marge opérationnelle : 12.9%
 - ROE : -38.6%
@@ -76,7 +76,4 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results and Presentations  Nexi : Easily browse the complete archive of Nexi financial results presentations organized in chronological order. Learn more about Nexigroup.com. (https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-results/)
-- Report and Financial Statements  Nexi : Jun 30, 2024 · Browse the complete archive of financial statements and reports to examine the growth of the Nexi Group. Read the details on Nexigroup.com. (https://www.nexigroup.com/en/investor-relations/results-and-reports/financial-statements/)
-- Nexi SpA (NEXI.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Nexi SpA (NEXI.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/nexi-mi/annual-report/)
-- Nexi S.p.A. (NEXPF) Financials - The Wall Street Journal : Nov 25, 2026 · View the latest Nexi S.p.A. (NEXPF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/nexpf/financials/income-statement/annual)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

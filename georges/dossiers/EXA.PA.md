@@ -1,6 +1,6 @@
 # Exail Technologies (EXA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 2,332
 - Devise : EUR
-- Capitalisation : 2,205,834,496
-- PER (prévu) : 33.051716
-- Cours / valeur comptable : -10.298661
+- Capitalisation : 2,200,744,192
+- PER (prévu) : 32.97544
+- Cours / valeur comptable : -10.274895
 - Marge nette : 15.5%
 - Marge opérationnelle : 7.4%
 - ROE : 31.2%
@@ -73,13 +73,13 @@ Prochaine publication de résultats : 2027-03-18
 ## Recherche web : secteur et parts de marché
 
 - Analyse Exail Technologies de la part de marché pour avril 2026 : Voir les performances de Exail Technologies en avril 2026, analyser l'état des actions et la situation financière de Exail Technologies, découvrir les principaux concurrents de Exail Technologies, son empreinte numérique et bien plus encore - Cliquez (https://www.similarweb.com/fr/company/exail-technologies.com/)
-- Les marques concurrente de EXAIL : La marque EXAIL, fondée en 2018 (France), a 26 marques sœurs et 675 marques concurrentes. EXAIL est une marque de la société EXAIL TECHNOLOGIES, cotée à la bourse de Paris. Le code ISIN de EXAIL TECHNOLOGIES (numéro mondial de société cotée) est FR00 (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-exail-40000032677-fr0000062671/marques-concurrentes/)
-- Exail Technologies (0OHC) Comparaison des Concurrents ... : Exail Technologies (0OHC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OHC/concurrents)
 - Exail Technologies (EXA) Comparaison des Concurrents Déclarés ... : Exail Technologies (EXA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/exail-technologies-EXA/concurrents)
+- Exail Technologies (0OHC) Comparaison des Concurrents ... : Exail Technologies (0OHC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0OHC/concurrents)
+- Les marques concurrente de EXAIL : La marque EXAIL, fondée en 2018 (France), a 26 marques sœurs et 675 marques concurrentes. EXAIL est une marque de la société EXAIL TECHNOLOGIES, cotée à la bourse de Paris. Le code ISIN de EXAIL TECHNOLOGIES (numéro mondial de société cotée) est FR00 (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-exail-40000032677-fr0000062671/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers annuels - Exail Technologies : Apr 22, 2025 · Rapports financiers annuels Rapport financier semestriel Communiqués Mise à disposition de documents et autres communiqués (https://www.exail-technologies.com/fr/informations/rapports-financiers-annuels/)
-- Exail Technologies : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Exail Technologies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/exail-technologies-FR0000062671-comptes.html)
 - Financial informations Archive - Exail Technologies : 3ème trimestre Chiffre d’affaires du 3ème trimestre 2025 – communiqué (215,31 Ko - PDF) Download (https://www.exail-technologies.com/fr/documents/)
+- Exail Technologies : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Exail Technologies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/exail-technologies-FR0000062671-comptes.html)
 - Société EXAIL TECHNOLOGIES : Chiffre d'affaires, statuts ... : EXAIL TECHNOLOGIES à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/exail-technologies-348541186)

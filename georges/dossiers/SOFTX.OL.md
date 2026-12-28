@@ -1,6 +1,6 @@
 # SoftOx Solutions AS (SOFTX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 2
 - Devise : NOK
-- Capitalisation : 274,743,424
-- Cours / valeur comptable : 8.45
+- Capitalisation : 281,246,208
+- Cours / valeur comptable : 8.65
 - Marge nette : -190.4%
 - Marge opérationnelle : -190.6%
 - ROE : -33.8%
@@ -67,7 +67,7 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- SoftOx Year-End Report 2025 : Financial figures for the SoftOx Solutions Group include SoftOx Solution AS, Water Innovation AB, and SoftOx Defense Solution AS (figures below in brackets are comparable figures for 2024). (https://soft-ox.com/wp-content/uploads/2026/05/SoftOx-Solutions-Year-End-Report-2025-5.pdf)
-- Financial Calendar & Reports - SoftOx Solutions : Mar 25, 2026 · SoftOx Solutions AS (“SoftOx”) is a MedTech company listed on the Euronext Growth Oslo. SoftOx was founded in 2012 and has headquarters in Oslo, Norway, with subsidiaries in Malmö and Copenhagen. (https://soft-ox.com/financial-calendar-reports/)
+- Financial Calendar & Reports - SoftOx Solutions : Mar 25, 2026 · The Board of Directors in SoftOx Solutions AS (the “Company”) approved the 2020 annual financial statements prepared in accordance with Norwegian Accounting Act and accounting standards and practises generally accepted in Norway. (https://soft-ox.com/financial-calendar-reports/)
 - SoftOx Solutions AS 2026 filings — annual reports ... : Jun 18, 2026 · All 49 regulatory filings released by SoftOx Solutions AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/softox-solutions-as/2026/)
-- SoftOx Solutions AS Investor Relations — Annual Reports ... : SoftOx Solutions AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/softox-solutions-as/)
+- SoftOx Year-End Report 2025 : a novel anti-infective therapy for airway infections The SoftOx Solutions Group (SoftOx) comprises the holding company SoftOx Solutions AS, company org. no. 998 516 390, and the subsidiaries Water Innovation AB and SoftOx Defense Solutions AS. SoftOx (https://soft-ox.com/wp-content/uploads/2026/05/SoftOx-Solutions-Year-End-Report-2025-5.pdf)
+- SoftOx Solutions AS (OSL:SOFTX) Revenue - Stock Analysis : 5 days ago · SoftOx Solutions AS had revenue of 2.23M NOK in the quarter ending September 30, 2026, a decrease of 49.94%. This brings the company's total for the last twelve months to 11.66M, down 14.23% year-over-year. In the year 2025, SoftOx Solut (https://stockanalysis.com/quote/osl/SOFTX/revenue/)

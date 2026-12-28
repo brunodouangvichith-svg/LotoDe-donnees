@@ -1,6 +1,6 @@
 # Payton Planar Magnetics Ltd. (PAY.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Israel
 - Effectif : 200
 - Devise : EUR
-- Capitalisation : 127,229,584
-- PER (12 mois) : 25.714285
-- Cours / valeur comptable : 1.6935979
+- Capitalisation : 126,346,048
+- PER (12 mois) : 25.535715
+- Cours / valeur comptable : 1.6818368
 - Marge nette : 13.0%
 - Marge opérationnelle : 12.1%
 - ROE : 6.6%
@@ -64,22 +64,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
 - Payton Planar Magnetics Ltd (XBRU:PAY) Competitors 2024 : Compare Payton Planar Magnetics Ltd (XBRU:PAY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XBRU:PAY/analysis)
+- Payton Planar Magnetics Ltd. - IVC Data & Insights : Payton Planar Magnetics is the global leader of Planar Magnetics Technology. Payton Planar, a subsidiary of Payton Industries is an Israel-based company that develops, manufactures and markets planar and conventional transformers and operates abroad  (https://www.ivc-online.com/companies/F408C31B-FF1C-EB11-810B-0050569A1018)
 - Global Leader of Planar Magnetics Technology - Payton Group : Oct 4, 2026 · We are a global leader of Planar Magnetics Technology with over 40 years of research & development experience and a wide range of custom-designed magnetics. (https://www.paytongroup.com/)
 - Payton Planar Magnetics Ltd. Annual Report 2024 : The Company holds two fully owned subsidiaries: (1) Payton America Inc., in Florida, USA, which mainly engages in the manufacture and marketing of transformers for the US domestic market; and (2) Himag Planar Magnetics Ltd., in the UK, which mainly e (https://www.paytongroup.com/webfiles/tfm/fs311224.pdf)
-- Payton Planar Magnetics Ltd. (PAY) Stock Price Today - WSJPayton Planar Magnetics Ltd. (PAY.BR) Stock Price, News ...Pay : View the latest Payton Planar Magnetics Ltd. (PAY) stock price, news, historical charts, analyst ratings and financial information from WSJ. Payton Planar Magnetics Ltd., together with its subsidiaries, develops, manufactures, and markets planar tran (https://www.wsj.com/market-data/quotes/BE/PAY)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Reports  Payton Group : Payton Group’s annual reports archive, providing audited financial statements and comprehensive corporate disclosures for past years in a dedicated investor section. (https://www.paytongroup.com/annual-reports/)
-- Payton Planar Magnetics Ltd. Annual Report 2025 : Annual Report 2025 Payton Planar Magnetics Ltd. Financial Statements as at December 31, 2025 (https://www.paytongroup.com/webfiles/tfm/fs311225.pdf)
-- Payton Planar Annual Report 2025 - Annual financial report… : Mar 26, 2026 · We are pleased to present the Board of Directors' report on the affairs of Payton Planar Magnetics Ltd. and its consolidated subsidiaries for the year ended on December 31, 2025 (https://financialfilings.com/filings/payton-planar/annual-report/2026/42892344/)
-- Comptes et résultats Payton Planar : chiffre d'affaires ... : Dec 8, 2026 · Retrouvez les comptes consolidés U.S. GAAP de Payton Planar : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/payton-planar-IL0010830391-comptes.html)
+- Payton Planar Magnetics Ltd. Annual Report 2025 : The Company holds two fully owned subsidiaries: (1) Payton America Inc., in Florida, USA, which mainly engages in the manufacture and marketing of transformers for the US domestic market; and (2) Himag Planar Magnetics Ltd., and marketing of transfor (https://www.paytongroup.com/webfiles/tfm/fs311225.pdf)
+- Payton Planar Magnetics Ltd. Annual Report 2024 : The Company holds two fully owned subsidiaries: (1) Payton America Inc., in Florida, USA, which mainly engages in the manufacture and marketing of transformers for the US domestic market; and (2) Himag Planar Magnetics Ltd., in the UK, which mainly e (https://www.paytongroup.com/webfiles/tfm/fs311224.pdf)
+- Payton Planar Annual Report 2025 - Annual financial report… : Mar 26, 2026 · The Board of Directors' Repor t 1 on Corporate Affairs We are pleased to present the Board of Directors' report on the affairs of Payton Planar Magnetics Ltd. and its consolidated subsidiaries for the year ended on December 31, 2025 No (https://financialfilings.com/filings/payton-planar/annual-report/2026/42892344/)
+- Comptes et résultats Payton Planar : chiffre d'affaires ... : Dec 8, 2026 · Retrouvez les comptes consolidés U.S. GAAP de Payton Planar : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/payton-planar-IL0010830391-comptes.html)

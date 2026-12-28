@@ -1,6 +1,6 @@
 # Buzzi S.p.A. (BZU.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 8,669
 - Devise : EUR
-- Capitalisation : 7,809,952,768
-- PER (12 mois) : 9.371848
-- PER (prévu) : 9.309285
-- Cours / valeur comptable : 1.0814545
+- Capitalisation : 7,804,700,672
+- PER (12 mois) : 9.365546
+- PER (prévu) : 9.303025
+- Cours / valeur comptable : 1.0807273
 - Marge nette : 19.0%
 - Marge opérationnelle : 18.7%
 - ROE : 12.3%
@@ -64,16 +64,22 @@ Prochaine publication de résultats : 2027-03-31
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Buzzi SPA (PK) (BZZUY) Comparaison des Concurrents Déclarés ... : Oct 10, 2026 · Buzzi SPA (PK) (BZZUY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BZZUY/concurrents)
+- Buzzi Spa (0NVQ) Comparaison des Concurrents Déclarés ... : Dec 19, 2026 · Buzzi Spa (0NVQ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NVQ/concurrents)
+- Buzzi S.p.A. (BZZUF) Stock Competitors & Similar Stocks ...Buzzi SpA : Comparaison Sectorielle (Fabrication de ciment et : Buzzi S.p.A. (BZZUF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Buzzi SpA Fabrication de ciment et béton (Matériaux de base) - Per (https://seekingalpha.com/symbol/BZZUF/peers/comparison)
+- Buzzi SpA : Comparaison Sectorielle (Fabrication de ciment et ... : Comparaison sectorielle Buzzi SpA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles BZU:BIT (https://www.zonebourse.com/cours/action/BUZZI-SPA-70838/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- ANNUAL REPORT 2025 - buzzi.com : 8 INTRODUCTION The annual financial report of Buzzi SpA aims to disclose, in a single document, the consolidated financial performance along with environmental, social and governance information relating to the 2025 fiscal year. As a company listed o (https://www.buzzi.com/documents/20143/276716/Annual+Report+Buzzi+SpA+-+2025.pdf/f0a2ac3f-5cf7-42db-225b-0d1fc45c27e0)
+- Buzzi S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Buzzi S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 4 518,8 millions ... (https://www.zonebourse.com/actualite-bourse/buzzi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7e51dcd88af624)
+- Highlights 2025 and Annual Financial Report published - Buzzi ... : Buzzi ha pubblicato Highlights 2025 e la Relazione Finanziaria Annuale, due documenti complementari che raccontano l’evoluzione del Gruppo attraverso una visione integrata delle performance economiche, industriali e di sostenibilità. (https://www.buzziunicem.it/w/pubblicati-highlights-2025-e-relazione-finanziaria-annuale)
+- Résultats entreprise BUZZI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BUZZI BZZUF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kBZZUF/)

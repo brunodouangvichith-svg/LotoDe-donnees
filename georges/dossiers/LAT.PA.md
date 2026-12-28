@@ -1,6 +1,6 @@
 # Latécoère S.A. (LAT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 5,790
 - Devise : EUR
-- Capitalisation : 114,577,264
+- Capitalisation : 112,031,104
 - PER (prévu) : Infinity
-- Cours / valeur comptable : 2.2499998
+- Cours / valeur comptable : 2.1999998
 - Marge nette : -6.0%
 - Marge opérationnelle : -2.1%
 - ROE : -62.4%
@@ -66,7 +66,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Groupe Latecoere — Wikipédia : Le groupe Latecoere est une entreprise française spécialisée dans la fourniture d'équipements aéronautiques pour les grands avionneurs mondiaux dont Airbus, Boeing, Dassault Aviation, Embraer et Lockheed Martin. Pierre-Georges Latécoère fonde le grou (https://fr.wikipedia.org/wiki/Groupe_Latecoere)
+- Latecoere SA (LAT) Capitalisation - Investing.com : Oct 31, 2026 · Le Capitalisation actuel de Latecoere SA est de 149 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de LAT à ses concurrents. (https://fr.investing.com/pro/ENXTPA:LAT/explorer/marketcap)
+- Latecoere (LAT) Publicly Disclosed Competitors Comparison  ADVFN : Latecoere (LAT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/LAT/competitors)
+- Société LATECOERE : Chiffre d'affaires, statuts, extrait d ... : LATECOERE à TOULOUSE (31500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/latecoere-572050169)
 
 ## Recherche web : résultats et perspectives
 

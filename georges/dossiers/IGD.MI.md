@@ -1,6 +1,6 @@
 # Immobiliare Grande Distribuzione SIIQ S.p.A. (IGD.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 162
 - Devise : EUR
-- Capitalisation : 568,260,800
-- PER (12 mois) : 12.875
-- PER (prévu) : 11.529765
-- Cours / valeur comptable : 0.56014794
+- Capitalisation : 571,571,072
+- PER (12 mois) : 13.282051
+- PER (prévu) : 11.596928
+- Cours / valeur comptable : 0.5634109
 - Marge nette : 31.2%
 - Marge opérationnelle : 67.9%
 - ROE : 4.3%
@@ -72,8 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Immobiliare Grande Distribuzione SIIQ SpA (BIT:IGD) Market ... : 2 days ago · Immobiliare Grande Distribuzione SIIQ SpA (BIT:IGD) Market Cap as of today is 568.3 M. Compare the current Market Cap against historical performance and benchmark the IGD Market Cap against ... (https://www.investing.com/pro/BIT:IGD/explorer/marketcap)
+- Immobiliare Grande Distribuzione SIIQ SpA - ZoomInfo : View Immobiliare Grande Distribuzione SIIQ SpA (www.gruppoigd.it) location in Emilia-Romagna, Italy , revenue, industry and description. Find related and similar companies as well as employees by title and much more. (https://www.zoominfo.com/c/immobiliare-grande-distribuzione-siiq-spa/372147199)
+- Immobiliare Grande Distribuzione SIIQ S.p.A.: Shareholders ... : Apr 30, 2007 · Immobiliare Grande Distribuzione SIIQ SpA, formerly Immobiliare Grande Distribuzione Societa di Investimento Immobiliare Quotata SpA, is an Italy-based company engaged in the real estate sector. The Company is primarily active in the p (https://www.marketscreener.com/quote/stock/IMMOBILIARE-GRANDE-DISTRI-40892885/company/)
+- Immobiliare Grande Distribuzione SIIQ S.p.A. : Comparaison ... : Comparaison sectorielle Immobiliare Grande Distribuzione SIIQ S.p.A. Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles IMMQ.F. (https://www.zonebourse.com/cours/action/IMMOBILIARE-GRANDE-DISTRI-111313688/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials Immobiliare Grande Distribuzione SIIQ S.p.A. : 4 hours ago · Immobiliare Grande Distribuzione SIIQ S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Immobiliare Grande Distribuzione SIIQ S.p.A. Stock  IGD ... (https://www.marketscreener.com/quote/stock/IMMOBILIARE-GRANDE-DISTRI-40892885/finances/)
+- IGD.IT  IGD Immobiliare Grande Distribuzione SIIQ S.p.A ...Immobiliare Grande Distribuzione SIIQ - Annual ReportsImmobil : IGD Immobiliare Grande Distribuzione SIIQ S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IGD.IT financial statements in full. Immobiliare Grande Distribuzione SIIQ S.p.A. is an Italian real estate inv (https://www.wsj.com/market-data/quotes/IT/IGD/financials)
+- Immobiliare Grande Distribuzione SIIQ - Annual Reports : Immobiliare Grande Distribuzione SIIQ S.p.A. is an Italian real estate investment trust based in Bologna. It owns and manages shopping centers, malls and hypermarkets across Italy. It also owns shopping centers in Romania. (https://companiesmarketcap.com/immobiliare-grande-distribuzione-siiq/annual-reports/)
+- Immobiliare Grande Distribuzione SIIQ S.p.A. publie ses ... : Feb 26, 2026 · Immobiliare Grande Distribuzione SIIQ S.p.A. a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre... (https://www.zonebourse.com/actualite-bourse/immobiliare-grande-distribuzione-siiq-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-ce7e5cd3da8ef022)

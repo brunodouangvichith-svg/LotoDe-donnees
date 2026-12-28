@@ -1,6 +1,6 @@
 # Akwel SA (AKW.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 8,086
 - Devise : EUR
-- Capitalisation : 167,228,432
-- PER (12 mois) : 12.6
-- PER (prévu) : 10.0
-- Cours / valeur comptable : 0.27235
+- Capitalisation : 169,351,968
+- PER (12 mois) : 12.76
+- PER (prévu) : 10.126985
+- Cours / valeur comptable : 0.27580842
 - Marge nette : 1.6%
 - Marge opérationnelle : 4.1%
 - ROE : 2.2%
@@ -64,22 +64,22 @@ Prochaine publication de résultats : 2027-04-01
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de AKWEL : Le code ISIN de AKWEL (numéro mondial de société cotée) est FR0000053027. AKWEL appartient au secteur d’activité Véhicules et pièces. 
-- Akwel: Chiffre d'affaires neuf mois en baisse de -17,4 % (Euronext:AKW)  6ix : November 5, 2026 - AKWEL (FR0000053027, AKW, éligible PEA), équipementier-systémier pour l'industrie automobile et poids lourd, spécialiste du… 
-- Akwel : cours de l'action et cotation en bourse en direct  ABC Bourse : September 16, 2026 - Ses concurrents comprennent notamment TI Fluid Systems, Hutchinson, Sanoh, ContiTech, Cooper Standard et Plastic Omnium, selon les lignes de produits et les marchés. 
-- Akwel — Wikipédia : October 13, 2026 - Le groupe AKWEL conçoit, fabrique et vend des composants, sous-ensembles ou fonctions complètes pour le marché automobile. 
+- Top AKWEL Alternatives, Competitors - CB Insights : AKWEL 's alternatives and competitors See how AKWEL compares to similar products. AKWEL 's top competitors include Valmet Automotive, Imperial Auto, and Flexitech. (https://www.cbinsights.com/company/akwel/alternatives-competitors)
+- AKWEL : Comparaison Sectorielle (Moteurs et systèmes d ... : Comparaison sectorielle AKWEL Moteurs et systèmes d'autopropulsion (Consommation cyclique) - Performances sectorielles AKW:EPA (https://www.zonebourse.com/cours/action/AKWEL-5052/secteur-consensus/)
+- Akwel SA, AKW:PAR profile - FT.com - Financial Times : 4 days ago · Akwel SA (AKW:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AKW:PAR)
+- AKWEL: Actionnaires Dirigeants et Profil Société  AKW ... : 4 days ago · AKWEL: Présentation de la société AKWEL, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes boursiers ... (https://www.zonebourse.com/cours/action/AKWEL-5052/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Akwel : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Akwel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/akwel-FR0000053027-comptes.html)
-- RAPPORT ANNUEL - AKWEL : Celui-ci revient à un niveau proche de celui de l’année 2019, dernier exercice avant la crise sanitaire et la chute du marché mondial. À périmètre et taux de change constants, la hausse du chiffre d’affaires annuel est de +9,6 %. (https://akwel-automotive.com/wp-content/uploads/2024/04/AKWEL_Rapport_annuel_2023.pdf)
-- Société AKWEL SA : Chiffre d'affaires, statuts, extrait d ... : AKWEL SA à CHAMPFROMIER (01410) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/akwel-sa-344844998)
-- AKWEL ENREGISTRE UN RÉSULTAT NET DE 16,2 M€ EN 2025 : Le Groupe AKWEL a réalisé en 2025 un chiffre d'affaires consolidé de 938,3 M€, en retrait de -5,1 % et de -4,1 % à périmètre et taux de change constants. Cette baisse d'activité enregistrée est comparable en EMEA (-5,4 %), sur le continent américain  (https://akwel-automotive.com/wp-content/uploads/2026/04/2026-04-02_AKWEL_Resultats-2025_FR.pdf)
+- Akwel : comptes, chiffre d'affaires, résultat net et bilan : 14 hours ago · Retrouvez les comptes consolidés IFRS d'Akwel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/akwel-FR0000053027-comptes.html)
+- RAPPORT ANNUEL - AKWEL : Le chiffre d’affaires, les résultats et la situation financière du Groupe peuvent être affectés par l’échec commercial d’un modèle et/ou par le fait que le Groupe ne soit pas retenu sur une nouvelle génération de modèle. (https://akwel-automotive.com/wp-content/uploads/2024/04/AKWEL_Rapport_annuel_2023.pdf)
+- AKWEL ENREGISTRE UN RÉSULTAT NET DE 16,2 M€ EN 2025 : AKWEL (FR0000053027, AKW, éligible PEA), équipementier-systémier pour l'industrie automobile et poids lourd, spécialiste du management des fluides, des mécanismes et des pièces de structure des véhicules électriques, annonce ses résultats annuels 202 (https://akwel-automotive.com/wp-content/uploads/2026/04/2026-04-02_AKWEL_Resultats-2025_FR.pdf)
+- Résultats entreprise AKWEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de AKWEL AKW Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPAKW/)

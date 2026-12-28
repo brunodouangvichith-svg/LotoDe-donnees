@@ -1,6 +1,6 @@
 # Geox S.p.A. (GEO.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 2,011
 - Devise : EUR
-- Capitalisation : 114,197,544
-- PER (prévu) : 27.944447
-- Cours / valeur comptable : 1.2149758
+- Capitalisation : 113,970,496
+- PER (prévu) : 27.88889
+- Cours / valeur comptable : 1.2125603
 - Marge nette : -2.7%
 - Marge opérationnelle : 2.6%
 - ROE : -19.6%
@@ -68,11 +68,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Geox SPA (EM) (GXSBY) Comparaison des Concurrents Déclarés ... : Nov 30, 2026 · Geox SPA (EM) (GXSBY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GXSBY/concurrents)
+- Geox SPA (GEO) Publicly Disclosed Competitors Comparison  ADVFN : Geox SPA (GEO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/GEO/competitors)
+- geox.com Competitors - Top Sites Like geox.com  Similarweb : Top 10 geox.com Competitors The Top 10 Sites Like geox.com in November 2026 are ranked by their affinity to geox.com in terms of keyword traffic, audience targeting, and market overlap (https://www.similarweb.com/website/geox.com/competitors/)
+- Concurrents de geox.com - Top sites comme geox.com  Similarweb : Téléchargez-le maintenant Les 10 concurrents geox.com les plus visités Les 10 sites les plus performants comme geox.com en novembre 2025 sont classés par leur affinité avec geox.com en termes de trafic de mots-clés, de ciblage d'audience et de chevau (https://www.similarweb.com/fr/website/geox.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Geox.biz : Jun 30, 2026 · Annual Information Documents Regulated Information Corporate transactions Investor Relations 2025/2026 Capital increase Presentations Industrial Plan Press Releases Financial Reports Events calendar Geox Stock Price Analyst Coverage IR (https://www.geox.biz/en/investor-relations/financial-reports/financial-reports.html)
 - ANNUAL REPORT 2025 - geox.biz : The applied research activity carried out by Geox in 2025 was aimed at identifying innovative solutions to improve products and manufacturing processes, through the study of the active breathing element of shoe soles and outwear garment, the developm (https://www.geox.biz/static/upload/ann/annual-report--2025.pdf)
+- Résultats entreprise GEOX, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de GEOX GEO MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGEO/)
 - Geox SpA (GEO.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Geox SpA (GEO.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/geo-mi/annual-report/)
-- GEO.IT  Geox S.p.A. Annual Income Statement - WSJGeox Investor Relations — Annual Reports & Filings ...GEO.IT  Geox S.p. : Geox S.p.A. annual income statement. View GEO.IT financial statements in full, including balance sheets and ratios. Dec 31, 2025 · Geox is a manufacturer of footwear and apparel renowned for its patented breathable and waterproof technologies. Invest (https://www.wsj.com/market-data/quotes/IT/XMIL/GEO/financials/annual/income-statement)

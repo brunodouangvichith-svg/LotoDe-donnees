@@ -1,6 +1,6 @@
 # Haulotte Group SA (PIG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,659
 - Devise : EUR
-- Capitalisation : 65,334,744
-- PER (prévu) : 8.5780525
-- Cours / valeur comptable : 0.46964246
+- Capitalisation : 64,746,144
+- PER (prévu) : 8.500773
+- Cours / valeur comptable : 0.46541145
 - Marge nette : -5.5%
 - Marge opérationnelle : 0.2%
 - ROE : -19.3%
@@ -62,22 +62,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Haulotte Group — Wikipédia : Pour accompagner son développement, l'entreprise entre sur le Second Marché de la Bourse de Paris en décembre 1998 et créée deux nouvelles usines qui viennent compléter les usines existantes de l'Horme et de Bassens. (https://fr.wikipedia.org/wiki/Haulotte_Group)
-- Les marques concurrente de HAULOTTE : HAULOTTE, créée en 1992 (France), a 2 marques sœurs et 1033 marques concurrentes. La marque HAULOTTE est détenue par Haulotte Group, société cotée à Paris. Le code ISIN de Haulotte Group (numéro mondial de société cotée) est FR0000066755. HAULOTTE ap (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-haulotte-20147937700-fr0000066755/marques-concurrentes/)
-- Haulotte Group Ord (PIG) Comparaison des Concurrents Déclarés ... : Haulotte Group Ord (PIG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/haulotte-PIG/concurrents)
-- Haulotte Group: Shareholders Board Members Managers and ... : Sep 24, 2009 · Haulotte Group is a global leader of people and material lifting equipment. The group designs, manufactures and markets a wide range of products: articulating booms, scissor lifts, lighweight self-propelled booms, telecopic booms, vert (https://www.marketscreener.com/quote/stock/HAULOTTE-GROUP-4684/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats Annuels 2025 - Haulotte Haulotte Group : Mar 10, 2026 · Perspectives: Malgré une visibilité qui reste limitée et un environnement global incertain, Haulotte devrait être en mesure d’afficher une croissance de ses ventes pour 2026, dont l’ampleur dépendra en grande partie de la reprise du ma (https://www.haulotte.com/fr_FR/resultats-annuels-2025)
-- Chiffre d'Affaires Annuel 2025 - Haulotte Haulotte Group : Feb 10, 2026 · Durant cette période, Haulotte a réalisé un chiffre d’affaires de 128 M€ sur l’ensemble de ses activités, soit une hausse de +6% par rapport au 4ème trimestre 2024, tiré par une zone Europe plus dynamique que l’année précédente. (https://www.haulotte.com/fr_FR/chiffre-d-affaires-annuel-2025)
-- Rapport annuel 2025 - Rapports annuels Haulotte : 2025 FORMAT ESEF Comptes consolidés Présentation groupe Comptes sociaux Rapport de gestion état de durabilité (https://annual-report.haulotte.com/)
-- Comptes et résultats Haulotte Group : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Haulotte Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/haulotte-group-FR0000066755-comptes.html)
+- Résultats Annuels 2025 - Haulotte Haulotte Group : Mar 10, 2026 · Résultats Annuels 2025 - Haulotte Haulotte Group, fabricant de nacelles élévatrices et spécialiste du travail en hauteur. Découvrez toutes les actualités du groupe Haulotte en un clic. (https://www.haulotte.com/fr_FR/resultats-annuels-2025)
+- Présentation PowerPoint - haulotte.com : Dans ce contexte, Haulotte affiche un résultat opérationnel courant (avant gains et pertes de change) à -6 M€, soit une marge opérationnelle courante de -1,1% du chiffre d’affaires, en baisse de -49 M€ par rapport à 2024, impacté par des effets mix e (https://www.haulotte.com/media/uploads/financialDocuments/69b04f6d392bf2026-03-10-FY25-Resultats-Annuels-FR.pdf)
+- Rapport annuel 2025 - Rapports annuels Haulotte : Rapport annuel 2025 FORMAT ESEF Comptes consolidés Présentation groupe Comptes sociaux Rapport de gestion état de durabilité (https://annual-report.haulotte.com/)
+- Comptes et résultats Haulotte Group : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Haulotte Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/haulotte-group-FR0000066755-comptes.html)

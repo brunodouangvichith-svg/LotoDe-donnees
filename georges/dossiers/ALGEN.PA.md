@@ -1,6 +1,6 @@
 # genOway Société anonyme (ALGEN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Biotechnology
 - Pays : France
 - Devise : EUR
-- Capitalisation : 21,715,816
-- PER (prévu) : 11.733333
-- Cours / valeur comptable : 0.96069866
+- Capitalisation : 21,098,890
+- PER (prévu) : 11.4
+- Cours / valeur comptable : 0.9334061
 - Marge nette : -8.5%
 - Marge opérationnelle : -5.7%
 - ROE : -10.4%
@@ -65,14 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Société GENOWAY (422123125) : Chiffre d'affaires, statuts ... : Études techniques et recherches scientifiques; tests sur animaux à des fins de recherche scientifique ; services d'ingénierie génétique, plus particulièrement dans le domaine de la modification génétique d’animaux ; services scientifiques, à savoir a (https://www.pappers.fr/entreprise/genoway-422123125)
-- Investors - genOway : genOway SA (ALGEN) : Informations sur l'action, analyses, calendrier financier, communiqués financiers, rapports annuels, etc. (https://www.genoway.com/investors)
-- Action genOway  Cours ALGEN Bourse Euronext Paris - Zonebourse : 3 days ago · genOway: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action genOway  ALGEN  FR0004053510  Euronext Paris (https://www.zonebourse.com/cours/action/GENOWAY-50015/)
-- Concurrents de GENOWAY - FranceBiotechnologies : Concurrents potentiels de GENOWAY Découvrez les entreprises qui peuvent aussi proposer des prestations de Biologie moléculaire, similaires à GENOWAY. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle  (https://www.francebiotechnologies.fr/entreprise/genoway-lyon/concurrents)
+- Société GENOWAY (422123125) : Chiffre d'affaires, statuts ... : GENOWAY à LYON (69007) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/genoway-422123125)
+- Investisseurs - genoway.com : Nov 3, 2026 · genOway SA (ALGEN) : informations sur l'action, analyses, calendrier financier, communiqués financiers, rapports annuels, etc. (https://www.genoway.com/fr/investisseurs)
+- Action genOway  Cours ALGEN Bourse Euronext Paris - Zonebourse : 4 days ago · genOway: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action genOway  ALGEN  FR0004053510  Euronext Paris (https://www.zonebourse.com/cours/action/GENOWAY-50015/)
+- Société GENOWAY à LYON (69007). Chiffre d'affaires, extrait ... : Jul 3, 2017 · GENOWAY à LYON (69007). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 422123125 (https://www.societe.com/societe/genoway-422123125.html)
 
 ## Recherche web : résultats et perspectives
 
-- Investors - genOway : Le 26 mars 2024, genOway a publié ses résultats annuels 2023 arrêtés par le Conseil d’administration du 25 mars 2024. Croissance du chiffre d'affaires de +18 %, dont +37 % sur les Modèles catalogue (https://www.genoway.com/investors)
-- Comptes et résultats Genoway : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Genoway : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/genoway-FR0004053510-comptes.html)
-- Investisseurs - genoway.com : Nov 3, 2026 · genOway SA (ALGEN) : informations sur l'action, analyses, calendrier financier, communiqués financiers, rapports annuels, etc. (https://www.genoway.com/fr/investisseurs)
-- Société GENOWAY (422123125) : Chiffre d'affaires, statuts ... : Compte tenu de cette affectation, les capitaux propres de la Société s’élèvent à la somme de 24.974.236 euros. (https://www.pappers.fr/entreprise/genoway-422123125)
+- recherche indisponible (No results found.)
