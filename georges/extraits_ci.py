@@ -1,8 +1,8 @@
 """Extraits économiques et stratégiques lus sur le site de chaque société (georges/sites.json). Sans IA : des phrases recopiées, choisies par mots-clés,
 avec leur adresse. Courtes citations seulement, jamais les pages entières. Écrit georges/extraits_sites.json.
 Usage : python extraits_ci.py [TICKER ...]   |   python extraits_ci.py --test"""
-import io, ipaddress, json, logging, os, re, socket, sys, time, urllib.request
-from concurrent.futures import ThreadPoolExecutor
+import hashlib, io, ipaddress, json, logging, os, re, socket, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as Depasse, as_completed
 from html import unescape
 from urllib.parse import urldefrag, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
@@ -14,7 +14,7 @@ BUDGET = float(os.environ.get("BUDGET_MIN", 150)) * 60  # au-delà, les valeurs 
 AGENT = "Mozilla/5.0 (compatible; Georges/1.0; lecture personnelle)"
 PAGES, PAR_PAGE = 6, 20000
 MOTS = [(r"strateg|strategy|strategie|ambition|plan-20", 5), (r"investor|investisseur|investitor|relazioni|relations", 4),
-        (r"results|resultat|annual|report|rapport|financial|financi", 3), (r"press|news|actualit|communique|media", 2),
+        (r"results|resultat|annual|report|rapport|financial|financi", 3), (r"press|news|actualit|communique|comunicati|nyhet|media", 5),
         (r"about|a-propos|group|groupe|company|societe|who-we-are|chi-siamo", 1)]
 
 
@@ -144,11 +144,49 @@ def extraits(pages):
             garde.append(x)
     return garde
 
+# faits nouveaux : le premier type qui correspond l'emporte
+NOUVEAUTES = {
+    "alerte": r"profit warning|avertissement sur r[ée]sultat|product recall|rappel de produit|lawsuit|litigation|contentieux|data breach|cyber ?attack",
+    "brevet": r"patents?\b|brevets?\b|brevett",
+    "contrat": r"(awarded|wins?|won|signs?|signed|secures?|secured|receives?|received).{0,60}(contract|order|tender|framework agreement)|contract (worth|valued)|new order|(remporte|d[ée]croche|signe).{0,60}(contrat|commande|march[ée])|commessa|aggiudica|kontrakt",
+    "autorisation": r"\bapprov(al|ed|es)\b|marketing authori[sz]ation|\bFDA\b|CE mark|homologation|autorisation de mise|certification|approvazione",
+    "produit": r"launch(es|ed)?\b|unveils?\b|introduces?\b|lance |d[ée]voile|lancia",
+    "acquisition_partenariat": r"acquir|acquisition|merger|partnership|joint venture|partenariat|rachat|acquisi[sz]ion|\bMoU\b",
+    "investissement": r"new (plant|factory|facility)|nouvelle usine|nuovo stabilimento|capacity expansion|invests? (€|in )",
+    "direction": r"appoint(s|ed|ment)|nomination|nomm[ée]|new (CEO|CFO|chair)|nomina",
+}
+
+def evenements(pages):
+    """[(type, phrase, adresse)] : titres et phrases qui annoncent un fait."""
+    vus, out = set(), []
+    for url, texte in pages:
+        for p in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý0-9])|\n", texte):
+            p, cle = p.strip(), empreinte(p)
+            if not 30 <= len(p) <= 280 or len(p.split()) < 5 or cle in vus or BRUIT.search(p):
+                continue
+            typ = next((t for t, motif in NOUVEAUTES.items() if re.search(motif, p, re.I)), None)
+            if typ:
+                vus.add(cle)
+                out.append((typ, p, url))
+    return out[:40]
+
+def empreinte(phrase):
+    return hashlib.sha1("".join(c for c in phrase.lower() if c.isalnum()).encode()).hexdigest()[:10]
+
+def fusionner(avant, pages, jour):
+    """Entrée d'une société. « Nouveau » = jamais vu à un passage précédent ; le premier passage sert de référence."""
+    ev, vus = evenements(pages), list(avant.get("vus", []))
+    neuf = [[t, p, u, jour] for t, p, u in ev if empreinte(p) not in vus] if "vus" in avant else []
+    limite = time.strftime("%Y-%m-%d", time.gmtime(time.mktime(time.strptime(jour, "%Y-%m-%d")) - 60 * 86400))
+    vus += [h for h in (empreinte(p) for _, p, _ in ev) if h not in vus]
+    return {"date": jour, "extraits": extraits(pages) or avant.get("extraits", []),
+            "nouveautes": neuf + [x for x in avant.get("nouveautes", []) if x[3] >= limite], "vus": vus[-300:]}
+
 def un(ticker, site, fin):
     if time.time() > fin:
         return ticker, None
     try:
-        return ticker, extraits(explorer(site))
+        return ticker, explorer(site)
     except Exception:
         return ticker, None
 
@@ -158,6 +196,11 @@ def test():
     e = extraits([("https://a.com/", t)])
     assert [x[0] for x in e] == ["objectifs"] and liens[0][0] == "https://a.com/strategy", e
     assert len(extraits([("u", "\n".join(f"Our strategy number {i} is to grow the business in every market." for i in range(9)))])) == 3
+    un_ = fusionner({}, [("u", "Company wins a major contract worth 5 million euros today.")], "2026-01-04")
+    assert un_["nouveautes"] == [] and len(un_["vus"]) == 1  # premier passage : référence
+    deux = fusionner(un_, [("u", "Company wins a major contract worth 5 million euros today.\nCompany files a new patent for its sensor technology.")], "2026-01-11")
+    assert [(x[0], x[3]) for x in deux["nouveautes"]] == [("brevet", "2026-01-11")], deux["nouveautes"]
+    assert fusionner(deux, [], "2026-06-01")["nouveautes"] == []  # plus de 60 jours
     print("ok")
 
 if __name__ == "__main__":
@@ -169,11 +212,17 @@ if __name__ == "__main__":
     except (OSError, ValueError, KeyError): avant = {}
     # shortcut: tout est relu chaque semaine et le fichier réécrit ; découper par place si l'historique git pèse trop
     jour, fin, lus = time.strftime("%Y-%m-%d"), time.time() + BUDGET, 0
-    with ThreadPoolExecutor(8) as ex:
-        for t, e in ex.map(lambda t: un(t, sites[t], fin), liste):
-            if e:  # un site muet ou en panne garde les extraits de la semaine précédente
-                avant[t], lus = {"date": jour, "extraits": e}, lus + 1
+    ex = ThreadPoolExecutor(8)
+    futurs = [ex.submit(un, t, sites[t], fin) for t in liste]
+    try:
+        for f in as_completed(futurs, timeout=BUDGET + 120):
+            t, pages = f.result()
+            if pages:  # un site muet ou en panne garde ce qu'il avait
+                avant[t], lus = fusionner(avant.get(t, {}), pages, jour), lus + 1
+    except Depasse:
+        print("temps épuisé : des sites trop lents sont abandonnés")
     if not lus:
-        sys.exit("aucun extrait : fichier inchangé")
+        print("aucun extrait : fichier inchangé"); sys.stdout.flush(); os._exit(1)
     json.dump({"date": jour, "societes": dict(sorted((t, v) for t, v in avant.items() if t in sites))}, open(SORTIE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(f"{lus} sociétés lues sur {len(liste)}, {sum(len(v['extraits']) for v in avant.values())} extraits au total")
+    print(f"{lus} sociétés lues sur {len(liste)}, {sum(len(v['extraits']) for v in avant.values())} extraits, {sum(len(v.get('nouveautes', [])) for v in avant.values())} nouveautés")
+    sys.stdout.flush(); os._exit(0)  # ne pas attendre un site qui ne répond jamais
