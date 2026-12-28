@@ -1,6 +1,6 @@
 # Cairo Communication S.p.A. (CAI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,652
 - Devise : EUR
-- Capitalisation : 270,354,208
-- PER (12 mois) : 9.0
-- PER (prévu) : 9.051047
-- Cours / valeur comptable : 0.48680222
+- Capitalisation : 269,152,640
+- PER (12 mois) : 8.96
+- PER (prévu) : 9.01082
+- Cours / valeur comptable : 0.48463866
 - Marge nette : 2.9%
 - Marge opérationnelle : 8.2%
 - ROE : 5.6%
@@ -68,22 +68,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Cairo Communication S.p.A.: Shareholders Board Members Managers and Company Profile  IT0004329733  MarketScreener : Cairo Communication SpA is an Italy based company operating in the media, publishing, television, and advertising industries. 
-- Cairo Communication - 4341 Competitors and Alternatives - Tracxn : February 12, 2024 - Cairo Communication ranks 150th among 4924 competitors. Competitors include Primedia Group, Omnicom Group and Screenvision Media 
-- Cairo Communication SpA Fundamental Company Report Including Financial, SWOT, Competitors and Industry Analysis : This provides our Clients with a clear understanding of Cairo Communication SpA position in the Media Industry. 
-- Cairo Communication - 2026 Company Profile, Team & Competitors - Tracxn : September 1, 2026 - Its top competitors include companies like Sandbox, Entravision Communications and AutoWeb. 
+- Cairo Communication - Wikipedia : In 2016 Cairo Communication acquired RCS MediaGroup by offering to buy the shares from the public market, which was more favor than the offer from the rival consortium. (https://en.wikipedia.org/wiki/Cairo_Communication)
+- Comunicati Stampa Investor Relations  cairocommunication.it : Mar 31, 2026 · For the storage and filing of Regulated Disclosures, Cairo Communication S.p.A. uses the centralized storage mechanism eMarket STORAGE (www.emarketstorage.com) run by Spafid Connect Spa headquartered in Milan, Foro Buonaparte 10. (https://www.cairocommunication.it/en/comunicati-stampa-investor)
+- Cairo Communication S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Cairo Communication S.p.A. Edition grand public - Autres (Consommation cyclique) - Performances sectorielles CAIm: (https://www.zonebourse.com/cours/action/CAIRO-COMMUNICATION-S-P-A-111965330/secteur-valorisation/)
+- Cairo Communication SpA (CAI) Capitalisation - Investing.com : Le Capitalisation actuel de Cairo Communication SpA est de 291,7 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de CAI à ses concurrents. (https://fr.investing.com/pro/BIT:CAI/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Cairo Communication SpA (CAI.MI) Annual Report : Nov 20, 2026 · Cairo Communication SpA (CAI.MI) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/cai-mi/annual-report/)
-- Données financières Cairo Communication S.p.A. (CAI.MI) : Consultez les données financières de Cairo Communication S.p.A. (CAI.MI) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/cai-cairo-communication/finances)
 - Résultats entreprise CAIRO COMMUNICAT, chiffre d'affaires (CA ... : Consultez les données financières de CAIRO COMMUNICAT CAI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gCAI/)
 - CAI.IT  Cairo Communication S.p.A. Financial Statements - WSJ : Cairo Communication S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CAI.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/CAI/financials)
+- Cairo Communication (CAI.MI) - Revenus (Chiffre d'Affaires) : Les revenus sont le montant total qu'une entreprise génère par la vente de biens ou de services. Contrairement aux bénéfices, aucune dépense n'est soustraite. Ces chiffres proviennent des rapports annuels et intermédiaires de Cairo Communication. (https://companiesmarketcap.com/fr/cairo-communication/revenu/)

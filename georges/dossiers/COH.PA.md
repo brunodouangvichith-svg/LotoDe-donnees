@@ -1,6 +1,6 @@
 # Coheris SA (COH.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 65
 - Devise : EUR
-- Capitalisation : 43,551,504
-- PER (12 mois) : 15.958333
-- PER (prévu) : 31.916666
-- Cours / valeur comptable : 1.7625401
+- Capitalisation : 43,665,216
+- PER (12 mois) : 16.0
+- PER (prévu) : 32.0
+- Cours / valeur comptable : 1.767142
 - Marge nette : 17.9%
 - Marge opérationnelle : 17.3%
 - ROE : 12.9%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Coheris SA, COH:PAR profile - FT.com - Financial Times : 2 days ago · Coheris SA (COH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=COH:PAR)
 - Meilleures alternatives et concurrents de 10 Coheris CRM ... - G2 : Trouvez des applications gratuites et payantes de premier plan similaires à Coheris CRM Suite pour vos besoins en Logiciel CRM. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/coheris-crm-suite/competitors/alternatives)
-- Coherent Corp. (COHR) Stock Competitors & Similar Stocks ...Coheris SA, COH:PAR forecasts - FT.com - Financial TimesCohe : Coherent Corp. (COHR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Coheris SA (COH:PAR) forecasts: consensus recommendations, research reports, (https://seekingalpha.com/symbol/COHR/peers/comparison)
-- Coheris SA, COH:PAR forecasts - FT.com - Financial Times : 4 days ago · Coheris SA (COH:PAR) forecasts: consensus recommendations, research reports, share price forecasts, dividends, and earning history and estimates. (https://markets.ft.com/data/equities/tearsheet/forecasts?s=COH:PAR)
+- Coheris SA, COH:PAR profile - FT.com - Financial Times : 15 hours ago · Coheris SA (COH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=COH:PAR)
+- Coheris : secteur d’activité, comparables et performances ...COHERIS Cours Action COH, Cotation Bourse ... - BoursoramaC : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/COHp)
+- COHERIS Cours Action COH, Cotation Bourse ... - BoursoramaCoheris SA : CRM, Relation Client et Expérience ClientCoheris  : Le cours de l'action COHERIS COH en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières Editeur de référence de solutions CRM et Analytics, Coheris place  (https://www.boursorama.com/cours/1rPCOH/)
 
 ## Recherche web : résultats et perspectives
 
 - Coheris : RÉSULTATS ANNUELS 2025 : Apr 29, 2026 · En 2025, COHERIS enregistre un chiffre d’affaires business 1 de 14,4 M€, en croissance de +6,9% par rapport à 2024, bénéficiant d’un second semestre en progression de +7,2%, après un premier semestre en hausse de 6,5%. (https://corporate.coheris.com/societe/communiques-financiers/coheris-resultats-annuels-2025/)
 - Coheris (Suresnes) : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Coheris est-elle rentable ? En 2025, Coheris a dégagé un bénéfice de 3,37 M€, soit 20,7 % de son chiffre d'affaires. 9 de ses 12 exercices connus depuis 2014 ont été bénéficiaires. (https://www.lescomptes.com/entreprise/coheris-399467927)
-- Comptes et résultats Coheris : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Coheris : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/coheris-FR0004031763-comptes.html)
+- Comptes et résultats Coheris : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Coheris : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/coheris-FR0004031763-comptes.html)
 - Coheris Annual Report 2025 - financialfilings.com : Jun 1, 2026 · En 2025, COHERIS enregistre un chiffre d’affaires business de 14,4 M€, en croissance de 6,9% par rapport à 2024, bénéficiant d’un second semestre en progression de 7.2%, après un premier semestre en hausse de 6.5%. (https://financialfilings.com/filings/coheris/annual-report/2026/47922252/)

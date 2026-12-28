@@ -1,6 +1,6 @@
 # Watera (ALWTR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -73,7 +73,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Watera : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Watera : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/osmosun-FR001400IUV6-comptes.html)
+- Comptes et résultats Watera : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Watera : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/osmosun-FR001400IUV6-comptes.html)
 - WATERA - Résultats annuels 2025 - 30/04/2026 - 18H30 ... : Apr 30, 2026 · Le chiffre d'affaires ressort à 1,8 M€ en 2025 (contre 1,9 M€ en 2024), porté notamment par les contrats de grande capacité signés en 2022 et 2023, notamment aux Caraïbes et en Afrique. (https://www.actusnews.com/en/watera/pr/2026/04/30/resultats-annuels-2025)
 - WATERA Société - Pappers : Les avances remboursables et/ou conditionnées obtenues au cours de l'exercice et des exercices antérieurs (ADEME-Coface/BPI) sont remboursables selon des conditions particulières notamment de chiffre d'affaires réalisé par la Société dans certaines z (https://www.pappers.fr/entreprise/watera-800480683/comptes/WATERA+-+Comptes+sociaux+2025+03-07-2026.pdf)
-- Résultats annuels 2026 - orica.com : Résultats annuels 2026 Postes performants Orica pour la croissance future Résultats financiers de l'exercice 2026 Suite de rapports annuels (https://www.orica.com/frca/investors/annual-results-2026)
+- Watera (FR001400IUV6): price, analysis, analyst consensus and ... : Dec 18, 2026 · Cette page centralise les principales données de marché et financières de Watera : le cours de Bourse, la variation, la valorisation, le calendrier financier, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/en/stocks/osmosun-FR001400IUV6.html)

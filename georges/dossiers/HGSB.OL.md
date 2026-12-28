@@ -1,6 +1,6 @@
 # Haugesund Sparebank (HGSB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 88
 - Devise : NOK
-- Capitalisation : 823,907,392
-- PER (12 mois) : 4.7883973
-- PER (prévu) : 15.389599
-- Cours / valeur comptable : 0.30087623
+- Capitalisation : 796,587,328
+- PER (12 mois) : 4.629618
+- PER (prévu) : 14.879293
+- Cours / valeur comptable : 0.29089946
 - Marge nette : 40.1%
 - Marge opérationnelle : 48.3%
 - ROE : 7.1%
@@ -59,11 +59,11 @@ Ratios calculés :
 - Top Haugesund Sparebank Alternatives, Competitors - CB Insights : Haugesund Sparebank 's top competitors include Spar Nord, Flekkefjord Sparebank, and Sparebanken More. Spar Nord offers a range of personal banking services and financial products. The bank provides home financing solutions, digital banking tools, an (https://www.cbinsights.com/company/haugesund-sparebank/alternatives-competitors)
 - Haugesund Sparebank : Performances sectorielles - Banques ... : Comparaison sectorielle Haugesund Sparebank Banques commerciales (Services Financiers) - Performances sectorielles HGSB: (https://www.zonebourse.com/cours/action/HAUGESUND-SPAREBANK-172239629/secteur/)
 - Haugesund Sparebank : Comparaison Sectorielle de la ... : Comparaison sectorielle Haugesund Sparebank Banques commerciales (Services Financiers) - Performances sectorielles Y7I:FRA (https://www.zonebourse.com/cours/action/HAUGESUND-SPAREBANK-194611594/secteur-valorisation/)
-- Haugesund Sparebank (HGSB) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Haugesund Sparebank car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:HGSB/explorer/marketcap)
+- Haugesund Sparebank: Sectoral Comparison of Valuation ... : Sector comparison Haugesund Sparebank Commercial Banks (Financials) - Sector performance Y7I:FRA (https://www.marketscreener.com/quote/stock/HAUGESUND-SPAREBANK-194676259/sector-valuation/)
 
 ## Recherche web : résultats et perspectives
 
-- Haugesund Sparebank 2026 filings — annual reports ... : All 238 regulatory filings released by Haugesund Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/haugesund-spb/2026/)
+- Haugesund Sparebank 2026 filings: annual reports ... : All 246 regulatory filings released by Haugesund Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/haugesund-spb/2026/)
 - Haugesund Sparebank 2025 filings — annual reports ... : All 124 regulatory filings released by Haugesund Sparebank in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/haugesund-spb/2025/)
-- Haugesund Sparebank (OSL:HGSB) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Haugesund Sparebank (OSL:HGSB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HGSB/revenue/)
-- Haugesund Sparebank - Org.nr. 837 895 502 - Haugesund - Se ... : Se selskapsinformasjon for Haugesund Sparebank. Oversikt med kontaktinfo, regnskapstall, ledelse, styre, eiere og kunngjøringer. (https://www.proff.no/selskap/haugesund-sparebank/haugesund/banker/IDUV0B207ZD)
+- Haugesund Sparebank kvartalsrapport : Haugesund Sparebank (Banken) er en selvstendig sparebank lokalisert i Rogaland og Vestland, med hovedkontor i Haugesund. Bankens forretningsadresse er Smedasundet 77 c, 5528 Haugesund. (https://www.haugesund-sparebank.no/-/media/banker/haugesund-sparebank/dokumenter/Investorinformasjon/Ars--og-kvartalsrapporter/Kvartalsrapporter/2026-Kvartalsrapporter/Haugesund-Sparebank-Kvartalsrapport_Q3_2026.pdf)
+- Haugesund Sparebank (OSL:HGSB) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Haugesund Sparebank (OSL:HGSB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HGSB/revenue/)

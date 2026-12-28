@@ -1,6 +1,6 @@
 # TF1 SA (TFI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,036
 - Devise : EUR
-- Capitalisation : 1,409,623,552
-- PER (12 mois) : 13.947917
-- PER (prévu) : 15.084604
-- Cours / valeur comptable : 0.7047369
+- Capitalisation : 1,399,096,064
+- PER (12 mois) : 13.84375
+- PER (prévu) : 14.971949
+- Cours / valeur comptable : 0.6994737
 - Marge nette : 4.7%
 - Marge opérationnelle : 7.7%
 - ROE : 5.4%
@@ -69,19 +69,22 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Television Francaise TF1 (TFI) Comparaison des Concurrents ... : Television Francaise TF1 (TFI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/television-francaise-tf1-TFI/concurrents)
 - Analyse & Aperçu des parts de marché de Groupe TF1  Similarweb : Voir les performances de Groupe TF1 en mai 2024, analyser l'état des actions et la situation financière de Groupe TF1, découvrir les principaux concurrents de Groupe TF1, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-tf1.fr/)
-- Concurrents de tf1.fr - Top sites comme tf1.fr  Similarweb : m6.fr se classe au quatrième rang des sites les plus similaires à tf1.fr et canalplus.com occupe la cinquième place en novembre 2026. Les cinq autres concurrents du top 10 sont tf1info.fr, youtube.com, primevideo.com, netflix.com et bfmtv.com. (https://www.similarweb.com/fr/website/tf1.fr/competitors/)
-- TF1 : analyse, chiffres clés et valorisation : 2 days ago · TF1 : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900.html)
+- Concurrents de tf1.fr - Top sites comme tf1.fr  Similarweb : Les 10 sites les plus performants comme tf1.fr en novembre 2026 sont classés par leur affinité avec tf1.fr en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/tf1.fr/competitors/)
+- TF1 : secteur d’activité, comparables et performances ...TF1 : analyse, chiffres clés et valorisationRésultats & Publica : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 4 days ago · TF1 : analyse de l'action, chiffres clés (chiff (https://www.abcbourse.com/marches/secteur/TFIp)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats & Publications  Investisseurs - Groupe TF1 : Jul 24, 2026 · Vous trouverez dans cette rubrique nos documents liés à nos résultats financiers : nos communiqués, présentations et rapports financiers, nos présentations investisseurs, nos documents d'enregistrement universels. (https://groupe-tf1.fr/fr/investisseurs/resultat-et-publication)
+- Rapport financiers  Groupe TF1 : actualités, communiqués ... : Groupe TF1 - Communiqués, actualité financière, résultats, rapports, documents de référence, informations réglementées, chiffres clés, capital, assemblée générale (https://groupe-tf1.fr/fr/investisseurs/resultats-et-publications/rapports-annuels)
+- Comptes et résultats TF1 : chiffre d'affaires, résultat net ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de TF1 : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/tf1-FR0000054900-comptes.html)
+- CP TF1 Résultats FY 2025 - Groupe Bouygues : Le chiffre d’affaires de Studio TF1 s’établit à 376 millions d’euros, en progression de 9,2%, portée notamment par la contribution de Johnson Production Group (JPG). (https://www.bouygues.com/app/uploads/2026/02/cp-tf1-resultats-fy25.pdf)

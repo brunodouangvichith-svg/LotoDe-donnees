@@ -1,14 +1,14 @@
 # Crypto Blockchain Industries SA (CBSAB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Devise : EUR
-- PER (12 mois) : 0.0039001561
-- Cours / valeur comptable : 0.00022816464
-- Plus haut 52 sem. : 0.0025
-- Plus bas 52 sem. : 0.0025
+- PER (12 mois) : 0.0046801874
+- Cours / valeur comptable : 0.00027379757
+- Plus haut 52 sem. : 0.003
+- Plus bas 52 sem. : 0.003
 
 ## États financiers (4 derniers exercices)
 
@@ -51,13 +51,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - CRYPTO BLOCKCHAIN INDUSTRIES Cours Action ALCBI, Cotation ... : Le cours de l'action CRYPTO BLOCKCHAIN INDUSTRIES ALCBI en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et ... (https://www.boursorama.com/cours/1rPALCBI/)
-- Crypto Blockchain Industries  CBI  Blockchain Investment : Through a 10-year partnership with Blockware Solutions, CBI mines Bitcoin at below-market cost, generating sustainable yield to fuel its blockchain initiatives. (https://www.cbicorp.io/)
 - Secteur Crypto-Blockchain Industries, SA - Zonebourse.com : Comparaison sectorielle Crypto-Blockchain Industries, SA Blockchain & Cryptomonnaies - Autres (Technologie) - Performances sectorielles ALCBI:EPA (https://www.zonebourse.com/cours/action/CRYPTO-BLOCKCHAIN-INDUSTR-128580684/secteur/)
 - Cours Crypto-Blockchain Industries, SA - Zonebourse.com : Feb 20, 2026 · Crypto-Blockchain Industries, SA (CBI) vise à constituer un vaste portefeuille de bitcoins et d'autres actifs numériques par le biais d'acquisitions, de la création de jetons et du minage. (https://www.zonebourse.com/cours/action/CRYPTO-BLOCKCHAIN-INDUSTR-128580684/)
+- Crypto Blockchain Industries  CBI  Blockchain Investment : Through a 10-year partnership with Blockware Solutions, CBI mines Bitcoin at below-market cost, generating sustainable yield to fuel its blockchain initiatives. (https://www.cbicorp.io/)
 
 ## Recherche web : résultats et perspectives
 
 - Crypto Blockchain Industries : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Crypto Blockchain Industries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cbi-FR0014007LW0-comptes.html)
-- 7DO0 - Crypto Blockchain Industries SA Financials  Morningstar : 1 day ago · Review quarterly and annual revenue, net income, and cash flow for Crypto Blockchain Industries SA (7DO0:XDUS) stock through the last fiscal year. (https://www.morningstar.com/stocks/xdus/7do0/financials)
+- 7DO0 - Crypto Blockchain Industries SA Financials  Morningstar : 3 days ago · Review quarterly and annual revenue, net income, and cash flow for Crypto Blockchain Industries SA (7DO0:XDUS) stock through the last fiscal year. (https://www.morningstar.com/stocks/xdus/7do0/financials)
 - Société CBI CRYPTO BLOCKCHAIN INDUSTRIES : Chiffre d'affaires ... : Fourniture d’accès à des systèmes en ligne électroniques sécurisés proposant une technologie permettant aux utilisateurs d'exploiter, gagner, acheter, recevoir par d'autres moyens, stocker et transférer des jetons, monnaies, cryptomonnaies et autres  (https://www.pappers.fr/entreprise/cbi-crypto-blockchain-industries-894283126)
 - Résultats Financiers Annuels 2025-2026  CBI : Résultats Financiers Annuels 2025-2026. Download. Previous. Next. Privacy Policy. contact@cbicorp.io. 38 rue de Berri. 75008 Paris, France. Copyright @2026 Crypto Blockchain Industries, SA. Follow us : bottom of page. (https://www.cbicorp.io/elements/résultats-financiers-annuels-2025-2026)

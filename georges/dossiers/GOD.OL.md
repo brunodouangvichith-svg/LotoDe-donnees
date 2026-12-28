@@ -1,6 +1,6 @@
 # Goodtech ASA (GOD.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 318
 - Devise : NOK
-- Capitalisation : 537,257,920
-- PER (12 mois) : 14.435483
-- PER (prévu) : 11.854304
-- Cours / valeur comptable : 1.8349564
+- Capitalisation : 546,262,272
+- PER (12 mois) : 14.67742
+- PER (prévu) : 12.05298
+- Cours / valeur comptable : 1.8657099
 - Marge nette : 5.3%
 - Marge opérationnelle : 6.7%
 - ROE : 13.2%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.541
 - Rendement du dividende (%) : 2.79
 - Bêta : 0.373
-- Plus haut 52 sem. : 18.2
+- Plus haut 52 sem. : 18.6
 - Plus bas 52 sem. : 9.02
 
 ## Activité (Yahoo Finance)
@@ -67,22 +67,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Goodtech ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Goodtech ASA (0ELH). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/GOODTECH-ASA-5240596/finances-segments/)
 - Goodtech ASA : Comparaison Sectorielle (Machines et ... : Comparaison sectorielle Goodtech ASA Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles GOD: (https://www.zonebourse.com/cours/action/GOODTECH-ASA-1413157/secteur-consensus/)
-- Goodtech ASA Company Profile  OSLO, OSLO  Competitors ...Goodtech ASA (0ELH) Peers & Similar Stocks Comparison  ADVFNGoo : Find company research, competitor information, contact details & financial data for Goodtech ASA of OSLO, OSLO. Get the latest business insights from Dun & Bradstreet. Goodtech ASA (0ELH) key stats comparison - compare peers by metrics: valuation, gr (https://www.dnb.com/business-directory/company-profiles.goodtech_asa.f573d4ac3e5b67aee362ecb385a853f7.html)
-- Goodtech ASA (0ELH) Peers & Similar Stocks Comparison  ADVFN : Goodtech ASA (0ELH) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/0ELH/peers-comparison)
+- Goodtech ASA, GOD:OSL profile - FT.com - Financial Times : 5 days ago · Goodtech ASA (GOD:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=GOD:OSL)
+- Goodtech ASA: Valuation Ratios, Analysts' Forecasts ... : 4 days ago · Find analyst estimates regarding the valuation of Goodtech ASA. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/GOODTECH-ASA-1413157/valuation/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations  Goodtech : May 8, 2026 · Quarterly reports, annual reports and presentations from Goodtech ASA. (https://goodtech.no/investor/reports-and-presentations)
 - Investor relations  Goodtech : Learn about Goodtech ASA’s investor hub, financial results, stock data (GOD), AGM details, corporate governance, shareholder resources and finance calendar. (https://goodtech.no/investor)
-- Goodtech ASA (OSL:GOD) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Goodtech ASA (OSL:GOD) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/GOD/revenue/)
 - Goodtech Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Goodtech investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/goodtech/)
+- Goodtech ASA (OSL:GOD) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Goodtech ASA (OSL:GOD) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/GOD/revenue/)

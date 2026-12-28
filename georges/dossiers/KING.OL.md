@@ -1,6 +1,6 @@
 # The Kingfish Company N.V. (KING.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 125
 - Devise : NOK
-- Capitalisation : 662,815,232
-- PER (prévu) : -0.86558855
-- Cours / valeur comptable : 0.8933188
+- Capitalisation : 658,114,432
+- PER (prévu) : -0.8594496
+- Cours / valeur comptable : 0.88698316
 - Marge nette : -10.0%
 - Marge opérationnelle : -32.9%
 - ROE : -6.8%
@@ -66,13 +66,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - INVESTORS - The Kingfish Company : Deep in-house expertise enabling biological outperformance and cost leadership among land-based peers. Operating in the fundamentally strong Yellowtail Kingfish market with a first-mover position. On track to become profitable. High value species tha (https://thekingfishcompany.com/investors/)
-- Kingfish Company NV, KING:OSL profile - FT.com : 3 days ago · Kingfish Company NV is the Netherlands-based company which operates as a holding Company in the fish farming industry. The Company focuses on sustainable seafood production by utilizing... (https://markets.ft.com/data/equities/tearsheet/profile?s=KING:OSL)
-- The Kingfish Company N.V. (KING.OL) - Yahoo Finance : Find the latest The Kingfish Company N.V. (KING.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/KING.OL/?fr=sycsrp_catchall)
-- The Kingfish - 2026 Company Profile, Team, Funding ... - TracxnCompare Kingfish Zeeland BV (KING) vs. CompetitorsThe Kin : Feb 8, 2026 · Explore The Kingfish's in-depth company profile, including funding details, key investors, leadership, and competitors. Find Kingfish Zeeland BV Stock competitors. Compare other Stocks that are similar to KING in performance, different  (https://tracxn.com/d/companies/the-kingfish/__vfCa62b_aGURoYiW0WYjC8vvFqAZx-KDgVSBwBmPkHY)
+- Kingfish Company NV, KING:OSL profile - FT.com : 5 days ago · Kingfish Company NV is the Netherlands-based company which operates as a holding Company in the fish farming industry. The Company focuses on sustainable seafood production by utilizing... (https://markets.ft.com/data/equities/tearsheet/profile?s=KING:OSL)
+- The Kingfish - 2026 Company Profile, Team, Funding ... - TracxnThe Kingfish Company N.V. : Comparaison sectorielle par . : Feb 8, 2026 · Explore The Kingfish's in-depth company profile, including funding details, key investors, leadership, and competitors. Comparaison sectorielle The Kingfish Company N.V. Aquaculture (Consommation non cyclique) - Performances sectorielle (https://tracxn.com/d/companies/the-kingfish/__vfCa62b_aGURoYiW0WYjC8vvFqAZx-KDgVSBwBmPkHY)
+- The Kingfish Company N.V. : Comparaison sectorielle par ... : Comparaison sectorielle The Kingfish Company N.V. Aquaculture (Consommation non cyclique) - Performances sectorielles KING ME: (https://www.zonebourse.com/cours/action/THE-KINGFISH-COMPANY-N-V-115787329/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report - thekingfishcompany.com : The Kingfish Company continues to affirm its brand superiority in terms of quality, freshness, consistency, and reliability of supply. The sales and marketing organisation, strengthened in 2024, has played a key role in executing this strategy and ex (https://thekingfishcompany.com/wp-content/uploads/2026/07/Annual-Report-2025-The-Kingfish-Company-NV-Final-version.pdf)
 - The Kingfish Company 2026 filings — annual reports ... : All 83 regulatory filings released by The Kingfish Company in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/the-kingfish-company/2026/)
-- INVESTORS - The Kingfish Company : Deep in-house expertise enabling biological outperformance and cost leadership among land-based peers. Operating in the fundamentally strong Yellowtail Kingfish market with a first-mover position. On track to become profitable. High value species tha (https://thekingfishcompany.com/investors/)
+- Kingfish Company Nv (KING) Chiffre d'affaires - Investing.com : Dec 17, 2024 · La chiffre d'affaires de Kingfish Company Nv a augmenté au cours de chacun des 5 derniers exercices financiers de 49,196 millions en 2019 à 245,7 millions en 2023. (https://fr.investing.com/pro/OB:KING/explorer/total_rev)
 - The Kingfish Company (OSL:KING) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for The Kingfish Company N.V. (OSL:KING) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KING/revenue/)

@@ -1,6 +1,6 @@
 # Ramsay Générale de Santé SA (GDS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 40,597
 - Devise : EUR
-- Capitalisation : 313,422,720
-- PER (prévu) : -8.231884
-- Cours / valeur comptable : 0.2796927
+- Capitalisation : 306,801,120
+- PER (prévu) : -8.057971
+- Cours / valeur comptable : 0.2737837
 - Marge nette : -0.9%
 - Marge opérationnelle : 3.7%
 - ROE : -2.3%
@@ -64,11 +64,11 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
@@ -79,4 +79,7 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats et publications  Ramsay Santé : Résultats annuels à fin juin 2026. Croissance du chiffre d’affaires et discipline financière contribuent à l’amélioration de la rentabilité opérationnelle. (https://www.ramsaysante.fr/resultats-et-publications)
+- Résultats annuels à fin juin 2025 - ramsaysante.fr : Le chiffre d'affaires en France a progressé de 5,9%, incluant la contribution des 12 centres de soins primaires Cosem repris par Ramsay Santé en juin 2024, l'ouverture de 4 centres de santé mentale de jour et l'installation de 8 nouveaux équipements  (https://www.ramsaysante.fr/sites/default/files/pdf/RS+-+Résultats+définitfs+au+30.06.25.pdf)
+- Comptes et résultats Ramsay Santé : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Ramsay Santé : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ramsay-gen-sante-FR0000044471-comptes.html)
+- INCLUDING THE ANNUAL FINANCIAL REPORT - ramsayhealth.com : Ramsay Générale de Santé now holds 100% of the share capital of Capio AB and the latter was removed from the Stockholm Stock Exchange following the withdrawal procedure conducted under Swedish law. (https://www.ramsayhealth.com/globalassets/global/investor-centre/investor-centre-pdfs/gds2024_urd_en_bat_mel.pdf)

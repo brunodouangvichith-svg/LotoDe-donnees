@@ -1,6 +1,6 @@
 # Laurent-Perrier S.A. (LPE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 406
 - Devise : EUR
-- Capitalisation : 459,142,560
-- PER (12 mois) : 9.852217
-- PER (prévu) : 9.072434
-- Cours / valeur comptable : 0.68729115
+- Capitalisation : 451,107,552
+- PER (12 mois) : 9.679803
+- PER (prévu) : 8.913667
+- Cours / valeur comptable : 0.6752635
 - Marge nette : 15.4%
 - Marge opérationnelle : 23.5%
 - ROE : 7.2%
@@ -67,11 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- Laurent-Perrier - Wikipedia : With over 1,200 grape growers with supply contracts, Laurent-Perrier exports to more than 120 countries. Laurent-Perrier rose to become the world's third best selling champagne brand as of 2005, behind Moët et Chandon and Veuve Clicquot. (https://en.wikipedia.org/wiki/Laurent-Perrier)
 - Top Laurent perrier Competitors and Alternatives  Craft.co : Laurent perrier's main competitors include Pernod Ricard, Brown-Forman, Mey and Grover Zampa. Compare Laurent perrier to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/laurent-perrier/competitors)
+- Laurent Perrier (LPE) Publicly Disclosed Competitors ... - ADVFN : Laurent Perrier (LPE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/LPE/competitors)
 - Laurent Perrier (LPE) Comparaison des Concurrents Déclarés ... : Laurent Perrier (LPE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/laurent-perrier-LPE/concurrents)
-- Laurent-Perrier : secteur d’activité, comparables et ...Analyse comparative pour Laurent Perrier. Comparez la ...Laurent : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Comprenez rapidement comment les performances financières de (https://www.abcbourse.com/marches/secteur/LPEp)
-- Analyse comparative pour Laurent Perrier. Comparez la ... : Comprenez rapidement comment les performances financières de Laurent Perrier se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/ENXTPA:LPE/compare/ENXTPA:RCODB:MUTENXTPA:RIMTSE:SFCBIT:CPR)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Laurent-Perrier - Group annual report 2025-2026 : Download the PDF. Laurent-Perrier, a pioneer and innovator in Champagne, presents its 2025-2026 annual report. (https://rapportannuel.finance-groupelp.com/en/)
+- Site financier du Groupe Laurent-Perrier : Toute l'actualité, les communiqués financiers et le cours de l'action Laurent-Perrier. (https://www.finance-groupelp.com/)
+- Laurent-Perrier : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Laurent-Perrier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/laurent-perrier-FR0006864484-comptes.html)
+- Laurent-Perrier - Rapport annuel 2025-2026 du Groupe : Laurent-Perrier, pionnier et innovateur en Champagne, présente son rapport annuel 2025-2026. (https://rapportannuel.finance-groupelp.com/fr/)

@@ -1,6 +1,6 @@
 # Valneva SE (VLA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 674
 - Devise : EUR
-- Capitalisation : 440,440,608
-- PER (prévu) : 15.548391
-- Cours / valeur comptable : 6.8088236
+- Capitalisation : 440,147,424
+- PER (prévu) : 15.528242
+- Cours / valeur comptable : 6.8
 - Marge nette : -102.2%
 - Marge opérationnelle : -71.7%
 - ROE : -127.5%
@@ -76,14 +76,14 @@ Prochaine publication de résultats : 2027-03-17
 
 ## Recherche web : secteur et parts de marché
 
-- Valneva — Wikipédia : Valneva est une société franco-autrichienne spécialisée dans le développement, la production et la commercialisation de vaccins contre des maladies infectieuses. (https://fr.wikipedia.org/wiki/Valneva)
-- Valneva Se Competitors: Market Share & Financial Comparison ... : Dec 16, 2026 · Valneva Se's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Valneva Se (VALN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus ea (https://csimarket.com/stocks/VALN-Competitors)
 - Valneva SE (VLA) Comparaison des Concurrents Déclarés ... : Valneva SE (VLA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/valneva-VLA/concurrents)
-- Valneva SE (VALN) Stock Competitors & Similar Stocks ...Valneva SE : Comparaison Sectorielle (Recherche ...VALNEVA Cours : Valneva SE (VALN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 17:52 Pfizer Inc. et Valneva SE concluent une alliance stratégique pour le co-développement d (https://seekingalpha.com/symbol/VALN/peers/comparison)
+- Top Valneva (VALN) Competitors 2026  MarketBeat : 4 days ago · Is Valneva (NASDAQ:VALN) the best stock in the Biotechnology industry? Compare VALN to competitors like RXRX and KRSA with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/VALN/competitors-and-alternatives/)
+- Valneva SE (VALN) Stock Competitors & Similar Stocks ...Valneva : secteur d’activité, comparables et performances ...Val : Valneva SE (VALN) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de cha (https://seekingalpha.com/symbol/VALN/peers/comparison)
+- Valneva : secteur d’activité, comparables et performances ...Valneva SE, VLA:PAR profile - FT.com - Financial TimesQui p : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/VLAp)
 
 ## Recherche web : résultats et perspectives
 
-- Valneva publie ses résultats financiers audités et consolidés ... : Lyon (France), le 18 mars 2026 –Valneva SE (Nasdaq : VALN ; Euronext Paris : VLA), société spécialisée dans les vaccins, a publié aujourd’hui ses résultats financiers annuels audités et consolidés pour l’exercice clos au 31 décembre 2025, fait un poi (https://valneva.com/wp-content/uploads/2026/03/2026_03_18_FY_2025_Results_PR_FR.pdf)
 - Valneva Reports Full Year 2025 Audited Consolidated Financial ... : Mar 18, 2026 · Lyon (France), le 18 mars 2026 – Valneva SE (Nasdaq : VALN ; Euronext Paris : VLA), société spécialisée dans les vaccins, a publié aujourd’hui ses résultats financiers annuels audités et consolidés pour l’exercice clos au 31 décembre 2 (https://valneva.com/press-release/valneva-reports-full-year-2025-audited-consolidated-financial-results/?lang=fr)
-- Comptes et résultats Valneva : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Valneva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valneva-FR0004056851-comptes.html)
-- Valneva : résultats financiers 2025 et perspectives 2026 : Mar 18, 2026 · Les résultats financiers 2025 de Valneva font ressortir un chiffre d’affaires de 174,7 millions d’euros, une perte nette de 115,2 millions d’euros et une trésorerie de 109,7 millions d’euros. Ces comptes annuels audités révèlent les di (https://www.dualfinances.fr/valneva-resultats-financiers-2025/)
+- Comptes et résultats Valneva : chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Valneva : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valneva-FR0004056851-comptes.html)
+- Valneva : résultats financiers 2025 et perspectives 2026 : Mar 18, 2026 · Lors de la publication des résultats annuels 2025, Valneva prévoyait un chiffre d’affaires compris entre 155 et 170 millions d’euros pour 2026. Les objectifs communiqués le 24 novembre 2026 sont inférieurs aux prévisions initiales. (https://www.dualfinances.fr/valneva-resultats-financiers-2025/)
+- Valneva : chiffre d'affaires annuel de 174,7 millions d'euros : Feb 19, 2026 · Valneva commercialise actuellement trois vaccins du voyage. Les revenus de l'activité commerciale croissante de Valneva contribuent à l'avancement continu de son portefeuille de vaccins. (https://www.zonebourse.com/actualite-bourse/valneva-chiffre-d-affaires-annuel-de-174-7-millions-d-euros-ce7e5ddfdc81ff23)

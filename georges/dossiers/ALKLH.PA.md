@@ -1,6 +1,6 @@
 # Klea Holding SA (ALKLH.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 112
 - Devise : EUR
-- Capitalisation : 41,765,736
-- Cours / valeur comptable : 1.4967033
+- Capitalisation : 42,501,700
+- Cours / valeur comptable : 1.523077
 - Marge nette : 7.7%
 - Marge opérationnelle : 14.1%
 - ROE : 5.2%
@@ -65,14 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- Klea Holding SA, ALKLH:PAR profile - FT.com - Financial Times : 4 days ago · Klea Holding SA (ALKLH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALKLH:PAR)
 - Klea Holdings (ALKLH) Peers & Similar Stocks Comparison  ADVFN : Klea Holdings (ALKLH) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALKLH/peers-comparison)
-- Klea Holding SA, ALKLH:PAR profile - FT.com - Financial Times : 5 days ago · Klea Holding SA (ALKLH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALKLH:PAR)
-- Klea Holding (EPA:ALKLH) Company Profile & DescriptionKlea Holding: Actionnaires Dirigeants et Profil Société ...Klea (F : 2 days ago · Company profile for Klea Holding SA (EPA:ALKLH) with a description, list of executives, contact details and other key facts. 2 days ago · Fondé en 2007, Klea Holding est un groupe axé sur l'acquisition, le développement et la numérisatio (https://stockanalysis.com/quote/epa/ALKLH/company/)
-- Klea Holding: Actionnaires Dirigeants et Profil Société ... : 2 days ago · Fondé en 2007, Klea Holding est un groupe axé sur l'acquisition, le développement et la numérisation de sociétés dans divers secteurs afin de maximiser leur croissance et leur valeur. (https://www.zonebourse.com/cours/action/KLEA-HOLDING-8235236/societe/)
+- Klea Holding (EPA:ALKLH) Company Profile & DescriptionKLEA HOLDING (ex VISIOMED) Cours Action ALKLH, Cotation ...Klea Ho : 4 days ago · Company profile for Klea Holding SA (EPA:ALKLH) with a description, list of executives, contact details and other key facts. Le cours de l'action KLEA HOLDING (ex VISIOMED) ALKLH en temps réel sur Boursorama : historique de la cotation s (https://stockanalysis.com/quote/epa/ALKLH/company/)
+- KLEA HOLDING (ex VISIOMED) Cours Action ALKLH, Cotation ... : Le cours de l'action KLEA HOLDING (ex VISIOMED) ALKLH en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations ... (https://www.boursorama.com/cours/1rPALKLH/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers  KleaHolding : Apr 23, 2026 · Rapports financiers Klea Holding, un groupe international centré sur l’acquisition, le développement et la digitalisation d’entreprises de multiples secteurs, dans la perspective de maximiser leur croissance et leur valeur. (https://www.kleaholding.com/rapports-financiers/)
-- Comptes et résultats Klea : chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Klea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/klea-holding-FR0013481835-comptes.html)
+- Comptes et résultats Klea : chiffre d'affaires, résultat net ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Klea : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/klea-holding-FR0013481835-comptes.html)
 - Résultats entreprise KLEA HOLDING (ex VISIOMED), chiffre d ... : Consultez les données financières de KLEA HOLDING (ex VISIOMED) ALKLH Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALKLH/)
 - KLEA HOLDING : Klea Holding enregistre une croissance ... : Jan 19, 2026 · Après prise en compte des variations de change (dépréciation de l'AED face à l'EUR), le chiffre d'affaires annuel 2025 ressort à 22,1 M€ contre 17,3 M€ en 2024, soit une croissance de +28%. (https://www.boursorama.com/bourse/actualites/klea-holding-klea-holding-enregistre-une-croissance-rentable-de-34-de-son-chiffre-d-affaires-en-2025-a-taux-de-change-constants-b878590db806bbaedd681fc6e4dc886f)

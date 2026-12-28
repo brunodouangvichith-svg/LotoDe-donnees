@@ -1,6 +1,6 @@
 # Qrf Comm. VA (QRF.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 7
 - Devise : EUR
-- Capitalisation : 143,629,472
-- PER (12 mois) : 3.771331
-- PER (prévu) : 11.333333
-- Cours / valeur comptable : 0.69205236
+- Capitalisation : 142,979,568
+- PER (12 mois) : 3.754266
+- PER (prévu) : 11.282051
+- Cours / valeur comptable : 0.6889209
 - Marge nette : 163.3%
 - Marge opérationnelle : 69.4%
 - ROE : 19.5%
@@ -61,14 +61,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Qrf Comm. VA (ENXTBR:QRF) - Stock Analysis - Simply Wall StQrf Comm. VA (EBR:QRF) Market Cap & Net Worth - Stock Analysi : Qrf Comm. VA announces Annual dividend Qrf Comm. VA announced Annual dividend of EUR 0.4410 per share, ex-date on October 02, 2025 and record date on October 03, 2025. 2 days ago · Qrf Comm. VA has a market cap or net worth of €143.63 million as of D (https://simplywall.st/stocks/be/real-estate/ebr-qrf/qrf-comm-va-shares)
-- Qrf Comm. VA (EBR:QRF) Market Cap & Net Worth - Stock Analysis : 2 days ago · Qrf Comm. VA has a market cap or net worth of €143.63 million as of December 24, 2026. It is the 21,853rd most valuable company in the world and the 71st biggest in Belgium. Its market cap has increased by 82.34% in one year. (https://stockanalysis.com/quote/ebr/QRF/market-cap/)
-- Qrf Comm. VA (QRF) Stock Price & Live Chart  Saxo : Get the latest Qrf Comm. VA (QRF) live stock price, charts, key stats and analyst ratings. Trade QRF shares with Saxo. (https://www.home.saxo/markets/stocks/qrf-xbru)
-- Qrf Comm. VA (EBR:QRF) Stock Price, Chart & NewsQRF Cours Action QRF, Cotation Bourse Euronext Bruxelles ...Qrf NV (QRF. : Get the latest Qrf Comm. VA (EBR:QRF) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 18, 2013 · Le cours de l'action QRF QRF sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique (https://stockanalysis.com/quote/ebr/QRF/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
+- Qrf Comm. VA (EBR:QRF) Financials Overview - Stock Analysis : 6 days ago · Financials overview for Qrf Comm. VA (EBR:QRF) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/QRF/financials/)
+- Qrf Comm. VA (EBR:QRF) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Qrf Comm. VA (EBR:QRF) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/QRF/revenue/)
 - Comptes et résultats QRF : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de QRF : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/qrf-BE0974272040-comptes.html)
-- Qrf Comm. VA (EBR:QRF) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Qrf Comm. VA (EBR:QRF) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/QRF/financials/)
-- Qrf Comm. VA (QRF.BR) Valuation Measures & Financial Statistics : Find out all the key statistics for Qrf Comm. VA (QRF.BR), including valuation measures, fiscal year financial statistics, trading record, share statistics and more. (https://finance.yahoo.com/quote/QRF.BR/key-statistics/?fr=sycsrp_catchall)
-- EBR:QRF Financials  Qrf - Investing.com : Access EBR:QRF financials, view the annual report and financial statements, including income statement, balance sheet, cash flow. (https://www.investing.com/equities/qrf-financial-summary)
+- Qrf Comm. VA (QRF.BR) Financial Analysis - Annual : Comprehensive annual financial analysis for Qrf Comm. VA (QRF.BR). View key valuation metrics (PEG, FCF yield, EV/EBITDA), quality indicators (ROIC, margins), growth rates, safety ratios, and operational efficiency. (https://www.alphapilot.tech/finance/qrf.br/analysis)

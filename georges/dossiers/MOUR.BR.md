@@ -1,6 +1,6 @@
 # Moury Construct SA (MOUR.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,22 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Moury Construct Compare against Competitors - Investing.com : Compare Moury Construct against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/ENXTBR:MOUR/compare)
 - Moury Construct  Bâtir le futur : MOURY CONSTRUCT est un groupe spécialisé dans la rénovation et la construction résidentielle et non résidentielle, à destination des marchés privés et publics. (https://www.moury-construct.be/)
 - RAPPORT ANNUEL 2O24 - moury-construct.be : Depuis quatre générations, le Groupe Moury Construct est actif dans les marchés de la construction résidentielle, non résidentielle et industrielle, dans le segment de la rénovation, ainsi que dans le développement de projets immobiliers. (https://www.moury-construct.be/wp-content/uploads/2025/04/moury-rapport-annuel-2025.pdf)
-- Moury Construct SA (MOUR.BR) Stock Price, News, Quote ... : Find the latest Moury Construct SA (MOUR.BR) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MOUR.BR/?fr=sycsrp_catchall)
+- Moury Construct (EBR:MOUR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Moury Construct SA (EBR:MOUR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MOUR/revenue/)
+- Moury Construct (ENXTBR:MOUR) - Stock Analysis - Simply Wall StMoury Construct SA (MOUR.BR) Stock Price, News, Quote ... : Moury Construct (MOUR) Stock Overview Moury Construct SA, together with its subsidiaries, constructs and renovates residential and non-residential buildings in Belgium. Find the latest Moury Construct SA (MOUR.BR) stock quote, history, news and other (https://simplywall.st/stocks/be/capital-goods/ebr-mour/moury-construct-shares)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports annuels – Rapports Semestriels - Moury Construct : Jun 30, 2024 · MOURY CONSTRUCT est un groupe spécialisé dans la rénovation et la construction résidentielle et non résidentielle, à destination des marchés privés et publics. (https://www.moury-construct.be/investisseurs/financier/rapports-annuels/)
-- Moury Construct : comptes, chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Moury Construct : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/moury-construct-BE0003602134-comptes.html)
 - RAPPORT ANNUEL 2O24 - moury-construct.be : L’exercice 2024 a été marqué par un niveau d’activité soutenu et des résultats solides, malgré une légère contraction du chifre d’afaires. Le chifre d’afaires s’établit à € 186 millions au 31 décembre 2024, enregistrant une baisse de 4,0% par rapport (https://www.moury-construct.be/wp-content/uploads/2025/04/moury-rapport-annuel-2025.pdf)
 - Rapports annuels - G. Moury : G. Moury  Visualiser nos rapports annuels - Rapport Annuel 2020, Rapport Annuel 2019, Rapport Annuel 2018, Rapport Annuel 2017, Rapport Annuel 2016, … (https://www.gmoury.be/rapports-annuels/)
+- Moury Construct : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Moury Construct : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/moury-construct-BE0003602134-comptes.html)

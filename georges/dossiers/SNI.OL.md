@@ -9,9 +9,9 @@
 - Pays : United Kingdom
 - Effectif : 3,108
 - Devise : NOK
-- PER (12 mois) : 7.7233944
-- PER (prévu) : 8.665992
-- Cours / valeur comptable : 0.7449136
+- PER (12 mois) : 7.7346206
+- PER (prévu) : 8.678587
+- Cours / valeur comptable : 0.7459963
 - Marge nette : 8.3%
 - Marge opérationnelle : 10.9%
 - ROE : 9.6%
@@ -79,12 +79,12 @@ Prochaine publication de résultats : 2027-02-04
 
 - Stolt-Nielsen Limited (SOIEF) Stock Competitors & Similar ...Top Stolt-Nielsen Competitors and Alternatives  Craft.coSto : Stolt-Nielsen Limited (SOIEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Stolt-Nielsen's main competitors include Odfjell, Avramar, Pescanova and Blumar.  (https://seekingalpha.com/symbol/SOIEF/peers/comparison)
 - Top Stolt-Nielsen Competitors and Alternatives  Craft.co : Stolt-Nielsen's main competitors include Odfjell, Avramar, Pescanova and Blumar. Compare Stolt-Nielsen to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/stolt-nielsen-s-a/competitors)
-- Stolt Nielsen Ltd (PK) (SOIEF) Comparaison des Concurrents ... : Stolt Nielsen Ltd (PK) (SOIEF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SOIEF/concurrents)
 - Stolt-Nielsen Limited Competitors and Similar Companies - Zippia : Stolt-Nielsen Limited competitors are Danisco US Inc, RiverStone Group, Inc., SUHOR INDUSTRIES, and more. Learn more about Stolt-Nielsen Limited's competitors and alternatives by exploring information about those companies. (https://www.zippia.com/stolt-nielsen-careers-48901/competitors/)
+- Stolt Nielsen Ltd (PK) (SOIEF) Comparaison des Concurrents ... : Stolt Nielsen Ltd (PK) (SOIEF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SOIEF/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Transcription de l’alerte résultats : Stolt-Nielsen T4 2025 affiche un EBITDA solide, perspectives prudentes Par Investi : February 3, 2026 - L’EBITDA annuel de 776 millions € marque une réalisation significative, bien que le chiffre d’affaires opérationnel ait baissé de 4% par… 
-- Transcription de l’alerte résultats : Stolt-Nielsen voit son action grimper suite aux résultats du T4 2025 Par Investing : January 28, 2026 - Chiffre d’affaires opérationnel : En baisse de 4% en glissement annuel · Dette nette/EBITDA : Augmentation à 3,12x 
-- Stolt-Nielsen Limited Analyse financière (0OHK) 📊 dans les graphiques : August 30, 2026 - Le chiffre d’affaires de Stolt-Nielsen Limited au dernier trimestre de l’année civile 2026 a augmenté de 10.34% sur un an — à 772.25M USD. 
-- Online Annual Report www.stolt-nielsen.com/annual-report-2025 : Online Annual Report · www.stolt-nielsen.com/annual-report-2025 
+- Financial results  Investors  Stolt-Nielsen : Sep 16, 2026 · Find all financial results, presentations and annual reports of Stolt Nielsen since 2016 (https://www.stolt-nielsen.com/investors/financial-results/)
+- Stolt-nielsen Investor Relations — Annual Reports & Filings ... : Nov 30, 2025 · Stolt-Nielsen is a global provider of integrated logistics solutions for bulk liquids and a leader in sustainable land-based aquaculture. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 y (https://financialfilings.com/companies/stolt-nielsen/)
+- Stolt-nielsen -Annual Report FY2025 - financialfilings.com : Mar 18, 2026 · We continue to communicate that Stolt-Nielsen is not a shipping company, but a logistics business: non-Stolt Tankers operations now account for 57% of our asset base and 43% of our EBITDA. (https://financialfilings.com/filings/stolt-nielsen/annual-report/2026/32971115/)
+- Stolt-Nielsen Limited - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🚚 Transport 🚢 Transport maritime Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Dividendes Rendement du dividende Rapports annuels Plus (https://companiesmarketcap.com/fr/stolt-nielsen-limited/rapports-annuels/)

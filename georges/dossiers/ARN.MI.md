@@ -1,6 +1,6 @@
 # Alerion Clean Power S.p.A. (ARN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 220
 - Devise : EUR
-- Capitalisation : 863,897,984
-- PER (12 mois) : 9.188571
-- PER (prévu) : 15.8803835
-- Cours / valeur comptable : 2.2027397
+- Capitalisation : 857,451,008
+- PER (12 mois) : 9.12
+- PER (prévu) : 15.761873
+- Cours / valeur comptable : 2.1863012
 - Marge nette : 62.8%
 - Marge opérationnelle : 23.6%
 - ROE : 25.3%
@@ -62,18 +62,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Alerion Clean Power S.P.A. (ARN) Comparaison des Concurrents ... : Sep 18, 2026 · Alerion Clean Power S.P.A. (ARN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ARN/concurrents)
-- Alerion Clean Power S.p.A., 0P3O:LSE profile - FT.com : 5 days ago · Alerion Clean Power SpA produces electricity mainly in wind farms, as well as in solar energy panels and biomass energy plants. The Company’s power plants are located in Romania, Bulgaria... (https://markets.ft.com/data/equities/tearsheet/profile?s=0P3O:LSE)
+- Alerion Clean Power S.p.A., 0P3O:LSE profile - FT.com : 15 hours ago · Alerion Clean Power SpA produces electricity mainly in wind farms, as well as in solar energy panels and biomass energy plants. The Company’s power plants are located in Romania, Bulgaria... (https://markets.ft.com/data/equities/tearsheet/profile?s=0P3O:LSE)
 - Alerion Clean Power S.p.A. (0P3O) Analyse des actions ... : Analysez et comparez les actions Alerion Clean Power S.p.A. (0P3O) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0P3O/industry-analysis)
-- Alerion - Renewable energy : What makes us unique in our target market is our status as a pure player in the renewable energy sector; by focusing exclusively on renewable energy, we can offer in-depth and specialized expertise in the field, guaranteeing our partners innovative a (https://www.alerion.it/en/)
+- Alerion Clean Power S.p.a. Competitors - RocketReach : View Alerion Clean Power S.p.a.'s top competitors like Brookfield Asset Management, Duke Energy Corporation, and EDP Renewables. (https://rocketreach.co/alerion-clean-power-spa-competitors_b5d50f41f42e3954)
 
 ## Recherche web : résultats et perspectives
 

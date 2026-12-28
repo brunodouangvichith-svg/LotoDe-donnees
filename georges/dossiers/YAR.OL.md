@@ -1,6 +1,6 @@
 # Yara International ASA (YAR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 15,383
 - Devise : NOK
-- Capitalisation : 103,038,042,112
-- PER (12 mois) : 7.5372577
-- PER (prévu) : 9.882711
-- Cours / valeur comptable : 1.183785
+- Capitalisation : 102,757,908,480
+- PER (12 mois) : 7.516766
+- PER (prévu) : 9.855843
+- Cours / valeur comptable : 1.1805665
 - Marge nette : 8.4%
 - Marge opérationnelle : 11.6%
 - ROE : 15.9%
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Recherche web : secteur et parts de marché
 
-- Yara International ASA (YARIY) Stock Competitors & Similar ...Top Yara International Alternatives, Competitors - CB Insi : Yara International ASA (YARIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Yara International 's alternatives and competitors See how Yara International co (https://seekingalpha.com/symbol/YARIY/peers/comparison)
+- Yara International ASA (YARIY) Stock Competitors & Similar ...Yara International ASA (YRAIF) Stock Competitors & Similar : Yara International ASA (YARIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Yara International ASA (YRAIF) key stats comparison: compare with other stocks b (https://seekingalpha.com/symbol/YARIY/peers/comparison)
+- Yara International ASA (YRAIF) Stock Competitors & Similar ...Top Yara International Alternatives, Competitors - CB Insi : Yara International ASA (YRAIF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Yara International 's alternatives and competitors See how Yara International co (https://seekingalpha.com/symbol/YRAIF/peers/comparison)
 - Top Yara International Alternatives, Competitors - CB Insights : Yara International 's alternatives and competitors See how Yara International compares to similar products. Yara International 's top competitors include OCP Group, WesCEF, and Greenstar Plant Products. (https://www.cbinsights.com/company/yara-international/alternatives-competitors)
-- Top Yara Competitors and Alternatives  Craft.co : Yara's main competitors include ICL Group, Green HAS, Davidson Brothers and Bayer CropScience. Compare Yara to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/yara/competitors)
-- Yara Competitors and Alternatives - Owler : Yara's top competitors include FMC, BASF and Mosaic. See the full list of Yara alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/yara/competitors)
+- Yara International ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Yara International ASA key competitors and market peers. (https://www.globaldata.com/company-profile/yara-international-asa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Yara Annual Report 2025  Yara International - Yara None : In 2025, Yara demonstrated strong resilience and performance, achieving higher production and margins, and significant cost reductions. Yara’s Annual Report 2025 presents our performance and outlines how we are sharpening our priorities to maximize v (https://www.yara.com/investor-relations/latest-annual-report/)
-- Yara publishes 2025 Annual Report  Yara International : Mar 20, 2026 · Yara has today published its 2025 Annual Report, including complete 2025 Annual Accounts with notes. The report is attached as a pdf file and in European Single Electronic Format (ESEF). (https://www.yara.com/corporate-releases/yara-publishes-2025-annual-report3/)
-- Annual Report 2024  Yara International : Mar 21, 2025 · Annual report will be published under Latest annual report I Yara International. (https://www.yara.com/investor-relations/financial-calendar/annual-report-2024/)
-- Yara International ASA 2025 fourth quarter results : This presentation contains forward-looking information and statements relating to the business, financial performance and results of Yara and/or industry and markets in which it operates. (https://www.yara.com/siteassets/investors/057-reports-and-presentations/quarterly-reports/2025/4q-2025/yara-4q-2025-presentation.pdf)
+- Yara International ASA Investor Relations: Annual Reports ... : Dec 31, 2025 · Yara International ASA is a global company specializing in crop nutrition, ammonia, and industrial solutions. Investor relations documents and filings, free to browse, in your AI assistant and by API, plus 5 years of figures from the r (https://financialfilings.com/companies/yara-international-asa/)
+- Yara Financial Statements 2016-2026  YARIY - Macrotrends : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for Yara (YARIY). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/YARIY/yara/financial-statements)
+- Yara International ASA (OSL:YAR) Business Metrics & Revenue ... : 4 days ago · Business metrics and revenue breakdowns for Yara International ASA (OSL:YAR). Includes revenue by product/segment and other key performance indicators. (https://stockanalysis.com/quote/osl/YAR/financials/metrics/)

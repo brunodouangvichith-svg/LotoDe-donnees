@@ -1,6 +1,6 @@
 # JCDecaux SE (DEC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 11,894
 - Devise : EUR
-- Capitalisation : 5,824,784,896
-- PER (12 mois) : 17.895424
-- PER (prévu) : 16.687592
-- Cours / valeur comptable : 2.5297976
+- Capitalisation : 5,795,001,856
+- PER (12 mois) : 17.921053
+- PER (prévu) : 16.673502
+- Cours / valeur comptable : 2.5168622
 - Marge nette : 8.7%
 - Marge opérationnelle : 12.9%
 - ROE : 16.1%
@@ -73,7 +73,10 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Analyse & Aperçu des parts de marché de JCDecaux  Similarweb : Voir les performances de JCDecaux en novembre 2026, analyser l'état des actions et la situation financière de JCDecaux, découvrir les principaux concurrents de JCDecaux, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/jcdecaux.com/)
+- JCDecaux – Analyse du groupe et chiffres clés - Xerfi : Jun 8, 2026 · Il a réalisé 83% de son chiffre d’affaires hors de l’Hexagone en 2025. Afin de dynamiser son activité, le groupe n’a cessé de se développer sur les marchés émergents (Asie, Amérique latine, Moyen-Orient, etc.) au cours des dernières ann (https://www.xerfi.com/presentationetude/jcdecaux-etude-groupe_ent07)
+- JCDecaux (DEC) Analyse et présentation de la part de marché ... : Consultez les performances de JCDecaux pendant juin 2026, analysez l'état des actions JCDecaux et la situation financière, découvrez les principaux concurrents de JCDecaux, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/jcdecaux.com.sg/)
+- Top JCDecaux Competitors and Alternatives  Craft.co : JCDecaux's main competitors include Clear Channel Outdoor Holdings, Frost*collective, Virupa Visual Solutions and Nouvelle Vague. Compare JCDecaux to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/jcdecaux/competitors)
 
 ## Recherche web : résultats et perspectives
 

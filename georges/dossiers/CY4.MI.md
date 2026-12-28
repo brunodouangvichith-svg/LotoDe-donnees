@@ -1,6 +1,6 @@
 # Cy4gate S.p.A. (CY4.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 526
 - Devise : EUR
-- Capitalisation : 358,844,576
-- PER (prévu) : 84.425835
-- Cours / valeur comptable : 4.017603
+- Capitalisation : 355,607,552
+- PER (prévu) : 83.66426
+- Cours / valeur comptable : 3.9813619
 - Marge nette : -2.8%
 - Marge opérationnelle : 3.8%
 - ROE : -0.1%
@@ -19,7 +19,7 @@
 - Liquidité générale : 1.239
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.646
-- Plus haut 52 sem. : 15.56
+- Plus haut 52 sem. : 15.6
 - Plus bas 52 sem. : 6.68
 
 ## Activité (Yahoo Finance)
@@ -71,11 +71,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Top CY4GATE Competitors & Alternatives 2026 - Gartner : Learn more about the top CY4GATE competitors & alternatives. Read the latest reviews and find the best Security Information and Event Management software. (https://www.gartner.com/reviews/market/security-information-event-management/vendor/cy4gate/alternatives)
+- Comparatif Cy4Gate et Concurrents Cybersecurité - Scribd : Ce document présente un tableau comparatif des principaux concurrents de Cy4Gate dans les domaines de la cybersécurité, du renseignement et de la cyber-intelligence. (https://fr.scribd.com/document/811821920/Tableau-Comparatif-Cy4Gate)
+- Compare CY4Gate SpA (CY4) vs. Competitors - TipRanks : Find CY4Gate SpA Stock competitors. Compare other Stocks that are similar to CY4 in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:cy4/similar-stocks)
+- Cy4gate S.p.A.: Shareholders Board Members Managers and ... : May 14, 2020 · Cy4gate SpA is an Italy based company operating in the cybersecurity, cyber intelligence, and defense technology sector. The Company designs, develops, and provides software, systems, and services for corporations, government instituti (https://www.marketscreener.com/quote/stock/CY4GATE-S-P-A-108852329/company/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Statements and Periodic Reports – Cy4gate : Jun 30, 2024 · Financial Statements and Periodic Reports Cy4gate  Investor Relations  Financial Statements and Periodic Reports (https://www.cy4gate.com/en/investor-relations/financial-statements-and-periodic-reports/)
-- Bilanci e relazioni periodiche – Cy4gate : Jun 30, 2024 · Bilanci e relazioni periodiche Cy4gate  Investor Relations  Bilanci e relazioni periodiche Anno 2026 (https://www.cy4gate.com/investor-relations/bilanci-e-relazioni-periodiche/)
+- Presentations and Financial Highlights – Cy4gate : Cy4Gate Group Digital & Innovation Conference - Lugano Cy4gate Intermonte Paris Cy4Gate Group FY 2022 Financial Results (https://www.cy4gate.com/en/investor-relations/presentations-and-financial-highlights/)
 - CY4GATE S.p.A. 2026 filings — annual reports & disclosures : All 103 regulatory filings released by CY4GATE S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cy4gate-spa/2026/)
-- Cy4gate - Annual Reports - CompaniesMarketCap.com : CY4GATE S.p.A. is an Italian cyber intelligence and cybersecurity company. It makes software that helps armed forces, police and prosecutors gather and analyze intelligence. It also sells cybersecurity products and services to companies. (https://companiesmarketcap.com/cy4gate/annual-reports/)
+- CY4GATE S.p.A. Annual Report 2025 (IT) - financialfilings.com : Mar 31, 2026 · La Relazione sulla gestione fornisce le informazioni sui risultati e sull'andamento del Gruppo CY4Gate (come infra definito) e della CY4Gate S.p.A. aggiornati al 31 dicembre 2025, nonché sugli eventi significativi intercorsi dopo la ch (https://financialfilings.com/filings/cy4gate-spa/annual-report/2026/33119574/)

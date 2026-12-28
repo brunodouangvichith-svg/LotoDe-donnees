@@ -1,6 +1,6 @@
 # Rai Way S.p.A. (RWAY.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 599
 - Devise : EUR
-- Capitalisation : 1,237,867,392
-- PER (12 mois) : 14.406251
-- PER (prévu) : 13.247889
-- Cours / valeur comptable : 7.294304
+- Capitalisation : 1,239,209,856
+- PER (12 mois) : 14.421875
+- PER (prévu) : 13.262256
+- Cours / valeur comptable : 7.3022146
 - Marge nette : 29.3%
 - Marge opérationnelle : 43.1%
 - ROE : 49.1%
@@ -80,12 +80,12 @@ Prochaine publication de résultats : 2027-03-22
 
 - Top Rai Way Competitors and Alternatives  Craft.co : Rai Way's main competitors include Gedi Gruppo Editoriale, Vetrya, Giglio Group and Intersputnik. Compare Rai Way to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/rai-way-s-p-a/competitors)
 - Rai Way S.p.A. (RWAY) Publicly Disclosed Competitors ... - ADVFN : Rai Way S.p.A. (RWAY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/RWAY/competitors)
-- Rai Way S.p.A. Competitors  Companies like Rai Way S.p.A. : View Rai Way S.p.A.'s top competitors like Classica HD, Eutelsat, and Fastweb. (https://rocketreach.co/rai-way-spa-competitors_b44649f1faeac36d)
+- Rai Way S.p.A. Competitors  Companies like Rai Way S.p.A. : View Rai Way S.p.A.'s top competitors like Classica HD, Eutelsat, and Fastweb. Il 31 Dicembre 2024 Swisscom, per il tramite della propria controllata Fastweb, ha finalizzato l'acquisizione di Vodafone Italia in vista di una integrazione delle due azi (https://rocketreach.co/rai-way-spa-competitors_b44649f1faeac36d)
 - Rai Way SpA : Comparaison sectorielle par Notation ... : Dec 8, 2025 · Comparaison sectorielle Rai Way SpA Autres services intégrés de télécommunications (Technologie) - Performances sectorielles 0R40: (https://www.zonebourse.com/cours/action/RAI-WAY-SPA-39435784/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci, relazioni e risultati di gestione  Rai Way : Mar 31, 2025 · Consulta bilanci, relazioni finanziarie e resoconti intermedi di gestione di Rai Way, con documenti annuali e semestrali per investitori. (https://www.raiway.it/it/investitori/bilanci-e-risultati)
-- RWAY.IT  Rai Way S.p.A. Annual Income Statement - WSJRai Way S.p.A. Financials  RWAY  Barron'sRai Way S.p.A.: Financial  : Rai Way S.p.A. annual income statement. View RWAY.IT financial statements in full, including balance sheets and ratios. Dec 17, 2026 · About Rai Way S.p.A. Rai Way SpA is engages in the management and development of the terrestrial broadcast infrastr (https://www.wsj.com/market-data/quotes/IT/XMIL/RWAY/financials/annual/income-statement)
-- Rai Way S.p.A. Financials  RWAY  Barron's : Dec 17, 2026 · About Rai Way S.p.A. Rai Way SpA is engages in the management and development of the terrestrial broadcast infrastructure, which carries the television and radio signals of Rai. (https://www.barrons.com/market-data/stocks/rway/financials?countrycode=it)
-- Rai Way S.p.A.: Financial Data Forecasts Estimates and ... : 5 days ago · Rai Way S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Rai Way S.p.A. Stock  RWAY  IT0005054967 (https://www.marketscreener.com/quote/stock/RAI-WAY-S-P-A-18578978/finances/)
+- Results and presentations - Rai Way : Rai Way presentations and events: results, approval of budget projects and Interim Management Report and Conference of the last year and archive. (https://www.raiway.it/en/investors/events-and-presentations)
+- Rai Way SpA (RWAY.MI) Annual Report, Segments & Filings : 1 day ago · Rai Way SpA (RWAY.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/rway-mi/annual-report/)
+- Résultats entreprise RAI WAY, chiffre d'affaires (CA) et ... : Consultez les données financières de RAI WAY RWAY MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRWAY/)
+- Rai Way Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Rai Way investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/rai-way/)

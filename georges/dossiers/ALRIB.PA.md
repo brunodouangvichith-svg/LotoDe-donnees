@@ -1,6 +1,6 @@
 # Riber S.A. (ALRIB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 120
 - Devise : EUR
-- Capitalisation : 186,824,944
-- PER (12 mois) : 29.699999
-- PER (prévu) : 31.821428
-- Cours / valeur comptable : 7.2913256
+- Capitalisation : 179,905,504
+- PER (12 mois) : 28.599998
+- PER (prévu) : 30.642857
+- Cours / valeur comptable : 7.0212765
 - Marge nette : 14.8%
 - Marge opérationnelle : 13.9%
 - ROE : 26.6%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Riber SA (0FT3) Comparaison des Concurrents Déclarés ... : Quelles sociétés sont les principaux concurrents de Riber SA (0FT3) ? Les principaux concurrents de Riber SA (0FT3) sont Applied Materials, Inc., Canon Inc. et AIXTRON SE. (https://fr.advfn.com/bourses/LSE/0FT3/concurrents)
-- Les marques concurrente de RIBER : Créée en 1987 (France), RIBER possède 1 marque sœur et 392 marques concurrentes. La marque RIBER est détenue par Riber, société cotée à Paris. L'ISIN, code boursier de la société, est FR0000075954. RIBER appartient au secteur d’activité Semi-conducte (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-riber-10114135900-fr0000075954/marques-concurrentes/)
-- Riber: Shareholders Board Members Managers and Company ... : 2 days ago · Riber specializes in the design, manufacturing, and marketing of molecular jet epitaxy systems (MBE), evaporation sources, and cells for the component semiconductor industry. (https://www.marketscreener.com/quote/stock/RIBER-4786/company/)
-- Riber : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALRIBp)
+- Action Riber (2026) : Faut-il acheter ? Avis et Analyse : April 10, 2026 - L’entreprise détient une part de marché mondiale dominante sur l’équipement MBE. 
+- Riber : Performances sectorielles - Produits associés à l'industrie des semi-conducteurs - Autres : Comparaison sectorielle Riber Produits associés à l'industrie des semi-conducteurs - Autres (Technologie) - Performances sectorielles ALRIB:EPA 
+- Où faut-il acheter l'action Riber ou vendre ce titre ? - So'Bourse : August 14, 2025 - Enfin, la société allemande MBE-Komponenten GmbH est également une concurrente de taille face à Riber. 
+- Riber : Comparaison Sectorielle (Produits associés à l'industrie des semi-conducteurs - Autres) par Consensus des Analys : Comparaison sectorielle Riber Produits associés à l'industrie des semi-conducteurs - Autres (Technologie) - Performances sectorielles RI7:FRA 
 
 ## Recherche web : résultats et perspectives
 
-- Riber : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS de Riber : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/riber-FR0000075954-comptes.html)
-- RIBER 60 YEARS OF PERFORMANCE : Forte progression de la margeopérationnelle (10 % du chiffred’affaires) grâce à la croissancede l’activité et la maîtrise desdépenses. Commandes systèmes (20,2 M€), en retrait de - 18 % après les importantes livraisons réalisées fin 2023, et incluant (https://www.riber.com/wp-content/findocs/3569-RIBER+presentation+avril+2024.pdf)
-- RIBER affiche une solide progression de son chiffre d ... : Apr 9, 2025 · Bezons, le 9 avril 2025 – 08h00 – RIBER, leader mondial des équipements d’épitaxie par jets moléculaires (MBE) pour l’industrie des semi-conducteurs, annonce ses résultats annuels 2024, marqués par une solide progression de son chiffre  (https://www.riber.com/fr/financial_documents/riber-affiche-une-solide-progression-de-son-chiffre-daffaires-et-de-ses-resultats-en-2024/)
-- Riber S.A. publie ses résultats annuels pour l'exercice clos ... : Apr 17, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 40,31 millions d'euros, contre 41,15 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/riber-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59dadb80f12c)
+- RIBER enregistre une solide progression de ses résultats en 2025 - Riber, Molecular Beam Epitaxy products and services : April 8, 2026 - Le chiffre d’affaires de l’exercice 2025 s’élève à 40,3 millions d’euros, conforme aux objectifs annoncés. 
+- Riber : Riber dévoile une amélioration de ses résultats annuels - BFM Bourse : April 8, 2026 - …des semi-conducteurs a vu son chiffre d'affaires légèrement décroître de 2,1%, à 40,3 millions d'euros, ses autres lignes de comptes… 
+- Riber : Présentation des résultats annuels 2025 du 8 avril 2026  Zonebourse : April 8, 2026 - Présentation des résultats annuels 2025 8 avril 2026 Équipementier de référence pour les semi-conducteurs… 
+- Riber a enregistré une solide progression de ses résultats en 2025 : April 8, 2026 - Le chiffre d'affaires de l'exercice 2025 s'élève à 40,3 millions d'euros, conforme aux objectifs annoncés. 

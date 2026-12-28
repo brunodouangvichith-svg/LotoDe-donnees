@@ -1,6 +1,6 @@
 # Cenergy Holdings SA (CENER.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,13 +69,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - CENERGY HOLDINGS : Dec 4, 2026 · We proudly announce Cenergy Holdings’ Mission, Vision, and Values. Cenergy Holdings was founded in 2016 and invests in industrial companies positioned at the forefront of high growth sectors, such as energy distribution and telecommunic (https://cenergyholdings.com/)
+- Compare Cenergy Holdings SA (CENER) vs. Competitors : Find Cenergy Holdings SA Stock competitors. Compare other Stocks that are similar to CENER in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/gr:cener/similar-stocks)
 - Investors - CENERGY HOLDINGS : Industrial companies, focusing on the growing global demand of energy transfer, renewables and data transmission. Cenergy Holdings appoints ABN AMRO Bank N.V. acting through ODDO BHF to implement liquidity contract. Who we are. (https://cenergyholdings.com/investors/)
-- Cenergy Holdings S.A., CENER:ATH profile - FT.com : 3 days ago · Cenergy Holdings SA is a Belgian holding company. The Company invests in industrial companies, positioned at the forefront of high growth sectors, such as energy transfer, renewables and data... (https://markets.ft.com/data/equities/tearsheet/profile?s=CENER:ATH)
-- Cenergy Holdings S.A.: Shareholders Board Members Managers ... : Dec 31, 2015 · Cenergy Holdings S.A. is a holding company which invests in industrial companies positioned at the forefront of high growth sectors, such as energy transfer, renewables and data transmission. (https://www.marketscreener.com/quote/stock/CENERGY-HOLDINGS-S-A-32089807/company/)
+- Cenergy Holdings S.A., CENER:ATH profile - FT.com : 5 days ago · Cenergy Holdings SA is a Belgian holding company. The Company invests in industrial companies, positioned at the forefront of high growth sectors, such as energy transfer, renewables and data... (https://markets.ft.com/data/equities/tearsheet/profile?s=CENER:ATH)
 
 ## Recherche web : résultats et perspectives
 
 - Latest Results - CENERGY HOLDINGS : Cenergy Holdings upgrades its FY 2026 adjusted EBITDA guidance to EUR 415 – 430 million, from the previous interval of EUR 390 – 420 million. The upgrade reflects the strong nine-month performance, as well as production and deliveries scheduled for t (https://cenergyholdings.com/investors/financial-reports/latest-results/)
-- Comptes et résultats Cenergy : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Cenergy : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cenergy-BE0974303357-comptes.html)
+- Comptes et résultats Cenergy : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Cenergy : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cenergy-BE0974303357-comptes.html)
 - Résultats entreprise CENERGY HLDG, chiffre d'affaires (CA) et ... : Consultez les données financières de CENERGY HLDG CENER Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-CENER/)
-- Cenergy Holdings S.A.: Financial Data Forecasts Estimates and ... : 2 days ago · Cenergy Holdings S.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Cenergy Holdings S.A. Stock  CENER  BE0974303357 (https://www.marketscreener.com/quote/stock/CENERGY-HOLDINGS-S-A-32089807/finances/)
+- Cenergy Holdings (SA) Bruxelles (1000) - BE0649991654 : Quel est le chiffre d'affaires annuel de Cenergy Holdings? Lors du dernier dépôt, Cenergy Holdings n'a pas publié de chiffre d'affaires. La marge brute de Cenergy Holdings est de -1 838 962,88 €. Consultez toutes les données de l'entreprise Cenergy H (https://www.companyweb.be/fr/0649991654/cenergy-holdings)

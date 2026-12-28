@@ -1,6 +1,6 @@
 # ACTIA Group S.A. (ALATI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,860
 - Devise : EUR
-- Capitalisation : 71,901,208
-- PER (12 mois) : 8.95
-- PER (prévu) : 8.229885
-- Cours / valeur comptable : 0.5217898
+- Capitalisation : 72,302,888
+- PER (12 mois) : 9.0
+- PER (prévu) : 8.275862
+- Cours / valeur comptable : 0.5247048
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.6%
 - ROE : 5.5%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Actia Group — Wikipédia : La société Actia poursuit son développement avec deux activités : d'une part, le diagnostic électronique des voitures de marques Renault, puis Peugeot et Citroën 6, 7, et d'autre part les systèmes électroniques embarqués pour les véhicules commerciau (https://fr.wikipedia.org/wiki/Actia_Group)
+- Best ACTIA Group Alternatives & Competitors (2026) : How ACTIA Group compares in its market ACTIA Group operates in electronics and serves businesses in Toulouse. Below is a curated list of companies that buyers most often evaluate alongside ACTIA Group, with quick access to revenue, team size, locatio (https://compworth.com/company/actia-group/alternatives)
 - Actia Group : secteur d’activité, comparables et performances ...Actia Group SA, ALATI:PAR profile - FT.com - Financial  : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALATIp)
-- Actia Group SA, ALATI:PAR profile - FT.com - Financial Times : 2 days ago · Actia Group SA (ALATI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALATI:PAR)
+- Actia Group SA, ALATI:PAR profile - FT.com - Financial Times : 4 days ago · Actia Group SA (ALATI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALATI:PAR)
 - ACTIA Group: Revenue, Competitors, Alternatives - Growjo : ACTIA Group top competitors are NantEnergy, PTI Security Systems and Privoro and they have annual revenue of $1.1B and 3223 employees. (https://growjo.com/company/ACTIA_Group)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Actia Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Actia Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/actia-group-FR0000076655-comptes.html)
-- RESULTATS 2025 - ACTIA Investors : Mar 27, 2026 · En 2025, ACTIA Group enregistre un chiffre d’affaires stable à 535,4 M€, en légère progression de +0,1 % par rapport à 2024, conformément à son objectif de stabilisation dans un environnement toujours dégradé pour les marchés Automotiv (https://investors.actia.com/resultats-2025/)
 - RESULTATS CONSOLIDES 2024 - ACTIA Investors : En 2024, le chiffre d’affaires consolidé d’ACTIA s’établit à 535,1 M€, en recul annuel de -7,6 %, principalement lié à l’évolution de la division Mobility (-9,9 % à 435,5 M€) qui représente 74,8 % des ventes du Groupe. (https://investors.actia.com/resultats-consolides-2024-2/)
-- Résultats entreprise ACTIA GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de ACTIA GROUP ALATI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALATI/)
+- Comptes et résultats Actia Group : chiffre d'affaires ... : 15 hours ago · Retrouvez les comptes consolidés IFRS d'Actia Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/actia-group-FR0000076655-comptes.html)
+- RESULTATS 2025 - ACTIA Investors : Mar 27, 2026 · En 2025, ACTIA Group enregistre un chiffre d’affaires stable à 535,4 M€, en légère progression de +0,1 % par rapport à 2024, conformément à son objectif de stabilisation dans un environnement toujours dégradé pour les marchés Automotiv (https://investors.actia.com/resultats-2025/)
+- Chiffre d'affaires et résultat Actia Group, comptes détaillés ... : Consultez les comptes détaillés de la société Actia Group. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/actia-group-FR0000076655,FR.html)

@@ -1,6 +1,6 @@
 # Poligrafici Printing S.p.A. (POPR.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,10 +69,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Poligrafici Printing SpA Compare against Competitors : Compare Poligrafici Printing SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:POPR/compare/BIT:ISC,BIT:ABP,ENXTPA:MLIMP,BIT:ICC,BIT:RES,LJSE:CETG)
-- Poligrafici Printing SpA (POPR) Actions en circulation : Sep 27, 2026 · Le Actions en circulation de 30,491 M de Poligrafici Printing SpA se situe dans le 40,4% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives... (https://fr.investing.com/pro/BIT:POPR/explorer/shares_out)
 - Poligrafici Printing S.p.A. Financials  POPR  Barron's : Dec 14, 2026 · Poligrafici Printing S.p.A. detailed financials by Barron's. View POPR business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/popr/financials?countrycode=it)
-- Poligrafici Printing S.p.A. — Gruppo Monrif : Poligrafici Printing S.p.A. è una holding di partecipazioni che controlla al 100% Centro Stampa Poligrafici S.r.l., società che opera nel settore della stampa poligrafica, nonché altri investimenti finanziari minori. (https://poligraficiprinting.it/)
+- Poligrafici Printing S.p.A. (POPR) Stock Price Today - WSJPoligrafici Printing SpA (POPR) Actions en circulationPoligraf : View the latest Poligrafici Printing S.p.A. (POPR) stock price, news, historical charts, analyst ratings and financial information from WSJ. Sep 27, 2026 · Le Actions en circulation de 30,491 M de Poligrafici Printing SpA se situe dans le 40,4% perce (https://www.wsj.com/market-data/quotes/IT/POPR)
+- Poligrafici Printing SpA (POPR) Actions en circulation : Sep 27, 2026 · Le Actions en circulation de 30,491 M de Poligrafici Printing SpA se situe dans le 40,4% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives... (https://fr.investing.com/pro/BIT:POPR/explorer/shares_out)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Poligrafici Printing 2026 filings — annual reports ... : Jul 7, 2026 · All 47 regulatory filings released by Poligrafici Printing in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/poligrafici-printing-spa/2026/)
+- Poligrafici Printing 2025 filings — annual reports ... : All 23 regulatory filings released by Poligrafici Printing in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/poligrafici-printing-spa/2025/)
+- Investor Relations - Poligrafici Printing : Dati Finanziari La presente sezione contiene l'archivio dei Dati Finanziari della società Poligrafici Printing S.p.A. (https://poligraficiprinting.it/investor-relations/)
+- Poligrafici Printing S.p.A. Reports Earnings Results for the ... : Apr 7, 2026 · Poligrafici Printing S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 19.48 million compared to EUR 19.9 million a year ago. (https://www.marketscreener.com/news/poligrafici-printing-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e50d8dc8ff224)

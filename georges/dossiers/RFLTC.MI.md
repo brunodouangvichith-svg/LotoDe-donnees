@@ -1,6 +1,6 @@
 # RedFish LongTerm Capital S.p.A. (RFLTC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -59,11 +59,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor relations - Redfish Longterm Capital : Dec 31, 2025 · Il consiglio di amministrazione di RedFish LongTerm Capital ha approvato i dati gestionali dei ricavi dell’esercizio 2023, l’avvio del piano di buy back e una nuova assegnazione parziale delle stock option. (https://longterm.redfish.capital/en/investor-relations/)
+- RFLTC  Redfish Longterm Capital S.p.A. Stock Overview (Italy ... : Redfish Longterm Capital SpA operates as an investment company. It engages in the acquisition of long-term stakes in small and medium-sized Italian companies operating mainly in the sectors... (https://www.barrons.com/market-data/stocks/rfltc?countrycode=it)
+- RedFish LongTerm Capital (BIT:RFLTC) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for RedFish LongTerm Capital S.p.A. (BIT:RFLTC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/RFLTC/revenue/)
+- RedFish LongTerm Capital SpA  RFLTC  Stock : 6 days ago · RedFish LongTerm Capital SpA RFLTC Stock: Get the latest price, growth trends, performance insights, and sustainability analysis to make informed investment decisions. (https://global.morningstar.com/en-eu/investments/stocks/0P0001R9DE/quote)
 
 ## Recherche web : résultats et perspectives
 
-- Redfish Longterm Capital SpA, RFLTC:MIL summary - FT.comRedfish Longterm Capital SpA, HN5:FRA profile - FT.comRedfish Lo : 4 days ago · Latest Redfish Longterm Capital SpA (RFLTC:MIL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 3 days ago · RedFish Longterm Capital SpA is an Italy-based holding compa (https://markets.ft.com/data/equities/tearsheet/summary?s=RFLTC:MIL)
-- Redfish Longterm Capital SpA, HN5:FRA profile - FT.com : 3 days ago · RedFish Longterm Capital SpA is an Italy-based holding company. The Company invests in minority shares of Italian SMEs with the aim of supporting entrepreneurs in the growth path of their initiative. (https://markets.ft.com/data/equities/tearsheet/profile?s=HN5:FRA)
-- Redfish Long-term Capital (RFLTC) Annual Reports & Filings : Redfish Long-term Capital annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/redfish-long-term-capital/)
-- Redfish Long-term Capital 2025 filings — annual reports ... : All 63 regulatory filings released by Redfish Long-term Capital in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/redfish-long-term-capital/2025/)
+- Investor relations - Redfish Longterm Capital : Dec 31, 2025 · Il consiglio di amministrazione di RedFish LongTerm Capital ha approvato i dati gestionali dei ricavi dell’esercizio 2023, l’avvio del piano di buy back e una nuova assegnazione parziale delle stock option. (https://longterm.redfish.capital/en/investor-relations/)
+- Redfish Long-term Capital -Annual Report 2025 - RFLTC ... : Apr 21, 2026 · Redfish Long-term Capital (RFLTC · IT0005549354) Annual Report 2025, published April 21, 2026. "RFLTC - Relazione finanziaria 2025" (https://financialfilings.com/filings/redfish-long-term-capital/annual-report/2026/77447235/)
+- RFLTC.IT  Redfish Longterm Capital S.p.A. Financial ... : Redfish Longterm Capital S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View RFLTC.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/RFLTC/financials)
+- RedFish LongTerm Capital (BIT:RFLTC) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for RedFish LongTerm Capital S.p.A. (BIT:RFLTC) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/RFLTC/revenue/)

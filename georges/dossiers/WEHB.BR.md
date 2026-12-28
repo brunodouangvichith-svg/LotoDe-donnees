@@ -1,6 +1,6 @@
 # Wereldhave Belgium (WEHB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 72
 - Devise : EUR
 - Capitalisation : 608,296,128
-- PER (12 mois) : 10.431373
+- PER (12 mois) : 10.472442
 - PER (prévu) : 9.962546
 - Cours / valeur comptable : 0.7403593
 - Marge nette : 59.8%
@@ -57,22 +57,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Wereldhave Belgium ... : Voir les performances de Wereldhave Belgium en octobre 2026, analyser l'état des actions et la situation financière de Wereldhave Belgium, découvrir les principaux concurrents de Wereldhave Belgium, son empreinte numérique et bien plus encore - Cliqu (https://www.similarweb.com/fr/company/wereldhavebelgium.com/)
-- Wereldhave Belgium (BE0003724383) : cours, analyse, consensus ... : 2 days ago · Cours de l'action Wereldhave Belgium (BE0003724383), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/wereldhave-belgium-BE0003724383.html)
 - WERELDHAVE BELGIUM : consensus analystes, recommandations et ... : Que retenir du consensus Wereldhave Belgium ? Le consensus des analystes sur Wereldhave Belgium. Ces données sont des estimations publiques d'analystes susceptibles d'évoluer selon les résultats du groupe, les conditions de marché et les révisions se (https://www.ideal-investisseur.fr/avis-analystes-consensus/wereldhave-belgium/BE0003724383.html)
-- Wereldhave Belgium (WEHB.BR) Stock Price, News, Quote ... : Find the latest Wereldhave Belgium (WEHB.BR) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/WEHB.BR/?fr=sycsrp_catchall)
+- Wereldhave Belgium (BE0003724383) : cours, analyse, consensus ... : 15 hours ago · Cette page centralise les principales données de marché et financières de Wereldhave Belgium : le cours de Bourse, la variation, la valorisation, le dividende, le calendrier financier, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/actions/wereldhave-belgium-BE0003724383.html)
+- Wereldhave Belgium NV/SA : Comparaison Sectorielle de la ... : Comparaison sectorielle Wereldhave Belgium NV/SA Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles 0N2C:LON (https://www.zonebourse.com/cours/action/WERELDHAVE-BELGIUM-NV-SA-4045633/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports - Wereldhave : Wereldhave enhances daily life by investing in Full Service Platforms, offering shopping, dining, wellness, work, and community spaces sustainably. (https://www.wereldhave.com/investor-relations/financial-reports)
 - Financial Reports - Wereldhave Belgium : Wereldhave enhances daily life by investing in Full Service Platforms, offering shopping, dining, wellness, work, and community spaces sustainably. (https://www.wereldhavebelgium.com/en/investors/reports-publications/financial-reports)
 - Rapports Financiers - Wereldhave Belgium : Wereldhave améliore la vie quotidienne en investissant dans des Full Service Platforms, offrant de manière durable des espaces de shopping, de… (https://www.wereldhavebelgium.com/fr/investisseurs/rapports-publications/rapports-financiers)
-- Wereldhave Belgium : comptes, chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Wereldhave Belgium : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/wereldhave-belgium-BE0003724383-comptes.html)
+- Wereldhave Belgium : comptes, chiffre d'affaires, résultat ... : Dec 21, 2026 · Retrouvez les comptes consolidés IFRS de Wereldhave Belgium : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/wereldhave-belgium-BE0003724383-comptes.html)

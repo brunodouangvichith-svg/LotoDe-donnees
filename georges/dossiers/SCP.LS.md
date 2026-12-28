@@ -1,6 +1,6 @@
 # Sporting Clube de Portugal - Futebol, SAD (SCP.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,19 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sporting Clube De Portugal Futebol Sad (0O53) Publicly ... : 4 days ago · Sporting Clube De Portugal Futebol Sad (0O53) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/sporting-clube-de-portug-0O53/competitors)
+- Sporting Clube De Portugal Futebol Sad (0O53) : Oct 31, 2026 · Sporting Clube De Portugal Futebol Sad (0O53) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et... (https://fr.advfn.com/bourses/LSE/0O53/concurrents)
+- SPORTING CLUBE DE PORTUGAL - FUTEBOL, SAD : Find company research, competitor information, contact details & financial data for SPORTING CLUBE DE PORTUGAL - FUTEBOL, SAD of LISBOA, LISBOA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.sporting_clube_de_portugal_-_futebol_sad.1cc361da782686d133da0966907c16b4.html)
+- Sporting Clube de Portugal - Futebol, SAD Market Cap : Consideramos as seguintes empresas similares a Sporting Clube de Portugal - Futebol, SAD, porque operam numa indústria ou setor similar. Também levamos em consideração o tamanho,... (https://pt.investing.com/pro/LSE:0O53/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- Official website of Sporting Clube de Portugal : Nesta área pode consultar informação de natureza institucional. Consulte os relatórios e contas dos anos mais recentes, bem como mais informação de natureza financeira, mas também jurídica. Se necessitar de mais algum documento, ou de esclarecimentos (https://www.sporting.pt/en/node/990)
 - Site oficial do Sporting Clube de Portugal : Prestação de Contas Anuais Título Data Sporting Clube de Portugal - Futebol, SAD informa sobre: Relatório e Contas 2025/2026 - Versão ESEF 22-09-2026 A Sporting Clube de Portugal - Futebol, SAD informa sobre: Relatório e Contas 2025/2026 - versão não (https://www.sporting.pt/pt/node/31266)
-- Sporting Clube de Portugal - Futebol Investor Relations ... : Jun 30, 2026 · Sporting Clube de Portugal - Futebol Sporting Clube de Portugal - Futebol, commonly known as Sporting CP, is the professional football department of the multi-sport club Sporting Clube de Portugal. Investor relations documents and fili (https://financialfilings.com/companies/sporting-clube-de-portugal-futebol/)
-- ELI:SPSO Financials  Sporting - Investing.com : Explore the ELI:SPSO financials. Find the Sporting Clube financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/sporting-clube-de-portugal-financial-summary)
+- Official website of Sporting Clube de Portugal : Consulte os relatórios e contas dos anos mais recentes, bem como mais informação de natureza financeira, mas também jurídica. Se necessitar de mais algum documento, ou de esclarecimentos no âmbito das relações com investidores, entre em contacto com  (https://www.sporting.pt/en/node/990)
+- Sporting Clube de Portugal - Annual Reports : Sporting Clube de Portugal – Futebol, SAD is the Portuguese company that runs the professional football of Sporting CP, a Lisbon sports club. It earns money from TV rights, UEFA competitions, player transfers and merchandising. (https://companiesmarketcap.com/sporting-clube-de-portugal/annual-reports/)
+- Sporting Clube de Portugal - Futebol Investor Relations ... : Jun 30, 2026 · Sporting Clube de Portugal - Futebol investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sporting-clube-de-portugal-futebol/)

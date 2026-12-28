@@ -1,6 +1,6 @@
 # Elis SA (ELIS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 58,445
 - Devise : EUR
-- Capitalisation : 6,278,542,336
-- PER (12 mois) : 17.163399
-- PER (prévu) : 12.06297
-- Cours / valeur comptable : 1.6322726
+- Capitalisation : 6,283,324,416
+- PER (12 mois) : 17.176472
+- PER (prévu) : 12.072158
+- Cours / valeur comptable : 1.6335157
 - Marge nette : 7.7%
 - Marge opérationnelle : 13.0%
 - ROE : 10.7%
@@ -73,10 +73,7 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Elis SA Peers & Key Competitors - GlobalData : Discover information and data insights on Elis SA's key competitors and market peers. Elis SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/elis-sa/competitors/)
-- Top Elis Competitors and Alternatives  Craft.co : Elis's main competitors include Johnson Service Group, Elior Group and Orapi. Compare Elis to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/elis/competitors)
-- Les marques concurrente de ELIS : ELIS, créée en 1969 (France), a 120 marques sœurs et 1035 marques concurrentes. ELIS appartient à Elis, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0012435121. ELIS fait partie du secteur d’activité Services aux entreprises (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-elis-10116640500-fr0012435121/marques-concurrentes/)
-- Elis. (ELIS) Comparaison des Concurrents Déclarés ... : Elis. (ELIS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/elis-ELIS/concurrents)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

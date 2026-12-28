@@ -1,6 +1,6 @@
 # i2S SA (ALI2S.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,11 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- I2S SA, ALI2S:PAR profile - FT.com - Financial Times : Dec 21, 2026 · I2S SA (ALI2S:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALI2S:PAR)
+- I2s S A Company Profile — SWOT, Financials & Market Coverage ... : I2s S A is profiled as a key player in 2+ market research reports spanning Electronics and Semiconductors. Explore the reports below to see how I2s S A is positioned against competitors. (https://www.marketresearchintellect.com/fr/companies/i2s-s-a/)
+- i2S Company Profile - Office Locations, Competitors, Revenue ...I2S (FR0005854700): price, analysis, analyst consensus a : Oct 29, 2024 · See insights on i2S including office locations, competitors, revenue, financials, subsidiaries and more at Craft. 1 day ago · Stock I2S (FR0005854700) Marché fermé Sector : Electronic & Electrical Equipment – Indices : EN GROWTH ALLSHA (https://craft.co/i2s)
+- I2S (FR0005854700): price, analysis, analyst consensus and ... : 1 day ago · Stock I2S (FR0005854700) Marché fermé Sector : Electronic & Electrical Equipment – Indices : EN GROWTH ALLSHARE, EN G ALL-SHARE GR Cette page centralise les principales données de marché et financières de I2S : le cours de Bourse, la vari (https://www.ideal-investisseur.fr/en/stocks/i2s-FR0005854700.html)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats I2S : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'I2S : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/i2s-FR0005854700-comptes.html)
-- i2S 2026 filings — annual reports & disclosures : All 9 regulatory filings released by i2S in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/i2s/2026/)
-- Société I2S (315387688) : Chiffre d'affaires, statuts ... : I2S à PESSAC (33600) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/i2s-315387688)
-- i2s.fr : Grâce à un deuxième trimestre au-delà des attentes (+22,5%), I2S Innovative Imaging Solutions clôture un premier semestre 2026 sur une dynamique prometteuse, avec une progression de +12% de son chiffre d’affaires global (+20% à l’Export). (https://i2s.fr/wp-content/uploads/2026/11/05-i2S-CP-Resultats-S1-2026-Final.pdf)
+- recherche indisponible (No results found.)

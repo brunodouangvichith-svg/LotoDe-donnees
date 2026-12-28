@@ -1,6 +1,6 @@
 # Floridienne S.A. (FLOB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,22 +63,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Floridienne SA competitors and similar companies  Seedtable : Who Floridienne SA competes with and the companies most like it, including Hilong Holding Ltd., Corticeira Amorim SGPS SA, First Majestic Silver, on Seedtable. (https://seedtable.com/companies/floridienne-sa/competitors)
-- Annual Report – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/annual-report/)
-- Top Floridienne Competitors and Alternatives  Craft.co : Floridienne's main competitors include Standard Diversified, Ratos, Eagle Investment Systems and HAL Holding. Compare Floridienne to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/floridienne/competitors)
-- Floridienne S.A.: Sector Comparison (Other Commodity ... : Dec 31, 2025 · Sector comparison Floridienne S.A. Other Commodity Chemicals (Basic Materials) - Sector performance FLOB:EBR. (https://www.marketscreener.com/quote/stock/FLORIDIENNE-S-A-6082/sector-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/annual-report/)
 - Financial information – Floridienne : Floridienne is an industrial Group holding leading positions in a number of market niches or niche markets. (https://www.floridienne.be/financial-information/)
 - Comptes et résultats Floridienne : chiffre d'affaires ... : May 12, 2026 · Retrouvez les comptes consolidés IFRS de Floridienne : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/floridienne-BE0974502347-comptes.html)
-- Floridienne Annual Report 2025 - Rapport financier annuel : Apr 30, 2026 · BIOTROP a enregistré une nouvelle année historique avec une croissance de son chiffre d’affaires et de sa rentabilité à deux chiffres. Les perspectives de la Division Life Sciences sont favorables. (https://financialfilings.com/filings/floridienne-sa/annual-report/2026/39148773/)
+- Floridienne S.A. 2026 filings — annual reports & disclosures : All 24 regulatory filings released by Floridienne S.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/floridienne-sa/2026/)

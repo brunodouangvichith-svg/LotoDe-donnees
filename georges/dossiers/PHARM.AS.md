@@ -1,6 +1,6 @@
 # Pharming Group N.V. (PHARM.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 407
 - Devise : EUR
-- Capitalisation : 732,907,520
-- PER (12 mois) : 34.51667
-- PER (prévu) : 43.037422
-- Cours / valeur comptable : 2.7307546
+- Capitalisation : 728,306,944
+- PER (12 mois) : 34.300003
+- PER (prévu) : 42.76727
+- Cours / valeur comptable : 2.7136133
 - Marge nette : 6.3%
 - Marge opérationnelle : 12.8%
 - ROE : 8.7%
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-27
 
 ## Recherche web : secteur et parts de marché
 
-- Pharming Group N.V. (PHAR) Stock Competitors & Similar Stocks ...Pharming Group N V Competitors: Market Share & Financia : Pharming Group N.V. (PHAR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · Pharming Group N V's Competitiveness A competitive positioning analysis (https://seekingalpha.com/symbol/PHAR/peers/comparison)
-- Pharming Group N V Competitors: Market Share & Financial ... : 3 days ago · Pharming Group N V's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Pharming Group N V (PHAR) against its publicly traded competitors: sales growth, net income, profitability, valuation and market  (https://csimarket.com/stocks/PHAR-Competitors)
-- Pharming Group NV (PHARM) Comparaison des Concurrents ... : Pharming Group NV (PHARM) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/pharming-group-nv-PHARM/concurrents)
+- Pharming Group N V Competitors: Market Share & Financial ... : 5 days ago · Pharming Group N V's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/PHAR-Competitors)
+- Pharming Group N.V. (PHAR) Stock Competitors & Similar Stocks ...Top Pharming Group (PHAR) Competitors 2026  MarketBeatP : Pharming Group N.V. (PHAR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Is Pharming Group (NASDAQ:PHAR) the best stock in the Biotechnology ind (https://seekingalpha.com/symbol/PHAR/peers/comparison)
+- Top Pharming Group (PHAR) Competitors 2026  MarketBeat : 4 days ago · Is Pharming Group (NASDAQ:PHAR) the best stock in the Biotechnology industry? Compare PHAR to competitors like LEGN and ZLAB with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/PHAR/competitors-and-alternatives/)
 - Pharming Group NV (PHAR) Comparaison des Concurrents Déclarés ... : Pharming Group NV (PHAR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/PHAR/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Documents & Reports  Investor Materials  Pharming : Download Pharming financial documents including Annual Reports, quarterly results, presentations, press releases, and transcripts. (https://www.pharming.com/investors/investor-materials/financial-documents-reports)
-- Comptes et résultats Pharming Group : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés U.S. GAAP de Pharming Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/pharming-group-NL0010391025-comptes.html)
+- Comptes et résultats Pharming Group : chiffre d'affaires ... : 6 days ago · Retrouvez les comptes consolidés U.S. GAAP de Pharming Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/pharming-group-NL0010391025-comptes.html)
 - Pharming Annual Report 2025 : Pharming Group’s 2025 Annual Report highlights growth, pipeline progress and patient impact as we advance our ambition to become a leading rare disease company. (https://annualreport.pharming.com/)
+- Financial Documents & Reports  Investor Materials  Pharming : Download Pharming financial documents including Annual Reports, quarterly results, presentations, press releases, and transcripts. (https://www.pharming.com/investors/investor-materials/financial-documents-reports)
 - Investors  Pharming : Pharming is a global rare disease company with approved therapies and an advancing focused pipeline grounded in strong science and clear unmet need. We strengthen our commercial portfolio, invest with discipline, and allocate capital deliberately to  (https://www.pharming.com/investors)

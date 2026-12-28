@@ -1,6 +1,6 @@
 # Compagnie Du Mont-Blanc (MLCMB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -10,7 +10,7 @@
 - Effectif : 662
 - Devise : EUR
 - Capitalisation : 226,547,488
-- PER (12 mois) : 12.942989
+- PER (12 mois) : 12.746586
 - Cours / valeur comptable : 1.1330578
 - Marge nette : 12.6%
 - Marge opérationnelle : 18.7%
@@ -62,18 +62,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Compagnie du Mont Blanc (MLCMB) Peers & Similar Stocks ... : Compagnie du Mont Blanc (MLCMB) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/MLCMB/peers-comparison)
-- Informations financières - Compagnie du Mont-Blanc : Le groupe Compagnie du Mont-Blanc, basé à Chamonix-Mont-Blanc, est l’un des principaux acteurs français du transport par câble et de l’aménagement touristique en montagne. (https://www.compagniedumontblanc.fr/fr/societe/espace-actionnaires/informations-financieres/)
-- Cie Du Mont Blanc : secteur d’activité, comparables et ...Concurrents de montblanc.com - Top sites comme ... - Similarwe : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MLCMBp)
-- Concurrents de montblanc.com - Top sites comme ... - Similarweb : Les 10 sites les plus performants comme montblanc.com en novembre 2025 sont classés par leur affinité avec montblanc.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/montblanc.com/competitors/)
+- Cie Du Mont Blanc : secteur d’activité, comparables et ...MLCMB Stock Price (XPAR) & Analyst Rating  MorningstarCompagni : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MLCMBp)
+- MLCMB Stock Price (XPAR) & Analyst Rating  MorningstarCompagnie Du Mont-Blanc (EPA:MLCMB) Stock Price, Chart & NewsTop M : 5 days ago · Morningstar analysts do not currently cover MLCMB, but with our powerful screener, you can find stocks in the same sector, industry, or style and filter on our unbiased ratings and valuation... Dec 11, 2026 · Compagnie Du Mont-Blanc oper (https://www.morningstar.com/stocks/XPAR/MLCMB/quote)
+- Compagnie Du Mont-Blanc (EPA:MLCMB) Stock Price, Chart & NewsTop Montblanc Competitors and Alternatives  Craft.coCompagn : Dec 11, 2026 · Compagnie Du Mont-Blanc operates as a ski lift company in France. The company is involved in serving and providing transportation in the mountains by ski lifts, chairlifts, gondolas, cable cars, and cog railways. Montblanc's main compe (https://stockanalysis.com/quote/epa/MLCMB/)
 
 ## Recherche web : résultats et perspectives
 

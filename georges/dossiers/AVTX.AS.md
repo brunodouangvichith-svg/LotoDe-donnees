@@ -1,6 +1,6 @@
 # Avantium N.V. (AVTX.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 245
 - Devise : EUR
-- Capitalisation : 63,549,856
-- PER (prévu) : -1.9990773
-- Cours / valeur comptable : 0.3293705
+- Capitalisation : 61,895,304
+- PER (prévu) : -1.9470303
+- Cours / valeur comptable : 0.32079518
 - Marge nette : -280.1%
 - Marge opérationnelle : -342.0%
 - ROE : -42.3%
@@ -67,11 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Avantium N.V. (AVTXF) Stock Competitors & Similar Stocks ...Avantium NV (AVTXF) Competitors 2026 - GuruFocusAvantium NV  : Avantium N.V. (AVTXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Avantium NV (AVTXF) to competitors with price, technicals, performance, and funda (https://seekingalpha.com/symbol/AVTXF/peers/comparison)
+- Avantium NV (AVTXF) Competitors 2026 - GuruFocus : Compare Avantium NV (AVTXF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/AVTXF/analysis)
+- Avantium NV (AVTX) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Avantium NV (AVTX)? The main peers of Avantium NV (AVTX) are Acomo N.V., Etteplan Oyj, Cabka N.V., Bertrandt Aktiengesellschaft and NX Filtration N.V.. (https://www.advfn.com/stock-market/EURONEXT/AVTX/peers-comparison)
+- Concurrents de AVANTIUM - FranceEnvironnement : Concurrents potentiels de AVANTIUM Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à AVANTIUM. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/avantium-400035578/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Performance & Annual Reports - Avantium Corporate : Aug 19, 2026 · Discover Avantium's financial results. (https://avantium.com/financial-performance-annual-reports/)
 - 2025 Annual report - avantium.com : The Consolidated Financial Statements of Avantium N.V. have been prepared in accordance with the International Financial Reporting Standards (IFRS) as adopted by the European Union (EU). (https://avantium.com/wp-content/uploads/2026/03/Avantium-2025-Annual-report.pdf)
 - Avantium N.V. 2026 filings — annual reports & disclosures : Jul 8, 2026 · All 59 regulatory filings released by Avantium N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/avantium-nv/2026/)
-- Avantium N.V. - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🧪 Chimie Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/avantium/rapports-annuels/)
+- Avantium announces its full year 2025 results : With the support of our partners and shareholders, the talent and dedication of our teams, and the global shift toward renewable and circular materials, I am confident that Avantium is well positioned for a transformative year. (https://newsroom.avantium.com/avantium-announces-its-full-year-2025-results/)

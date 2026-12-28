@@ -1,6 +1,6 @@
 # Imerys S.A. (NK.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 12,300
 - Devise : EUR
-- Capitalisation : 2,151,033,856
-- PER (12 mois) : 17.369864
-- PER (prévu) : 12.910452
-- Cours / valeur comptable : 0.8064106
+- Capitalisation : 2,145,944,576
+- PER (12 mois) : 17.328766
+- PER (prévu) : 12.879906
+- Cours / valeur comptable : 0.80450267
 - Marge nette : -12.5%
 - Marge opérationnelle : 6.7%
 - Dette / capitaux propres (%) : 87.594
@@ -71,11 +71,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Imerys - Wikipedia : IMERYS S.A. is a French multinational company that specialises in the production and processing of industrial minerals. The main headquarters is located in Paris and are constituents of the CAC Mid 60 index. (https://en.wikipedia.org/wiki/Imerys)
+- Imerys (NK) Comparaison des Concurrents Déclarés Publiquement ... : Imerys (NK) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/imerys-NK/concurrents)
+- Imerys Competitors - Comparably : Imerys competitors include Omya, Eramet, Arkema, Lomiko Metals and Technologies and Terreal. Imerys ranks 1st in Overall Culture Score on Comparably vs its competitors. (https://www.comparably.com/companies/350444/competitors)
+- Top Imerys Competitors and Alternatives  Craft.co : Imerys's main competitors include BHP, Rio Tinto, Doe Run and Fireweed Metals. Compare Imerys to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/imerys/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers - Imerys : Calendrier Financier 18 fév 2027 — 18:30 (CET) Résultats annuels 2026 Ajouter au calendrier 29 avr 2027 — 18:00 (CEST) (https://www.imerys.com/fr/investisseurs/resultats-financiers)
 - Comptes et résultats Imerys : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Imerys : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/imerys-FR0000120859-comptes.html)
-- Résultats entreprise IMERYS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IMERYS NK Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNK/)
 - Chiffre d'affaires et résultat Imerys, comptes détaillés ... : Consultez les comptes détaillés de la société Imerys. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/imerys-FR0000120859,FR.html)
+- Résultats entreprise IMERYS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IMERYS NK Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPNK/)

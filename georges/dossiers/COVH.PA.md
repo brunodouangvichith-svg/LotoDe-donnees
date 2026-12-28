@@ -1,6 +1,6 @@
 # Covivio Hotels (COVH.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 33
 - Devise : EUR
-- Capitalisation : 3,222,826,496
-- PER (12 mois) : 9.53271
-- PER (prévu) : 11.929824
-- Cours / valeur comptable : 0.8912967
+- Capitalisation : 3,207,028,224
+- PER (12 mois) : 9.48598
+- PER (prévu) : 11.871345
+- Cours / valeur comptable : 0.8869276
 - Marge nette : 87.5%
 - Marge opérationnelle : 72.8%
 - ROE : 9.3%
@@ -66,14 +66,14 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Recherche web : secteur et parts de marché
 
+- Covivio SA (COV) Comparaison des Concurrents Déclarés ... : Covivio SA (COV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/covivio-COV/concurrents)
 - Investissement Hôteliers - Covivio Hotels : Le secteur de l’hôtellerie est en perpétuelle évolution. A même d’accompagner les enseignes dans leurs projets en bail, en murs et fonds ou en développement, Covivio Hotels se positionne à leurs côtés dans les métropoles européennes les plus dynamiqu (https://www.covivio-hotels.fr/)
 - Hotels - Covivio : Holding a portfolio of 284 hotels in 11 countries valued at €7.1 billion at the end-june 2026, Covivio (through its subsidiary Covivio Hotels) is the leading real estate partner of hotel operators in Europe (Accor, IHG, NH Hotel Group, B&B Hotels, Me (https://www.covivio.eu/en/expertise-and-portfolio/expertise/hotels/)
-- DOCUMENT D’ENREGISTREMENT UNIVERSEL - covivio-hotels.fr : Covivio Hotels a signé en parallèle pour 65 M€ en part du groupe (71 M€ à 100%) de nouveaux engagements de cessions en 2025 : 1 actif situé à Erfurt en Allemagne (39 M€), et 12 actifs en France (27 M€). (https://www.covivio-hotels.fr/app/uploads/sites/8/2026/03/covivio-hotels-document-denregistrement-universel-2025.pdf)
-- Société COVIVIO HOTELS : Chiffre d'affaires, statuts, extrait ... : Cette autorisation est destinée à permettre à la Société de poursuivre les objectifs suivants, dans le respect des dispositions législatives et réglementaires applicables : - remettre les actions lors de l’exercice de droits attachés à des valeurs mo (https://www.pappers.fr/entreprise/covivio-hotels-955515895)
+- Covivio Hotels : secteur d’activité, comparables et ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/COVHp)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Covivio Hotels : chiffre d'affaires ... : Nov 26, 2026 · Retrouvez les comptes consolidés IFRS de Covivio Hotels : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/covivio-hotels-FR0000060303-comptes.html)
 - Résultats annuels 2024 - Covivio : Feb 19, 2025 · Découvrez les résultats annuels 2024 de Covivio : un bilan renforcé et des perspectives favorables. (https://www.covivio.eu/fr/groupe/communications-groupe/communiques-de-presse/resultats-annuels-2024/)
-- Documentation, rapport financier - Covivio Hotels : Accédez aux derniers rapports financiers annuels / semestriels et documents de référence de Covivio Hotels, anciennement Foncière des Murs. (https://www.covivio-hotels.fr/finance/documentation-rapport-financier/)
 - Résultats annuels 2025 de Covivio Hotels : Une trajectoire de ... : Lors de sa revue annuelle, S&P Global Ratings a confirmé la notation financière de Covivio Hotels à BBB+, perspective stable. Cette confirmation vient reconnaître la solidité du profil opérationnel et financier de la société. (https://www.covivio-hotels.fr/app/uploads/sites/8/2026/02/cp-coviviohotels-resultatsannuels2025.pdf)
+- Documentation, rapport financier - Covivio Hotels : Accédez aux derniers rapports financiers annuels / semestriels et documents de référence de Covivio Hotels, anciennement Foncière des Murs. (https://www.covivio-hotels.fr/finance/documentation-rapport-financier/)

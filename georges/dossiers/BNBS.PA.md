@@ -1,12 +1,12 @@
 # Delta Drone SA (BNBS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Devise : EUR
 - Plus haut 52 sem. : 0.0018
-- Plus bas 52 sem. : 0.0018
+- Plus bas 52 sem. : 0.0016
 
 ## États financiers (4 derniers exercices)
 
@@ -51,11 +51,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - Concurrents de DELTA DRONE SA - FranceEnvironnement : Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à DELTA DRONE SA. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/delta-drone-sa-400035639/concurrents)
 - Les marques concurrente de DELTA DRONE : Créée en 2011 (France), DELTA DRONE possède 7 marques sœurs et 2493 marques concurrentes. La marque DELTA DRONE est détenue par TONNER, société cotée à Etats-Unis. L'ISIN, code boursier de la société, est FR0011522168. DELTA DRONE appartient au secte (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-delta-drone-40000009959-fr0011522168/marques-concurrentes/)
 - Delta Drone SA : Performances sectorielles - Equipements de ... : Comparaison sectorielle Delta Drone SA Equipements de communication et satellites (Valeurs industrielles) - Performances sectorielles ZB_13535346:SWX (https://www.zonebourse.com/cours/action/DELTA-DRONE-SA-13535346/secteur/)
-- Delta Drone SA (BNBS.PA) Stock Price, News, Quote & History ... : Find the latest Delta Drone SA (BNBS.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/BNBS.PA/?fr=sycsrp_catchall)
+- About Tonner Drones SA (ALTD) - Investing.com : This page offers an in-depth profile of Tonner Drones SA, including a general overview of the company's business and key management. (https://www.investing.com/equities/delta-drone-sa-company-profile)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats entreprise DELTA DRONE, chiffre d'affaires (CA) et ... : Consultez les données financières de DELTA DRONE DLRWD OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/3kDLRWD/)
 - Delta Drone 2025 filings — annual reports & disclosures : All 52 regulatory filings released by Delta Drone in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/delta-drone/2025/)
-- Société DELTA DRONE ENGINEERING : Chiffre d'affaires, statuts ... : DELTA DRONE ENGINEERING à LES SORINIERES (44840) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/delta-drone-engineering-505397075)
+- Delta Drone Investor Relations — Annual Reports & Filings ... : Delta Drone investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/delta-drone/)
 - Delta Drone : résultats, chiffre d'affaires et PER : Consultez les données financières de Delta Drone (EPA ALDR, FR0011522168) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/aldr-delta-drone/finances)

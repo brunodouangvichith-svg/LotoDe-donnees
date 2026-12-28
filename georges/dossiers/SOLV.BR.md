@@ -1,6 +1,6 @@
 # Solvac S.A. (SOLV.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -59,22 +59,22 @@ Prochaine publication de résultats : 2027-03-05
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Solvac S.A. : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Solvac S.A. Produits chimiques de diversification (Matériaux de base) - Performances sectorielles SOLV:EBR (https://www.zonebourse.com/cours/action/SOLVAC-S-A-6094/secteur-finances/)
+- Solvac S.A. : Performances sectorielles - Produits chimiques ... : Comparaison sectorielle Solvac S.A. Produits chimiques de diversification (Matériaux de base) - Performances sectorielles SOLV:EBR (https://www.zonebourse.com/cours/action/SOLVAC-S-A-6094/secteur/)
 - Solvac S.A. : Comparaison Sectorielle (Produits chimiques de ... : Comparaison sectorielle Solvac S.A. Produits chimiques de diversification (Matériaux de base) - Performances sectorielles SOLV:EBR (https://www.zonebourse.com/cours/action/SOLVAC-S-A-6094/secteur-consensus/)
-- Solvac SA (ENXTBR:SOLV) Market Cap - Investing.com : Oct 25, 2026 · Solvac SA (ENXTBR:SOLV) Market Cap as of today is 1.828 B. Compare the current Market Cap against historical performance and benchmark the SOLV Market Cap against competitors. (https://www.investing.com/pro/ENXTBR:SOLV/explorer/marketcap)
-- Solvac S.A. (SLVAF) Stock Competitors & Similar Stocks ... : Solvac S.A. (SLVAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SLVAF/peers/comparison)
+- Solvac SA (SOLV) Capitalisation - Investing.com : Nov 18, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Solvac SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/ENXTBR:SOLV/explorer/marketcap)
+- Chiffres clés  Solvac : (1) Tous les calculs par action sont basés sur 21 375 033 actions Solvac. (2) Le potentiel de distribution de Solvac S.A est déterminé par les dividendes reçus de Solvay S.A. et de Syensqo S.A. en cash durant l’exercice. (https://www.solvac.be/investisseurs/chiffres-cles/)
 
 ## Recherche web : résultats et perspectives
 
 - RAPPORT ANNUEL 2025 - solvac.be : Le rapport de gestion contient un exposé fidèle sur l’évolution des affaires, les résultats et la situation de l’émetteur, ainsi qu’une description des principaux risques et incertitudes auxquels il est confronté. (https://www.solvac.be/wp-content/uploads/2026/04/Solvac-annual-report-2025-FR.pdf)
 - Chiffres clés  Solvac : (1) Tous les calculs par action sont basés sur 21 375 033 actions Solvac. (2) Le potentiel de distribution de Solvac S.A est déterminé par les dividendes reçus de Solvay S.A. et de Syensqo S.A. en cash durant l’exercice. (https://www.solvac.be/investisseurs/chiffres-cles/)
 - Comptes et résultats Solvac : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Solvac : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/solvac-BE0003545531-comptes.html)
-- Solvac - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Solvac de 2011 à 2025 Solvac S.A. est une holding belge basée à Bruxelles. Elle regroupe les participations des familles fondatrices du groupe chimique Solvay. Elle est l'actionnaire de référence des groupes chimiques Solvay et Syens (https://companiesmarketcap.com/fr/solvac/rapports-annuels/)
+- Solvac - Rapports annuels - CompaniesMarketCap.com : Solvac S.A. est une holding belge basée à Bruxelles. Elle regroupe les participations des familles fondatrices du groupe chimique Solvay. Elle est l'actionnaire de référence des groupes chimiques Solvay et Syensqo. (https://companiesmarketcap.com/fr/solvac/rapports-annuels/)

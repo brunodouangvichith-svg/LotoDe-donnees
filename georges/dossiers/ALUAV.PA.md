@@ -1,6 +1,6 @@
 # Embention Sistemas Inteligentes, S.A. (ALUAV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,9 @@
 - Pays : United States
 - Effectif : 170
 - Devise : EUR
-- PER (12 mois) : 33.75
-- Cours / valeur comptable : 8.204193
+- Capitalisation : 152,651,536
+- PER (12 mois) : 33.0
+- Cours / valeur comptable : 8.021878
 - Marge nette : 37.4%
 - Marge opérationnelle : 45.0%
 - ROE : 34.6%
@@ -65,13 +66,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Autopilots and components for UAV & UAM  Embention : Embention offers unmatched customer services, superior technology, robust performance and highly competitive pricing. The one single factor which makes Embention a leader among its competitors is the certifications it has for its products. (https://www.embention.com/)
-- Investor Relations  Embention : What sets Embention apart from other companies in the drone and eVTOL sector? Unlike most competitors, Embention is certified by EASA as both APDOA and POA, validating our capability to design and manufacture certified aeronautical avionics. (https://www.embention.com/investors/)
-- EMBENTION  ES0105639001  Euronext exchange Live quotes : Stock EMBENTION SISTEMAS INTELIGENTES Common Stock ES0105639001 ALXP Euronext Growth Paris Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/ES0105639001-XMLI)
-- Embention Sistemas Inteligentes SA Chiffre d'affaires : Dec 14, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Embention Sistemas Inteligentes SA car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/XPAR:ALUAV/explorer/total_rev)
+- About us - Embention : Embention is a pioneering company in autopilots and safety-critical avionics for autonomous vehicles. We are the only autopilot manufacturer for drones and eVTOLs currently in the process of obtaining ETSO certification for autopilots (ETSO C198). (https://www.embention.com/about-us/)
+- EMBENTION  ES0105639001  Euronext exchange Live quotes : 6 days ago · Stock EMBENTION SISTEMAS INTELIGENTES Common Stock ES0105639001 ALXP Euronext Growth Paris Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/ES0105639001-XMLI)
+- Embention Sistemas Inteligentes, S.A. Stock : Dec 31, 2006 · Embention Sistemas Inteligentes, S.A., pioneer in autopilots and safety-critical avionics for autonomous vehicles since 2007, is leader in components for UAS & eVTOL, developing high performance systems for UAM. (https://www.marketscreener.com/quote/stock/EMBENTION-SISTEMAS-INTELI-137037470/)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations  Embention : Embention, leader in advanced drone control solutions for defense, advanced air mobility and commercial applications, announced its listing on Euronext Growth Paris, following its transfer from Euronext Access Paris. EBITDA reached €6.6 million with  (https://www.embention.com/investors/)
 - Embention Sistemas Inteligentes, S.A. publie ses résultats ... : Oct 30, 2026 · Embention Sistemas Inteligentes, S.A. a publié ses résultats pour le semestre clos le 30 juin 2026. Sur le semestre, la société a enregistré un chiffre d’affaires de 10,67 millions... (https://www.zonebourse.com/actualite-bourse/embention-sistemas-inteligentes-s-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785fd8d181f627)
+- ALUAV.FR  Embention Sistemas Inteligentes S.A. Financial ... : Embention Sistemas Inteligentes S.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ALUAV.FR financial statements in full. (https://www.wsj.com/market-data/quotes/FR/ALUAV/financials)
 - Chiffre d'affaires et résultat Embention Sistemas Inteligente ... : Consultez les comptes détaillés de la société Embention Sistemas Inteligente. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/embention-sistemas-inteligente-ES0105639001,FR.html)
-- Embention Sistemas Inteligentes, S.A.: Agenda Calendrier ... : Nov 13, 2026 · Embention Sistemas Inteligentes, S.A.: Agenda, historique des publications de résultats et attentes des analystes pour la société Embention Sistemas Inteligentes, S.A. ... (https://www.zonebourse.com/cours/action/EMBENTION-SISTEMAS-INTELI-137037470/agenda/)

@@ -1,6 +1,6 @@
 # Hunter Group ASA (HUNT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 3
 - Devise : NOK
-- Capitalisation : 4,165,499,392
-- PER (12 mois) : 1.9433962
-- Cours / valeur comptable : 2.4692938
+- Capitalisation : 4,367,708,160
+- PER (12 mois) : 2.037736
+- Cours / valeur comptable : 2.5891626
 - Marge nette : 95.9%
 - Marge opérationnelle : 97.9%
 - ROE : 227.4%
 - Liquidité générale : 3.973
 - Rendement du dividende (%) : 3.17
 - Bêta : 1.992
-- Plus haut 52 sem. : 31.4
+- Plus haut 52 sem. : 33.5
 - Plus bas 52 sem. : 1.604
 
 ## Activité (Yahoo Finance)
@@ -69,14 +69,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Hunter Group ASA (OSL:HUNT) Stock Price, Chart & NewsHunter Group ASA, HUNT:OSL profile - FT.comHunter Group as – Fortis : 3 days ago · Get the latest Hunter Group ASA (OSL:HUNT) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · Hunter Group ASA (HUNT:OSL) company profile with history, revenue, mergers & acquisitions (https://stockanalysis.com/quote/osl/HUNT/)
-- Hunter Group ASA, HUNT:OSL profile - FT.com : 3 days ago · Hunter Group ASA (HUNT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=HUNT:OSL)
+- Hunter Group ASA : Performances sectorielles - Sociétés ... : 5 days ago · Comparaison sectorielle Hunter Group ASA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles HUNT: (https://www.zonebourse.com/cours/action/HUNTER-GROUP-ASA-1413104/secteur/)
+- Hunter Group ASA, HUNT:OSL profile - FT.com : 5 days ago · Hunter Group ASA (HUNT:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=HUNT:OSL)
+- Hunter Group ASA : Performances sectorielles - Sociétés ... : Comparaison sectorielle Hunter Group ASA Sociétés holdings - Autres (Services Financiers) - Performances sectorielles HUNTO:STO (https://www.zonebourse.com/cours/action/HUNTER-GROUP-ASA-61747285/secteur/)
 - Hunter Group as – Fortis Fortuna Adiuvat : Hunter Group ASA is a publicly traded investment company focusing on investments in the maritime and energy sectors. Hunter Group ASA is listed on Euronext Expand under the ticker “HUNT”. (https://huntergroup.no/)
-- Action Hunter Group ASA  Cours HUNT Bourse Oslo Bors ... : Feb 14, 2023 · Hunter Group ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Hunter Group ASA  HUNT  NO0012953720  Oslo Bors (https://www.zonebourse.com/cours/action/HUNTER-GROUP-ASA-1413104/)
 
 ## Recherche web : résultats et perspectives
 
-- Hunter Group ASA Q3 2026 results : Hunter Group ASA announced on 9 October 2026 that one of their counterparties continues to dispute its contractual obligation and has paid approximately USD 12.7 million less than the amount due for September 2026. (https://huntergroup.no/app/uploads/20261120-hgasa-q3-2026.pdf)
+- Hunter Group ASA Q4 & Annual report 2025 : Hunter Group ASA’s Board of Directors review and approves this Corporate Governance Policy annually, which can also be found on its website (www.huntergroup.no) and is included in the annual report. (https://huntergroup.no/app/uploads/20260226-hgasa-ar-2025.pdf)
 - Hunter Group ASA 2026 filings — annual reports & disclosures : All 120 regulatory filings released by Hunter Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hunter-group-asa/2026/)
 - Hunter Group ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Hunter Group ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/hunter-group-asa/)
-- HUNT Hunter Group ASA Financial Statements  Morningstar : Analyze Hunter Group ASA HUNT stock with quarterly and annual revenue, net income, and cash flow trends from the last fiscal year (https://global.morningstar.com/en-eu/investments/stocks/0P0000J4UD/financials)
+- Hunter Group ASA (HUNT) Financials  Hub-Equity : Source: Hunter Group ASA annual_report filing (FY2025). Full income statement, balance sheet and cash flow, restatement-aware and traceable to the source filing, at Hub-Equity. (https://hub-equity.com/company/HUNT.XOSL)

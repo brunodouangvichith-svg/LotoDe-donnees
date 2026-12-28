@@ -1,6 +1,6 @@
 # Garofalo Health Care S.p.A. (GHC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,329
 - Devise : EUR
-- Capitalisation : 449,200,224
-- PER (12 mois) : 28.222221
-- PER (prévu) : 18.67647
-- Cours / valeur comptable : 1.323951
+- Capitalisation : 445,663,200
+- PER (12 mois) : 27.999998
+- PER (prévu) : 18.529411
+- Cours / valeur comptable : 1.3135263
 - Marge nette : 3.3%
 - Marge opérationnelle : 10.0%
 - ROE : 4.6%
@@ -72,10 +72,7 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Garofalo Health Care S.P.A. (GHC) vs. Competitors : Find Garofalo Health Care S.P.A. Stock competitors. Compare other Stocks that are similar to GHC in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:ghc/similar-stocks)
-- Garofalo Health Care - 2025 Company Profile, Funding ... - TracxnGarofalo Health Care S.p.A. : Comparaison sectorielle p : Oct 16, 2025 · Explore Garofalo Health Care's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. Comparaison sectorielle Garofalo Health Care S.p.A. Hôpitaux, cliniques et soins de santé pri (https://tracxn.com/d/companies/garofalo-health-care/__RzG1F0wRcQyt5HNuKBQQX6pcRz2sFrAoMQILJP3Uzw8)
-- Garofalo Health Care S.p.A. : Comparaison sectorielle par ... : Comparaison sectorielle Garofalo Health Care S.p.A. Hôpitaux, cliniques et soins de santé primaires (Santé) - Performances sectorielles GHC: (https://www.zonebourse.com/cours/action/GAROFALO-HEALTH-CARE-S-P--124007854/secteur-notations/)
-- Homepage  Garofalo Health Care : GHC - Garofalo Health Care S.p.A. is the first and only Italian private healthcare company to be listed on the Euronext STAR segment of the Italian Stock Exchange and is headquartered in Rome. (https://www.garofalohealthcare.com/en)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

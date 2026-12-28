@@ -1,6 +1,6 @@
 # Equasens Société anonyme (EQS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,500
 - Devise : EUR
-- Capitalisation : 451,654,368
-- PER (12 mois) : 11.602317
-- PER (prévu) : 9.231951
-- Cours / valeur comptable : 1.8069754
+- Capitalisation : 448,648,384
+- PER (12 mois) : 11.525097
+- PER (prévu) : 9.1705065
+- Cours / valeur comptable : 1.794949
 - Marge nette : 16.7%
 - Marge opérationnelle : 20.5%
 - ROE : 17.2%
@@ -69,9 +69,12 @@ Prochaine publication de résultats : 2027-03-30
 
 - Equasens — Wikipédia : Equasens (anciennement Pharmagest Interactive) est une entreprise spécialisée dans le développement et la commercialisation de solutions informatiques pour les professionnels de santé et leurs patients. Elle est cotée à la Bourse de Paris, où elle fa (https://fr.wikipedia.org/wiki/Equasens)
 - Equasens - Acteur structurant de solutions pour les ... : Equasens accueille Santé Logiciels, partenaire historique de sa division Medical Solutions, qui équipe plus de 1 000 professionnels de santé. Cette acquisition vise à accélérer le développement de Santé Logiciels et à renforcer la proximité entre les (https://equasens.com/)
-- Equasens SA, EQS:PAR profile - FT.com - Financial Times : 2 days ago · Equasens SA (EQS:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EQS:PAR)
 - Equasens (EQS) Publicly Disclosed Competitors Comparison  ADVFN : Equasens (EQS) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EQS/competitors)
+- Les marques concurrente de Equasens : Equasens, créée en 1996 (France), appartient à notre Top notoriété web Prestataires et services de santé, a 38 marques sœurs et 225 marques concurrentes. La marque Equasens est détenue par EQUASENS, société cotée à Paris. Le code ISIN de EQUASENS (nu (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-equasens-40000030181-fr0012882389/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats annuels 2025 Equasens publie de solides ... : Hormis le secteur de la formation pénalisé par les incertitudes réglementaires de l’année 2025, les activités françaises et européennes de la Division ont connu une nette croissance du chiffre d’affaires. (https://equasens.com/wp-content/uploads/2026/03/CP_EQUASENS_20260330_Resultats-annuels-2025_FR.pdf)
+- Equasens : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Equasens : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/equasens-FR0012882389-comptes.html)
+- Résultats Annuels 2025 - Equasens - Acteur structurant de ... : Résultats Annuels 2025 Données personnelles Mentions légales Politique de confidentialité (https://equasens.com/communique/resultats-annuels-2025/)
+- Equasens: Agenda Calendrier Financier et Publications de ... : 15 hours ago · Equasens: Agenda, historique des publications de résultats et attentes des analystes pour la société Equasens  Euronext Paris (https://www.zonebourse.com/cours/action/EQUASENS-23277319/agenda/)

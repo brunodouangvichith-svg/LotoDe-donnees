@@ -1,6 +1,6 @@
 # Technip Energies N.V. (TE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 18,000
 - Devise : EUR
-- Capitalisation : 6,239,671,296
-- PER (12 mois) : 23.842106
-- PER (prévu) : 12.62775
-- Cours / valeur comptable : 2.912013
+- Capitalisation : 6,274,105,856
+- PER (12 mois) : 23.973684
+- PER (prévu) : 12.697439
+- Cours / valeur comptable : 2.9280834
 - Marge nette : 3.6%
 - Marge opérationnelle : 5.4%
 - ROE : 12.3%
@@ -77,9 +77,9 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : secteur et parts de marché
 
 - Top Technip Energies Competitors and Alternatives  Craft.co : Technip Energies's main competitors include PTW Energy Services, Electric Sky, ESM Power and Resonance Power Systems. Compare Technip Energies to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/technip-energies/competitors)
-- Technip Energies N.V. (THNPY) Stock Competitors & Similar ...Technip Energies NV (TE) Comparaison des Concurrents Déclar : Technip Energies N.V. (THNPY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Technip Energies NV (TE) comparaison des indicateurs - comparez les concurrents p (https://seekingalpha.com/symbol/THNPY/peers/comparison)
+- Technip Energies N.V. (THNPY) Stock Competitors & Similar ...Technip Competitors - ComparablyTechnip Energies NV (TE) Co : Technip Energies N.V. (THNPY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. See below how Technip compares to its competitors with CEO Rankings, Product & Se (https://seekingalpha.com/symbol/THNPY/peers/comparison)
+- Technip Competitors - Comparably : See below how Technip compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/technip/competitors)
 - Technip Energies NV (TE) Comparaison des Concurrents Déclarés ... : Technip Energies NV (TE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/technip-energies-nv-TE/concurrents)
-- Technip Competitors - Comparably : Technip competitors include Saipem, Petrofac and Total. Technip ranks 1st in Employee Net Promoter Score on Comparably vs its competitors. See below how Technip compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer (https://www.comparably.com/companies/technip/competitors)
 
 ## Recherche web : résultats et perspectives
 

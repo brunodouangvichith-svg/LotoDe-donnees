@@ -1,6 +1,6 @@
 # Belgrano (BGO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,441
 - Devise : EUR
-- Capitalisation : 171,070,672
-- PER (prévu) : 18.93757
-- Cours / valeur comptable : 0.60399246
+- Capitalisation : 179,527,552
+- PER (prévu) : 19.873749
+- Cours / valeur comptable : 0.6338509
 - Marge nette : 2.1%
 - Marge opérationnelle : -0.1%
 - ROE : -12.6%
@@ -67,13 +67,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Belgrano (entreprise) — Wikipédia : En 1995, Chargeurs est ainsi un groupe industriel diversifié, de dimension mondiale (plus de 75 % de son chiffre d’affaires est réalisé hors de France), qui exerce dans deux grands domaines d’activité : la communication et l'industrie textile. (https://fr.wikipedia.org/wiki/Belgrano_(entreprise))
-- Belgrano (BGO) Comparaison des Concurrents Déclarés ... : Nov 2, 2026 · Belgrano (BGO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/belgrano-BGO/concurrents)
-- Résultats financiers – Belgrano : May 12, 2026 · Résultats financiers de Belgrano : résultats annuels et semestriels, chiffre d’affaires trimestriel. (https://belgranogroup.com/investisseurs/resultats-financiers/)
+- Belgrano (BGO) Comparaison des Concurrents Déclarés ... : Belgrano (BGO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/belgrano-BGO/concurrents)
+- Belgrano (BGO) Publicly Disclosed Competitors Comparison  ADVFN : Belgrano (BGO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/BGO/competitors)
 - Belgrano : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/BGOp)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats financiers – Belgrano : May 12, 2026 · Résultats financiers de Belgrano : résultats annuels et semestriels, chiffre d’affaires trimestriel. (https://belgranogroup.com/investisseurs/resultats-financiers/)
-- Financial results – Belgrano : May 12, 2026 · Belgrano financial results: annual and half-year results, quarterly revenue. (https://belgranogroup.com/en/investisseurs/resultats-financiers/)
-- Comptes et résultats Belgrano : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Belgrano : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/belgrano-FR0000130692-comptes.html)
-- Société BELGRANO : Chiffre d'affaires, statuts, extrait d ... : En conséquence, l'article 3 « Dénomination – Siège » des statuts est modifié comme suit : « ARTICLE 3 - DÉNOMINATION - SIÈGE La société a pour dénomination : BELGRANO (…) (https://www.pappers.fr/entreprise/belgrano-390474898)
+- Comptes et résultats Belgrano : chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Belgrano : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/belgrano-FR0000130692-comptes.html)
+- Chiffres clés – Belgrano : Dec 31, 2025 · Chiffres clés de Belgrano : actif net réévalué, portefeuille d’actifs, plateformes et données financières. (https://belgranogroup.com/investisseurs/chiffres-cles/)
+- Chiffre d'affaires et résultat Belgrano, comptes détaillés ... : Consultez les comptes détaillés de la société Belgrano. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/belgrano-FR0000130692,FR.html)

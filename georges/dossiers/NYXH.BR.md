@@ -1,6 +1,6 @@
 # Nyxoah SA (NYXH.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 153
 - Devise : EUR
-- Capitalisation : 81,370,336
-- PER (prévu) : -1.582805
-- Cours / valeur comptable : 1.1979011
+- Capitalisation : 78,111,448
+- PER (prévu) : -1.5194136
+- Cours / valeur comptable : 1.1499251
 - Marge nette : 0.0%
 - Marge opérationnelle : -282.5%
 - ROE : -151.8%
@@ -76,14 +76,14 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- Nyxoah SA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NYXOAH-SA-116960804/secteur-valorisation/)
+- Top Nyxoah (NYXH) Competitors 2026  MarketBeat : 5 days ago · Is Nyxoah (NASDAQ:NYXH) the best stock in the Healthcare Equipment & Supplies industry? Compare NYXH to competitors like OWLT and APYX with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/NYXH/competitors-and-alternatives/)
 - Nyxoah SA : Comparaison Sectorielle (Equipement et ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NYXOAH-SA-116960804/secteur-consensus/)
-- Nyxoah SA: Shareholders Board Members Managers and Company ... : Jul 14, 2009 · Nyxoah SA is a health-technology company focused on the development and commercialization of solutions and services to treat sleep disordered breathing conditions. Nyxoah SA's innovative solution platform is based on the Genio® system, (https://www.marketscreener.com/quote/stock/NYXOAH-SA-112544313/company/)
-- Action Nyxoah : faut-il l'acheter ? Avis des analystes : 3 days ago · Action Nyxoah : cours, consensus et objectif de cours des analystes, données financières et analyse technique. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/nyxoah-BE0974358906.html)
+- Nyxoah SA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/NYXOAH-SA-116960804/secteur-valorisation/)
+- Nyxoah (NYXH) Stock Price, Chart & NewsAction Nyxoah : faut-il l'acheter ? Avis des analystesNyxoah SA: Shareholders Boa : 3 days ago · A detailed overview of Nyxoah SA (NYXH) stock, including real-time price, chart, key statistics, news, and more. 5 days ago · Action Nyxoah : cours, consensus et objectif de cours des analystes, données financières et analyse technique.  (https://stockanalysis.com/stocks/nyxh/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Nyxoah : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Nyxoah : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nyxoah-BE0974358906-comptes.html)
+- Comptes et résultats Nyxoah : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Nyxoah : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nyxoah-BE0974358906-comptes.html)
+- investors.nyxoah.com : Nous sommes heureux de vous présenter le rapport annuel 2025 relatif aux États financiers consolidés de Nyxoah au 31 décembre 2025 préparé conformément aux IFRS (International Financing Reporting Standards) telles qu’elles ont été approuvées par l’Un (https://investors.nyxoah.com/sites/default/files/2026-03/263010_Nyxoah+Annual+report+2025_FR_full.pdf)
+- Nyxoah SA 2026 filings — annual reports & disclosures : All 129 regulatory filings released by Nyxoah SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nyxoah-sa/2026/)
 - Nyxoah : chiffre d'affaires, employés et comptes annuels  Bizzy : Dec 18, 2026 · Données de l'entreprise Nyxoah à Mont-Saint-Guibert (TVA BE 0817.149.675) : adresse, activité, chiffre d'affaires, dirigeants et comptes annuels. (https://be.bizzy.ai/fr/0817149675/nyxoah)
-- 252679 Nyxoah Annual report 2024 FR coverimport : Chers actionnaires, Nous sommes heureux de vous présenter le rapport annuel 2024 relatif aux États fi nanciers consolidés de Nyxoah au 31 décembre 2024 préparé conformément aux IFRS (International Financing Reporting Standards) telles qu’elles ont ét (https://investors.nyxoah.com/sites/default/files/2025-05/DOC+10+-+Annual+report+2024+(FR).pdf)
-- Résultats entreprise NYXOAH, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de NYXOAH NYXH Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-NYXH/)

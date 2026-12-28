@@ -1,6 +1,6 @@
 # Arctic Fish Holding AS (AFISH.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -70,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Q3 2026 Presentation - arcticfish.is : An extraordinary general meeting of Arctic Fish Holding AS (the "Company") was held today on the 11th of December 2026 at 13:00 hours (CET). Each year, we produce 15,000 tons of premium-quality salmon, ensuring a consistent supply for our global cons (https://www.arcticfish.is/investor-relations/)
-- Compare Arctic Fish Holding AS (AFISH) vs. Competitors - TipRanks : Find Arctic Fish Holding AS Stock competitors. Compare other Stocks that are similar to AFISH in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:afish/similar-stocks)
-- Arctic Fish Holding AS (OB:AFISH) Market Cap - Investing.com : Nov 30, 2026 · We've identified the following companies as similar to Arctic Fish Holding AS because they operate in a related industry or sector. (https://www.investing.com/pro/OB:AFISH/explorer/marketcap)
-- Arctic Fish Holding : Comparaison sectorielle de la santé ... : Comparaison sectorielle Arctic Fish Holding Aquaculture (Consommation non cyclique) - Performances sectorielles AFISH: (https://www.zonebourse.com/cours/action/ARCTIC-FISH-HOLDING-119203608/secteur-finances/)
+- Arctic Fish Holding (Aquaculture) : Dividend & yield comparisons : March 14, 2025 - Sector comparison Arctic Fish Holding Aquaculture (Consumer Non-Cyclicals) - Sector performance 6TW.FRA 
+- Arctic Fish Holding (OB:AFISH) Stock Valuation, Peer Comparison & Price Targets - Simply Wall St : Research Arctic Fish Holding's (OB:AFISH) stock key valuation metrics while comparing it with its industry peers & market side by side. 
+- Arctic Fish Holding (OB:AFISH) - Stock Analysis - Simply Wall St : October 1, 2025 - Research Arctic Fish Holding's (OB:AFISH) fundamentals, past performance, valuation, dividends and more. 
+- Arctic Fish Holding (OB:AFISH) Stock Price - Simply Wall St : Find the latest Arctic Fish Holding AS (OB:AFISH) stock price, share price history, and explore other investor’s opinions to make your investment… 
 
 ## Recherche web : résultats et perspectives
 
 - Arctic Fish Holding 2026 filings — annual reports & disclosures : All 39 regulatory filings released by Arctic Fish Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arctic-fish-holding/2026/)
 - Q3 2026 Presentation - arcticfish.is : An extraordinary general meeting of Arctic Fish Holding AS (the "Company") was held today on the 11th of December 2026 at 13:00 hours (CET). Each year, we produce 15,000 tons of premium-quality salmon, ensuring a consistent supply for our global cons (https://www.arcticfish.is/investor-relations/)
 - Annual Report 2025 - arcticfish.is : Since harvesting our first salmon in 2019, Arctic Fish has produced a total of 68,140 tonnes. In just over a decade, we have built one of the largest companies in the Westfjords of Iceland, making a meaningful contribution to regional development. (https://www.arcticfish.is/wp-content/uploads/bsk-pdf-manager/2026/03/Arctic-Fish-Annual-Report-2025.pdf)
-- Arctic Fish Holding (AFISH) Annual Reports & Filings : Arctic Fish Holding annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/arctic-fish-holding/)
+- Arctic Fish Holding Annual Report 2025 - financialfilings.com : Mar 25, 2026 · Arctic Fish Holding AS is exposed to a number of underlying economic factors which affect the overall results, such as salmon prices, foreign exchange rates and interest rates, as well as financial instruments with fair values derived  (https://financialfilings.com/filings/arctic-fish-holding/annual-report/2026/33036940/)

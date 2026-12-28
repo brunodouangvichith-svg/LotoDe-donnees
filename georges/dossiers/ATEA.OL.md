@@ -1,6 +1,6 @@
 # Atea ASA (ATEA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 8,069
 - Devise : NOK
-- Capitalisation : 21,189,570,560
-- PER (12 mois) : 17.623026
-- PER (prévu) : 16.513926
-- Cours / valeur comptable : 5.1194906
+- Capitalisation : 21,301,213,184
+- PER (12 mois) : 17.715878
+- PER (prévu) : 16.600933
+- Cours / valeur comptable : 5.146464
 - Marge nette : 3.0%
 - Marge opérationnelle : 3.7%
 - ROE : 29.4%
@@ -20,7 +20,7 @@
 - Liquidité générale : 0.912
 - Rendement du dividende (%) : 3.95
 - Bêta : 0.709
-- Plus haut 52 sem. : 190.4
+- Plus haut 52 sem. : 191.6
 - Plus bas 52 sem. : 134.4
 
 ## Activité (Yahoo Finance)
@@ -77,14 +77,8 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- Atea Competitors: Complete List & Market Landscape : The complete competitive landscape for Atea, including Advania, Bechtle, Dustin, Proact, CGI, Tieto, SoftwareOne, Computacenter, and Iver. (https://www.distillintelligence.com/competitors/atea)
-- Top Atea Competitors & Alternatives 2026  Gartner Peer ... : Learn more about the top Atea competitors & alternatives. Read the latest reviews and find the best Software Resellers service. (https://www.gartner.com/reviews/market/software-resellers/vendor/atea/alternatives)
-- Atea ASA : Comparaison Sectorielle (Services et conseil en ... : Comparaison sectorielle Atea ASA Services et conseil en informatique - Autres (Technologie) - Performances sectorielles MKL: (https://www.zonebourse.com/cours/action/ATEA-ASA-50911425/secteur-consensus/)
-- Atea ASA (PK) (ATEAY) Publicly Disclosed Competitors ... - ADVFN : 2 days ago · Atea ASA (PK) (ATEAY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/ATEAY/competitors)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- ATEA - Atea ASA Financials  Morningstar : 4 days ago · Review quarterly and annual revenue, net income, and cash flow for Atea ASA (ATEA:XOSL) stock through the last fiscal year. (https://www.morningstar.com/stocks/xosl/atea/financials)
-- Atea ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💼 Services professionnels 🖥️ services informatiques Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/atea-asa/rapports-annuels/)
-- Atea ASA (OSL:ATEA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Atea ASA (OSL:ATEA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ATEA/revenue/)
-- Atea ASA - Annual Reports - CompaniesMarketCap.com : Atea ASA is a Norwegian IT infrastructure company based in Oslo. It sells hardware and software from major technology vendors to businesses and public sector organizations in the Nordic and Baltic countries. (https://companiesmarketcap.com/atea-asa/annual-reports/)
+- recherche indisponible (No results found.)

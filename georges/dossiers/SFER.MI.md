@@ -1,6 +1,6 @@
 # Salvatore Ferragamo S.p.A. (SFER.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,275
 - Devise : EUR
-- Capitalisation : 819,165,120
-- PER (12 mois) : 83.166664
-- PER (prévu) : 29.977169
-- Cours / valeur comptable : 1.4104012
+- Capitalisation : 817,523,584
+- PER (12 mois) : 83.0
+- PER (prévu) : 31.748056
+- Cours / valeur comptable : 1.4075749
 - Marge nette : 1.0%
 - Marge opérationnelle : 4.3%
 - ROE : 1.7%
@@ -72,14 +72,11 @@ Prochaine publication de résultats : 2027-03-10
 
 ## Recherche web : secteur et parts de marché
 
-- Salvatore Ferragamo (company) - Wikipedia : Salvatore Ferragamo S.p.A. (Italian: salvaˈtoːre ferraˈɡaːmo), doing business as Ferragamo, is an Italian luxury fashion house focused on apparel, footwear, and accessories headquartered in Florence, Italy. (https://en.wikipedia.org/wiki/Salvatore_Ferragamo_(company))
+- Salvatore Ferragamo S.p.A. (SFRGY) Stock Competitors ... : Salvatore Ferragamo S.p.A. (SFRGY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... (https://seekingalpha.com/symbol/SFRGY/peers/comparison)
 - Salvatore Ferragamo SPA (PK) (SFRGY) Comparaison des ... : Sep 27, 2026 · Salvatore Ferragamo SPA (PK) (SFRGY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SFRGY/concurrents)
-- Salvatore Ferragamo (SFRGY) Stock Price, News & AnalysisSalvatore Ferragamo S.p.A. Research & Ratings  SFRGF  Barron'sSa : 3 days ago · Should You Buy or Sell Salvatore Ferragamo Stock? Get The Latest SFRGY Stock Analysis, Price Target, and Headlines at MarketBeat. Dec 17, 2026 · About Salvatore Ferragamo S.p.A. Salvatore Ferragamo SpA engages in the creation, developmen (https://www.marketbeat.com/stocks/OTCMKTS/SFRGY/)
-- Salvatore Ferragamo S.p.A. Research & Ratings  SFRGF  Barron'sSalvatore Ferragamo (company) - WikipediaSalvatore Competi : Dec 17, 2026 · About Salvatore Ferragamo S.p.A. Salvatore Ferragamo SpA engages in the creation, development and production of footwear, leather goods, apparel, accessories, and jewelry for men and women. Salvatore Ferragamo S.p.A. (Italian: salvaˈto (https://www.barrons.com/market-data/stocks/sfrgf/research-ratings)
+- Salvatore Competitors  Pink Sheets: SFRGY - Macroaxis : Salvatore Ferragamo SpA competes with Compagnie Financiere, Swatch Group, Christian Dior, Prada Spa, and Burberry Group; as well as few others. The company classifies itself under Consumer Cyclical sector and is part of Luxury Goods industry. (https://www.macroaxis.com/competition/SFRGY)
+- Action Salvatore Ferragamo S.p.A.  Cours SFER Bourse Borsa ...Salvatore Ferragamo’s Competitors, Revenue, Number of ...S : Sep 1, 2013 · Salvatore Ferragamo SpA est une entreprise italienne active dans le secteur de la mode. La société crée, développe et produit principalement des articles textiles et des chaussures. Salvatore Ferragamo is an Italy-based manufacturer and (https://www.zonebourse.com/cours/action/SALVATORE-FERRAGAMO-S-P-A-8180985/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Data - Investor Relations - Ferragamo Group : Dec 31, 2024 · Financial Data As of December 31, 2025, Salvatore Ferragamo Group registered: ... Below the revenues/net sales, registered by Salvatore Ferragamo Group as of December 31, 2025, breakdown by distribution channel, by region and by produc (https://group.ferragamo.com/en/investor-relations/financial-data/)
-- BIT:SFER Financials  Salvatore Ferragamo SpA - Investing.com : Explore the BIT:SFER financials. Find the Salvatore Ferragamo financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from ... (https://www.investing.com/equities/salvatore-ferragamo-italia-spa-financial-summary)
-- Salvatore Ferragamo Income Statement - Investing.com : Analyze the Salvatore Ferragamo SpA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/salvatore-ferragamo-italia-spa-income-statement)
-- SFER.IT  Salvatore Ferragamo S.p.A. Financial Statements - WSJSalvatore Ferragamo Investor Relations — Annual Reports .. : Salvatore Ferragamo S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View SFER.IT financial statements in full. Dec 31, 2025 · Salvatore Ferragamo is a luxury fashion house renowned for its Italian craftsman (https://www.wsj.com/market-data/quotes/IT/SFER/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

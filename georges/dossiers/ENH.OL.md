@@ -1,6 +1,6 @@
 # SED Energy Holdings Plc (ENH.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Cyprus
 - Effectif : 394
 - Devise : NOK
-- Capitalisation : 4,833,582,592
-- PER (12 mois) : 6.17757
-- PER (prévu) : 13.847862
-- Cours / valeur comptable : 1.5647527
+- Capitalisation : 5,023,708,160
+- PER (12 mois) : 6.4205604
+- PER (prévu) : 14.392558
+- Cours / valeur comptable : 1.626301
 - Marge nette : 32.9%
 - Marge opérationnelle : 38.6%
 - ROE : 25.8%
@@ -75,10 +75,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - SED Energy Holdings Plc (SBDXF) Stock Competitors & Similar ... : SED Energy Holdings Plc (SBDXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/SBDXF/peers/comparison)
-- Sed Energy Holdings Plc Compare against Competitors : Compare Sed Energy Holdings Plc against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:ENH/compare/OB:AKERDB:5CFADB:R8MDB:TD9BST:0DV1)
-- Sed Energy Holdings PLC, ENH:OSL profile - FT.com : 3 days ago · Sed Energy Holdings PLC is a Cyprus-based holding company primarily engaged in the offshore energy services sector. The Company invests in and operates businesses providing offshore... (https://markets.ft.com/data/equities/tearsheet/profile?s=ENH:OSL)
 - SED Energy Holdings Plc : Comparaison sectorielle par ... : Comparaison sectorielle SED Energy Holdings Plc Services liés au pétrole - topographie et cartographie (Energie) - Performances sectorielles ENH: (https://www.zonebourse.com/cours/action/SED-ENERGY-HOLDINGS-PLC-1413266/secteur-notations/)
+- Sed Energy Holdings PLC, ENH:OSL profile - FT.com : 5 days ago · Sed Energy Holdings PLC is a Cyprus-based holding company primarily engaged in the offshore energy services sector. The Company invests in and operates businesses providing offshore... (https://markets.ft.com/data/equities/tearsheet/profile?s=ENH:OSL)
+- SED Energy Holdings Plc : Comparaison Sectorielle (Services ... : Principaux concurrents ... Services liés au pétrole - topographie et cartographie Bourse Actions (https://www.zonebourse.com/cours/action/SED-ENERGY-HOLDINGS-PLC-173694863/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Report 2025 - energyholdings.cy : The consolidated financial statements of Energy Holdings reflect a continuation of Energy Drilling’s financials and include SeaBird Exploration’s results from the transaction closing date, 26 May 2025. (https://www.energyholdings.cy/files/General-meeting/2026/20260622/sed-energy-holdings-plc--annual-report-2025.pdf)
+- Société SED ENERGY : Chiffre d'affaires, statuts, extrait d ... : Sep 1, 2022 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/sed-energy-918858275)
+- SED Energy Holdings PLC 2026 filings — annual reports ... : Sep 4, 2026 · All 126 regulatory filings released by SED Energy Holdings PLC in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/seabird-explorat/2026/)
+- SED Energy Holdings PLC Annual Report 2025 - financialfilings.com : Apr 30, 2026 · 2025 was a pivotal year for Energy Holdings, marked by strong operational execution and strategic delivery, with high utilization supporting attractive and consistent shareholder returns. (https://financialfilings.com/filings/seabird-explorat/annual-report/2026/39054759/)

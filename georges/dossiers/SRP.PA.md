@@ -1,6 +1,6 @@
 # SRP Groupe S.A. (SRP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,076
 - Devise : EUR
-- Capitalisation : 94,938,600
-- PER (prévu) : -3.7272727
-- Cours / valeur comptable : 6.9491525
+- Capitalisation : 95,170,160
+- PER (prévu) : -3.736364
+- Cours / valeur comptable : 6.9661016
 - Marge nette : -4.7%
 - Marge opérationnelle : -6.6%
 - ROE : -91.2%
@@ -66,14 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- SRP Groupe S.A. (SRP) - List of Industry Peers & Competitors : View the list of industry peers and competitors for SRP Groupe S.A. (SRP). (https://fiscal.ai/company/XPAR_SRP/industry/)
-- Groupe Showroomprivé  Investisseurs - Groupe Showroomprivé : Le Groupe Showroomprivé est un acteur majeur de la vente en ligne mode et beauté. Composé de 6 entités aux expertises complémentaires, il compte 22 millions de clients et plus de 2000 marques partenaires. (https://showroomprivegroup.com/investisseurs/)
-- SRP Groupe SA Peers & Key Competitors - GlobalData : SRP Groupe SA - Company Profile Powered by All the sales intelligence you need on SRP Groupe SA in one solution. (https://www.globaldata.com/company-profile/srp-groupe-sa/competitors/)
-- SRP Groupe SA, SRP:PAR profile - FT.com - Financial Times : 2 days ago · SRP Groupe SA (SRP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SRP:PAR)
+- SRP Groupe (SRP) Publicly Disclosed Competitors Comparison ... : SRP Groupe (SRP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/SRP/competitors)
+- SRP Groupe S.A. (SRP) - List of Industry Peers & Competitors : SRP Groupe S.A. (SRP) ASOS Plc (ASC) Convatec Group PLC (CTEC) Zalando SE (ZAL) Fnac Darty SA (FNAC) boohoo group plc (DEBS) THG Plc (THG) Global Fashion Group S.A. (GFG) Westwing Group SE (WEW) ABOUT YOU Holding SE (YOU) Market CapGross Profit Margi (https://fiscal.ai/company/XPAR_SRP/industry/)
+- SRP Groupe SA Peers & Key Competitors - GlobalData : Discover information and data insights on SRP Groupe SA key competitors and market peers. (https://www.globaldata.com/company-profile/srp-groupe-sa/competitors/)
+- SRP Groupe SA, SRP:PAR profile - FT.com - Financial Times : 4 days ago · SRP Groupe SA (SRP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SRP:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- SRP Groupe Annual Report 2026 - financialfilings.com : Sep 30, 2026 · SRP Groupe (SRP · FR0013006558) Annual Report 2026, published Sept. 30, 2026. "Rapport Financier Annuel 2026" (https://financialfilings.com/filings/srp-groupe/annual-report/2026/64535676/)
-- SRP Groupe 2026 filings — annual reports & disclosures : All 72 regulatory filings released by SRP Groupe in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/srp-groupe/2026/)
-- SRP Groupe S.A. publie ses résultats annuels pour l'exercice ... : Apr 29, 2026 · SRP Groupe S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 558,95 ... (https://www.zonebourse.com/actualite-bourse/srp-groupe-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58dedb8efe2d)
-- Communiqués Financiers - Groupe Showroomprivé : Sep 29, 2026 · Le Groupe Showroomprivé est un acteur majeur de la vente en ligne mode et beauté. Composé de 6 entités aux expertises complémentaires, il compte 22 millions de clients et plus de 2000 marques partenaires. (https://showroomprivegroup.com/communiques-financiers/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

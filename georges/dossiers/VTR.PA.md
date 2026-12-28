@@ -1,6 +1,6 @@
 # Vitura SA (VTR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 2
 - Devise : EUR
-- Capitalisation : 36,823,548
-- PER (prévu) : 0.9113925
-- Cours / valeur comptable : 0.16573314
+- Capitalisation : 37,505,464
+- PER (prévu) : 0.9282701
+- Cours / valeur comptable : 0.16880228
 - Marge nette : -59.1%
 - Marge opérationnelle : 57.3%
 - ROE : -14.9%
@@ -61,13 +61,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Vitura (VTR) Publicly Disclosed Competitors Comparison  ADVFN : Vitura (VTR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VTR/competitors)
-- Vitura SA, VTR:PAR profile - FT.com - Financial Times : 4 days ago · Vitura SA (VTR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VTR:PAR)
-- VITURA \ Investor RelationsAnalyse concurrentielle : Guide complet  SimilarwebMapping concurrentiel, méthode complète et : We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will unlock people's (https://vitura.fr/en/investor-relations/)
-- Vitura: Actionnaires Dirigeants et Profil Société  VTR ... : Dec 16, 2026 · Vitura: Présentation de la société Vitura, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/VITURA-16623/societe/)
+- Vitura SA, VTR:PAR profile - FT.com - Financial Times : 6 days ago · Vitura SA (VTR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VTR:PAR)
+- Identifier vos concurrents - UnEmplacement.com : Feb 14, 2024 · Cet article vous permettra de comprendre l'environnement de votre future entreprise, la manière d'identifier vos concurrents, d’évaluer leurs forces et leurs faiblesses et d'utiliser l'étude de marché à votre avantage. (https://unemplacement.com/guide/creation-entreprise/projet-concretisation/etudier-et-analyser-marche/identifier-vos-concurrents)
+- VITURA \ Investor RelationsConnaître les concurrents - Business BuilderVitura (EPA:VTR) Stock Price, Chart & News : Etabli en application des articles 241-1 et suivants du Règlement Général de l'Autorité des marchés financiers (l'"AMF"), le présent descriptif du programme de rachat... Avoir des concurrents n'est pas un problème en tant que tel, cela indique qu'il  (https://vitura.fr/en/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Vitura : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Vitura : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vitura-FR0010309096-comptes.html)
+- VITURA \ Publications : Très bonnes performances et perspectives prometteuses. Le Conseil d’administration de CeGeREAL s’est réuni le 26 mars 2007 pour arrêter les comptes de l’exercice de... (https://vitura.fr/financial-publications/)
 - Financial Reports - Vitura : Access Vitura Health’s latest financial reports, annual reports and key financial information for shareholders and investors. (https://www.vitura.com.au/financial-reports/)
-- VITURA \ Investor RelationsVitura: 2025 Annual Results - Yahoo FinanceInvestors - VituraVitura Health (VIT.AX) Annual Re : We are a real estate investment firm. We design the workplaces of tomorrow and put people at the heart of our approach.We invest in, transform and manage buildings, fitting them with functional spaces, amenities and services that will unlock people's (https://vitura.fr/en/investor-relations/)
-- Vitura: 2025 Annual Results - Yahoo Finance : Apr 2, 2026 · This year, Vitura once again received two Gold Awards from the European Public Real Estate Association (EPRA) for the quality and transparency of its financial and non-financial reporting. (https://finance.yahoo.com/markets/stocks/articles/vitura-2025-annual-results-053000811.html?fr=sycsrp_catchall)
+- VITURA \ Investor RelationsInvestors - VituraVitura Investor Relations — Annual Reports & Filings ...Résultats entrepris : This status represents an undeniable competitive advantage for our shareholders in terms of investment policy.With its favorable tax structure (SIIC), Vitura is exempt from corporate income tax on profits from its real estate activities. View the lat (https://vitura.fr/en/investor-relations/)

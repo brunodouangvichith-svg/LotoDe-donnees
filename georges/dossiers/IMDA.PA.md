@@ -1,6 +1,6 @@
 # Immobiliere Dassault SA (IMDA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 293,901,312
-- PER (prévu) : 11.470588
-- Cours / valeur comptable : 0.5858847
+- Capitalisation : 293,147,712
+- PER (prévu) : 11.441176
+- Cours / valeur comptable : 0.5843824
 - Marge nette : 0.0%
 - Marge opérationnelle : 94.1%
 - ROE : -19.9%
@@ -61,16 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- immobiliere-dassault - Chiffres Clés : Jun 30, 2026 · Accueil  Mentions légales et confidentialité  Contacts  © 2026 immobiliere-dassault Retour en haut (https://immobiliere-dassault.com/fr/investisseurs/chiffres-cles.html)
+- Secteur Immobilière Dassault SA - Zonebourse.com : Nov 13, 2026 · Comparaison sectorielle Immobilière Dassault SA Sociétés de placement immobilier diversifié (Immobilier) - Performances sectorielles IMDA:EPA (https://www.zonebourse.com/cours/action/IMMOBILIERE-DASSAULT-SA-5311/secteur/)
+- Immobiliere Dassault SA (IMDA.PA) Stock Price, News, Quote ... : Find the latest Immobiliere Dassault SA (IMDA.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/IMDA.PA/?fr=sycsrp_catchall)
+- IMMOBILIERE DASSAULT SA : IMMOBILIERE DASSAULT SA à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/immobiliere-dassault-sa-783989551)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- immobiliere-dassault - Chiffres Clés : Jun 30, 2026 · Accueil  Mentions légales et confidentialité  Contacts  © 2026 immobiliere-dassault Retour en haut (https://immobiliere-dassault.com/fr/investisseurs/chiffres-cles.html)
+- immobiliere-dassault - Résultats annuels 2025 : Mar 4, 2026 · Immobilière Dassault Investisseurs Communiqués de presse 2026 Résultats annuels 2025 Détails Publié le : 04-Mar-2026 - 18h00 Résultats annuels 2025 (https://immobiliere-dassault.com/fr/investisseurs/communiques-de-presse/61-2026/521-resultats-annuels-2025.html)
+- Immobilière Dassault : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Immobilière Dassault : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/immob-dassault-FR0000033243-comptes.html)
+- Immobilière Dassault SA Annual Report 2025 : Mar 6, 2026 · En ce qui concerne le chiffre d'affaires, ce dernier a augmenté de 0,6 M€ par rapport à l'exercice précédent. Le résultat financier a progressé sous l'effet d'une hausse des produits de participation. (https://financialfilings.com/filings/immobiliere-dassault-sa/annual-report/2026/32995199/)

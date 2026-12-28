@@ -1,6 +1,6 @@
 # Sats ASA (SATS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 10,000
 - Devise : NOK
-- Capitalisation : 9,225,369,600
-- PER (12 mois) : 17.259787
-- PER (prévu) : 13.466461
-- Cours / valeur comptable : 6.8755317
+- Capitalisation : 9,272,923,136
+- PER (12 mois) : 17.348755
+- PER (prévu) : 13.641935
+- Cours / valeur comptable : 6.9109726
 - Marge nette : 9.8%
 - Marge opérationnelle : 17.7%
 - ROE : 39.8%
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- Sats Asa PER - Investing.com : Dec 6, 2026 · Le per de Sats pour les douze derniers mois est de 16,8x. Consulter tendances, graphiques du PER de Sats Asa et plus. (https://fr.investing.com/pro/XOSL:SATS/explorer/pe_ltm)
 - Sats ASA : Performances sectorielles - Gymnases, centres de ... : Comparaison sectorielle Sats ASA Gymnases, centres de fitness et spas (Consommation cyclique) - Performances sectorielles SATS: (https://www.zonebourse.com/cours/action/SATS-ASA-71984982/secteur/)
-- Sats ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sats ASA Gymnases, centres de fitness et spas (Consommation cyclique) - Performances sectorielles 2S0: (https://www.zonebourse.com/cours/action/SATS-ASA-124268103/secteur-notations/)
-- Sats Asa Actions en circulation - Investing.com : Dec 6, 2026 · Le actions en circulation de Sats est de 192,1 millions. Consulter tendances, graphiques du Actions en circulation de Sats Asa et plus. (https://fr.investing.com/pro/XOSL:SATS/explorer/shares_out)
+- Sats ASA : Performances sectorielles - Gymnases, centres de ... : Comparaison sectorielle Sats ASA Gymnases, centres de fitness et spas (Consommation cyclique) - Performances sectorielles SATSO:STO (https://www.zonebourse.com/cours/action/SATS-ASA-71984983/secteur/)
+- Sats Asa PER - Investing.com : Dec 6, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Sats Asa car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/XOSL:SATS/explorer/pe_ltm)
+- Sats Asa Valeur comptable / Action - Investing.com : Dec 6, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Sats Asa car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/XOSL:SATS/explorer/bv_share)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels - SATS : Rapports annuels Téléchargez et consultez les communiqués de presse et autres documents relatifs à nos principales dates d’information financière, ainsi que nos présentations récentes et historiques. (https://www.sats.com.sg/fr/investors/financial-reports/annual-reports)
 - Annual Reports - SATS : Access and download SATS annual reports, financial presentations, and key press releases. Explore historical and recent materials from key financial reporting dates for comprehensive investor insights. (https://www.sats.com.sg/investors/financial-reports/annual-reports)
-- SATS 2026 filings — annual reports & disclosures : All 108 regulatory filings released by SATS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sats/2026/)
+- Rapports annuels - SATS : Rapports annuels Téléchargez et consultez les communiqués de presse et autres documents relatifs à nos principales dates d’information financière, ainsi que nos présentations récentes et historiques. (https://www.sats.com.sg/fr/investors/financial-reports/annual-reports)
 - SATS Annual Report 2025 - SATS ASA: Annual Report… (PDF) : Mar 27, 2026 · SATS ASA was listed on the Oslo Stock Exchange in 2019 and had a market capitalization of NOK 8,270 million at year-end 2025. SATS aims to generate positive value and offer long-term financial returns to its shareholders. (https://financialfilings.com/filings/sats/annual-report/2026/33064655/)
+- Sats ASA (OSL:SATS) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Sats ASA (OSL:SATS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SATS/revenue/)

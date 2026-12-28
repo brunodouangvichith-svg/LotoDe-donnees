@@ -1,6 +1,6 @@
 # Matica Fintec S.p.A. (MFT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -71,11 +71,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Matica Fintec  Solutions for a changing world : Matica Fintec designs, develops and sells technological solutions for banks and governments with the highest security standard. (https://www.maticafintec.com/en/)
 - Matica Fintec S.p.A. : Comparaison Sectorielle (Machines ... : Comparaison sectorielle Matica Fintec S.p.A. Machines industrielles (Valeurs industrielles) - Performances sectorielles MFT:BIT (https://www.zonebourse.com/cours/action/MATICA-FINTEC-S-P-A-76191528/secteur-consensus/)
 - Matica Fintec S.p.A. : Performances sectorielles - Machines ... : Comparaison sectorielle Matica Fintec S.p.A. Machines industrielles (Valeurs industrielles) - Performances sectorielles MFT:BIT (https://www.zonebourse.com/cours/action/MATICA-FINTEC-S-P-A-76191528/secteur/)
-- Matica Fintec Spa (MFT) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Matica Fintec Spa (MFT)? The main peers of Matica Fintec Spa (MFT) are Archos S.A., Logic Instrument S.A., Olidata S.p.A., Eurotech S.p.A. and... (https://www.advfn.com/stock-market/BIT/MFT/peers-comparison)
+- Matica Fintec  Solutions for a changing world : Matica Fintec designs, develops and sells technological solutions for banks and governments with the highest security standard. (https://www.maticafintec.com/en/)
+- Matica Fintec - 2026 Company Profile & Competitors - Tracxn : Feb 7, 2026 · Explore Matica Fintec's in-depth company profile, including leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/matica-fintec/__ohhhwFEqvaNNcdncL4lbcNm0Vm-kz1WR9MxZAQy4-NM)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Matica Fintec Investor Relations — Annual Reports & Filings ... : Matica Fintec investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/matica-fintec/)
+- Matica Fintec S.p.A.: Financial Data Forecasts Estimates and ... : Matica Fintec S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Matica Fintec S.p.A. Stock  MFT  IT0005388449 (https://www.marketscreener.com/quote/stock/MATICA-FINTEC-S-P-A-76191528/finances/)
+- MFT.IT  Matica Fintec S.p.A. Financial Statements - WSJ : Matica Fintec S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View MFT.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/MFT/financials)
+- MFT.IT  Matica Fintec S.p.A. Annual Balance Sheet - WSJ : Matica Fintec S.p.A. annual balance sheet for MFT.IT company financials. (https://www.wsj.com/market-data/quotes/IT/XMIL/MFT/financials/annual/balance-sheet)

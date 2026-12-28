@@ -1,6 +1,6 @@
 # Vend Marketplaces ASA (VEND.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 1,565
 - Devise : NOK
-- Capitalisation : 45,228,793,856
-- PER (prévu) : 23.568466
-- Cours / valeur comptable : 2.515252
+- Capitalisation : 44,766,883,840
+- PER (prévu) : 23.327768
+- Cours / valeur comptable : 2.4895644
 - Marge nette : -38.5%
 - Marge opérationnelle : 29.7%
 - ROE : -14.2%
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : secteur et parts de marché
 
+- Vend Marketplaces ASA (SBBTF) Stock Competitors & Similar ...Vend Marketplaces ASA (PK) (SBBTF) Comparaison des ...Analy : Vend Marketplaces ASA (SBBTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vend Marketplaces ASA (PK) (SBBTF) comparaison des indicateurs - comparez les con (https://seekingalpha.com/symbol/SBBTF/peers/comparison)
 - Vend Marketplaces ASA (PK) (SBBTF) Comparaison des ... : Vend Marketplaces ASA (PK) (SBBTF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SBBTF/concurrents)
-- Analyse comparative pour Vend Marketplaces ASA B. Comparez la ... : Comprenez rapidement comment les performances financières de Vend Marketplaces ASA B se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la performance du cours de l'action, la rotation des s (https://fr.investing.com/pro/OB:VEND/compare/DB:CQ4,DB:JFR,DB:2UA,DB:JDD,DB:CS7,DB:A0X)
-- Vend Marketplaces ASA (PK) (SBSNY) Publicly Disclosed ... - ADVFN : 2 days ago · Vend Marketplaces ASA (PK) (SBSNY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/SBSNY/competitors)
-- Vend Marketplaces ASA (0R9I) Comparaison des Concurrents ... : Vend Marketplaces ASA (0R9I) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0R9I/concurrents)
+- Analyse comparative pour Vend Marketplaces ASA B. Comparez la ... : Comprenez rapidement comment les performances financières de Vend Marketplaces ASA B se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les... (https://fr.investing.com/pro/OB:VEND/compare/DB:CQ4,DB:JFR,DB:2UA,DB:JDD,DB:CS7,DB:A0X)
+- Compare Vend Marketplaces ASA (VEND) vs. Competitors : Find Vend Marketplaces ASA Stock competitors. Compare other Stocks that are similar to VEND in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:vend/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- Vend Marketplaces ASA: Annual Report 2025 published : Apr 9, 2026 · About Vend Marketplaces ASA Vend Marketplaces ASA (“Vend”) is a family of marketplaces with a strong Nordic position. As a leading marketplaces company within Mobility, Real Estate, Jobs and Recommerce, we provide effortless digital exp (https://vend.com/ir/releases/vend-marketplaces-asa-annual-report-2025-published)
+- Vend Marketplaces ASA: Annual Report 2025 published : Apr 9, 2026 · Vend Marketplaces ASA (“Vend”) is a family of marketplaces with a strong Nordic position. As a leading marketplaces company within Mobility, Real Estate, Jobs and Recommerce, we provide effortless digital experiences designed for the ne (https://vend.com/ir/releases/vend-marketplaces-asa-annual-report-2025-published)
 - Investor Relations at Vend - Schibsted Marketplaces : Access Vend’s latest reports, shareholder information, upcoming investor events, and more. (https://vend.com/ir)
-- Vend Marketplaces ASA: Annual Report 2025 published : Apr 9, 2026 · Vend Marketplaces ASA (“Vend”) is a family of marketplaces with a strong Nordic position. As a leading marketplaces company within Mobility, Real Estate, Jobs and Recommerce, we provide effortless digital experiences designed for the ne (https://docs.publicnow.com/viewDoc?filename=258990\EXT\2867397A93CFC85D1B1304AB3C7E2FEBC7159C43_C08F5E028F0AA2BF7F7321B3EB9184B61164BED1.PDF)
-- Vend Marketplaces ASA -Annual Report 2025 - Annual Report ... : Apr 9, 2026 · As at 31 December 2025, Vend Marketplaces ASA had total equity of NOK 30,050 million (NOK 33,820 million).¹ The Board of Directors determined that Vend Marketplaces ASA had adequate equity and liquidity at year-end 2025. (https://financialfilings.com/filings/schibsted/annual-report/2026/33886729/)
+- Vend Marketplaces ASA B Chiffre d'affaires - Investing.com : En termes de chiffre d'affaires, Vend Marketplaces ASA B affiche pour les exercices financiers se terminant de décembre 2021 à 2025 une moyenne de 10,043 milliards. (https://fr.investing.com/pro/OB:VEND/explorer/total_rev)
+- Vend Marketplaces ASA (OSL:VEND) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Vend Marketplaces ASA (OSL:VEND) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VEND/revenue/)

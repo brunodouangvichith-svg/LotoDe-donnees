@@ -1,6 +1,6 @@
 # Foncière Vindi Société Anonyme (MLVIN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,7 +61,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FONCIERE VINDI Cours Action MLVIN, Cotation ... - Boursorama : Le cours de l'action FONCIERE VINDI MLVIN en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPMLVIN/)
+- Société SA FONCIERE VINDI (438400723) à PARIS (75008). : Feb 17, 2026 · 10 457 sociétés exercent la même activité que SA FONCIERE VINDI dans le 75. Retrouvez la liste complète des entreprises du secteur " Activités des marchands de biens immobiliers " à Paris (75) (https://www.societe.com/societe/sa-fonciere-vindi-438400723.html)
+- Présentation du groupe - FONCIERE VINDI : La société FONCIERE VINDI est une foncière immobilière qui s'est notamment développée par des prises de participation au sein de sociétés immobilières cotées (CROSSWOOD, FONCIERE VOLTA). (https://www.foncierevindi.com/)
+- Foncière Vindi : comptes, chiffre d'affaires, résultat net et ... : Retrouvez les comptes consolidés IFRS de Foncière Vindi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fonciere-vindi-FR0011605617-comptes.html)
 
 ## Recherche web : résultats et perspectives
 

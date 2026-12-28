@@ -1,6 +1,6 @@
 # FDJ United (FDJU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,785
 - Devise : EUR
-- Capitalisation : 4,416,698,880
-- PER (12 mois) : 183.84616
-- PER (prévu) : 9.797411
-- Cours / valeur comptable : 7.6357822
+- Capitalisation : 4,405,611,008
+- PER (12 mois) : 183.38463
+- PER (prévu) : 9.772815
+- Cours / valeur comptable : 7.6166134
 - Marge nette : 0.7%
 - Marge opérationnelle : 14.6%
 - ROE : 3.2%
@@ -73,10 +73,13 @@ Prochaine publication de résultats : 2027-02-18
 ## Recherche web : secteur et parts de marché
 
 - FDJ United (FDJU) Comparaison des Concurrents Déclarés ... : FDJ United (FDJU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fdj-united-FDJU/concurrents)
-- FDJ United : secteur d’activité, comparables et performances ...FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext P : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Le cours de l'action FDJ UNITED FDJU en temps réel sur Bours (https://www.abcbourse.com/marches/secteur/FDJUp)
+- FDJ United : secteur d’activité, comparables et performances ...FDJ United : analyse, chiffres clés et valorisationFDJ U : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 4 days ago · FDJ United : analyse de l'action, chiffres clés (https://www.abcbourse.com/marches/secteur/FDJUp)
+- FDJ United : analyse, chiffres clés et valorisation : 4 days ago · FDJ United : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/fdj-united-FR0013451333.html)
 - FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris ... : Le cours de l'action FDJ UNITED FDJU en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPFDJU/)
-- FDJ United : Comparaison Sectorielle (Casinos et centres de ... : Oct 9, 2026 · Comparaison sectorielle FDJ United Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles FDJU:EPA (https://www.zonebourse.com/cours/action/FDJ-UNITED-75739100/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Publications et résultats - FDJ UNITED : Jul 29, 2026 · Découvrez les résultats financiers et extra-financiers, les présentations investisseurs, les rapports et les informations sur les acquisitions concernant FDJ UNITED. (https://www.fdjunited.com/fr/publications-et-resultats/)
+- Comptes et résultats FDJ : chiffre d'affaires, résultat net ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de FDJ : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fdj-united-FR0013451333-comptes.html)
+- Chiffre d'affaires et résultat FDJ United (ex-FDJ), comptes ... : Consultez les comptes détaillés de la société FDJ United (ex-FDJ). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/fdj-united-ex-fdj-FR0013451333,FR.html)
+- FDJ United : chiffres clés, résultats et profil de la société ...Résultats entreprise FDJ UNITED, chiffre d'affaires (CA : Retrouvez les chiffres clés FDJ United et l’analyse financière de la société : résultats, bilan, compte de résultat et principaux ratios pour évaluer la performance et la solidité du groupe. Consultez les données financières de FDJ UNITED 0A8B LSE In (https://www.abcbourse.com/analyses/chiffres/FDJUp)

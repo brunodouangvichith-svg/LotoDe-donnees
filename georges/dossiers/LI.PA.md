@@ -1,6 +1,6 @@
 # Klépierre SA (LI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,034
 - Devise : EUR
-- Capitalisation : 11,496,755,200
-- PER (12 mois) : 8.323651
-- PER (prévu) : 13.750462
-- Cours / valeur comptable : 1.2147269
+- Capitalisation : 11,531,143,168
+- PER (12 mois) : 8.436059
+- PER (prévu) : 13.791591
+- Cours / valeur comptable : 1.2183602
 - Marge nette : 78.1%
 - Marge opérationnelle : 64.8%
 - ROE : 13.7%
@@ -60,15 +60,18 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Klépierre — Wikipédia : Klépierre est une entreprise spécialisée dans les centres commerciaux, avec un portefeuille évalué à 19,9 milliards d’euros fin 2024 3. Elle a pour principaux actionnaires en 2024, Simon Property Group et APG, fonds de pension basé aux Pays-Bas 4. Kl (https://fr.wikipedia.org/wiki/Klépierre)
+- Klepierre (LI) Comparaison des Concurrents Déclarés ... : Klepierre (LI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/klepierre-LI/concurrents)
+- Klépierre SA (KLPEF) Stock Competitors & Similar Stocks ...Les marques concurrente de KLEPIERREKlépierre — WikipédiaKlep : Klépierre SA (KLPEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. La marque KLEPIERRE, fondée en 1990 (France), a 9 marques sœurs et 197 marques concurrente (https://seekingalpha.com/symbol/KLPEF/peers/comparison)
+- Klépierre: Shareholders Board Members Managers and Company ... : 4 days ago · Klépierre is the European leader in shopping malls, combining property development and asset management skills. The Company's portfolio is valued at EUR 21.2 billion at December 31, 2025, and comprises large shopping centers in more than (https://www.marketscreener.com/quote/stock/KLEPIERRE-4665/company/)
 
 ## Recherche web : résultats et perspectives
 

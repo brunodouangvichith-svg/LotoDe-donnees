@@ -1,6 +1,6 @@
 # Maps S.p.A. (MAPS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Software - Application
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 33,529,140
-- PER (12 mois) : 86.0
-- PER (prévu) : 9.537892
-- Cours / valeur comptable : 2.229905
+- Capitalisation : 33,139,266
+- PER (12 mois) : 85.0
+- PER (prévu) : 9.426987
+- Cours / valeur comptable : 2.203976
 - Marge nette : 1.4%
 - Marge opérationnelle : 5.7%
 - ROE : 1.4%
@@ -65,8 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Maps SpA (MAPS) Comparaison des Concurrents Déclarés ... : Maps SpA (MAPS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/MAPS/concurrents)
+- Maps SpA (MAPS) Peers & Similar Stocks Comparison  ADVFN : Maps SpA (MAPS) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/MAPS/peers-comparison)
+- Maps S.p.A. : Performances sectorielles - Services et conseil ... : Services et conseil en informatique - Autres Bourse Actions Action MAPS Secteur Maps S.p.A. (https://www.zonebourse.com/cours/action/MAPS-S-P-A-55644189/secteur/)
+- Maps S.p.A. Research & Ratings  MAPS  Barron's : 5 days ago · About Maps S.p.A. Maps SpA engages in the design, production, and distribution of software solutions for business big data analysis. It operates through the following business units: Healthcare ... (https://www.barrons.com/market-data/stocks/maps/research-ratings?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relations  Financial statements and reports  Maps ... : Access Maps Group’s financial statements and reports, including annual results, earnings releases, and corporate financial insights (https://mapsgroup.eu/investors/financial-statements-and-reports/)
+- Investor Relations  Maps Group: Financial Data & Corporate Info : Oct 2, 2021 · Explore Maps Group’s Investors Area for financial reports, corporate governance, stock information, and the latest investor updates. (https://mapsgroup.eu/investors/)
+- Société MAPS (851159228) : Chiffre d'affaires, statuts ... : May 28, 2019 · Chargement des comptes annuels... MAPS. Activité : Restauration rapide sushi. (https://www.pappers.fr/entreprise/maps-851159228)
+- MAPS SA (825392434) : Chiffre d'affaires, statuts, extrait d ...BIT:MAPS Financials  Maps SpA - Investing.comRésultats e : Jan 2, 2017 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Find the Maps financial stateme (https://www.pappers.fr/entreprise/maps-sa-825392434)

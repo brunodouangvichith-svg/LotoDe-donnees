@@ -1,6 +1,6 @@
 # Subsea 7 S.A. (SUBC.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Luxembourg
 - Effectif : 13,513
 - Devise : NOK
-- Capitalisation : 119,511,482,368
-- PER (12 mois) : 17.07255
-- PER (prévu) : 14.330221
-- Cours / valeur comptable : 2.7647488
+- Capitalisation : 119,630,282,752
+- PER (12 mois) : 17.08952
+- PER (prévu) : 14.344466
+- Cours / valeur comptable : 2.767497
 - Marge nette : 9.4%
 - Marge opérationnelle : 15.4%
 - ROE : 16.2%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.136
 - Rendement du dividende (%) : 3.23
 - Bêta : 0.572
-- Plus haut 52 sem. : 402.4
+- Plus haut 52 sem. : 404.2
 - Plus bas 52 sem. : 200.2
 
 ## Activité (Yahoo Finance)
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
+- Subsea 7 - Wikipedia : Subsea 7 delivers offshore projects and provides services for the energy industry. Subsea7 makes offshore energy transition feasible through working on lower-carbon oil and gas and by providing services for the growth of renewables and other emerging (https://en.wikipedia.org/wiki/Subsea_7)
 - Subsea 7 SA (PK) (SUBCY) Comparaison des Concurrents Déclarés ... : Subsea 7 SA (PK) (SUBCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SUBCY/concurrents)
-- Subsea 7 S.A. (SUBCY) Stock Competitors & Similar Stocks ...Concurrents de subsea7.com - Top sites comme subsea7.com ... : Subsea 7 S.A. (SUBCY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. subsea7.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme (https://seekingalpha.com/symbol/SUBCY/peers/comparison)
-- Concurrents de subsea7.com - Top sites comme subsea7.com ... : subsea7.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme subsea7.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/subsea7.com/competitors/)
-- Subsea 7 Competitors - Comparably : Subsea 7 competitors include Aker Solutions, Saipem, Whiting-Turner and Technip. Subsea 7 ranks 5th in CEO Score on Comparably vs its competitors. See below how Subsea 7 compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, (https://www.comparably.com/companies/subsea-7/competitors)
+- Subsea 7 S.A. (SUBCY) Stock Competitors & Similar Stocks ...Subsea 7 SA Peers & Key Competitors - GlobalDataConcurrents  : Subsea 7 S.A. (SUBCY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Subsea 7 SA key competitors and market peers. D (https://seekingalpha.com/symbol/SUBCY/peers/comparison)
+- Subsea 7 SA Peers & Key Competitors - GlobalData : Discover information and data insights on Subsea 7 SA key competitors and market peers. (https://www.globaldata.com/company-profile/subsea-7-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - subsea7.com : Our strategy We create sustainable value by delivering offshore energy transition solutions, building subsea infrastructure to move electrons and molecules. Continuous evolution of lower-carbon oil and gas We design and install subsea systems that le (https://www.subsea7.com/en/investors/annual-report-2025.html)
-- Subsea7 Annual Report 2025 : The Subsea and Conventional business unit executes large and complex offshore projects for the energy industry, in all water depths, under the Subsea7 brand. Delivering a full range of early concept and design, EPCI services utilising pioneering prod (https://www.subsea7.com/content/dam/subsea7-corporate2018/annual-report-2025/annual-report.pdf)
-- Subsea 7 - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Subsea 7 de 2010 à 2025 (https://companiesmarketcap.com/fr/subsea-7/rapports-annuels/)
-- Subsea7 Annual Report 2025 - ne-cdn.eurolandir.com : A full suite of subsea and offshore wind solutions to move hydrocarbon molecules and electrons subsea. World-class fleet of high-specification enabling vessels. Subsea Integration Alliance with OneSubsea to provide industry-leading subsea umbilicals, (https://ne-cdn.eurolandir.com/press-releases-attachments./4004083/subsea7-annual-report-2025.pdf)
+- Annual Report 2025 - subsea7.com : Chairman’s Statement Subsea7 delivered strong results in 2025, with Group revenue of $7.1 billion, up 4% year-on-year, and Adjusted EBITDA of $1.5 billion, up 36%. (https://www.subsea7.com/en/investors/annual-report-2025.html)
+- Subsea7 Annual Report 2025 : Subsea7 delivered strong results in 2025, with Group revenue of $7.1 billion, up 4% year-on-year, and Adjusted EBITDA of $1.5 billion, up 36%. (https://www.subsea7.com/content/dam/subsea7-corporate2018/annual-report-2025/annual-report.pdf)
+- Résultats entreprise SUBSEA 7, chiffre d'affaires (CA) et ... : Consultez les données financières de SUBSEA 7 0OGK LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/2u0OGK.LQ/)
+- Subsea7 Annual Report 2025 - ne-cdn.eurolandir.com : Subsea7 delivered strong results in 2025, with Group revenue of $7.1 billion, up 4% year-on-year, and Adjusted EBITDA of $1.5 billion, up 36%. (https://ne-cdn.eurolandir.com/press-releases-attachments./4004083/subsea7-annual-report-2025.pdf)

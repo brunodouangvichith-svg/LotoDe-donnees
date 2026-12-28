@@ -1,6 +1,6 @@
 # Planetel S.p.A. (PLN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- The area dedicated to investors and listing ... - Planetel : Holding company of the Group of the same name that offers telecommunication services at national level, Planetel S.p.A. has developed a proprietary fibre optic network for the ultra-broadband connectivity of about 320 municipalities and provides TLC/ (https://www.planetel.it/en/investors/)
 - Planetel SPA (PLN) Peers & Similar Stocks Comparison  ADVFN : Planetel SPA (PLN) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/PLN/peers-comparison)
-- Planetel S.p.A.: Business Segments and Geographical Breakdown ... : Understand how activity and revenue gets distributed for Planetel S.p.A. (PLN). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/PLANETEL-S-P-A-117084640/finances-segments/)
 - Planetel S.p.A. : Performances sectorielles - Autres services ... : Comparaison sectorielle Planetel S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles PLN:BIT (https://www.zonebourse.com/cours/action/PLANETEL-S-P-A-117084640/secteur/)
-- Planetel SPA - Company Profile and News - Bloomberg Markets : Dec 14, 2026 · Planetel S.P.A. provides telecommunication services. The Company offers Internet, video calling, fiber optic connectivity, cloud, and VOIP services. Planetel serves customers in Italy. (https://www.bloomberg.com/profile/company/0A7:GR)
+- Planetel SPA - Company Profile and News - Bloomberg MarketsPlanetel SpA, PLN:MIL profile - FT.com - Financial TimesPlane : Dec 14, 2026 · Company profile page for Planetel SPA including stock price, company news, executives, board members, and contact information 5 days ago · Use our equities screener to discover other potential opportunities. Planetel SpA is an Italy-ba (https://www.bloomberg.com/profile/company/0A7:GR)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements - Planetel : Fiscal year 2025 The documents in this section are available in Italian only – Planetel S.p.A. – 2025 Annual financial statement – Half-year financial statement 30/06/2025 (https://www.planetel.it/en/investors/investor-relations/financial-statements/)
-- BILANCIO PLANETEL 2025 : 1.0 LETTERA DEL PRESIDENTE Il 2025 è stato per Planetel un anno di crescita, consolidamento e co-struzione strategica. In un contesto di mercato ancora competitivo e selettivo, il Gruppo ha confermato la propria capacità di crescere nei ri-cavi, ampl (https://www.planetel.it/en/docs/2025-annual-financial-statement/)
+- Financial statements - Planetel : Fiscal year 2024 The documents in this section are available in Italian only – Planetel S.p.A. – 2024 Annual financial statement – Half-year financial statement 30/06/2024 (https://www.planetel.it/en/investors/investor-relations/financial-statements/)
+- BILANCIO PLANETEL 2025 : Il settore della rete fissa, in cui Planetel S.p.A. è un operatore di rilie-vo, registra una profonda trasformazione infrastrutturale: a settembre 2025, gli accessi complessivi basati sulla tecnologia FTTH (fibra ottica pura) sono cresciuti del 22,0% (https://www.planetel.it/en/docs/2025-annual-financial-statement/)
 - Planetel 2026 filings — annual reports & disclosures : All 38 regulatory filings released by Planetel in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/planetel/2026/)
-- Société PLANETEL : Chiffre d'affaires, statuts, extrait d ... : PLANETEL à SAINT-SOUPPLETS (77165) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/planetel-504306820)
+- Société PLANETEL : Chiffre d'affaires, statuts, extrait d ... : Les déclarations de comptes de PLANETEL nous permettent de déduire que son chiffre d'affaires était inférieur à 700 000 € ou que son bilan était inférieur à 350 000 € en 2020. En savoir plus. Les alertes complètes sont disponibles via notre offre Pap (https://www.pappers.fr/entreprise/planetel-504306820)

@@ -1,6 +1,6 @@
 # Orkla ASA (ORK.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 17,541
 - Devise : NOK
-- Capitalisation : 104,346,877,952
-- PER (12 mois) : 17.081411
-- PER (prévu) : 16.151781
-- Cours / valeur comptable : 2.5649896
+- Capitalisation : 104,534,556,672
+- PER (12 mois) : 17.112135
+- PER (prévu) : 16.18083
+- Cours / valeur comptable : 2.569603
 - Marge nette : 9.9%
 - Marge opérationnelle : 10.4%
 - ROE : 14.7%
@@ -80,11 +80,11 @@ Prochaine publication de résultats : 2027-02-10
 - Orkla ASA - Wikipedia : Orkla ASA (Norwegian: ˈɔrkla) is a Norwegian conglomerate operating in Europe, Asia and the US. At present when?, Orkla operates in the branded consumer goods, aluminium products and financial investment sectors. (https://en.wikipedia.org/wiki/Orkla_ASA)
 - Orkla ASA (ORKLY) Stock Competitors & Similar Stocks ...Orkla ASA (0FIN) Comparaison des Concurrents Déclarés ...Orkla A : Orkla ASA (ORKLY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Oct 4, 2026 · Orkla ASA (0FIN) comparaison des indicateurs - comparez les concurrents par cap (https://seekingalpha.com/symbol/ORKLY/peers/comparison)
 - Orkla ASA (0FIN) Comparaison des Concurrents Déclarés ... : Oct 4, 2026 · Orkla ASA (0FIN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0FIN/concurrents)
-- Orkla ASA (0FIN) Publicly Disclosed Competitors Comparison ... : Orkla ASA (0FIN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0FIN/competitors)
+- Orkla ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Orkla ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/orkla-asa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Orkla - Key financials : Please view quarterly and annual KPIs from the most recent financials reports. Kindly note that revenue, EBIT (adj.) and cash flow figures only include results from the Consolidated Portfolio Companies and Orkla ASA. (https://www.orkla.com/investors/key-financials/)
-- Orkla - Annual Report : Orkla’s operating model combines active ownership and capital discipline with a long-term perspective and flexibility, rooted in our industrial heritage in brand building. We look forward to presenting the final result at a new capital markets day to (https://www.orkla.com/about-us/annualreport/)
 - Résultats entreprise ORKLA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ORKLA ORKLF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kORKLF/)
-- Orkla ASA (ORK) Chiffre d'affaires - Investing.com : Dec 31, 2021 · En termes de chiffre d'affaires, Orkla a affiché une médiane de 5,872 milliards pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/TGAT:ORK/explorer/total_rev)
+- Orkla Asa Financial Statements 2016-2026  ORKLY - Macrotrends : Dec 31, 2025 · Ten years of quarterly and annual financial statements and annual report data for Orkla Asa (ORKLY). Income statements, balance sheets, cash flow statements and key ratios. (https://www.macrotrends.net/stocks/charts/ORKLY/orkla-asa/financial-statements)
+- Orkla ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Orkla ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/orkla-asa/)

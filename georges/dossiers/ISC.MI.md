@@ -1,6 +1,6 @@
 # Integrated System Credit Consulting Fintech S.p.A. (ISC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -62,12 +62,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Integrated System Credit Consulting Fintech - CB Insights : See how Integrated System Credit Consulting Fintech compares to similar products. Integrated System Credit Consulting Fintech 's top competitors include Credires, MyCredit, and Gescobro. (https://www.cbinsights.com/company/integrated-system-credit-consulting-fintech/alternatives-competitors)
 - Integrated System Credit Consulting Fintech S.p.A ... : Comparaison sectorielle Integrated System Credit Consulting Fintech S.p.A. Technologie financière (Fintech) - Autres (Technologie) - Performances sectorielles ISC:BIT (https://www.zonebourse.com/cours/action/INTEGRATED-SYSTEM-CREDIT--131086203/secteur-notations/)
-- Integrated System Credit Consulting Fintech SpA, ISC:MIL ... : 3 days ago · Integrated System Credit Consulting Fintech SpA is an Italy-based credit management company. The Company is focused on dealing with debt recovery and credit management in the NPL... (https://markets.ft.com/data/equities/tearsheet/profile?s=ISC:MIL)
-- Integrated System Credit Consulting Fintech S.p.A ... : Integrated System Credit Consulting Fintech SpA is an Italy-based credit management company. The Company is focused on dealing with debt recovery and credit management in the NPL market. (https://www.marketscreener.com/quote/stock/INTEGRATED-SYSTEM-CREDIT--132189912/company/)
+- Integrated System Credit Consulting Fintech SpA, ISC:MIL ... : 5 days ago · Integrated System Credit Consulting Fintech SpA is an Italy-based credit management company. The Company is focused on dealing with debt recovery and credit management in the NPL... (https://markets.ft.com/data/equities/tearsheet/profile?s=ISC:MIL)
+- Integrated System Credit Consulting Fintech S.p.A. : Integrated System Credit Consulting Fintech S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ISC.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/ISC/financials)
 
 ## Recherche web : résultats et perspectives
 
 - Integrated System Credit Consulting Fintech S.p.A. : Integrated System Credit Consulting Fintech S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ISC.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/ISC/financials)
 - Integrated System Credit Consulting Fintech S.p.A. : Integrated System Credit Consulting Fintech S.p.A. annual income statement. View ISC.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/ISC/financials/annual/income-statement)
-- INTEGRATED SYSTEM CREDIT CONSULTING FINTECH S.P.A. : Sep 29, 2026 · Integrated System Credit Consulting Fintech S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Integrated System Credit Consulting Fintech S.p.A. Stock  ISC  IT0005474108 (https://www.marketscreener.com/quote/stock/INTEGRATED-SYSTEM-CREDIT--131086203/finances/)
-- Integrated System Credit Consulting Fintech (BIT:ISC ... : Dec 30, 2025 · Discover the latest data for Integrated System Credit Consulting Fintech financials. From earnings and revenue to ROE, net margins, growth rates and more. Subscribe for free today! (https://simplywall.st/stocks/it/commercial-services/bit-isc/integrated-system-credit-consulting-fintech-shares/past)
+- Integrated System Credit Consulting Fintech SpA, ISC:MIL ... : 5 days ago · Integrated System Credit Consulting Fintech SpA (ISC:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ISC:MIL)
+- INTEGRATED SYSTEM CREDIT CONSULTING FINTECH S.P.A. : 4 days ago · Integrated System Credit Consulting Fintech S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Integrated System Credit Consulting Fintech S.p.A. Stock  ISC  IT0005474108 (https://www.marketscreener.com/quote/stock/INTEGRATED-SYSTEM-CREDIT--131086203/finances/)

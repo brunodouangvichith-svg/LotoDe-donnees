@@ -1,6 +1,6 @@
 # Olidata S.p.A. (OLI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 141
 - Devise : EUR
-- Capitalisation : 24,724,598
-- PER (12 mois) : 128.2
-- PER (prévu) : 7.5857987
-- Cours / valeur comptable : 1.6045055
+- Capitalisation : 24,917,458
+- PER (12 mois) : 129.20001
+- PER (prévu) : 7.644971
+- Cours / valeur comptable : 1.6170213
 - Marge nette : 1.3%
 - Marge opérationnelle : 2.4%
 - ROE : 9.2%
@@ -67,11 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Olidata - Wikipedia : Olidata S.p.A. is an Italian information technology company based in Rome. Founded in Cesena in 1982, it was a computer manufacturer before being restructured and refocused on IT services. (https://en.wikipedia.org/wiki/Olidata)
+- Analyse & Aperçu des parts de marché de Olidata S.p.A ... : Voir les performances de Olidata S.p.A. en juin 2026, analyser l'état des actions et la situation financière de Olidata S.p.A., découvrir les principaux concurrents de Olidata S.p.A., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/olidata.com/)
+- Olidata SpA (MIL:OLI) Competitors 2025 - GuruFocus : Compare Olidata SpA (MIL:OLI) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/MIL:OLI/analysis)
+- Olidata Spa (OLI) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Olidata Spa (OLI)? The main peers of Olidata Spa (OLI) are Pyramid AG, Boxlight Corporation, Archos S.A., Cherry SE and Guillemot Corporation S.A.. (https://www.advfn.com/stock-market/BIT/OLI/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Olidata S.P.A. Financials  OLI  Barron's : 3 days ago · Olidata S.P.A. detailed financials by Barron's. View OLI business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/oli/financials?countrycode=it)
-- Olidata 2026 filings — annual reports & disclosures : All 36 regulatory filings released by Olidata in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/olidata/2026/)
+- Olidata S.P.A. Financials  OLI  Barron's : 5 days ago · Olidata S.P.A. detailed financials by Barron's. View OLI business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/oli/financials?countrycode=it)
 - Olidata Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Olidata investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/olidata/)
-- OLIDATA S.P.A. financials: EUR annual revenue, profit, assets ... : Dec 31, 2025 · Full annual financial statements for OLIDATA S.P.A. from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history and a bring-you (https://tools.theinvestlog.com/financials/intl/olidata-s-p-a/)
+- Olidata 2026 filings — annual reports & disclosures : All 36 regulatory filings released by Olidata in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/olidata/2026/)
+- OLIDATA S.P.A. Total Revenue (TTM) 2023-2026  Atlantis : The table above shows the trailing twelve-month revenue for OLIDATA S.P.A. over the last 2 years. TTM revenue sums the most recent four quarters of reported revenue. (https://atlantisdatasolutions.com/europe/olidata-s-p-a/revenue)

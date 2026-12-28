@@ -1,6 +1,6 @@
 # Centrale d'Achat Française pour l'Outre-Mer Société Anonyme (ALCAF.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,135
 - Devise : EUR
-- Capitalisation : 129,719,736
-- PER (12 mois) : 10.601503
-- Cours / valeur comptable : 0.82297325
+- Capitalisation : 126,039,736
+- PER (12 mois) : 10.300752
+- Cours / valeur comptable : 0.79962647
 - Marge nette : 2.8%
 - Marge opérationnelle : 5.1%
 - ROE : 9.2%
@@ -68,9 +68,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Centrale d'Achat Française pour l'Outre Mer SA Fundamental ... : The report also enables direct comparison to be made between Centrale d'Achat Française pour l'Outre Mer SA and its competitors. This provides our Clients with a clear understanding of Centrale d'Achat Française pour l'Outre Mer SA position in the Wh (https://marketpublishers.com/report/consumers_goods/retailing/centrale_dachat_francaise_pour_loutre_mer_sa_swot_analysis_bac.html)
 - Centrale d'Achat Française pour l'Outre-Mer Société Anonyme : We've identified the following companies as similar to Centrale d'Achat Française pour l'Outre-Mer Société Anonyme because they operate in a related industry or sector. (https://www.investing.com/pro/DB:CAA/explorer/marketcap)
-- Centrale d'Achat Française pour l'Outre-Mer Société Anonyme ...CAFOM – Centrale d'achat française pour l'Outre-merCentra : 3 days ago · Get the latest Centrale d'Achat Française pour l'Outre-Mer Société Anonyme (EPA:ALCAF) stock price quote with financials, statistics, dividends, charts, historical data and more. Since its creation in 1985, the Cafom Group has resolutely (https://stockanalysis.com/quote/epa/ALCAF/)
-- CAFOM – Centrale d'achat française pour l'Outre-mer : Since its creation in 1985, the Cafom Group has resolutely focused on controlling its supplies. From the outset, the Group has therefore set up its own purchasing center and selected its products from a large network of manufacturers (South-East Asia (https://cafom.com/en/)
+- Centrale d'Achat Française pour l'Outre-Mer Société Anonyme ...Centrale d'Achat Française pour l'Outre-Mer Société Anony : 4 days ago · Get the latest Centrale d'Achat Française pour l'Outre-Mer Société Anonyme (EPA:ALCAF) stock price quote with financials, statistics, dividends, charts, historical data and more. Mar 21, 2025 · Cliquez sur le lien ci-dessous pour télécha (https://stockanalysis.com/quote/epa/ALCAF/)
+- Centrale d'Achat Française pour l'Outre-Mer Société Anonyme : Mar 21, 2025 · Cliquez sur le lien ci-dessous pour télécharger une feuille de calcul avec un exemple de calcul de Chiffre d'affaires pour Centrale d'Achat Française pour l'Outre-Mer Société... (https://fr.investing.com/pro/DB:CAA/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Données financières Centrale d'Achat Française pour l'Outre-Mer Société Anonyme (CAFO.PA) : Le chiffre d'affaires 2024 de la société Centrale d'Achat Française pour l'Outre-Mer Société Anonyme est de 417.79 M (EUR), en augmentation de 2.49%. 
+- ACTION CAFOM (CENTRALE D'ACHAT FRANÇAISE POUR L'OUTRE MER) (FR0010151589 - ALCAF) : CAFOM : Chiffre d’affaires annuel 2024-2025 : 436,8 M EUR (+4,5%) (AcT) (il y a 4 mois et 6 jours) 
+- Centrale d'Achat Française (ENXTPA:ALCAF) Stock Faces 2.9% Margin Squeeze Challenging Bullish Narratives - Simply Wall S : July 2, 2026 - On the trailing view, Centrale d'Achat Française pour l'Outre-Mer Société Anonyme earned €12.9 million of net income on €436.8 million of revenue, which equates to a 2.9% net margin compared… 
+- - Société Anonyme au capital de 47.912.776,20 euros : September 30, 2024 - Le Groupe Cafom a enregistré un chiffre d’affaires annuel en 2023/2024 de 417,8 M€, en progression de + 2,5 % par 
