@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2026-12-28",
-   "heure": "13:55",
-   "lieu": "Pau",
-   "nom": "Prix Tekide (Prix Georges Pastre)",
-   "discipline": "obstacle",
-   "distance": 3500,
-   "partants": 18
-  },
-  {
    "date": "2026-12-29",
    "heure": "13:55",
    "lieu": "Vincennes",
@@ -17,6 +8,15 @@
    "discipline": "trot attelé",
    "distance": 2700,
    "partants": 13
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "13:55",
+   "lieu": "Deauville",
+   "nom": "Prix De Giverny",
+   "discipline": "plat",
+   "distance": 1900,
+   "partants": 16
   }
  ],
  "favoris": {
