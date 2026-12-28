@@ -1,6 +1,6 @@
 # Thermador Groupe SA (THEP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 910
 - Devise : EUR
-- Capitalisation : 626,138,816
-- PER (12 mois) : 13.810484
-- PER (prévu) : 11.989443
-- Cours / valeur comptable : 1.5161576
+- Capitalisation : 616,998,144
+- PER (12 mois) : 13.6088705
+- PER (prévu) : 11.814414
+- Cours / valeur comptable : 1.4940239
 - Marge nette : 9.0%
 - Marge opérationnelle : 12.2%
 - ROE : 12.0%
@@ -69,14 +69,11 @@ Prochaine publication de résultats : 2027-03-01
 
 ## Recherche web : secteur et parts de marché
 
-- Thermador Groupe SA (PK) (THEPF) Comparaison des Concurrents ... : Thermador Groupe SA (PK) (THEPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/THEPF/concurrents)
-- Nos marchés - Thermador Groupe : Nos clients sont des grossistes spécialisés et les acteurs majeurs des marchés du bâtiment, des travaux publics, de la conception et construction de réseaux et de l’irrigation. (https://www.thermador-groupe.fr/groupe/nos-marches/)
-- Thermador Groupe SA, THEP:PAR profile - FT.com : 2 days ago · Thermador Groupe SA (THEP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=THEP:PAR)
-- Thermador Groupe: Shareholders Board Members Managers and ... : Apr 30, 2016 · Thermador Groupe: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: THEP ... (https://www.marketscreener.com/quote/stock/THERMADOR-GROUPE-43328026/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Publication des résultats annuels 2025 – Thermador Groupe : Mar 2, 2026 · Le chiffre d’affaires 2025 consolidé du groupe a enregistré une baisse de 2,9 % à périmètre constant. Cette performance doit être analysée à la lumière d’un effet prix négatif estimé à -1,4 %. (https://www.thermador-groupe.fr/communique-de-presse/publication-des-resultats-annuels-2025/)
-- Comptes et résultats Thermador Groupe : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Thermador Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/thermador-groupe-FR0013333432-comptes.html)
 - Thermador : chiffre d'affaires, santé financière, bilans : Dec 10, 2026 · En bref 65 M€ de ventes (−6,1 %) et 5,79 M€ de bénéfice : une entreprise de commerce de gros. Son chiffre d'affaires a reculé de 39 % depuis 2022 (106 M€). Filiale probable. (https://www.lescomptes.com/entreprise/thermador-338292972)
+- Comptes et résultats Thermador Groupe : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Thermador Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/thermador-groupe-FR0013333432-comptes.html)
 - Publication des résultats semestriels 2026 – Thermador Groupe : Jul 29, 2026 · Le chiffre d’affaires consolidé du 1er semestre 2026 progresse de 11,3 %, dont 5,6 % à périmètre constant. Cette évolution intervient alors que l’effet estimé de la variation de nos prix de vente reste négatif à -0,9 %. (https://www.thermador-groupe.fr/communique-de-presse/publication-des-resultats-semestriels-2026/)

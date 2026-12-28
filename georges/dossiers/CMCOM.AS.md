@@ -1,6 +1,6 @@
 # CM.com N.V. (CMCOM.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 544
 - Devise : EUR
-- Capitalisation : 190,684,816
-- PER (prévu) : 49.91304
-- Cours / valeur comptable : 7.0776815
+- Capitalisation : 192,678,048
+- PER (prévu) : 50.434784
+- Cours / valeur comptable : 7.1516647
 - Marge nette : -1.2%
 - Marge opérationnelle : 1.7%
 - Liquidité générale : 0.803
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- CM.com NV, CMCOM:AEX profile - FT.com : 2 days ago · CM.com NV (CMCOM:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CMCOM:AEX)
-- CM.com NV, CMCOM:AEX summary - FT.comCompany CM.com N.V.Investor Relations - CM.comCM.com N.V.: Actionnaires Dirigeants  : 2 days ago · Latest CM.com NV (CMCOM:AEX) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Feb 21, 2018 · CM.com N.V.: Company profile, business summary, shareholders, managers, finan (https://markets.ft.com/data/equities/tearsheet/summary?s=CMCOM:AEX)
-- Company CM.com N.V. : Feb 21, 2018 · CM.com N.V.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Amsterdam: CMCOM ... (https://www.marketscreener.com/quote/stock/CM-COM-N-V-41094292/company/)
-- Investor Relations - CM.com : Investor Relations Contact For any enquiries regarding CM.com's financials, business activities, or related issues, please contact Investor Relations. (https://www.cm.com/investor-relations/)
+- CM.com NV, CMCOM:AEX profile - FT.com : 4 days ago · CM.com NV is a company based in the Netherlands that provides mobile communication and payments solutions. The Company offers a conversational commerce platform that connects enterprises and... (https://markets.ft.com/data/equities/tearsheet/profile?s=CMCOM:AEX)
+- CM.com N.V.: Financial Data Forecasts Estimates and ... : Sep 30, 2026 · CM.com N.V.: Forcasts, revenue, earnings, analysts expectations, ratios for CM.com N.V. Stock  CMCOM  NL0012747059 (https://www.marketscreener.com/quote/stock/CM-COM-N-V-41094292/finances/)
+- CM.com N.V. Financial Disclosures & Filings — TradingView : Oct 15, 2026 · Review the most recent company filings for CMCOM to evaluate its business operations. Sort docs by date to stay on top of important corporate updates. (https://www.tradingview.com/symbols/EURONEXT-CMCOM/documents/)
+- Top 3 des concurrents de cm.com et de ses alternatives : Nov 11, 2026 · Découvrez la liste complète des concurrents de cm.com et ses alternatives. Analysez gratuitement des sites web comme cm.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les mote (https://fr.semrush.com/website/cm.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Publications - CM.com : Feb 13, 2026 · Financial Publications At CM.com, we prioritize delivering exceptional, timely updates to all our stakeholders. Explore this section for access to our financial results, webcasts, and presentations. (https://www.cm.com/investor-relations/financial-publications/)
+- Financial Publications - CM.com : Feb 13, 2026 · At CM.com, we prioritize delivering exceptional, timely updates to all our stakeholders. Explore this section for access to our financial results, webcasts, and presentations. (https://www.cm.com/investor-relations/financial-publications/)
 - Comptes et résultats CM.com : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de CM.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cm-com-NL0012747059-comptes.html)
-- Annual Report 2025 - cm.com : Financial Performance and Operational Excellence Throughout 2025, CM.com demonstrated its ability to adapt and deliver results in a dynamic market environment. While certain areas of our business, such as Messaging and FX-sensitive revenue streams, e (https://www.cm.com/cdn/web/en/file/investor-relations/annual-report-2025.pdf)
-- CM.com Annual Report 2025 : CM.com pioneered the first-ever AI Agent in Formula 1, launched during the Formula 1 Heineken Dutch Grand Prix. HALO integrates multiple systems including travel planning, camping reservations, and ticketing to provide fans with personalized, real-ti (https://annualreport.cm.com/)
+- Annual Report 2025 - cm.com : Throughout 2025, CM.com demonstrated its ability to adapt and deliver results in a dynamic market environment. While certain areas of our business, such as Messaging and FX-sensitive revenue streams, experienced some pressure, we achieved a 7% increa (https://www.cm.com/cdn/web/en/file/investor-relations/annual-report-2025.pdf)
+- CM.com Annual Report 2025 : In 2025, we achieved several key milestones. Throughout the year, we made progress across strategic, operational, and performance-related areas. The highlights offer a snapshot of the year. CM.com launched HALO, an Agentic AI platform that extends ou (https://annualreport.cm.com/)

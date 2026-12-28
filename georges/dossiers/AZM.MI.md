@@ -1,6 +1,6 @@
 # Azimut Holding S.p.A. (AZM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,111
 - Devise : EUR
-- Capitalisation : 5,047,614,976
-- PER (12 mois) : 10.032432
-- PER (prévu) : 9.640206
-- Cours / valeur comptable : 2.6036332
+- Capitalisation : 5,058,493,440
+- PER (12 mois) : 10.054054
+- PER (prévu) : 9.660983
+- Cours / valeur comptable : 2.6092446
 - Marge nette : 32.5%
 - Marge opérationnelle : 43.0%
 - ROE : 27.4%
@@ -61,7 +61,7 @@ Ratios calculés :
 | Résultat net | 132 | 116 | 125 | 140 |
 | Croissance du CA sur un an | n/d | n/d | n/d | n/d |
 
-Prochaine publication de résultats : 2027-03-04
+Prochaine publication de résultats : 2027-03-11
 
 ## Actualités récentes (Yahoo Finance)
 
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Azimut Hldg SPA (AZM) Publicly Disclosed Competitors ... - ADVFN : 2 days ago · Azimut Hldg SPA (AZM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/AZM/competitors)
-- Azimut Holding S.p.A. (AZIHF) Stock Competitors & Similar ...Azimut Holding SpA (AZM) Capitalisation - Investing.comAzim : Azimut Holding S.p.A. (AZIHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · Nous avons identifié les entreprises suivantes comme étant similaire (https://seekingalpha.com/symbol/AZIHF/peers/comparison)
-- Azimut Holding SpA (AZM) Capitalisation - Investing.com : 3 days ago · Nous avons identifié les entreprises suivantes comme étant similaires à Azimut Holding SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/BIT:AZM/explorer/marketcap)
-- Azimut (AZIHF) Analyse et présentation de la part de marché ... : Consultez les performances de Azimut pendant juin 2026, analysez l'état des actions Azimut et la situation financière, découvrez les principaux concurrents de Azimut, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/azimut.it/)
+- Azimut Holding - Wikipedia : In 2013 it expands to Taiwan, Brazil, and Singapore. In 2014 it signs its first acquisition in Mexico and enters the Australian market. It also launches a project in the area of alternative investments in private markets, later establishing a dedicat (https://en.wikipedia.org/wiki/Azimut_Holding)
+- Azimut Holding S.p.A. (AZIHF) Stock Competitors & Similar ...Azimut Holding SpA (AZM) Capitalisation - Investing.comInve : Azimut Holding S.p.A. (AZIHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 5 days ago · Nous avons identifié les entreprises suivantes comme étant similaire (https://seekingalpha.com/symbol/AZIHF/peers/comparison)
+- Azimut Holding SpA (AZM) Capitalisation - Investing.com : 5 days ago · Nous avons identifié les entreprises suivantes comme étant similaires à Azimut Holding SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/BIT:AZM/explorer/marketcap)
+- Investor Relations - Azimut Group : 15 hours ago · The complete and interactive profile of the Azimut Group's economic, financial and operational information, for a detailed overview across different analysis environments. The most relevant and up-to-date documents on the Group's resul (https://www.azimut-group.com/investor-relations)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Investor Relations - Azimut Group : 15 hours ago · The complete and interactive profile of the Azimut Group's economic, financial and operational information, for a detailed overview across different analysis environments. The most relevant and up-to-date documents on the Group's resul (https://www.azimut-group.com/investor-relations)
+- AZM.IT  Azimut Holding S.p.A. Annual Income Statement - WSJAzimut Holding SpA (AZM.MI) Annual ReportAzimut Holding Annua : Azimut Holding S.p.A. annual income statement. View AZM.IT financial statements in full, including balance sheets and ratios. Dec 17, 2026 · Azimut Holding SpA (AZM.MI) annual report highlights: fiscal-year results, revenue by business segment and re (https://www.wsj.com/market-data/quotes/IT/AZM/financials/annual/income-statement)
+- Azimut Holding SpA (AZM.MI) Annual Report : Dec 17, 2026 · Azimut Holding SpA (AZM.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/azm-mi/annual-report/)
+- Azimut Holding Annual Report 2025 : Apr 2, 2026 · Struttura del Gruppo Il Gruppo Azimut opera a livello internazionale in 20 paesi e si compone, oltre alla capogruppo Azimut Holding SpA, di 80 società controllate al 31 Dicembre 2025. Dati aziendali aggiornati al 31/12/2025. La tabella  (https://financialfilings.com/filings/azimut-holding/annual-report/2026/33189300/)

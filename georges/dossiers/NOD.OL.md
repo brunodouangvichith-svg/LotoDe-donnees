@@ -1,6 +1,6 @@
 # Nordic Semiconductor ASA (NOD.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,506
 - Devise : NOK
-- Capitalisation : 38,214,025,216
-- PER (12 mois) : 69.0
-- PER (prévu) : 41.662804
-- Cours / valeur comptable : 5.5687394
+- Capitalisation : 37,798,658,048
+- PER (12 mois) : 68.25
+- PER (prévu) : 41.20995
+- Cours / valeur comptable : 5.5082097
 - Marge nette : 7.1%
 - Marge opérationnelle : 7.8%
 - ROE : 8.3%
@@ -77,14 +77,11 @@ Prochaine publication de résultats : 2027-02-05
 
 ## Recherche web : secteur et parts de marché
 
-- Nordic Semiconductor - Wikipedia : Nordic Semiconductor designs and produces SoC, SiP, and connectivity solutions for the ISM bands at 5 GHz, 2.4 GHz and 868/915 MHz bands. The products operate on low power, enabling wireless and IoT applications to use little battery and run on harve (https://en.wikipedia.org/wiki/Nordic_Semiconductor)
-- Nordic Semiconducctor ASA (PK) (NDCVF) Comparaison des ... : Nov 22, 2026 · La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités... (https://fr.advfn.com/bourses/USOTC/NDCVF/concurrents)
-- Nordic Semiconductor ASA (NDCVF) Stock Competitors & Similar ...Nordic Semiconductor competitors — 23 rivals in Edge & I : Nordic Semiconductor ASA (NDCVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Nordic Semiconductor competitors (2026-12-26): ASPEED Technology, Espressif Sy (https://seekingalpha.com/symbol/NDCVF/peers/comparison)
-- Nordic Semiconductor competitors — 23 rivals in Edge & IoT ... : Nordic Semiconductor competitors (2026-12-26): ASPEED Technology, Espressif Systems and Microchip Technology and 20 more Edge & IoT SoC rivals — market position, country, market cap, revenue, and shared suppliers. (https://wafergraph.com/competitors/nordic_semiconductor)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Reports - nordicsemi.com : Discover annual reports for Nordic Semiconductor. (https://www.nordicsemi.com/Investor-Relations/Reports/Annual)
 - Reports from Nordic Semiconductor - nordicsemi.com : Investor relations policy Historical financial figures and APM spreadsheet (updated October 2026) Our Story - Nordic Semiconductor Remuneration Guidelines and Policy for Remuneration of Senior Executives (https://www.nordicsemi.com/Investor-Relations/Reports)
+- Nordic Semiconductor ASA (NDCVF) Earnings Results & Report : Oct 22, 2026 · Nordic Semiconductor ASA (OTCMKTS:NDCVF) is a Norwegian fabless semiconductor company that develops wireless connectivity and low-power solutions for connected devices. (https://www.marketbeat.com/earnings/reports/2026-10-22-nordic-semiconductor-asa-stock/)
 - NOD  Nordic Semiconductor ASA Annual Income Statement ... : Nordic Semiconductor ASA Annual stock financials by MarketWatch. View the latest NOD financial statements, income statements and financial ratios. (https://www.marketwatch.com/investing/stock/nod/financials?countrycode=no)
-- NOD.NO  Nordic Semiconductor ASA Financial Statements - WSJNordic Semiconductor ASA (OSL:NOD) Revenue - Stock AnalysisNo : Dec 23, 2019 · Nordic Semiconductor ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NOD.NO financial statements in full. 3 days ago · Current and historical revenue information for Nordic Semiconductor AS (https://www.wsj.com/market-data/quotes/NO/NOD/financials)

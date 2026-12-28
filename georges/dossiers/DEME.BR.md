@@ -1,6 +1,6 @@
 # DEME Group NV (DEME.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -75,8 +75,8 @@ Prochaine publication de résultats : 2027-02-22
 
 - DEME: Top Competitors & Supplier Analysis - accio.com : Dec 12, 2026 · This report provides a detailed analysis of key players in the global marine engineering and dredging industry, focusing on major competitors to the DEME Group. (https://www.accio.com/business/deme)
 - Top DEME Alternatives, Competitors - CB Insights : See how DEME compares to similar products. DEME 's top competitors include Cadeler, Conbit, and Acta Marine. Cadeler is involved in offshore wind farm construction, maintenance, and decommissioning within the renewable energy sector. The company spec (https://www.cbinsights.com/company/deme/alternatives-competitors)
+- Top DEME Competitors and Alternatives  Craft.co : DEME's main competitors include Heerema Marine Contractors, MRTS (Mezhregiontruboprovodstroy), Penta-Ocean Construction, Van Oord and Jan De Nul. Compare DEME to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/deme/competitors)
 - DEME Group Competitors  Companies like DEME Group - RocketReach : View DEME Group's top competitors like Boskalis, Caterpillar Financial Services Corporation, and Great Lakes Dredge & Dock Company, LLC. (https://rocketreach.co/deme-group-competitors_b5c6254ef42e0caa)
-- Deme Group NV (XBRU:DEME) Competitors 2025 - GuruFocus : Compare Deme Group NV (XBRU:DEME) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/XBRU:DEME/analysis)
 
 ## Recherche web : résultats et perspectives
 

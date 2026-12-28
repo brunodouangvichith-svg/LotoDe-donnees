@@ -1,6 +1,6 @@
 # Les Hôtels Baverez S.A. (ALLHB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,22 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Les Hotels Baverez SA, ALLHB:PAR profile - FT.com : 3 days ago · Les Hotels Baverez SA (ALLHB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALLHB:PAR)
-- Les Hotels Baverez : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALLHBp)
-- Les Hotels Baverez : chiffre d'affaires, santé financière, bilans : Dec 12, 2026 · Même activité, 5 à 50 M€ de chiffre d'affaires, les plus proches de son département puis de sa région en premier ; sans les sociétés qui partagent un dirigeant avec elle. (https://www.lescomptes.com/entreprise/les-hotels-baverez-572158558)
 - ALLHB  Les Hotels Baverez S.A. Stock Overview (France ... : Dec 17, 2026 · It operates through the following hotels in Paris: Baverez, Raphael, Regina and Majestic Villa. The company was founded by Léonard Tauber in 1900 and is headquartered in Paris, France. (https://www.barrons.com/market-data/stocks/allhb?countrycode=fr)
+- Les Hotels Baverez SA, ALLHB:PAR profile - FT.com : 5 days ago · Les Hotels Baverez SA (ALLHB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALLHB:PAR)
+- Les Hotels Baverez SA, ALLHB:PAR summary - FT.comLes Hotels Baverez : chiffre d'affaires, santé financière, bilansLes Ho : 5 days ago · Latest Les Hotels Baverez SA (ALLHB:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Dec 12, 2026 · Même activité, 5 à 50 M€ de chiffre d'affaires, les plus proches  (https://markets.ft.com/data/equities/tearsheet/summary?s=ALLHB:PAR)
+- Les Hotels Baverez : chiffre d'affaires, santé financière, bilans : Dec 12, 2026 · Même activité, 5 à 50 M€ de chiffre d'affaires, les plus proches de son département puis de sa région en premier ; sans les sociétés qui partagent un dirigeant avec elle. (https://www.lescomptes.com/entreprise/les-hotels-baverez-572158558)
 
 ## Recherche web : résultats et perspectives
 
 - Les Hôtels Baverez : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Les Hôtels Baverez : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/les-hotels-baverez-FR0007080254-comptes.html)
 - Les Hotels Baverez : chiffre d'affaires, santé financière, bilans : Dec 12, 2026 · En 2024, Les Hotels Baverez a dégagé un bénéfice de 4,27 M€, soit 10 % de son chiffre d'affaires. 7 de ses 10 exercices connus depuis 2015 ont été bénéficiaires. (https://www.lescomptes.com/entreprise/les-hotels-baverez-572158558)
 - Les Hôtels Baverez  Hôtels de Luxe Paris  Chiffres Clés : Retrouvez sur cette page tous les chiffres clés financiers de notre groupe hôtelier. (https://leshotelsbaverez-sa.com/fr/page/les-hotels-baverez-hotels-de-luxe-paris-chiffres-cles.25844.html)
-- Les Hôtels Baverez  Hôtels de Luxe Paris  Téléchargements : Vous pouvez télécharger toutes les informations financières et réglementaires du groupe Baverez. (https://leshotelsbaverez-sa.com/fr/page/les-hotels-baverez-hotels-de-luxe-paris-telechargements.25847.html)
+- Les Hôtels Baverez S.A. -Annual Report 2025 : Mar 31, 2026 · Les comptes ont été établis conformément aux dispositions du Code de commerce et du nouveau plan comptable général (règlement ANC 2014-03). Il a été fait application pour la première fois du nouveau règlement ANC n°2022-06 sur la moder (https://financialfilings.com/filings/les-hotels-baverez-sa/annual-report/2026/34551276/)

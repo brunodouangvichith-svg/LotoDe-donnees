@@ -1,6 +1,6 @@
 # Inclusio SA (INCLU.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 15
 - Devise : EUR
-- Capitalisation : 123,111,688
-- PER (12 mois) : 5.7875457
-- PER (prévu) : 13.48284
-- Cours / valeur comptable : 0.4990209
+- Capitalisation : 126,228,448
+- PER (12 mois) : 5.9340663
+- PER (prévu) : 13.824178
+- Cours / valeur comptable : 0.5116544
 - Marge nette : 121.7%
 - Marge opérationnelle : 74.6%
 - ROE : 8.9%

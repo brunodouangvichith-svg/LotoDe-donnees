@@ -1,6 +1,6 @@
 # Green Minerals AS (GEM.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 5
 - Devise : NOK
-- Capitalisation : 12,524,868
-- PER (prévu) : -1.2916667
-- Cours / valeur comptable : 2.403101
+- Capitalisation : 16,565,148
+- PER (prévu) : -1.7083334
+- Cours / valeur comptable : 3.1782947
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -63.1%
@@ -66,11 +66,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Green Minerals : Comparaison sectorielle par Notation ... : Comparaison sectorielle Green Minerals Exploitation minière en roche (Matériaux de base) - Performances sectorielles GEM: (https://www.zonebourse.com/cours/action/GREEN-MINERALS-120405753/secteur-notations/)
+- Green Minerals : Comparaison sectorielle par Notation ... : Comparaison sectorielle Green Minerals Exploitation minière en roche (Matériaux de base) - Performances sectorielles 5IP: (https://www.zonebourse.com/cours/action/GREEN-MINERALS-122799556/secteur-notations/)
+- Top Green Minerals Alternatives, Competitors - CB Insights : See how Green Minerals compares to similar products. Green Minerals 's top competitors include Serra Verde Group, Global Sea Mineral Resources, and GreenMet. Serra Verde Group produces Rare Earth Elements (REEs) with a focus on diversifying global su (https://www.cbinsights.com/company/green-minerals/alternatives-competitors)
+- Green Mining Market 2026  360iResearch : The Green Mining market comprises equipment, infrastructure, software and services used to measure, manage and reduce the environmental footprint of mineral extraction and on-site processing, from mine development through closure. Low-impact mining a (https://www.360iresearch.com/library/intelligence/green-mining)
 
 ## Recherche web : résultats et perspectives
 
-- Green Minerals AS: Annual Report 2025 - Green Minerals : Apr 30, 2026 · 30.4.2026 19:14:49 CEST  Green Minerals AS  Annual financial report Oslo, Norway – 30 April 2026 – Please find attached Green Minerals AS annual report and sustainability report for 2025. (https://greenminerals.no/2026/04/green-minerals-as-annual-report-2025/)
-- Green Minerals Sets 2026 AGM and Publishes 2025 ... - TipRanks : May 19, 2026 · Green Minerals AS will hold its 2026 annual general meeting on 28 May 2026. The company released its 2025 annual and sustainability report, plus updated articles of association. Looking for the best stocks to buy? Follow the recommenda (https://www.tipranks.com/news/company-announcements/green-minerals-sets-2026-agm-and-publishes-2025-annual-and-sustainability-report)
-- About Green Minerals AS (GEM) - Investing.comRésultats de Green Minerals AS - Investing.comGenesis Minerals (GMD.AX) Ann : This page offers an in-depth profile of Green Minerals AS, including a general overview of the company's business and key management. Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Green Minerals AS  (https://www.investing.com/equities/green-minerals-as-company-profile)
-- Résultats de Green Minerals AS - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Green Minerals AS (GEM). (https://fr.investing.com/equities/green-minerals-as-earnings)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

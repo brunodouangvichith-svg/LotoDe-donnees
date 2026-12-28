@@ -1,6 +1,6 @@
 # Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée (CRAV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 2,220
 - Devise : EUR
-- Capitalisation : 819,245,056
-- PER (12 mois) : 7.7731094
-- Cours / valeur comptable : 0.18193857
+- Capitalisation : 822,935,360
+- PER (12 mois) : 7.8081236
+- Cours / valeur comptable : 0.18275812
 - Marge nette : 23.1%
 - Marge opérationnelle : 25.4%
 - ROE : 2.4%
@@ -50,22 +50,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- CRÉDIT AGRICOLE ATLANTIQUE VENDÉE RAPPORT ANNUEL : Chaque Caisse régionale de Crédit Agricole, dont le Crédit Agricole Atlantique Vendée, dispose de sa propre politique de rétribution (cf. politique performance et rémunération) qui s’appuie notamment, pour les (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2025.pdf)
+- Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée ... : Mar 20, 2026 · Comparaison sectorielle Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée Banques commerciales (Services Financiers) - Performances sectorielles 4TF0: (https://www.zonebourse.com/cours/action/CAISSE-REGIONALE-DE-CREDI-205507846/secteur-finances/)
 - Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée ... : Comparaison sectorielle Caisse Régionale de Crédit Agricole Mutuel Atlantique Vendée Banques commerciales (Services Financiers) - Performances sectorielles ZB_205450599: (https://www.zonebourse.com/cours/action/CAISSE-REGIONALE-DE-CREDI-205450599/secteur/)
-- La Banque Postale, Crédit Agricole, Crédit Mutuel... Quelle ... : Mar 4, 2025 · En détails, le groupe Crédit Agricole détient 29,3% des parts du marché pour 17 milliards d'euros de chiffres d'affaires, BPCE (Banque Populaire et Caisse d'Épargne) 21,6% (12,5 milliards d'euros de chiffres d'affaires) et le Crédit Mut (https://www.moneyvox.fr/banque/actualites/102332/la-banque-postale-credit-agricole-credit-mutuel-quelle-banque-gagne-le-plus-argent)
-- Crédit Agricole, Crédit Mutuel, BNP… le classement 2025 des ... : Sep 6, 2025 · 54 millions de clients pour un seul groupe bancaire. Ce volume place le Crédit Agricole nettement au-dessus de ses concurrents en 2025 et rappelle un fait simple : la majorité des comptes en France reste concentrée dans quelques enseign (https://www.comparateurbanque.com/comparatif-banque/credit-agricole-credit-mutuel-bnp-le-classement-2025-des-banques-francaises/)
+- Caisse Regionale De Credit Agricole Mutuel Atlantique Vendee : 15 hours ago · Caisse Regionale de Credit Agricole Mutuel Atlantique Vendee SC offers a number of services that include real estate loans, saving accounts, card issue, insurance, and also performs... (https://markets.ft.com/data/equities/tearsheet/profile?s=CRAV:PAR)
+- CRÉDIT AGRICOLE ATLANTIQUE VENDÉE RAPPORT ANNUEL : Dans le domaine environnemental et social, le Crédit Agricole Atlantique Vendée a fait le choix de confier au Comité d’audit l’examen de l’information extra-financière et particulièrement l’établissement et le suivi de l’élaboration de l’état de dura (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2025.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- CRÉDIT AGRICOLE ATLANTIQUE VENDÉE RAPPORT ANNUEL : Chaque Caisse régionale de Crédit Agricole, dont le Crédit Agricole Atlantique Vendée, dispose de sa propre politique de rétribution (cf. politique performance et rémunération) qui s’appuie notamment, pour les (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2025.pdf)
-- Au Crédit Agricole Atlantique Vendée, nous croyons au pouvoir ... : Édito Cette année encore, malgré le contexte d’incertitude politique et économique, le Crédit Agricole Atlantique Vendée s’est distin-gué par sa solidité et son engagement constant envers les habi-tants de la Loire-Atlantique et de la Vendée. En tant (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2024.pdf)
-- Résultats Financiers annuels du Crédit Agricole Atlantique ... : Feb 2, 2026 · Le Crédit Agricole Atlantique Vendée poursuit son développement au service du territoire Le Conseil d'administration du Crédit Agricole Atlantique Vendée s'est réuni le vendredi 30 janvier 2026 pour l'arrêté des comptes annuels au 31 dé (https://lesechos-comfi.lesechos.fr/press-release/crcam-atlantique-vendee-epa-crav-resultats-financiers-annuels-du-credit-agricole-atlantique-vendee-au-31-decembre-2025-sZPmy4IxPZy)
-- Crédit Agricole Atlantique Vendée : comptes, chiffre d ... : Retrouvez les comptes consolidés IFRS de Crédit Agricole Atlantique Vendée : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/crcam-atl-vend-cci-FR0000185506-comptes.html)
+- CRÉDIT AGRICOLE ATLANTIQUE VENDÉE RAPPORT ANNUEL : Dans le domaine environnemental et social, le Crédit Agricole Atlantique Vendée a fait le choix de confier au Comité d’audit l’examen de l’information extra-financière et particulièrement l’établissement et le suivi de l’élaboration de l’état de dura (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2025.pdf)
+- Au Crédit Agricole Atlantique Vendée, nous croyons au pouvoir ... : Ce sujet est présenté dans le Rapport de gouvernement d’entre-prise, partie 3.1.1 « Présentation du Conseil d’administration » du chapitre 3 du rapport annuel du Crédit Agricole Atlantique Vendée. (https://www.ca-atlantique-vendee.fr/Vitrine/ObjCommun/Fic/AtlantiqueVendee/pdf/Rapport-annuel-2024.pdf)
+- Résultats Financiers annuels du Crédit Agricole Atlantique ... : Feb 2, 2026 · - Avec plus de 31 000 nouveaux clients, la Caisse régionale confirme son attractivité, et plus particulièrement sur les marchés des entreprises (+4%) et des professionnels (+2%). L'équipement... (https://lesechos-comfi.lesechos.fr/press-release/crcam-atlantique-vendee-epa-crav-resultats-financiers-annuels-du-credit-agricole-atlantique-vendee-au-31-decembre-2025-sZPmy4IxPZy)
+- Résultats de Caisse Regionale de Credit Agricole Mutuel ... : Les dernières informations concernant les bénéfices par action, chiffre d'affaires et rapports financiers de Caisse Regionale de Credit Agricole Mutuel Atlantique Vendee SC... (https://fr.investing.com/equities/crcam-atlantique-vendee-earnings)

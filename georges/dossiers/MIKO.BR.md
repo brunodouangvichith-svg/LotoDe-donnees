@@ -1,6 +1,6 @@
 # Miko NV (MIKO.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 1,100
 - Devise : EUR
-- Capitalisation : 87,561,000
-- PER (12 mois) : 12.657091
-- PER (prévu) : 8.207217
-- Cours / valeur comptable : 0.6606753
+- Capitalisation : 90,045,000
+- PER (12 mois) : 13.016157
+- PER (prévu) : 8.440046
+- Cours / valeur comptable : 0.67941785
 - Marge nette : 4.3%
 - Marge opérationnelle : 4.9%
 - ROE : 5.8%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Miko  Similarweb : Voir les performances de Miko en janvier 2026, analyser l'état des actions et la situation financière de Miko, découvrir les principaux concurrents de Miko, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/miko.ai/)
 - Miko NV (MIKO) - List of Industry Peers and Competitors ... : See the industry peers and competitors for Miko NV (MIKO). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/ENXTBR-MIKO/industry/)
-- Miko NV (EBR:MIKO) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Miko NV (EBR:MIKO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MIKO/revenue/)
-- Miko NV, MIKO:BRU profile - FT.com - Financial Times : 2 days ago · Miko NV has subsidiaries in the United Kingdom, France, the Netherlands, Germany, Poland, the Czech Republic, Slovakia, Sweden, Denmark and Australia. It also sells its coffee concepts through... (https://markets.ft.com/data/equities/tearsheet/profile?s=MIKO:BRU)
+- Miko NV (EBR:MIKO) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Miko NV (EBR:MIKO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/MIKO/revenue/)
+- Miko N.V. : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Miko N.V. (MIKO). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/MIKO-N-V-6106/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Miko Group : Welcome to Miko NV’s Annual Reports and Half-Yearly Results page. Here, you’ll find comprehensive insights into our financial performance, strategic developments, and operational highlights. (https://mikogroup.be/investor-relations/financial-reports/)
-- Comptes et résultats Miko : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Miko : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/miko-BE0003731453-comptes.html)
 - Financial Information - Miko Group : Miko Group provides transparent and up-to-date financial information, offering investors and stakeholders insight into the company’s performance. Our financial reports reflect a commitment to accountability, stability, and sustainable growth. (https://mikogroup.be/investor-relations/financial-information/)
-- Miko N.V. 2026 filings — annual reports & disclosures : All 19 regulatory filings released by Miko N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/miko-nv/2026/)
+- Comptes et résultats Miko : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Miko : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/miko-BE0003731453-comptes.html)
+- Miko N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Miko N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/miko-nv/)

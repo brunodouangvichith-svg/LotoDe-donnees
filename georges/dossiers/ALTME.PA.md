@@ -1,6 +1,6 @@
 # TME Pharma N.V. (ALTME.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Biotechnology
 - Pays : Germany
 - Devise : EUR
-- Capitalisation : 10,152,343
-- PER (prévu) : -0.25
-- Cours / valeur comptable : -3.7499998
+- Capitalisation : 10,887,179
+- PER (prévu) : -0.26809525
+- Cours / valeur comptable : -4.0214286
 - Marge nette : 0.0%
 - Marge opérationnelle : 3859.3%
 - Liquidité générale : 0.308
@@ -59,11 +59,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - TME Pharma N.V. : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALTMEp)
 - TME Pharma NV (ALTME) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à TME Pharma NV car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XPAR:ALTME/explorer/marketcap)
 - TME PHARMA Cours Action ALTME, Cotation Bourse ... - Boursorama : Le cours de l'action TME PHARMA ALTME en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALTME/)
-- TME Pharma N.V. : Comparaison sectorielle par Notation ... : Comparaison sectorielle TME Pharma N.V. Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles ALTME:EPA (https://www.zonebourse.com/cours/action/TME-PHARMA-N-V-31472058/secteur-notations/)
+- Analyse comparative pour TME Pharma NV. Comparez la ... : Comprenez rapidement comment les performances financières de TME Pharma NV se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/ENXTPA:ALTME/compare/DB:NVV1,ENXTPA:TNG,NYSEAM:CVR,ENXTPA:ALVIO,ENXTBR:CYAD,ENXTPA:ABVX)
 
 ## Recherche web : résultats et perspectives
 
 - TME PHARMA PUBLIE SES RESULTATS FINANCIERS ANNUELS ET SON ... : Cette prolongation de la trésorerie lui permet de rester disponible jusqu'au deuxième trimestre 2027, compte tenu du niveau d'activité actuel. Comme les années précédentes, TME Pharma n'a généré aucun chiffre d'affaires. (https://www.tmepharma.com/downloads/pressrel/2026-04-30_TME_Pharma_publishes_its_annual_financial_results_and_annual_report_2025_FR.pdf)
 - TME Pharma publishes its annual financial results and annual ... : TME Pharma publishes its annual financial results and annual report (https://www.tmepharma.com/investor-documents/tme-pharma-publishes-its-annual-financial-results-and-annual-report/)
 - Comptes et résultats TME Pharma : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de TME Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tme-pharma-NL0015000YE1-comptes.html)
-- TME Pharma N.V. 2026 filings — annual reports & disclosures : All 36 regulatory filings released by TME Pharma N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tme-pharma-nv/2026/)
+- TME Pharma N.V. 2025 filings — annual reports & disclosures : All 62 regulatory filings released by TME Pharma N.V. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tme-pharma-nv/2025/)

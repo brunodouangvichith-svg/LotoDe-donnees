@@ -1,6 +1,6 @@
 # Vivoryon Therapeutics N.V. (VVY.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Germany
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 24,046,834
-- PER (prévu) : -2.6193547
-- Cours / valeur comptable : 15.320754
+- Capitalisation : 22,210,746
+- PER (prévu) : -2.419355
+- Cours / valeur comptable : 14.150944
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -285.2%
@@ -76,4 +76,4 @@ Prochaine publication de résultats : 2027-04-22
 - Vivoryon Therapeutics N.V. Reports H1 2026 Financial Results ... : Aug 6, 2026 · Vivoryon’s key strategic priority is to secure the funding necessary to advance varoglutamstat into a Phase 2b clinical study in patients with advanced diabetic kidney disease (DKD) stage 3b/4 in order to confirm the compelling data obs (https://www.vivoryon.com/vivoryon-therapeutics-n-v-reports-h1-2026-financial-results-and-provides-business-update/)
 - Vivoryon Therapeutics N.V. 2026 filings — annual reports ... : All 35 regulatory filings released by Vivoryon Therapeutics N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vivoryon-therapeutics-nv/2026/)
 - Vivoryon : comptes, chiffre d'affaires, résultat net et bilan : Dec 3, 2026 · Retrouvez les comptes consolidés IFRS de Vivoryon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vivoryon-NL00150002Q7-comptes.html)
-- Vivoryon Therapeutics N.V. Reports H1 2026 ... - BioSpace : Aug 6, 2026 · Vivoryon's key strategic priority is to secure the funding necessary to advance varoglutamstat into a Phase 2b clinical study in patients with advanced diabetic kidney disease (DKD) stage 3b/4 in order to confirm the compelling data obs (https://www.biospace.com/press-releases/vivoryon-therapeutics-n-v-reports-h1-2026-financial-results-and-provides-business-update)
+- Vivoryon Therapeutics (VVY.AS) Annual Report : Nov 27, 2026 · Vivoryon Therapeutics (VVY.AS) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/vvy-as/annual-report/)

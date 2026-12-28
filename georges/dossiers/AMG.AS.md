@@ -1,6 +1,6 @@
 # AMG Critical Materials N.V. (AMG.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 3,500
 - Devise : EUR
-- Capitalisation : 835,561,600
-- PER (12 mois) : 90.30769
-- PER (prévu) : 14.374878
-- Cours / valeur comptable : 1.2623421
+- Capitalisation : 810,651,392
+- PER (12 mois) : 87.61539
+- PER (prévu) : 13.946326
+- Cours / valeur comptable : 1.2247084
 - Marge nette : 0.8%
 - Marge opérationnelle : 11.3%
 - ROE : 3.1%
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- AMG Critical Materials N.V. (AMVMF) Stock Competitors ...AMG Critical Materials NV (AMG) Comparaison des Concurrents ... : AMG Critical Materials N.V. (AMVMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sep 17, 2026 · AMG Critical Materials NV (AMG) comparaison des indicateurs  (https://seekingalpha.com/symbol/AMVMF/peers/comparison)
+- Société AMG CRIT MAT AMG Euronext Amsterdam : Secteur d ...AMG Critical Materials NV (AMG) Comparaison des Concurrents . : AMG Critical Materials N.V. est spécialisé dans la fabrication de métaux de spécialités et de systèmes de fours sous vide à destination des industries aérospatiale, électronique, optique,... Sep 17, 2026 · AMG Critical Materials NV (AMG) comparaison  (https://www.boursorama.com/cours/societe/profil/1rAAMG/)
 - AMG Critical Materials NV (AMG) Comparaison des Concurrents ... : Sep 17, 2026 · AMG Critical Materials NV (AMG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/amg-critical-materials-nv-AMG/concurrents)
-- AMG Critical Materials NV (AMG) Publicly Disclosed ... - ADVFN : AMG Critical Materials NV (AMG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AMG/competitors)
-- Home - AMG Corporate : AMG Critical Materials N.V. produces highly engineered specialty materials and provides vacuum furnace systems and services to the transportation, infrastructure, energy and specialty metals & chemicals end markets. (https://amg-nv.com/)
+- AMG Critical Materials NV (AMG) Peers & Similar Stocks ... : AMG Critical Materials NV (AMG) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/AMG/peers-comparison)
+- AMG Critical Materials NV Peers & Key Competitors - GlobalData : Discover information and data insights on AMG Critical Materials NV key competitors and market peers. (https://www.globaldata.com/company-profile/advanced-metallurgical-group-nv/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Financials - AMG Corporate : In compliance with the EU’s General Data Protection Regulation (GDPR) regulation, by providing the information above, you grant AMG the right to store your customer data and receive emails about AMG’s press releases. (https://amg-nv.com/investors/financials/)
 - Investors - AMG Corporate : AMG Critical Materials N.V. (“AMG”) is covered by various national and international financial analysts. The consensus (majority of opinion) reflects their earnings projections for AMG and is an important guidance for the capital market. (https://amg-nv.com/investors/)
 - AMG Annual Report 2025 - AMG NV : Mar 17, 2026 · Learn more about AMG's commitment to the saving of energy and sustainable initiatives in the 2025 Annual Report. Discover the Letter to the Shareholders, gain detailed insights into the company's divisions and explore key financial per (https://reports.amg-nv.com/2025/)
-- Comptes et résultats AMG : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés U.S. GAAP d'AMG : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/amg-NL0000888691-comptes.html)
+- Comptes et résultats AMG : chiffre d'affaires, résultat net ... : 15 hours ago · Retrouvez les comptes consolidés U.S. GAAP d'AMG : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/amg-NL0000888691-comptes.html)

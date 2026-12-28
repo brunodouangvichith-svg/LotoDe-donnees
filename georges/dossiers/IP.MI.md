@@ -1,6 +1,6 @@
 # Interpump Group S.p.A. (IP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -70,11 +70,11 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
@@ -85,4 +85,7 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Interpump Group SpA (IP.MI) Annual Report : Dec 13, 2026 · Interpump Group SpA (IP.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ip-mi/annual-report/)
+- IP.IT  Interpump Group S.p.A. Annual Income Statement - WSJRésultats entreprise INTERPUMP GRP, chiffre d'affaires (CA .. : Interpump Group S.p.A. annual income statement. View IP.IT financial statements in full, including balance sheets and ratios. Consultez les données financières de INTERPUMP GRP 8IG Tradegate : compte de résultat, bilan, ratios financiers, CA annuels  (https://www.wsj.com/market-data/quotes/IT/XMIL/IP/financials/annual/income-statement)
+- Résultats entreprise INTERPUMP GRP, chiffre d'affaires (CA ... : Consultez les données financières de INTERPUMP GRP 8IG Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mT8IG/)
+- IP.IT  Interpump Group S.p.A. Financial Statements - WSJ : Interpump Group S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IP.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/IP/financials)

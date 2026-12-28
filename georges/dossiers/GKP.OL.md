@@ -1,6 +1,6 @@
 # Gulf Keystone Petroleum Limited (GKP.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Bermuda
 - Effectif : 433
 - Devise : NOK
-- Capitalisation : 5,218,640,896
-- PER (12 mois) : 15.584416
-- Cours / valeur comptable : 1.1641581
+- Capitalisation : 5,849,226,752
+- PER (12 mois) : 17.467533
+- Cours / valeur comptable : 1.3048272
 - Marge nette : 18.3%
 - Marge opérationnelle : 13.5%
 - ROE : 7.3%
@@ -68,14 +68,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Gulf Keystone Petroleum (GKP) Competitors - MarketBeat : 2 days ago · Is Gulf Keystone Petroleum (LON:GKP) the best stock in the Oil, Gas & Consumable Fuels industry? Compare GKP to competitors like ENOG and SQZ with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/GKP/competitors-and-alternatives/)
-- Gulf Keystone Petroleum Limited (GUKYF) Stock Competitors ... : Gulf Keystone Petroleum Limited (GUKYF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/GUKYF/peers/comparison)
-- Best Gulf Keystone Petroleum Alternatives & Competitors (2026) : Gulf Keystone Petroleum operates in energy/oil and serves businesses in United States. Below is a curated list of companies that buyers most often evaluate alongside Gulf Keystone Petroleum, with quick access to revenue, team size, location and links (https://compworth.com/company/gulf-keystone-petroleum/alternatives)
-- Gulf Keystone Petroleum Limited : Comparaison Sectorielle ... : Comparaison sectorielle Gulf Keystone Petroleum Limited Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles GKP: (https://www.zonebourse.com/cours/action/GULF-KEYSTONE-PETROLEUM-L-215749007/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Summary Financials - Gulf Keystone Petroleum : Gulf Keystone Petroleum summary financials page allows easy access to key financial information. Such as gross production (bopd), EBITDA, and more. (https://www.gulfkeystone.com/investors/summary-financials/)
-- Gulf Keystone Petroleum Ltd 2026 filings — annual reports ... : All 156 regulatory filings released by Gulf Keystone Petroleum Ltd in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gulf-keystone-petroleum-ltd/2026/)
 - Results Centre - Gulf Keystone Petroleum : Aug 25, 2026 · Explore Gulf Keystone Petroleum Results Centre. Here you will be able to read & download the latest reports & presentations and other key information. (https://www.gulfkeystone.com/investors/results-centre/)
-- LON:GKP Financials  Gulf Keystone - Investing.com : Explore the LON:GKP financials. Find the Gulf Keystone financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/gulf-keystone-petroleum-financial-summary)
+- Gulf Keystone Petroleum Ltd 2026 filings: annual reports ... : All 156 regulatory filings released by Gulf Keystone Petroleum Ltd in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gulf-keystone-petroleum-ltd/2026/)
+- GKP - Gulf Keystone Petroleum Ltd Financials  Morningstar : Dec 2, 2026 · Review quarterly and annual revenue, net income, and cash flow for Gulf Keystone Petroleum Ltd (GKP:XLON) stock through the last fiscal year. (https://www.morningstar.com/stocks/xlon/gkp/financials)

@@ -1,6 +1,6 @@
 # Toscana Aeroporti S.p.A. (TYA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -72,13 +72,10 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Analyse de la part de marché de Toscana Aeroporti S.p.A pour ... : Voir les performances de Toscana Aeroporti S.p.A en mars 2024, analyser l'état des actions et la situation financière de Toscana Aeroporti S.p.A, découvrir les principaux concurrents de Toscana Aeroporti S.p.A, son empreinte numérique et bien plus en (https://www.similarweb.com/fr/company/toscana-aeroporti.com/)
-- Toscana Aeroporti S.p.A. Research & Ratings  TYA  Barron's : Dec 17, 2026 · Toscana Aeroporti SpA engages in the management of the Amerigo Vespucci Airport in Florence and the Galileo Galilei Airport in Pisa. The Vespucci airport focuses on the development of leisure... (https://www.barrons.com/market-data/stocks/tya/research-ratings?countrycode=it)
-- Toscana Aeroporti SpA, TYA:MIL profile - FT.com : 3 days ago · Toscana Aeroporti SpA is an Italy-based company engaged in the management of airports. The Company is active in the operation of Pisa International Airport and Florence Airport. It divides... (https://markets.ft.com/data/equities/tearsheet/profile?s=TYA:MIL)
-- Toscana Aeroporti S.p.A.: Valuation Ratios, Analysts ... : 5 days ago · Find analyst estimates regarding the valuation of Toscana Aeroporti S.p.A.. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/TOSCANA-AEROPORTI-S-P-A-286990/valuation/)
+- TOSCANA AEROPORTI SPA Company Profile  PISA, PISA, Italy ... : Find company research, competitor information, contact details & financial data for TOSCANA AEROPORTI SPA of PISA, PISA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.toscana_aeroporti_spa.cb9d6301037b79abad68e22aacbc2d6e.html)
+- Toscana Aeroporti SpA, TYA:MIL profile - FT.com : 5 days ago · Toscana Aeroporti SpA is an Italy-based company engaged in the management of airports. The Company is active in the operation of Pisa International Airport and Florence Airport. It divides... (https://markets.ft.com/data/equities/tearsheet/profile?s=TYA:MIL)
+- Toscana Aeroporti S.p.A. : Comparaison sectorielle de la ... : Comparaison sectorielle Toscana Aeroporti S.p.A. Services aéroportuaires - Autres (Valeurs industrielles) - Performances sectorielles L7U:FRA (https://www.zonebourse.com/cours/action/TOSCANA-AEROPORTI-S-P-A-208984135/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Toscana Aeroporti 2025 filings — annual reports & disclosures : All 51 regulatory filings released by Toscana Aeroporti in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/toscana-aeroporti/2025/)
-- Toscana Aeroporti Annual Report 2025 - financialfilings.com : Apr 7, 2026 · A seguito della distribuzione del dividendo straordinario avvenuto nel 2024, i prezzi del titolo di Toscana Aeroporti S.p.A. risultano rettificati del coefficiente K come da comunicazioni di Borsa Italiana S.p.A.. (https://financialfilings.com/filings/toscana-aeroporti/annual-report/2026/33708109/)
-- Toscana Aeroporti : hausse du chiffre d'affaires, record de ... : Mar 10, 2026 · Le chiffre d'affaires s'est élevé à 115,9 millions d'euros, en hausse de 6,4% par rapport aux 108,9 millions d'euros enregistrés lors de l'exercice précédent, avec une croissance tant pour... (https://www.zonebourse.com/actualite-bourse/toscana-aeroporti-hausse-du-chiffre-d-affaires-record-de-frequentation-pour-pise-et-florence-ce7e5fdfda8cff21)
-- Toscana Aeroporti S.p.A. (TYAM) Chiffre d'affaires ... : Jun 2, 2025 · La performance de Toscana Aeroporti en termes de chiffre d'affaires a baissé en 2020 (49,743 millions, -61,2%) et 2021 (46,889 millions, -5,7%) et a augmenté en 2019 (128,3 millions,... (https://fr.investing.com/pro/BATS-CHIXE:TYAM/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

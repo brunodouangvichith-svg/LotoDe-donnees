@@ -1,6 +1,6 @@
 # Pierre et Vacances SA (VAC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,701
 - Devise : EUR
-- Capitalisation : 882,180,160
-- PER (12 mois) : 17.181818
-- PER (prévu) : 14.538462
-- Cours / valeur comptable : -2.677054
+- Capitalisation : 879,379,520
+- PER (12 mois) : 17.127272
+- PER (prévu) : 14.492308
+- Cours / valeur comptable : -2.6685553
 - Marge nette : 2.9%
 - Marge opérationnelle : 14.0%
 - Liquidité générale : 0.568
@@ -60,18 +60,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
 - Pierre & Vacances - Wikipedia : Pierre & Vacances emerged relatively unscathed from economic crisis in the 1990s, and accelerated its expansion by purchasing struggling rivals such as Société des Montagnes de l'Arc (1993), Rocher Soleil (1996) Sofap Loisirs and Pont-Royal (1997). (https://en.wikipedia.org/wiki/Pierre_&_Vacances)
 - Groupe Pierre & Vacances-Center Parcs — Wikipédia : Sa croissance repose sur le fait d'associer l'immobilier et le tourisme. Le groupe vend à ses 8 millions de clients revendiqués réf. nécessaire des séjours dans 330 sites en Europe (hors activités de commercialisation et franchises) et en mer méditer (https://fr.wikipedia.org/wiki/Groupe_Pierre_&_Vacances-Center_Parcs)
 - Top Pierre Vacances Competitors and Alternatives  Craft.co : Pierre Vacances's main competitors include Accor, Stratus Properties, Barriere and Jinke Property Group. Compare Pierre Vacances to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/pierre-vacances/competitors)
-- Pierre & Vacances (VAC) Comparaison des Concurrents Déclarés ... : Pierre & Vacances (VAC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/pierre-vacances-VAC/concurrents)
+- Pierre et Vacances SA, VAC:PAR profile - FT.com : 15 hours ago · Pierre Et Vacances SA is a France-based company engaged in the provision of holiday and entertainment villages, leisure activity residences and hotels. The properties are located in continental France, French Antilles, Switzerland, the (https://markets.ft.com/data/equities/tearsheet/profile?s=VAC:PAR)
 
 ## Recherche web : résultats et perspectives
 

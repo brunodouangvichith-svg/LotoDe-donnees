@@ -1,6 +1,6 @@
 # Voltalia SA (VLTSA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,900
 - Devise : EUR
-- Capitalisation : 461,384,416
-- PER (prévu) : -196.7076
-- Cours / valeur comptable : 0.4667638
+- Capitalisation : 468,583,296
+- PER (prévu) : -199.77678
+- Cours / valeur comptable : 0.4740466
 - Marge nette : -19.7%
 - Marge opérationnelle : 4.3%
 - ROE : -10.1%
@@ -73,13 +73,10 @@ Prochaine publication de résultats : 2027-03-04
 ## Recherche web : secteur et parts de marché
 
 - Voltalia (VLTSA) Comparaison des Concurrents Déclarés ... : Voltalia (VLTSA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/voltalia-VLTSA/concurrents)
+- Voltalia SA, VLTSA:PAR profile - FT.com - Financial Times : 4 days ago · Voltalia SA is a France-based holding company engaged in the renewable utilities sector. It designs, develops and operates electric power stations in numerous countries, such as France, French... (https://markets.ft.com/data/equities/tearsheet/profile?s=VLTSA:PAR)
 - Voltalia SA (PK) (VLTAF) Comparaison des Concurrents Déclarés ... : Voltalia SA (PK) (VLTAF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/VLTAF/concurrents)
-- Concurrents de VOLTALIA - FranceEnvironnement : TechnipFMC conçoit, fabrique et installe des systèmes et équipements complexes pour l'industrie énergétique offshore et onshore, couvrant les segments Subsea, Surface Technologies et Offshore/Onshore. Concurrents de la société VOLTALIA. Contactez-les (https://www.franceenvironnement.com/entreprise/voltalia-400035118/concurrents)
 - Voltalia SA (VLTAF) Stock Competitors & Similar Stocks ... : Voltalia SA (VLTAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VLTAF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Voltalia : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Voltalia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/voltalia-FR0011995588-comptes.html)
-- Mauvais millésime pour Voltalia : une perte de 128 millions d ... : Mar 19, 2026 · Les résultats annuels 2025 de Voltalia, publiés le 12 mars 2026, marquent un tournant dans l’histoire du groupe. Si le chiffre d’affaires progresse de 16 % à taux de change constants pour atteindre 588 millions d’euros, le compte de ré (https://www.pv-magazine.fr/2026/03/19/mauvais-millesime-pour-voltalia-une-perte-de-128-millions-deuros-plombee-par-le-bresil-et-la-restructuration/)
-- Voltalia publie son chiffre d'affaires 2025 à 587,8 millions ... : Jan 29, 2026 · Voltalia publie jeudi son chiffre d'affaires 2025 et du quatrième trimestre 2025, avec un résultat annuel en hausse de 16% à taux de change constants. (https://www.ideal-investisseur.fr/actions-b/voltalia-publie-son-chiffre-daffaires-2025-5878-millions-deuros/13019.html)
-- Chiffre d'affaires et résultat Voltalia, comptes détaillés ... : Consultez les comptes détaillés de la société Voltalia. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/voltalia-FR0011995588,FR.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

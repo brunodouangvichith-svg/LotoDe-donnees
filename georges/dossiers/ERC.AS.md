@@ -1,6 +1,6 @@
 # ER Capital N.V. (ERC.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 8
 - Devise : EUR
-- Capitalisation : 11,639,537
-- Cours / valeur comptable : 6.4563107
+- Capitalisation : 11,376,990
+- Cours / valeur comptable : 6.3106794
 - Marge nette : -40.7%
 - Marge opérationnelle : 20.9%
 - Dette / capitaux propres (%) : 1931.898
@@ -63,14 +63,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- ER Capital NV, ERC:AEX profile - FT.com - Financial Times : Dec 9, 2026 · ER Capital NV (ERC:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ERC:AEX)
-- ER Capital: invest with focus  ER Capital : Meet ER Capital ER Capital is a publicly listed real estate company that manages every aspect of its operations in-house, from acquisition and financing to letting and property management. In addition, ER Capital offers investors the opportunity to c (https://www.ercapital.nl/en/)
-- ER Capital N.V. Stock (ERC) - Quote Euronext Amsterdam ... : Feb 13, 2007 · ER Capital N.V. is a Dutch real estate company specializing in the acquisition, development, management, and leasing of commercial properties. In addition, the company structures and offers real estate investment opportunities and fund (https://www.marketscreener.com/quote/stock/ER-CAPITAL-N-V-12944543/)
-- ER Capital (NL0010389508) : cours, analyse, consensus des ... : 2 days ago · Cours de l'action ER Capital (NL0010389508), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/titan-NL0010389508.html)
+- ER Capital NV, ERC:AEX profile - FT.com - Financial Times : Dec 9, 2026 · ER Capital NV, formerly known as Titan NV, is a public Netherlands-based company primarily engaged in the real estate investment and asset management industry. The Company focuses on... (https://markets.ft.com/data/equities/tearsheet/profile?s=ERC:AEX)
+- ER Capital Direct listing on Euronext : Oct 1, 2025 · ER Capital N.V. is a Dutch real estate company specializing in the acquisition, development, management, and leasing of commercial properties. In addition, the company structures and offers real estate investment opportunities and funds (https://live.euronext.com/en/ipo-showcase/er-capital)
+- About ER Capital NV  ER Capital : ER Capital is a listed real estate company active in the Dutch commercial real estate market. The company combines real estate operations, (re)development, investment structuring, and corporate finance within a single integrated organization. (https://www.ercapital.nl/en/about-er-capital)
+- ER Capital NV ERC Stock - global.morningstar.com : 5 days ago · ER Capital NV ERC Stock: Get the latest price, growth trends, performance insights, and sustainability analysis to make informed investment decisions. (https://global.morningstar.com/en-ea/investments/stocks/0P0000A65I/quote)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports and information  ER Capital : Jun 30, 2025 · Financial statements ER Capital The annual reports and half-year reports of the listed company ER Capital NV are available for download below. For any enquiries or further information, you are invited to contact the Investor Relations  (https://www.ercapital.nl/en/investor-relations/financial-information)
-- Comptes et résultats ER Capital : chiffre d'affaires ... : May 12, 2026 · Retrouvez les comptes consolidés IFRS d'ER Capital : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/titan-NL0010389508-comptes.html)
-- Financiele verslagen en jaarrekening  ER Capital : Download de financiele verslagen en jaarrekeningen van ER Capital N.V. voor investeerders. (https://www.ercapital.nl/investor-relations/financiele-verslagen)
-- ERC.NL  ER Capital N.V. Financial Statements - WSJ : ER Capital N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ERC.NL financial statements in full. (https://www.wsj.com/market-data/quotes/NL/XAMS/ERC/financials)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

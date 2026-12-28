@@ -1,6 +1,6 @@
 # Laboratoires Euromedis Société anonyme (ALEMG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 38
 - Devise : EUR
-- Capitalisation : 15,565,145
-- PER (12 mois) : 4.2248063
-- PER (prévu) : 12.487111
-- Cours / valeur comptable : 0.9483208
+- Capitalisation : 15,707,945
+- PER (12 mois) : 4.263566
+- PER (prévu) : 12.601672
+- Cours / valeur comptable : 0.957021
 - Marge nette : 8.5%
 - Marge opérationnelle : 1.4%
 - ROE : 19.9%
@@ -62,22 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Investisseurs — Laboratoires Euromedis : Information financière des Laboratoires Euromedis : chiffres clés, savoir-faire, présence internationale, rapports financiers et informations réglementées. (https://www.laboratoires-euromedis.fr/investisseurs)
-- Laboratoires Euromedis: Actionnaires Dirigeants et Profil ... : Laboratoires Euromedis est spécialisé dans la conception, la fabrication et la distribution de matériel médical à destination notamment des hôpitaux, des cliniques, des maisons de retraite ... (https://www.zonebourse.com/cours/action/LABORATOIRES-EUROMEDIS-5106/societe/)
-- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
+- Investisseurs — Laboratoires Euromedis : Depuis leur création en 1985, les Laboratoires Euromedis, spécialisés dans la fabrication, l’importation et la distribution des dispositifs médicaux à usage unique, sont devenus l’un des principaux fournisseurs des établissements de santé publics et  (https://www.laboratoires-euromedis.fr/investisseurs)
 - Laboratoires Euromedis Société anonyme (ALEMG.PA) : Find the latest Laboratoires Euromedis Société anonyme (ALEMG.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALEMG.PA/?fr=sycsrp_catchall)
+- Laboratoires Euromedis: Actionnaires Dirigeants et Profil ... : Laboratoires Euromedis est spécialisé dans la conception, la fabrication et la distribution de matériel médical à destination notamment des hôpitaux, des cliniques, des maisons de retraite, des... (https://www.zonebourse.com/cours/action/LABORATOIRES-EUROMEDIS-5106/societe/)
+- Action Laboratoires Euromedis  Cours ALEMG Bourse Euronext ... : Jun 30, 2026 · Laboratoires Euromedis: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Laboratoires Euromedis  ALEMG ... (https://www.zonebourse.com/cours/action/LABORATOIRES-EUROMEDIS-5106/)
 
 ## Recherche web : résultats et perspectives
 
-- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
-- Laboratoires Euromedis : chiffre d'affaires, santé financière ... : Laboratoires Euromedis : société financière, 40,9 M€ de chiffre d'affaires en 2025, en perte (132 k€) et sans dette nette. Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/laboratoires-euromedis-407535517)
-- Communiqués de presse — Laboratoires Euromedis : Tous les communiqués de presse des Laboratoires Euromedis, classés par année et téléchargeables au format PDF. (https://www.laboratoires-euromedis.fr/communiques-de-presse)
-- Euromedis Groupe Annual Report FY2026 - financialfilings.com : Apr 30, 2026 · Euromedis Groupe (ALEMG · FR0000075343) Annual Report FY2026, published April 30, 2026. "LABORATOIRES EUROMEDIS - RAPPORT FINANCIER ANNUEL 2025" (https://financialfilings.com/filings/euromedis-groupe/annual-report/2026/41848829/)
+- Laboratoires Euromedis : chiffre d'affaires, santé financière ... : Une société financière en perte et en croissance : 40,9 M€ de ventes (+13 %) pour une perte de 132 k€. Sa trésorerie (16,7 M€) dépasse ses dettes financières (6,11 M€). (https://www.lescomptes.com/entreprise/laboratoires-euromedis-407535517)
+- Société LABORATOIRES EUROMEDIS : Chiffre d'affaires, statuts ... : LABORATOIRES EUROMEDIS à NEUILLY-SOUS-CLERMONT (60290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/laboratoires-euromedis-407535517)
+- Euromedis Groupe Annual Report FY2026 - financialfilings.com : Apr 30, 2026 · Le chiffre d'affaires net de la société ressort à 40,8 M€ sur l'exercice clos contre 36,2 M€ en 2024, traduisant une progression de 13 % de l'activité. La marge brute (transports sur achats inclus) ressort à 12,3 M€ sur l'exercice 2025 (https://financialfilings.com/filings/euromedis-groupe/annual-report/2026/41848829/)
+- LABORATOIRES EUROMEDIS (407535517) : chiffre d'affaires ... : Sur l’exercice 2025, LABORATOIRES EUROMEDIS déclare un chiffre d’affaires de 40.86 M€, en hausse de 12,6 % sur un an, pour un total de bilan de 39.49 M€ et une perte nette de 131 K€. Capital social : 5.77 M€. Elle compte 1 établissement actif et 51 a (https://rubi.coface.com/fr-fr/companies/laboratoires-euromedis-407535517)

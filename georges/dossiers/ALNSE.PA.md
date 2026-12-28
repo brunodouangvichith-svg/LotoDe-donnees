@@ -1,6 +1,6 @@
 # NSE S.A. (ALNSE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 763
 - Devise : EUR
-- Capitalisation : 149,959,216
-- PER (12 mois) : 19.78261
-- PER (prévu) : 15.340526
-- Cours / valeur comptable : 2.9093933
+- Capitalisation : 151,936,704
+- PER (12 mois) : 20.043478
+- PER (prévu) : 15.542818
+- Cours / valeur comptable : 2.9477587
 - Marge nette : 6.3%
 - Marge opérationnelle : 9.9%
 - ROE : 15.6%
@@ -67,11 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Home - NSE Group - A world of Services : NSE is an international group of services in the Defense, Aeronautics, Transport & Industry and Consumer Electronics sectors. (https://www.nse-groupe.com/en/)
-- Accueil - NSE Groupe - A world of Services I NSE GROUPE : NSE : Plus qu'un groupe Défense, Aéronautique, Mobilité & Industrie, Electronique Services. Les industries développant des systèmes électroniques complexes ont besoin de services adaptés à chacun de leurs défis technologiques. (https://www.nse-groupe.com/)
-- NSE : secteur d’activité, comparables et performances ...NSE SA (ALNSE) Chiffre d'affaires - Investing.comNSE SA, ALNSE: : NSE et son secteur Aérospatiale et défense : comparaison avec 24 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Nous avons identifié les entreprises suivantes comme étant similaires à NSE SA car elles op (https://www.abcbourse.com/marches/secteur/ALNSEp)
 - NSE SA (ALNSE) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à NSE SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la... (https://fr.investing.com/pro/XPAR:ALNSE/explorer/total_rev)
+- NSE SA, ALNSE:PAR profile - FT.com - Financial Times : 4 days ago · NSE SA, formerly known as NSE Industries SA is a France-based company engaged in the manufacture of electronic systems for the aviation, naval and transport industries. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALNSE:PAR)
+- NSE : secteur d’activité, comparables et performances ...Home - NSE Group - A world of ServicesNSE Cours Action ALNSE, C : NSE et son secteur Aérospatiale et défense : comparaison avec 24 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. NSE is an international group of services in the Defense, Aeronautics, Transport & Industry (https://www.abcbourse.com/marches/secteur/ALNSEp)
+- Home - NSE Group - A world of Services : NSE is an international group of services in the Defense, Aeronautics, Transport & Industry and Consumer Electronics sectors. (https://www.nse-groupe.com/en/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- NSE, S.A. : La valeur d’usage des titres de participation est déterminée selon une approche multicritères (quote-part de situation nette, valeur de marché, perspectives de rentabilité), utilisant, le cas échéant, la méthode des cash-flow actualisés. (https://www.nse-groupe.com/wp-content/uploads/2026/04/NSE-COMPTES-ANNUELS-2025.pdf)
+- Comptes et résultats NSE : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de NSE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nse-FR0004065639-comptes.html)
+- Publication des résultats 2025 et du rapport de gestion du ... : Jul 27, 2026 · Après une année 2024 record, le Groupe NSE a poursuivi en 2025 sa trajectoire de croissance malgré un environnement géopolitique et économique toujours contrasté. Le chiffre d’affaires 2025 ressort en croissance de +6% par rapport à 20 (https://www.nse-groupe.com/2026/07/27/publication-des-resultats-2025-et-du-rapport-de-gestion-du-groupe/)
+- NSE SA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Bilans Financiers Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/nse-sa/rapports-annuels/)

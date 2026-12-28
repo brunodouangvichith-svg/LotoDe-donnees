@@ -1,6 +1,6 @@
 # Sabaf S.p.A. (SAB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 1,700
 - Devise : EUR
-- Capitalisation : 136,713,632
-- PER (prévu) : 11.31487
-- Cours / valeur comptable : 0.92062706
+- Capitalisation : 135,481,968
+- PER (prévu) : 11.212934
+- Cours / valeur comptable : 0.9123331
 - Marge nette : -0.3%
 - Marge opérationnelle : 5.6%
 - ROE : 0.5%
@@ -67,22 +67,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
 - Sabaf Spa (SAB) Publicly Disclosed Competitors Comparison  ADVFN : Sabaf Spa (SAB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/SAB/competitors)
-- Sabaf S.p.A. : Comparaison sectorielle par Notation ... : Sep 4, 2026 · Comparaison sectorielle Sabaf S.p.A. Fabrication de valves industrielles (Valeurs industrielles) - Performances sectorielles SABm: (https://www.zonebourse.com/cours/action/SABAF-S-P-A-111962722/secteur-notations/)
 - Sabaf Spa (0NIG) Comparaison des Concurrents Déclarés ... : Sabaf Spa (0NIG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NIG/concurrents)
+- Sabaf S.p.A. : Comparaison sectorielle par Notation ... : Sep 4, 2026 · Comparaison sectorielle Sabaf S.p.A. Fabrication de valves industrielles (Valeurs industrielles) - Performances sectorielles SABm: (https://www.zonebourse.com/cours/action/SABAF-S-P-A-111962722/secteur-notations/)
 - Sabaf S.p.A. : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Sabaf S.p.A. Fabrication de valves industrielles (Valeurs industrielles) - Performances sectorielles SABm: (https://www.zonebourse.com/cours/action/SABAF-S-P-A-111962722/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual and Interim reports  sabafgroup : Oct 11, 2026 · Independent auditor's report on the separate financial statements at 31 December 2024 48.66 KB 31/03/2025 - 12:01 31/03/2025 - 12:01 Sabaf Group - 2024 Annual financial report - PDF 2.76 MB 31/03/2025 - 12:00 31/03/2025 - 12:00 Sabaf G (https://www.sabafgroup.com/en/annual-and-interim-reports)
 - Bilanci annuali e infrannuali  sabafgroup : Nov 10, 2026 · Relazione della società di revisione sul bilancio consolidato al 31 dicembre 2022 71.16 KB Relazione della società di revisione sul bilancio Sabaf S.p.A. al 31 dicembre 2022 816.09 KB Relazione finanziaria semestrale al 30 giugno 2022  (https://www.sabafgroup.com/it/bilanci-annuali-e-infrannuali)
-- Sabaf 2026 filings — annual reports & disclosures : All 79 regulatory filings released by Sabaf in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sabaf/2026/)
 - Sabaf Annual Report 2025 (Apr 10, 2026) - financialfilings.com : Apr 10, 2026 · The Report includes data from the parent company Sabaf S.p.A. (‘Sabaf’ or the ‘Company’) and all subsidiaries (the ‘Sabaf Group’ or the ‘Group’) included in Sabaf’s consolidated financial statements. (https://financialfilings.com/filings/sabaf/annual-report/2026/33991433/)
+- Sabaf 2026 filings — annual reports & disclosures : All 79 regulatory filings released by Sabaf in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sabaf/2026/)

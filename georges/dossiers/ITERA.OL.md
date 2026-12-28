@@ -1,6 +1,6 @@
 # Itera ASA (ITERA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 670
 - Devise : NOK
-- Capitalisation : 468,337,824
-- PER (12 mois) : 19.86207
-- PER (prévu) : 6.960221
-- Cours / valeur comptable : 10.847458
+- Capitalisation : 479,721,024
+- PER (12 mois) : 20.344828
+- PER (prévu) : 7.1293926
+- Cours / valeur comptable : 11.111111
 - Marge nette : 2.8%
 - Marge opérationnelle : 4.0%
 - ROE : 50.5%
@@ -69,22 +69,19 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Itera ASA (0MQA) Publicly Disclosed Competitors Comparison ... : Itera ASA (0MQA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0MQA/competitors)
+- Itera ASA - Wikipedia : Itera Networks: Delivers consulting services, on-demand infrastructure services and IT operations to organisations in Norway and Sweden. Compendia: Compendia develops and delivers web-based services and content and provides HR, management, HSE and qu (https://en.wikipedia.org/wiki/Itera_ASA)
+- Itera ASA : Comparaison Sectorielle (Services d'assistances ... : Comparaison sectorielle Itera ASA Services d'assistances aux entreprises (Valeurs industrielles) - Performances sectorielles IRI: (https://www.zonebourse.com/cours/action/ITERA-ASA-153340617/secteur-consensus/)
 - Les marques concurrente de Itera ASA : Créée en 2000 (Norvège), Itera ASA possède 2320 marques concurrentes. La marque Itera ASA est détenue par Itera ASA, société cotée à XOSL. Son code de société cotée dit ISIN est NO0010001118. Itera ASA fait partie du secteur d’activité Logiciels. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-itera-asa-40000014619-no0010001118/marques-concurrentes/)
-- ITERA  Itera ASA Stock Overview (Norway: Oslo)  Barron's : 3 days ago · Itera ASA operates as a communication and technology company, which engages in the provision of information technology and communication solutions. It also involves digital design, consulting,... (https://www.barrons.com/market-data/stocks/itera?countrycode=no)
 - Itera ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Itera ASA Services d'assistances aux entreprises (Valeurs industrielles) - Performances sectorielles ITERA: (https://www.zonebourse.com/cours/action/ITERA-ASA-1413183/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual report 2024 - itera.com : Itera’s annual report for 2024 covers our financial and sustainability statements, as well as an overview of the company and our 2024 performance. – As we continue to invest in innovation – particularly in AI and cloud technology – we are committed t (https://www.itera.com/annual-report-2024)
-- Itera ASA (IRI) Chiffre d'affaires - Investing.com : La performance de Itera en termes de chiffre d'affaires a baissé en 2024 (71,969 millions, -7,4%) et 2025 (71,298 millions, -0,9%) et a augmenté en 2021 (59,118 millions, +0,6%), 2022... (https://fr.investing.com/pro/DB:IRI/explorer/total_rev)
-- Itera ASA (OSL:ITERA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Itera ASA (OSL:ITERA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ITERA/revenue/)
-- Itera ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 💼 Services professionnels 🖥️ services informatiques Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/itera-asa/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # NVIDIA Corporation (NVDA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 42,000
 - Devise : USD
-- Capitalisation : 3,403,919,917,056
-- PER (12 mois) : 15.234157
-- PER (prévu) : 8.523114
-- Cours / valeur comptable : 12.798232
+- Capitalisation : 3,355,524,202,496
+- PER (12 mois) : 15.017562
+- PER (prévu) : 8.401936
+- Cours / valeur comptable : 12.61627
 - Marge nette : 62.5%
 - Marge opérationnelle : 66.1%
 - ROE : 117.4%
@@ -70,11 +70,11 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-26 · Motley Fool · Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead
-- 2026-12-26 · Motley Fool · Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.
-- 2026-12-26 · Motley Fool · SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.
-- 2026-12-26 · Motley Fool · Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.
-- 2026-12-26 · Motley Fool · Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?
+- 2026-12-28 · Yahoo Finance · Chip stocks fall as Trump lets AI chip export limits on China become law
+- 2026-12-28 · Yahoo Finance · Elon Musk is getting the Nvidia treatment that most companies can only dream of
+- 2026-12-28 · Motley Fool · History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.
+- 2026-12-28 · 24/7 Wall St. · Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here’s Why
+- 2026-12-28 · AFP · Stocks under pressure from strikes on Cuba, US chip export ban
 
 ## Recherche web : secteur et parts de marché
 

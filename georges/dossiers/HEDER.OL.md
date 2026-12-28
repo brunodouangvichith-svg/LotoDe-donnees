@@ -1,6 +1,6 @@
 # HEDER BANK ASA (HEDER.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 26
 - Devise : NOK
-- Capitalisation : 618,257,536
-- Cours / valeur comptable : 4.397537
+- Capitalisation : 609,911,040
+- Cours / valeur comptable : 4.3381705
 - Marge nette : 0.0%
 - Marge opérationnelle : -565.2%
 - ROE : -30.7%
@@ -42,14 +42,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Heder Bank ASA Compare against Competitors - Investing.com : Compare Heder Bank ASA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:HEDER/compare)
-- Compare Heder Bank ASA (HEDER) vs. Competitors - TipRanks : Find Heder Bank ASA Stock competitors. Compare other Stocks that are similar to HEDER in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:heder/similar-stocks)
-- Heder Bank - Products, Competitors, Financials, Employees ... : Heder Bank provides financial services to individuals with sound financial management. The bank offers savings accounts and mortgage loans to customers who demonstrate financial responsibility, such as timely bill payments and systematic savings. (https://www.cbinsights.com/company/mybank-asa/alternatives-competitors)
-- Heder Bank ASA, HEDER:OSL profile - FT.com - Financial Times : 3 days ago · Heder Bank ASA is a Norway-based company primarily engaged in the banking and financial services industry. The Company focuses on providing digital banking services to individuals, particularly residential mortgage financing and savings  (https://markets.ft.com/data/equities/tearsheet/profile?s=HEDER:OSL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations — Heder Bank Investor Relations : Heder Bank's interim and annual reports, presentations and webcasts are collected here, grouped by year with the most recent first. Other reports, such as Pillar 3 disclosures and investor presentations, follow below. (https://hederbank.no/investor/reports-and-presentations)
+- Reports and presentations — Heder Bank Investor Relations : Heder Bank's interim and annual reports, presentations and webcasts are collected here, grouped by year with the most recent first. (https://hederbank.no/investor/reports-and-presentations)
 - Rapporter og presentasjoner  Heder Bank : Finn Heder Banks kvartalsrapporter, årsrapporter og presentasjoner. Last ned dokumenter og følg bankens finansielle utvikling over tid. (https://hederbank.no/om-oss/investor/rapporter)
-- HEDER.NO  Heder Bank ASA Annual Income Statement - WSJ : Heder Bank ASA annual income statement. View HEDER.NO financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NO/HEDER/financials/annual/income-statement)
-- Heder Bank Income Statement - Investing.com : Analyze the Heder Bank ASA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/heder-bank-income-statement)
+- HEDER BANK ASA - 916012683 - Finance Info : Detailed yearly finacials for HEDER BANK ASA, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more. (https://yra.no/en/company/916012683/finances)
+- OL:HEDER Financials  Heder Bank ASA - Investing.com : Find the Heder Bank financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/heder-bank-financial-summary)

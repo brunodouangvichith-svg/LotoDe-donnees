@@ -1,6 +1,6 @@
 # LINK Mobility Group Holding ASA (LINK.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 706
 - Devise : NOK
-- Capitalisation : 6,547,824,640
-- PER (12 mois) : 27.831326
-- PER (prévu) : 12.749893
-- Cours / valeur comptable : 1.2426704
+- Capitalisation : 6,621,523,456
+- PER (12 mois) : 28.144579
+- PER (prévu) : 12.893398
+- Cours / valeur comptable : 1.2566571
 - Marge nette : 3.6%
 - Marge opérationnelle : 6.3%
 - ROE : 4.4%
@@ -78,7 +78,10 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports & Presentations - Investor Relations  LINK Mobility : Access LINK Mobility’s annual and quarterly reports, investor presentations, and key insights from events. Download the latest shareholder decks and legally required announcements. (https://www.linkmobility.com/investors/reports-and-presentations)
+- LINK Mobility Group Holding ASA: Annual Report 2025 : Apr 28, 2026 · The company serves enterprise, SME and government customers. LINK offers a wide range of innovative and scalable mobile solutions, creating valuable digital convergence between businesses and customers, governments and citizens, platfo (https://www.linkmobility.com/investors/company-disclosures/671578)
+- LINK Mobility Group Holding ASA Annual Report 2024 : Net Real Solutions SL, located in Spain, was acquired together with its 3 subsidiaries: Atenea Mobile SAS located in Colombia, Kronos Mobile SAS, located in Colombia, and Pandora Mobile Group S de R.L. de C.V., located in Mexico; (https://assets.linkmobility.com/x/f02941389f/link-mobility-group-2024-annual-report_complete.pdf)
+- LINK Mobility Group Holding ASA Interim financial report ... : LINK's recurring and growing business is driven by more than 50,000 loyal customers continuing to increase their usage. Growth momentum is supported by both increased adoption rates for digital messaging and traction on higher margin CPaaS software s (https://assets.linkmobility.com/x/315dee9fe0/link-1q25-report.pdf)
 
 ## Recherche web : résultats et perspectives
 

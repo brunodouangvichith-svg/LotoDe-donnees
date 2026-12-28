@@ -1,6 +1,6 @@
 # Banqup Group SA (BANQ.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 632
 - Devise : EUR
-- Capitalisation : 18,199,412
-- PER (prévu) : -1.373819
-- Cours / valeur comptable : 0.2059689
+- Capitalisation : 17,493,720
+- PER (prévu) : -1.3205484
+- Cours / valeur comptable : 0.19798234
 - Marge nette : -69.8%
 - Marge opérationnelle : -63.4%
 - ROE : -36.4%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.518
 - Plus haut 52 sem. : 4.19
-- Plus bas 52 sem. : 0.484
+- Plus bas 52 sem. : 0.463
 
 ## Activité (Yahoo Finance)
 
@@ -69,11 +69,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Banqup Group SA, BANQ:BRU profile - FT.com - Financial Times : 2 days ago · Banqup Group SA, formerly Unifiedpost Group SA, is a Belgium-based company. The Company is predominantly engaged in providing cloud software solutions for digitizing and optimizing administrative and financial processes for companies, fi (https://markets.ft.com/data/equities/tearsheet/profile?s=BANQ:BRU)
+- Analyse BNP Paribas Entreprises de la part de marché pour ... : Voir les performances de BNP Paribas Entreprises en novembre 2026, analyser l'état des actions et la situation financière de BNP Paribas Entreprises, découvrir les principaux concurrents de BNP Paribas Entreprises, son empreinte numérique et bien plu (https://www.similarweb.com/fr/company/banqueentreprise.bnpparibas/)
 - Banqup Group SA: Actionnaires Dirigeants et Profil Société ... : Jul 22, 2020 · Depuis 2001, Banqup Group SA accompagne les entreprises dans la rationalisation de leurs transactions commerciales. Aujourd'hui, le groupe constitue une plateforme numérique axée sur la ... (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112637613/societe/)
 - Banqup Group SA : Comparaison sectorielle de la santé ... : Aug 24, 2026 · Comparaison sectorielle Banqup Group SA Logiciels - Autres (Technologie) - Performances sectorielles UPGb: (https://www.zonebourse.com/cours/action/BANQUP-GROUP-SA-112942438/secteur-finances/)
-- Analyse BNP Paribas Entreprises de la part de marché pour ... : Voir les performances de BNP Paribas Entreprises en novembre 2026, analyser l'état des actions et la situation financière de BNP Paribas Entreprises, découvrir les principaux concurrents de BNP Paribas Entreprises, son empreinte numérique et bien plu (https://www.similarweb.com/fr/company/banqueentreprise.bnpparibas/)
+- Données financières Banqup Group SA (BANQ.BR) : Consultez les données financières de Banqup Group SA (BANQ.BR) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/banq-banqup-group/finances)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Banqup Group SA: Prévisions et Estimations des Analystes  BANQ  Zonebourse Suisse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 170,5; 2022: 190,9; 2023: 191,4; 2024: 84,27; 2025: 52,94; 2026: 58,35; 2027: 71,85; 2028: 82 
+- Banqup Group : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Banqup Group SA est de 51.64 M (EUR), en diminution de -38.19%. 
+- Annual Reports  Banqup Group : Explore our history of annual reports and discover the changes involved at Unifiedpost Group over the years. 
+- Communiqué de presse du groupe Banqup : Le chiffre d'affaires des services de communication traditionnels a continué de baisser comme prévu (de 12,8 · millions d'euros au premier semestre 2024 à 8,7 millions d'euros au premier… 

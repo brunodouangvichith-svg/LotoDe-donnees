@@ -1,6 +1,6 @@
 # Casta Diva Group S.p.A. (CDG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 200
 - Devise : EUR
-- Capitalisation : 75,621,768
-- PER (prévu) : 18.817482
-- Cours / valeur comptable : 6.828358
+- Capitalisation : 77,687,928
+- PER (prévu) : 19.33162
+- Cours / valeur comptable : 7.014925
 - Marge nette : 0.6%
 - Marge opérationnelle : 2.4%
 - ROE : 6.9%
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Casta Diva Group - 2025 Company Profile - Tracxn : Sep 5, 2025 · Explore Casta Diva Group's in-depth company profile, including competitors and acquisitions. (https://tracxn.com/d/companies/casta-diva-group/__QIdowSrIdOj6quhSVXAPfw14EDlZ84-3Ej6YpcdTE_Q)
+- Casta Diva Group S.p.A - Ready, Action ! : Le groupe est actuellement coté sur Euronext Growth Milan et est présent dans 11 pays différents. Le groupe Casta Diva opère à travers deux divisions principales : Live Communication (86% du CA 2022) et Creative Content Production (14% du CA 2022). (https://www.castadivagroup.com/wp-content/uploads/2024/05/Initiation-CDG-en-FR-05.03.2024.pdf)
+- Casta Diva Group S.p.A.: Financial Data Forecasts Estimates ... : 6 hours ago · Casta Diva Group S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Casta Diva Group S.p.A. Stock  CDG  IT0005003782 (https://www.marketscreener.com/quote/stock/CASTA-DIVA-GROUP-S-P-A-16933520/finances/)
+- Casta Diva Group S.p.A - A Challenging H2 Ahead : The Group has a solid M&A track record, and acquisitions have contributed significantly to its historical growth. However, with the cost of debt rising, financing new deals is becoming more expensive and less accretive. (https://castadivagroup.com/wp-content/uploads/2026/10/Casta-Diva_A_Challenging_H2_Ahead.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci e Relazioni - Casta Diva Group : Sep 30, 2026 · 2026 Relazione semestrale consolidata al 30.06.2026 Bilancio Civilistico Casta Diva Group al 31.12.2025 Bilancio Consolidato Casta Diva Group al 31.12.2025 Relazione Società di revisione al bilancio civilistico al 31.12.2025 Relazione  (https://castadivagroup.com/investor-relations/bilanci-e-relazioni/)
-- CASTA DIVA GROUP S.P.A. : Relazione sulla revisione contabile del bilancio consolidato Giudizio Abbiamo svolto la revisione contabile del bilancio consolidato del Gruppo Casta Diva Group (il Gruppo) costituito dallo stato patrimoniale al 31 dicembre 2025, dal conto economico, (https://castadivagroup.com/wp-content/uploads/2026/06/CASTA-DIVA-GROUP_Relazione-bilancio-conso-2025.pdf)
-- Casta Diva Group S.p.A. publie ses résultats annuels pour l ... : May 29, 2026 · Casta Diva Group S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 137,6 ... (https://www.zonebourse.com/actualite-bourse/casta-diva-group-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5ddcdf80f623)
+- Bilanci e Relazioni - Casta Diva Group : Sep 30, 2026 · Relazione semestrale consolidata al 30.06.2022 2021 Bilancio Consolidato Casta Diva Group al 31 dicembre 2021 Bilancio Civilistico Casta Diva Group S.p.A. al 31 dicembre 2021 Relazione del Collegio Sindacale al bilancio d’esercizio al  (https://castadivagroup.com/investor-relations/bilanci-e-relazioni/)
+- Casta Diva Group S.p.A. publie ses résultats annuels pour l ... : May 29, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 137,6 millions d'euros, contre 122,07 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/casta-diva-group-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5ddcdf80f623)
+- CASTA DIVA GROUP S.P.A. : Abbiamo svolto la revisione contabile del bilancio consolidato del Gruppo Casta Diva Group (il Gruppo) costituito dallo stato patrimoniale al 31 dicembre 2025, dal conto economico, dal rendiconto finanziario per l’esercizio chiuso a tale data e dalla (https://castadivagroup.com/wp-content/uploads/2026/06/CASTA-DIVA-GROUP_Relazione-bilancio-conso-2025.pdf)
 - Casta Diva Group 2026 filings: annual reports & disclosures : All 32 regulatory filings released by Casta Diva Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/casta-diva-group/2026/)

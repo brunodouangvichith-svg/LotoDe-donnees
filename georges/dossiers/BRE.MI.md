@@ -1,6 +1,6 @@
 # Brembo N.V. (BRE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 15,344
 - Devise : EUR
-- PER (12 mois) : 14.486111
-- PER (prévu) : 12.251994
-- Cours / valeur comptable : 1.3673309
+- PER (12 mois) : 14.8714285
+- PER (prévu) : 12.2285
+- Cours / valeur comptable : 1.364709
 - Marge nette : 5.8%
 - Marge opérationnelle : 8.6%
 - ROE : 9.6%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Brembo SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Brembo NV's key competitors and market peers. Brembo SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/brembo-spa/competitors/)
+- Brembo NV (BRE) Publicly Disclosed Competitors Comparison  ADVFN : Brembo NV (BRE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/BRE/competitors)
+- Top Brembo Alternatives, Competitors - CB Insights : Brembo 's top competitors include Race Technologies, Chassis Brakes International, and Flexitech. Race Technologies focuses on brake upgrades and systems for the automotive and motorcycle industries. They offer products including brake discs, pads, a (https://www.cbinsights.com/company/brembo-spa/alternatives-competitors)
+- Top Brembo Competitors and Alternatives  Craft.co : Brembo's main competitors include Kongsberg Automotive, Ford Otosan, Subaru and BorgWarner. Compare Brembo to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/brembo/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Reports for investors  Brembo Corporate website EN : May 11, 2026 · Interested in investing in Brembo? Explore the investor section on our corporate website to discover the latest report for investors. (https://www.brembogroup.com/en/investors/reports)
-- Brembo Q3 2026 Results  Brembo EN : Nov 5, 2026 · Brembo N.V.’s Board of Directors, chaired by Matteo Tiraboschi, examined and approved the Group’s results at 30 September 2026. Consolidated net revenues amounted to €2,882.0 million in the first nine months of 2026, up 3.3% compared to (https://www.brembogroup.com/en/media/news/brembo-q3-2026-results)
-- Brembo N.V. publie ses résultats annuels pour l'exercice clos ... : Mar 19, 2026 · Brembo N.V. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 3.738,09 millions ... (https://www.zonebourse.com/actualite-bourse/brembo-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed2de89f321)
-- Brembo Chiffre d'affaires 2011-2025  BRE Historique : Brembo (BRE) : chiffre d'affaires par an et par trimestre, 2011-2025. En annuel : EUR 3,72B en FY2025. Chaque période en graphique, tableau et comparaison. (https://marketgenius.app/stocks/quotes/BRE:MTAA/statistics/revenue?lang=fr)
+- Brembo Q3 2026 Results  Brembo EN : Nov 5, 2026 · In the reporting period, the Brembo Group's car segment rose by 1.6% compared to the same period of the previous year, while motorcycles grew by 12.3% and commercial vehicles by 10.1%. The racing segment, which includes Öhlins’ revenues (https://www.brembogroup.com/en/media/news/brembo-q3-2026-results)
+- Brembo NV BRE Stock - global.morningstar.com : Dec 21, 2026 · Analyze Brembo NV BRE stock with quarterly and annual revenue, net income, and cash flow trends from the last fiscal year (https://global.morningstar.com/en-eu/investments/stocks/0P00009DIA/financials)
+- Brembo N.V. publie ses résultats annuels pour l'exercice clos ... : Mar 19, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 3.738,09 millions d'euros, contre 3.872,14 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/brembo-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed2de89f321)

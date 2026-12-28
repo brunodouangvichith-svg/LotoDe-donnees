@@ -1,6 +1,6 @@
 # Thales S.A. (HO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 79,263
 - Devise : EUR
-- Capitalisation : 58,190,143,488
-- PER (12 mois) : 38.99449
-- PER (prévu) : 22.910315
-- Cours / valeur comptable : 7.2645626
+- Capitalisation : 58,827,337,728
+- PER (12 mois) : 39.42149
+- PER (prévu) : 23.161186
+- Cours / valeur comptable : 7.344111
 - Marge nette : 6.6%
 - Marge opérationnelle : 10.4%
 - ROE : 19.4%
@@ -20,7 +20,7 @@
 - Liquidité générale : 0.829
 - Rendement du dividende (%) : 1.41
 - Bêta : 0.103
-- Plus haut 52 sem. : 284.0
+- Plus haut 52 sem. : 286.7
 - Plus bas 52 sem. : 211.9
 
 ## Activité (Yahoo Finance)
@@ -64,22 +64,19 @@ Prochaine publication de résultats : 2027-03-02
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Motley Fool · UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors
 - 2026-12-25 · Simply Wall St. · Why Saab Stock And European Defence Shares Are Back In Focus
 - 2026-12-18 · Simply Wall St. · 3 French Defense Stocks With Export Backlogs Worth Watching
 - 2026-12-16 · GuruFocus.com · Google Strengthens European Cloud Presence With German Deal
 - 2026-12-08 · Investing.com · Dassault hits highest since April on J.P. Morgan’s India Rafale deal optimism
-- 2026-12-07 · Simply Wall St. · Safran Stock And Europe’s Defense Push Put Reshoring Plays In Focus
 
 ## Recherche web : secteur et parts de marché
 
-- Thales : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Thales – Analyse du groupe et chiffres clés L'organisation du groupe et les caractéristiques de ses principales divisions L'analyse du marché mondial et sa segmentation Les forces et faiblesses du groupe par rapport à ses principaux co (https://www.xerfi.com/presentationetude/thales-etude-groupe_ent31)
-- Thales SA (HO) Comparaison des Concurrents Déclarés ... : Thales SA (HO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/thales-HO/concurrents)
-- Thales Competitors: Complete List & Market Landscape : The complete competitive landscape for Thales, including BAE, Lockheed Martin, Airbus, Boeing, RTX, Safran, Northrop Grumman, Leonardo, and Indra. (https://www.distillintelligence.com/competitors/thales)
-- Les marques concurrente de THALES : La marque THALES, fondée en 1893 (France), a 531 marques sœurs et 2173 marques concurrentes. THALES est une marque de la société Thales, cotée à la bourse de Paris. Le code ISIN de Thales (numéro mondial de société cotée) est FR0000121329. THALES app (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-thales-20218608800-fr0000121329/marques-concurrentes/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Thales publie ses résultats annuels 2025 - Thales Group : Mar 3, 2026 · Le Conseil d’administration de Thales (Euronext Paris : HO) s’est réuni le 2 mars 2026 pour examiner les comptes de l’exercice 2025. (https://www.thalesgroup.com/fr/actualites-du-groupe/communiques-de-presse/thales-publie-ses-resultats-annuels-2025)
-- Résultats et rapports  Thales Group : Thales s’attache à fournir à l’ensemble de ses actionnaires une information régulière, transparente et claire, en conformité avec les pratiques en vigueur et les règles applicables aux sociétés cotées en matière de diffusion d’information. Vous trouv (https://www.thalesgroup.com/fr/relations-investisseurs/resultats-et-rapports)
-- Comptes et résultats Thales : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Thales : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/thales-FR0000121329-comptes.html)
-- Thales (HO) : chiffre d’affaires et résultats 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Thales sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. Des chiffres publiés, rien d’autre : ni cours, ni valor (https://www.getinvestiq.com/fr/companies/thales)
+- Résultats et rapports  Thales Group : Vous trouverez sur cette page l'ensemble de l'information financière périodique ainsi que les documents clés à destination des investisseurs. Les résultats annuels 2026 de Thales seront publiés le mardi 2 mars 2027 à 07h00 (CET). (https://www.thalesgroup.com/fr/relations-investisseurs/resultats-et-rapports)
+- Thales publie ses résultats annuels 2025 - Thales Group : Mar 3, 2026 · Cette performance permet à Thales de disposer d’un carnet de commandes sans précédent, garantissant une visibilité unique pour les années à venir. Notre chiffre d’affaires dépasse désormais les 22 milliards d’euros, avec une croissance  (https://www.thalesgroup.com/fr/actualites-du-groupe/communiques-de-presse/thales-publie-ses-resultats-annuels-2025)
+- Comptes et résultats Thales : chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Thales : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/thales-FR0000121329-comptes.html)
+- Thales (HO) : chiffre d’affaires et résultats 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie de Thales sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AMF. (https://www.getinvestiq.com/fr/companies/thales)

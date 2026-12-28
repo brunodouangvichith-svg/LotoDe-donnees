@@ -1,6 +1,6 @@
 # Belysse Group NV (BELYS.BR)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 952
 - Devise : EUR
-- Capitalisation : 10,064,151
-- PER (prévu) : 9.333334
-- Cours / valeur comptable : 0.13799901
+- Capitalisation : 10,136,038
+- PER (prévu) : 9.400001
+- Cours / valeur comptable : 0.13898472
 - Marge nette : -5.2%
 - Marge opérationnelle : 6.0%
 - ROE : -16.4%
@@ -56,14 +56,21 @@ Ratios calculés :
 | ROE | -8.9% | 11.1% | -14.3% | -72.5% |
 | Croissance du CA | -9.3% | -6.8% | -10.8% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de sociétés européennes publient par semestre).
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-09-04 · GuruFocus.com · Belysse Group NV (XBRU:BELYS) (H1 2026) Earnings Call Highlights: Resilient US Growth Offsets ...
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Belysse Income Statement - Investing.com : At the end of the last reported fiscal year, Belysse (BELYS) recorded total revenue of 280.381. 
+- EBR:BELYS Financials  Belysse Group - Investing.com : Earnings: Revenue / Forecast · 60.60M / -- · EPS Revisions · Belysse's total revenue was 135.66 in the previous quarter and 134.63 in the latest quarter. 
+- Earnings call transcript: Belysse Group sees revenue decline in H2 2025 By Investing.com : March 14, 2026 - In 2025, we saw a consolidated group revenue of EUR 254.2 million. 
+- Belysse 2026 Company Profile: Stock Performance & Earnings  PitchBook : Belysse FAQs: What is Belysse’s current revenue? The trailing twelve month revenue for Belysse is $283M. 

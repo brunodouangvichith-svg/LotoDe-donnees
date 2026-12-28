@@ -1,6 +1,6 @@
 # Compagnie de l'Odet (ODET.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Oil & Gas Midstream
 - Pays : France
 - Devise : EUR
-- Capitalisation : 5,139,035,648
-- PER (12 mois) : 48.89956
-- Cours / valeur comptable : 0.38811034
+- Capitalisation : 5,063,337,472
+- PER (12 mois) : 48.17927
+- Cours / valeur comptable : 0.3823935
 - Marge nette : 3.6%
 - Marge opérationnelle : -7.1%
 - ROE : 0.9%
@@ -68,11 +68,14 @@ Prochaine publication de résultats : 2027-03-17
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Compagnie De l'odet SE, ODET:PAR profile - FT.com : 15 hours ago · Compagnie De l'odet SE (ODET:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ODET:PAR)
+- Compagnie De l'odet SE, ODET:PAR summary - FT.comCOMP DE L'ODET Cours Action ODET, Cotation Bourse Euronext ...Compagnie : 4 days ago · Latest Compagnie De l'odet SE (ODET:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Le cours de l'action COMP DE L'ODET ODET en temps réel sur Boursorama : historiq (https://markets.ft.com/data/equities/tearsheet/summary?s=ODET:PAR)
+- COMP DE L'ODET Cours Action ODET, Cotation Bourse Euronext ... : Le cours de l'action COMP DE L'ODET ODET en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPODET/)
+- Compagnie Odet : secteur d’activité, comparables et ...Compagnie Odet : chiffres clés, résultats et profil de la ...Soci : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. La communication contribue surtout aux résultats par les par (https://www.abcbourse.com/marches/secteur/ODETp)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Compagnie Odet : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Compagnie Odet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/compagnie-odet-FR0000062234-comptes.html)
-- Société COMPAGNIE DE L'ODET : Chiffre d'affaires, statuts ... : COMPAGNIE DE L'ODET à ERGUE GABERIC (29500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/compagnie-de-lodet-056801046)
+- Comptes et résultats Compagnie Odet : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Compagnie Odet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/compagnie-odet-FR0000062234-comptes.html)
 - Compagnie de l'Odet SE Annual Report 2025 - financialfilings.com : Apr 22, 2026 · Compagnie de l'Odet SE (ODET · FR0000062234) Annual Report 2025, published April 22, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2). (https://financialfilings.com/filings/compagnie-de-lodet-se/annual-report/2026/35353834/)
-- Compagnie de l'Odet : résultats, chiffre d'affaires et PER : Consultez les données financières de Compagnie de l'Odet (EPA ODET, FR0000062234) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/odet-financiere-odet/finances)
+- Société COMPAGNIE DE L'ODET : Chiffre d'affaires, statuts ... : Nous certifions que les comptes annuels sont, au regard des règles et principes comptables français, réguliers et sincères et donnent une image fidèle du résultat des opérations de l’exercice écoulé ainsi que de la situation financière et du patrimoi (https://www.pappers.fr/entreprise/compagnie-de-lodet-056801046)
+- Compagnie de l'Odet : Rapport financier annuel 2025 -PDF : Apr 22, 2026 · Compagnie de l'Odet SE est une société holding détenant, à fin 2025, 71,1% du capital du groupe coté Bolloré SE. (https://www.zonebourse.com/actualite-bourse/compagnie-de-l-odet-rapport-financier-annuel-2025-pdf-ce7f59d8d181f323)

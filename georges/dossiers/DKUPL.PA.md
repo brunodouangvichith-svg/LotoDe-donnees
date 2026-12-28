@@ -1,6 +1,6 @@
 # ADLPartner SA (DKUPL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,200
 - Devise : EUR
-- Capitalisation : 83,295,440
-- PER (12 mois) : 7.256944
-- PER (prévu) : 5.1732674
-- Cours / valeur comptable : 2.5416515
+- Capitalisation : 83,693,984
+- PER (12 mois) : 7.2916665
+- PER (prévu) : 5.19802
+- Cours / valeur comptable : 2.5538125
 - Marge nette : 4.8%
 - Marge opérationnelle : 7.3%
 - ROE : 20.7%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Adl Partner SA, DKUPL:PAR profile - FT.com - Financial Times : 2 days ago · ADL Partner SA is a France-based company that specializes in loyalty marketing by press subscriptions. The Company designs, markets and implements customer relations loyalty and management... (https://markets.ft.com/data/equities/tearsheet/profile?s=DKUPL:PAR)
+- Adl Partner SA, DKUPL:PAR profile - FT.com - Financial Times : 4 days ago · Adl Partner SA (DKUPL:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DKUPL:PAR)
+- Adl Partner SA, DKUPL:PAR summary - FT.comADLPartner SA (DLU) Chiffre d'affaires - Investing.comCours Action DKUPL  Cota : Dec 18, 2026 · Latest Adl Partner SA (DKUPL:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. Dec 31, 2021 · Nous avons identifié les entreprises suivantes comme étant similaires  (https://markets.ft.com/data/equities/tearsheet/summary?s=DKUPL:PAR)
 - ADLPartner SA (DLU) Chiffre d'affaires - Investing.com : Dec 31, 2021 · Nous avons identifié les entreprises suivantes comme étant similaires à ADLPartner SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/XFRA:DLU/explorer/total_rev)
-- Adl Partner SA, DKUPL:PAR summary - FT.comADLPartner (EPA:DKUPL) Stock Price, Chart & NewsADLPartner SA (DLU.F) Stock Pr : Dec 18, 2026 · Latest Adl Partner SA (DKUPL:PAR) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 3 days ago · Get the latest ADLPartner SA (EPA:DKUPL) stock price quote with financia (https://markets.ft.com/data/equities/tearsheet/summary?s=DKUPL:PAR)
-- ADLPartner (EPA:DKUPL) Stock Price, Chart & NewsADLPartner SA (DLU.F) Stock Price, News, Quote & History ...ADLPartner ( : 3 days ago · Get the latest ADLPartner SA (EPA:DKUPL) stock price quote with financials, statistics, dividends, charts, historical data and more. Find the latest ADLPartner SA (DLU.F) stock quote, history, news and other vital information to help you (https://stockanalysis.com/quote/epa/DKUPL/)
+- Cours Action DKUPL  Cotation Action Adl Partner SA bourse ... : Découvrez quelles actions le sont. Évalue la situation financière d'une entreprise en analysant sa valeur de marché, ses ratios financiers, ses références sectorielles et ses concurrents. (https://fr.investing.com/equities/adl-partner)
 
 ## Recherche web : résultats et perspectives
 
 - ADLPartner SA (DLU) Chiffre d'affaires - Investing.com : Dec 31, 2021 · La chiffre d'affaires de ADLPartner a augmenté au cours de chacun des 5 derniers exercices financiers de 164,3 millions en 2021 à 242,6 millions en 2025. Nous avons identifié les... (https://fr.investing.com/pro/XFRA:DLU/explorer/total_rev)
-- ADLPartner SA (0N5X) Chiffre d'affaires - Investing.com : Aug 17, 2025 · Le Chiffre d'affaires de 217,8 M de ADLPartner SA se situe dans le 70,5% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives supplémentaires : (https://fr.investing.com/pro/LSE:0N5X/explorer/total_rev)
-- ADLPartner (EPA:DKUPL) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for ADLPartner SA (EPA:DKUPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/DKUPL/revenue/)
-- ADLPartner SA publie ses résultats pour l'exercice clos le 31 ... : Mar 30, 2026 · ADLPartner SA a publié ses résultats pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 242,6 millions d'euros, contre... (https://www.zonebourse.com/actualite-bourse/adlpartner-sa-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8d089fe20)
+- ADLPartner (EPA:DKUPL) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for ADLPartner SA (EPA:DKUPL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/DKUPL/revenue/)
+- ADLPartner SA 2025 Annual Report with Sustainability ... : Download ADLPartner SA's 2025 Annual Report with Sustainability Disclosures PDF with structured document metadata from SustainabilityReports.com. (https://www.sustainabilityreports.com/adlpartner/2025/annual-report)
+- Société ADLPARTNER : Chiffre d'affaires, statuts, extrait d ... : La liste complète des actionnaires est disponible sur Pappers Pro. Découvrez toutes les fonctionnalités de la plateforme. (https://www.pappers.fr/entreprise/adlpartner-393376801)

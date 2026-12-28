@@ -1,6 +1,6 @@
 # CSP International Fashion Group S.p.A. (CSP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 530
 - Devise : EUR
-- Capitalisation : 10,048,974
-- PER (prévu) : 1.5176469
-- Cours / valeur comptable : 0.20219435
+- Capitalisation : 9,776,327
+- PER (prévu) : 1.4764705
+- Cours / valeur comptable : 0.19670846
 - Marge nette : 0.2%
 - Marge opérationnelle : 1.7%
 - ROE : 0.3%
@@ -61,22 +61,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- CSP International Fashion Group S.p.A. (CSP) - List of ... : See the industry peers and competitors for CSP International Fashion Group S.p.A. (CSP). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/BIT-CSP/industry/)
-- Csp International Fashion Group S P A Company Profile : Csp International Fashion Group S P A company profile: SWOT analysis, financial performance, competitive benchmarking, key executives, and coverage in 3 market research reports across Consumer Goods and Retail. Updated November 2026. (https://www.marketresearchintellect.com/companies/csp-international-fashion-group-s-p-a)
-- CSP International Fashion Group S.p.A.: Shareholders Board ... : 3 days ago · CSP International Fashion Group SpA is an Italy-based company that operates in the apparel and textile manufacturing sector. The Company designs, manufactures, and distributes socks, tights, underwear, lingerie, corsetry, bodysuits, slee (https://www.marketscreener.com/quote/stock/CSP-INTERNATIONAL-FASHION-76229/company/)
-- CSP International Fashion Group SpA:Company Profile ... : What kind of company is CSP International Fashion? CSP International Fashion Group SpA engages in the production and distribution, wholesale and retail of stockings, knitwear and underwear. (https://discovery.patsnap.com/company/csp-international-fashion/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Bilanci e prospetti – CSP International Fashion Group : Jun 30, 2026 · Per la diffusione e lo stoccaggio delle informazioni regolamentate, CSP International Fashion Group S.p.A. ha scelto di avvalersi del sistema “1Info” (www.1info.it), gestito da Computershare S.p.A., avente sede in Via Lorenzo Mascheron (https://cspinternational.it/bilanci-e-prospetti/)
-- CSP.IT  CSP International Fashion Group S.p.A. Financial ...CSP International Fashion Group S.p.A. Reports Earnings ...I : CSP International Fashion Group S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CSP.IT financial statements in full. Apr 29, 2026 · CSP International Fashion Group SpA is an Italy-based company operati (https://www.wsj.com/market-data/quotes/IT/CSP/financials)
-- CSP International Fashion Group S.p.A. Reports Earnings ... : Apr 29, 2026 · CSP International Fashion Group SpA is an Italy-based company operating in the apparel and textile manufacturing industry. The Company designs, manufactures, and distributes hosiery, tights, underwear, lingerie, corsetry, bodywear, sle (https://www.marketscreener.com/news/csp-international-fashion-group-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-ce7f58dcdc8df32d)
-- Investor Relations – CSP International Fashion Group : Apr 30, 2020 · BILANCI E PROSPETTI Per la diffusione e lo stoccaggio delle informazioni regolamentate, CSP International Fashion Group S.p.A. ha scelto di avvalersi del sistema “1Info” (www.1info.it), gestito da Computershare S.p.A., avente sede in V (https://cspinternational.it/investor-relations/)
+- CSP.IT  CSP International Fashion Group S.p.A. Financial ...Archivio documenti 2025 – CSP International Fashion GroupCSP : CSP International Fashion Group S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CSP.IT financial statements in full. Jun 30, 2025 · Archivio documenti 2025 BILANCI E PROSPETTI Apr 29, 2026 · CSP Intern (https://www.wsj.com/market-data/quotes/IT/CSP/financials)
+- CSP International Fashion Group S.p.A. Reports Earnings ... : Apr 29, 2026 · CSP International Fashion Group S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 86.67 million compared to EUR 88.9 million a year ago. Net loss was EUR 0 (https://www.marketscreener.com/news/csp-international-fashion-group-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-ce7f58dcdc8df32d)
+- CSP.IT  CSP International Fashion Group S.p.A. Annual Income ...CSP International Fashion Group 2025 filings — annual re : CSP International Fashion Group S.p.A. annual income statement. View CSP.IT financial statements in full, including balance sheets and ratios. All 24 regulatory filings released by CSP International Fashion Group in 2025: annual reports, quarterly re (https://www.wsj.com/market-data/quotes/IT/CSP/financials/annual/income-statement)
+- CSP International Fashion Group 2025 filings — annual reports ... : All 24 regulatory filings released by CSP International Fashion Group in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/csp-international-fashion-group/2025/)

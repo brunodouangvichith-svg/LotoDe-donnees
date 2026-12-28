@@ -1,6 +1,6 @@
 # Cogefeed S.p.A. (CGF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,11 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Cogefeed S.p.A. : Comparaison sectorielle de la santé ... : 10/06 Cogefeed S.p.A. publie ses résultats annuels pour l'exercice clos au 31 décembre 2025 CI 21/05 Cogefeed : feu vert pour une subvention PNRR de 294.000 EUR destinée à une installation CER ... (https://www.zonebourse.com/cours/action/COGEFEED-S-P-A-177692027/secteur-finances/)
-- Cogefeed SpA, CGF:MIL profile - FT.com - Financial Times : 5 days ago · Cogefeed SpA (CGF:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CGF:MIL)
 - Cogefeed SPA (CGF) Stock Competitors & Similar Stocks ... : Find Cogefeed SPA Stock competitors. Compare other Stocks that are similar to CGF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:cgf/similar-stocks)
-- Cogefeed S.p.A. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Cogefeed S.p.A. (CGF). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/COGEFEED-S-P-A-177692027/finances-segments/)
+- Cogefeed S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Cogefeed S.p.A. Services en énergie renouvelable (Energie) - Performances sectorielles CGF:BIT (https://www.zonebourse.com/cours/action/COGEFEED-S-P-A-177692027/secteur-finances/)
+- Cogefeed SpA, CGF:MIL profile - FT.com - Financial Times : Dec 21, 2026 · Use our equities screener to discover other potential opportunities. Cogefeed SpA is an Italy based company engaged in the renewable energy industry. (https://markets.ft.com/data/equities/tearsheet/profile?s=CGF:MIL)
+- CGF  Cogefeed S.p.A. Stock Overview (Italy: Milan)  Barron's : Complete Cogefeed S.p.A. stock information by Barron's. View real-time CGF stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/cgf?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Cogefeed SpA 2026 filings — annual reports & disclosures : All 26 regulatory filings released by Cogefeed SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cogefeed-spa/2026/)
+- Cogefeed S.p.A. publie ses résultats annuels pour l'exercice ... : Jun 10, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 0,42088 million d'euros, contre 0,007731 million d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/cogefeed-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5cdcd18df22d)
+- Cogefeed SpA 2025 filings — annual reports & disclosures : All 13 regulatory filings released by Cogefeed SpA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/cogefeed-spa/2025/)
+- Investor Relation - Cogefeed : Questa è la sezione Investor Relations di Cogefeed S.p.A, un'area organizzata per rispondere in modo efficiente e trasparente alle esigenze informative dell’intera comunità finanziaria. (https://cogefeed.it/investor-relation/)

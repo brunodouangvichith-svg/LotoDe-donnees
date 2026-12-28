@@ -1,6 +1,6 @@
 # OSE Immunotherapeutics SA (OSE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 65
 - Devise : EUR
-- Capitalisation : 24,945,566
-- PER (prévu) : -0.85057676
-- Cours / valeur comptable : 0.7802908
+- Capitalisation : 23,357,416
+- PER (prévu) : -0.7964251
+- Cours / valeur comptable : 1.589631
 - Marge nette : 0.0%
 - Marge opérationnelle : -1279.8%
 - Dette / capitaux propres (%) : 297.768
@@ -64,7 +64,10 @@ Prochaine publication de résultats : 2027-04-29
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- OSE Immunotherapeutics (OSE) Comparaison des Concurrents ... : OSE Immunotherapeutics (OSE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ose-immunotherapeutics-OSE/concurrents)
+- OSE Immunotherapeutics SA, OSE:PAR profile - FT.com : 15 hours ago · OSE Immunotherapeutics SA, formerly Orphan Synergy Europe Pharma SA, is a France-based company, engaged in clinical stage biotechnological sector. It develops immunotherapies, directly or through partnerships, for the activation and re (https://markets.ft.com/data/equities/tearsheet/profile?s=OSE:PAR)
+- Ose Immunotherapeutics : secteur d’activité, comparables et ...OSE IMMUNO Cours Action OSE, Cotation Bourse Euronext Par : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. Le cours de l'action OSE IMMUNO OSE en temps réel sur Bourso (https://www.abcbourse.com/marches/secteur/OSEp)
+- OSE IMMUNO Cours Action OSE, Cotation Bourse Euronext Paris ... : Le cours de l'action OSE IMMUNO OSE en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPOSE/)
 
 ## Recherche web : résultats et perspectives
 

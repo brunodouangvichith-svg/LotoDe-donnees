@@ -1,6 +1,6 @@
 # Sicily by Car S.p.A. (SBC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -71,11 +71,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Sicily by Car S.p.A. : Comparaison Sectorielle (Location de ... : Comparaison sectorielle Sicily by Car S.p.A. Location de voitures (Valeurs industrielles) - Performances sectorielles SBC:BIT (https://www.zonebourse.com/cours/action/SICILY-BY-CAR-S-P-A-157699363/secteur-consensus/)
-- Sicily by Car S.p.A. Financials  SBC  Barron's : 3 days ago · Sicily by Car S.p.A. detailed financials by Barron's. View SBC business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/sbc/financials?countrycode=it)
-- Sicily by Car S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sicily by Car S.p.A. Location de voitures (Valeurs industrielles) - Performances sectorielles SBC:BIT (https://www.zonebourse.com/cours/action/SICILY-BY-CAR-S-P-A-157699363/secteur-notations/)
 - Sicily By Car SpA (SBC) Capitalisation - Investing.com : Feb 9, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Sicily By Car SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de... (https://fr.investing.com/pro/BIT:SBC/explorer/marketcap)
+- Sicily by Car S.p.A. : Comparaison Sectorielle (Location de ... : Comparaison sectorielle Sicily by Car S.p.A. Location de voitures (Valeurs industrielles) - Performances sectorielles SBC:BIT (https://www.zonebourse.com/cours/action/SICILY-BY-CAR-S-P-A-157699363/secteur-consensus/)
+- Sicily by Car S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sicily by Car S.p.A. Location de voitures (Valeurs industrielles) - Performances sectorielles SBC:BIT (https://www.zonebourse.com/cours/action/SICILY-BY-CAR-S-P-A-157699363/secteur-notations/)
+- Sicily by Car S.p.A. (5LC) Capitalisation - Investing.com : Le Capitalisation actuel de Sicily by Car S.p.A. est de 144,7 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de 5LC à ses concurrents. (https://fr.investing.com/pro/DB:5LC/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sicily by Car S.p.A. publie ses résultats annuels pour l ... : May 7, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 152,27 millions d'euros, contre 135 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/sicily-by-car-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5bdfd18af724)
+- Résultats entreprise SICILY BY CAR, chiffre d'affaires (CA ... : Consultez les données financières de SICILY BY CAR IT0005556581 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années,... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005556581/)
+- Résultats entreprise SICILY BY CAR, chiffre d'affaires (CA ... : Consultez les données financières de SICILY BY CAR SBC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gSBC/)
+- Sicily by Car (SBC) Annual Reports & Filings : Sicily by Car annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sicily-by-car/)

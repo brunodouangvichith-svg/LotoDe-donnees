@@ -1,6 +1,6 @@
 # Damartex (ALDAR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -62,22 +62,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Damartex  Similarweb : Voir les performances de Damartex en septembre 2026, analyser l'état des actions et la situation financière de Damartex, découvrir les principaux concurrents de Damartex, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/damartex.com/)
-- Damartex : secteur d’activité, comparables et performances ... : Damartex et son secteur Détaillants : comparaison avec 23 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ALDARp)
-- Damartex SA, ALDAR:PAR profile - FT.com : 2 days ago · Damartex SA (ALDAR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.markitdigital.com/data/equities/tearsheet/profile?s=ALDAR:PAR)
-- Damartex (FR0000185423) : cours, analyse, consensus des ... : Dec 18, 2026 · Cours de l'action Damartex (FR0000185423), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/damartex-FR0000185423.html)
+- Les marques concurrente de Damartex : L'ISIN, code boursier de la société, est FR0000185423. Damartex fait partie du secteur d’activité Commerce de détail cyclique. 
+- Damartex — Wikipédia : April 5, 2026 - …Despature est son principal actionnaire. Damartex figure parmi les principaux^réf. nécessaire distributeurs européens pour seniors avec ses dix enseignes Damart, Afibel… 
+- Damartex: Actionnaires Dirigeants et Profil Société  ALDAR  FR0000185423  Zonebourse : October 2, 2026 - Damartex figure parmi les principaux distributeurs européens pour seniors (plus de 55 ans) avec ses huit enseignes Damart et Xandres pour… 
+- Profil société Damartex, activité, actionnaires et dirigeants de l'entreprise ALDAR - FR0000185423 - Boursier.com : Damartex figure parmi les principaux distributeurs européens pour seniors (plus de 55 ans) avec ses huit enseignes Damart et Xandres pour l'activité «Fashion», 3 Pagen, Coopers of… 
 
 ## Recherche web : résultats et perspectives
 
-- Finance - Damartex : Jan 9, 2016 · Damartex engage des négociations exclusives afin de céder sa filiale Santéol Lire la suite 15 oct - 17h45 Chiffre d'affaires 1er trimestre 2026-27 Lire la suite 9 sept - 17h30 Information Financière Résultats annuels 2025-26 Lire la sui (https://damartex.com/actualites-financieres/)
-- Comptes et résultats Damartex : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Damartex : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/damartex-FR0000185423-comptes.html)
-- Résultats de l’exercice 2025/2026 - Damartex : Sep 8, 2026 · Damartex clôture une période de transition et engage un nouveau projet stratégique ACTIVITE ET PERFORMANCE PAR POLE Damartex conclut l’exercice 2025/2026 avec un chiffre d’affaires à 503,5 M€, en retrait par rapport à l’exercice précéde (https://damartex.com/resultats-de-lexercice-2025-2026/)
-- Société DAMARTEX : Chiffre d'affaires, statuts, extrait d ... : DAMARTEX à ROUBAIX (59100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/damartex-441378312)
+- recherche indisponible (No results found.)

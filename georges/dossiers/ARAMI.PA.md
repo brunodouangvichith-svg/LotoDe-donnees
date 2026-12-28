@@ -1,6 +1,6 @@
 # Aramis Group SAS (ARAMI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Auto & Truck Dealerships
 - Pays : France
 - Devise : EUR
-- Capitalisation : 219,872,288
-- PER (prévu) : 8.859836
-- Cours / valeur comptable : 1.0714285
+- Capitalisation : 218,225,296
+- PER (prévu) : 8.793469
+- Cours / valeur comptable : 1.0634029
 - Marge nette : -0.1%
 - Marge opérationnelle : 0.4%
 - ROE : -1.5%
@@ -70,13 +70,10 @@ Prochaine publication de résultats : 2027-05-19
 ## Recherche web : secteur et parts de marché
 
 - Aramis Group — Wikipédia : Aramis Group est une entreprise française commercialisant des automobiles reconditionnées dont le siège social est situé à Arcueil (Val-de-Marne), fondée en 2001 avec la marque Aramisauto, par Guillaume Paoli et Nicolas Chartier et désormais présente (https://fr.wikipedia.org/wiki/Aramis_Group)
-- Aramis Group : secteur d’activité, comparables et ...Aramis Group: Objectif de Cours et Consensus des Analystes ...Resul : Aramis Group et son secteur Détaillants : comparaison avec 22 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. 2 days ago · Aramis Group: Evolution du consensus et de l'objectif de cours des analystes Acti (https://www.abcbourse.com/marches/secteur/ARAMIp)
-- Aramis Group: Objectif de Cours et Consensus des Analystes ... : 2 days ago · Aramis Group: Evolution du consensus et de l'objectif de cours des analystes Action Aramis Group  ARAMI  FR0014003U94  Euronext Paris (https://www.zonebourse.com/cours/action/ARAMIS-GROUP-123528737/consensus/)
-- Aramis Group peut-il maintenir son avantage sur un marché en ... : Feb 27, 2025 · Aramis Group affiche une croissance solide sur le marché du véhicule d’occasion, mais la concurrence s’intensifie. Face à la digitalisation et à la concentration du secteur, le groupe pourra-t-il maintenir son avantage compétitif ? (https://www.frenchweb.fr/aramis-group-peut-il-maintenir-son-avantage-sur-un-marche-en-plein-bouleversement/451662)
+- Aramis Group : secteur d’activité, comparables et ...Top 5 des concurrents de aramisauto.com et de ses alternativesArami : Aramis Group et son secteur Détaillants : comparaison avec 22 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Découvrez la liste complète des concurrents de aramisauto.com et ses alternatives. Analysez gr (https://www.abcbourse.com/marches/secteur/ARAMIp)
+- Top 5 des concurrents de aramisauto.com et de ses alternatives : Découvrez la liste complète des concurrents de aramisauto.com et ses alternatives. Analysez gratuitement des sites web comme aramisauto.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les mot (https://fr.semrush.com/website/aramisauto.com/competitors/)
+- Aramis Group: Objectif de Cours et Consensus des Analystes ... : 15 hours ago · Aramis Group: Evolution du consensus et de l'objectif de cours des analystes Action Aramis Group  ARAMI  FR0014003U94  Euronext Paris (https://www.zonebourse.com/cours/action/ARAMIS-GROUP-123528737/consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Resultats financiers et présentations - Aramis Group : Résultats annuels 2025 (clos le 30 septembre 2025) Chiffre d’affaires du 3eme trimestre 2025 (clos le 30 juin 2025) Résultats semestriels 2025 (clos le 31 mars 2025) Chiffre d’affaires du 1er trimestre 2025 (clos le 31 décembre 2024) Résultats annuel (https://aramis.group/fr/resultats-financiers-et-presentations/)
-- Comptes et résultats Aramis Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Aramis Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/aramis-group-FR0014003U94-comptes.html)
-- Aramis Group - Résultats annuels 2026 - Yahoo Finance : Nov 25, 2026 · Avec un chiffre d'affaires annuel supérieur à 2,2 milliards d'euros, Aramis Group vend plus de 114 000 véhicules annuellement à des particuliers et accueille chaque année plus de 70... (https://fr.finance.yahoo.com/actualites/aramis-group-résultats-annuels-2026-165800097.html)
-- Aramis Group - 2026 annual results - Yahoo Finance : Nov 25, 2026 · PRESS RELEASE Arcueil, November 25, 2026 2026 annual results Aramis Group accelerates its convergence strategyin a transition yearRevised annual targets achievedResults for the fiscal year ended ... (https://finance.yahoo.com/markets/stocks/articles/aramis-group-2026-annual-results-165800506.html?fr=sycsrp_catchall)
+- recherche indisponible (No results found.)

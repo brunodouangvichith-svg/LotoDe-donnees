@@ -1,6 +1,6 @@
 # Tenaris S.A. (TEN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Luxembourg
 - Effectif : 24,875
 - Devise : EUR
-- Capitalisation : 29,370,421,248
-- PER (12 mois) : 17.111765
-- PER (prévu) : 13.451113
-- Cours / valeur comptable : 1.9578413
+- Capitalisation : 29,521,866,752
+- PER (12 mois) : 17.199999
+- PER (prévu) : 13.520473
+- Cours / valeur comptable : 1.9679368
 - Marge nette : 16.2%
 - Marge opérationnelle : 18.2%
 - ROE : 11.9%
@@ -20,7 +20,7 @@
 - Liquidité générale : 3.245
 - Rendement du dividende (%) : 3.63
 - Bêta : 0.436
-- Plus haut 52 sem. : 29.09
+- Plus haut 52 sem. : 29.28
 - Plus bas 52 sem. : 16.295
 
 ## Activité (Yahoo Finance)
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Recherche web : secteur et parts de marché
 
+- Top Tenaris (TS) Competitors 2026  MarketBeat : 4 days ago · Should you buy Tenaris stock or one of its competitors? Tenaris's main competitors and comparable companies include SLB (SLB), Baker Hughes (BKR), Halliburton (HAL), TechnipFMC (FTI), and NOV (NOV). Companies are selected based on simila (https://www.marketbeat.com/stocks/NYSE/TS/competitors-and-alternatives/)
 - Tenaris SA (TEN) Publicly Disclosed Competitors Comparison ... : Tenaris SA (TEN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/TEN/competitors)
-- Top Tenaris (TS) Competitors 2026  MarketBeat : 2 days ago · Should you buy Tenaris stock or one of its competitors? Tenaris's main competitors and comparable companies include SLB (SLB), Baker Hughes (BKR), Halliburton (HAL), TechnipFMC (FTI), and NOV (NOV). Companies are selected based on simila (https://www.marketbeat.com/stocks/NYSE/TS/competitors-and-alternatives/)
-- Tenaris Sa Market share relative to its competitors, as of Q4 ... : May 9, 2026 · Market share of Tenaris Sa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationsh (https://csimarket.com/stocks/competitionSEG2.php?code=TS)
 - Tenaris SA (TS) Competitors 2026 - GuruFocus : Compare Tenaris SA (TS) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/TS/analysis)
+- Tenaris S.A. (TS) Stock Competitors & Similar Stocks ...Tenaris Sa Market share relative to its competitors, as of Q4 .. : Tenaris S.A. (TS) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. May 9, 2026 · Market share of Tenaris Sa relative to its competitors is part of the Supply-Ch (https://seekingalpha.com/symbol/TS/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Informes Anuales - Tenaris : Report any conduct contrary to Tenaris’s Code of Conduct or its principles. Subscribe to our newsletter to stay up to date on all things Tenaris. Any questions? Get in touch. We'd love to hear from you. (https://ir.tenaris.com/sp/informes-anuales)
 - Tenaris Files its 2025 Annual Report and its Annual Report on ... : Mar 30, 2026 · Tenaris will also file tomorrow, March 31, 2026, its annual report on Form 20-F for the year ended December 31, 2025, with the U.S. Securities and Exchange Commission (SEC). (https://ir.tenaris.com/news-releases/news-release-details/tenaris-files-its-2025-annual-report-and-its-annual-report-form)
+- Informes Anuales  Tenaris : Compliance Line Report any conduct contrary to Tenaris’s Code of Conduct or its principles. (https://ir.tenaris.com/sp/informes-anuales)
 - Résultats entreprise TENARIS, chiffre d'affaires (CA) et ... : Consultez les données financières de TENARIS TEN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gTEN/)
-- Quarterly Results - Tenaris : The Investor Relations website contains information about Tenaris's business for stockholders, potential investors, and financial analysts. (https://ir.tenaris.com/financial-and-sustainability-reports/quarterly-results)
+- Tenaris - Annual Reports - CompaniesMarketCap.com : Tenaris S.A. is a Luxembourg-registered maker of steel pipes for the oil and gas industry. It makes seamless and welded pipes for wells and pipelines and provides related services at well sites. It is controlled by San Faustin, the holding company of (https://companiesmarketcap.com/tenaris/annual-reports/)

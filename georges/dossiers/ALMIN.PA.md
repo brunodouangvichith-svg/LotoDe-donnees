@@ -1,6 +1,6 @@
 # MINT Société anonyme (ALMIN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 70
 - Devise : EUR
-- Capitalisation : 25,926,504
-- PER (12 mois) : 7.2499995
-- PER (prévu) : 20.714287
-- Cours / valeur comptable : 0.7971413
+- Capitalisation : 26,224,510
+- PER (12 mois) : 7.333333
+- PER (prévu) : 20.952381
+- Cours / valeur comptable : 0.80630386
 - Marge nette : 2.2%
 - Marge opérationnelle : 4.4%
 - ROE : 5.7%
@@ -64,14 +64,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- MINT Société anonyme (0W8Y) Chiffre d'affaires - Investing.com : Le Chiffre d'affaires de 86,343 M de MINT Société anonyme se situe dans le 29,8% percentile pour le Secteur. 
-- MINT Société anonyme (ENXTPA:ALMIN) - Stock Analysis - Simply Wall St : June 16, 2026 - While MINT Société anonyme ( EPA:ALMIN ) might not have the largest market cap around , it saw a double-digit share... 
-- MINT Société anonyme (BST:9BU) - Stock Analysis - Simply Wall St : November 13, 2026 - Research MINT Société anonyme's (BST:9BU) fundamentals, past performance, valuation, dividends and more. 
-- MINT (EPA:ALMIN)  Mint - Chiffre d’affaires et résultats semestriels 2025. : October 21, 2025 - Cette progression illustre la capacité de Mint à recruter de nouveaux clients dans un secteur fortement concurrentiel. 
+- Mint (entreprise) — Wikipédia : Mint, précédemment Budget Telecom, est une société créée en 1999 à Montpellier. Elle propose différents services dont la fourniture d'énergie et de forfaits mobiles. La société est cotée en bourse sur Euronext Paris et fait partie des indices : Euron (https://fr.wikipedia.org/wiki/Mint_(entreprise))
+- Société MINT à MONTPELLIER (34000). Chiffre d'affaires ... : Trouver des clients dans ce secteur 40 sociétés exercent la même activité que MINT dans l' Hérault (34). (https://www.societe.com/societe/mint-422716878.html)
+- MINT: Shareholders Board Members Managers and Company Profile ... : Oct 25, 2020 · MINT was founded in Montpellier over 25 years ago under the initial name of Budget Telecom and started its activity in the telecom sector with a low-cost telephony service offer, based on a 100% digital acquisition and management platf (https://www.marketscreener.com/quote/stock/MINT-33822/company/)
+- MINT: Actionnaires Dirigeants et Profil Société  ALMIN ... : 4 days ago · La mission de MINT est désormais de proposer des services télécoms et énergie, éco-responsables, au plus grand nombre. (https://www.zonebourse.com/cours/action/MINT-33822/societe/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Mint : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Mint : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mint-FR0004172450-comptes.html)
 - Société MINT à MONTPELLIER (34000). Chiffre d'affaires ... : Trouver des clients dans ce secteur 40 sociétés exercent la même activité que MINT dans l' Hérault (34). (https://www.societe.com/societe/mint-422716878.html)
-- MINT (422716878) : chiffre d'affaires, solvabilité, dirigeants : Sur l’exercice 2025, MINT déclare un chiffre d’affaires de 84.67 M€, en hausse de 17,2 % sur un an, pour un total de bilan de 68.74 M€ et un résultat net de 3.6 M€. (https://rubi.coface.com/fr-fr/companies/mint-422716878)
-- Chiffre d'affaires et résultat Mint (ex Budget Telecom ... : Consultez les comptes détaillés de la société Mint (ex Budget Telecom). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/mint-ex-budget-telecom-FR0004172450,FR.html)
+- MINT Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · MINT investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/mint/)
+- MINT Société anonyme (EPA:ALMIN) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for MINT Société anonyme (EPA:ALMIN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALMIN/revenue/)

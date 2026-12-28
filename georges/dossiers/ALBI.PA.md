@@ -1,6 +1,6 @@
 # Gascogne SA (ALBI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 1,432
 - Devise : EUR
-- Capitalisation : 76,036,984
-- Cours / valeur comptable : 0.39889413
+- Capitalisation : 74,907,720
+- Cours / valeur comptable : 0.39296997
 - Marge nette : -5.5%
 - Marge opérationnelle : -3.8%
 - ROE : -10.7%
@@ -19,7 +19,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.808
 - Plus haut 52 sem. : 2.42
-- Plus bas 52 sem. : 1.85
+- Plus bas 52 sem. : 1.81
 
 ## Activité (Yahoo Finance)
 
@@ -60,19 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Groupe Gascogne — Wikipédia : Groupe Gascogne Cet article est une concernant une . Vous pouvez partager vos connaissances en l’améliorant (). Une page sur une entreprise étant sujette à controverse, n’oubliez pas d’indiquer dans l’article les critères qui le rendent . (https://fr.wikipedia.org/wiki/Groupe_Gascogne)
-- Gascogne SA, G5O:DUS profile - FT.com - Financial Times : 3 days ago · Gascogne SA (G5O:DUS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=G5O:DUS)
+- Groupe Gascogne — Wikipédia : Premier opérateur multi-spécialiste de la valorisation du bois en France, le groupe landais est aussi le 1er producteur mondial de papier kraft naturel frictionné, le 3ème producteur européen de sacs industriels et grand public, et parmi les principa (https://fr.wikipedia.org/wiki/Groupe_Gascogne)
 - Gascogne: Shareholders Board Members Managers and Company ... : Dec 31, 2025 · Gascogne: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: ALBI  Euronext Paris (https://www.marketscreener.com/quote/stock/GASCOGNE-5140/company/)
-- Profile - Gascogne Groupe : In 1925, foresters in Landes, southwestern France, created Papeteries de Gascogne to ensure a market for their maritime pine production and promote sustainable forest management (maintenance and reforestation). As a pioneer in forest certification an (https://www.groupe-gascogne.com/en/the-gascogne-group/profil/)
+- Gascogne SA, G5O:DUS profile - FT.com - Financial Times : 15 hours ago · Gascogne SA (G5O:DUS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=G5O:DUS)
+- Profile - Gascogne Groupe : As a pioneer in forest certification and product traceability, Gascogne is a long-standing player in sustainable development for the wood-paper-packaging sector in Aquitaine. (https://www.groupe-gascogne.com/en/the-gascogne-group/profil/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Communiqués de presse et communication financière - Gascogne ... : Oct 28, 2026 · Activité 2014, informations sur le chiffre d’affaires, sur les résultats estimés et sur l’évolution du Groupe (10/02/2015) – Télécharger ce communiqué (44.4 Ko) (https://www.groupe-gascogne.com/fr/finance/documents-financiers/)
+- Comptes et résultats Gascogne : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Gascogne : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gascogne-FR0000124414-comptes.html)
+- Finance - Gascogne Groupe : Résultats par Activité Année 2024 – Chiffres consolidés Année 2024 en M€ CA EBITDA Rés. opérationnel courant (https://www.groupe-gascogne.com/fr/finance/)
+- Gascogne Investor Relations: Annual Reports & Filings ... : Jun 30, 2025 · Gascogne investor relations: annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/gascogne/)

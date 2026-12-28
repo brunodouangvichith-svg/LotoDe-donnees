@@ -1,6 +1,6 @@
 # Aeroports de Paris SA (ADP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 26,055
 - Devise : EUR
-- Capitalisation : 12,069,844,992
-- PER (12 mois) : 20.232172
-- PER (prévu) : 18.249676
-- Cours / valeur comptable : 2.8000917
+- Capitalisation : 12,000,591,872
+- PER (12 mois) : 20.116087
+- PER (prévu) : 18.144966
+- Cours / valeur comptable : 2.784026
 - Marge nette : 8.8%
 - Marge opérationnelle : 18.6%
 - ROE : 12.8%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : secteur et parts de marché
 
-- ADP Stock Price (XPAR) & Analyst Rating  MorningstarLe marché des aéroports : étude de marché - XerfiAeroports de Paris  : 4 days ago · See Aeroports de Paris SA (ADP) stock price (XPAR), Morningstar's analyst take & fair value estimate, plus dividends, financials and news to help you invest smarter. LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions d (https://www.morningstar.com/stocks/xpar/adp/quote)
-- Le marché des aéroports : étude de marché - XerfiAeroports de Paris Research & Ratings  ADP  Barron'sAeroports de Paris  : LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions de l'analyse LES PRÉVISIONS DE XERFI POUR 2024 1. L'évolution des déterminants de l'activité 1. Le trafic de passagers dans les aéroports français 1. Le trafic de fret avionné dans (https://www.xerfi.com/presentationetude/le-marche-des-aeroports_str09)
-- Aeroports de Paris Research & Ratings  ADP  Barron's : Dec 2, 2026 · Aeroports de Paris research and ratings by Barron's. View ADP revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/adp/research-ratings?countrycode=fr)
-- Aeroports de Paris (EPA:ADP) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Aeroports de Paris SA (EPA:ADP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ADP/revenue/)
+- Groupe ADP — Wikipédia : Groupe ADP (Aéroports de Paris S.A) est une entreprise française qui aménage, maintient et exploite des aéroports en France et à l'international. L' entreprise gère notamment, sous sa marque Paris Aéroport, les aéroports de Roissy, d' Orly et du Bour (https://fr.wikipedia.org/wiki/Groupe_ADP)
+- Le marché des aéroports : étude de marché - Xerfi : Sep 14, 2026 · Notre étude décrypte les perspectives d’activité du secteur, les évolutions attendues du trafic de passagers et de fret, ainsi que les stratégies mises en œuvre par les aéroports et assistants aéroportuaires pour faire face aux nombreu (https://www.xerfi.com/presentationetude/le-marche-des-aeroports_str09)
+- Aéroports de Paris : Comparaison Sectorielle (Services ... : Comparaison sectorielle Aéroports de Paris Services aéroportuaires - Autres (Valeurs industrielles) - Performances sectorielles ADP:EPA (https://www.zonebourse.com/cours/action/AEROPORTS-DE-PARIS-17304/secteur-consensus/)
+- AÉROPORTS DE PARIS SA : Cette homologation s’est traduite, pour les aéroports de Paris-Charles de Gaulle et Paris-Orly, par une hausse des redevances de +4,5 % en moyenne, une hausse de la redevance PHMR de + 25 % en moyenne et de +5,5 % en moyenne pour l'aéroport de Paris- (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/relations-investisseurs/information-financière/résultats-et-chiffre-d'affaires/2025/adp-rapport-financier-semestriel-2025.pdf?sfvrsn=90e5a4bd_2)
 
 ## Recherche web : résultats et perspectives
 
-- Aéroports de Paris SA Résultats annuels solides Objectifs ... : Résultats annuels 2024 : Chiffre d'affaires : 6 158 M€, en croissance de +12,1 % sous l'effet de la croissance du trafic, en particulier à l'international, et d'une bonne dynamique des activités commerciales, avec un chiffre d'affaires par passager E (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/relations-investisseurs/information-financière/résultats-et-chiffre-d'affaires/2024/adp-resultats-annuels-2024.pdf?sfvrsn=e6f0a7bd_2)
-- Aéroports de Paris SA Résultats annuels 2025 : EBITDA en ... : Résultats annuels 2025 : Chiffre d'affaires : 6 704 M€, en hausse de +8,9 % en raison de la croissance du trafic à Paris comme à l'international, et la bonne dynamique des activités de services ; EBITDA courant : 2 322 M€, en hausse de +12,3 % du fai (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/information-réglementée-amf/communiqués-information-permanente/2026/aéroports-de-paris-sa---résultats-annuels-2025.pdf)
-- Résultats annuels 2024 - Résultats annuels solides et ... : Feb 19, 2025 · Résultats annuels 2024 : Chiffre d’affaires : 6 158 M€, en croissance de +12,1 % sous l’effet de la croissance du trafic, en particulier à l’international, et d’une bonne dynamique des activités commerciales, avec un chiffre d’affaires (https://presse.groupeadp.fr/resultats-annuels-2024/?lang=fr)
-- Aeroports de Paris (EPA:ADP) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Aeroports de Paris SA (EPA:ADP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ADP/revenue/)
+- Résultats annuels 2025 – EBITDA en forte croissance ... : Feb 18, 2026 · Résultats annuels 2025 : – Chiffre d’affaires : 6 704 M€, en hausse de +8,9 % en raison de la croissance du trafic à Paris comme à l’international, et la bonne dynamique des activités de services ; (https://presse.groupeadp.fr/resultats-annuels-2025/?lang=fr)
+- Résultats annuels 2025 - Paris Aéroport : Feb 18, 2026 · Le chiffre d'affaires de TAV Airports est en hausse de +9,8 % (+163 M€ M€) à 1 823 millions d'euros, du fait notamment de la hausse de +6,3 % du trafic de TAV Airports et des hausses des prix des services rendus. (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/information-réglementée-amf/communiqués-information-permanente/2026/aéroports-de-paris-sa---résultats-annuels-2025.pdf?sfvrsn=10c0a5bd_0)
+- AÉROPORTS DE PARIS SA : Le chiffre d'affaires de TAV Airports est en hausse de 12,4 % (+91 M€) à 823 millions d'euros, du fait notamment de la hausse de 3,9 % du trafic de TAV Airports et des hausses des prix des services rendus. (https://www.parisaeroport.fr/docs/default-source/groupe-fichiers/finance/relations-investisseurs/information-financière/résultats-et-chiffre-d'affaires/2025/adp-rapport-financier-semestriel-2025.pdf?sfvrsn=90e5a4bd_2)
+- Société ADP AEROPORTS DE PARIS : Chiffre d'affaires, statuts ... : Les comptes annuels et les comptes consolidés de la société ont été déposés au Greffe du Tribunal de Commerce de Bobigny le 10 juin 202 6 . (https://www.pappers.fr/entreprise/adp-aeroports-de-paris-552016628)

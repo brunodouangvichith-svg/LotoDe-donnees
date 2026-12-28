@@ -1,6 +1,6 @@
 # BNP Paribas SA (BNP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 180,000
 - Devise : EUR
-- Capitalisation : 104,678,965,248
-- PER (12 mois) : 8.35608
-- PER (prévu) : 7.3752046
-- Cours / valeur comptable : 0.8625407
+- Capitalisation : 105,610,559,488
+- PER (12 mois) : 8.430446
+- PER (prévu) : 7.4408407
+- Cours / valeur comptable : 0.870217
 - Marge nette : 26.6%
 - Marge opérationnelle : 37.3%
 - ROE : 10.9%
@@ -60,22 +60,22 @@ Prochaine publication de résultats : 2027-02-02
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · 24/7 Wall St. · Sandisk Is Down 39% Since October, and BNP Says Flash Has Further to Fall
 - 2026-12-23 · Investing.com · BNP Paribas shares rise on reported plan to lift 2030 return target above 15%
 - 2026-12-21 · Investing.com · BNP Paribas agrees to sell Portugal personal finance unit to CaixaBank
 - 2026-12-17 · Simply Wall St. · 3 Eurozone Bank Stocks Facing A New ECB Rate Test
 - 2026-12-16 · Barchart · Why This Analyst Is Betting on SpaceX Stock Falling 32% from Here
-- 2026-12-16 · Pitchbook · 2027 US CLO Outlook: Demand intact, but supply constrained
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse BNP Paribas Entreprises de la part de marché pour ... : Voir les performances de BNP Paribas Entreprises en novembre 2026, analyser l'état des actions et la situation financière de BNP Paribas Entreprises, découvrir les principaux concurrents de BNP Paribas Entreprises, son empreinte numérique et bien plu (https://www.similarweb.com/fr/company/banqueentreprise.bnpparibas/)
-- Analyse & Aperçu des parts de marché de Nous contacter et ... : Voir les performances de Nous contacter et prendre rendez-vous... en novembre 2026, analyser l'état des actions et la situation financière de Nous contacter et prendre rendez-vous..., découvrir les principaux concurrents de Nous contacter et prendre  (https://www.similarweb.com/fr/company/mabanque.bnpparibas/)
-- BNP Paribas SA Peers & Key Competitors - GlobalData : BNP Paribas SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/bnp-paribas-sa/competitors/)
+- BNP Paribas SA Competitors and Alternatives (2026) : 4 days ago · BNP Paribas competitors by business: JPMorgan and Deutsche Bank in CIB, BNY in custody, Société Générale and ING in retail, Klarna in consumer credit. (https://www.bankingnewsai.com/banks/bnp-paribas/competitors)
+- BNP Paribas SA Peers & Key Competitors - GlobalData : Discover information and data insights on BNP Paribas SA's key competitors and market peers. (https://www.globaldata.com/company-profile/bnp-paribas-sa/competitors/)
 - BNP Paribas (BNP) Comparaison des Concurrents Déclarés ... : BNP Paribas (BNP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/bnp-paribas-BNP/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats & publications  Actionnaires & Investisseurs ... : Oct 28, 2026 · Résultats & publications Retrouvez les dernières publications des résultats du Groupe BNP Paribas : communiqués de presse, séries trimestrielles, états financiers... (https://invest.bnpparibas/resultats)
-- Recherche & Documentation  Résultats  Actionnaires ... : 2 days ago · Rechercher Suggestion (s) ISIN : Résultats Résultats Information réglementée Rapports financiers et sociaux Assemblées générales Présentations thématiques Communiqués RSE Actionnaires individuels Filtrer Afficher les résultats (410) (https://invest.bnpparibas/recherche/rapports/documents/resultats)
+- Recherche & Documentation  Résultats  Actionnaires ... : 4 days ago · Résultats du 3ème trimestre 2026 - Transcript (en anglais) pdf, FR, 524 ko Consulter Sélectionner / déselectionner (https://invest.bnpparibas/recherche/rapports/documents/resultats)
+- Résultats financiers - Groupe BNP Paribas : Dec 15, 2026 · Résultats financiers G râce à sa solidité financière et à sa capacité à générer une croissance pérenne, BNP Paribas crée de la valeur à long terme pour l’ensemble de ses parties prenantes. Découvrez les résultats financiers du Groupe. (https://group.bnpparibas/le-groupe/resultats-financiers)
 - Groupe BNP Paribas : résultats annuels 2025 - Press - BNP ... : Feb 6, 2026 · Le groupe BNP Paribas a publié ses résultats financiers pour l’année 2025. Vous pouvez consulter le communiqué de presse complet et accéder à toutes les informations financières associées sur le site internet du Groupe BNP Paribas : Gro (https://www.bnpparibas-am.com/fr/press/mediaroom-fr-groupe-bnp-paribas-resultats-annuels-2025/)
-- Comptes et résultats BNP Paribas : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de BNP Paribas : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bnp-paribas-act-a-FR0000131104-comptes.html)

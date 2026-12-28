@@ -1,6 +1,6 @@
 # BW Energy Limited (BWE.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Bermuda
 - Effectif : 705
 - Devise : NOK
-- Capitalisation : 13,489,226,752
-- PER (12 mois) : 17.938145
-- PER (prévu) : 5.346703
-- Cours / valeur comptable : 1.3526769
+- Capitalisation : 13,773,481,984
+- PER (12 mois) : 18.31615
+- PER (prévu) : 5.4593725
+- Cours / valeur comptable : 1.3811815
 - Marge nette : 11.1%
 - Marge opérationnelle : 21.8%
 - ROE : 7.7%
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-22
 
 ## Recherche web : secteur et parts de marché
 
+- BW Energy Ltd (QX) (BWEFF) Publicly Disclosed Competitors ... : BW Energy Ltd (QX) (BWEFF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/BWEFF/competitors)
 - BW Energy Ltd (QX) (BWEFF) Comparaison des Concurrents ... : BW Energy Ltd (QX) (BWEFF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BWEFF/concurrents)
-- BW Energy Limited (BWEFF) Stock Competitors & Similar Stocks ...Best BW Energy Alternatives & Competitors (2026)  CompWo : BW Energy Limited (BWEFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Similar companies Best BW Energy Alternatives & Competitors (2026) Explore similar co (https://seekingalpha.com/symbol/BWEFF/peers/comparison)
-- Best BW Energy Alternatives & Competitors (2026)  CompWorth : Similar companies Best BW Energy Alternatives & Competitors (2026) Explore similar companies by revenue, employees, industry, and location — then open a side-by-side comparison. (https://compworth.com/company/bw-energy/alternatives)
-- BW Energy Limited (BWEFF) Analyse des actions : Secteur ... : Analysez et comparez les actions BW Energy Limited (BWEFF) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/OTC/BWEFF/industry-analysis)
+- BW Energy Limited (BWERY) Stock Competitors & Similar Stocks ... : BW Energy Limited (BWERY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BWERY/peers/comparison)
+- BW Energy Limited : Comparaison sectorielle par Notation ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/BW-ENERGY-LIMITED-103271748/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations – BW Energy : May 20, 2026 · BW Energy is an independent oil and gas company with operations and developments in Gabon, Brazil, and Namibia. (https://www.bwenergy.no/en/investor/reports-and-presentations/)
 - Bw Energy Ltd. 2026 filings — annual reports & disclosures : All 62 regulatory filings released by Bw Energy Ltd. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bw-energy-ltd/2026/)
-- Bw Energy Ltd. Annual Report 2025 - financialfilings.com : Feb 27, 2026 · BW Energy Limited  Annual Report 2025 GO BACK discovery, adding an estimated 25 mmboe of recoverable reserves. Also, MaBoMo phase 2 is under way with four new production wells and first oil planned in late 2026. We will appraise new ta (https://financialfilings.com/filings/bw-energy-ltd/annual-report/2026/32844665/)
-- BW Energy – Annual report 2024 - BW Group : Feb 26, 2025 · BW Energy today published its annual report for the financial year ended 31 December 2024. BW Energy also published the Board-approved report on payments to governments and the annual statement of reserves for 2024. (https://bw-group.com/newsroom/articles/2025/02/bw-energy-annual-report-2024/)
+- Investor – BW Energy : BW Energy: Drilling rig incident on the Dussafu licence October 23, 2026 · Regulatory (https://www.bwenergy.no/en/investor/)
+- Bw Energy Ltd. Annual Report 2025 - financialfilings.com : Feb 27, 2026 · Our progress did not go unnoticed, with BW Energy shares close to doubling in the period and outperforming most peers. In a year of declining oil prices, this is a clear validation of our strategy and business model. (https://financialfilings.com/filings/bw-energy-ltd/annual-report/2026/32844665/)

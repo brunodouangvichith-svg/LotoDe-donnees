@@ -1,6 +1,6 @@
 # Risanamento SpA (RN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,7 @@
 - Pays : Italy
 - Effectif : 29
 - Devise : EUR
-- Capitalisation : 72,033,768
+- Capitalisation : 79,237,152
 - Marge nette : -73.8%
 - Marge opérationnelle : -76.0%
 - ROE : -212.3%
@@ -62,22 +62,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Spa Taille Du Marché, Part Et Prévisions à 2032Analyse du marché des spas et bains à remous  Rapport de ...Marché des sp : Explorez la taille globale du marché Spa, la part, les tendances et le paysage concurrentiel. Analyse complète et prévisions de l'industrie à 2032. Les perspectives de croissance sont stables plutôt que spectaculaires, mais le taux global dissimule d (https://www.databridgemarketresearch.com/fr/reports/global-spa-market)
-- Marché des spas médicaux : taille, part de marché, rapport de ... : L’analyse de l’industrie des spas médicaux met en évidence des partenariats croissants entre dermatologues, chirurgiens plasticiens et centres de bien-être pour élargir les portefeuilles de services. (https://www.fortunebusinessinsights.com/fr/medical-spa-market-116166)
+- Spa Market Size, Share, Trends & Growth Report 2026-2034 : 4 days ago · Global Spa Market is projected to grow from USD 75.94 Bn in 2026 to USD 167.59 Bn by 2034 at 10.40% CAGR. Explore insights by service type and region. (https://www.marketdataforecast.com/market-reports/spa-market)
+- Spa Taille Du Marché, Part Et Prévisions à 2032Taille, part et prévisions du marché des spas, 2026–2035Spa Industry Stat : Explorez la taille globale du marché Spa, la part, les tendances et le paysage concurrentiel. Analyse complète et prévisions de l'industrie à 2032. Cette concentration limitée reflète la coexistence de marques hôtelières internationales, de réseaux d (https://www.databridgemarketresearch.com/fr/reports/global-spa-market)
 - Taille, part et prévisions du marché des spas, 2026–2035 : Cette concentration limitée reflète la coexistence de marques hôtelières internationales, de réseaux de franchises, d’opérateurs de centres de bien-être de destination, de spas urbains indépendants et d’établissements thermaux ou médicaux spécialisés (https://www.gminsights.com/fr/industry-analysis/spa-market)
-- Global Spa Taille du marché, part, croissance et analyse. : Cette fusion de voyages et de bien-être a non seulement élargi la base de consommation des spas, mais a également augmenté la demande mondiale de services de spa. (https://www.sphericalinsights.com/fr/reports/spa-market)
+- Spa Industry Statistics  Verified 2026 Data – Worldmetrics : Nov 22, 2026 · Our in-depth market data report on spa industry statistics. (https://worldmetrics.org/spa-industry-statistics/)
 
 ## Recherche web : résultats et perspectives
 
+- Bilanci e Relazioni - Risanamento SpA : In questa sezione è possibile trovare tutti i Bilanci di esercizio e le Relazioni finanziarie infra-annuali pubblicati da Risanamento S.p.A. (https://www.risanamentospa.com/bilanci-e-relazioni/)
 - RISANAMENTO SPA financials: EUR annual revenue, profit ... : Full annual financial statements for RISANAMENTO SPA from its European Single Electronic Format (ESEF) EUR filings — income statement, balance sheet and cash-flow statement line by line, plus margins and earnings history and a bring-your-own-price va (https://tools.theinvestlog.com/financials/intl/risanamento-spa/)
-- Résultats entreprise RISANAMENTO, chiffre d'affaires (CA) et ... : Consultez les données financières de RISANAMENTO RN MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRN/)
-- Risanamento Investor Relations — Annual Reports & Filings ... : Dec 31, 2024 · Risanamento investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/risanamento/)
+- Risanamento SpA (RN.MI) Valuation Measures & Financial Statistics : Find out all the key statistics for Risanamento SpA (RN.MI), including valuation measures, fiscal year financial statistics, trading record, share statistics and more. (https://finance.yahoo.com/quote/RN.MI/key-statistics/?fr=sycsrp_catchall)
 - Risanamento SpA (RN) Chiffre d'affaires - Investing.com : Jun 22, 2025 · La performance de Risanamento en termes de chiffre d'affaires a baissé en 2020 (1,509 millions, -89,1%) et 2022 (370 mille, -76,4%) et a augmenté en 2019 (13,79 millions, +524,3%), 2021... (https://fr.investing.com/pro/XMIL:RN/explorer/total_rev)

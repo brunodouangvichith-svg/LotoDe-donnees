@@ -1,6 +1,6 @@
 # VIEL & Cie, société anonyme (VIL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,600
 - Devise : EUR
-- Capitalisation : 1,430,837,888
-- PER (12 mois) : 10.744185
-- PER (prévu) : 48.125
-- Cours / valeur comptable : 2.3314493
+- Capitalisation : 1,433,934,848
+- PER (12 mois) : 10.767441
+- PER (prévu) : 48.229168
+- Cours / valeur comptable : 2.3364956
 - Marge nette : 10.4%
 - Marge opérationnelle : 13.8%
 - ROE : 25.3%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.272
 - Rendement du dividende (%) : 2.34
 - Bêta : 0.401
-- Plus haut 52 sem. : 23.1
+- Plus haut 52 sem. : 23.85
 - Plus bas 52 sem. : 14.1
 
 ## Activité (Yahoo Finance)
@@ -63,11 +63,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
@@ -78,4 +78,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Viel et Compagnie : chiffre d'affaires ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Viel et Compagnie : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/viel-et-compagnie-FR0000050049-comptes.html)
+- Chiffre d'affaires et résultat Viel et Cie, comptes détaillés ... : Consultez les comptes détaillés de la société Viel et Cie. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/viel-et-cie-FR0000050049,FR.html)
+- VIEL ET COMPAGNIE : Chiffre d’affaires de 1 266,9 millions d ... : Feb 10, 2026 · VIEL & Cie enregistre une forte croissance de son activité en 2025 avec un chiffre d’affaires consolidé de 1 266,9 millions d’euros, en hausse de 7,4% à cours de change courants. A cours de... (https://fr.finance.yahoo.com/actualites/viel-compagnie-chiffre-d-affaires-063000648.html)
+- Viel & Cie —Annual Report 2025 - FinancialFilings : Apr 29, 2026 · VIEL & Cie enregistre une hausse de 7,4 % de son chiffre d’affaires consolidé à cours de change variables en 2025 (10,7 % à cours de change constants) qui s’établit à 1 266,9 millions d’euros. (https://financialfilings.com/filings/viel-cie/annual-report/2026/38752618/)

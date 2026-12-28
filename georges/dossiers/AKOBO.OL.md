@@ -1,6 +1,6 @@
 # Akobo Minerals AB (publ) (AKOBO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Sweden
 - Effectif : 278
 - Devise : NOK
-- Capitalisation : 378,704,672
-- Cours / valeur comptable : -1.7027863
+- Capitalisation : 372,966,720
+- Cours / valeur comptable : -1.6769866
 - Marge nette : -177.1%
 - Marge opérationnelle : 0.0%
 - Liquidité générale : 6.065
@@ -67,14 +67,14 @@ Prochaine publication de résultats : 2027-03-10
 
 ## Recherche web : secteur et parts de marché
 
-- Akobo Minerals – Company of gold mining and exploration : Nov 09 Oslo, Norway, 9 November 2026 – Akobo Minerals AB (publ) (“Akobo” or the “Company”) (Euronext Growth Oslo: AKOBO), the Scandinavian-based gold producer operating the Segele underground gold mine in Ethiopia, one of the world’s highest-grade un (https://akobominerals.com/)
-- AKOBO MINERALS  SE0015193412  Euronext exchange Live quotes : 3 days ago · Stock AKOBO MINERALS AB (PUB) Common Stock SE0015193412 MERK Euronext Growth Oslo Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/SE0015193412-MERK)
-- ANNUAL REPORT 2025 ANN - akobominerals.com : A YEAR OF CONTINUED RAMP-UP AND OPERATIONAL ADJUSTMENT 2025 represents Akobo Minerals’ first full year of production at Segele and confirms the transition from project development into an operating underground mining business. The period reflects the (https://akobominerals.com/wp-content/uploads/2026/07/Akobo-Minerals-Annual-Report-2025-FINAL.pdf)
-- Akobo Minerals AB (publ) (AKOBO) Actions en circulation : Nous avons identifié les entreprises suivantes comme étant similaires à Akobo Minerals AB (publ) car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissance et de divers paramètres finan (https://fr.investing.com/pro/OB:AKOBO/explorer/shares_out)
+- Akobo Minerals – Company of gold mining and exploration : Akobo Minerals is a Scandinavian-based gold producer and exploration company with operations in Ethiopia. We have established a state-of-the-art processing plant and commenced gold production from our Segele mine, one of the highest-grade gold deposi (https://akobominerals.com/)
+- Compare Akobo Minerals AB (AKOBO) vs. Competitors : Find Akobo Minerals AB Stock competitors. Compare other Stocks that are similar to AKOBO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:akobo/similar-stocks)
+- ANNUAL REPORT 2025 ANN - akobominerals.com : Akobo Minerals’ development reflects a staged progression from grassroots exploration to an emerging high-grade gold production system anchored in a single integrated processing hub. (https://akobominerals.com/wp-content/uploads/2026/07/Akobo-Minerals-Annual-Report-2025-FINAL.pdf)
+- Action Akobo Minerals AB  Cours AKOBO Bourse Oslo Bors ... : Dec 17, 2026 · Akobo Minerals AB (publ) est une société suédoise d'exploration aurifère et d'exploitation minière artisanale, qui mène des activités d'exploration et de développement minier dans la région... (https://www.zonebourse.com/cours/action/AKOBO-MINERALS-AB-124707121/)
 
 ## Recherche web : résultats et perspectives
 
-- Akobo Minerals AB (publ) 2025 - Huvudmatris - Akobo Minerals ... : Verksamheten Akobo Minerals AB (publ) är ett skandinaviskt guldprospekterings- och produktionsbolag med verksamhet i Gambela-regionen i sydvästra Etiopien. Bolaget innehar en gruvlicens om 16 km2 inom ett prospekteringsmråde som ofmattar cirka 182 km (https://akobominerals.com/wp-content/uploads/2026/06/Akobo-Minerals-Annual-Report-2025-1.pdf)
+- Reports & Documents – Akobo Minerals : Akobo Minerals Corporate Presentation Update – March 2022 Akobo Minerals SB1M Webinar – October 2021 Akobo Minerals Company Presentation – May 2021 Akobo Minerals Company Presentation – January 2021 (https://akobominerals.com/investors/reports-documents/)
 - Akobo Minerals 2026 filings — annual reports & disclosures : Jul 10, 2026 · All 45 regulatory filings released by Akobo Minerals in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/akobo-minerals/2026/)
-- Reports & Documents – Akobo Minerals : Company Presentation Akobo Minerals Presentation Budapest - November 2026Download Akobo Minerals Presentation Aktiespararne - February 2026Download Akobo Minerals Presentation Mining Indaba - February 2026Download Akobo Minerals Presentation Stora Ak (https://akobominerals.com/investors/reports-documents/)
-- Akobo Minerals AB (OSL:AKOBO) Revenue - Stock Analysis : 3 days ago · Akobo Minerals AB had revenue of 49.32M SEK in the quarter ending September 30, 2026, with 117.10% growth. This brings the company's total for the last twelve months to 200.37M, up 328.68% year-over-year. In the year 2025, Akobo Minerals (https://stockanalysis.com/quote/osl/AKOBO/revenue/)
+- Akobo Minerals AB (publ) 2025 - Huvudmatris - Akobo Minerals ... : Akobo Minerals går in i 2026 med en starkare operativ grund jämfört med början av 2025. Bolaget har visat sin förmåga att driva Segele-gruvan som en produktiv tillgång, med ökande produktionsnivåer, stabil anläggningsprestanda och positivt EBITDA upp (https://akobominerals.com/wp-content/uploads/2026/06/Akobo-Minerals-Annual-Report-2025-1.pdf)
+- Akobo Minerals AB (OSL:AKOBO) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Akobo Minerals AB (publ) (OSL:AKOBO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AKOBO/revenue/)

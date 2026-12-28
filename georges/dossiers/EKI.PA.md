@@ -1,6 +1,6 @@
 # EKINOPS S.A. (EKI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 600
 - Devise : EUR
-- Capitalisation : 85,876,448
-- PER (prévu) : -39.75
-- Cours / valeur comptable : 0.8333334
+- Capitalisation : 85,336,344
+- PER (prévu) : -39.500004
+- Cours / valeur comptable : 0.8280923
 - Marge nette : -9.0%
 - Marge opérationnelle : -6.9%
 - ROE : -8.8%
@@ -65,11 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Ekinops — Wikipédia : La fin d'année 2017 est marquée par une grande opération de fusion-acquisition, l'entreprise se portant acquéreur de OneAccess, entreprise française commercialisant des solutions de routage et de commutation. (https://fr.wikipedia.org/wiki/Ekinops)
+- Analyse & Aperçu des parts de marché de EKINOPS  Similarweb : Voir les performances de EKINOPS en mai 2026, analyser l'état des actions et la situation financière de EKINOPS, découvrir les principaux concurrents de EKINOPS, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ekinops.com/)
+- Top Ekinops Competitors and Alternatives  Craft.co : Ekinops's main competitors include Marlink, Alcatel Submarine Networks, Aircall and Tibco. Compare Ekinops to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ekinops/competitors)
+- Ekinops (EKI) Publicly Disclosed Competitors Comparison  ADVFN : Ekinops (EKI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EKI/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2025 : 105 M€ de chiffre d’affaires et 10,0 ... : Mar 11, 2026 · À l’issue de son exercice 2025, Ekinops a enregistré un chiffre d’affaires consolidé de 105,0 M€, en repli de -11% par rapport à l’exercice 2024 (-14% à taux de change et périmètre constants). (https://www.ekinops.com/fr/communiques/entreprise/resultats-annuels-2025-105-m-de-chiffre-d-affaires-et-10-0-de-marge-d-ebitda)
 - Chiffre d’affaires annuel de 105 M€ en 2025, ARR de 15,8 M ... : Jan 14, 2026 · EKINOPS (Euronext Paris – FR0011466069 – EKI), fournisseur leader de solutions de télécommunications et de cybersécurité SASE pour les opérateurs de télécommunications et les entreprises, publie son chiffre d’affaires annuel consolidé  (https://www.ekinops.com/fr/communiques/entreprise/chiffre-d-affaires-annuel-de-105-m-en-2025-arr-de-15-8-m-au-31-decembre-2025)
 - Comptes et résultats Ekinops : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ekinops : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ekinops-FR0011466069-comptes.html)
-- EKINOPS S.A. publie ses résultats annuels pour l'exercice ... : Mar 12, 2026 · EKINOPS S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 105... (https://www.zonebourse.com/actualite-bourse/ekinops-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d18af627)
+- Ekinops SA (via Public) / Résultats annuels 2025 : 105 M€ de ... : Nov 3, 2026 · À l'issue de son exercice 2025, Ekinops a enregistré un chiffre d'affaires consolidé de 105,0 M€, en repli de -11% par rapport à l'exercice 2024 (-14% à taux de change et périmètre constants). (https://www.publicnow.com/view/8570EB60EBD05370B981046C70BCA0F1B23B9BD2)

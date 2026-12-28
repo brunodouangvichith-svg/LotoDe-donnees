@@ -1,6 +1,6 @@
 # Atos Group (ATO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 54,476
 - Devise : EUR
-- Capitalisation : 521,009,536
-- PER (prévu) : 4.8626723
-- Cours / valeur comptable : -0.40767756
+- Capitalisation : 526,144,576
+- PER (prévu) : 4.9105988
+- Cours / valeur comptable : -0.4116956
 - Marge nette : -16.4%
 - Marge opérationnelle : 3.4%
 - Liquidité générale : 1.181
@@ -71,13 +71,13 @@ Prochaine publication de résultats : 2027-02-26
 ## Recherche web : secteur et parts de marché
 
 - Top Atos Competitors & Alternatives 2026  Gartner Peer ... : Learn more about the top Atos competitors & alternatives. Read the latest reviews and find the best Outsourced Digital Workplace Services service. (https://www.gartner.com/reviews/market/outsourced-digital-workplace-services/vendor/atos/alternatives)
-- Les marques concurrente de Atos : Créée en 1997 (France), Atos possède 159 marques sœurs et 2355 marques concurrentes. Atos est une marque de la société ATOS, cotée à la bourse de Paris. Le code ISIN de ATOS (numéro mondial de société cotée) est FR0000051732. Le secteur de Atos est L (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-atos-21014848400-fr0000051732/marques-concurrentes/)
-- Atos : analyse du groupe et chiffres clés - Xerfi : Feb 12, 2024 · Ils exploitent les derniers chiffres et enquêtes disponibles, examinent les sources documentaires les plus spécialisées et décryptent l'actualité récente des grands groupes français afin de vous fournir un outil de diagnostic complet. (https://www.xerfi.com/presentationetude/atos-etude-groupe_ent67)
 - Atos Competitors: Complete List & Market Landscape : Atos competitors View the competitive landscape for Atos, featuring companies like Accenture, IBM, and T-Systems. Mapping a different industry? Browse our competitor database or generate a competitor list for any company. (https://www.distillintelligence.com/competitors/atos)
+- Top Atos Competitors & Alternatives 2026  Gartner Peer ... : Check out real reviews verified by Gartner to see how Atos compares to its competitors and find the best software or service for your organization. (https://www.gartner.com/reviews/market/managed-network-services/vendor/atos/alternatives)
+- Atos : analyse du groupe et chiffres clés - Xerfi : Feb 12, 2024 · Ils exploitent les derniers chiffres et enquêtes disponibles, examinent les sources documentaires les plus spécialisées et décryptent l'actualité récente des grands groupes français afin de vous fournir un outil de diagnostic complet. (https://www.xerfi.com/presentationetude/atos-etude-groupe_ent67)
 
 ## Recherche web : résultats et perspectives
 
+- Atos — Wikipédia : Atos Group, ou simplement Atos, est une entreprise de services du numérique (ESN) française, créée en 1997. Elle fait partie des dix plus grandes ESN au niveau mondial 6, qui produit un chiffre d'affaires annuel de plus de 7 milliards d' euros en 202 (https://fr.wikipedia.org/wiki/Atos)
 - Rapports financiers  Atos Group : Consultez les rapports financiers d’Atos et accédez aux documents clés pour comprendre la performance et la stratégie du groupe. (https://www.atosgroup.com/fr/investisseurs/publications-financieres/rapports-financiers)
-- Comptes et résultats Atos : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Atos : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/atos-FR001400X2S4-comptes.html)
+- Comptes et résultats Atos : chiffre d'affaires, résultat net ... : 15 hours ago · Retrouvez les comptes consolidés IFRS d'Atos : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/atos-FR001400X2S4-comptes.html)
 - Résultats entreprise ATOS GROUP, chiffre d'affaires (CA) et ... : Consultez les données financières de ATOS GROUP ATO Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPATO/)
-- Chiffre d'affaires Atos Group 2020-2025 (EPA: ATO) : évolution : Atos Group a réalisé un chiffre d'affaires de 8 001 M€ pour son exercice 2025, soit 16,5 % de moins qu'en 2024 (9 577 M€). Depuis 2020, son chiffre d'affaires a reculé de 28,4 %, soit une baisse moyenne de 6,5 % par an. (https://celsmar.com/fr/actions/atos-group/chiffre-affaires)

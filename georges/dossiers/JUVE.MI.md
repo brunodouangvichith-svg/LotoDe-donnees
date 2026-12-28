@@ -1,6 +1,6 @@
 # Juventus Football Club S.p.A. (JUVE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 268
 - Devise : EUR
-- Capitalisation : 1,007,762,560
-- PER (prévu) : -12.00805
-- Cours / valeur comptable : 57.53571
+- Capitalisation : 1,005,260,416
+- PER (prévu) : -11.978235
+- Cours / valeur comptable : 57.392857
 - Marge nette : -14.4%
 - Marge opérationnelle : -8.9%
 - ROE : -534.0%
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Juventus Football Club (JUVEAA) Comparaison des Concurrents ... : Juventus Football Club (JUVEAA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/JUVEAA/concurrents)
+- Juventus Football Club S.p.A. : Comparaison Sectorielle ... : Comparaison sectorielle Juventus Football Club S.p.A. Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles JUVE:BIT (https://www.zonebourse.com/cours/action/JUVENTUS-FOOTBALL-CLUB-S--95660/secteur-consensus/)
+- Juventus Football Club S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Juventus Football Club S.p.A. Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles JUVE:BIT (https://www.zonebourse.com/cours/action/JUVENTUS-FOOTBALL-CLUB-S--95660/secteur-valorisation/)
+- Sector Juventus Football Club S.p.A. - MarketScreener.com : Sector comparison Juventus Football Club S.p.A. Professional Sports Venues (Consumer Cyclicals) - Sector performance JUVE:BIT (https://www.marketscreener.com/quote/stock/JUVENTUS-FOOTBALL-CLUB-S--95660/sector/)
 
 ## Recherche web : résultats et perspectives
 
 - Statements and Reports - Juventus Football Club S.p.A. : Dec 31, 2025 · Juventus Football Club S.p.A. Financial Statements and Reports, a detailed analysis of the economic and financial situation of the Company. (https://www.juventus.com/en/club/investor-relations/statements/reports)
 - Investor Relations - Juventus Football Club : Dec 31, 2025 · Financial statements and reports, share performance, notices, documents and other information for Juventus Football Club investors. (https://www.juventus.com/en/club/investor-relations/)
 - Résultats annuels de la Juventus Football Club S.p.A. pour l ... : Sep 26, 2025 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 65,41 millions d'euros, contre 57,75 millions d'euros un an auparavant. (https://www.zonebourse.com/actualite-bourse/resultats-annuels-de-la-juventus-football-club-s-p-a-pour-l-exercice-clos-le-30-juin-2025-ce7d5bdada8af620)
-- JUVE.IT  Juventus Football Club S.p.A. Annual Balance Sheet ...JUVE - Juventus Football Club SpA Financials  Morningstar : Juventus Football Club S.p.A. annual balance sheet for JUVE.IT company financials. 2 days ago · Review quarterly and annual revenue, net income, and cash flow for Juventus Football Club SpA (JUVE:XMIL) stock through the last fiscal year. All 115 regu (https://www.wsj.com/market-data/quotes/IT/JUVE/financials/annual/balance-sheet)
+- JUVE.IT  Juventus Football Club S.p.A. Annual Balance Sheet ...Résultats entreprise JUVENTUS F.C., chiffre d'affaires (C : Juventus Football Club S.p.A. annual balance sheet for JUVE.IT company financials. Consultez les données financières de JUVENTUS F.C. JUVE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat (https://www.wsj.com/market-data/quotes/IT/JUVE/financials/annual/balance-sheet)

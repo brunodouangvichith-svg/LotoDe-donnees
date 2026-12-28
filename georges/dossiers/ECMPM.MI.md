@@ -1,6 +1,6 @@
 # Eurocommercial Properties N.V. (ECMPM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 98
 - Devise : EUR
-- Capitalisation : 1,683,726,592
-- PER (12 mois) : 8.3933935
-- Cours / valeur comptable : 0.70245546
+- Capitalisation : 1,707,822,848
+- PER (12 mois) : 8.513514
+- Cours / valeur comptable : 0.71250844
 - Marge nette : 62.5%
 - Marge opérationnelle : 67.8%
 - ROE : 8.5%
@@ -76,14 +76,14 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : secteur et parts de marché
 
-- Eurocommercial Properties N.V. (ECMPF) Stock Competitors ... : Eurocommercial Properties N.V. (ECMPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions ... (https://seekingalpha.com/symbol/ECMPF/peers/comparison)
-- Portfolio - Eurocommercial Properties : 2 days ago · We own eight Swedish properties, all located in major provincial cities and represent the main retail attraction in their respective regions. Our assets are leaders in their catchment with most retailers represented including a hypermark (https://www.eurocommercialproperties.com/portfolio)
 - Eurocommercial Properties NV (ECMPA) Publicly Disclosed ... : What companies are the main competitors of Eurocommercial Properties NV (ECMPA)? The main competitors of Eurocommercial Properties NV (ECMPA) are Bouygues SA, Eiffage SA and Vonovia... (https://www.advfn.com/stock-market/EURONEXT/ECMPA/competitors)
+- Eurocommercial Properties NV (PK) (ECMPF) Comparaison des ... : Eurocommercial Properties NV (PK) (ECMPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/ECMPF/concurrents)
 - Eurocommercial Properties NV Peers & Key Competitors - GlobalData : Discover information and data insights on Eurocommercial Properties NV key competitors and market peers. (https://www.globaldata.com/company-profile/eurocommercial-properties-nv/competitors/)
+- Secteur Eurocommercial Properties N.V. - Zonebourse.com : 4 days ago · Comparaison sectorielle Eurocommercial Properties N.V. Sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles ECMPA:AMS (https://www.zonebourse.com/cours/action/EUROCOMMERCIAL-PROPERTIES-27314/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Overview - Eurocommercial Properties : Dec 31, 2024 · Eurocommercial successfully places 5.2 million new shares,... We are one of Europe’s most experienced property investors with a €4 billion portfolio of shopping centres in Belgium, France, Italy, and Sweden. (https://www.eurocommercialproperties.com/financial/overview)
-- Eurocommercial Properties : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Eurocommercial Properties : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurocommercial-NL0015000K93-comptes.html)
 - Société EUROCOMMERCIAL PROPERTIES N V : Chiffre d'affaires ... : Jun 2, 2005 · Information générée automatiquement à partir des actes publiés par les sociétés Eurocommercial Properties N V et EUROCOMMERCIAL PROPERTIES NORD SCI (https://www.pappers.fr/entreprise/eurocommercial-properties-n-v-482738846)
-- Société EUROCOMMERCIAL PROPERTIES FRANCE SAS : Chiffre d ... : EUROCOMMERCIAL PROPERTIES FRANCE SAS à PARIS (75009) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/eurocommercial-properties-france-sas-387582604)
+- Eurocommercial Properties : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Eurocommercial Properties : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurocommercial-NL0015000K93-comptes.html)
+- Eurocommercial Properties N.V. -Annual Report FY2026 : Apr 17, 2026 · Contents This document is the PDF version of the 2025 Annual Report of Eurocommercial Properties N.V. in the European single electronic reporting format (ESEF) and has been prepared for ease of use. The ESEF reporting package is availa (https://financialfilings.com/filings/eurocommercial-properties-nv/annual-report/2026/34686743/)

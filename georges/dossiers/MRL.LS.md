@@ -1,6 +1,6 @@
 # MERLIN Properties SOCIMI, S.A. (MRL.LS)
 
-*Mis à jour le 22/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Spain
 - Effectif : 295
 - Devise : EUR
-- Capitalisation : 6,631,448,576
-- PER (12 mois) : 7.3862066
-- Cours / valeur comptable : 0.7682376
+- Capitalisation : 6,625,256,448
+- PER (12 mois) : 7.37931
+- Cours / valeur comptable : 0.76752025
 - Marge nette : 145.3%
 - Marge opérationnelle : 74.2%
 - ROE : 10.0%
@@ -55,6 +55,17 @@ Ratios calculés :
 | ROE | 9.7% | 3.8% | -1.3% | 3.8% |
 | Croissance du CA | 9.0% | 6.4% | 5.9% | n/d |
 
+## Résultats trimestriels (derniers trimestres publiés)
+
+| (millions) | 09/2026 | 06/2026 | 03/2026 | 12/2025 |
+|---|---|---|---|---|
+| Chiffre d'affaires | 160 | 153 | 153 | 126 |
+| Résultat opérationnel | 88 | 121 | 99 | n/d |
+| Résultat net | 91 | 502 | 77 | n/d |
+| Croissance du CA sur un an | 5.3% | n/d | n/d | n/d |
+
+Prochaine publication de résultats : 2027-02-25
+
 ## Actualités récentes (Yahoo Finance)
 
 - 2026-11-29 · Simply Wall St. · MERLIN Properties SOCIMI (BME:MRL) Stock Could Be Cheap On Earnings Today
@@ -65,11 +76,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Merlin Properties — WikipédiaMerlin Properties - WikipediaFinancial Information - MERLIN PropertiesMerlin Properties SOC : MERLIN Properties SOCIMI, S.A. est une entreprise espagnole spécialisée dans le secteur de l'immobilier et des infrastructures. Elle est présente sur les marchés boursiers d'Espagne (Bourse de Madrid) et du Portugal (Euronext LisbonneEuronext Lisbon) (https://fr.wikipedia.org/wiki/Merlin_Properties)
+- Merlin Properties — WikipédiaMerlin Properties Socimi, S.A. - Compañía InmobiliariaMerlin Properties - Wikipedia : MERLIN Properties SOCIMI, S.A. est une entreprise espagnole spécialisée dans le secteur de l'immobilier et des infrastructures. Elle est présente sur les marchés boursiers d'Espagne (Bourse de Madrid) et du Portugal (Euronext LisbonneEuronext Lisbon) (https://fr.wikipedia.org/wiki/Merlin_Properties)
 - Merlin Properties - Wikipedia : MERLIN Properties SOCIMI, S.A. is a Spanish real estate investment trust (REIT) focused on the acquisition and management of commercial assets and infrastructure in the Iberian Peninsula. The company operates primarily in the office, shopping center, (https://en.wikipedia.org/wiki/Merlin_Properties)
-- Financial Information - MERLIN Properties : Merlin Properties, SOCIMI, S.A. (“Merlin”), and its group companies, have adjusted their internal processes and payment time-periods to the provisions of legislation to combat late payment in commercial transactions. (https://ir.merlinproperties.com/en/investors/financial-information/)
 - Merlin Properties SOCIMI SA (MRL) Comparaison des Concurrents ... : Merlin Properties SOCIMI SA (MRL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/merlin-properties-socimi-MRL/concurrents)
+- Merlin Properties SOCIMI, S.A. : Comparaison Sectorielle ... : Comparaison sectorielle Merlin Properties SOCIMI, S.A. Autres sociétés de placement immobilier commercial (Immobilier) - Performances sectorielles MRL:BME (https://www.zonebourse.com/cours/action/MERLIN-PROPERTIES-SOCIMI--16796079/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Information - MERLIN Properties : Merlin Properties, SOCIMI, S.A. (“Merlin”), and its group companies, have adjusted their internal processes and payment time-periods to the provisions of legislation to combat late payment in commercial transactions. (https://ir.merlinproperties.com/en/investors/financial-information/)
+- Información Financiera - MERLIN Properties : Periodo medio de pago a proveedores Merlin Properties, SOCIMI, S.A. («Merlin»), y las sociedades de su grupo, tienen sus procesos internos y su política de plazos de pago ajustados a lo dispuesto en la normativa de medidas de lucha contra la morosida (https://ir.merlinproperties.com/inversores/informacion-financiera/)
+- Comptes et résultats Merlin Properties : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Merlin Properties : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/merlin-properties-ES0105025003-comptes.html)
+- Merlin Properties Socimi S.A. 2026 filings — annual reports ... : All 90 regulatory filings released by Merlin Properties Socimi S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/merlin-properties-socimi-sa/2026/)

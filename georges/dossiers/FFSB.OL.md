@@ -1,6 +1,6 @@
 # Flekkefjord Sparebank (FFSB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -11,7 +11,7 @@
 - Devise : NOK
 - Capitalisation : 170,441,872
 - PER (12 mois) : 1.4051881
-- PER (prévu) : 11.514969
+- PER (prévu) : 10.7731085
 - Cours / valeur comptable : 0.11331395
 - Marge nette : 36.1%
 - Marge opérationnelle : 45.3%
@@ -57,11 +57,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse Flekkefjord Sparebank de la part de marché pour mars 2026 : Voir les performances de Flekkefjord Sparebank en mars 2026, analyser l'état des actions et la situation financière de Flekkefjord Sparebank, découvrir les principaux concurrents de Flekkefjord Sparebank, son empreinte numérique et bien plus encore - (https://www.similarweb.com/fr/company/flekkefjordsparebank.no/)
+- Top Flekkefjord Sparebank Alternatives, Competitors - CB Insights : Flekkefjord Sparebank 's alternatives and competitors See how Flekkefjord Sparebank compares to similar products. Flekkefjord Sparebank 's top competitors include Sunndal Sparebank, Spar Nord, and Grong Sparebank. (https://www.cbinsights.com/company/flekkefjord-sparebank/alternatives-competitors)
+- Concurrents de flekkefjordsparebank.no - Top sites comme ... : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de flekkefjordsparebank.no en mars 2026 est nordea.no. Le deuxième site le plus similaire à flekkefjordsparebank.no est sparebank1.no, tandis que frende.no compl (https://www.similarweb.com/fr/website/flekkefjordsparebank.no/competitors/)
+- Flekkefjord Sparebank (OSL:FFSB) Stock Price, Chart & NewsFlekkefjord Sparebank (FFSB) – share price and technical ...FI : 5 days ago · Get the latest Flekkefjord Sparebank (OSL:FFSB) stock price quote with financials, statistics, dividends, charts, historical data and more. Share price, returns and the automated technical recommendation from ProInvestor for Flekkefjord  (https://stockanalysis.com/quote/osl/FFSB/)
 
 ## Recherche web : résultats et perspectives
 
-- Flekkefjord Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Flekkefjord Sparebank is an independent savings bank that provides a range of financial services for personal and corporate markets. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years  (https://financialfilings.com/companies/flekkefjord-spareb/)
+- Flekkefjord Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Flekkefjord Sparebank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/flekkefjord-spareb/)
 - Flekkefjord Sparebank 2025 filings — annual reports ... : All 69 regulatory filings released by Flekkefjord Sparebank in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/flekkefjord-spareb/2025/)
-- FFSB.NO  Flekkefjord Sparebank Annual Income Statement - WSJ : Flekkefjord Sparebank annual income statement. View FFSB.NO financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NO/XOSL/FFSB/financials/annual/income-statement)
 - Flekkefjord Sparebank (OSL:FFSB) Filings & Investor Relations ... : Aug 14, 2026 · Filings and investor relations documents for Flekkefjord Sparebank, including annual reports, quarterly reports, earnings releases and slides. (https://stockanalysis.com/filings/OSL:FFSB/)
+- Flekkefjord Sparebank (OSL:FFSB) Revenue - Stock Analysis : Oct 23, 2026 · Current and historical revenue information for Flekkefjord Sparebank (OSL:FFSB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/FFSB/revenue/)

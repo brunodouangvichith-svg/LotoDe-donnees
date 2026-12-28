@@ -1,6 +1,6 @@
 # Compagnie du Bois Sauvage S.A. (COMB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Confectioners
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 471,303,168
-- PER (12 mois) : 10.679258
-- Cours / valeur comptable : 1.1311172
+- Capitalisation : 458,478,592
+- PER (12 mois) : 10.388667
+- Cours / valeur comptable : 1.1003385
 - Marge nette : 13.0%
 - Marge opérationnelle : 15.3%
 - ROE : 10.7%
@@ -61,22 +61,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Compagnie du Bois Sauvage SA : Comparaison sectorielle par ... : 02/09 Compagnie du Bois Sauvage S.A. publie ses résultats pour le semestre clos le 30 juin 2026 CI 16/04 Compagnie du Bois Sauvage finalise l'acquisition du solde de 34% du capital de Jeff de ... (https://www.zonebourse.com/cours/action/COMPAGNIE-DU-BOIS-SAUVAGE-5938/secteur-notations/)
-- Compagnie du Bois Sauvage SA : Comparaison Sectorielle ... : 02/09 Compagnie du Bois Sauvage S.A. publie ses résultats pour le semestre clos le 30 juin 2026 CI 16/04 Compagnie du Bois Sauvage finalise l'acquisition du solde de 34% du capital de Jeff de ... (https://www.zonebourse.com/cours/action/COMPAGNIE-DU-BOIS-SAUVAGE-160307370/secteur-consensus/)
-- Compagnie du Bois Sauvage S.A. : Comparaison sectorielle par ... : Comparaison sectorielle Compagnie du Bois Sauvage S.A. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles C5S:FRA (https://ch.zonebourse.com/cours/action/COMPAGNIE-DU-BOIS-SAUVAGE-144232282/secteur-notations/)
-- COMPAGNIE DU BOIS SAUVAGE : Au-delà des aspects réglementaires, l’impact du changement climatique fait l’objet d’un suivi régulier au niveau du Conseil d’administration de Compagnie du Bois Sauvage et de ses par-ticipations afin de pouvoir contribuer à son atténuation. (https://www.bois-sauvage.be/wp-content/uploads/2025/03/CBS2024FR.pdf)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
+- Compagnie Bois Sauvage : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Compagnie Bois Sauvage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cie-bois-sauvage-BE0003592038-comptes.html)
 - Rapports annuels et semi-annuels - Bois Sauvage : Rue du Bois Sauvage, 17 1000 Bruxelles + 32 (0)2 227 54 50 BE0402.964.823 (https://www.bois-sauvage.be/rapports-annuels-et-semi-annuels/)
-- Compagnie Bois Sauvage : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Compagnie Bois Sauvage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cie-bois-sauvage-BE0003592038-comptes.html)
+- COMPAGNIE DU BOIS SAUVAGE - ibr-ire.be : À horizon 2030, notre ambition pour le Pôle chocolat est claire : générer 400 millions d’euros de chiffre d’affaires et 80 millions d’euros d’EBITDA (hors IFRS 16), dans le respect d’une discipline financière stricte et d’une vision industrielle de l (https://www.ibr-ire.be/docs/default-source/bas-documents/reports/2026/compagnie-du-bois-sauvage-ir2025-fr.pdf?sfvrsn=908e9ed8_1)
 - Annual and half-yearly Reports - Bois Sauvage : Rue du Bois Sauvage, 17 1000 Brussels + 32 (0)2 227 54 50 BE0402.964.823 (https://www.bois-sauvage.be/en/annual-and-half-yearly-reports/)
-- COMPAGNIE DU BOIS SAUVAGE - ibr-ire.be : L’exercice 2025 marque une étape structurante pour Compagnie du Bois Sauvage. Dans un environnement macroéconomique et géopolitique toujours exigeant, notre Groupe a enregistré des résultats en croissance, portés par la solidité de son Pôle choco-lat (https://www.ibr-ire.be/docs/default-source/bas-documents/reports/2026/compagnie-du-bois-sauvage-ir2025-fr.pdf?sfvrsn=908e9ed8_1)

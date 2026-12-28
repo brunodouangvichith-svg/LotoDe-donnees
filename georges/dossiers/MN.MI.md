@@ -1,6 +1,6 @@
 # Arnoldo Mondadori Editore S.p.A. (MN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,397
 - Devise : EUR
-- Capitalisation : 453,881,536
-- PER (12 mois) : 9.157895
-- PER (prévu) : 7.624556
-- Cours / valeur comptable : 1.3572544
+- Capitalisation : 456,490,048
+- PER (12 mois) : 9.210526
+- PER (prévu) : 7.6683755
+- Cours / valeur comptable : 1.3650546
 - Marge nette : 5.3%
 - Marge opérationnelle : 8.6%
 - ROE : 15.5%
@@ -68,22 +68,19 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Arnoldo Mondadori Editore S.p.A. (DB:MDD) Market Cap : 4 days ago · Arnoldo Mondadori Editore S.p.A. (DB:MDD) Market Cap as of today is 448.2 M. Compare the current Market Cap against historical performance and benchmark the MDD Market Cap against competitors. (https://www.investing.com/pro/DB:MDD/explorer/marketcap)
-- Arnoldo Mondadori Editore S.p.A. (PINX:MDEP.Y) EBITDA : Nov 23, 2026 · Arnoldo Mondadori Editore's latest twelve months ebitda is 116.9 million Arnoldo Mondadori Editore's ebitda for fiscal years ending December 2021 to 2025 averaged 103.5 million. (https://www.investing.com/pro/PINX:MDEP.Y/explorer/ebitda)
-- Arnoldo Mondadori Editore S.p.A., MN:MIL profile - FT.com : 3 days ago · Arnoldo Mondadori Editore SpA is an Italy-based company engaged in the publishing industry, the Company is active in six sectors. Through the Books sector, it is active in the publishing of books, management of museum concessions and org (https://markets.ft.com/data/equities/tearsheet/profile?s=MN:MIL)
-- MN.IT  Arnoldo Mondadori Editore S.p.A. Company Profile ... : Dec 31, 2019 · Company profile for Arnoldo Mondadori Editore S.p.A. including key executives, insider trading, ownership, revenue and average growth rates. View detailed MN.IT description & address. (https://www.wsj.com/market-data/quotes/IT/MN/company-people)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results center  Gruppo Mondadori : Sep 30, 2026 · Access financial reports, press releases, and presentations related to Gruppo Mondadori's results. (https://www.mondadorigroup.com/investors-rel/results-center)
 - Arnoldo Mondadori Editore 2026 filings — annual reports ... : All 86 regulatory filings released by Arnoldo Mondadori Editore in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mondadori-editore/2026/)
-- financial reports  Gruppo Mondadori : Arnoldo Mondadori Editore S.p.A. hereby announces that the following documents relating to the Ordinary Shareholders’ Meeting convened for 21 April 2026 in first call (22 April 2026 in second call, if any) are publicly available… (https://www.mondadorigroup.com/tag/financial-reports)
-- Arnoldo Mondadori Editore S.p.A. (PINX:MDEP.Y) EBITDA : Nov 23, 2026 · Arnoldo Mondadori Editore's latest twelve months ebitda is 116.9 million. View Arnoldo Mondadori Editore S.p.A.'s (PINX:MDEP.Y) EBITDA trends, charts, and more. (https://www.investing.com/pro/PINX:MDEP.Y/explorer/ebitda)
+- Arnoldo Mondadori Editore S.p.A. (PINX:MDEP.Y) EBITDA : Nov 23, 2026 · The following section summarizes insights on Arnoldo Mondadori Editore S.p.A.'s EBITDA: (https://www.investing.com/pro/PINX:MDEP.Y/explorer/ebitda)
+- Arnoldo Mondadori Editore Investor Relations — Annual Reports ... : Dec 31, 2025 · Arnoldo Mondadori Editore is a leading European publishing group with operations spanning books, retail, and media. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from t (https://financialfilings.com/companies/mondadori-editore/)
+- Arnoldo Mondadori Editore S.p.A. (via Public) / Publication ... : Mar 30, 2026 · Arnoldo Mondadori Editore S.p.A. 03/30/2026  Press release  Distributed by Public on 03/30/2026 11:15 Publication of 2025 Annual Report and additional documents for the Ordinary Shareholders’ Meeting of 21 april 2026 (https://ebs.publicnow.com/view/2B022FBA73861DBE929D2DFE1AB7C252156153D6)

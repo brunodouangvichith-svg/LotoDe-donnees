@@ -1,6 +1,6 @@
 # S.D. Standard ETC Plc (SDSD.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Cyprus
 - Effectif : 4
 - Devise : NOK
-- Capitalisation : 912,600,256
-- PER (12 mois) : 29.0
-- PER (prévu) : 87.0
-- Cours / valeur comptable : 0.7972859
+- Capitalisation : 941,446,784
+- PER (12 mois) : 29.916666
+- PER (prévu) : 89.75
+- Cours / valeur comptable : 0.8224875
 - Marge nette : 49.5%
 - Marge opérationnelle : 78.5%
 - ROE : 3.5%
@@ -60,11 +60,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- STANDARD-ETC – Seeking outsized return potential within ... : As a company incorporated in Cyprus, Standard ETC is subject to Cypriot laws and regulations. (https://www.standard-etc.com/)
+- Reports and Presentations – STANDARD-ETC : Dec 31, 2023 · S.D. Standard ETC presentation for contemplating a private placement for its 100% owned subsidiary, Standard Supply 2019 (https://www.standard-etc.com/financial-reports-and-calendar/)
+- Secteur S.D. Standard ETC Plc - Zonebourse.com : Comparaison sectorielle S.D. Standard ETC Plc Sociétés holdings - Autres (Services Financiers) - Performances sectorielles SDSD. (https://www.zonebourse.com/cours/action/S-D-STANDARD-ETC-PLC-7660591/secteur/)
+- Action S.D. Standard ETC Plc  Cours SDSD Bourse Oslo Bors ... : La Société possède des filiales telles que Standard Invest AS, qui fournit des services de gestion de portefeuille à la Société, et Wanax AS, qui a été constituée dans le but de détenir... (https://www.zonebourse.com/cours/action/S-D-STANDARD-ETC-PLC-7660591/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and Presentations – STANDARD-ETC : Dec 31, 2023 · S.D. Standard ETC presentation for contemplating a private placement for its 100% owned subsidiary, Standard Supply 2019 (https://www.standard-etc.com/financial-reports-and-calendar/)
-- STANDARD-ETC – Seeking outsized return potential within ... : As a company incorporated in Cyprus, Standard ETC is subject to Cypriot laws and regulations. (https://www.standard-etc.com/)
-- S.D. Standard ETC 2025 filings: annual reports & disclosures : Jun 25, 2026 · All 156 regulatory filings released by S.D. Standard ETC in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sd-standard-etc/2025/)
-- S.D. Standard ETC Investor Relations — Annual Reports ... : S.D. Standard ETC investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sd-standard-etc/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

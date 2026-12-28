@@ -1,6 +1,6 @@
 # Ratti S.p.A. (RAT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 632
 - Devise : EUR
-- Capitalisation : 25,845,750
-- Cours / valeur comptable : 0.5209482
+- Capitalisation : 24,888,500
+- Cours / valeur comptable : 0.5016538
 - Marge nette : -10.7%
 - Marge opérationnelle : -9.6%
 - ROE : -15.4%
@@ -60,22 +60,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Investors - Ratti SpA Società Benefit : In the investors section you can find all regulated and corporate information of the Ratti Group. (https://ratti.it/en/investors/)
-- Ratti SpA SB, RAT:MIL profile - FT.com - Financial Times : 3 days ago · Ratti SpA SB is an Italy-based company engaged in the textile industry. The Company is primarily focused on design, manufacturing and marketing of fabrics for clothing and upholstery. (https://markets.ft.com/data/equities/tearsheet/profile?s=RAT:MIL)
-- Ratti S.p.A. : Performances sectorielles - Vêtement de luxe : Comparaison sectorielle Ratti S.p.A. Vêtement de luxe (Consommation cyclique) - Performances sectorielles RAT:BIT (https://www.zonebourse.com/cours/action/RATTI-S-P-A-76254/secteur/)
-- Analyse CRA-Carlo Ratti Associati de la part de marché pour ... : Voir les performances de CRA-Carlo Ratti Associati en août 2026, analyser l'état des actions et la situation financière de CRA-Carlo Ratti Associati, découvrir les principaux concurrents de CRA-Carlo Ratti Associati, son empreinte numérique et bien p (https://www.similarweb.com/fr/company/carlorattiassociati.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Ratti S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 19, 2026 · Ratti S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/ratti-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8df8ef720)
 - Investors - Ratti SpA Società Benefit : In the investors section you can find all regulated and corporate information of the Ratti Group. (https://ratti.it/en/investors/)
 - Ratti -Annual Report 2025 - financialfilings.com : Apr 8, 2026 · Il presente documento costituisce copia, in formato PDF, della Relazione Finanziaria Annuale del Gruppo Ratti al 31 dicembre 2025. (https://financialfilings.com/filings/ratti/annual-report/2026/33839267/)
-- Ratti 2026 filings — annual reports & disclosures : Jun 30, 2026 · All 29 regulatory filings released by Ratti in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ratti/2026/)
+- RAT.IT  Ratti S.p.A. Financial Statements - WSJRésultats entreprise RATTI, chiffre d'affaires (CA) et bilan ...Ratti Inv : Ratti S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View RAT.IT financial statements in full. Consultez les données financières de RATTI RAT MIL : compte de résultat, bilan, ratios financiers, CA annuels  (https://www.wsj.com/market-data/quotes/IT/RAT/financials)

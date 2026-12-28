@@ -1,6 +1,6 @@
 # SpareBank 1 Østfold Akershus (SOAG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 281
 - Devise : NOK
-- Capitalisation : 5,758,453,760
-- PER (12 mois) : 10.472973
-- PER (prévu) : 9.769934
-- Cours / valeur comptable : 1.1306304
+- Capitalisation : 5,795,605,504
+- PER (12 mois) : 10.54054
+- PER (prévu) : 9.832966
+- Cours / valeur comptable : 1.1379248
 - Marge nette : 44.9%
 - Marge opérationnelle : 54.7%
 - ROE : 11.4%
@@ -60,9 +60,12 @@ Ratios calculés :
 
 - SpareBank 1 Østfold Akershus : Comparaison Sectorielle de la ... : Comparaison sectorielle SpareBank 1 Østfold Akershus Banques - Autres (Services Financiers) - Performances sectorielles SOAG: (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTFOLD-AKERS-6498305/secteur-valorisation/)
 - SpareBank 1 Østfold Akershus : Comparaison sectorielle par ... : Bourse Actions Action SOAG Secteur SpareBank 1 Østfold Akershus Notations sectorielles (https://www.zonebourse.com/cours/action/SPAREBANK-1-OSTFOLD-AKERS-6498305/secteur-notations/)
+- SpareBank 1 Østfold Akershus: Sectoral Comparison of ... : Sector comparison SpareBank 1 Østfold Akershus Other Banks (Financials) - Sector performance Y4X: (https://www.marketscreener.com/quote/stock/SPAREBANK-1-OSTFOLD-AKERS-151443382/sector-valuation/)
 - Kvartals- og årsrapporter  SpareBank 1 Østfold Akershus : SpareBank 1 Østfold Akershus presenterer alternative resultatmål (APM-er) som gir nyttig informasjon for å supplere regnskapet. Målene er ikke definert i IFRS (International Financial Reporting Standards) og er nødvendigvis ikke direkte sammenlignbar (https://www.sparebank1.no/nb/ostfold-akershus/om-oss/investor/rapporter.html)
-- SpareBank 1 Østfold Akershus Capitalisation - Investing.com : Feb 11, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à SpareBank 1 Østfold Akershus car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/XSTU:Y4X/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SpareBank 1 Østfold Akershus 2026 filings — annual reports ... : All 193 regulatory filings released by SpareBank 1 Østfold Akershus in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-stfold-akershus/2026/)
+- SpareBank 1 Østfold Akershus (OSL:SOAG) Financial Ratios : Dec 31, 2022 · Financial ratios for SpareBank 1 Østfold Akershus (OSL:SOAG). Includes annual, quarterly and trailing numbers with history and charts. (https://stockanalysis.com/quote/osl/SOAG/financials/ratios/)
+- Privat  SpareBank 1 Østfold Akershus : Hvert år bidrar samfunnsutbyttet fra sparebankene til aktivitet og fellesskap over hele landet. Vi mener disse verdiene fortsatt skal komme lokalsamfunnene til gode. Se opp for svindel! (https://www.sparebank1.no/nb/ostfold-akershus/privat.html)
+- SpareBank 1 Østfold Akershus (OSL:SOAG) - Stock AnalysisPrivat  SpareBank 1Sparebank 1 Østfold Akershus Hovedkontor - Or : 2 hours ago · Get the latest SpareBank 1 Østfold Akershus (OSL:SOAG) stock price quote with financials, statistics, dividends, charts, historical data and more. SpareBank 1 Østfold Akershus Sammen får vi ting til å skje. SpareBank 1 Østlandet Banken  (https://stockanalysis.com/quote/osl/SOAG/)

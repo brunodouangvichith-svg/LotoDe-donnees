@@ -1,6 +1,6 @@
 # Pattern S.p.A. (PTR.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Pattern S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Pattern S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles PTR:BIT (https://www.zonebourse.com/cours/action/PATTERN-S-P-A-62037865/secteur-valorisation/)
 - Pattern S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Pattern S.p.A. Habillement et accessoires - Autres (Consommation cyclique) - Performances sectorielles PTR:BIT (https://www.zonebourse.com/cours/action/PATTERN-S-P-A-62037865/secteur-notations/)
-- Aperçu financier de Pattern S.p.A. (PTR.MI) : L'entreprise compte 791 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de Pattern S.p.A.. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaî (https://companiesmarketcap.com/fr/pattern-spa/apercu/)
-- Indicateurs opérationnels de Pattern S.p.A. (PTR.MI) : Pattern S.p.A. est un fabricant de mode italien basé à Collegno, près de Turin. Il assure l'ingénierie, le prototypage et la production de vêtements pour les marques de luxe. Son groupe fait aussi de la maille et de la maroquinerie via des sociétés s (https://companiesmarketcap.com/fr/pattern-spa/indicateurs/)
+- Pattern  Pattern Group : Il Gruppo Pattern rappresenta oggi un caso unico nel settore della moda italiana di azienda privata e indipendente con una visione industriale di lungo termine. L'identità di Pattern è fondata sull’ equilibrio tra tradizione modellistica e tecnologia (https://www.patterngroup.it/it/pattern)
+- PATTERN  IT0005378143  Company information - Euronext Live : Stock PATTERN Common Stock IT0005378143 EXGM Euronext Growth Milan Company information (https://live.euronext.com/en/product/equities/IT0005378143-EXGM/company-information)
+- Pattern SpA, PTR:MIL profile - FT.com - Financial Times : 6 days ago · Pattern SpA is an Italy-based operating in the apparel and luxury fashion manufacturing industry. The Company focuses on fashion engineering, product development, prototyping, and production... (https://markets.ft.com/data/equities/tearsheet/profile?s=PTR:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- Pattern SpA 2024 Annual Report - Free PDF : Download Pattern SpA's 2024 Annual Report PDF with structured document metadata from SustainabilityReports.com. (https://www.sustainabilityreports.com/pattern/2024/financial-statements)
-- Pattern Income Statement - Investing.com : Analyze the Pattern SpA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/pattern-spa-income-statement)
-- Pattern S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 18, 2026 · Pattern S.p.A. a communiqué ses résultats financiers pour l'exercice complet terminé le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré des ventes de 115,37 millions d ... (https://www.zonebourse.com/actualite-bourse/pattern-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed9d18cf721)
-- Pattern Group (PTRN) Annual Report, Segments & Filings : Nov 27, 2026 · Pattern Group (PTRN) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/ptrn/annual-report/)
+- Pattern S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 18, 2026 · Pattern S.p.A. a communiqué ses résultats financiers pour l'exercice complet terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/pattern-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed9d18cf721)
+- Pattern 2026 filings — annual reports & disclosures : All 80 regulatory filings released by Pattern in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pattern/2026/)
+- Pattern S.p.A. (PTR.MI) - Aperçu financier : Ces chiffres proviennent des rapports annuels et intermédiaires de Pattern S.p.A.. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les pé (https://companiesmarketcap.com/fr/pattern-spa/apercu/)
+- BIT:PTRN Financials  Pattern SpA - Investing.com : Find the Pattern financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/pattern-spa-financial-summary)

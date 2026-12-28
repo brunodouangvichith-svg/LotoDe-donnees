@@ -1,6 +1,6 @@
 # Freelance.com SA (ALFRE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 356
 - Devise : EUR
-- Capitalisation : 148,021,168
-- PER (12 mois) : 9.357142
-- PER (prévu) : 7.485714
-- Cours / valeur comptable : 0.79829365
+- Capitalisation : 141,241,584
+- PER (12 mois) : 8.928572
+- PER (prévu) : 7.142857
+- Cours / valeur comptable : 0.7617306
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.1%
 - ROE : 9.0%
@@ -69,14 +69,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Taille et analyse de la part du marché des plateformes ... : Taille et analyse de la part du marché des plateformes freelance - Tendances de croissance et prévisions (2026 - 2031) Le rapport sur le marché des plateformes freelance est segmenté par composant (plateforme et services), application (gestion de pro (https://www.mordorintelligence.com/fr/industry-reports/freelance-platforms-market)
-- Les plateformes de freelances, de jobbing et de ... - Xerfi : Dec 18, 2026 · Étude de marché : Les plateformes de freelance à l'horizon 2030. Chiffres clés et tendances rédigés par nos directeurs d'études. (https://www.xerfi.com/presentationetude/les-plateformes-de-freelances-de-jobbing-et-de-crowdworking_sae63)
-- Plateformes de freelance Part de marché - Mordor Intelligence : 2023 & 2024 Plateformes de freelance Part de marché le rapport inclut une prévision de marché jusqu'à 2029 et aperçu historique. Obtenez un échantillon de cette analyse de la taille de l'industrie sous forme de téléchargement gratuit de rapport PDF. (https://mordorintelligence.com/fr/industry-reports/freelance-platforms-market/market-share)
-- Freelance Platforms Market Report 2026 - Research and MarketsFreelance Platforms Taille Du Marché, Part Et Prévisions à  : The freelance platforms market research report is one of a series of new reports that provides freelance platforms market statistics, including freelance platforms industry global market size, regional shares, competitors with a freelance platforms m (https://www.researchandmarkets.com/reports/5851071/freelance-platforms-market-report)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
+- Freelance.com  Espace Investisseurs : Le chiffre d’affaires cumulé à fin septembre 2026 s’élève à 812,5 M€, en croissance de +4% par rapport à fin septembre 2025 (+5% de croissance organique). En hausse de +6% sur le périmètre international à 222,0 M€ (+6% de croissance organique). (https://investors.freelance.com/)
 - Comptes et rapports annuels  Freelance.com : Comptes et rapports annuels 2026 (https://investors.freelance.com/comptes-et-rapports-annuels/)
-- Freelance.com  Espace Investisseurs : Sur le 3ème trimestre, le chiffre d’affaires du groupe s’élève à 260,8 M€, en croissance de +5% par rapport au 3ème trimestre 2025 (+5% de croissance organique). (https://investors.freelance.com/)
-- Comptes et résultats Freelance.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Freelance.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/freelance-com-FR0004187367-comptes.html)
-- Freelance.com: Chiffre d’affaires 3ème trimestre 2026 : 260,8 ... : Nov 23, 2026 · Chiffre d’affaires à fin septembre 2026 : 812,5 M€ (+4%) Freelance.com (Euronext Growth Paris – FR0004187367 – ALFRE), leader de la relation entre les entreprises et leurs talents externes, publie son chiffre d’affaires consolidé au 30 (https://www.eqs-news.com/news/fr-regulatory/freelance-com-chiffre-daffaires-3eme-trimestre-2026-2608-me-5-chiffre-daffaires-a-fin-septembre-2026-8125-me-4/2ac1d6e8-67d7-47cc-b515-462ccccff29f)
+- Comptes et résultats Freelance.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Freelance.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/freelance-com-FR0004187367-comptes.html)
+- Freelance.com: Chiffre d’affaires 3ème trimestre 2026 : 260,8 ... : Nov 23, 2026 · Freelance.com (Euronext Growth Paris – FR0004187367 – ALFRE), leader de la relation entre les entreprises et leurs talents externes, publie son chiffre d’affaires consolidé au 30 septembre 2026 ainsi que son chiffre du troisième trimes (https://www.eqs-news.com/news/fr-regulatory/freelance-com-chiffre-daffaires-3eme-trimestre-2026-2608-me-5-chiffre-daffaires-a-fin-septembre-2026-8125-me-4/2ac1d6e8-67d7-47cc-b515-462ccccff29f)

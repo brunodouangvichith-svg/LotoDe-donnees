@@ -1,6 +1,6 @@
 # REN - Redes Energéticas Nacionais, SGPS, S.A. (RENE.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 822
 - Devise : EUR
-- Capitalisation : 2,590,225,152
-- PER (12 mois) : 13.946428
-- PER (prévu) : 16.060705
-- Cours / valeur comptable : 1.616308
+- Capitalisation : 2,567,009,280
+- PER (12 mois) : 13.821428
+- PER (prévu) : 15.916756
+- Cours / valeur comptable : 1.6018212
 - Marge nette : 17.7%
 - Marge opérationnelle : 22.6%
 - ROE : 12.6%
@@ -67,11 +67,14 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Redes Energeticas Nacionais Sgps SA (RENE) Comparaison des ... : Redes Energeticas Nacionais Sgps SA (RENE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/redes-energeticas-nacion-RENE/concurrents)
-- REN - Redes Energéticas Nacionais, SGPS, S.A. : Comparaison ... : Notations sectorielles REN - Redes Energéticas Nacionais, SGPS, S.A. OTC Markets (https://www.zonebourse.com/cours/action/REN-REDES-ENERGETICAS-NAC-195174231/secteur-notations/)
+- Redes Energeticas Nacionais Sgps SA (RENE) - ADVFN : Redes Energeticas Nacionais Sgps SA (RENE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/RENE/peers-comparison)
 - Investors  Results and presentations REN : REN plays a central role in facilitating the energy transition, promoting the integration of new renewable energy sources into the electricity system and the decarbonization of gas networks. (https://www.ren.pt/en-gb/investors/)
+- Redes Energeticas Nacionais Sgps SA (RENE) Comparaison des ... : Redes Energeticas Nacionais Sgps SA (RENE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/redes-energeticas-nacion-RENE/concurrents)
 - REN - Redes Energéticas Nacionais, SGPS, S.A. (RENE N ... : Dec 22, 2025 · Nous avons identifié les entreprises suivantes comme étant similaires à REN - Redes Energéticas Nacionais, SGPS, S.A. car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/BMV:RENEN/explorer/shares_out)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investors  Results and presentations REN : REN plays a central role in facilitating the energy transition, promoting the integration of new renewable energy sources into the electricity system and the decarbonization of gas networks. (https://www.ren.pt/en-gb/investors/)
+- RENE.PT  REN-Redes Energeticas Nacionais S.G.P.S. S.A ...REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A.REN-Redes Energeti : REN-Redes Energeticas Nacionais S.G.P.S. S.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View RENE.PT financial statements in full. REN - Redes Energéticas Nacionais, SGPS, S.A.: Forcasts, revenue, earnings,  (https://www.wsj.com/market-data/quotes/PT/RENE/financials)
+- REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A. : REN - Redes Energéticas Nacionais, SGPS, S.A.: Forcasts, revenue, earnings, analysts expectations, ratios for REN - Redes Energéticas Nacionais, SGPS, S.A. Stock  RENE  PTREL0AM0008 (https://www.marketscreener.com/quote/stock/REN-REDES-ENERGETICAS-NAC-55468/finances/)
+- REN-Redes Energeticas Nacionais -Annual Report 2025 : Mar 20, 2026 · REN's Integrated Report brings together the reporting of operating, financial, sustainability (including economic, social and environmental aspects - ESG) and corporate governance information from all REN Group companies. (https://financialfilings.com/filings/ren-redes-energeticas-nacionais/annual-report/2026/33075626/)

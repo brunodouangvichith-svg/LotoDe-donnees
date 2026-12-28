@@ -1,6 +1,6 @@
 # Montepino Logística, SOCIMI, S.A. (MLMTP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Spain
 - Effectif : 7
 - Devise : EUR
-- Capitalisation : 825,485,248
-- PER (12 mois) : 9.896907
-- Cours / valeur comptable : 1.0003126
+- Capitalisation : 868,479,232
+- PER (12 mois) : 10.412372
+- Cours / valeur comptable : 1.0524123
 - Marge nette : 135.7%
 - Marge opérationnelle : 64.4%
 - ROE : 10.4%
@@ -66,13 +66,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Montepino Logistica Socimi SA (MLMTP) - ADVFN : What companies are the main peers of Montepino Logistica Socimi SA (MLMTP)? The main peers of Montepino Logistica Socimi SA (MLMTP) are Goodwin PLC, Waga Energy SA, Autolus... (https://www.advfn.com/stock-market/EURONEXT/MLMTP/peers-comparison)
-- Montepino Logística, SOCIMI (EPA:MLMTP) Stock Price, Chart & NewsVideo entry - MontepinoAcciones Montepino Logistica Soc : Dec 18, 2026 · Montepino Logística, SOCIMI, S.A., a real estate investment company, engages in the acquisition, rental, and management of logistics properties in Spain and Portugal. Leading the logistics revolution with innovation and sustainability. (https://stockanalysis.com/quote/epa/MLMTP/)
 - Video entry - Montepino : Leading the logistics revolution with innovation and sustainability. Driven by Valfondo Investment Management and Bankinter Investment, Montepino is the leading socimi specialising in the logistics sector on the Iberian Peninsula. (https://www.montepino.net/en/)
-- Acciones Montepino Logistica Socimi hoy  Cotización EPA ... : Las acciones de Montepino Logistica Socimi cotizan en la bolsa de valores de París (EPA: MLMTP) y pertenecen al sector Inmobiliaria, REIT residenciales y comerciales. (https://es.investing.com/equities/montepino-logistica-socimi)
+- Montepino Logística, SOCIMI (EPA:MLMTP) Stock Price, Chart & NewsInicio - MontepinoMontepino Logística, SOCIMI (EPA:MLMT : 4 days ago · Montepino Logística, SOCIMI, S.A., a real estate investment company, engages in the acquisition, rental, and management of logistics properties in Spain and Portugal. Impulsada por Valfondo Investment Management y Bankinter Investment, M (https://stockanalysis.com/quote/epa/MLMTP/)
+- Inicio - Montepino : Impulsada por Valfondo Investment Management y Bankinter Investment, Montepino se erige como la principal socimi especializada en el sector inmologístico de la Península Ibérica. Nos destacamos como pioneros, desafiando los límites de la construcción (https://montepino.net/es/)
 
 ## Recherche web : résultats et perspectives
 
-- Montepino Logística : comptes, chiffre d'affaires, résultat ... : Nov 19, 2026 · Retrouvez les comptes consolidés IFRS de Montepino Logística : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/montepino-logistic-ES0105549002-comptes.html)
-- Montepino Logística SOCIMI, S.A. y sociedades dependientes : Las cuentas anuales consolidadas se han preparado a partir de los registros contables, de Montepino Logística SOCIMI S.A. y de las sociedades incluidas en el perímetro de consolidación y han sido preparadas de acuerdo con el marco normativo de inform (https://www.montepino.net/images/montepino/inversores/gob+ordinaria+2026/IA++CCAACC+Montepino+Logistica.pdf)
-- Montepino Logística, SOCIMI (EPA:MLMTP) Revenue : 2 days ago · Current and historical revenue information for Montepino Logística, SOCIMI, S.A. (EPA:MLMTP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/MLMTP/revenue/)
-- Investors - Montepino : Investors General Information ... EURONEXT Montepino debuts on Euronext Access Paris Read more (https://www.montepino.net/en/investors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Desert Control AS (DSRT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 23
 - Devise : NOK
-- Capitalisation : 42,962,632
-- PER (prévu) : -0.32500002
-- Cours / valeur comptable : 0.62500006
+- Capitalisation : 52,782,660
+- PER (prévu) : -0.39928573
+- Cours / valeur comptable : 0.7678572
 - Marge nette : 0.0%
 - Marge opérationnelle : -4758.4%
 - ROE : -169.1%
@@ -70,12 +70,12 @@ Ratios calculés :
 
 - Desert Control : Comparaison sectorielle de la santé ... : Sep 4, 2026 · Comparaison sectorielle Desert Control Services d'appui à l'agriculture (Consommation non cyclique) - Performances sectorielles ZB_215749002: (https://www.zonebourse.com/cours/action/DESERT-CONTROL-215749002/secteur-finances/)
 - Desert Control : Performances sectorielles - Services d'appui ... : Comparaison sectorielle Desert Control Services d'appui à l'agriculture (Consommation non cyclique) - Performances sectorielles ZB_215749002: (https://www.zonebourse.com/cours/action/DESERT-CONTROL-215749002/secteur/)
-- Analyse & Aperçu des parts de marché de Desert Group  Similarweb : Voir les performances de Desert Group en août 2026, analyser l'état des actions et la situation financière de Desert Group, découvrir les principaux concurrents de Desert Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/desertgroup.ae/)
 - Home  Desert Control : The use of Desert Control’s Liquid Natural Clay (LNC) emerges as an essential and strategic choice to address critical challenges associated with soil degradation. (https://desertcontrol.com/)
+- Analyse & Aperçu des parts de marché de Desert Group  Similarweb : Voir les performances de Desert Group en août 2026, analyser l'état des actions et la situation financière de Desert Group, découvrir les principaux concurrents de Desert Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/desertgroup.ae/)
 
 ## Recherche web : résultats et perspectives
 
 - ANNUAL REPORT - Desert Control : Desert Control’s Annual Report for 2025 presents an integrated approach, combining financial and sustainability reporting to highlight the importance of these aspects in our business. (https://desertcontrol.com/annual-report/)
 - INVESTORS - Desert Control : We believe that Desert Control offers a distinctive proposition for investors through our commitment to revolutionizing sustainable agriculture, transforming arid lands with our innovative product, Liquid Natural Clay (LNC). (https://desertcontrol.com/investors/)
-- Desert Control AS 2026 filings — annual reports & disclosures : Jul 22, 2026 · All 83 regulatory filings released by Desert Control AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/desert-control-as/2026/)
 - Desert Control AS Investor Relations — Annual Reports ... : Desert Control AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/desert-control-as/)
+- Desert Control AS (OSL:DSRT) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Desert Control AS (OSL:DSRT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/DSRT/revenue/)

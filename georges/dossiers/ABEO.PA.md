@@ -1,6 +1,6 @@
 # Abéo SA (ABEO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,689
 - Devise : EUR
-- Capitalisation : 45,809,848
-- PER (12 mois) : 5.269231
-- PER (prévu) : 4.9970365
-- Cours / valeur comptable : 0.3624578
+- Capitalisation : 43,803,572
+- PER (12 mois) : 5.0384617
+- PER (prévu) : 4.7781878
+- Cours / valeur comptable : 0.34658375
 - Marge nette : 0.5%
 - Marge opérationnelle : 3.6%
 - ROE : 1.0%
@@ -67,14 +67,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Abéo — Wikipédia : Cette nouvelle société est chargée de la commercialisation exclusive sur le territoire de la Chine continentale des équipements sportifs et de loisirs d'Abéo, couvrant dix marques du groupe 23. (https://fr.wikipedia.org/wiki/Abéo)
-- Le Groupe - ABEOChiffres clés - ABEOA propos d'ABEO - ABEOAbéo SA (EPA:ABEO) Stock Price, Chart & NewsAbeo : chiffres cl : ABEO est un acteur de référence sur le marché professionnel des équipements destinés à la pratique des sports et des loisirs, estimé à 5 milliards d'euros dans le monde1. Sur ce marché, le Groupe est un acteur global unique : son activité principale  (https://www.abeo-bourse.com/le-groupe/en-bref.html)
-- Abéo SA (EPA:ABEO) Stock Price, Chart & News : 5 days ago · Get the latest Abéo SA (EPA:ABEO) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/epa/ABEO/)
-- A propos d'ABEO - ABEO : Ses filiales sont réparties dans cinq Divisions : Sport, Sports Urbains, SporTech, Sportainment & Escalade, Vestiaires. ABEO a toujours été animé par une vision : être un leader mondial du sport et des loisirs grâce à des sociétés expertes. (https://www.groupe-abeo.com/le-groupe/a-propos-de-nous)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Abeo : chiffre d'affaires, résultat net ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Abeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/abeo-FR0013185857-comptes.html)
+- Comptes et résultats Abeo : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Abeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/abeo-FR0013185857-comptes.html)
 - ABEO : chiffre d'affaires de 280 M€ en 2025/26, mais ... : May 13, 2026 · ABEO, un des leaders mondiaux d'équipements de sport et de loisirs, a réalisé un chiffre d'affaires de 280,0 millions d'euros, en progression de 12,6% par rapport aux 248,7 millions d'euros de 2024/25. (https://www.ideal-investisseur.fr/actions-b/abeo-chiffre-daffaires-de-280-m-en-202526-mais-croissance-organique-limitee-a-31/19133.html)
+- Abéo SA (EPA:ABEO) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Abéo SA (EPA:ABEO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ABEO/revenue/)
 - Chiffres clés - ABEO : Mar 31, 2024 · Exercice clos au 31 mars 2023. **EBITDA courant = Résultat opérationnel courant + Dotations aux amortissements. (https://www.abeo-bourse.com/le-groupe/chiffres-cles.html)
-- Abeo Sa : ABEO : chiffre d’affaires semestriel 2026/27 stable ... : Dec 8, 2026 · ABEO SA détient un portefeuille de marques partenaires des fédérations sportives et présentes sur les grands événements sportifs, dont les Jeux Olympiques. (https://www.zonebourse.com/actualite-bourse/abeo-sa-abeo-chiffre-d-affaires-semestriel-2026-27-stable-resultats-en-repli-et-mise-en-oeu-ce7850dadd89fe27)

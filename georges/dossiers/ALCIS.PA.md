@@ -1,6 +1,6 @@
 # Catering International & Services Société Anonyme (ALCIS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Catering International & Services : chiffre d'affaires et bilans : Dec 11, 2026 · Catering International & Services : société hôtelière, 31,7 M€ de chiffre d'affaires en 2025, rentable (1,27 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/catering-international-services-384621215)
-- Catering International & Services Société Anonyme : Nous avons identifié les entreprises suivantes comme étant similaires à Catering International & Services Société Anonyme car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de la croissance et d (https://fr.investing.com/pro/DB:8WG/explorer/beta)
-- Catering International Services Stock (ALCIS) - Quote ...Catering International Services: Shareholders Board Members ... : Catering International Services (CIS) specializes in food services, accommodation and logistics in hostile environments. The group prepares and distributes meals, houses its personnel and maintains its equipment, supplies sites with food products, an (https://www.marketscreener.com/quote/stock/CATERING-INTERNATIONAL-SE-5378/)
-- Catering International Services: Shareholders Board Members ... : Feb 4, 1992 · Catering International Services (CIS) specializes in food services, accommodation and logistics in hostile environments. The group prepares and distributes meals, houses its personnel and maintains its equipment, supplies sites with foo (https://www.marketscreener.com/quote/stock/CATERING-INTERNATIONAL-SE-5378/company/)
+- Catering International Services: Actionnaires Dirigeants et Profil Société  ALCIS  FR0000064446  Zonebourse : Catering International Services (CIS) est spécialisé dans les prestations de restauration, d'hôtellerie et de logistique en milieux hostiles. 
+- Catering International & Services Société Anonyme (LSE:0J6U) - Stock Analysis - Simply Wall St : January 4, 2026 - Research Catering International & Services Société Anonyme's (LSE:0J6U) fundamentals, past performance, valuation, dividends and more. 
+- Catering International Services — Wikipédia : June 17, 2026 - Catering International & Services ou CIS, est un Groupe français familial spécialisé dans la gestion de bases-vie en milieux extrêmes… 
+- Action Catering international services - Guide Bourse 2022 : …ont le même secteur d'activté sont : A novo, Acces industrie, Air marine, Akka technologies, Anovo, Aquila, Assystem, Atlantic intelligence, Bureau 
 
 ## Recherche web : résultats et perspectives
 
-- Catering International & Services Société Anonyme publie ses résultats pour l'exercice clos le 31 décembre 2025  Zonebou : April 14, 2026 - Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 489,2 millions d'euros, contre 422,8 millions d'euros un an… 
-- Données financières Catering International & Services Société Anonyme (ALCIS.PA) : Le chiffre d'affaires 2025 de la société Catering International & Services Société Anonyme est de 489.2 M (EUR), en augmentation de 15.69%. 
-- Société CATERING INTERNATIONAL & SERVICES à MARSEILLE (13008). Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extr : Performance de l'entreprise: Chiffre d'affaires 0 26192000,00 -100 % · Résultats net 0 3424000,00 -100 % · Marge brute 278490000,00 4239000,00 6470 % 
-- Catering International Services : comptes, chiffre d'affaires, résultat net et bilan : November 6, 2026 - En 2025, Catering International Services a publié un chiffre d'affaires consolidé de 489 M€, contre 423 M€ en 2024 (+15,7 %). 
+- Catering International & Services : chiffre d'affaires et bilans : Dec 11, 2026 · Catering International & Services : société hôtelière, 31,7 M€ de chiffre d'affaires en 2025, rentable (1,27 M€ de bénéfice). Bilans 2015-2025. (https://www.lescomptes.com/entreprise/catering-international-services-384621215)
+- Catering International Services : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Catering International Services : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/catering-intl-sces-FR0000064446-comptes.html)
+- Société CIS CATERING INTERNATIONAL & SERVICES : Chiffre d ... : Dans le contexte de la pandémie de Covid-19, la société Catering International & Services (« CIS » ou la « Société ») pourrait être conduite à modifier les modalités de participation à l'assemblée générale du 16 juin 2022. (https://www.pappers.fr/entreprise/cis-catering-international-services-384621215)
+- Catering International & Services Société Anonyme Reports ... : Apr 14, 2026 · Catering International & Services Société Anonyme reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 489.2 million compared to EUR 422.8 million a year ago. Net in (https://www.marketscreener.com/news/catering-international-services-societe-anonyme-reports-earnings-results-for-the-full-year-ended-d-ce7e50dfd080f525)

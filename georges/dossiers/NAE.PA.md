@@ -1,6 +1,6 @@
 # North Atlantic Energies (NAE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 1,056
 - Devise : EUR
-- Capitalisation : 964,736,192
-- Cours / valeur comptable : 1.3326824
+- Capitalisation : 967,949,824
+- Cours / valeur comptable : 1.3371216
 - Marge nette : -0.3%
 - Marge opérationnelle : 3.4%
 - ROE : -3.5%
@@ -71,11 +71,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - North Atlantic Energies (NAE) Comparaison des Concurrents ... : North Atlantic Energies (NAE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/north-atlantic-energies-NAE/concurrents)
 - North Atlantic Energies (NAE) Publicly Disclosed Competitors ... : North Atlantic Energies (NAE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NAE/competitors)
 - North Atlantic Energies (0N9V) Comparaison des Concurrents ... : North Atlantic Energies (0N9V) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0N9V/concurrents)
-- North Atlantic Energies : Comparaison sectorielle par ... : Comparaison sectorielle North Atlantic Energies Raffinage de pétrole (Energie) - Performances sectorielles NAE:EPA (https://www.zonebourse.com/cours/action/NORTH-ATLANTIC-ENERGIES-5222/secteur-notations/)
+- North Atlantic Energies : Comparaison sectorielle par ... : Comparaison sectorielle North Atlantic Energies Raffinage de pétrole (Energie) - Performances sectorielles 0N9V:LON (https://www.zonebourse.com/cours/action/NORTH-ATLANTIC-ENERGIES-4001580/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Communiqués et informations financières - Northatlantic : Vous y trouverez nos résultats financiers, nos informations réglementées, nos présentations aux analystes et nos rapports financiers annuels. Notre engagement : une communication transparente, fiable et accessible à tous. (https://northatlantic.fr/actionnaires/communiques-et-informations-financieres/)
 - North Atlantic Energies : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de North Atlantic Energies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/esso-FR0000120669-comptes.html)
-- North Atlantic Energies : Rapport annuels (Rapport Financier ... : Apr 30, 2026 · RAPPORT FINANCIER ANNUEL 2025 Ce document inclut le rapport financier annuel, le rapport sur le gouvernement d'entreprise, ainsi que l'état de durabilité de North Atlantic Energies. (https://www.zonebourse.com/actualite-bourse/north-atlantic-energies-rapport-annuels-rapport-financier-annuel-2025-ce7f58dad18bf427)
 - Chiffre d'affaires et résultat North Atlantic Energies (ex ... : Consultez les comptes détaillés de la société North Atlantic Energies (ex-Esso). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/north-atlantic-energies-ex-esso-FR0000120669,FR.html)
+- North Atlantic Energies Investor Relations — Annual Reports ... : Dec 31, 2025 · North Atlantic Energies investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/esso-saf/)

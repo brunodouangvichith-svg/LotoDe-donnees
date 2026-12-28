@@ -1,6 +1,6 @@
 # Nel ASA (NEL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 309
 - Devise : NOK
-- Capitalisation : 3,253,330,432
-- PER (prévu) : -8.061578
-- Cours / valeur comptable : 0.94551283
+- Capitalisation : 3,245,978,368
+- PER (prévu) : -8.04336
+- Cours / valeur comptable : 0.9433761
 - Marge nette : -180.6%
 - Marge opérationnelle : -86.1%
 - ROE : -32.6%
@@ -78,12 +78,12 @@ Prochaine publication de résultats : 2027-02-19
 
 - Nel ASA - Wikipedia : Nel is a global company providing solutions buzzword  for the production, storage and distribution of hydrogen from renewable energy sources. Nel is listed in the OBX Index of the Oslo Stock Exchange. As of March 2020, the largest shareholder is Clea (https://en.wikipedia.org/wiki/Nel_ASA)
 - Les marques concurrente de Nel ASA : La marque Nel ASA, fondée en 2000 (Norvège), a 10251 marques concurrentes. Nel ASA appartient à Nel ASA, cotée à la bourse de XOSL. Le code ISIN de Nel ASA (numéro mondial de société cotée) est NO0010081235. Nel ASA appartient au secteur d’activité P (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-nel-asa-40000014625-no0010081235/marques-concurrentes/)
-- Nel ASA: Prévisions et Estimations des Analystes  NEL ... : 3 days ago · Nel ASA : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la valeur Nel ASA (Bourse de... (https://www.zonebourse.com/cours/action/NEL-ASA-1413121/finances/)
-- Similar Stocks to Nel ASA  Competitors & Alternatives  Obermatt : Similar Stocks: Nel ASA Don't invest in isolation. Our peer-based algorithms show you where Nel ASA stands compared with alternatives in the same or similar industry sectors. See if there are competitors that offer better upside potential. (https://www.obermatt.com/en/stocks/nel-asa-ob-nel/similar-stocks.html)
+- Nel ASA: Actionnaires Dirigeants et Profil Société  NEL ... : 5 days ago · Nel ASA: Présentation de la société Nel ASA, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/NEL-ASA-1413121/societe/)
+- Nel ASA: Prévisions et Estimations des Analystes  NEL ... : 5 days ago · Nel ASA : Retrouvez le Compte de Résultat Prévisionnel, Bilan Prévisionnel, Flux de Trésorerie Prévisionnels et Ratios financiers prévisionnels des analystes de la valeur Nel ASA (Bourse de... (https://www.zonebourse.com/cours/action/NEL-ASA-1413121/finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Nel ASA (NEL.OL) - Aperçu financier - CompaniesMarketCap.com : L'entreprise compte 346 employés. Ces chiffres proviennent des rapports annuels et intermédiaires de Nel ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître com (https://companiesmarketcap.com/fr/nel-asa/apercu/)
-- Reports and Presentations - Nel Hydrogen : On this page you will find Nel’s quarterly reports and executive presentations, which provide a comprehensive overview of our business activities, milestones, and strategic outlook. (https://nelhydrogen.com/reports-and-presentations/)
+- Nel ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Rapports de durabilité (https://companiesmarketcap.com/fr/nel-asa/rapports-annuels/)
 - Nel ASA Chiffre d'affaires - Investing.com : Le chiffre d'affaires de Nel pour les douze derniers mois est de 935,4 millions. Consulter tendances, graphiques du Chiffre d'affaires de Nel ASA et plus. (https://fr.investing.com/pro/OB:NEL/explorer/total_rev)
-- Nel ASA (OSL:NEL) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Nel ASA (OSL:NEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NEL/financials/)
+- Nel ASA - Annual Reports - CompaniesMarketCap.com : Nel ASA is a Norwegian hydrogen technology company based in Oslo. It makes electrolysers that produce hydrogen from water and renewable electricity. It offers both alkaline and PEM systems for industrial customers and energy companies. (https://companiesmarketcap.com/nel-asa/annual-reports/)
+- Nel ASA (OSL:NEL) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Nel ASA (OSL:NEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/NEL/financials/)

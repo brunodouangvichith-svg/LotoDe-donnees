@@ -1,6 +1,6 @@
 # Groupe Partouche SA (PARP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 4,050
 - Devise : EUR
-- Capitalisation : 156,310,464
-- PER (12 mois) : 3.4501061
-- PER (prévu) : 10.8578
-- Cours / valeur comptable : 0.40680936
+- Capitalisation : 156,791,408
+- PER (12 mois) : 3.4607217
+- PER (prévu) : 10.891208
+- Cours / valeur comptable : 0.40806106
 - Marge nette : 9.7%
 - Marge opérationnelle : 5.4%
 - ROE : 12.3%
@@ -67,8 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Groupe Partouche — Wikipédia : Le groupe Partouche est un groupe de loisirs français (casinos, hôtels, restaurants, thermes) créé en 1973 par Isidore Partouche qui rejoint la France en 1962. La société est cotée à la bourse de Paris Euronext. (https://fr.wikipedia.org/wiki/Groupe_Partouche)
+- Groupe Partouche SA, PARP:PAR profile - FT.com : 15 hours ago · Groupe Partouche SA (PARP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=PARP:PAR)
+- Groupe Partouche: Actionnaires Dirigeants et Profil Société ... : 15 hours ago · - exploitation de jeux (90,2%) : jeux de table, machines à sous (4 996 machines détenues en France à fin octobre 2025), etc. Le groupe développe également une activité d'exploitation de... (https://www.zonebourse.com/cours/action/GROUPE-PARTOUCHE-21207578/societe/)
+- GROUPE PARTOUCHE  FR0012612646  Company information : 4 days ago · Groupe Partouche est le 1er exploitant de casinos français. Le CA par activité se répartit comme suit : exploitation de jeux (90,2%) : jeux de table, machines à sous (4 996 machines détenues en France à fin octobre 2025), etc. Le groupe  (https://live.euronext.com/fr/product/equities/FR0012612646-XPAR/company-information)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Finance - Groupe Partouche : Le Groupe Partouche, leader européen du secteur des casinos depuis 1973, exploite 44 casinos en France, Suisse, Belgique et Tunisie. Découvrez un groupe diversifié offrant hôtels, restaurants, centres thermaux, golfs, SPA et plages pour des expérienc (https://groupe.partouche.com/finances)
+- Archives financières : Rapports annuels - groupe.partouche.com : Retrouvez sur cette page l'ensemble des communiqués, rapports annuels et documents relatifs aux assemblées générales. Le Groupe Partouche, leader européen du secteur des casinos depuis 1973, exploite 44 casinos en France, Suisse, Belgique et Tunisie. (https://groupe.partouche.com/finances/archives/rapports-annuels)
+- Comptes et résultats Groupe Partouche : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Groupe Partouche : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/groupe-partouche-FR0012612646-comptes.html)
+- Groupe Partouche publie un chiffre d’affaires annuel 2026 de ... : Dec 8, 2026 · Au quatrième trimestre (août à octobre 2026), le chiffre d’affaires s’est établi à 120,5 millions d’euros, en hausse de +7,2 % par rapport au même trimestre de l’exercice précédent. La... (https://fr.investing.com/news/global-filings/groupe-partouche-publie-un-chiffre-daffaires-annuel-2026-de-4812-millions-deuros-93CH-3728318)

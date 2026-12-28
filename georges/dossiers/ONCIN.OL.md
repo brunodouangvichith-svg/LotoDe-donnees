@@ -1,6 +1,6 @@
 # Oncoinvent ASA (ONCIN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 42
 - Devise : NOK
-- Capitalisation : 596,907,328
-- PER (prévu) : -3.4319944
-- Cours / valeur comptable : 5.409609
+- Capitalisation : 592,004,608
+- PER (prévu) : -3.4038055
+- Cours / valeur comptable : 5.3651767
 - Marge nette : 0.0%
 - Marge opérationnelle : -721.1%
 - ROE : -228.1%
@@ -63,11 +63,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Oncoinvent ASA : Comparaison Sectorielle (Médicaments bio ... : Comparaison sectorielle Oncoinvent ASA Médicaments bio-thérapeutiques (Santé) - Performances sectorielles BRRGF: (https://www.zonebourse.com/cours/action/ONCOINVENT-ASA-120797118/secteur-consensus/)
+- Oncoinvent ASA : Performances sectorielles - Pharmacies - Autres : Comparaison sectorielle Oncoinvent ASA Pharmacies - Autres (Santé) - Performances sectorielles 7BG: (https://www.zonebourse.com/cours/action/ONCOINVENT-ASA-105958460/secteur/)
+- Oncoinvent ASA, ONCIN:OSL profile - FT.com - Financial Times : 5 days ago · Oncoinvent ASA (ONCIN:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ONCIN:OSL)
+- Oncoinvent ASA Research & Ratings  ONCIN  Barron's : 5 days ago · Oncoinvent ASA research and ratings by Barron's. View ONCIN revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/oncin/research-ratings?countrycode=no)
 
 ## Recherche web : résultats et perspectives
 
+- Oncoinvent ASA: Annual Report for 2025 : Apr 22, 2026 · The Board of Oncoinvent ASA has approved the annual accounts for 2025. The financial statements and annual report for the financial year 2025 are attached in European Single Electronic Format (ESEF) and as a PDF file. (https://www.oncoinvent.com/press-release/oncoinvent-asa-annual-report-for-2025/)
 - Oncoinvent ASA 2025 filings — annual reports & disclosures : All 63 regulatory filings released by Oncoinvent ASA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/oncoinvent-asa/2025/)
+- Oncoinvent ASA (OSL:ONCIN) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Oncoinvent ASA (OSL:ONCIN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ONCIN/revenue/)
 - Oncoinvent ASA: Annual Report for 2025- BerGenBio : The Board of Oncoinvent ASA has approved the annual accounts for 2025. The financial statements and annual report for the financial year 2025 are attached in European Single Electronic Format (ESEF) and as a PDF file. (https://www.bergenbio.com/news/63695E820C8A2DEE)
-- Oncoinvent ASA (OSL:ONCIN) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Oncoinvent ASA (OSL:ONCIN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ONCIN/revenue/)
-- Oncoinvent ASA publie ses résultats annuels pour l'exercice ... : Apr 22, 2026 · Le chiffre d'affaires s'est établi à 28,07 millions de NOK, comparativement aux 8,1 millions de NOK affichés lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/oncoinvent-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f59d9dc89f420)

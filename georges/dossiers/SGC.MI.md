@@ -1,6 +1,6 @@
 # SG Company S.p.A. (SGC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Specialty Business Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 14,477,787
-- PER (prévu) : 16.583334
-- Cours / valeur comptable : 3.6851852
+- Capitalisation : 14,041,271
+- PER (prévu) : 16.083334
+- Cours / valeur comptable : 3.574074
 - Marge nette : -2.9%
 - Marge opérationnelle : 2.9%
 - ROE : 2.0%
@@ -65,11 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SG Company S.p.A. : Comparaison Sectorielle (Publicité et ... : Comparaison sectorielle SG Company S.p.A. Publicité et marketing (Consommation cyclique) - Performances sectorielles SGC.BIT (https://www.zonebourse.com/cours/action/SG-COMPANY-S-P-A-45081146/secteur-consensus/)
+- SG Company SB SpA, SGC:MIL profile - FT.com : 5 days ago · SG Company SB SpA (SGC:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SGC:MIL)
+- SG Company S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle SG Company S.p.A. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles SGC:BIT (https://www.zonebourse.com/cours/action/SG-COMPANY-S-P-A-45081146/secteur-valorisation/)
+- SG Company S.p.A.: Shareholders Board Members Managers and ... : Oct 31, 2009 · SG Company SpA is an Italy-based holding company, which provides specific consulting services through its subsidiaries in the Live and Digital Communication for the B2B (business to business), B2C (business to consumer) and BTL (below  (https://www.marketscreener.com/quote/stock/SG-COMPANY-S-P-A-118964872/company/)
 
 ## Recherche web : résultats et perspectives
 
 - SG Company Società Benefit S.p.A  Investor relations : In questa sezione sono presenti informazioni e documenti utili agli investitori per conoscere modello di business, posizionamento sul mercato e risultati finanziari di SG Company Società Benefit S.p.A. Desideriamo fornire in totale trasparenza ai nos (https://www.sg-company.it/investor-relations)
 - SG Company Società Benefit S.p.A  Investor relations : Jan 19, 2024 · This section contains information and documents useful for investors to learn about the business model, market positioning and financial results of SG Company Società Benefit S.p.A. (https://en.sg-company.it/investor-relations)
-- SG Company S.p.A. publie ses résultats pour l'exercice clos ... : Mar 27, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 50,05 millions d'euros, contre 35,61 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/sg-company-s-p-a-publie-ses-resultats-pour-l-exercice-clos-au-31-decembre-2025-ce7e51dcd18ef421)
-- Résultats financiers - Société Générale : Retrouvez toutes les informations liées aux derniers résultats financiers du groupe Société Générale (https://investors.societegenerale.com/fr/informations-financieres-extra-financieres/resultats-publications-financieres/resultats-financiers)
+- SG Company SB SpA, SGC:MIL profile - FT.com : 5 days ago · SG Company SB SpA (SGC:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SGC:MIL)
+- Résultats entreprise SG COMPANY SB, chiffre d'affaires (CA ... : Consultez les données financières de SG COMPANY SB SGC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gSGC/)

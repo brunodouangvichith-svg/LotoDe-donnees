@@ -1,6 +1,6 @@
 # Photocure ASA (PHO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 99
 - Devise : NOK
-- Capitalisation : 1,217,644,416
-- PER (12 mois) : 24.944754
-- PER (prévu) : 430.00003
-- Cours / valeur comptable : 2.0868962
+- Capitalisation : 1,220,341,248
+- PER (12 mois) : 25.0
+- PER (prévu) : 430.9524
+- Cours / valeur comptable : 2.0915184
 - Marge nette : 7.1%
 - Marge opérationnelle : 15.0%
 - ROE : 9.1%
@@ -69,16 +69,22 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Photocure ASA (PHCUF) Stock Competitors & Similar Stocks ...Photocure ASA - Research and MarketsPhotocure ASA Peers & Ke : Photocure ASA (PHCUF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. View market research reports for Photocure ASA containing financial statements, market sh (https://seekingalpha.com/symbol/PHCUF/peers/comparison)
+- Photocure ASA - Research and Markets : View market research reports for Photocure ASA containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/photocure-asa)
+- Photocure ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Photocure ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/photocure-asa/competitors/)
+- Compare Photocure ASA (PHO) vs. Competitors - TipRanks : Find Photocure ASA Stock competitors. Compare other Stocks that are similar to PHO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:pho/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials  Photocure : Photocure strives for transparency throughout every level of our business. Here anyone interested in medical device investment, Nordic shares and investment in biotech can find information on our share prices, annual financial statements and how we a (https://photocure.com/investors-hub/investors-financials)
+- Photocure ASA: Annual Report 2024 : Apr 11, 2025 · Oslo, Norway, 11 April 2024: Photocure ASA today announces the publication of the Annual Report and integrated ESG report for 2024. The Board of Directors of Photocure ASA has approved the annual accounts for 2024. (https://photocure.com/news/photocure-asa-annual-report-2024-5030807)
+- Photocure ASA: Annual Report 2025 : Apr 27, 2026 · The Board of Directors of Photocure ASA has approved the annual accounts and remuneration report for 2025. The financial statements and annual report for the financial year 2025 are together with the ESG report and auditor's report att (https://uat.photocure.com/news/photocure-asa-annual-report-2025-5350869)
+- Photocure ASA Annual Report 2025 - Annual Report 2025… (ZIP) : Apr 27, 2026 · Photocure ASA handles the sales and distribution of Hexvix in Europe, while the marketing and promotion activities for Hexvix in Continental Europe are managed by Photocure GmbH, Photocure Srl and Photocure SAS. (https://financialfilings.com/filings/photocure-asa/annual-report/2026/37343895/)

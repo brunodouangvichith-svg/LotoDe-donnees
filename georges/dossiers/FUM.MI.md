@@ -1,6 +1,6 @@
 # Franchi Umberto Marmi S.p.A. (FUM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 66
 - Devise : EUR
-- Capitalisation : 87,016,848
-- PER (12 mois) : 14.833333
-- PER (prévu) : 11.827243
-- Cours / valeur comptable : 0.69063634
+- Capitalisation : 86,690,944
+- PER (12 mois) : 14.777778
+- PER (prévu) : 11.782947
+- Cours / valeur comptable : 0.6880497
 - Marge nette : 7.6%
 - Marge opérationnelle : 12.1%
 - ROE : 5.3%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Top Franchi Umberto Marmi Alternatives, Competitors : Explore Franchi Umberto Marmi's alternatives and competitors. Furrer Furrer specializes in marble and stone projects within the construction industry. The company offers quarrying, cut-to-size operations, and marble trading services, catering to both (https://www.cbinsights.com/company/franchi-umberto-marmi/alternatives-competitors)
-- Overview - Franchi Umberto Marmi : In recent years, the Group has followed a strategy of geographic diversification by expanding its commercial presence on international markets. Franchi Umberto Marmi markets its products in various countries including: China, USA, Mexico, United Arab (https://www.fum.it/en/investors/overview/)
-- Franchi Umberto Marmi H1 2026 Results  StoneTrades : Oct 15, 2026 · Franchi Umberto Marmi H1 2026 Results: North America Up 38.8% Franchi Umberto Marmi posted H1 2026 revenue of €37.4M and net profit of €3.4M, with North American sales rising 38.8% alongside a new Miami showroom. (https://stonetrades.com/insights/franchi-umberto-marmi-h1-2026-results)
-- Franchi Umberto Marmi S.p.A. : Comparaison sectorielle par ... : Comparaison sectorielle Franchi Umberto Marmi S.p.A. Art et artisanat (Consommation cyclique) - Performances sectorielles FUM:BIT (https://www.zonebourse.com/cours/action/FRANCHI-UMBERTO-MARMI-S-P-119081710/secteur-notations/)
+- Top Franchi Umberto Marmi Alternatives, Competitors : Franchi Umberto Marmi 's top competitors include Snaidero, Borio Mangiarotti, and Iperceramica. Snaidero specializes in kitchen design, rooted in the tradition of Italian design. The company offers kitchen furnishings that combine aesthetic appeal wi (https://www.cbinsights.com/company/franchi-umberto-marmi/alternatives-competitors)
+- Franchi Umberto Marmi - Carrara Marble since 1971 - Carrara ... : At Franchi Umberto Marmi, every piece takes shape within the Carrara District, where the whole supply chain lives in one territory. This is what we brought to Marmomac 2026. (https://www.fum.it/en/)
+- Franchi Umberto Marmi H1 2026 Results  StoneTrades : Oct 15, 2026 · Franchi Umberto Marmi, the Carrara-based marble quarrying and processing company, reported total revenues of €37.4M for the first half of 2026, representing a 5.3% decline compared with €39.5M in H1 2025. (https://stonetrades.com/insights/franchi-umberto-marmi-h1-2026-results)
+- FRANCHI UMB MARMI  IT0005335754  Company information : Nov 11, 2026 · Company profile Franchi Umberto Marmi S.p.A. is specialized in producing and marketing blocks and slabs of Carrara marble. Net sales break down by activity as follows: sale of Carrara marble slabs (64.5%); sale of Carrara marble blocks (https://live.euronext.com/en/product/equities/IT0005335754-EXGM/company-information)
 
 ## Recherche web : résultats et perspectives
 
 - FUM.IT  Franchi Umberto Marmi S.p.A. Financial Statements - WSJ : Franchi Umberto Marmi S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View FUM.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/FUM/financials)
-- Franchi Umberto Marmi Investor Relations — Annual Reports ... : Dec 31, 2025 · Franchi Umberto Marmi, established in 1971, is a leading company in the Carrara marble district specializing in the processing and international supply of high-quality natural stone. (https://financialfilings.com/companies/franchi-umberto-marmi/)
-- FRANCHI UMBERTO MARMI S.P.A. (10283160967) - Bilancio ... : FRANCHI UMBERTO MARMI S.P.A. (Carrara, MS) - Fatturato € 53,02 Mln nel 2025 (Utile € 6,19 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/franchi_umberto_marmi_spa_ms_10283160967)
-- Franchi Umberto Marmi SpA 2025 Annual Report - Free PDF : Download Franchi Umberto Marmi SpA's 2025 Annual Report PDF with structured document metadata from SustainabilityReports.com. (https://www.sustainabilityreports.com/franchi-umberto-marmi/2025/annual-financial-report-on-the-group-management)
+- Franchi Umberto Marmi H1 2026 Results  StoneTrades : Oct 15, 2026 · Franchi Umberto Marmi, the Carrara-based marble quarrying and processing company, reported total revenues of €37.4M for the first half of 2026, representing a 5.3% decline compared with €39.5M in H1 2025. (https://stonetrades.com/insights/franchi-umberto-marmi-h1-2026-results)
+- Franchi Umberto Marmi Investor Relations — Annual Reports ... : Dec 31, 2025 · Franchi Umberto Marmi investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/franchi-umberto-marmi/)
+- Franchi Umberto Marmi -Annual Report 2024 : Apr 14, 2025 · I prospetti contabili consolidati sono stati preparati sulla base delle situazioni contabili al 31 dicembre 2023, predisposte dalla capogruppo Franchi Umberto Marmi S.p.A. e dalle imprese consolidate, in base ai principi contabili adot (https://financialfilings.com/filings/franchi-umberto-marmi/annual-report/2025/77444743/)

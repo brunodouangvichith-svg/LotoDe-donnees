@@ -1,6 +1,6 @@
 # Piquadro S.p.A. (PQ.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,9 +67,9 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Analyse Piquadro S.p.A de la part de marché pour avril 2026 : Consultez les performances de Piquadro S.p.A pendant avril 2026, analysez l'état des actions Piquadro S.p.A et la situation financière, découvrez les principaux concurrents de Piquadro S.p.A, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/piquadro.com/)
+- PIQUADRO S.p.A. Competitors  Companies like PIQUADRO S.p.A. : View PIQUADRO S.p.A.'s top competitors like Briggs & Riley, DELSEY PARIS, and Fendi. (https://rocketreach.co/piquadro-spa-competitors_b5c33a1df42e0f68)
 - Piquadro SpA (PQ) Peers & Similar Stocks Comparison  ADVFN : Piquadro SpA (PQ) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/PQ/peers-comparison)
 - Piquadro SpA (0HPP) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Piquadro SpA (0HPP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HPP/concurrents)
-- PIQUADRO S.p.A. Competitors  Companies like PIQUADRO S.p.A. : View PIQUADRO S.p.A.'s top competitors like Briggs & Riley, DELSEY PARIS, and Fendi. (https://rocketreach.co/piquadro-spa-competitors_b5c33a1df42e0f68)
 
 ## Recherche web : résultats et perspectives
 

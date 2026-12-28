@@ -1,6 +1,6 @@
 # Capgemini SE (CAP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 417,610
 - Devise : EUR
-- Capitalisation : 21,188,460,544
-- PER (12 mois) : 16.507633
-- PER (prévu) : 9.295352
-- Cours / valeur comptable : 1.8804892
+- Capitalisation : 21,261,946,880
+- PER (12 mois) : 16.564884
+- PER (prévu) : 9.32759
+- Cours / valeur comptable : 1.8870112
 - Marge nette : 5.9%
 - Marge opérationnelle : 11.2%
 - ROE : 12.2%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Recherche web : secteur et parts de marché
 
-- Capgemini (CAP) Analyse et présentation de la part de marché ... : Analyse Capgemini de la part de marché pour novembre 2026 A global leader in consulting, technology services and digital transformation, we offer an array of integrated services combining technology with deep sector expertise. (https://www.similarweb.com/fr/company/capgemini.com/)
+- Capgemini (CAP) Analyse et présentation de la part de marché ... : Consultez les performances de Capgemini pendant novembre 2026, analysez l'état des actions Capgemini et la situation financière, découvrez les principaux concurrents de Capgemini, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/capgemini.com/)
+- Concurrents de capgemini.com - Top sites comme capgemini.com ... : Les 10 sites les plus performants comme capgemini.com en novembre 2026 sont classés par leur affinité avec capgemini.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/capgemini.com/competitors/)
 - Top Capgemini Competitors & Alternatives 2026 - Gartner : Learn more about the top Capgemini competitors & alternatives. Read the latest reviews and find the best Data and Analytics Service Providers (Retired) service. (https://www.gartner.com/reviews/market/business-analytics-services-worldwide/vendor/capgemini/alternatives)
-- Concurrents de capgemini.com - Top sites comme capgemini.com ... : Téléchargez-le maintenant Les 10 concurrents capgemini.com les plus visités Les 10 sites les plus performants comme capgemini.com en novembre 2026 sont classés par leur affinité avec capgemini.com en termes de trafic de mots-clés, de ciblage d'audien (https://www.similarweb.com/fr/website/capgemini.com/competitors/)
-- Meilleures alternatives et concurrents de 10 Capgemini ... - G2 : Les meilleures alternatives à Capgemini (Global) en Décembre 2026 : SHIetFlexeraetDeloitte Consulting. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/capgemini-global/competitors/alternatives)
+- Meilleures alternatives et concurrents de 10 Capgemini ... - G2 : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment Capgemini (Global) se compare à la concurrence et trouver le meille (https://www.g2.com/fr/products/capgemini-global/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 
-- Capgemini_-_2026-02-13-_-2025_Resultats_Annuels : Le résultat d'exploitation de Capgemini s'établit à 2 199 millions d'euros, soit 9,8 % du chiffre d'affaires, contre 2 356 millions d'euros et 10,7 % du chiffre d'affaires en 2024. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/02/Capgemini_-_2026-02-13-_-2025_Resultats_Annuels.pdf)
 - FY 2025 Results – Capgemini Investors FR : Feb 13, 2026 · Le résultat d’exploitation de Capgemini s’établit à 2 199 millions d’euros, soit 9,8 % du chiffre d’affaires, contre 2 356 millions d’euros et 10,7 % du chiffre d’affaires en 2024. (https://investors.capgemini.com/fr/publication/resultats-annuels-2025/)
-- Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels : Capgemini relève ses perspectives pour 2026 • Chiffre d'affaires de 12 082 millions d'euros, en hausse de +8,8 % sur un an (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/07/Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels.pdf)
-- Comptes et résultats Capgemini : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Capgemini : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/capgemini-FR0000125338-comptes.html)
+- Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels : Au cours du 1er semestre 2026, le Groupe a réalisé un chiffre d'affaires de 12 082 millions d'euros, en hausse de +8,8 % sur un an en données publiées. (https://www.capgemini.com/fr-fr/wp-content/uploads/sites/6/2026/07/Capgemini_-_2026-07-30_-_2026_Resultats_Semestriels.pdf)
+- Capgemini relève ses perspectives pour 2026 : Jul 30, 2026 · Au cours du 1 er semestre 2026, le Groupe a réalisé un chiffre d’affaires de 12 082 millions d’euros, en hausse de +8,8 % sur un an en données publiées. (https://www.capgemini.com/fr-fr/actualites/communiques-de-presse/capgemini-releve-ses-perspectives-pour-2026/)
+- Capgemini - Rapport Annuel Intégré 2025 : Porté par près de 60 ans d’expérience en innovation, Capgemini est un leader mondial de la transformation business et technologique qui s’appuie sur toute la puissance de l’intelligence artificielle. (https://reports.capgemini.com/2025/fr/)

@@ -1,6 +1,6 @@
 # Fiera Milano S.p.A. (FM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 860
 - Devise : EUR
-- Capitalisation : 526,962,368
-- PER (12 mois) : 8.021739
-- PER (prévu) : 10.949554
-- Cours / valeur comptable : 2.926249
+- Capitalisation : 531,246,592
+- PER (12 mois) : 8.086956
+- PER (prévu) : 11.038575
+- Cours / valeur comptable : 2.9500396
 - Marge nette : 14.8%
 - Marge opérationnelle : 20.8%
 - ROE : 39.5%
@@ -68,19 +68,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Fiera Milano S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Fiera Milano S.p.A. Expositions et conférences (Valeurs industrielles) - Performances sectorielles FM:BIT (https://www.zonebourse.com/cours/action/FIERA-MILANO-S-P-A-100156/secteur-valorisation/)
-- FIERA MILANO SPA (799641329) : Chiffre d'affaires, statuts ... : Jan 1, 2014 · FIERA MILANO SPA à 20149 MILAN () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/fiera-milano-spa-799641329)
+- Fiera Milano (FM) Publicly Disclosed Competitors Comparison ... : Fiera Milano (FM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/FM/competitors)
+- FIERA MILANO SPA (799641329) : Chiffre d'affaires, statuts ... : Jan 1, 2014 · Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. (https://www.pappers.fr/entreprise/fiera-milano-spa-799641329)
 - Fiera Milano S.p.A. : Comparaison Sectorielle (Expositions et ... : Comparaison sectorielle Fiera Milano S.p.A. Expositions et conférences (Valeurs industrielles) - Performances sectorielles FM3: (https://www.zonebourse.com/cours/action/FIERA-MILANO-S-P-A-131149916/secteur-consensus/)
-- Fiera Milano S.p.A.: Shareholders Board Members Managers and ... : Jan 31, 2004 · Fiera Milano SpA is an Italy-based holding company engaged in the trade shows and conferences industry. Its business activities are divided into five segments. The Italian Exhibitions segment covers the organization and hosting of exhi (https://www.marketscreener.com/quote/stock/FIERA-MILANO-S-P-A-131149916/company/)
+- Fiera Milano S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Fiera Milano S.p.A. Expositions et conférences (Valeurs industrielles) - Performances sectorielles FM:BIT (https://www.zonebourse.com/cours/action/FIERA-MILANO-S-P-A-100156/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fiera Milano Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Fiera Milano investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/fiera-milano/)
+- Fiera Milano S.p.A. publie ses résultats annuels pour l ... : Mar 14, 2026 · Fiera Milano S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/fiera-milano-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d181f42d)
+- FIERA MILANO: THE BOARD OF DIRECTORS APPROVES THE ... : The Parent Company Fiera Milano S.p.A. recorded revenues of Euro 207.3 million (Euro 232.6 million in 2023), an EBITDA of Euro 55.0 million and a net profit of Euro 13.4 million. (https://www.fieramilano.it/content/dam/fieramilano/documenti/lp-investor-relations/comunicati-finanziari/2025/12-03-2025/ENG+Comunicato+risultati+FY+2024_FINAL.pdf)
+- Fiera Milano 2026 filings — annual reports & disclosures : All 97 regulatory filings released by Fiera Milano in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fiera-milano/2026/)
