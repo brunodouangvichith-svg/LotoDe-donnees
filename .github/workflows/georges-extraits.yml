@@ -1,0 +1,39 @@
+name: Georges, extraits des sites des sociétés
+
+# Chaque dimanche soir, et lancement manuel possible. Extraits recopiés des sites, sans IA.
+on:
+  schedule:
+    - cron: "0 19 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georges-extraits
+
+jobs:
+  extraits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170  # le script s'arrête de lui-même après 150 minutes pour publier ce qu'il a fait
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r georges/requirements.txt pypdf==6.*
+      - run: python -X utf8 georges/extraits_ci.py --test
+      - run: python -X utf8 georges/extraits_ci.py
+      - name: Enregistrer les extraits
+        env: { BRANCHE: "${{ github.ref_name }}" }
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add georges/extraits_sites.json
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -q -m "Extraits des sites des sociétés"
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase origin "$BRANCHE" && git push -q origin "HEAD:$BRANCHE" && exit 0
+            sleep $((RANDOM % 12 + 3))
+          done
+          exit 1
