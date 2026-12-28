@@ -1,6 +1,6 @@
 # Jacquet Metals SA (JCQ.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,305
 - Devise : EUR
-- Capitalisation : 464,726,240
-- PER (12 mois) : 17.27612
-- PER (prévu) : 10.288889
-- Cours / valeur comptable : 0.7220385
+- Capitalisation : 469,744,896
+- PER (12 mois) : 17.462687
+- PER (prévu) : 10.4
+- Cours / valeur comptable : 0.7298359
 - Marge nette : 1.9%
 - Marge opérationnelle : 4.0%
 - ROE : 5.8%
@@ -63,22 +63,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
 - Jacquet Metals (JCQ) Comparaison des Concurrents Déclarés ... : Jacquet Metals (JCQ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/jacquet-metals-JCQ/concurrents)
-- Jacquet Metals (JCQ) Publicly Disclosed Competitors ... - ADVFN : Jacquet Metals (JCQ) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/JCQ/competitors)
-- Jacquet Metals (EPA:JCQ) Stock Price, Chart & NewsJacquet Metals SA, JCQ:PAR profile - FT.com - Financial TimesProfil -  : 2 days ago · Get the latest Jacquet Metals SA (EPA:JCQ) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · Jacquet Metals SA, formerly Jacquet Metal Service SA is a France-based company specialize (https://stockanalysis.com/quote/epa/JCQ/)
-- Jacquet Metals SA, JCQ:PAR profile - FT.com - Financial Times : 3 days ago · Jacquet Metals SA, formerly Jacquet Metal Service SA is a France-based company specialized in the distribution of special steels. The Company's main activity covers the purchase, storage and delivery of different families of products dis (https://markets.ft.com/data/equities/tearsheet/profile?s=JCQ:PAR)
+- Jacquet Metals SA, JCQ:PAR profile - FT.com - Financial Times : 15 hours ago · Jacquet Metals SA, formerly Jacquet Metal Service SA is a France-based company specialized in the distribution of special steels. The Company's main activity covers the purchase, storage and delivery of different families of products d (https://markets.ft.com/data/equities/tearsheet/profile?s=JCQ:PAR)
+- Jacquet Metals (EPA:JCQ) Stock Price, Chart & NewsJacquet Metals: Actionnaires Dirigeants et Profil Société ...Aperçu fi : 4 days ago · Get the latest Jacquet Metals SA (EPA:JCQ) stock price quote with financials, statistics, dividends, charts, historical data and more. 4 days ago · Jacquet Metals: Présentation de la société Jacquet Metals, actionnaires, dirigeants, desc (https://stockanalysis.com/quote/epa/JCQ/)
+- Jacquet Metals: Actionnaires Dirigeants et Profil Société ... : 4 days ago · Jacquet Metals: Présentation de la société Jacquet Metals, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées ... (https://www.zonebourse.com/cours/action/JACQUET-METALS-5015/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Reports - Jacquet Metals : Mar 31, 2023 · Documents de référence, rapports d'activité et rapports annuels de Jacquet Metal Service. (https://www.jacquetmetals.com/en/reports/)
-- Rapports - Jacquet Metals : Documents de référence, rapports d'activité et rapports annuels de Jacquet Metal Service. (https://www.jacquetmetals.com/rapports/)
-- Comptes et résultats Jacquet Metals : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Jacquet Metals : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/jacquet-metals-FR0000033904-comptes.html)
-- Jacquet Metals 2026 filings — annual reports & disclosures : All 46 regulatory filings released by Jacquet Metals in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/jacquet-metals/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Lifecare ASA (LIFE.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 22
 - Devise : NOK
-- Capitalisation : 123,728,768
-- PER (prévu) : -1.6911764
-- Cours / valeur comptable : 2.5
+- Capitalisation : 120,501,064
+- PER (prévu) : -1.6470588
+- Cours / valeur comptable : 2.4347825
 - Marge nette : 0.0%
 - Marge opérationnelle : -811.2%
 - ROE : -301.0%
@@ -72,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Lifecare ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/LIFECARE-ASA-177440765/secteur-valorisation/)
-- Lifecare ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Lifecare ASA (LIFE). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LIFECARE-ASA-44644729/finances-segments/)
-- Lifecare: Reports and Presentations : Reports & presentations LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
+- Lifecare ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/LIFECARE-ASA-44644729/secteur-valorisation/)
+- Lifecare ASA : Comparaison sectorielle par Notation ... : Jul 21, 2026 · Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/LIFECARE-ASA-177440765/secteur-notations/)
 - Analyse & Aperçu des parts de marché de Life Care  Similarweb : Voir les performances de Life Care en mars 2024, analyser l'état des actions et la situation financière de Life Care, découvrir les principaux concurrents de Life Care, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/lifecare.org.au/)
+- Lifecare ASA (OSL:LIFE) Stock Price, Chart & NewsLifecare ASA: Financial Data Forecasts Estimates and ...Lifecare Invest : 4 days ago · Get the latest Lifecare ASA (OSL:LIFE) stock price quote with financials, statistics, dividends, charts, historical data and more. Lifecare ASA: Forcasts, revenue, earnings, analysts expectations, ratios for Lifecare ASA Stock  LIFE  NO0 (https://stockanalysis.com/quote/osl/LIFE/)
 
 ## Recherche web : résultats et perspectives
 
 - Lifecare: Reports and Presentations : LIfecare: Interim reports and annual reports. (https://lifecare.no/investor/reports-presentations/)
 - Lifecare ASA Annual Report 2025 – Lifecare : Mar 24, 2026 · Lifecare ASA has today released its 2025 Annual Report, providing insights into Lifecare’s business strategy, key milestones, and next steps toward obtaining CE certification for its glucose sensor for use in the human market. (https://lifecare.no/mfn_news/lifecare-asa-annual-report-2025/)
 - Lifecare ASA (LFC0) Chiffre d'affaires - Investing.com : Nov 19, 2026 · Le Chiffre d'affaires de 692,493 K de Lifecare ASA se situe dans le 13,5% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives supplémentaires : (https://fr.investing.com/pro/DB:LFC0/explorer/total_rev)
-- Lifecare ASA 2026 filings — annual reports & disclosures : All 232 regulatory filings released by Lifecare ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lifecare/2026/)
+- Lifecare ASA 2026 filings: annual reports & disclosures : All 232 regulatory filings released by Lifecare ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lifecare/2026/)

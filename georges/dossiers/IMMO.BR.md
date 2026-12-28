@@ -1,6 +1,6 @@
 # Immobel SA (IMMO.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Real Estate - Development
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 168,756,288
-- PER (12 mois) : 5.789474
-- PER (prévu) : 2.433966
-- Cours / valeur comptable : 0.37629995
+- Capitalisation : 165,688,000
+- PER (12 mois) : 5.684211
+- PER (prévu) : 2.389712
+- Cours / valeur comptable : 0.36945814
 - Marge nette : 9.7%
 - Marge opérationnelle : 12.6%
 - ROE : 6.8%
@@ -62,22 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Immobel SA (IMMO.BR) Stock Price, News, Quote & History ... : Find the latest Immobel SA (IMMO.BR) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/IMMO.BR/?fr=sycsrp_catchall)
-- Résultats annuels 2024 Immobel  Immobel fait preuve de ... : Mar 6, 2025 · Avec une position de liquidité de 182 millions d'euros, contre 100 millions d'euros à la fin du mois de juin 2024, et un profil de dette bien couvert, Immobel est prêt à affronter des conditions de marché encore volatiles avec résilienc (https://www.immobelgroup.com/fr/actualites/resultats-annuels-2024-immobel)
 - Immobel SA (IMMO.BR) - Yahoo Finance : Recherchez les dernières actualités, les cotations et l’historique des capital-actions Immobel SA (IMMO.BR), ainsi que d’autres informations essentielles qui vous aideront dans vos transactions et investissements. (https://fr.finance.yahoo.com/quote/IMMO.BR/)
-- Les marchés immobiliers français Bilan 2025 et Perspectives 2026 : Jan 1, 2026 · Toutefois, la conjoncture monétaire redevenue favorable, avec une inflation modérée (+0,8 %) et une légère croissance du PIB (+0,9 % en 2025), a soutenu les décisions immobilières des entreprises, désormais attentives à l’optimisation d (https://www.knightfrank.fr/etudes/bilan-annuel/les-marches-immobiliers-francais/)
+- Immobel (BE0003599108) : cours, analyse, consensus des ... : 4 days ago · Cours de l'action Immobel (BE0003599108), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/immobel-BE0003599108.html)
+- Marché des agences immobilières en France 2026 : étude de marché : Les chiffres clés du marché des agences immobilières en France Le marché des agences immobilières en France s’inscrit dans les 24,5 milliards d’euros de chiffre d’affaires des professionnels de l’immobilier, selon la FNAIM (janvier 2025). (https://www.businesscoot.com/fr/etude/le-marche-des-agences-immobilieres-france)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports annuels  Immobel : Découvrez les résultats financiers, rapports et présentations d’Immobel, offrant une vue d’ensemble complète de nos performances. (https://www.immobelgroup.com/fr/investisseurs/rapports-annuels)
 - Comptes et résultats Immobel : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Immobel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/immobel-BE0003599108-comptes.html)
-- Immobel NV -Annual Report 2025 (FR, Mar 16, 2026) : Mar 16, 2026 · Le portefeuille d'Immobel est pleinement aligné avec cette évolution. Nos résultats financiers reflètent des progrès tangibles : Un résultat net de 48 millions d'euros, un revirement clair par rapport à la perte de 94 millions d'euros  (https://financialfilings.com/filings/immobel-nv/annual-report/2026/32959539/)
 - Immobel Annual Report 2025 - Rapport financier… (FR, Apr 1 ... : Apr 1, 2026 · Le portefeuille d'Immobel est pleinement aligné avec cette évolution. Nos résultats financiers reflètent des progrès tangibles : Un résultat net de 48 millions d'euros, un revirement clair par rapport à la perte de 94 millions d'euros e (https://financialfilings.com/filings/immobel-nv/annual-report/2026/33132814/)
+- Immobel NV -Annual Report 2025 (FR, Mar 16, 2026) : Mar 16, 2026 · Le portefeuille d'Immobel est pleinement aligné avec cette évolution. Nos résultats financiers reflètent des progrès tangibles : Un résultat net de 48 millions d'euros, un revirement clair par rapport à la perte de 94 millions d'euros  (https://financialfilings.com/filings/immobel-nv/annual-report/2026/32959539/)

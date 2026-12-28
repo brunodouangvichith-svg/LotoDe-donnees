@@ -1,6 +1,6 @@
 # SA Catana Group (ALCAT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Recreational Vehicles
 - Pays : France
 - Devise : EUR
-- Capitalisation : 41,116,276
-- PER (12 mois) : 6.5545454
-- PER (prévu) : 4.5771966
-- Cours / valeur comptable : 0.42549425
+- Capitalisation : 41,344,384
+- PER (12 mois) : 6.5909095
+- PER (prévu) : 4.6025906
+- Cours / valeur comptable : 0.42785484
 - Marge nette : 0.3%
 - Marge opérationnelle : -1.4%
 - Rendement du dividende (%) : 9.02
@@ -63,11 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Acheter des actions Catana (EPA: CATG) → Comment investir ? : Le troisième plus grand concurrent de Catana est un constructeur sud-africain, le groupe Leopard qui appartient au fond KKR et qui était auparavant le… 
+- Action Catana group - Guide bourse complet : 7. Répartition des activités de l'entreprise Catana group par pays ? 8. Catana group et son secteur d'activité : Produits de loisirs 
+- Où faut-il acheter l’action Catana ou vendre ce titre ? : August 14, 2025 - Le troisième plus grand concurrent de Catana est un constructeur sud-africain, le groupe Leopard qui appartient au fond KKR et qui était… 
+- Présentation de la société CATANA GROUP SA : actionnariat, chiffres-clés et dirigeants - EasyBourse : Catana Group est spécialisé dans la conception, la construction et la commercialisation de navires de plaisance haut de gamme. 
 
 ## Recherche web : résultats et perspectives
 
-- CATANA GROUP : RESULTATS ANNUELS 2025 2026 - Yahoo Finance : Dec 9, 2026 · Sur l'exercice 2025/2026, le chiffre d'affaires du Groupe ressort à 162,0 M€. Retraité de la cession technique et sans marge de 17,0 M€ de stocks et d'en-cours liée au déploiement du nouvel... (https://fr.finance.yahoo.com/actualites/catana-group-resultats-annuels-2025-170000617.html)
-- Catana Group 2026 filings — annual reports & disclosures : All 17 regulatory filings released by Catana Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/catana-group/2026/)
-- Comptes et résultats Catana Group : chiffre d'affaires ... : Dec 9, 2026 · Retrouvez les comptes consolidés IFRS de Catana Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/catana-group-FR0010193052-comptes.html)
-- Chiffre d'affaires et résultat Catana Group, comptes ... : Consultez les comptes détaillés de la société Catana Group. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/catana-group-FR0010193052,FR.html)
+- Catana Group : des résultats annuels proches de l'équilibre : 3 weeks ago - Le chiffre d'affaires annuel était ressorti à 145 M€ (-17 % par rapport à 2024-2025). 
+- CATANA GROUP : RESULTATS ANNUELS 2025 2026 : 3 weeks ago - Activité : une nette inflexion au second semestre confirmant l’atteinte d’un point bas · Sur l’exercice 2025/2026, le chiffre d’affaires du Groupe ressort à 162,0 M€. 
+- Communiqués de presse  CATANA GROUP : RESULTATS ANNUELS 2025 2026 : 3 weeks ago - …au second semestre confirmant l’atteinte d’un point bas · Sur l’exercice 2025/2026, le chiffre d’affaires du Groupe ressort à 162,0 M€. 
+- CATANA GROUP : RESULTATS ANNUELS 2025 2026 : 3 weeks ago - …au second semestre confirmant l’atteinte d’un point bas · Sur l’exercice 2025/2026, le chiffre d’affaires du Groupe ressort à 162,0 M€. 

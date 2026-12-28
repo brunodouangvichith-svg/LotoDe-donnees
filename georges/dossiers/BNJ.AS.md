@@ -1,6 +1,6 @@
 # Banijay Group N.V. (BNJ.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,161
 - Devise : EUR
-- Capitalisation : 3,030,164,992
-- PER (12 mois) : 15.565217
-- PER (prévu) : 4.550857
-- Cours / valeur comptable : 1.4696223
+- Capitalisation : 2,996,308,480
+- PER (12 mois) : 15.391304
+- PER (prévu) : 4.5000095
+- Cours / valeur comptable : 1.4532019
 - Marge nette : 3.3%
 - Marge opérationnelle : 13.3%
 - ROE : 14.8%
@@ -80,12 +80,12 @@ Prochaine publication de résultats : 2027-03-04
 
 - Banijay Group NV (BNJ) Publicly Disclosed Competitors ... - ADVFN : Banijay Group NV (BNJ) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BNJ/competitors)
 - Banijay Group NV (BNJ) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Banijay Group NV (BNJ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/banijay-group-nv-BNJ/concurrents)
+- Action Banijay Group N.V.  Cours BNJ Bourse Euronext ...Analyse & Aperçu des parts de marché de Banijay  SimilarwebBanij : Jan 1, 2022 · Banijay Group N.V. est un groupe mondial de divertissement combinant deux lignes d'activités complémentaires et performantes dans les segments du marché du divertissement numérique. Le CA... Voir les performances de Banijay en avril 202 (https://www.zonebourse.com/cours/action/BANIJAY-GROUP-N-V-140214435/)
 - Analyse & Aperçu des parts de marché de Banijay  Similarweb : Voir les performances de Banijay en avril 2026, analyser l'état des actions et la situation financière de Banijay, découvrir les principaux concurrents de Banijay, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/banijay.com/)
-- Banijay Competitors and Alternatives - Owler : Banijay's top competitors include ITV Studios, Fremantle and Vivendi. See the full list of Banijay alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/banijay/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial and extra financial results - Banijay Group : The financial results and extra financial reports of Banijay Group. See the annual results, half-year results, quater revenue and press release. (https://group.banijay.com/results-center/)
 - Résultats annuels 2023 - Banijay Group : Jul 3, 2024 · Download PDF PRESS RELEASE 07.03.24 Résultats annuels 2023 Who we are What we do Commitment (https://group.banijay.com/press-releases/resultats-annuels-2023/)
-- Comptes et résultats Banijay Group : chiffre d'affaires ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Banijay Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/banijay-group-NL0015000X07-comptes.html)
+- Comptes et résultats Banijay Group : chiffre d'affaires ... : 6 days ago · Retrouvez les comptes consolidés IFRS de Banijay Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/banijay-group-NL0015000X07-comptes.html)
 - Société BANIJAY GROUP N.V. : Chiffre d'affaires, statuts ... : Apr 28, 2022 · BANIJAY GROUP N.V. à () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/banijay-group-nv-913167227)

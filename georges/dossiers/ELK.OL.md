@@ -1,6 +1,6 @@
 # Elkem ASA (ELK.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 7,000
 - Devise : NOK
-- Capitalisation : 12,558,649,344
-- PER (12 mois) : 26.242422
-- PER (prévu) : 9.649025
-- Cours / valeur comptable : 0.97717845
+- Capitalisation : 12,609,405,952
+- PER (12 mois) : 26.348482
+- PER (prévu) : 9.688023
+- Cours / valeur comptable : 0.98112774
 - Marge nette : -3.7%
 - Marge opérationnelle : 3.8%
 - ROE : 2.6%
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
+- Elkem ASA (ELKEF) Stock Competitors & Similar Stocks ...Les marques concurrente de ElkemElkem ASA (PK) (ELKEF) Publicly  : Elkem ASA (ELKEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. La marque Elkem, fondée en 1904 (Norvège), a 5802 marques concurrentes. Elkem est une marque  (https://seekingalpha.com/symbol/ELKEF/peers/comparison)
 - Les marques concurrente de Elkem : La marque Elkem, fondée en 1904 (Norvège), a 5802 marques concurrentes. Elkem est une marque de la société Elkem ASA, cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est NO0010816093. Elkem appartient au secteur d’activité Produi (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-elkem-40000016674-no0010816093/marques-concurrentes/)
-- Elkem ASA (ELKEF) Stock Competitors & Similar Stocks ...Elkem ASA : Comparaison Sectorielle (Polymères avancées) par ... : Elkem ASA (ELKEF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Elkem ASA Polymères avancées (Matériaux de base) - Performances secto (https://seekingalpha.com/symbol/ELKEF/peers/comparison)
+- Elkem ASA (PK) (ELKEF) Publicly Disclosed Competitors ... - ADVFN : 4 days ago · Elkem ASA (PK) (ELKEF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/ELKEF/competitors)
 - Elkem ASA : Comparaison Sectorielle (Polymères avancées) par ... : Comparaison sectorielle Elkem ASA Polymères avancées (Matériaux de base) - Performances sectorielles 1DP:FRA (https://www.zonebourse.com/cours/action/ELKEM-ASA-42503473/secteur-consensus/)
-- Elkem ASA (PK) (ELKEF) Publicly Disclosed Competitors ... - ADVFN : Elkem ASA (PK) (ELKEF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/ELKEF/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Elkem.com : Elkem provide timely and precise information about Elkem and its operations with its shareholders, Oslo Stock Exchange and the financial markets in general. Elkem ASA is a public limited company, incorporated in accordance with Norwegian law. (https://www.elkem.com/investor/reports-and-presentations/)
 - Financial calendar - Elkem.com : Oct 29, 2026 · Financial calendar For previous financial reports and presentations from Elkem, please see here. Information about general meetings is available here. The latest webcast is available here. (https://www.elkem.com/investor/financial-calendar/)
 - Elkem - Annual Reports - CompaniesMarketCap.com : Elkem ASA is a Norwegian producer of silicon-based materials based in Oslo. It makes silicon, ferrosilicon, foundry alloys and microsilica. It also makes carbon products such as electrode paste for metal smelters. (https://companiesmarketcap.com/elkem/annual-reports/)
-- Elkem - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🧪 Chimie Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Rapports annuels Plus (https://companiesmarketcap.com/fr/elkem/rapports-annuels/)
+- Integrated annual report 2024 - magazine.elkem.com : Elkem received high scores from CDP with A- for Climate and Water, as well as A for Forest, making Elkem one of only 30 companies globally with top performance in this area. (https://magazine.elkem.com/globalassets/corporate/documents/annual-report/elkem-annual-report-2024/)

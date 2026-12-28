@@ -1,6 +1,6 @@
 # Audacia SA (ALAUD.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 50
 - Devise : EUR
-- Capitalisation : 25,736,584
-- Cours / valeur comptable : 1.2338104
+- Capitalisation : 25,523,298
+- Cours / valeur comptable : 1.2235855
 - Marge nette : -2.0%
 - Marge opérationnelle : 9.7%
 - ROE : 4.7%
@@ -64,14 +64,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Audacia SA, ALAUD:PAR profile - FT.com - Financial Times : 3 days ago · Audacia SA (ALAUD:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALAUD:PAR)
-- Compare Audacia SA (ALAUD) vs. Competitors - TipRanks : Find Audacia SA Stock competitors. Compare other Stocks that are similar to ALAUD in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:alaud/similar-stocks)
-- Audacia (EPA:ALAUD) Stock Price, Chart & NewsALAUD Stock Price (XPAR) & Analyst Rating  MorningstarAudacia (FR00140059B5 : 5 days ago · Get the latest Audacia SA (EPA:ALAUD) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · See Audacia SA (ALAUD) stock price (XPAR), Morningstar's analyst take & fair value estimate, p (https://stockanalysis.com/quote/epa/ALAUD/)
-- Audacia (FR00140059B5) : cours, analyse, consensus des ... : 2 days ago · Cette page centralise les principales données de marché et financières de Audacia : le cours de Bourse, la variation, la valorisation, le calendrier financier et les résultats publiés. (https://www.ideal-investisseur.fr/actions/audacia-FR00140059B5.html)
+- Audacia SA, ALAUD:PAR profile - FT.com - Financial Times : 5 days ago · Audacia SA (ALAUD:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALAUD:PAR)
+- Audacia SA (ALAUD.PA) Stock Price, News, Quote & History ... : Find the latest Audacia SA (ALAUD.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALAUD.PA/?fr=sycsrp_catchall)
+- Audacia : chiffre d'affaires en hausse de 32 % au S1 2026, à 8 M€ : Jul 24, 2026 · Audacia a enregistré au premier semestre 2026 un chiffre d'affaires consolidé de 8,0 M€, en hausse de 32 % sur un an. Cette progression reflète la dynamique des Fonds Thématiques, particulièrement le Capital Innovation qui décolle grâc (https://www.ideal-investisseur.fr/actions-b/audacia-chiffre-daffaires-en-hausse-de-32-au-s1-2026-a-8-m/23020.html)
+- Audacia : le groupe suisse qui construit des marques ... : Nov 12, 2026 · Fondé en 2018 en Valais par Alexandre Bonvin, Audacia s’est imposé en huit ans comme un acteur discret mais solide de l’e-commerce européen. Derrière des marques aussi diverses qu’un ... (https://www.lefigaro.fr/economie/audacia-le-groupe-suisse-qui-construit-des-marques-digitales-puissantes-20261112)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Audacia : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS d'Audacia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/audacia-FR00140059B5-comptes.html)
-- Audacia 2026 filings — annual reports & disclosures : All 22 regulatory filings released by Audacia in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/audacia/2026/)
+- Comptes et résultats Audacia : chiffre d'affaires, résultat ... : 6 days ago · Retrouvez les comptes consolidés IFRS d'Audacia : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/audacia-FR00140059B5-comptes.html)
 - Audacia : résultats annuels 2025 : Retrouvez la présentation des résultats annuels 2025 d’Audacia et accédez aux publications financières de l’exercice. (https://www.audacia.fr/ressources/video-audacia-resultats-annuels-2025/)
 - Audacia SA publie ses résultats annuels pour l'exercice clos ... : Apr 30, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 15,79 millions d'euros, contre 13,05 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/audacia-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adfd18bf420)
+- Chiffre d'affaires et résultat Audacia, comptes détaillés ... : Consultez les comptes détaillés de la société Audacia. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/audacia-FR00140059B5,FR.html)

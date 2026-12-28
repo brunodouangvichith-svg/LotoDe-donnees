@@ -1,6 +1,6 @@
 # Kaleon S.p.A. (ALKLN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 86
 - Devise : EUR
-- Capitalisation : 53,516,260
-- PER (12 mois) : 95.0
-- PER (prévu) : 19.868242
-- Cours / valeur comptable : 2.0408163
+- Capitalisation : 53,727,508
+- PER (12 mois) : 76.3
+- PER (prévu) : 19.94667
+- Cours / valeur comptable : 2.0488722
 - Marge nette : 2.6%
 - Marge opérationnelle : 5.9%
 - ROE : 3.7%
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Kaleon : secteur d’activité, comparables et performances ... : Kaleon et son secteur Voyages et loisirs : comparaison avec 17 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/ALKLNp)
+- Kaleon – Heritage Management for Cultural Assets : Kaleon pioneers an innovative approach to heritage management, enhancing the value of national and international treasures. (https://kaleon.com/)
+- KALEON  IT0005678104  Euronext exchange Live quotes : Kaleon s’implante en France et signe un accord pour l’acquisition d’Alfran, opérateur de 7 sites ... Le conseil d'administration de Kaleon exprime ses plus profondes condoléances à la suite du décès... Kaleon's Board of Directors Expresses Its Deepes (https://live.euronext.com/en/product/equities/IT0005678104-ALXP)
+- Investor Relations - Kaleon : The Kaleon investor relations area with financial reports, press releases, calendar and shareholder information. (https://kaleon.com/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
 - HIFFRE D’AFFAIRES ONSOLIDÉ 2025 DE 23,2 M€ - kaleon.com : Le chiffre d’affaires total du segment « Hospitality » au 31 décembre 2025 s’est élevé à 0,2 million d’euros, en forte hausse de 45% par rapport aux 0,1 million d’euros enregistrés sur la même période en 2024. (https://kaleon.com/wp-content/uploads/2026/02/2026.02.16-KALEON-CP-revenus-2025_FR_final-1.pdf)
+- KALEON S.P.A - lesechos-comfi.lesechos.fr : Mar 30, 2026 · Résultats annuels 2025 : Kaleon affiche une progression soutenue du chiffre d'affaires (+6,8%) et de la marge d'EBITDA ajusté. Assemblée générale ordinaire et extraordinaire convoquée le... (https://lesechos-comfi.lesechos.fr/press-release/kaleon-spa-epa-informations-privilegiees-communique-sur-comptes-resultats-kvj0W8u7ycw)
 - Kaleon - Une solide première publication – Chiffre d’affaires ... : La première publication post-IPO de Kaleon confirme une trajectoire de croissance solide, en ligne avec nos attentes, avec un chiffre d’affaires 2025 de 23,2 M€, en hausse de +6,8 % par rapport à 2024 (+9,2 % à périmètre constant). (https://kaleon.com/wp-content/uploads/2026/06/Une-solide-premiere-publication-–-Chiffre-daffaires-2025.pdf)
 - Kaleon S.p.A. : Résultats annuels 2025  Zonebourse : Mar 30, 2026 · Progression soutenue du chiffre d’affaires et amélioration de la marge d’EBITDA ajusté Chiffre d’affaires consolidé de 23,2 M€ (+6,8% en glissement annuel ; +9,2% à périmètre courant ... (https://www.zonebourse.com/actualite-bourse/kaleon-s-p-a-resultats-annuels-2025-ce7e51d9df8af720)
-- KALEON S.P.A - lesechos-comfi.lesechos.fr : Mar 30, 2026 · Résultats annuels 2025 : Kaleon affiche une progression soutenue du chiffre d'affaires (+6,8%) et de la marge d'EBITDA ajusté. Assemblée générale ordinaire et extraordinaire convoquée le... (https://lesechos-comfi.lesechos.fr/press-release/kaleon-spa-epa-informations-privilegiees-communique-sur-comptes-resultats-kvj0W8u7ycw)

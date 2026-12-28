@@ -1,6 +1,6 @@
 # Koninklijke BAM Groep nv (BAMNB.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 13,500
 - Devise : EUR
-- Capitalisation : 3,750,412,032
-- PER (12 mois) : 15.868131
-- PER (prévu) : 12.289362
-- Cours / valeur comptable : 3.82314
+- Capitalisation : 3,742,620,160
+- PER (12 mois) : 15.835164
+- PER (prévu) : 12.26383
+- Cours / valeur comptable : 3.8151972
 - Marge nette : 3.3%
 - Marge opérationnelle : 3.6%
 - ROE : 25.3%
@@ -72,11 +72,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Royal BAM Group - Wikipedia : Royal BAM Group nv (Dutch: Koninklijke BAM Groep nv) is a Dutch construction-services business with headquarters in Bunnik, Netherlands. Based on revenue it is the largest construction company in the Netherlands. (https://en.wikipedia.org/wiki/Royal_BAM_Group)
+- Koninklijke Bam Groep NV (PK) (KBAGF) Publicly Disclosed ... : Koninklijke Bam Groep NV (PK) (KBAGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/KBAGF/competitors)
+- Koninklijke BAM Groep NV, BAMNB:AEX profile - FT.com : 15 hours ago · About the company Koninklijke BAM Groep NV is a construction company based in the Netherlands. It focuses on the construction sector, and provides civil engineering, mechanical and... (https://markets.ft.com/data/equities/tearsheet/profile?s=BAMNB:AEX)
+- Koninklijke BAM Groep nv: 4 Markets, 3 Segments, 2 Routes : Sep 2, 2026 · In that part of the market, Koninklijke BAM Groep competitor comparison with BAM Groep vs Heijmans, BAM Groep vs VolkerWessels, and BAM Groep vs Dura Vermeer is shaped less by brand and more by cost, capacity, and execution. (https://valuechainanalysis.com/blogs/company-ecosystem-competition/bam)
 
 ## Recherche web : résultats et perspectives
 
 - Downloads - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/downloads)
-- Royal BAM Group : comptes, chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Royal BAM Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/bam-groep-kon-NL0000337319-comptes.html)
-- Koninklijke BAM Groep nv (AMS:BAMNB) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Koninklijke BAM Groep nv (AMS:BAMNB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/BAMNB/revenue/)
-- Home - Royal BAM Group Annual Report 2025 : Royal BAM Group Annual Report 2025 with financial results, sustainability performance, governance and strategic developments in the online report. (https://corporatereporting.bam.com/)
+- Cijfers KONINKLIJKE BAM GROEP N.V.  Uitgebreid overzicht per ... : Dec 17, 2026 · Dagelijks een update van het laatste beursnieuws en beleggingskansen in je mailbox! WPA, koerswinst, winst, omzet en ebitda plus estimates voor KONINKLIJKE BAM GROEP N.V.. (https://www.iex.nl/Aandeel-Koers/150024223/KONINKLIJKE-BAM-GROEP-NV/Kerncijfers.aspx)
+- Koninklijke BAM Groep nv (AMS:BAMNB) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Koninklijke BAM Groep nv (AMS:BAMNB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/BAMNB/revenue/)
+- AS:BAMN Financials  BAM Groep - Investing.com : Find the BAM Groep financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/bam-groep-kon-financial-summary)

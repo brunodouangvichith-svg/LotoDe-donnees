@@ -1,6 +1,6 @@
 # Flow Traders Ltd. (FLOW.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 630
 - Devise : EUR
-- Capitalisation : 1,025,092,928
-- PER (12 mois) : 7.7533336
-- PER (prévu) : 6.7160797
-- Cours / valeur comptable : 1.0563124
+- Capitalisation : 1,027,737,216
+- PER (12 mois) : 7.773333
+- PER (prévu) : 6.7334037
+- Cours / valeur comptable : 1.0590372
 - Marge nette : 16.0%
 - Marge opérationnelle : 40.9%
 - Dette / capitaux propres (%) : 472.195
@@ -61,14 +61,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Flow Traders Ltd. (FLTLF) Stock Competitors & Similar Stocks ...Flow Traders Ltd. : Performances sectorielles - Opérateu : Flow Traders Ltd. (FLTLF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Principaux concurrents ... Opérateurs financiers et du marché des matières premières  (https://seekingalpha.com/symbol/FLTLF/peers/comparison)
 - Flow Traders Ltd. : Performances sectorielles - Opérateurs ... : Principaux concurrents ... Opérateurs financiers et du marché des matières premières -Autres Bourse Actions (https://www.zonebourse.com/cours/action/FLOW-TRADERS-LTD-22852251/secteur/)
 - Flow Traders Ltd (FLOW) Publicly Disclosed Competitors ... : What companies are the main competitors of Flow Traders Ltd (FLOW)? The main competitors of Flow Traders Ltd (FLOW) are Citigroup Inc., Virtu Financial, Inc. and Markit Ltd.. (https://www.advfn.com/stock-market/EURONEXT/FLOW/competitors)
-- Flow Traders Ltd (PK) (FLTLF) Comparaison des Concurrents ... : Quelles sociétés sont les principaux concurrents de Flow Traders Ltd (PK) (FLTLF) ? Les principaux concurrents de Flow Traders Ltd (PK) (FLTLF) sont Citigroup Inc., Virtu Financial,... (https://fr.advfn.com/bourses/USOTC/FLTLF/concurrents)
+- Flow Traders Ltd.: Target Price Consensus and Analysts ... : 4 days ago · Flow Traders Ltd. analysts consensus, targets, ratings and recommendations  Euronext Amsterdam: FLOW  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/FLOW-TRADERS-LTD-22852251/consensus/)
+- Reports & Documents - Flow Traders : Mar 14, 2025 · Flow Traders 2023 Annual Report (iXBLR viewer) Flow Traders Annual Report 2023 (zip file) Flow Traders 2023 Half Year Report Flow Traders 2022 Remuneration Report (https://www.flowtraders.com/investors/reports-documents)
 
 ## Recherche web : résultats et perspectives
 
 - Reports & Documents - Flow Traders : Mar 14, 2025 · Flow Traders 2023 Annual Report (iXBLR viewer) Flow Traders Annual Report 2023 (zip file) Flow Traders 2023 Half Year Report Flow Traders 2022 Remuneration Report (https://www.flowtraders.com/investors/reports-documents)
-- Comptes et résultats Flow Traders : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Flow Traders : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/flow-traders-BMG3602E1084-comptes.html)
-- Flow Traders : résultats, chiffre d'affaires et PER : Consultez les données financières de Flow Traders (AMS FLOW, BMG3602E1084) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/flow-flow-traders/finances)
-- Flow Traders Ltd. (FLTLF) Financials - The Wall Street Journal : Dec 17, 2026 · View the latest Flow Traders Ltd. (FLTLF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/fltlf/financials/income-statement/annual)
+- Comptes et résultats Flow Traders : chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Flow Traders : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/flow-traders-BMG3602E1084-comptes.html)
+- Résultats entreprise FLOW TRADERS, chiffre d'affaires (CA) et ... : Consultez les données financières de FLOW TRADERS BMG3602E1084 After Hours : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/6rPBMG3602E1084/)
+- Résultats entreprise FLOW TRADERS, chiffre d'affaires (CA) et ... : Consultez les données financières de FLOW TRADERS FLTLF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/3kFLTLF/)

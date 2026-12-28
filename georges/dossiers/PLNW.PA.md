@@ -1,6 +1,6 @@
 # Planisware SAS (PLNW.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 708
 - Devise : EUR
-- Capitalisation : 1,816,436,992
-- PER (12 mois) : 32.407406
-- PER (prévu) : 26.722998
-- Cours / valeur comptable : 8.683427
+- Capitalisation : 1,833,736,448
+- PER (12 mois) : 32.71605
+- PER (prévu) : 26.977503
+- Cours / valeur comptable : 8.766127
 - Marge nette : 27.3%
 - Marge opérationnelle : 30.9%
 - ROE : 28.1%
@@ -72,7 +72,7 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Planisware — WikipédiaPlanisware : secteur d’activité, comparables et performances ...Planisware : Fiche financière, CA  : En 2023, Planisware compte environ 600 employés, implantés dans neuf pays, et servant environ 540 clients de divers secteurs situés dans plus de 30 pays en Europe, en Amérique du Nord et en Asie. Cette page permet de comparer la performance boursière (https://fr.wikipedia.org/wiki/Planisware)
+- Planisware — WikipédiaPlanisware : Fiche financière, CA et bilans  XerfiPlanisware SA, PLNW:PAR profile - FT.com - Finan : En 2023, Planisware compte environ 600 employés, implantés dans neuf pays, et servant environ 540 clients de divers secteurs situés dans plus de 30 pays en Europe, en Amérique du Nord et en Asie. Nov 9, 2026 · Découvrez son positionnement dans le sec (https://fr.wikipedia.org/wiki/Planisware)
 - Meilleures alternatives et concurrents de 10 Planisware ... - G2 : Selon les avis G2, Planisware Enterprise est souvent évalué aux côtés d'alternatives très bien notées qui varient selon le cas d'utilisation, le prix et les fonctionnalités. (https://www.g2.com/fr/products/planisware-planisware-enterprise/competitors/alternatives)
 - Planisware : secteur d’activité, comparables et performances ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/PLNWp)
 - Planisware : Fiche financière, CA et bilans  Xerfi : Nov 9, 2026 · Découvrez son positionnement dans le secteur 58.29A (Édition de logiciels système et de réseau) avec les études de marché Xerfi. (https://www.xerfi.com/etudes-par-entreprise/planisware_403262082)
@@ -82,4 +82,4 @@ Prochaine publication de résultats : 2027-02-24
 - Publications et Evénements  Planisware : Oct 23, 2026 · Événements à venir 24 février 2027 : Publication des résultats annuels 2026 21 avril 2027 : Publication du chiffre d'affaires du 1er trimestre 2027 23 juin 2027 : Assemblée générale des actionnaires 2027 28 juillet 2027 : Publication d (https://fr.planisware.com/investisseurs/publications-et-evenements)
 - Investor Relations - Planisware : Oct 23, 2026 · Planisware is a leading business-to-business (B2B) provider of innovative project management Software-as-a-Service (“SaaS”) solutions in the rapidly growing Project Economy. In a world that is constantly evolving, our customers need to (https://planisware.com/investors/investor-relations)
 - Relation Investisseurs - Planisware : Oct 23, 2026 · Dans un monde en constante évolution, les clients de Planisware doivent se transformer à un rythme sans précédent. Grâce aux solutions cloud de Planisware, les entreprises mobilisent leur ressources et pilotes leurs projets avec une ce (https://fr.planisware.com/investisseurs/relation-investisseurs)
-- Comptes et résultats Planisware : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Planisware : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/planisware-FR001400PFU4-comptes.html)
+- Société PLANISWARE : Chiffre d'affaires, statuts, extrait d ... : PLANISWARE à CHATILLON (92320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/planisware-403262082)

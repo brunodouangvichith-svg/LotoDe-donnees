@@ -1,6 +1,6 @@
 # Svas Biosana S.p.A. (SVS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- SVAS BIOSANA  IT0005469264  Euronext exchange Live quotesSvas Biosana S.p.A. : Comparaison sectorielle par Notation ...S : May 21, 2026 · Stock SVAS BIOSANA Common Stock IT0005469264 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news Principaux concurrents ... Equipement, fournitures et distribution médicale - Autres Bourse Action (https://live.euronext.com/en/product/equities/IT0005469264-EXGM)
 - Svas Biosana S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Equipement, fournitures et distribution médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SVAS-BIOSANA-S-P-A-130552524/secteur-notations/)
-- Svas Biosana S.p.A. Company & People  SVS  Barron's : Dec 9, 2026 · Svas Biosana S.p.A. company and executive profile by Barron's. View the latest SVS company infomation and executive bios. (https://www.barrons.com/market-data/stocks/svs/company-people?countrycode=it)
 - Homepage - Svas : SVAS Biosana is constantly committed in the research and development of innovative solutions to improve patient’s quality life, providing effective tools to the operator. Research, development, commercialisation… Incontinence aids, medical treatments (https://svas.it/en/)
+- Svas Biosana S.p.A.: Shareholders Board Members Managers and ... : Mar 27, 2012 · Svas Biosana SpA is an Italy-based company engaged in manufacturing and distribution of medical devices. The Company has two core businesses, namely industrial core and sales core. (https://www.marketscreener.com/quote/stock/SVAS-BIOSANA-S-P-A-130552524/company/)
+- SVAS BIOSANA  IT0005469264  Euronext exchange Live quotesSvas Biosana S.p.A. Company & People  SVS  Barron'sSvas Biosana : May 21, 2026 · SVAS BIOSANA Euronext Growth Milan IT0005469264 - Stock € 7.76 Last traded price Dec 9, 2026 · Svas Biosana S.p.A. company and executive profile by Barron's. View the latest SVS company infomation and executive bios. Dec 2, 2026 · Svas (https://live.euronext.com/en/product/equities/IT0005469264-EXGM)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Svas : Dec 3, 2025 · Il Documento di Ammissione riportato nella presente sezione del sito web (il “ Documento di Ammissione ”) è un Documento di Ammissione su Euronext Growth Milan, sistema multilaterale di negoziazione organizzato e gestito da Borsa Italia (https://svas.it/en/investor-relations/financialreports/)
 - Svas Biosana 2026 filings: annual reports & disclosures : All 45 regulatory filings released by Svas Biosana in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/svas-biosana/2026/)
 - Bilanci e Relazioni - Svas : Dec 3, 2025 · Il Documento di Ammissione riportato nella presente sezione del sito web (il “ Documento di Ammissione ”) è un Documento di Ammissione su Euronext Growth Milan, sistema multilaterale di negoziazione organizzato e gestito da Borsa Italia (https://svas.it/investor-relations/bilanci-e-relazioni/)
-- SVS.IT  Svas Biosana S.p.A. Financial Statements - WSJSvas Biosana Investor Relations — Annual Reports & Filings ...Résu : Svas Biosana S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View SVS.IT financial statements in full. Svas Biosana investor relations — annual reports, interim results, earnings releases and regulatory fil (https://www.wsj.com/market-data/quotes/IT/XMIL/SVS/financials)
+- SVAS BIOSANA S.P.A. (01354901215) - Bilancio, Fatturato ... : SVAS BIOSANA S.P.A. opera nella provincia di Napoli con un fatturato significativamente superiore alla media provinciale. Costituita nel 1985, la società conta 41 anni di attività. (https://www.reportaziende.it/svas_biosana_spa_na_01354901215)

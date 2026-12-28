@@ -1,6 +1,6 @@
 # Western Bulk Chartering AS (WEST.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 93
 - Devise : NOK
-- Capitalisation : 831,243,008
-- PER (12 mois) : 127.0
-- PER (prévu) : 14.205816
-- Cours / valeur comptable : 1.7946923
+- Capitalisation : 818,152,576
+- PER (12 mois) : 125.0
+- PER (prévu) : 13.982103
+- Cours / valeur comptable : 1.7664295
 - Marge nette : 0.1%
 - Marge opérationnelle : -0.3%
 - ROE : 1.9%
@@ -64,14 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Who we are - Western Bulk : Western Bulk runs a flat and decentralized structure. Our commercial teams run their own book of vessels and cargo contracts, and have responsibility for a geographical area or a vessel segment. (https://www.westernbulk.com/who-we-are/)
-- Western Bulk Chartering AS (WSSTF) Stock Competitors ...Compare Western Bulk Chartering AS (WEST) vs. CompetitorsPositio : Western Bulk Chartering AS (WSSTF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find Western Bulk Chartering AS Stock competitors. Compare other Stocks that (https://seekingalpha.com/symbol/WSSTF/peers/comparison)
-- Compare Western Bulk Chartering AS (WEST) vs. Competitors : Find Western Bulk Chartering AS Stock competitors. Compare other Stocks that are similar to WEST in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:west/similar-stocks)
-- Positioning for a profitable full year 2026 - Western Bulk : Aug 14, 2026 · Western Bulk used the first half of the year to build length and position vessels to benefit from a dry bulk market where the forward curves in H2 to date have already increased materially. (https://www.westernbulk.com/press/news/positioning-for-a-profitable-full-year-2026)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - 2025 Annual Report - westernbulk.com : Our goal is clear: to build Western Bulk into the most respected and consistently profitable dry bulk operator in the market — defined by discipline, durability and progression. (https://www.westernbulk.com/files/reports/westernbulk-annual-report-2025.pdf)
 - Western Bulk Chartering AS 2026 filings — annual reports ... : All 26 regulatory filings released by Western Bulk Chartering AS in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/western-bulk-chartering-as/2026/)
 - Investor relations - Western Bulk : Western Bulk is listed on Euronext Growth Oslo as of September 20th 2021. The Kistefos Group is the largest shareholder controlling about 70% of the shares. (https://www.westernbulk.com/investor-relations)
-- Western Bulk Chartering AS Investor Relations — Annual ... : Dec 31, 2025 · Western Bulk Chartering AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/western-bulk-chartering-as/)
+- Western Bulk Chartering AS Annual Report 2025 : Mar 11, 2026 · We are closely monitoring developments, strengthening coordination between chartering and operations, and carefully managing bunker exposure and trading decisions in affected areas. To date, the situation has not had a material negativ (https://financialfilings.com/filings/western-bulk-chartering-as/annual-report/2026/32930850/)

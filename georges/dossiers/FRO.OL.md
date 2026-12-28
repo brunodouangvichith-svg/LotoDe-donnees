@@ -1,6 +1,6 @@
 # Frontline plc (FRO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Cyprus
 - Effectif : 85
 - Devise : NOK
-- PER (12 mois) : 5.4594474
-- PER (prévu) : 6.4552255
-- Cours / valeur comptable : 3.8816507
+- PER (12 mois) : 5.546385
+- PER (prévu) : 6.5580196
+- Cours / valeur comptable : 3.9434628
 - Marge nette : 65.2%
 - Marge opérationnelle : 55.9%
 - ROE : 77.9%
@@ -77,14 +77,11 @@ Prochaine publication de résultats : 2027-02-26
 
 ## Recherche web : secteur et parts de marché
 
-- Frontline Plc Market share relative to its competitors, as of ... : Sep 30, 2026 · Market share of Frontline Plc relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relati (https://csimarket.com/stocks/competitionSEG2.php?code=FRO)
-- Frontline plc (FRO) Stock Competitors & Similar Stocks ...Frontline Plc Competitors: Market Share & Financial ...Frontli : Frontline plc (FRO) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Dec 19, 2026 · Frontline Plc's Competitiveness A competitive positioning analysis and finan (https://seekingalpha.com/symbol/FRO/peers/comparison)
-- Frontline Plc Competitors: Market Share & Financial ... : Dec 19, 2026 · Frontline Plc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Frontline Plc (FRO) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, pl (https://csimarket.com/stocks/FRO-Competitors)
-- Frontline Plc (FRO) Publicly Disclosed Competitors Comparison ... : 1 day ago · Frontline Plc (FRO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/NYSE/FRO/competitors)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations - Frontline : Jul 12, 2026 · Our ambition is to make Frontline the natural choice for institutional investors who want to invest in the large tanker market. (https://www.frontlineplc.cy/investor-relations/)
-- Frontline PLC (FRO) Financials - The Wall Street Journal : 4 days ago · View the latest Frontline PLC (FRO) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/fro/financials/income-statement/annual)
+- Frontline (FRO) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Frontline (FRO) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/fro/financials/)
 - Frontline plc publie ses résultats financiers pour l'exercice ... : Feb 27, 2026 · Frontline plc a publié ses résultats financiers pour l'ensemble de l'année 2025, close au 31 décembre. Sur l'exercice, la société a enregistré un chiffre d'affaires de 1 965,1 millions... (https://www.zonebourse.com/actualite-bourse/frontline-plc-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdfdb8cf022)
-- Frontline Plc (HF6) Chiffre d'affaires - Investing.com : May 25, 2025 · La performance de Frontline en termes de chiffre d'affaires a baissé en 2021 (658,4 millions, -34,1%) et a augmenté en 2020 (999,7 millions, +17,2%), 2022 (1,336 milliards, +102,9%), 2023... (https://fr.investing.com/pro/XFRA:HF6/explorer/total_rev)
+- Frontline Plc Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Frontline Plc investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/frontline-plc/)

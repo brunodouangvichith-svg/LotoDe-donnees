@@ -1,6 +1,6 @@
 # Akastor ASA (AKAST.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 9
 - Devise : NOK
-- Capitalisation : 2,908,160,256
-- PER (12 mois) : 66.625
-- PER (prévu) : -30.457144
-- Cours / valeur comptable : 0.5446
+- Capitalisation : 2,951,809,792
+- PER (12 mois) : 67.625
+- PER (prévu) : -30.914286
+- Cours / valeur comptable : 0.5527741
 - Marge nette : 15.7%
 - Marge opérationnelle : 35.9%
 - ROE : 0.9%
@@ -74,14 +74,14 @@ Prochaine publication de résultats : 2027-03-16
 
 ## Recherche web : secteur et parts de marché
 
-- Akastor ASA  Oil-Services Investment Company : Akastor provides exposure to a focused portfolio of industrial businesses and investments, primarily within oil services and related offshore markets. The portfolio combines established businesses with opportunities where active ownership and strateg (https://www.akastor.com/)
 - Akastor ASA ASA (PK) (AKKVF) Comparaison des Concurrents ... : Sep 19, 2026 · Akastor ASA ASA (PK) (AKKVF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/AKKVF/concurrents)
-- Akastor ASAInvestment Portfolio & Deal History  AkastorAkastor ASA, 0IPT:LSE profile - FT.com - Financial TimesAkastor A : Find company research, competitor information, contact details & financial data for Akastor ASA of LYSAKER, AKERSHUS. Get the latest business insights from Dun & Bradstreet. Reports, key figures and financial calendar. See Akastor's current industria (https://www.dnb.com/business-directory/company-profiles.akastor_asa.d31b05184bfc90dacd4372ccfdf9fd63.html)
-- Investment Portfolio & Deal History  Akastor : Reports, key figures and financial calendar. See Akastor's current industrial holdings and its track record of realizations, from Fjords Processing to HMH's Nasdaq listing. (https://www.akastor.com/investments)
+- Akastor ASAAkastor ASA, AKASTo:STO profile - FT.com - Financial TimesAkastor ASA - Company Profile and News - Bloomberg  : Find company research, competitor information, contact details & financial data for Akastor ASA of LYSAKER, AKERSHUS. Get the latest business insights from Dun & Bradstreet. Nov 23, 2026 · Akastor ASA (AKASTo:STO) company profile with history, revenu (https://www.dnb.com/business-directory/company-profiles.akastor_asa.d31b05184bfc90dacd4372ccfdf9fd63.html)
+- Akastor ASA, AKASTo:STO profile - FT.com - Financial Times : Nov 23, 2026 · Akastor ASA (AKASTo:STO) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AKASTo:STO)
+- Akastor ASA - Company Profile and News - Bloomberg MarketsProfil de l'entreprise Akastor ASA (AKAST) - Investing.comAkas : Feb 5, 2004 · The Company invests in a portfolio of companies in the oilfield services sector, providing engineering services, technologies, product solutions and field-life solutions for the oil and gas... Cette page affiche le profil détaillé de Ak (https://www.bloomberg.com/profile/company/AKAST:NO)
 
 ## Recherche web : résultats et perspectives
 
-- Report Archive  Akastor ASA : Reports, key figures and financial calendar. Browse Akastor's historical annual and quarterly reports, presentations and webcasts, alongside the company's current financial calendar. (https://www.akastor.com/report-archive)
-- Akastor ASA: Annual Report 2025 : Mar 20, 2026 · Reports, key figures and financial calendar. Akastor ASA: Annual Report 2025. Press release from Akastor ASA, the oil-services investment company listed on Oslo Børs (AKAST). (https://www.akastor.com/pressreleases/akastor-asa-annual-report-2025)
-- Akastor Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Akastor is a Norwegian oil-services investment company with a portfolio of industrial and financial holdings rather than one consolidated operating business. Investor relations documents and filings, free to read, in your AI assistant  (https://financialfilings.com/companies/akastor/)
-- Akastor ASA - Annual Reports - CompaniesMarketCap.com : Akastor ASA Annual Reports from 2014 to 2025 (https://companiesmarketcap.com/akastor-asa/annual-reports/)
+- Bénéfices et revenus Akastor ASA - OSL:AKAST - TradingView : Le chiffre d'affaires pour la même période a atteint 35,00 M NOK, malgré une estimation de 32,56 M NOK. 
+- Akastor (OTCPK:AKKV.F) - Earnings & Revenue Performance - Simply Wall St : Revenues have been declining at an average rate of 8.2% per year. Akastor's return on equity is 2.9%, and it has net margins of 24.1%. 
+- Akastor (OTCPK:AKKV.F) Stock Forecast & Analyst Predictions - Simply Wall St : Akastor's revenue and earnings are forecast to decline at 56.6% and 86% per annum respectively while EPS is expected to decline by 86% per… 
+- Akastor T3 2026 : dividende et valeur des actifs au cœur des priorités Par Investing.com : November 11, 2026 - …de 16 millions NOK pour un chiffre d’affaires de 34 millions NOK, tandis que sa valeur nette d’inventaire a reculé à 4,3… 

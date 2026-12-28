@@ -1,6 +1,6 @@
 # TomTom N.V. (TOM2.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 3,300
 - Devise : EUR
-- Capitalisation : 438,311,104
-- PER (12 mois) : 14.725
-- PER (prévu) : 12.4
-- Cours / valeur comptable : 2.793676
+- Capitalisation : 442,776,064
+- PER (12 mois) : 14.875
+- PER (prévu) : 12.526316
+- Cours / valeur comptable : 2.8221343
 - Marge nette : 5.9%
 - Marge opérationnelle : 11.7%
 - ROE : 21.2%
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de TomTom  Similarweb : Voir les performances de TomTom en mai 2026, analyser l'état des actions et la situation financière de TomTom, découvrir les principaux concurrents de TomTom, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tomtom.com/)
 - Tomtom NV (TOM2) Comparaison des Concurrents Déclarés ... : Tomtom NV (TOM2) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/tomtom-nv-TOM2/concurrents)
 - Tomtom NV (TOM2) Publicly Disclosed Competitors Comparison ... : Tomtom NV (TOM2) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/TOM2/competitors)
-- TomTom NV Peers & Key Competitors - GlobalData : Discover information and data insights on TomTom NV key competitors and market peers. (https://www.globaldata.com/company-profile/tomtom-nv/competitors/)
+- Analyse & Aperçu des parts de marché de TomTom  Similarweb : Voir les performances de TomTom en mai 2026, analyser l'état des actions et la situation financière de TomTom, découvrir les principaux concurrents de TomTom, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tomtom.com/)
+- TomTom N.V. (TMOAF) Stock Competitors & Similar Stocks ... : TomTom N.V. (TMOAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/TMOAF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats TomTom : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de TomTom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/tomtom-NL0013332471-comptes.html)
 - Investors - TomTom : Apr 16, 2026 · TomTom partners with Stadia Maps to support open-source location platforms 25 Nov 2026 (https://corporate.tomtom.com/investors/overview/)
 - Chiffre d'affaires et résultat TOMTOM, comptes détaillés ... : Consultez les comptes détaillés de la société TOMTOM. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/tomtom-NL0013332471,NL.html)
-- TomTom N.V. publie ses résultats financiers pour l'année ... : Feb 4, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 554,69 millions EUR contre 574,38 millions EUR l'année précédente. (https://www.zonebourse.com/actualite-bourse/tomtom-n-v-publie-ses-resultats-financiers-pour-l-annee-complete-close-au-31-decembre-2025-ce7e5adadf81ff26)
+- TomTom NV Investor Relations: Annual Reports & Filings ... : Dec 31, 2024 · TomTom NV investor relations: annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/tomtom-nv/)

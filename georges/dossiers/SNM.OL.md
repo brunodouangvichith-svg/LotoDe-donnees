@@ -1,6 +1,6 @@
 # ShaMaran Petroleum Ltd. (SNM.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Oil & Gas E&P
 - Pays : Bermuda
 - Devise : NOK
-- Capitalisation : 4,360,131,584
-- PER (12 mois) : 3.871795
-- PER (prévu) : 2.611992
-- Cours / valeur comptable : 1.3778814
+- Capitalisation : 4,430,586,880
+- PER (12 mois) : 3.934359
+- PER (prévu) : 2.654199
+- Cours / valeur comptable : 1.4001466
 - Marge nette : 57.3%
 - Marge opérationnelle : 63.7%
 - ROE : 39.4%
@@ -71,14 +71,11 @@ Prochaine publication de résultats : 2027-03-08
 
 ## Recherche web : secteur et parts de marché
 
-- ShaMaran Petroleum - Wikipedia : ShaMaran has non-operated working interests in two adjacent oil blocks in Kurdistan. The Company has a 50 percent working interest (66.67 percent paying interest) in the Atrush Block production sharing contract. The Atrush field was first discovered  (https://en.wikipedia.org/wiki/ShaMaran_Petroleum)
-- ShaMaran Petroleum Ltd. : Comparaison Sectorielle (Pétrole et ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SHAMARAN-PETROLEUM-LTD-210999093/secteur-consensus/)
-- Home  ShaMaran Petroleum Ltd. : ShaMaran is an independent oil and gas company with non-operated stakes in several fields in Iraq. The Company indirectly holds a 50% working interest in the Atrush Block and an 18% working interest in the Sarsang Block, both in the Kurdistan Region  (https://shamaranpetroleum.com/)
-- ShaMaran Petroleum Ltd. : Comparaison sectorielle par ... : Sep 22, 2026 · Comparaison sectorielle ShaMaran Petroleum Ltd. Pétrole et gaz - exploration / production - Autres (Energie) - Performances sectorielles S36:FRA (https://www.zonebourse.com/cours/action/SHAMARAN-PETROLEUM-LTD-210999093/secteur-notations/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports  ShaMaran Petroleum Ltd. : ShaMaran Petroleum Ltd. is a Canadian independent oil and gas exploration and production company with assets in the Kurdistan region of Iraq. (https://shamaranpetroleum.com/investors/financial-reports-other-filings/financial-reports/)
 - Annual Report - shamaranpetroleum.com : INTRODUCTION Management’s discussion and analysis (“MD&A”) of the financial and operating results of ShaMaran Petroleum Corp. (together with its subsidiaries, “ShaMaran” or the “Company”) is prepared with an effective date of March 4, 2026, and is in (https://shamaranpetroleum.com/site/assets/files/5601/2025_annual_report_final.pdf)
 - ShaMaran Petroleum Corp. 2026 filings — annual reports ... : All 112 regulatory filings released by ShaMaran Petroleum Corp. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/shamaran-petroleum-corp/2026/)
-- ShaMaran Petroleum (OSL:SNM) Financials Overview : Dec 11, 2026 · Financials overview for ShaMaran Petroleum (OSL:SNM) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/SNM/financials/)
+- ShaMaran Petroleum Corp. Annual Report 2025 (Mar 4, 2026) : Mar 4, 2026 · In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the financial position of ShaMaran Petroleum Corp. and its subsidiaries (together, the Company) as at December 31, 2025 and 202 (https://financialfilings.com/filings/shamaran-petroleum-corp/annual-report/2026/75111851/)

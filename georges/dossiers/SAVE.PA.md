@@ -1,6 +1,6 @@
 # Savencia SA (SAVE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 22,680
 - Devise : EUR
-- Capitalisation : 673,390,272
-- PER (12 mois) : 9.141856
-- PER (prévu) : 4.1593623
-- Cours / valeur comptable : 0.3571575
+- Capitalisation : 691,450,496
+- PER (12 mois) : 9.38704
+- PER (prévu) : 4.270916
+- Cours / valeur comptable : 0.36673644
 - Marge nette : 1.0%
 - Marge opérationnelle : 2.8%
 - ROE : 4.3%
@@ -67,10 +67,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- Savencia Fromage & Dairy - Wikipedia : In December 2025, it was announced Savencia had signed an agreement to acquire Quatá Alimentos, a Brazilian cheese and dairy products manufacturer. The transaction is subject to approval by Brazil’s antitrust authority, after which Quatá is expected  (https://en.wikipedia.org/wiki/Savencia_Fromage_&_Dairy)
 - Groupe Savencia — Wikipédia : SAVENCIA (anciennement groupe Soparind Bongrain 1) est un groupe industriel agroalimentaire français structuré autour de trois métiers complémentaires : Retail, Food Service et Ingrédients & Solutions Nutritionnelles. SAVENCIA regroupe deux filières  (https://fr.wikipedia.org/wiki/Groupe_Savencia)
 - Analyse Savencia SA de la part de marché pour octobre 2026 : Voir les performances de Savencia SA en octobre 2026, analyser l'état des actions et la situation financière de Savencia SA, découvrir les principaux concurrents de Savencia SA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/savencia-fromagedairy.com/)
-- Savencia SA (SAVE) Publicly Disclosed Competitors ... - ADVFN : Savencia SA (SAVE) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/SAVE/competitors)
-- Chiffres clés  SAVENCIA : Les Autres Produits Laitiers représentent 45,8 % du chiffre d’affaires consolidé, en baisse de -4,3 %, dont une croissance organique de +3,8 %. Cette progression s’explique par une dynamique positive sur les marchés internationaux et le développement (https://savencia.com/informations-financieres/chiffres-cles/)
+- Savencia SA Peers & Key Competitors - GlobalData : Discover information and data insights on Savencia SA key competitors and market peers. (https://www.globaldata.com/company-profile/savencia-sa/competitors/)
 
 ## Recherche web : résultats et perspectives
 

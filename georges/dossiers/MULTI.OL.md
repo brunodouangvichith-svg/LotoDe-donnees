@@ -1,6 +1,6 @@
 # Multiconsult ASA (MULTI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 4,078
 - Devise : NOK
-- Capitalisation : 3,650,764,544
-- PER (12 mois) : 16.959799
-- PER (prévu) : 10.989011
-- Cours / valeur comptable : 3.0994582
+- Capitalisation : 3,666,990,336
+- PER (12 mois) : 17.035177
+- PER (prévu) : 11.037851
+- Cours / valeur comptable : 3.1132338
 - Marge nette : 3.7%
 - Marge opérationnelle : 5.9%
 - ROE : 18.4%
@@ -79,13 +79,10 @@ Prochaine publication de résultats : 2027-02-09
 ## Recherche web : secteur et parts de marché
 
 - Multiconsult ASA (0R8N) Publicly Disclosed Competitors ... : Multiconsult ASA (0R8N) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0R8N/competitors)
+- Multiconsult ASA (OSL:MULTI) Statistics & Valuation MetricsMulticonsult ASA : Comparaison sectorielle par Notation ...Mu : Apr 17, 2026 · Detailed statistics for Multiconsult ASA (OSL:MULTI) stock, including valuation metrics, financial numbers, share information and more. Comparaison sectorielle Multiconsult ASA Construction et ingénierie - Autres (Valeurs industrielles (https://stockanalysis.com/quote/osl/MULTI/statistics/)
 - Multiconsult ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Multiconsult ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles MULTI: (https://www.zonebourse.com/cours/action/MULTICONSULT-ASA-22252926/secteur-notations/)
-- Multiconsult ASA, MULTI:OSL profile - FT.com : 3 days ago · Multiconsult ASA is a Norway-based specialist in engineering design, consultancy and architecture services. Its business concept is to deliver multidisciplinary consultancy, creating value for... (https://markets.ft.com/data/equities/tearsheet/profile?s=MULTI:OSL)
-- Compare Multiconsult ASA (MULTI) vs. Competitors - TipRanks : Find Multiconsult ASA Stock competitors. Compare other Stocks that are similar to MULTI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:multi/similar-stocks)
+- Multiconsult ASA, MULTI:OSL profile - FT.com : 5 days ago · Multiconsult ASA is a Norway-based specialist in engineering design, consultancy and architecture services. Its business concept is to deliver multidisciplinary consultancy, creating value for... (https://markets.ft.com/data/equities/tearsheet/profile?s=MULTI:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Multiconsult Annual Report 2025 : Mar 17, 2026 · Multiconsult ASA (Oslo: MULTI) has published its annual report for 2025 today. The company publishes the annual report in European Single Electronic Format (ESEF) and as an interactive PDF, both available as attachments to this release (https://www.multiconsultgroup.com/investor-relations/news/news-item/2026/march/multiconsult-annual-report-2025/)
-- Multiconsult ASA (OSL:MULTI) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Multiconsult ASA (OSL:MULTI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/MULTI/revenue/)
-- Annual Report - multiconsult.no : Multiconsult’s attractive recruitment position in Norway was once again confirmed by the annual Universum survey among engineering students and professionals. Multiconsult Norge AS was ranked as the fifth most attractive employer among students and e (https://www.multiconsult.no/globalassets/group/reports-annual/multiconsult---annual-report-2024_f41-web.pdf)
-- Multiconsult ASA Financial Summary  Norway  Key Ratios ... : Key financial ratios and metrics for Multiconsult ASA, a Norway-based company. This page shows P/E ratio, price-to-book, revenue, net income, margins, return on equity, and other fundamental indicators sourced from ESEF (European Single Electronic Fo (https://atlantisdatasolutions.com/europe/multiconsult-asa/summary)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

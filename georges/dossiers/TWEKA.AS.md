@@ -1,6 +1,6 @@
 # TKH Group N.V. (TWEKA.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 6,151
 - Devise : EUR
-- Capitalisation : 1,911,241,984
-- PER (12 mois) : 14.699386
-- PER (prévu) : 12.8403
-- Cours / valeur comptable : 2.1231723
+- Capitalisation : 1,936,684,416
+- PER (12 mois) : 15.115265
+- PER (prévu) : 13.001072
+- Cours / valeur comptable : 2.1497564
 - Marge nette : 6.9%
 - Marge opérationnelle : 7.7%
 - ROE : 15.0%
@@ -65,18 +65,15 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Prysmian to buy TKH Group’s optical fiber business for 225 million euros
+- 2026-12-27 · Simply Wall St. · What TKH Group (ENXTAM:TWEKA) Doubters Got Wrong
 - 2026-11-22 · Simply Wall St. · What TKH Group Shareholders Got Right
 - 2026-10-18 · Simply Wall St. · Is TKH Group (ENXTAM:TWEKA) Trading At A Discount To Cash Flow?
 - 2026-05-12 · Simply Wall St. · TKH Group N.V. (AMS:TWEKA) Is About To Go Ex-Dividend, And It Pays A 2.9% Yield
-- 2026-04-10 · Simply Wall St. · 3 European Dividend Stocks To Consider With At Least 3% Yield
-- 2026-03-07 · GuruFocus.com · TKH Group NV (FRA:TWSA) Q4 2025 Earnings Call Highlights: Strong EBITA and Strategic Growth ...
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de TKH Group  Similarweb : Voir les performances de TKH Group en juin 2026, analyser l'état des actions et la situation financière de TKH Group, découvrir les principaux concurrents de TKH Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tkhgroup.com/)
-- TKH Group NV (TWEKA) Comparaison des Concurrents Déclarés ... : TKH Group NV (TWEKA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/tkh-group-nv-TWEKA/concurrents)
-- TKH Group NV Peers & Key Competitors - GlobalData : Discover information and data insights on TKH Group NV's key competitors and market peers. (https://www.globaldata.com/company-profile/tkh-group-nv/competitors/)
-- TKH Group N.V.: Valuation Ratios, Analysts' Forecasts ... : Nov 10, 2026 · Find analyst estimates regarding the valuation of TKH Group N.V.. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/TKH-GROUP-N-V-6445/valuation/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

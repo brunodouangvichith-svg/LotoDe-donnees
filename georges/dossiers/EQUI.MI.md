@@ -1,6 +1,6 @@
 # Equita Group S.p.A. (EQUI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 209
 - Devise : EUR
-- Capitalisation : 379,883,136
-- PER (12 mois) : 13.25532
-- PER (prévu) : 12.863928
-- Cours / valeur comptable : 2.5501432
+- Capitalisation : 378,053,824
+- PER (12 mois) : 13.191489
+- PER (prévu) : 12.801982
+- Cours / valeur comptable : 2.537863
 - Marge nette : 19.7%
 - Marge opérationnelle : 27.2%
 - ROE : 20.4%
@@ -66,9 +66,9 @@ Ratios calculés :
 
 - Equita Group SpA (EQUI) Publicly Disclosed Competitors ... : Equita Group SpA (EQUI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/EQUI/competitors)
 - Equita Group S.p.A. : Comparaison Sectorielle (Services de ... : Principaux concurrents ... Services de banque d'investissement et de courtage - Autres Bourse Actions (https://www.zonebourse.com/cours/action/EQUITA-GROUP-S-P-A-111967645/secteur-consensus/)
-- Equita Group SpA, EQUI:MIL profile - FT.com - Financial Times : 3 days ago · Equita Group SpA (EQUI:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EQUI:MIL)
-- Equita Group SpA (0DEY) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Equita Group SpA (0DEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0DEY/concurrents)
+- Investor Relations - EQUITA : EQUITA is the leading independent investment bank in Italy and the go-to partner for investors, listed companies, corporates and financial institutions. Over the years the Group has diversified significantly its revenue stream by growing in all areas (https://www.equita.eu/en/investor.html)
+- Equita Group SpA, EQUI:MIL profile - FT.com - Financial Times : 5 days ago · Equita Group SpA (EQUI:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EQUI:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Biotalys NV (BTLS.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 37
 - Devise : EUR
-- Capitalisation : 76,808,712
-- PER (prévu) : -5.8275867
-- Cours / valeur comptable : 4.4356956
+- Capitalisation : 81,808,088
+- PER (prévu) : -6.206897
+- Cours / valeur comptable : 4.724409
 - Marge nette : 0.0%
 - Marge opérationnelle : -5606.0%
 - ROE : -96.4%
@@ -60,7 +60,10 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- BIOTALYS Cours Action BTLS, Cotation Bourse Euronext ... : Le cours de l'action BIOTALYS BTLS sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-BTLS/)
+- Biotalys NV (EBR:BTLS) Stock Price, Chart & NewsInvestors - BiotalysBiotalys NV, BTLS:BRU profile - FT.com - Financial T : 1 hour ago · Get the latest Biotalys NV (EBR:BTLS) stock price quote with financials, statistics, dividends, charts, historical data and more. 6 days ago · Investors Biotalys is an agricultural technology company focused on transforming crop protecti (https://stockanalysis.com/quote/ebr/BTLS/)
+- Investors - Biotalys : 6 days ago · Investors Biotalys is an agricultural technology company focused on transforming crop protection with protein-based biocontrol solutions for a more sustainable and safer food supply across the whole value chain, from soil to plate (https://biotalys.com/investors)
+- Biotalys NV, BTLS:BRU profile - FT.com - Financial Times : 6 days ago · Biotalys enables biocontrol solutions to combat a wide range of plant pests and diseases. The company has developed a product pipeline targeting major pests and diseases, known as EvocaTM. In... (https://markets.ft.com/data/equities/tearsheet/profile?s=BTLS:BRU)
 
 ## Recherche web : résultats et perspectives
 

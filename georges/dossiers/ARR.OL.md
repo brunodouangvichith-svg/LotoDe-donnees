@@ -1,6 +1,6 @@
 # Arribatec Group ASA (ARR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 237
 - Devise : NOK
-- Capitalisation : 399,290,592
-- PER (12 mois) : 15.099999
-- PER (prévu) : 8.388888
-- Cours / valeur comptable : 1.6685083
+- Capitalisation : 391,357,664
+- PER (12 mois) : 14.8
+- PER (prévu) : 8.222222
+- Cours / valeur comptable : 1.6353592
 - Marge nette : 4.6%
 - Marge opérationnelle : 6.4%
 - ROE : 10.1%
@@ -74,13 +74,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Investor relations for Arribatec Group ASA : Dec 2, 2026 · Investor relations Here we will share information with all our investors and capital markets. Arribatec Group ASA presents financial data through quarterly and annual reports and presentations. (https://www.arribatec.com/investors/)
-- Arribatec Group ASA, ARR:OSL profile - FT.com : 3 days ago · Arribatec Group ASA (ARR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARR:OSL)
 - Arribatec Group ASA : Comparaison Sectorielle (Services d ... : Comparaison sectorielle Arribatec Group ASA Services d'assistances aux entreprises (Valeurs industrielles) - Performances sectorielles HIDDN: (https://www.zonebourse.com/cours/action/ARRIBATEC-GROUP-ASA-1413066/secteur-consensus/)
-- ARRIBATEC GROUP  NO0012861667  Euronext exchange Live quotes : Stock ARRIBATEC GROUP ASA NO0012861667 XOSL Oslo Børs Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NO0012861667-XOSL)
+- Arribatec Group ASA, ARR:OSL profile - FT.com : 5 days ago · Arribatec Group ASA (ARR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ARR:OSL)
+- Compare Arribatec Group ASA (ARR) vs. Competitors : Find Arribatec Group ASA Stock competitors. Compare other Stocks that are similar to ARR in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:arr/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reporting - Arribatec Group : Find all financial documents from Arribatec Group ASA here. Watch the stream on 18th November, when Arribatec Group CEO, Ole Jakob Kjølvik, and CFO, Bent Hammer, presented the financial results from the third quarter. (https://www.arribatec.com/investors/financial/)
-- Investor relations for Arribatec Group ASA : Dec 2, 2026 · Arribatec Group normally publishes its quarterly results at 10:00 am (CET). The results will be available on the company’s website and at Oslo Stock Exchange’s Newsweb. (https://www.arribatec.com/investors/)
-- Arribatec Group ASA 2026 filings — annual reports ... : All 76 regulatory filings released by Arribatec Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arribatec-group-asa/2026/)
+- Investor relations for Arribatec Group ASA : Arribatec Group normally publishes its quarterly results at 10:00 am (CET). The results will be available on the company’s website and at Oslo Stock Exchange’s Newsweb. (https://www.arribatec.com/investors/)
+- Arribatec Group ASA 2026 filings: annual reports & disclosures : All 76 regulatory filings released by Arribatec Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arribatec-group-asa/2026/)
 - Arribatec Group ASA (ARR) Annual Reports & Filings : Arribatec Group ASA annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/arribatec-group-asa/)

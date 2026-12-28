@@ -1,6 +1,6 @@
 # Martifer SGPS, S.A. (MAR.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,7 +9,7 @@
 - Pays : Portugal
 - Effectif : 1,685
 - Devise : EUR
-- Cours / valeur comptable : 3.6162992
+- Cours / valeur comptable : 3.6842108
 - Marge nette : -2.2%
 - Marge opérationnelle : -2.7%
 - ROE : -9.0%
@@ -66,11 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - Martifer - Wikipedia : Martifer SGPS, S.A. is a family group based in Oliveira de Frades, Portugal, with over 3,000 employees, focusing its activity on the metal construction and renewable energy areas. (https://en.wikipedia.org/wiki/Martifer)
 - Publications - Martifer : Aug 25, 2026 · Prospectus for the general and mandatory public offer for the acquisition of ordinary, registered and book-entry shares with a nominal value of 50 euro cents each, representing the share capital of Martifer SGPS S.A. (https://martifer.com/en/investors/publications)
 - Martifer SGPS, S.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Martifer SGPS, S.A. Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles MARu: (https://www.zonebourse.com/cours/action/MARTIFER-SGPS-S-A-111965083/secteur-finances/)
-- Martifer SGPS : effectifs, siège et activités  TickerLandia : Les marchés de Martifer SGPS, S.A. sont le Portugal, l'Angola, l'Arabie saoudite, le reste de l'Europe et d'autres régions du monde, où le groupe travaille pour des clients industriels, notamment dans les secteurs pétrolier et gazier. (https://tickerlandia.com/fr/actions/martifer-sgps-mar/entreprise)
+- Action Martifer SGPS, S.A.  Cours MAR Bourse Euronext ... : Jan 6, 2015 · Martifer SGPS, S.A. est une société holding organisée autour de 3 pôles d'activités : - construction de structures métalliques (52,3% du CA ; n° 1 dans la Péninsule ibérique) : à ... (https://www.zonebourse.com/cours/action/MARTIFER-SGPS-S-A-54462/)
 
 ## Recherche web : résultats et perspectives
 
 - Publications - Martifer : Aug 25, 2026 · Prospectus for the general and mandatory public offer for the acquisition of ordinary, registered and book-entry shares with a nominal value of 50 euro cents each, representing the share capital of Martifer SGPS S.A. (https://martifer.com/en/investors/publications)
 - Martifer : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Martifer : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/martifer-PTMFR0AM0003-comptes.html)
 - Martifer SGPS, S.A. publie ses résultats annuels pour l ... : Apr 24, 2026 · Martifer SGPS, S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/martifer-sgps-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58d8d18df221)
-- 2 MARTIFER GROUP  INTEGRATED ANNUAL REPORT : The business areas act independently, following the strategic guidelines approved by the Holding, based on annual budgets and business plans approved by Martifer SGPS, S.A.’s executive directors. (https://martifer.com/multimedia/martifer/en/PIMrKwWDa-martifergroup_annualreport2024.pdf)
+- RESULTS ANALYSIS BUSINESS AREAS - martifer.com : With the aim of working every day to create sustainable and sustained value, Martifer Group is focused on its commitment to improving productivity, strengthening resilience, performance and well-being, today and in the long-term. (https://martifer.com/multimedia/martifer/en/oE5v1XZxo-martifer_resultadosen13032024.pdf)

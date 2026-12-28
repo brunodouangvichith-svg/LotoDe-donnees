@@ -1,6 +1,6 @@
 # Kraft Bank ASA (KRAB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,6 +63,6 @@ Ratios calculés :
 ## Recherche web : résultats et perspectives
 
 - Kraft Bank ASA 2026 filings — annual reports & disclosures : All 48 regulatory filings released by Kraft Bank ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kraft-bank-asa/2026/)
-- Kraft Bank ASA (OSL:KRAB) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Kraft Bank ASA (OSL:KRAB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KRAB/revenue/)
-- Kraft Bank ASA (OSL:KRAB) Financials Overview - Stock Analysis : Dec 4, 2026 · Financials overview for Kraft Bank ASA (OSL:KRAB) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KRAB/financials/)
+- Kraft Bank ASA (OSL:KRAB) Revenue - Stock Analysis : Dec 21, 2026 · Current and historical revenue information for Kraft Bank ASA (OSL:KRAB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KRAB/revenue/)
+- OL:KRAB Financials  Kraft Bank Asa - Investing.com : This summary highlights critical numbers from key financial reports, including the Kraft Bank Asa annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/kraft-bank-asa-financial-summary)
 - Kraft Bank ASA 2025 filings — annual reports & disclosures : All 47 regulatory filings released by Kraft Bank ASA in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/kraft-bank-asa/2025/)

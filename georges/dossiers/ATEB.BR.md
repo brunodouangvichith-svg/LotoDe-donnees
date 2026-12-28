@@ -1,6 +1,6 @@
 # Atenor SA (ATEB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Real Estate - Development
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 32,908,262
-- PER (prévu) : 1.3001655
-- Cours / valeur comptable : 0.16990595
+- Capitalisation : 31,572,502
+- PER (prévu) : 1.2473912
+- Cours / valeur comptable : 0.16300939
 - Marge nette : -101.2%
 - Marge opérationnelle : -47.0%
 - ROE : -51.8%
@@ -64,14 +64,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Atenor: Shareholders Board Members Managers and Company ... : 2 days ago · Atenor is a leading real estate developer at the forefront of sustainability and urbanity. Recognized for its commitment to urban resilience, Atenor takes an innovative approach in its mixed-use developments including offices, residentia (https://www.marketscreener.com/quote/stock/ATENOR-6010/company/)
-- Atenor (EBR:ATEB) Stock Price, Chart & NewsAtenor SA (Z5S) Capitalisation - Investing.comAction Atenor  Cours ATEB Bours : 2 days ago · Get the latest Atenor SA (EBR:ATEB) stock price quote with financials, statistics, dividends, charts, historical data and more. Sep 28, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Atenor SA car elles op (https://stockanalysis.com/quote/ebr/ATEB/)
+- Atenor: Shareholders Board Members Managers and Company ... : 4 days ago · Atenor is a leading real estate developer at the forefront of sustainability and urbanity. Recognized for its commitment to urban resilience, Atenor takes an innovative approach in its mixed-use developments including offices, residentia (https://www.marketscreener.com/quote/stock/ATENOR-6010/company/)
+- Atenor (EBR:ATEB) Stock Price, Chart & NewsAtenor — European Urban Real Estate DeveloperAtenor SA (Z5S) Capitalisation - : 4 days ago · Get the latest Atenor SA (EBR:ATEB) stock price quote with financials, statistics, dividends, charts, historical data and more. Atenor develops large-scale mixed-use urban projects across Europe. Listed on Euronext Brussels. 30+ years of (https://stockanalysis.com/quote/ebr/ATEB/)
+- Atenor — European Urban Real Estate Developer : Atenor develops large-scale mixed-use urban projects across Europe. Listed on Euronext Brussels. 30+ years of experience, over 1 million m² delivered. (https://atenor.eu/fr)
 - Atenor SA (Z5S) Capitalisation - Investing.com : Sep 28, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Atenor SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/DB:Z5S/explorer/marketcap)
-- Action Atenor  Cours ATEB Bourse Euronext Bruxelles - Zonebourse : 2 days ago · Atenor: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Atenor  ATEB  BE0003837540  Euronext Bruxelles (https://www.zonebourse.com/cours/action/ATENOR-6010/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Atenor : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Atenor : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/atenor-BE0003837540-comptes.html)
 - ATENOR Annual Report 2025 - Rapport financier annuel… (FR) : Mar 24, 2026 · Le rapport d'activités présente l'ensemble des projets en portefeuille, en développement ou terminés (vendus ou non vendus). Les surfaces mentionnées dans le présent rapport correspondent aux surfaces brutes hors-sol et tiennent compte (https://financialfilings.com/filings/atenor/annual-report/2026/33032612/)
 - ATENOR 2025 filings — annual reports & disclosures ... : All 71 regulatory filings released by ATENOR in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/atenor/2025/)
-- Société ATENOR FRANCE : Chiffre d'affaires, statuts, extrait ... : ATENOR FRANCE à BEZONS (95870) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/atenor-france-833492911)
+- Société ATENOR (398678219) : Chiffre d'affaires, statuts ... : Oct 20, 1994 · Cette entreprise a disposé de la confidentialité partielle de ses comptes en 2020 car elle ne dépassait pas certains critères financiers. Chargement des comptes annuels... (https://www.pappers.fr/entreprise/atenor-398678219)

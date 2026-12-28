@@ -1,6 +1,6 @@
 # Koninklijke Philips N.V. (PHIA.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 63,909
 - Devise : EUR
-- Capitalisation : 26,503,116,800
-- PER (12 mois) : 27.383839
-- PER (prévu) : 15.561233
-- Cours / valeur comptable : 2.2887294
+- Capitalisation : 26,669,312,000
+- PER (12 mois) : 27.555555
+- PER (prévu) : 15.658813
+- Cours / valeur comptable : 2.3030815
 - Marge nette : 5.4%
 - Marge opérationnelle : 8.8%
 - ROE : 8.6%
@@ -78,11 +78,11 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
-- Koninklijke Philips Nv Competitors: Market Share & Financial ... : Dec 4, 2026 · Koninklijke Philips Nv's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/PHG-Competitors)
-- Top Koninklijke Philips (PHG) Competitors 2026  MarketBeat : 2 days ago · Koninklijke Philips's main competitors and comparable companies include Boston Scientific (BSX), Edwards Lifesciences (EW), Becton, Dickinson and Company (BDX), IDEXX Laboratories (IDXX), and GE HealthCare Technologies (GEHC). (https://www.marketbeat.com/stocks/NYSE/PHG/competitors-and-alternatives/)
-- Koninklijke Philips N.V. (PHG) Stock Competitors & Similar ...Analyse & Aperçu des parts de marché de Philips  Similarwe : Koninklijke Philips N.V. (PHG) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Voir les performances de Philips en mai 2025, analyser l'état des actions et la  (https://seekingalpha.com/symbol/PHG/peers/comparison)
-- Analyse & Aperçu des parts de marché de Philips  Similarweb : Voir les performances de Philips en mai 2025, analyser l'état des actions et la situation financière de Philips, découvrir les principaux concurrents de Philips, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/philips.com.au/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Philips 2025 annual results : In 2025, we improved the lives of 2 billion people, including 253 million people in underserved communities. The total number of Philips employees (in full-time equivalents, excluding third-party workers) was 64,817 at the end of 2025. We observed a  (https://www.results.philips.com/ar25)
+- Philips latest quarterly results : Explore Philips’ latest quarterly and annual results, key financial figures, strategic highlights, sustainability progress, reports and presentations. (https://www.results.philips.com/)
+- Philips publishes Annual Report 2025 - Philips : Feb 19, 2026 · Discover Philips’ Annual Report 2025, full financial and sustainability results available now, including CEO insights and downloadable PDF. (https://www.philips.com/about/news-and-insights/press-release/philips-publishes-its-annual-report-2025)
+- Comptes et résultats Philips : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Philips : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/philips-kon-NL0000009538-comptes.html)

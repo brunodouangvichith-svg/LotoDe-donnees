@@ -1,6 +1,6 @@
 # B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653" (PORF.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,19 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- De Koninklijke Porceleyne Fles - Wikipedia : De Koninklijke Porceleyne Fles ... The Koninklijke Porceleyne Fles N.V. (trading publicly as Royal Delft) 1 is a Dutch manufacturer of Delftware, a type of earthenware, headquartered in Delft, the Netherlands. It is the only remaining factory out of  (https://en.wikipedia.org/wiki/De_Koninklijke_Porceleyne_Fles)
-- De Porceleyne Fles (1653-1876) - Dutch Delftware : The NV Koninklijke Delftsch Aardewerkfabriek ‘De Porceleyne Fles Anno 1653’, or ‘Royal Delft’ is now at 196 Rotterdamseweg. A notarial act of 1655 recording the last will and testament of David van de Piet (or Pieth), reveals that he had established  (https://delftsaardewerk.nl/en/ontdekken/plateelbakkerij/de-porceleyne-fles-1653-1876)
-- De Koninklijke Porceleyne Fles (Royal Delft) - WorthPoint : Nov 25, 2026 · Find the Value of your De Koninklijke Porceleyne Fles (Royal Delft) Ceramics. WorthPoint is the largest resource online for identifying, researching and valuing antiques. (https://www.worthpoint.com/dictionary/p/ceramics/holland-netherlands/de-koninkliijke-porceleyne-fles)
-- B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653 ...PORF.NL  Koninklijke Delftsch Aardewerkfabriek de Porcel : 2 days ago · Company profile for B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653" (AMS:PORF) with a description, list of executives, contact details and other key facts. Company profile for Koninklijke Delftsch Aardewerkfabriek de Porcel (https://stockanalysis.com/quote/ams/PORF/company/)
+- De Koninklijke Porceleyne Fles - Wikipedia : Competition from the European porcelain industry, however, was fierce and by 1840, De Porceleyne Fles was the last factory remaining, all other competitors having ceased operations. (https://en.wikipedia.org/wiki/De_Koninklijke_Porceleyne_Fles)
+- De Porceleyne Fles (1653-1876) - Dutch Delftware : Of more than thirty potteries that once manufactured faience in Delft, this is the only one still in existence today. The NV Koninklijke Delftsch Aardewerkfabriek ‘De Porceleyne Fles Anno 1653’, or ‘Royal Delft’ is now at 196 Rotterdamseweg. (https://delftsaardewerk.nl/en/ontdekken/plateelbakkerij/de-porceleyne-fles-1653-1876)
+- B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653 ...De Koninklijke Porceleyne Fles (Royal Delft) - WorthPoin : 4 days ago · B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653" designs, produces and sells decorative pottery and modern pottery products under the Delft Blue brand name in the Netherlands. It also operates a real estate portfolio. The co (https://stockanalysis.com/quote/ams/PORF/company/)
+- De Koninklijke Porceleyne Fles (Royal Delft) - WorthPoint : Nov 25, 2026 · In 1653, David Anthonisz van der Pieth established De Porcleyne Fles (The Porcelain Jar/Bottle), an earthenware factory in his house. When his son showed no interest, van der Pieth sold his business to Wouter van Eenhoorn and Qulrinus  (https://www.worthpoint.com/dictionary/p/ceramics/holland-netherlands/de-koninkliijke-porceleyne-fles)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- PORF.NL  Koninklijke Delftsch Aardewerkfabriek de Porceleyne ... : Koninklijke Delftsch Aardewerkfabriek de Porceleyne Fles Anno 1653 N.V. annual balance sheet for PORF.NL company financials. (https://www.wsj.com/market-data/quotes/NL/PORF/financials/annual/balance-sheet)
+- B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653 ... : 4 days ago · Current and historical revenue information for B.V. Delftsch Aardewerkfabriek "De Porceleyne Fles Anno 1653" (AMS:PORF) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/PORF/revenue/)
+- B.V. Delftsch Aardewerkfabriek De Porceleyne Fles Anno 1653 ... : Discover B.V. Delftsch Aardewerkfabriek De Porceleyne Fles Anno 1653's balance sheet and financial health metrics. From total debt, total equity, assets to cash-on-hand, interest coverage and more. (https://simplywall.st/stocks/nl/consumer-durables/ams-porf/bv-delftsch-aardewerkfabriek-de-porceleyne-fles-anno-1653-shares/health)
+- De Porceleyne Fles (1653-1876) - Dutch Delftware : De Porceleyne Fles was established by David Thoniszoon van der Piet in 1653. The pottery stood on the west side of Oosteinde. Of more than thirty potteries that once manufactured faience in Delft, this is the only one still in existence today. (https://delftsaardewerk.nl/en/ontdekken/plateelbakkerij/de-porceleyne-fles-1653-1876)

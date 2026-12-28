@@ -1,6 +1,6 @@
 # Koninklijke Ahold Delhaize N.V. (AD.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 384,000
 - Devise : EUR
-- Capitalisation : 31,882,397,696
-- PER (12 mois) : 14.15504
-- PER (prévu) : 12.584078
-- Cours / valeur comptable : 2.1980138
+- Capitalisation : 31,812,554,752
+- PER (12 mois) : 14.124031
+- PER (prévu) : 12.556511
+- Cours / valeur comptable : 2.193199
 - Marge nette : 2.5%
 - Marge opérationnelle : 4.1%
 - ROE : 16.1%
@@ -80,12 +80,12 @@ Prochaine publication de résultats : 2027-02-17
 
 - Ahold Delhaize - Wikipedia : Its name comes from the 2016 merger of two companies: Ahold (Dutch) and Delhaize Group (Belgian), which both have origins in the 1800s. Its business format includes supermarkets, convenience stores, hypermarkets, online grocery, online non-food, phar (https://en.wikipedia.org/wiki/Ahold_Delhaize)
 - Top Ahold Delhaize Competitors and Alternatives  Craft.co : Ahold Delhaize's main competitors include Carrefour, Auchan Holding, Tesco and North East Convenience Stores. Compare Ahold Delhaize to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ahold-delhaize/competitors)
-- Investors - Ahold Delhaize : By purchasing or holding Ahold Delhaize shares, investors gain a stake in one of the world’s largest retail groups, operating strong local consumer brands in the United States and Europe. (https://aholddelhaize.com/investors/)
-- Koninklijke Ahold Delhaize N.V. (AHODF) Stock Competitors ...Koninklijke Ahold Delhaize N.V. : Comparaison sectorielle p : Koninklijke Ahold Delhaize N.V. (AHODF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions ... Comparaison sectorielle Koninklijke Ahold Delhaize N.V. Vente au détail et distribution  (https://seekingalpha.com/symbol/AHODF/peers/comparison)
+- AHOLD DEL  NL0011794037  Euronext exchange Live quotes : 41 minutes ago · Stock KONINKLIJKE AHOLD DELHAIZE N.V. Common Stock NL0011794037 XAMS Euronext Amsterdam Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/fr/product/equities/NL0011794037-XAMS)
+- Ahold Delhaize N.V. : Comparaison Sectorielle (Vente au ... : Oct 7, 2026 · Principaux concurrents ... Vente au détail et distribution alimentaire - Autres Bourse Actions (https://www.zonebourse.com/cours/action/AHOLD-DELHAIZE-N-V-29752175/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Koninklijke Ahold Delhaize : résultats financiers et PER : Le chiffre d'affaires 2025 de la société Koninklijke Ahold Delhaize N.V. est de 92.35 Mrd (EUR), en augmentation de 3.35%. 
-- Koninklijke Ahold Delhaize N.V. Q4 2025 Report Issued on February 11, 2026 : February 11, 2026 - In Q4, Ahold Delhaize's online sales increased 12.9% at constant exchange rates. 
-- Données financières Koninklijke Ahold Delhaize N.V. (AD.AS) : Le chiffre d'affaires 2025 de la société Koninklijke Ahold Delhaize N.V. est de 92.35 Mrd (EUR), en augmentation de 3.35%. 
-- AHOLD DELHAIZE : chiffres clés, résultats et profil de la société  ABC Bourse : Chiffre d'affaires 2eme trim. · 21 445 000 · 22 084 000 · 22 349 000 · 23 092 000 
+- annual report 2025 - aholddelhaize.com : Ahold Delhaize publishes its Annual Report 2025, a report that provides an overview of the company’s financial and non-financial performance in 2025. (https://aholddelhaize.com/investors/annual-reports/2025/)
+- Ahold Delhaize publishes its Annual Report 2025 and issues ... : Feb 25, 2026 · Get key insights into Ahold Delhaize's financial and non-financial results, a streamlined summary of our strategic report, sustainability statements and read about the six strategic priorities of the Growing Together strategy, brought  (https://newsroom.aholddelhaize.com/ahold-delhaize-publishes-its-annual-report-2025-and-issues-convocation-for-the-2026-annual-general-meeting-of-shareholders/)
+- Comptes et résultats Ahold Delhaize : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Ahold Delhaize : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ahold-del-NL0011794037-comptes.html)
+- Koninklijke Ahold Delhaize (AD.AS) Annual Report : Nov 27, 2026 · Koninklijke Ahold Delhaize (AD.AS) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/ad-as/annual-report/)

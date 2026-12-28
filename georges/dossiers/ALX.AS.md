@@ -1,6 +1,6 @@
 # Alumexx N.V. (ALX.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,14 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Alumexx N.V.: Actionnaires Dirigeants et Profil Société  ALX  NL0012194724  Zonebourse : La société cible les marchés industriel, semi-professionnel et du bricolage. Alumexx est spécialisé dans la production et la distribution… 
-- Alumexx N.V. (Other Aluminum ) : Dividend & yield comparisons : Sector comparison Alumexx N.V. Other Aluminum (Basic Materials) - Sector performance ALMX.F: 
-- Alumexx NV, ALX:AEX profile - FT.com : Alumexx NV, formerly Phelix NV, is a manufacturer of aluminum equipment for working at height, based in the Netherlands. 
-- Alumexx N : Jaarverslag 2024  MarketScreener : May 27, 2025 - Alumexx N.V. signed a letter of intent to acquire an unknown majority stake in DeSteigerConcurrent. · Dec. 08 · CI 
+- Alumexx N.V. : Performances sectorielles - Aluminium- Autres : Comparaison sectorielle Alumexx N.V. Aluminium- Autres (Matériaux de base) - Performances sectorielles NE8F: (https://www.zonebourse.com/cours/action/ALUMEXX-N-V-50918783/secteur/)
+- Alumexx NV, ALX:AEX profile - FT.com - Financial Times : 6 days ago · Alumexx NV, formerly Phelix NV, is a manufacturer of aluminum equipment for working at height, based in the Netherlands. The Company's products include ladders, stepladders and scaffolds. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALX:AEX)
+- Alumexx (AMS:ALX) Stock Price, Chart & NewsAlumexx (AMS:ALX) Revenue - Stock AnalysisAlumexx NV (ALX) Capitalisation - I : 4 days ago · Alumexx N.V. engages in the manufacture and sale of climbing materials in the Netherlands and internationally. The company offers rolling and room scaffoldings, scaffolding parts and trailers, stairs and ladders, lifts, accessories, and  (https://stockanalysis.com/quote/ams/ALX/)
+- Alumexx (AMS:ALX) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Alumexx N.V. (AMS:ALX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ams/ALX/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Alumexx : chiffre d'affaires, résultat ... : Dec 4, 2026 · Retrouvez les comptes consolidés IFRS d'Alumexx : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/alumexx-n-v-NL0012194724-comptes.html)
-- YOUR NEXT LEVEL SUPPORT - alumexx-nv.nl : Alumexx N.V. ("Alumexx, or the “Company") is a Dutch company with its headquarters in Etten-Leur. The Company became listed in 2018, as carve-out from the aluminum ladder and scaffolding company ASC Group (Etten-Leur, 1991), which had a focus on larg (https://www.alumexx-nv.nl/wp-content/uploads/2026/04/Complete-jaarverslag-Alumexx-2025-final.pdf)
-- Alumexx N.V. 2026 filings — annual reports & disclosures : All 8 regulatory filings released by Alumexx N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/alumexx-nv/2026/)
-- Alumexx N.V. publie ses résultats annuels pour l'exercice ... : Apr 28, 2026 · Alumexx N.V. a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 40,13... (https://www.zonebourse.com/actualite-bourse/alumexx-n-v-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5ddadc8bf725)
+- recherche indisponible (No results found.)

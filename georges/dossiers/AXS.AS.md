@@ -1,6 +1,6 @@
 # Accsys Technologies PLC (AXS.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 247
 - Devise : EUR
-- Capitalisation : 154,561,360
-- PER (12 mois) : 20.9
-- PER (prévu) : 12.539999
-- Cours / valeur comptable : 1.4615384
+- Capitalisation : 155,054,384
+- PER (12 mois) : 20.966667
+- PER (prévu) : 12.58
+- Cours / valeur comptable : 1.4662005
 - Marge nette : 3.7%
 - Marge opérationnelle : 7.8%
 - ROE : 5.6%
@@ -70,7 +70,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Top Accsys Technologies (AXS) Competitors 2026  MarketBeat : 4 days ago · Is Accsys Technologies (LON:AXS) the best stock in the Paper & Forest Products industry? Compare AXS to competitors like WBI and SCS with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/AXS/competitors-and-alternatives/)
+- Accsys Technologies PLC : Comparaison sectorielle par ... : Comparaison sectorielle Accsys Technologies PLC Bois (Matériaux de base) - Performances sectorielles ACSY.F: (https://www.zonebourse.com/cours/action/ACCSYS-TECHNOLOGIES-PLC-120790256/secteur-notations/)
+- Accsys Technologies PLC (ACSYF) Stock Competitors & Similar ... : Accsys Technologies PLC (ACSYF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ACSYF/peers/comparison)
+- Accsys Technologies Plc : Comparaison sectorielle par ... : Comparaison sectorielle Accsys Technologies Plc Bois (Matériaux de base) - Performances sectorielles ZB_4005608:LON (https://www.zonebourse.com/cours/action/ACCSYS-TECHNOLOGIES-PLC-4005608/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 

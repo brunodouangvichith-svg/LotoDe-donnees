@@ -1,6 +1,6 @@
 # Gens Aurea S.p.A. (OROX.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,17 +9,17 @@
 - Pays : Italy
 - Effectif : 1,177
 - Devise : EUR
-- Capitalisation : 855,419,968
-- PER (12 mois) : 12.044775
-- PER (prévu) : 6.367165
-- Cours / valeur comptable : 7.45841
+- Capitalisation : 853,300,032
+- PER (12 mois) : 12.014925
+- PER (prévu) : 6.3513856
+- Cours / valeur comptable : 7.439926
 - Marge nette : 9.1%
 - Marge opérationnelle : 12.5%
 - Dette / capitaux propres (%) : 94.156
 - Liquidité générale : 2.066
 - Rendement du dividende (%) : 2.85
 - Plus haut 52 sem. : 14.5
-- Plus bas 52 sem. : 8.07
+- Plus bas 52 sem. : 8.02
 
 ## Activité (Yahoo Finance)
 
@@ -69,14 +69,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Gens Aurea Alternatives, Competitors - CB Insights : Gens Aurea 's alternatives and competitors See how Gens Aurea compares to similar products. Gens Aurea 's top competitors include Vaultoro, Isagha, and BullionVault. (https://www.cbinsights.com/company/gens-aurea/alternatives-competitors)
-- Gens Aurea S.p.A. : Comparaison Sectorielle (Détaillants de ... : Détaillants de bijoux et montres Bourse Actions Action OROX Action J0A Secteur Gens Aurea S.p.A. Consensus sectoriel (https://www.zonebourse.com/cours/action/GENS-AUREA-S-P-A-212708652/secteur-consensus/)
-- Gens Aurea S.p.A.: Industry and Sector Chart  OROX ... : Dec 25, 2025 · All 12/25/2025 → 12/25/2026 1y Gens Aurea S.p.A. Kalyan Jewellers India Limited Signet Jewelers Limited Shanghai Yuyuan Tourist Mart (Group) Co., Ltd. Watches of Switzerland Group PLC Lovisa Holdings Limited Jan 2026 Feb 2026 Mar 2026  (https://www.marketscreener.com/quote/stock/GENS-AUREA-S-P-A-212463579/graphics-sector/)
-- Gens Aurea S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Gens Aurea S.p.A. Détaillants de bijoux et montres (Consommation cyclique) - Performances sectorielles OROX:BIT (https://www.zonebourse.com/cours/action/GENS-AUREA-S-P-A-212463579/secteur-valorisation/)
+- Top Gens Aurea Alternatives, Competitors - CB Insights : See how Gens Aurea compares to similar products. Gens Aurea 's top competitors include Vaultoro, Isagha, and BullionVault. Vaultoro is a fintech company focusing on the intersection of cryptocurrencies and precious metals trading within the financial (https://www.cbinsights.com/company/gens-aurea/alternatives-competitors)
+- Gens Aurea S.p.A. : Comparaison Sectorielle (Détaillants de ... : Comparaison sectorielle Gens Aurea S.p.A. Détaillants de bijoux et montres (Consommation cyclique) - Performances sectorielles OROX:BIT (https://www.zonebourse.com/cours/action/GENS-AUREA-S-P-A-212463579/secteur-consensus/)
+- Gens Aurea S.p.A. : Sector performance - Jewelry & Watch ... : Sector comparison Gens Aurea S.p.A. Jewelry & Watch Retailers (Consumer Cyclicals) - Sector performance OROX:BIT (https://www.marketscreener.com/quote/stock/GENS-AUREA-S-P-A-212463579/sector/)
+- Gens Aurea S.p.A. : Comparaison Sectorielle (Détaillants de ... : Comparaison sectorielle Gens Aurea S.p.A. Détaillants de bijoux et montres (Consommation cyclique) - Performances sectorielles J0A:FRA (https://www.zonebourse.com/cours/action/GENS-AUREA-S-P-A-212708652/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Gens Aurea S.p.A. 2026 filings — annual reports & disclosures : Sep 30, 2026 · All 24 regulatory filings released by Gens Aurea S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gens-aurea-spa/2026/)
-- Investor Relations  Gens Aurea : Gens Aurea We promote a continuous, clear, and transparent dialogue with investors and the market, sharing timely, complete, and accessible information on the Group's results, strategy, and prospects, to strengthen trust and foster an informed unders (https://investor.gens-aurea.it/en/)
-- Auréa : comptes, chiffre d'affaires, résultat net et bilan : 2 days ago · Retrouvez les comptes consolidés IFRS d'Auréa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aurea-FR0000039232-comptes.html)
-- Gens Aurea S.p.A. Investor Relations — Annual Reports ... : Gens Aurea is an Italian group trading in precious metals, stones, watches and jewellery, both wholesale and retail, in Italy, Spain, Portugal, Switzerland, San Marino and Austria. (https://financialfilings.com/companies/gens-aurea-spa/)
+- Gens Aurea S.p.A. Investor Relations — Annual Reports ... : Gens Aurea S.p.A. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/gens-aurea-spa/)
+- Investor Relations  Gens Aurea : Jun 30, 2026 · VAT 06702220960 CF 06702220960 REA LC - 310592 SHARE CAP. €14,836,900.00 f.p. Contact: +39 039 916 4833 info@gens-aurea.it Gens Aurea (https://investor.gens-aurea.it/en/bilanci-e-relazioni-2/)
+- Auréa : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Auréa : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aurea-FR0000039232-comptes.html)

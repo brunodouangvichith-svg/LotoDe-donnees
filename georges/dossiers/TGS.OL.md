@@ -1,6 +1,6 @@
 # TGS ASA (TGS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,640
 - Devise : NOK
-- Capitalisation : 29,454,376,960
-- PER (12 mois) : 42.893982
-- PER (prévu) : 11.851383
-- Cours / valeur comptable : 1.5915576
+- Capitalisation : 30,064,322,560
+- PER (12 mois) : 43.782234
+- PER (prévu) : 12.096804
+- Cours / valeur comptable : 1.6245158
 - Marge nette : 5.4%
 - Marge opérationnelle : 26.6%
 - ROE : 3.7%
@@ -78,14 +78,11 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- TGS ASA : Comparaison Sectorielle (Services liés au pétrole ... : Comparaison sectorielle TGS ASA Services liés au pétrole (Energie) - Performances sectorielles TGS: (https://www.zonebourse.com/cours/action/TGS-ASA-1413301/secteur-consensus/)
-- TGS ASA : Segments d'activités et Répartition géographique du ... : Comprendre l'activité et la répartition du chiffre d'affaires de TGS ASA (TGC0). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/TGS-ASA-122419510/finances-segments/)
-- TGS ASA (QX) (TGSGY) Publicly Disclosed Competitors ... - ADVFN : TGS ASA (QX) (TGSGY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/TGSGY/competitors)
-- TGS ASA (TGSNF) Stock Competitors & Similar Stocks Comparison ...Les marques concurrente de TGSTGS ASA : Sector performa : TGS ASA (TGSNF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. La marque TGS est détenue par SCHNEIDER ELECTRIC SE, société cotée à Paris. Son code de société (https://seekingalpha.com/symbol/TGSNF/peers/comparison)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - TGS : An archive of TGS Quarterly Earnings and Annual Reports. (https://www.tgs.com/financial-reports)
 - Financial Statements - TGS A.Ş. : Financial Statements (Investor Relations): documents published by TGS Dış Ticaret A.Ş., available for download. (https://tgsas.com/en/investor-relations/financial-statements)
+- TGS ASA (OSL:TGS) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for TGS ASA (OSL:TGS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TGS/revenue/)
 - TGS ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · TGS ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/tgs-asa/)
-- TGS ASA (OSL:TGS) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for TGS ASA (OSL:TGS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/TGS/revenue/)

@@ -1,6 +1,6 @@
 # Gold Road International p.l.c. (GOLDR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Gold
 - Pays : Malta
 - Devise : NOK
-- Capitalisation : 327,896,608
-- PER (prévu) : 2.2127848
-- Cours / valeur comptable : 2.245163
+- Capitalisation : 330,189,632
+- PER (prévu) : 2.228259
+- Cours / valeur comptable : 2.2608635
 - Marge nette : -85.5%
 - Marge opérationnelle : -66.3%
 - Liquidité générale : 1.862
@@ -53,14 +53,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Investor Relations  Gold Road International PLC : Apr 12, 2026 · Gold Road International PLC is committed to transparent and timely communication with the market. Relevant financial and corporate information is made available in accordance with applicable regulations. All regulatory announcements ar (https://goldroadplc.com/investor-relations/)
-- Gold Road International inc. : Mar 31, 2026 · Advokatfirmaet Thommessen AS ("Thommessen") and Greenberg Traurig LLP have been retained by the Manager to conduct a limited legal due diligence review of certain legal matters pertaining to Gold Road International p.l.c. and its subsi (https://goldroadplc.com/documents/Gold-Road-Investor-Presentation-June-2026.pdf)
-- Top Gold Road Resources Alternatives, Competitors - CB Insights : Gold Road Resources 's top competitors include Newcrest, Caledonia Mining, and Genesis Minerals. Newcrest is one of the world’s largest gold mining companies, focusing on the mining sector with a specialization in gold and copper. The company’s main  (https://www.cbinsights.com/company/gold-road-resources/alternatives-competitors)
-- Gold Road International p.l.c. (GOLDR.OL) Stock Price, News ... : Gold Road International p.l.c. focuses on identifying and developing gold assets in the Oatman Mining District. Its principal asset is the Gold Road Mine located in the Oatman Mining... (https://finance.yahoo.com/quote/GOLDR.OL/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations  Gold Road International PLC : Apr 12, 2026 · Investor relations for Gold Road International PLC (GOLDR, Euronext Growth Oslo): news, operational updates, financial reports and company documents. (https://goldroadplc.com/investor-relations/)
 - GOLD ROAD INC. AND SUBSIDIARY CONSOLIDATED FINANCIAL STATEMENTS : The Company's objective in managing capital is to maintain financial flexibility to support the continued development and operation of the Gold Road Mine, advance toward sustained commercial production, and position the Company for its planned listin (https://goldroadplc.com/documents/Gold-Road-Inc-Annual-Report-2025.pdf)
-- Gold Road International p.l.c. Investor Relations — Annual ... : Sep 30, 2026 · Gold Road International p.l.c. is a gold mining company headquartered in Malta whose operations are based in Arizona, USA. Investor relations documents and filings, free to read, in your AI assistant and by API. (https://financialfilings.com/companies/gold-road-international-plc/)
+- Gold Road International PLC (GOLDR) - Investing.com : Explore the OL:GOLDR financials. Find the Gold Road International financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers ... (https://www.investing.com/equities/gold-road-international-financial-summary)
 - Société GOLD ROAD : Chiffre d'affaires, statuts, extrait d ... : GOLD ROAD à MONTREAL (32250) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/gold-road-981517600)

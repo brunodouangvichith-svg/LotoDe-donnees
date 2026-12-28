@@ -1,6 +1,6 @@
 # Guillemot Corporation S.A. (GUI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 307
 - Devise : EUR
-- Capitalisation : 54,747,236
-- PER (prévu) : 10.666666
-- Cours / valeur comptable : 0.5985037
+- Capitalisation : 54,176,952
+- PER (prévu) : 10.555555
+- Cours / valeur comptable : 0.5922693
 - Marge nette : -0.1%
 - Marge opérationnelle : 2.5%
 - ROE : -0.1%
@@ -61,22 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Guillemot Corporation — Wikipédia : Guillemot Corporation (parfois nommée Guillemot Corp.) est une entreprise française, spécialisée dans la conception et la commercialisation d'équipements électroniques et d'accessoires de jeu vidéo basée à Carentoir en Bretagne 8. (https://fr.wikipedia.org/wiki/Guillemot_Corporation)
 - Guillemot Corp (0NB2) Comparaison des Concurrents Déclarés ... : Nov 16, 2026 · Guillemot Corp (0NB2) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NB2/concurrents)
-- Guillemot Corporation SA, GUI:PAR profile - FT.com : 2 days ago · About the company Guillemot Corporation SA is a France-based designer and manufacturer of interactive entertainment hardware and accessories for personal computers (PC) and game consoles. (https://markets.ft.com/data/equities/tearsheet/profile?s=GUI:PAR)
+- Guillemot Corporation SA, GUI:PAR profile - FT.com : 15 hours ago · About the company Guillemot Corporation SA is a France-based designer and manufacturer of interactive entertainment hardware and accessories for personal computers (PC) and game consoles. (https://markets.ft.com/data/equities/tearsheet/profile?s=GUI:PAR)
 - Guillemot Corporation : Comparaison sectorielle par Notation ... : Comparaison sectorielle Guillemot Corporation Matériel informatique - Autres (Technologie) - Performances sectorielles GUL:FRA (https://www.zonebourse.com/cours/action/GUILLEMOT-CORPORATION-6096407/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - RESULTATS ANNUELS 2025 - guillemot.com : Le chiffre d’affaires annuel 2025 du Groupe s’établit à 127,2 millions d’euros, en augmentation de 2%, avec un quatrième trimestre en croissance de 15%. Hercules affiche une hausse de 8% et Thrustmaster de 1%. (https://www.guillemot.com/wp-content/uploads/2026/03/ResultatsAnnuels2025_25mars2026.pdf)
-- CHIFFRE D’AFFAIRES CONSOLIDE ANNUEL 2025 : +2% - guillemot.com : Jan 29, 2026 · CHIFFRE D’AFFAIRES CONSOLIDE ANNUEL 2025 : +2% 29 janvier 2026 Télécharger le document ici (https://www.guillemot.com/2026/01/29/chiffre-daffaires-consolide-annuel-2025-2/)
-- Comptes et résultats Guillemot : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Guillemot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/guillemot-FR0000066722-comptes.html)
+- Comptes et résultats Guillemot : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Guillemot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/guillemot-FR0000066722-comptes.html)
 - GUILLEMOT CORPORATION : CHIFFRE D’AFFAIRES CONSOLIDE ANNUEL ... : Jan 29, 2026 · Le chiffre d’affaires annuel s’établit à 127,2 millions d’euros, supérieur aux dernières prévisions de 120 millions d’euros, et en légère croissance de 2% par rapport à l’année ... (https://www.boursorama.com/bourse/actualites/guillemot-corporation-chiffre-d-affaires-consolide-annuel-2025-2-e9f1aca66a079a7552f46f11ed7785dc)
+- Guillemot Corporation Investor Relations — Annual Reports ... : Dec 31, 2025 · Guillemot Corporation investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/guillemot-corporation/)

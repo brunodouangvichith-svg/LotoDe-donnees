@@ -1,6 +1,6 @@
 # Arendals Fossekompani ASA (AFK.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 2,175
 - Devise : NOK
-- Capitalisation : 10,364,194,816
-- PER (prévu) : 58.90625
-- Cours / valeur comptable : 2.182395
+- Capitalisation : 10,694,089,728
+- PER (prévu) : 60.78125
+- Cours / valeur comptable : 2.251861
 - Marge nette : -4.8%
 - Marge opérationnelle : 13.8%
 - ROE : -3.7%
@@ -69,22 +69,22 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de Arendals Fossekompani ASA : Visualisez les marques concurrentes de Arendals Fossekompani ASA en 1 clic · Electric Power Development Co., Ltd. 
-- Arendals Fossekompani ASA Competitors  Companies like Arendals Fossekompani ASA : View Arendals Fossekompani ASA's top competitors like DNV, EDP, and Fortum. Nordex a une grande expertise dans la construction clé en main. 
-- Arendals Fossekompani 2025 Company Profile: Stock Performance & Earnings  PitchBook : Arendals Fossekompani FAQs: Who are Arendals Fossekompani’s competitors? Drax Group and Statkraft are competitors of Arendals Fossekompani. 
-- Arendals Fossekompani ASA: Actionnaires Dirigeants et Profil Société  0DHA  NO0003572802  Zonebourse : En outre, AFK opère à l'échelle mondiale dans de nombreux secteurs d'avenir, notamment l'impression 3D, le négoce d'algues, les services… 
+- Reports & Presentations - Arendals Fossekompani : Nov 10, 2026 · Reports & Presentations Download annual and quarterly reports and other relevant publications from Arendals Fossekompani. (https://arendalsfossekompani.no/en/investor-relations/reports-and-presentations)
+- Arendals Fossekompani ASA: Actionnaires Dirigeants et Profil ... : Arendals Fossekompani ASA (AFK) est une société d'investissement dans les technologies vertes basée en Norvège qui possède des entreprises liées à l'énergie et à la technologie qui ... (https://www.zonebourse.com/cours/action/ARENDALS-FOSSEKOMPANI-ASA-1413070/societe/)
+- Arendals Fossekompani ASA (OSL:AFK) Revenue - Stock Analysis : 4 hours ago · Arendals Fossekompani ASA had revenue of 888.00M NOK in the quarter ending September 30, 2026, with 4.10% growth. This brings the company's total for the last twelve months to 3.68B, down 4.44% year-over-year. (https://stockanalysis.com/quote/osl/AFK/revenue/)
+- Long-term industrial investment company. - Arendals Fossekompani : Our portfolio companies operate in industries such as vertical software and analytics, satellite communications, induction technology, industrial 3D printing, property, and hydropower. Arendals Fossekompani has created value for its shareholders for  (https://arendalsfossekompani.no/en)
 
 ## Recherche web : résultats et perspectives
 
 - Reports & Presentations - Arendals Fossekompani : Nov 10, 2026 · Download annual and quarterly reports and other relevant publications from Arendals Fossekompani. (https://arendalsfossekompani.no/en/investor-relations/reports-and-presentations)
 - Investor relations - Arendals Fossekompani : Here you will find financial reports, presentations, rating opinions and other key information. Arendals Fossekompani announces dividends on an annual basis. We are committed to creating shareholder value through dividends and long-term share price g (https://arendalsfossekompani.no/en/investor-relations)
-- Arendals Fossekompani 2026 filings — annual reports ... : All 40 regulatory filings released by Arendals Fossekompani in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arendals-fossekompani/2026/)
-- Arendals Fossekompani Investor Relations — Annual Reports ... : Arendals Fossekompani investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/arendals-fossekompani/)
+- Arendals Fossekompani 2026 filings: annual reports ... : All 40 regulatory filings released by Arendals Fossekompani in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/arendals-fossekompani/2026/)
+- Arendals Fossekompani ASA publie ses perspectives de ... : Nov 10, 2026 · Arendals Fossekompani ASA a publié ses perspectives de résultats pour le groupe au titre de l’exercice 2026. Le chiffre d’affaires total pour 2026 devrait être conforme à celui de 2025. (https://www.zonebourse.com/actualite-bourse/arendals-fossekompani-asa-publie-ses-perspectives-de-resultats-pour-la-exercice-2026-ce7851dbdf89f125)

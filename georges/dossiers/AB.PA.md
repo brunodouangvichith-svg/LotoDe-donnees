@@ -1,6 +1,6 @@
 # AB Science S.A. (AB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,11 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- AB Science SA, AB:PAR profile - FT.com - Financial Times : 4 days ago · AB Science SA, also known as AB Science, is a France-based pharmaceutical company specialized in the research, discovery, development and marketing of protein kinase inhibitors (PKIs). (https://markets.ft.com/data/equities/tearsheet/profile?s=AB:PAR)
+- Compare AB Science SA (AB) vs. Competitors - TipRanks : Find AB Science SA Stock competitors. Compare other Stocks that are similar to AB in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:ab/similar-stocks)
+- AB SCIENCE Cours Action AB, Cotation Bourse Euronext Paris ... : Le cours de l'action AB SCIENCE AB en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPAB/)
+- AB Science S.A. (ABSCF) Stock Competitors & Similar Stocks ... : AB Science S.A. (ABSCF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ABSCF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- AB SCIENCE S : Le chiffre d’affaires est en hausse de 10% par rapport au 31 décembre 2023 et s’élève à 1.072 milliers d’euros au 31 décembre 2024 contre 970 milliers d’euros au 31 décembre 2023 et 958… 
-- ABSCIENCES (EPA:AB)  AB Science annonce ses résultats financiers annuels arrêtés au 31 décembre 2025 et présente un poin : May 13, 2026 - Le chiffre d’affaires est en hausse de 10% par rapport au 31 décembre 2024 et s’élève à 1.174 milliers d’euros au 31 décembre 
-- AB Science annonce ses résultats financiers annuels arrêtés au 31 décembre 2025 et présente un point sur ses activités : May 13, 2026 - Le chiffre d’affaires est en hausse de 10% par rapport au 31 décembre 2024 et s’élève à 1.174 milliers d’euros au 31 décembre 2025 contre… 
-- AB SCIENCE – Rapport Financier Annuel 2024 RAPPORT FINANCIER ANNUEL 2024 : AB SCIENCE S.A. Société Anonyme au capital de 646 379,67 euros · Siège social : 3, avenue George V, 75008 PARIS 
+- Comptes et résultats AB Science : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'AB Science : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ab-science-FR0010557264-comptes.html)
+- AB SCIENCE PRÉSENTE SES RÉSULTATS FINANCIERS ANNUELS AU 31 ... : AB Science a annoncé en avril 2026 une suspension volontaire et temporaire des essais cliniques en Europe et une Concentration des ressources sur la phase III du masitinib dans la SLA et la phase I de l'AB8939 dans la leucémie myéloïde aiguë (LMA). (https://www.ab-science.com/wp-content/uploads/2026/05/AB-SCIENCE-Resultats-2025-VFR-VF.pdf)
+- Société AB SCIENCE : Chiffre d'affaires, statuts, extrait d ... : Découvrez toutes les fonctionnalités de la plateforme. Chargement des documents... Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procé (https://www.pappers.fr/entreprise/ab-science-438479941)
+- Société AB SCIENCE à PARIS (75008). Chiffre d'affaires ... : Valorisation Valeur économique calculé à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. (https://www.societe.com/societe/ab-science-438479941.html)

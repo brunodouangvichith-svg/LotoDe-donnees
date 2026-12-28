@@ -1,6 +1,6 @@
 # Guidotti Ships S.R.L. (GDT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -62,11 +62,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Guidotti Ships : Da oltre 25 anni, un partner affidabile per logistica offshore, ricerca marina e interventi ambientali. Guidotti Ships è un’azienda marittima italiana specializzata in supporto offshore, trasferimento tecnico, protezione ambientale e operazioni di ri (https://www.guidottiships.it/)
+- Guidotti Ships S.R.L.: Financial Data Forecasts Estimates and ... : Guidotti Ships S.R.L.: Forcasts, revenue, earnings, analysts expectations, ratios for Guidotti Ships S.R.L. Stock  GDT  IT0005723074 (https://www.marketscreener.com/quote/stock/GUIDOTTI-SHIPS-S-R-L-213342151/finances/)
+- Guidotti Ships S.R.L.: Shareholders Board Members Managers ... : Guidotti Ships S.R.L.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Borsa Italiana: GDT  Borsa Italiana (https://www.marketscreener.com/quote/stock/GUIDOTTI-SHIPS-S-R-L-213342151/company/)
+- Guidotti Ships S.R.L. (BIT:GDT) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Guidotti Ships S.R.L. (BIT:GDT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/GDT/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- Guidotti Ships S.R.L. publie ses résultats pour l'exercice ... : Jul 24, 2026 · Guidotti Ships S.R.L. a communiqué ses résultats financiers pour l'exercice complet achevé le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre... (https://www.zonebourse.com/actualite-bourse/guidotti-ships-s-r-l-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7f51d3d08cf723)
-- Guidotti Ships S.R.L. Reports Earnings Results for the Full ... : Jul 23, 2026 · Guidotti Ships S.R.L. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 5.97 million compared to EUR 4.92 million a year ago.... (https://www.marketscreener.com/news/guidotti-ships-s-r-l-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7f51d3d08cf723)
-- Guidotti Ships S.R.L.: Financial Data Forecasts Estimates and ... : Guidotti Ships S.R.L.: Forcasts, revenue, earnings, analysts expectations, ratios for Guidotti Ships S.R.L. Stock  GDT  IT0005723074 (https://www.marketscreener.com/quote/stock/GUIDOTTI-SHIPS-S-R-L-213342151/finances/)
-- Guidotti Ships S.p.A. Investor Relations — Annual Reports ... : Guidotti Ships S.p.A. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/guidotti-ships-spa/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

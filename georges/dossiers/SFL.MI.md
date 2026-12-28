@@ -1,6 +1,6 @@
 # Safilo Group S.p.A. (SFL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,368
 - Devise : EUR
-- Capitalisation : 776,379,264
-- PER (12 mois) : 16.766668
-- PER (prévu) : 14.527076
-- Cours / valeur comptable : 1.76028
+- Capitalisation : 790,270,720
+- PER (12 mois) : 17.066668
+- PER (prévu) : 14.7870035
+- Cours / valeur comptable : 1.7917761
 - Marge nette : 5.4%
 - Marge opérationnelle : 7.2%
 - ROE : 11.5%
@@ -73,10 +73,7 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Recherche web : secteur et parts de marché
 
-- Safilo Group SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Safilo Group SpA key competitors and market peers. (https://www.globaldata.com/company-profile/safilo-group-spa/competitors/)
-- Safilo Group Competitors - Comparably : Safilo Group Competitors Safilo Group competitors include Kering, Essilor and Specsavers. Safilo Group ranks 1st in Overall Culture Score on Comparably vs its competitors. (https://www.comparably.com/companies/safilo-group/competitors)
-- Safilo Group S.p.A. (SAFLY) Stock Competitors & Similar ...Safilo Group Competitors and Alternatives - OwlerAnalyse Safi : Safilo Group S.p.A. (SAFLY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Safilo Group's top competitors include De Rigo S.p.A., Marcolin and Luxottica. See  (https://seekingalpha.com/symbol/SAFLY/peers/comparison)
-- Safilo Group Competitors and Alternatives - Owler : Safilo Group's top competitors include De Rigo S.p.A., Marcolin and Luxottica. See the full list of Safilo Group alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/safilogroup/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # écomiam SA (ALECO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 42
 - Devise : EUR
-- Capitalisation : 11,995,854
-- PER (prévu) : -45.875004
-- Cours / valeur comptable : 3.8959663
+- Capitalisation : 11,897,795
+- PER (prévu) : -45.500004
+- Cours / valeur comptable : 3.864119
 - Marge nette : -7.7%
 - Marge opérationnelle : -5.9%
 - ROE : -73.7%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Accueil - écomiam : Nov 23, 2026 · News 23/11/2026 à 07:30 écomiam franchit une nouvelle étape dans sa trajectoire de transformation avec le renforcement de ses ressources financières qui permet de poursuivre son plan de performance et de préparer le retour à la rentabi (https://www.ecomiam-bourse.com/)
-- La Société - écomiam : La Société écomiam, spécialisée dans la distribution de produits frais surgelés. Le Groupe s'appuie sur des convictions fortes, à l'écoute des nouveaux besoins des consommateurs et sur un modèle économique précurseur. Ainsi, l'offre d' écomiam s'insc (https://www.ecomiam-bourse.com/la-societe)
+- écomiam (EPA:ALECO) Stock Price, Chart & NewsÉcomiam : +6 % de croissance en magasins malgré un réseau ...Accueil - écom : 6 days ago · Get the latest écomiam SA (EPA:ALECO) stock price quote with financials, statistics, dividends, charts, historical data and more. Apr 22, 2026 · Le distributeur spécialisé de produits surgelés écomiam a publié ses résultats du premier se (https://stockanalysis.com/quote/epa/ALECO/)
 - Écomiam : +6 % de croissance en magasins malgré un réseau ... : Apr 22, 2026 · Le distributeur spécialisé de produits surgelés écomiam a publié ses résultats du premier semestre de l'exercice 2025/26, marqués par une progression du chiffre d'affaires magasins de 6,0 % à périmètre comparable, pour un montant de 20 (https://www.ideal-investisseur.fr/actions-b/comiam-6-de-croissance-en-magasins-malgr-un-rseau-resserr-56-points-de-vente/17961.html)
-- écomiam (EPA:ALECO) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for écomiam SA (EPA:ALECO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALECO/revenue/)
+- Accueil - écomiam : Nov 23, 2026 · News 23/11/2026 à 07:30 écomiam franchit une nouvelle étape dans sa trajectoire de transformation avec le renforcement de ses ressources financières qui permet de poursuivre son plan de performance et de préparer le retour à la rentabi (https://www.ecomiam-bourse.com/)
+- écomiam SA (ALECO.PA) Stock Price, News, Quote & History ... : Find the latest écomiam SA (ALECO.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALECO.PA/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- ECOMIAM : Résultats annuels 2024/25 : trajectoire opérationnelle en amélioration continue et progression solide de l'act : January 29, 2026 - Le chiffre d'affaires consolidé de l'exercice 2024/25 atteint 39,1 M€, en retrait de 3,3%, intégrant les autres produits liés à la… 
-- écomiam - Communiqués de presse : Le chiffre d'affaires consolidé 2022/23 s'élève à 41,4 M€, en croissance de 7,2% par rapport à l'exercice précédent. 
-- Accueil - écomiam : En savoir plus · Présentation · Résultats annuels 2023/24 & Chiffre d’affaires T1 2024/25 
-- Ecomiam : chiffre d'affaires annuel de 36 M€ placement privé de 1,35 M€ : November 23, 2026 - Sur l'exercice 2025/26, écomiam réalise un chiffre d'affaires annuel de 36,0 M€, en retrait de 5,7% par rapport à l'exercice précédent. 
+- écomiam - Documents financiers : Recevez gratuitement par e-mail toute l'information financière d'écomiam en vous inscrivant ici. Chaque document PDF a été scanné par antivirus et intègre une empreinte numérique SECURITY MASTER Footprint. Pour contrôler son authenticité : (https://www.ecomiam-bourse.com/informations-financieres/documents-financiers)
+- écomiam - Informations financières : Jan 30, 2025 · Ainsi, le Groupe est confiant dans la réalisation de ses ambitions 2028 qui visent à atteindre un réseau de 100 magasins, avec un chiffre d'affaires d'environ 100 M€, ce qui devrait conduire à un résultat d'exploitation de l'ordre de 4 (https://www.ecomiam-bourse.com/informations-financieres?ID=ACTUS-0-89764)
+- Comptes et résultats Ecomiam : chiffre d'affaires, résultat ... : Les comptes 2025 d'Ecomiam prolongent la trajectoire des exercices précédents. Le chiffre d'affaires recule de 3,3 %, à 39 M€ contre 40 M€ sur l'exercice précédent. Le résultat net s'établit à -4 M€ (-11,9 % vs 2024). La marge opérationnelle (EBIT /  (https://www.ideal-investisseur.fr/actions/ecomiam-FR0013534617-comptes.html)
+- Chiffre d'affaires et résultat Ecomiam, comptes détaillés ... : Consultez les comptes détaillés de la société Ecomiam. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/ecomiam-FR0013534617,FR.html)

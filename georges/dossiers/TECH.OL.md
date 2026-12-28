@@ -1,6 +1,6 @@
 # Techstep ASA (TECH.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 180
 - Devise : NOK
-- Capitalisation : 259,894,832
-- PER (prévu) : 1.2964287
-- Cours / valeur comptable : 0.25180355
+- Capitalisation : 352,254,144
+- PER (prévu) : 1.7571429
+- Cours / valeur comptable : 0.34128746
 - Marge nette : -30.5%
 - Marge opérationnelle : -28.1%
 - ROE : -69.4%
@@ -73,10 +73,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Techstep ASA (0K2D) Publicly Disclosed Competitors ... - ADVFN : Techstep ASA (0K2D) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0K2D/competitors)
 - Techstep ASA : Performances sectorielles - Logiciels - Autres : Dec 18, 2026 · Comparaison sectorielle Techstep ASA Logiciels - Autres (Technologie) - Performances sectorielles TECH: (https://www.zonebourse.com/cours/action/TECHSTEP-ASA-1413094/secteur/)
-- Techstep ASA, TECH:OSL profile - FT.com - Financial Times : 3 days ago · Techstep ASA (TECH:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TECH:OSL)
+- Techstep ASA, TECH:OSL profile - FT.com - Financial Times : 5 days ago · Birdstep Technology ASA is a Norway-based company engaged in the field of connectivity, mobility and security solutions for mobile operators, service providers and firms. Its activities are... (https://markets.ft.com/data/equities/tearsheet/profile?s=TECH:OSL)
 - Concurrents de techstep.no - Top sites comme techstep.no ... : Les 10 sites les plus performants comme techstep.no en novembre 2026 sont classés par leur affinité avec techstep.no en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/techstep.no/competitors/)
+- Aperçu financier de Techstep ASA (TECH.OL) : Ces chiffres proviennent des rapports annuels et intermédiaires de Techstep ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les péri (https://companiesmarketcap.com/fr/techstep-asa/apercu/)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # Magnora Data Center ASA (MDATA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Real Estate - Development
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 1,618,059,136
-- PER (prévu) : 1.7307694
-- Cours / valeur comptable : 2.7593257
+- Capitalisation : 1,580,104,576
+- PER (prévu) : 1.690171
+- Cours / valeur comptable : 2.6946006
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Dette / capitaux propres (%) : 3.367
@@ -63,11 +63,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Compare MAGNORA DATA CENTER ASA (MDATA) vs. Competitors : Find MAGNORA DATA CENTER ASA Stock competitors. Compare other Stocks that are similar to MDATA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:mdata/similar-stocks)
+- Magnora Data Center ASA : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Magnora Data Center ASA Logiciels - Autres (Technologie) - Performances sectorielles LX5:FRA (https://www.zonebourse.com/cours/action/MAGNORA-DATA-CENTER-ASA-209670855/secteur-revisions/)
+- Magnora Data Center ASA : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Magnora Data Center ASA Logiciels - Autres (Technologie) - Performances sectorielles MDATA: (https://www.zonebourse.com/cours/action/MAGNORA-DATA-CENTER-ASA-209670711/secteur-consensus/)
+- Magnora Data Center Asa (MDATA) - Investing.com France : Cours de l'action Magnora Data Center Asa en bourse Oslo, y compris cotation action MDATA en direct, dernier prix OL:MDATA: 15,88, et bien plus encore. (https://fr.investing.com/equities/magnora-data-center-asa)
 
 ## Recherche web : résultats et perspectives
 
 - Annual Report 2025 - magnoraasa.com : Magnora has consistently adapted to shifts in the marketplace, and in 2025 the company expanded into data center development and operations, adding a strategic new segment and creating a source of recurring revenue. (https://magnoraasa.com/wp-content/uploads/2026/02/Magnora-ASA-Annual-Report-2025.pdf)
 - MAGNORA DATA CENTER : Magnora Data Center ASA ('the Group') was established as a spin-off from Magnora ASA in 2026 where the data center business became a standalone, dedicated platform with access to AI customers and capital markets. Magnora ASA owns 52.0% of the shares  (https://magnoradc.com/wp-content/uploads/2026/10/Magnora-Data-Center-ASA-Q3-2026-Report.pdf)
-- Summary of 2025 – Annual Report 2025 – Magnora ASA : A major strategic milestone was our entry into the data center industry this year. We established Magnora Data Center AB in Sweden and acquired a majority stake in Storespeed AS in Norway. (https://magnora.wrep.it/annual-report-2025/sec/2)
 - MDATA - Magnora Data Center ASA Earnings Reports, Summaries ... : Dec 4, 2026 · Explore Magnora Data Center ASA (MDATA:XOSL) earnings reports, earnings call transcripts, and AI-powered earnings summaries. Review company results, performance trends, and strategic... (https://www.morningstar.com/stocks/xosl/mdata/earnings)
+- Annual Report 2025 – Magnora ASA : Magnora has consistently adapted to shifts in the marketplace, and in 2025 the company expanded into data center development and operations, adding a strategic new segment and creating a source of recurring revenue. (https://magnora.wrep.it/annual-report-2025)

@@ -1,6 +1,6 @@
 # Colruyt Group N.V. (COLR.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 30,000
 - Devise : EUR
-- Capitalisation : 4,430,222,848
-- PER (12 mois) : 11.980707
-- PER (prévu) : 13.480219
-- Cours / valeur comptable : 1.346001
+- Capitalisation : 4,404,809,216
+- PER (12 mois) : 11.993569
+- PER (prévu) : 13.494691
+- Cours / valeur comptable : 1.347446
 - Marge nette : 3.3%
 - Marge opérationnelle : 4.7%
 - ROE : 11.7%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-06-15
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Colruyt Group NV (PK) (CUYTF) Comparaison des Concurrents ... : Nov 15, 2026 · Colruyt Group NV (PK) (CUYTF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/CUYTF/concurrents)
 - Top Colruyt Group Competitors and Alternatives  Craft.co : Colruyt Group's main competitors include Rallye, Coop Group, B&M European Value Retail and DIA (Distribuidora Internacional de Alimentacion). Compare Colruyt Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/colruyt/competitors)
 - Key figures  Colruyt Group : Mar 31, 2026 · Discover Colruyt Group in a few key figures. (https://www.colruytgroup.com/en/investor-relations/key-figures)
-- Chiffres clés  Colruyt Group : Mar 31, 2026 · Combien de magasins possède Colruyt Group ? Combien de collaborateurs y travaillent ? À combien s'élève le chiffre d'affaires ? Voici nos chiffres clés. (https://www.colruytgroup.com/fr/investor-relations/chiffres-cles)
+- Colruyt Group NV (0N4Y) Comparaison des Concurrents Déclarés ... : Colruyt Group NV (0N4Y) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0N4Y/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels - Colruyt Group : Jul 31, 2021 · Rapports annuels Vous trouverez ci-dessous nos rapports annuels des dix derniers exercices. Vous pouvez les consulter en format pdf. (https://www.colruytgroup.com/fr/investor-relations/rapports-annuels)
-- Annual reports - Colruyt Group : Colruyt Group's annual reports of the last ten financial years. (https://www.colruytgroup.com/en/investor-relations/annual-reports)
+- Annual reports - Colruyt Group : Jul 31, 2025 · You can view them in PDF format. Colruyt Group's annual reports of the last ten financial years. (https://www.colruytgroup.com/en/investor-relations/annual-reports)
+- Rapports annuels - Colruyt Group : Jul 31, 2021 · Vous trouverez ci-dessous nos rapports annuels des dix derniers exercices. Vous pouvez les consulter en format pdf. Jetez un coup d’œil sur nos réalisations de ces dernières années. Le rapport annuel contient également notre rapport de (https://www.colruytgroup.com/fr/investor-relations/rapports-annuels)
 - Colruyt : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Colruyt : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/colruyt-BE0974256852-comptes.html)
 - Colruyt Group (0400.378.485) : Chiffre d'affaires & dirigeants : Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour des application (https://www.pappers.be/fr/company/colruyt-group-0400378485)

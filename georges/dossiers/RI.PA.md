@@ -1,6 +1,6 @@
 # Pernod Ricard SA (RI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 16,006
 - Devise : EUR
-- Capitalisation : 17,147,417,600
-- PER (12 mois) : 14.272537
-- PER (prévu) : 11.540919
-- Cours / valeur comptable : 1.1054461
+- Capitalisation : 17,112,156,160
+- PER (12 mois) : 14.243187
+- PER (prévu) : 11.5705185
+- Cours / valeur comptable : 1.1031729
 - Marge nette : 12.8%
 - Marge opérationnelle : 25.7%
 - ROE : 7.6%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Pernod Ricard Competitors & Alternatives (2026) - ZoomInfo : Pernod Ricard competitors & alternatives Pernod Ricard is a global leader in the wine and spirits industry, renowned for its extensive portfolio of premium brands and commitment to conviviality. As a major player in the manufacturing and distribution (https://www.zoominfo.com/competitors/pernod-ricard-s-a/353836688)
 - Pernod Ricard : analyse du groupe et chiffres clés - Xerfi : Dec 1, 2026 · Pernod Ricard réalise environ 95% de son chiffre d’affaires à l’international. En 2024, le groupe s’est séparé d’une grande partie de son portefeuille de vins étrangers, confirmant sa volonté de se concentrer sur son portefeuille de mar (https://www.xerfi.com/presentationetude/pernod-ricard-etude-groupe_ent14)
-- Pernod Ricard SA (PRNDY) Stock Competitors & Similar Stocks ...Analyse Pernod Ricard S.A. de la part de marché pour févr : Pernod Ricard SA (PRNDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Consultez les performances de Pernod Ricard S.A. pendant février 2024, analysez l'état (https://seekingalpha.com/symbol/PRNDY/peers/comparison)
+- Pernod Ricard Competitors & Alternatives (2026) - ZoomInfo : Pernod Ricard competitors & alternatives Pernod Ricard is a global leader in the wine and spirits industry, renowned for its extensive portfolio of premium brands and commitment to conviviality. As a major player in the manufacturing and distribution (https://www.zoominfo.com/competitors/pernod-ricard-s-a/353836688)
 - Analyse Pernod Ricard S.A. de la part de marché pour février 2024 : Consultez les performances de Pernod Ricard S.A. pendant février 2024, analysez l'état des actions Pernod Ricard S.A. et la situation financière, découvrez les principaux concurrents de Pernod Ricard S.A., les présences numériques et plus encore - Cl (https://www.similarweb.com/fr/company/pernod-ricard.com/)
+- Pernod Ricard SA (PRNDY) Stock Competitors & Similar Stocks ...Pernod Ricard : secteur d’activité, comparables et ...Chi : Pernod Ricard SA (PRNDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Pernod Ricard et son secteur Boissons : comparaison avec 20 sociétés comparables, perf (https://seekingalpha.com/symbol/PRNDY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Chiffre d’affaires et Résultats annuels 2025/26  Pernod Ricard : Aug 27, 2026 · Une exécution rigoureuse permettant de défendre la marge, de réaliser des gains d’efficacité et de renforcer la génération de cash. Le chiffre d’affaires 2025/26 est en déclin organique de -3,9%. Hors États-Unis et Chine, il progresse  (https://www.pernod-ricard.com/fr/media/chiffre-d-affaires-et-resultats-annuels-202526)
-- Chiffre d’affaires et Résultats annuels 2024/25  Pernod Ricard : Aug 28, 2025 · Le chiffre d’affaires de l’exercice 2024/25 s’élève à 10 959 M€, -3,0% en organique et -5,5% en publié, du fait d’un impact négatif des taux de change de -277M€, principalement dû à la livre turque, au peso argentin et à la roupie indi (https://www.pernod-ricard.com/fr/media/chiffre-d-affaires-et-resultats-annuels-202425)
-- Comptes et résultats Pernod Ricard : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Pernod Ricard : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/pernod-ricard-FR0000120693-comptes.html)
+- Chiffre d’affaires et Résultats annuels 2023/24  Pernod Ricard : Aug 29, 2024 · « Pernod Ricard réalise une performance solide sur l’exercice 2023/24 dans un environnement économique et géopolitique incertain et marqué par la normalisation du marché des spiritueux après deux années de croissance exceptionnelle pos (https://www.pernod-ricard.com/fr/media/chiffre-d-affaires-et-resultats-annuels-202324)
 - Pernod Ricard SA (via Public) / Chiffre d’affaires et ... : Aug 26, 2026 · Le chiffre d'affaires 2025/26 s'élève à 9 404 M€, en baisse organique de -3,9 % (-14,2 % en publié), avec un impact de change négatif principalement lié au dollar américain, à la roupie indienne et à la livre turque, ainsi qu'un effet  (https://ebs.publicnow.com/view/5FFB7CCD869FD8DC3EB67F38CBAA1E4F92AE2A51)
+- Comptes et résultats Pernod Ricard : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Pernod Ricard : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/pernod-ricard-FR0000120693-comptes.html)

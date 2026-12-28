@@ -1,6 +1,6 @@
 # Ferrari Group PLC (FERGR.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 2,173
 - Devise : EUR
-- Capitalisation : 829,916,992
-- PER (12 mois) : 13.772727
-- PER (prévu) : 13.600048
-- Cours / valeur comptable : 3.9607842
+- Capitalisation : 826,265,024
+- PER (12 mois) : 13.712121
+- PER (prévu) : 13.540201
+- Cours / valeur comptable : 3.943355
 - Marge nette : 16.8%
 - Marge opérationnelle : 19.9%
 - ROE : 31.3%
@@ -68,14 +68,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Voiture de luxe : Ferrari distance ses rivaux dans un marché ...Ferrari, Lamborghini, Aston Martin : Qui domine le march : Nov 13, 2023 · Le constructeur italien fait figure de lièvre pour tout un secteur, alors que nombre de concurrents tentent de profiter d'un contexte en or massif. « Le luxe et l'hyper luxe se portent très... Sep 22, 2026 · Découvrez quel constructeur (https://www.lesechos.fr/industrie-services/automobile/voiture-de-luxe-ferrari-distance-ses-rivaux-dans-un-marche-survolte-2028340)
+- Voiture de luxe : Ferrari distance ses rivaux dans un marché ...Ferrari NV (2FE) Comparaison des Concurrents Déclarés .. : Nov 13, 2023 · Le constructeur italien fait figure de lièvre pour tout un secteur, alors que nombre de concurrents tentent de profiter d'un contexte en or massif. « Le luxe et l'hyper luxe se portent très... Ferrari NV (2FE) comparaison des indicateu (https://www.lesechos.fr/industrie-services/automobile/voiture-de-luxe-ferrari-distance-ses-rivaux-dans-un-marche-survolte-2028340)
+- Ferrari NV (2FE) Comparaison des Concurrents Déclarés ... : Ferrari NV (2FE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/2FE/concurrents)
 - Ferrari, Lamborghini, Aston Martin : Qui domine le marché ? : Sep 22, 2026 · Découvrez quel constructeur domine les ventes entre Ferrari, Lamborghini et Aston Martin dans notre analyse exclusive et comparative. (https://groupejean-auto.fr/ferrari-lamborghini-aston-ventes/)
 - Ferrari Group PLC : Comparaison Sectorielle (Opérateurs de ... : Comparaison sectorielle Ferrari Group PLC Opérateurs de logistique intégrés (Valeurs industrielles) - Performances sectorielles FERGR:AMS (https://www.zonebourse.com/cours/action/FERRARI-GROUP-PLC-182730507/secteur-revisions/)
-- Ferrari N V Competitors: Market Share & Financial Comparison ... : Dec 3, 2026 · Ferrari N V's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Ferrari N V (RACE) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus e (https://csimarket.com/stocks/RACE-Competitors)
 
 ## Recherche web : résultats et perspectives
 
+- Comptes et résultats Ferrari Group : chiffre d'affaires ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Ferrari Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ferrari-group-GB00BN0VZ646-comptes.html)
 - Financial Documents  Ferrari Corporate : Shareholders and bondholders may request a hard copy of Ferrari’s complete audited financial statements included on annual reports on Form 20-F, free of charge, through the following contacts: media@ferrari.com (https://www.ferrari.com/en-EN/corporate/financial-documents)
-- Comptes et résultats Ferrari Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Ferrari Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ferrari-group-GB00BN0VZ646-comptes.html)
 - Ferrari releases its 2025 Annual Report and files annual ... : Feb 19, 2026 · Ferrari N.V. (NYSE/EXM: RACE) announced today that it has published its 2025 Annual Report and filed with the United States Securities and Exchange Commission its annual report on Form 20-F, including financial statements for the fisca (https://www.ferrari.com/en-EN/corporate/articles/ferrari-releases-its-2025-annual-report-and-files-annual-report-on-form-20-f)
 - FERRARI N.V. 2025 ANNUAL REPORT AND FORM 20-F : Feb 20, 2026 · 2025 FIA World Endurance Championship season. Ferrari won both the world Manufacturers’ and Drivers’ cham-pionship titles – the first time the Prancing Horse has secured this incredible overall victory since returning. (https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025)

@@ -1,6 +1,6 @@
 # Kitron ASA (KIT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 3,241
 - Devise : NOK
-- Capitalisation : 20,867,510,272
-- PER (12 mois) : 24.187819
-- PER (prévu) : 19.44715
-- Cours / valeur comptable : 5.2230287
+- Capitalisation : 21,086,478,336
+- PER (12 mois) : 24.441626
+- PER (prévu) : 19.651213
+- Cours / valeur comptable : 5.277835
 - Marge nette : 7.1%
 - Marge opérationnelle : 9.5%
 - ROE : 25.7%
@@ -70,22 +70,22 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Kitron Competitors: Complete List & Market Landscape : The complete competitive landscape for Kitron, including HANZA, Jabil, TT Electronics, NOTE, Scanfil, Celestica, Zollner, GPV, Incap, and Sanmina. (https://www.distillintelligence.com/competitors/kitron)
+- Kitron ASA : Performances sectorielles - Réparation et ... : 6 days ago · Comparaison sectorielle Kitron ASA Réparation et entretien de matériel électronique (Technologie) - Performances sectorielles KIT: (https://www.zonebourse.com/cours/action/KITRON-ASA-1413186/secteur/)
 - Compare Kitron ASA (KIT) vs. Competitors - TipRanks : Find Kitron ASA Stock competitors. Compare other Stocks that are similar to KIT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:kit/similar-stocks)
-- Kitron ASA, KIT:OSL profile - FT.com - Financial Times : 3 days ago · Kitron ASA also provides high-level assembly (HLA) of complex electromechanical products for its customers. The Company provides its products to such sectors as Medical Devices, Industry and... (https://markets.ft.com/data/equities/tearsheet/profile?s=KIT:OSL)
-- Kitron ASA : Performances sectorielles - Réparation et ... : 4 days ago · Comparaison sectorielle Kitron ASA Réparation et entretien de matériel électronique (Technologie) - Performances sectorielles KIT: (https://www.zonebourse.com/cours/action/KITRON-ASA-1413186/secteur/)
+- Kitron ASA, KIT:OSL profile - FT.com - Financial Times : 5 days ago · Kitron ASA also provides high-level assembly (HLA) of complex electromechanical products for its customers. The Company provides its products to such sectors as Medical Devices, Industry and... (https://markets.ft.com/data/equities/tearsheet/profile?s=KIT:OSL)
+- Shareholder information - Kitron : Dec 31, 2025 · Kitron ASA is a publicly listed company on the Oslo Stock Exchange. Shareholder information includes share capital and stock market listings, legal information, articles of association, shareholder structure, dividend, external capital (https://www.kitron.com/shareholder-information)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations  Kitron (Oslo Børs: KIT) : Kitron has this year significantly upgraded its reporting on Sustainability, in line with the recommendations from the Oslo Stock Exchange. This report covers topics related to Sustainability that are of importance to Kitron and Kitron stakeholders. (https://www.kitron.com/Investors)
 - ANNUAL REPORT 2025 - sanoekitroncomprod.blob.core.windows.net : The Board of Directors believes that the annual financial statements provide a true and fair view of the net assets, financial position and result of Kitron ASA and the Kitron Group for the year. (https://sanoekitroncomprod.blob.core.windows.net/storage-prod/public/files/Annual-Reports/Kitron+Annual-Report+2025.pdf)
 - Résultats entreprise KITRON, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de KITRON KP5 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTKP5/)
-- Kitron ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Kitron ASA de 2005 à 2025 (https://companiesmarketcap.com/fr/kitron-asa/rapports-annuels/)
+- Kitron ASA (OSL:KIT) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Kitron ASA (OSL:KIT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/KIT/financials/)

@@ -1,6 +1,6 @@
 # Somec S.p.A. (SOM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 988
 - Devise : EUR
-- Capitalisation : 172,557,520
-- PER (12 mois) : 18.515627
-- PER (prévu) : 10.789058
-- Cours / valeur comptable : 5.880893
+- Capitalisation : 176,197,984
+- PER (12 mois) : 18.906252
+- PER (prévu) : 11.016675
+- Cours / valeur comptable : 6.0049624
 - Marge nette : 2.6%
 - Marge opérationnelle : 5.6%
 - ROE : 40.9%
@@ -67,11 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Statements and reports - Somec Gruppo : May 29, 2023 · 2019 11 21 Deed of merger by incorporation of 3.0 Partners S.r.l. (available only in italian) (https://www.somecgruppo.com/en/statements-and-reports/)
+- Analyse & Aperçu des parts de marché de Socomec  Similarweb : Voir les performances de Socomec en novembre 2026, analyser l'état des actions et la situation financière de Socomec, découvrir les principaux concurrents de Socomec, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/socomec.it/)
 - Top Somec Gruppo Alternatives, Competitors - CB Insights : Somec Gruppo 's top competitors include IMMSI, Eliche Radice, and Heinen & Hopman. Immsi operates as a holding company operating across the real estate, industrial, and naval sectors. The company focuses on enhancing its investments and fostering the (https://www.cbinsights.com/company/somec-spa/alternatives-competitors)
-- Somec S.p.A. : Comparaison Sectorielle (Fournitures et ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SOMEC-S-P-A-189937799/secteur-consensus/)
+- Statements and reports - Somec Gruppo : May 29, 2023 · 2019 11 21 Deed of merger by incorporation of 3.0 Partners S.r.l. (available only in italian) (https://www.somecgruppo.com/en/statements-and-reports/)
 - Somec S.p.A. : Performances sectorielles - Fournitures et ... : Principaux concurrents ... Fournitures et équipements de construction - Autres Bourse Actions (https://www.zonebourse.com/cours/action/SOMEC-S-P-A-43371375/secteur/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Société SOMEC SPA : Chiffre d'affaires, statuts, extrait d ... : Aug 10, 2025 · SOMEC SPA à ZOPPE (ITALIE) () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/somec-spa-509842159)
+- Société SOMEC (415026053) : Chiffre d'affaires, statuts ... : Jan 15, 1998 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/somec-415026053)
+- Somec SPA —Annual Report 2025 - FinancialFilings : Apr 9, 2026 · Somec SPA (SOM · IT0005329815) Annual Report 2025, published April 9, 2026. Covers: climate change (ESRS E1), circular economy (ESRS E5), own workforce (ESRS S1), value chain workers (ESRS S2). (https://financialfilings.com/filings/somec/annual-report/2026/33929701/)
+- Résultats entreprise SOMEC, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOMEC SOM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSOM/)

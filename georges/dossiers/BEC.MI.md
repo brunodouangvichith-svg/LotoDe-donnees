@@ -1,6 +1,6 @@
 # B&C Speakers S.p.A. (BEC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 383
 - Devise : EUR
-- Capitalisation : 113,817,040
-- PER (12 mois) : 13.0625
-- PER (prévu) : 10.45
-- Cours / valeur comptable : 2.150648
+- Capitalisation : 114,361,624
+- PER (12 mois) : 13.125
+- PER (prévu) : 10.5
+- Cours / valeur comptable : 2.1609383
 - Marge nette : 9.7%
 - Marge opérationnelle : 13.6%
 - ROE : 16.1%
@@ -73,11 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Financial Reports - B&C Speakers : en es B&C Speakers © 2026 P.iva/vat 01398890481 Products About B&C Product Overview Resources Distributors News & Press Support Contacts Investor center Work With Us Social Responsibility MyWhistleblowing Privacy Policy (https://www.bcspeakers.com/en/investor-center/financial-reports)
-- B&C Speakers S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle B&C Speakers S.p.A. Périphériques informatiques (Technologie) - Performances sectorielles BECm: (https://www.zonebourse.com/cours/action/B-C-SPEAKERS-S-P-A-111965113/secteur-notations/)
-- B&C Speakers S.p.A.: Shareholders Board Members Managers and ... : Dec 31, 1994 · B&C Speakers SpA is an Italy-based company primarily engaged in the manufacture of audio equipment. The Company is focused on design, production, distribution and marketing of professional loudspeakers. (https://www.marketscreener.com/quote/stock/B-C-SPEAKERS-S-P-A-286463/company/)
+- BC Speakers - B&C Speakers : At NAMM 2026, B&C Group will present innovations and solutions from B&C Speakers, 18 Sound, CIARE, and the new Eminence Pro line, demonstrating the group’s continued commitment to performance, reliability, and advanced engineering across professional (https://www.bcspeakers.com/en)
+- BEC  B&C Speakers S.p.A. Stock Overview (Italy: Milan ... : May 4, 2026 · B&C Speakers SpA engages in the design, manufacture, distribution, and marketing of acoustic transducers. Its primary product line consists of loudspeaker transducers, high and low... (https://www.barrons.com/market-data/stocks/bec?countrycode=it)
 - B&C Speakers S.p.A. Fundamental Company Report Including ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, B&C Speakers S.p.A. annual and quarterly forecasts made by stock market experts. The report also enables direct comparison to be made between B&C Speakers S.p (https://www.researchandmarkets.com/reports/4096506/bandc-speakers-s-p-a-fundamental-company-report)
+- B&C Speakers Competitors and Alternatives - Owler : B&C Speakers's top competitors include Lavoce Italiana, Faital S and RCF Group. See the full list of B&C Speakers alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/bcspeakers/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Données financières B&C Speakers S.p.A. (BEC.MI) : Le chiffre d'affaires 2024 de la société B&C Speakers S.p. A. est de 100.37 M (EUR), en augmentation de 6.75%. Le résultat net 2024 de la société B&C Speakers S.p. 
+- Compte rendu de résultats : les ventes de B&C Speakers chutent au T3 2026, l’action recule de 6,8% Par Investing.com : November 11, 2026 - La Société a déclaré un chiffre d’affaires de 66,4 millions d’euros pour la période close le 30 septembre, en recul par rapport à l’année… 
+- B&C Speakers, un chiffre d'affaires consolidé de 100 millions d'euros  Zonebourse : January 14, 2025 - (Alliance News) - B&C Speakers Spa a annoncé mardi un chiffre d'affaires consolidé de 100,0 millions d'euros pour l'exercice 2024, en… 
+- B&C Speakers S p A : Separate and consolidated financial statements at 31 December 2024  MarketScreener : April 30, 2025 - B&C Speakers Group Annual Financial Report at 31 December 2024 Prepared in compliance with International Financial Reporting Standards... 

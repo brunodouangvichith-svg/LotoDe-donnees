@@ -1,6 +1,6 @@
 # Porto Aviation Group S.p.A. (PAG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur Porto Aviation Group S.p.A. Deutsche Boerse AG : Comparaison sectorielle Porto Aviation Group S.p.A. Fabrication d'avions commerciaux (Valeurs industrielles) - Performances sectorielles M2N:FRA (https://www.zonebourse.com/cours/action/PORTO-AVIATION-GROUP-S-P--158338661/secteur/)
 - Porto Aviation Group S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Porto Aviation Group S.p.A. Fabrication d'avions commerciaux (Valeurs industrielles) - Performances sectorielles PAG:BIT (https://www.zonebourse.com/cours/action/PORTO-AVIATION-GROUP-S-P--157699362/secteur-valorisation/)
+- Secteur Porto Aviation Group S.p.A. Deutsche Boerse AG : Comparaison sectorielle Porto Aviation Group S.p.A. Fabrication d'avions commerciaux (Valeurs industrielles) - Performances sectorielles M2N:FRA (https://www.zonebourse.com/cours/action/PORTO-AVIATION-GROUP-S-P--158338661/secteur/)
 - Porto Aviation Group : Porto Aviation Group is an innovative start-up, born in the summer 2016 with the aim of designing, developing and producing airplanes of excellence. (https://www.portoaviationgroup.com/)
-- Top Porto Aviation Group Alternatives, Competitors - CB Insights : The company offers a broad range of products, including engines for commercial, military, business, general, and regional aviation, as well as helicopter engines. (https://www.cbinsights.com/company/porto-aviation-group/alternatives-competitors)
+- Porto Aviation Group S.P.A. (PAG) Similar Stocks - TipRanks : Find Porto Aviation Group S.P.A. Stock competitors. Compare other Stocks that are similar to PAG in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:pag/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
 - Porto Aviation Group 2026 filings — annual reports ... : All 21 regulatory filings released by Porto Aviation Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/porto-aviation-group/2026/)
-- Corporate  Porto Aviation Group : Dec 31, 2025 · Porto Aviation Group is an innovative start-up, born in the summer 2016 with the aim of designing, developing and producing airplanes of excellence. (https://www.portoaviationgroup.com/corporateI)
 - Porto Aviation Group 2025 filings — annual reports ... : All 27 regulatory filings released by Porto Aviation Group in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/porto-aviation-group/2025/)
+- Corporate  Porto Aviation Group : Dec 31, 2025 · Porto Aviation Group is an innovative start-up, born in the summer 2016 with the aim of designing, developing and producing airplanes of excellence. (https://www.portoaviationgroup.com/corporateI)
 - PORTO AVIATION GROUP SPA : Tale società presenta la più parte delle operazioni nei confronti di Porto Aviation Group S.p.A. e per altro le grandezze del suo bilancio risultano del tutto irrilevanti per una rappresentazione complessiva del gruppo. (https://www.portoaviationgroup.com/document/26/Fascicolo_Bilancio-2025.pdf)

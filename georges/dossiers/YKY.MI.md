@@ -1,6 +1,6 @@
 # Yakkyo S.p.A. (YKY.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 18
 - Devise : EUR
-- Capitalisation : 27,899,676
-- PER (12 mois) : 30.0
-- PER (prévu) : 14.571428
-- Cours / valeur comptable : 5.691964
+- Capitalisation : 27,626,152
+- PER (12 mois) : 29.705883
+- PER (prévu) : 14.428573
+- Cours / valeur comptable : 5.636161
 - Marge nette : 4.4%
 - Marge opérationnelle : 6.8%
 - ROE : 21.6%
@@ -61,8 +61,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Yakkyo S.p.A. : Performances sectorielles - Business to Business : Oct 7, 2026 · Comparaison sectorielle Yakkyo S.p.A. Business to Business (Technologie) - Performances sectorielles YKY:BIT (https://www.zonebourse.com/cours/action/YAKKYO-S-P-A-163671495/secteur/)
+- Yakkyo SpA (MIL:YKY) Competitors 2026 - GuruFocus : Compare Yakkyo SpA (MIL:YKY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/IT019R/analysis)
+- Yakkyo S.p.A.: Shareholders Board Members Managers and ... : Jul 19, 2016 · Yakkyo SpA is an Italy-based company engaged in the e-commerce industry. The Company focuses primarily on developing and managing e-commerce platform Yakkyofy which allows online merchants to automate order processing, as well as produ (https://www.marketscreener.com/quote/stock/YAKKYO-S-P-A-164192439/company/)
+- Yakkyo SpA, YKY:MIL profile - FT.com - Financial Times : 5 days ago · Yakkyo SpA is an Italy-based company engaged in the e-commerce industry. The Company focuses primarily on developing and managing e-commerce platform Yakkyofy which allows online merchants to... (https://markets.ft.com/data/equities/tearsheet/profile?s=YKY:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relations Yakkyo (YKY)  Financial Data : Official investor relations information for Yakkyo S.p.A. (YKY). Access financial reports, price-sensitive press releases, governance documents and shareholder information. (https://yakkyo.com/investor-relations/)
+- Yakkyo 2026 filings — annual reports & disclosures : All 41 regulatory filings released by Yakkyo in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/yakkyo/2026/)
+- Yakkyo 2025 filings — annual reports & disclosures : All 26 regulatory filings released by Yakkyo in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/yakkyo/2025/)
+- Investor Relations Yakkyo S.p.A. (YKY)  Dati Finanziari : Consulta i bilanci, i comunicati finanziari, i documenti di governance e le informazioni per gli azionisti di Yakkyo S.p.A. (YKY). (https://yakkyo.com/it/investitori/)

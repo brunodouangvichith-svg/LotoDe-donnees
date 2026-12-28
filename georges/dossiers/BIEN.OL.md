@@ -1,6 +1,6 @@
 # Bien Sparebank ASA (BIEN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -11,7 +11,7 @@
 - Devise : NOK
 - Capitalisation : 817,948,544
 - PER (12 mois) : 15.806807
-- PER (prévu) : 12.307693
+- PER (prévu) : 14.257425
 - Cours / valeur comptable : 1.2614428
 - Marge nette : 34.5%
 - Marge opérationnelle : 43.4%
@@ -55,11 +55,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Compare Bien Sparebank ASA (BIEN) vs. Competitors : Find Bien Sparebank ASA Stock competitors. Compare other Stocks that are similar to BIEN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:bien/similar-stocks)
+- Bien Sparebank ASA : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Bien Sparebank ASA Banques commerciales (Services Financiers) - Performances sectorielles ZB_167693885: (https://www.zonebourse.com/cours/action/BIEN-SPAREBANK-ASA-167693885/secteur-consensus/)
+- Bien Sparebank ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Bien Sparebank ASA Banques commerciales (Services Financiers) - Performances sectorielles ZB_167693906: (https://www.zonebourse.com/cours/action/BIEN-SPAREBANK-ASA-167693906/secteur-valorisation/)
+- Bien Sparebank ASA (BIEN) Chiffre d'affaires - Investing.com : Nov 18, 2024 · Nous avons identifié les entreprises suivantes comme étant similaires à Bien Sparebank ASA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:BIEN/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
-- Bien Sparebank ASA 2026 filings — annual reports ... : All 125 regulatory filings released by Bien Sparebank ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bien-sparebank-asa/2026/)
-- Bien Sparebank ASA (OSL:BIEN) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Bien Sparebank ASA (OSL:BIEN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BIEN/revenue/)
-- Bien Sparebank - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🏦 Banques 💳 Services financiers Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/bien-sparebank-asa/rapports-annuels/)
-- Bien Sparebank ASA (OSL:BIEN) Financials Overview : Dec 3, 2026 · Financials overview for Bien Sparebank ASA (OSL:BIEN) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BIEN/financials/)
+- recherche indisponible (No results found.)

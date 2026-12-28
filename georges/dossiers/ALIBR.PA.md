@@ -1,6 +1,6 @@
 # Calibre (ALIBR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,11 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Calibre App - Market Share, Competitor Insights in Performance And Load Testing : The top three of Calibre App’s competitors in the Performance And Load Testing category are Apache JMeter with 55.46%, The Grinder with 4.17%… 
-- Calibre (ENXTPA:ALIBR) - Stock Analysis - Simply Wall St : 6 days ago - Research Calibre's (ENXTPA:ALIBR) fundamentals, past performance, valuation, dividends and more. 
-- CALIBRE: Graphique Boursier Sectoriel  ALIBR  FR0014004QR6  Zonebourse : ACUSHNET HOLDINGS CORP. Action Acushnet Holdings Corp.; Capi.: 4,85 Md · CALIBRE: Graphique de comparaison sectorielle Produits de loisirs Action… 
-- Concurrents de calibre-ebook.com - Top sites comme calibre-ebook.com  Similarweb : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de calibre-ebook.com en octobre 2026 est mobileread.com. 
+- Taille et Part du Marché des Munitions de Petit Calibre ... : Par calibre, le calibre 5,56 mm devrait capter 33,28 % des revenus 2025 sur le marché des munitions de petit calibre. Par ailleurs, les cartouches de 6,8 mm, associées à l'arme d'infanterie de nouvelle génération (NGSW), devraient croître à un CAGR d (https://www.mordorintelligence.com/fr/industry-reports/small-caliber-ammunition-market)
+- Marché des Munitions de Calibre Moyen - Entreprises et Taille : Le rapport couvre les fabricants et les prévisions du marché des munitions de calibre moyen et est segmenté par application (létale, non létale) et par géographie (Amérique du Nord, Europe, Asie-Pacifique, Amérique latine, Moyen-Orient et Afrique). (https://www.mordorintelligence.com/fr/industry-reports/medium-caliber-ammunition-market)
+- Taille du marché des munitions de petit calibre, part ... : Dec 1, 2026 · Le marché des munitions de petit calibre devrait atteindre 13,26 milliards USD, avec un TCAC de 3,39 % en raison de la taille de l'industrie, de la part, de l'analyse des principales entreprises, de la recherche sur les segments, des te (https://www.marketresearchfuture.com/fr/reports/small-caliber-ammunition-market-31334)
+- Taille du marché des munitions de petit calibre moyen ... : Sep 17, 2026 · Dans le marché des munitions de petit calibre, les munitions à percussion centrale dominent avec la plus grande part parmi les valeurs de segment, bénéficiant de leur utilisation extensive dans les applications militaires, de maintien  (https://www.marketresearchfuture.com/fr/reports/small-medium-caliber-ammunition-market-32571)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Calibre : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Calibre : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cybergun-FR0014004QR6-comptes.html)
+- Calibre (FR0014004QR6): price, analysis, analyst consensus ... : 4 days ago · Cette page centralise les principales données de marché et financières de Calibre : le cours de Bourse, la variation, la valorisation, le dividende, le calendrier financier, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/en/stocks/cybergun-FR0014004QR6.html)
+- Calibre publie ses résultats annuels pour l'exercice clos le ... : Aug 4, 2026 · Calibre a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 20,16 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/calibre-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f50dfdc8cff26)
+- CALIBRE (ex CYBERGUN) : CALIBRE est redevenu bénéficiaire en ... : Aug 3, 2026 · CALIBRE, acteur mondial du tir, publie ses résultats annuels 2025 audités 1 . Le rapport financier annuel 2025 est mis à disposition sur le site Internet de la Société. (https://www.boursorama.com/bourse/actualites/calibre-ex-cybergun-calibre-est-redevenu-beneficiaire-en-2025-d56dc91119742f852aab01b12e540198)

@@ -1,6 +1,6 @@
 # PREATONI Group (ALPG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,14 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Preatoni Group SA, ALPG:PAR profile - FT.com : 4 days ago · Preatoni Group SA (ALPG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALPG:PAR)
 - Accueil - Preatoni Group : Fort de notre expérience et de nos succès, nous avons bâti un groupe international solide reposant sur deux piliers : la détention et l’exploitation de resorts touristiques d’une part, le développement immobilier résidentiel et tertiaire d’autre part (https://www.preatonigroup.com/)
-- PREATONI Group (EPA:ALPG) Stock Price, Chart & NewsPreatoni Group : comptes, chiffre d'affaires, résultat net et ...Prea : 2 days ago · Get the latest PREATONI Group (EPA:ALPG) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Preatoni Group : chiffre d'affaires, résultat ne (https://stockanalysis.com/quote/epa/ALPG/)
+- Preatoni Group SA, ALPG:PAR profile - FT.com : 6 days ago · Preatoni Group SA (ALPG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALPG:PAR)
+- Preatoni Group (FR001400WXE7) : cours, analyse, consensus des ... : 6 days ago · Cette page centralise les principales données de marché et financières de Preatoni Group : le cours de Bourse, la variation, la valorisation, le consensus des analystes, le calendrier financier, les résultats publiés et les dernières act (https://www.ideal-investisseur.fr/actions/preatoni-group-FR001400WXE7.html)
 - Preatoni Group : comptes, chiffre d'affaires, résultat net et ... : Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Preatoni Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/preatoni-group-FR001400WXE7-comptes.html)
 
 ## Recherche web : résultats et perspectives
 
-- Financial documents - Preatoni Group : Apr 30, 2026 · La réussite de Preatoni Group depuis 30 ans repose sur une perception anticipée des besoins de ses clients. (https://www.preatonigroup.com/en/investors/financial-documents)
 - Comptes et résultats Preatoni Group : chiffre d'affaires ... : Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Preatoni Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/preatoni-group-FR001400WXE7-comptes.html)
 - Documents financiers - Preatoni Group : Apr 30, 2026 · Rapport financier annuel. Rapport financier semestriel. Présentations. La réussite de Preatoni Group depuis 30 ans repose sur une perception anticipée des besoins de ses clients. (https://www.preatonigroup.com/investisseurs/documents-financiers/documents-financiers)
-- Société PREATONI GROUP : Chiffre d'affaires, statuts, extrait ... : Aug 21, 2026 · PREATONI GROUP à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/preatoni-group-917538639)
+- Financial documents - Preatoni Group : Apr 30, 2026 · La réussite de Preatoni Group depuis 30 ans repose sur une perception anticipée des besoins de ses clients. (https://www.preatonigroup.com/en/investors/financial-documents)
+- Preatoni Group 2026 filings: annual reports & disclosures : All 66 regulatory filings released by Preatoni Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/preatoni-group/2026/)

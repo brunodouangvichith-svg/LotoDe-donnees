@@ -1,6 +1,6 @@
 # IDI (IDIP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 46
 - Devise : EUR
-- Capitalisation : 478,036,352
-- PER (12 mois) : 4.7083626
-- PER (prévu) : 7.665904
-- Cours / valeur comptable : 0.59748346
+- Capitalisation : 479,463,296
+- PER (12 mois) : 4.637681
+- PER (prévu) : 7.688787
+- Cours / valeur comptable : 0.59926695
 - Marge nette : 84.6%
 - Marge opérationnelle : 83.9%
 - ROE : 13.7%
@@ -53,22 +53,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Part de marché — Wikipédia : La part de marché d'un produit, d'un service, ou d'une entreprise d'un marché donné est le pourcentage de ses ventes sur ce marché par rapport au total des ventes de ce produit faites par ses concurrents et elle-même. (https://fr.wikipedia.org/wiki/Part_de_marché)
+- Comparaison des parts de marché par secteur - vizologi.com : Jan 25, 2024 · Découvrez les dernières tendances en matière de parts de marché dans divers secteurs et comment elles se comparent les unes aux autres. (https://vizologi.com/fr/comparaison-des-parts-de-marché-par-secteur/)
+- Analyse comparative des parts de marche comment comparer ... : May 15, 2026 · L’analyse comparative des parts de marché est un aspect crucial pour comprendre le paysage concurrentiel et évaluer les performances d’une entreprise au sein de son secteur. En comparant votre part de marché avec celle de vos concurren (https://fastercapital.com/fr/contenu/Analyse-comparative-des-parts-de-marche---comment-comparer-votre-part-de-marche-avec-celle-de-vos-concurrents-et-des-leaders-du-secteur.html)
 - Part de marche indicateurs de part de marche KPI pour un ... : Aug 25, 2026 · En comprenant les nuances de la part de marché, qu'il s'agisse de la part de marché globale, de la part de segment ou de la part relative, les entreprises peuvent découvrir des opportunités et des menaces cachées et se positionner pour (https://fastercapital.com/fr/contenu/Part-de-marche---indicateurs-de-part-de-marche---KPI-pour-un-positionnement-concurrentiel.html)
-- Part de marché : définition, calcul et interprétation : Une part de marché (PDM), par définition, est un indicateur qui permet d’évaluer la position d'une entreprise par rapport à ses concurrents sur un marché spécifique. Elle peut être calculée : soit en valeur, en considérant le chiffre d'affaires génér (https://www.legalstart.fr/fiches-pratiques/business-plan/part-de-marche/)
-- Idi - Le Groupe IDI est un spécialiste du capital ... : Avec l'expertise de sa filiale IDI Emerging Markets (650M$ d’actifs sous gestion), le groupe intervient en capital investissement également dans les pays émergents. (https://www.idi.fr/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats IDI : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'IDI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/idi-FR0000051393-comptes.html)
-- Idi - Le Groupe IDI est un spécialiste du capital ... : Dec 16, 2020 · Capitaux propres consolidés : 462 M€. 3 investissements et une cession réalisés depuis le 1er janvier 2020. Capacité d'investissement de 131 M€ au 01/09/2020. IDI : Information financière trimestrielle - 3ème trimestre 2019. Hausse de  (https://www.idi.fr/en/investors/regulated-information)
-- Résultats entreprise IDI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de IDI IDIP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPIDIP/)
-- Société IDI (328479753) : Chiffre d'affaires, statuts ... : Feb 7, 2022 · Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. IDI. (https://www.pappers.fr/entreprise/idi-328479753)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

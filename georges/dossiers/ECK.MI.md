@@ -1,6 +1,6 @@
 # Ecosuntek S.p.A. (ECK.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 141
 - Devise : EUR
-- Capitalisation : 54,057,716
-- PER (12 mois) : 18.588236
-- PER (prévu) : 14.835681
-- Cours / valeur comptable : 2.5199363
+- Capitalisation : 54,399,856
+- PER (12 mois) : 21.199999
+- PER (prévu) : 14.929578
+- Cours / valeur comptable : 2.5358853
 - Marge nette : 0.2%
 - Marge opérationnelle : 1.2%
 - ROE : 29.9%
@@ -68,13 +68,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Ecosuntek SPA (ECK) Peers & Similar Stocks Comparison  ADVFN : Sep 26, 2026 · What companies are the main peers of Ecosuntek SPA (ECK)? The main peers of Ecosuntek SPA (ECK) are Yü Group PLC, ABO Energy GmbH & Co. KGaA, 7C Solarparken AG and Maxim Power Corp.. (https://www.advfn.com/stock-market/BIT/ECK/peers-comparison)
-- Ecosuntek S.p.A.: Shareholders Board Members Managers and ... : Dec 31, 2007 · Ecosuntek SpA manufactures photovoltaic plants, small wind turbines, solar and vacuum panels, as well as controllers, battery storage systems and solar inverters, among others. (https://www.marketscreener.com/quote/stock/ECOSUNTEK-S-P-A-191657825/company/)
 - Ecosuntek S.p.A. : Performances sectorielles - Services aux ... : Principaux concurrents ... Services aux collectivités d'électricité - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ECOSUNTEK-S-P-A-192028143/secteur/)
-- Ecosuntek S.p.A.: Financial Data Forecasts Estimates and ... : 4 days ago · Ecosuntek S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Ecosuntek S.p.A. Stock  ECK  IT0005654766 (https://www.marketscreener.com/quote/stock/ECOSUNTEK-S-P-A-192028143/finances/)
+- Ecosuntek - 2025 Company Profile, Team & Competitors - Tracxn : Explore Ecosuntek's in-depth company profile, including funding details, key investors, leadership, and competitors. (https://tracxn.com/d/companies/ecosuntek/__rJyw2NT02n3DK9RCdEcBVXsTnJRP6jbYTSOWAIO3JpI)
+- Ecosuntek S.p.A.: Shareholders Board Members Managers and ... : Dec 31, 2007 · Ecosuntek SpA manufactures photovoltaic plants, small wind turbines, solar and vacuum panels, as well as controllers, battery storage systems and solar inverters, among others. (https://www.marketscreener.com/quote/stock/ECOSUNTEK-S-P-A-191657825/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Ecosuntek S.p.A. publie ses résultats annuels pour l'exercice ... : May 29, 2026 · Ecosuntek S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 1 221,71... (https://www.zonebourse.com/actualite-bourse/ecosuntek-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5cd2d18bf62c)
-- Report Finanziari — Bilanci e Relazioni Semestrali  Ecosuntek : Bilanci d'esercizio consolidati e relazioni semestrali di Ecosuntek S.p.A. Archivio completo dei documenti finanziari in formato PDF. (https://ecosuntek.com/IT/ir-report.html)
-- Ecosuntek 2026 filings — annual reports & disclosures : All 61 regulatory filings released by Ecosuntek in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ecosuntek/2026/)
-- Ecosuntek S.p.A. Reports Earnings Results for the Full Year ... : May 29, 2026 · Ecosuntek S.p.A. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 1,221.71 million compared to EUR 746.01 million a year ago. (https://www.marketscreener.com/news/ecosuntek-s-p-a-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7f5cd2d18bf62c)
+- Données financières Ecosuntek S.p.A. (ECK.MI) : Le chiffre d'affaires 2025 de la société Ecosuntek S.p. A. est de 1.22 Mrd (EUR), en augmentation de 64.02%. Le résultat net 2025 de la société Ecosuntek S.p. 
+- Ecosuntek SpA, ECK:MIL financials - FT.com : May 13, 2025 - Year on year Ecosuntek SpA grew revenues 64.65% from 737.67m to 1.21bn while net income improved 43.91% from 1.57m to 2.26m. 
+- EGM under the microscope: renewable energy projects drive Ecosuntek’s profits - Il Sole 24 ORE : November 10, 2026 - In fact, as at 30 June 2026, Ecosuntek reported a 33.4 per cent surge in revenue to 806.1 million, of which as much as 803 million came… 
+- Ecosuntek S.p.A. 10-Year Income Statement, Financial Data ECK  MarketScreener : Sep. 29 · Ecosuntek S.p. A. Reports Earnings Results for the Half Year Ended June 30, 2026 · CI 

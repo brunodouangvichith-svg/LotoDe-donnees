@@ -1,6 +1,6 @@
 # Carbios SAS (ALCRB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 91
 - Devise : EUR
-- Capitalisation : 47,493,172
-- PER (prévu) : -2.6064813
-- Cours / valeur comptable : 0.24450622
+- Capitalisation : 45,131,164
+- PER (prévu) : -2.4768517
+- Cours / valeur comptable : 0.23234604
 - Marge nette : 0.0%
 - Marge opérationnelle : -404.5%
 - ROE : -17.6%
@@ -71,13 +71,13 @@ Prochaine publication de résultats : 2027-04-28
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Carbios  Similarweb : Voir les performances de Carbios en septembre 2026, analyser l'état des actions et la situation financière de Carbios, découvrir les principaux concurrents de Carbios, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/carbios.com/)
-- Carbios SAS (COOSF) Stock Competitors & Similar Stocks ... : Carbios SAS (COOSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/COOSF/peers/comparison)
 - Concurrents de CARBIOS - FranceEnvironnement : Concurrents potentiels de CARBIOS Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à CARBIOS. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/carbios-400035172/concurrents)
-- Carbios : secteur d’activité, comparables et performances ...Carbios SAS (ALCRB.PA) Stock Price, News, Quote & History . : Carbios et son secteur Produits chimiques : comparaison avec 12 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Find the latest Carbios SAS (ALCRB.PA) stock quote, history, news and other vital informatio (https://www.abcbourse.com/marches/secteur/ALCRBp)
+- Carbios SAS (EPA:ALCRB) Market Cap & Net Worth - Stock Analysis : 4 days ago · Carbios SAS has a market cap or net worth of €47.49 million as of December 24, 2026. It is the 29,450th most valuable company in the world and the 333rd biggest in France. (https://stockanalysis.com/quote/epa/ALCRB/market-cap/)
+- Carbios SAS (ENXTPA:ALCRB) - Stock Analysis - Simply Wall StQuelles perspectives pour la startup Carbios face à ses ...C : Research Carbios SAS' (ENXTPA:ALCRB) fundamentals, past performance, valuation, dividends and more. Jul 18, 2026 · Carbios face à ses concurrents : perspectives du biorecyclage enzymatique et demande réglementaire de rPET food grade en Europe jusqu'e (https://simplywall.st/stocks/fr/materials/epa-alcrb/carbios-sas-shares)
 
 ## Recherche web : résultats et perspectives
 
-- CARBIOS présente ses résultats annuels 2025 : Apr 17, 2026 · Carbios (Euronext Growth Paris : ALCRB) annonce aujourd’hui ses résultats annuels clos le 31 décembre 2025, arrêtés par le Conseil d’administration de la Société en date du 16 avril 20261. (https://www.carbios.com/newsroom/carbios-presente-ses-resultats-annuels-2025/)
-- Comptes et résultats Carbios : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Carbios : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/carbios-FR0011648716-comptes.html)
 - CARBIOS présente ses résultats annuels 2024 : Apr 11, 2025 · Le chiffre d’affaires 2024 du Groupe s’est établi à 136 K€ contre 24 K€ en 2023. Il est essentiellement constitué de produits issus d’études de faisabilité, de prestations de recherche et des premières livraisons de produits Carbios Ac (https://www.carbios.com/newsroom/carbios-presente-ses-resultats-annuels-2024/)
-- Carbios SAS (EPA:ALCRB) Financials Overview - Stock Analysis : 2 days ago · Financials overview for Carbios SAS (EPA:ALCRB) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/ALCRB/financials/)
+- Carbios présente ses résultats annuels 2025 - Carbios : Apr 17, 2026 · La Société a revu son plan d’affaires pour les prochaines années en tenant compte de sa base de coûts réduite et de ses perspectives commerciales. (https://www.carbios.com/fr/carbios-announces-fiscal-year-2025-financial-results/)
+- Comptes et résultats Carbios : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Carbios : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/carbios-FR0011648716-comptes.html)
+- Carbios SAS (EPA:ALCRB) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Carbios SAS (EPA:ALCRB) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/ALCRB/financials/)

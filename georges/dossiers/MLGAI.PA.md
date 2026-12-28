@@ -1,6 +1,6 @@
 # Grande Armee Investissement SA (MLGAI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -33,22 +33,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Grande Armee Investissement SA (MLGAI) - List of Industry ... : See the industry peers and competitors for Grande Armee Investissement SA (MLGAI). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/ENXTPA-MLGAI/industry/)
 - Grande Armee Investissement SA Fundamental Company Report ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, Grande Armee Investissement SA annual and quarterly forecasts made by stock market experts. The report also enables direct comparison to be made between Grand (https://www.researchandmarkets.com/reports/4107904/grande-armee-investissement-sa-fundamental)
+- Grande Armee Investissement GAI SA (MLGAI) PER - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Grande Armee Investissement GAI SA car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/ENXTPA:MLGAI/explorer/pe_ltm)
 - Grande Armée Investissement (G.A.I) : Sector performance ... : Sector comparison Grande Armée Investissement (G.A.I) Professional & Business Education (Academic & Educational Services) - Sector performance MLGAI:EPA (https://www.marketscreener.com/quote/stock/GRANDE-ARMEE-INVESTISSEME-5470/sector/)
-- Grande Armee Investissement SA (MLGAI.PA) - Yahoo Finance : Grande Armee Investissement SA operates in the areas of legal publishing, training, and consulting sectors in France and internationally. (https://finance.yahoo.com/quote/MLGAI.PA/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
 - Société GRANDE ARMÉE INVESTISSEMENT (G.A.I) : Chiffre d ... : Nov 4, 2026 · GRANDE ARMÉE INVESTISSEMENT (G.A.I) à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/grande-armee-investissement-gai-388261794)
+- Investissements et Développements Grande Armée - Pappers : Information générée automatiquement à partir des actes publiés par les sociétés Investissements et Développements Grande Armée et SOCIETE FINANCIERE DUBOIS ANDRE (https://www.pappers.fr/entreprise/investissements-et-developpements-grande-armee-883838476)
 - Grande Armee Investissement SA Fundamental Company Report ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, Grande Armee Investissement SA annual and quarterly forecasts made by stock market experts. The report also enables direct comparison to be made between Grand (https://www.researchandmarkets.com/reports/4107904/grande-armee-investissement-sa-fundamental)
-- Société HOLDING GRANDE ARMEE INVESTISSEMENT : Chiffre d ... : Mar 14, 2024 · HOLDING GRANDE ARMEE INVESTISSEMENT à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/holding-grande-armee-investissement-987481363)
-- Grande Armee Investissement SA (MLGAI.PA) - Yahoo Finance : Find out all the key statistics for Grande Armee Investissement SA (MLGAI.PA), including valuation measures, fiscal year financial statistics, trading record, share statistics and more. (https://finance.yahoo.com/quote/MLGAI.PA/key-statistics/?fr=sycsrp_catchall)
+- Grande Armee Investissement SA (MLGAI.PA) - Yahoo Finance : Get the detailed quarterly/annual income statement for Grande Armee Investissement SA (MLGAI.PA). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/MLGAI.PA/financials/?fr=sycsrp_catchall)

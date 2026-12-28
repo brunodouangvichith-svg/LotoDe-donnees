@@ -1,6 +1,6 @@
 # ReFuels N.V. (REFL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -72,14 +72,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- ReFuels N.V. (REFL.OL) Stock Price, News, Quote & History ... : ReFuels N.V. designs, develops, and operates biomethane and compressed natural gas (CNG) refueling stations in the United Kingdom and Europe. (https://finance.yahoo.com/quote/REFL.OL/?fr=sycsrp_catchall)
+- Compare Refuels N.V. (REFL) vs. Competitors - TipRanks : Find Refuels N.V. Stock competitors. Compare other Stocks that are similar to REFL in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:refl/similar-stocks)
 - Company ReFuels N.V. - MarketScreener.com : Nov 27, 2026 · Refuels NV is a Netherlands based integrated renewable energy supplier. The Company supplies renewable biomethane and other alternative fuels for vehicles and other commercial transport sector. (https://www.marketscreener.com/quote/stock/REFUELS-N-V-154457286/company/)
-- ReFuels: Annual report for the fiscal year ending on 31 March ... : Mar 31, 2025 · 29 August 2025: ReFuels N.V. (ticker: REFL) ("ReFuels"), one of Europe’s leading suppliers of renewable biomethane (Bio-CNG) for the decarbonisation of heavy goods vehicles, today published its audited accounts for the financial year e (https://refuels.com/news/refuels-annual-report-for-the-fiscal-year-ending-on-31-march-2025/)
-- Analyse comparative pour Refuels NV. Comparez la performance ... : Comprenez rapidement comment les performances financières de Refuels NV se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/OB:REFL/compare/DB:LYK1,DB:EGN,DB:1UJ0,ENXTAM:VPK,DB:K1P3,DB:UZH0)
+- Home - ReFuels : As a customer of ReFuels, you benefit from our accreditation from the UK’s Department for Transport (DfT), as well as the EU’s Renewable Energy Directive (RED) and the International Sustainability and Carbon Certification (ISCC). (https://refuels.com/)
+- Investor Relations - ReFuels : Dec 2, 2026 · ReFuels owns 40% of CNG Fuels, the owner and operator of UK’s largest station network for renewable biomethane (Bio-CNG), a clean, cost-competitive fuel for heavy goods vehicles (HGVs). (https://refuels.com/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
-- Refuels N.V. 2026 filings — annual reports & disclosures : All 126 regulatory filings released by Refuels N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/refuels-nv/2026/)
-- ReFuels: Annual report for the fiscal year ending on 31 March ... : Mar 31, 2025 · 29 August 2025: ReFuels N.V. (ticker: REFL) ("ReFuels"), one of Europe’s leading suppliers of renewable biomethane (Bio-CNG) for the decarbonisation of heavy goods vehicles, today published its audited accounts for the financial year e (https://refuels.com/news/refuels-annual-report-for-the-fiscal-year-ending-on-31-march-2025/)
-- ReFuels: Annual report for the financial year ending 31 March ... : Mar 31, 2026 · The annual report and audited financial statements are attached to this release and are available at ReFuels' website, www.refuels.com. The financial statements will be submitted for approval by the shareholders of ReFuels at the Annua (https://refuels.com/news/refuels-annual-report-for-the-financial-year-ending-31-march-2026/)
-- Refuels N.V. Annual Report FY2026 - financialfilings.com : Aug 28, 2026 · Management has prepared cash flow forecasts for Refuels N.V. and is satisfied that there will be sufficient cash flow to meet all operating activities of the business. (https://financialfilings.com/filings/refuels-nv/annual-report/2026/57951373/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

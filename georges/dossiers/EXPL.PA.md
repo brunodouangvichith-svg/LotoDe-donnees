@@ -1,6 +1,6 @@
 # EPC Groupe (EXPL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,000
 - Devise : EUR
-- Capitalisation : 631,861,376
-- PER (12 mois) : 21.707138
-- PER (prévu) : 15.340614
-- Cours / valeur comptable : 3.1715655
+- Capitalisation : 623,293,760
+- PER (12 mois) : 21.412804
+- PER (prévu) : 15.132606
+- Cours / valeur comptable : 3.1285613
 - Marge nette : 5.0%
 - Marge opérationnelle : 6.8%
 - ROE : 16.9%
@@ -68,10 +68,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- EPC Market Size, Share and Forecast 2025 to 2034Top 50 EPC Companies in the World (2026): By SectorTop EPC Groupe Compet : Oct 11, 2026 · The EPC market covers contractor revenue from engineering, procurement and construction contracts for energy and industrial facilities, in which one contractor takes responsibility for design, equipment purchasing, site construction an (https://growthmarketreports.com/report/epc-market-global-industry-analysis)
+- Top 50 EPC Companies in the World (2026): By Sector : Apr 22, 2026 · Which are the top EPC companies in the world? Examples of major EPC delivery firms include Bechtel, Technip Energies, Chiyoda, Saipem, McDermott and Larsen & Toubro. The strongest fit depends on the package: an onshore LNG train, offsh (https://www.constructionplacements.com/top-epc-companies-in-the-world/)
 - Top EPC Groupe Competitors and Alternatives  Craft.co : EPC Groupe's main competitors include EURENCO, Conneely, Alpha Testing and Scon. Compare EPC Groupe to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/epc-groupe/competitors)
-- Taille et Part du Marché de l'EPC Pétrole et Gaz - Analyse de ... : Taille et Part du Marché de l'EPC Pétrole et Gaz - Analyse de Croissance et Prévisions (2025 - 2030) Le rapport couvre la taille et la part du marché de l'EPC Pétrole et Gaz. Il est segmenté par secteur (amont, intermédiaire et plus), géographie (Amé (https://www.mordorintelligence.com/fr/industry-reports/oil-and-gas-epc-market)
-- EPC Market Size, Share and Forecast 2025 to 2034Taille du marché EPC Pétrole et Gaz, Part de marché ...Top 50 EPC Compan : Oct 11, 2026 · The EPC market covers contractor revenue from engineering, procurement and construction contracts for energy and industrial facilities, in which one contractor takes responsibility for design, equipment purchasing, site construction an (https://growthmarketreports.com/report/epc-market-global-industry-analysis)
-- Taille du marché EPC Pétrole et Gaz, Part de marché ... : Sep 17, 2026 · Le marché EPC Pétrole et Gaz devrait atteindre 2853,67 milliards USD, avec un TCAC de 3,34 % en raison de la taille de l'industrie, de la part de marché, de l'analyse des principales entreprises, de la recherche sur les segments, des t (https://www.marketresearchfuture.com/fr/reports/oil-gas-epc-market-36677)
+- Top 10 Alternatives et concurrents de EPC Group - G2 : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. (https://www.g2.com/fr/products/epc-group/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 

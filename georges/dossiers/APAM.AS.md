@@ -1,6 +1,6 @@
 # Aperam S.A. (APAM.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Luxembourg
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 2,511,594,752
-- PER (12 mois) : 16.272299
-- PER (prévu) : 9.985796
-- Cours / valeur comptable : 0.76503694
+- Capitalisation : 2,468,116,480
+- PER (12 mois) : 15.915888
+- PER (prévu) : 9.898487
+- Cours / valeur comptable : 0.75179344
 - Marge nette : 2.5%
 - Marge opérationnelle : 1.0%
 - ROE : 4.8%
@@ -78,11 +78,14 @@ Prochaine publication de résultats : 2027-02-05
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Aperam - Wikipedia : Aperam is also a leading producer of alloys and high-value specialty products, with operations in France, China, India, and the United States. It was spun out of ArcelorMittal at the start of 2011; the facilities that became Aperam had about 27% by t (https://en.wikipedia.org/wiki/Aperam)
+- Aperam SA (APAM) Publicly Disclosed Competitors Comparison ... : Aperam SA (APAM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/APAM/competitors)
+- Les marques concurrente de APERAM : Créée en 2010 (Luxembourg), APERAM fait partie du Top notoriété web Acier, possède 36 marques sœurs et 843 marques concurrentes. La marque APERAM est détenue par Aperam, société cotée à Amsterdam. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-aperam-10109750200-lu0569974404/marques-concurrentes/)
+- Aperam SA (PK) (APMSF) Comparaison des Concurrents Déclarés ... : Aperam SA (PK) (APMSF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/APMSF/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Report - aperam : What is Stainless ? Stainless by Aperam. Services Centres & Sales Agencies. Service Centres - Europe. Service Centres - Americas. Transformation Centres - Europe. Transformation Centres - Americas. Markets. (https://www.aperam.com/financial-report/)
-- Comptes et résultats Aperam : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Aperam : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aperam-LU0569974404-comptes.html)
-- Résultats entreprise APERAM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de APERAM APAM Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAAPAM/)
-- Résultats entreprise APERAM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de APERAM 7AA Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mT7AA/)
+- Action Aperam (APAM) → analyse boursière, avis, ratios et dividendes  Les Investisseurs Heureux : Au troisième trimestre 2026, le chiffre d’affaires rebondit de +7,1% sur un an à 1,51 Mrd €, même si le repli séquentiel de -10,6% signale un ralentissement immédiat. 
+- Aperam S.A.: Prévisions et Estimations des Analystes  APAM  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 5 102; 2022: 8 156; 2023: 6 592; 2024: 6 255; 2025: 6 080; 2026: 6 419; 2027: 7 143; 2028: 7… 
+- Aperam (AMS APAM) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Aperam S.A. est de 6.08 Mrd (EUR), en diminution de -2.8%. 
+- Aperam : comptes, chiffre d'affaires, résultat net et bilan : September 24, 2026 - Le chiffre d'affaires recule de 2,8 %, à 6,08 Md€ contre 6,26 Md€ sur l'exercice précédent. Le résultat net s'établit à 9 M€ (-96,1 % vs 2024). 

@@ -1,6 +1,6 @@
 # Bouvet ASA (BOUV.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 2,431
 - Devise : NOK
-- Capitalisation : 5,732,331,008
-- PER (12 mois) : 18.543047
-- PER (prévu) : 15.65549
-- Cours / valeur comptable : 17.146357
+- Capitalisation : 5,711,858,688
+- PER (12 mois) : 18.0
+- PER (prévu) : 15.599577
+- Cours / valeur comptable : 17.08512
 - Marge nette : 8.3%
 - Marge opérationnelle : 11.2%
 - ROE : 89.0%
@@ -74,14 +74,14 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Recherche web : secteur et parts de marché
 
-- Bouvet ASA - Wikipedia : Bouvet ASA is a Norwegian IT consulting company, headquartered in Oslo, Norway. The company is the result of a merger between Mandator AS and Cell Network AS in 2001 with Cell Network as the acquiring company. (https://en.wikipedia.org/wiki/Bouvet_ASA)
-- Bouvet Asa (0HDU) Publicly Disclosed Competitors Comparison ... : Bouvet Asa (0HDU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0HDU/competitors)
-- Bouvet ASA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Bouvet ASA (BV4). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/BOUVET-ASA-165185717/finances-segments/)
-- Bouvet ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Bouvet ASA Services et conseil en informatique - Autres (Technologie) - Performances sectorielles BV4: (https://www.zonebourse.com/cours/action/BOUVET-ASA-165185717/secteur-notations/)
+- Bouvet ASA : Comparaison sectorielle par Notation Surperformance© : 08/09 · SB1 Markets relève l'objectif de cours de Bouvet à 50 couronnes norvégiennes (45), maintient sa recommandation neutre · FW 
+- Top Bouvet ASA Competitors & Lookalikes : Discover Bouvet ASA's top competitors in 2026: Bekk, Webstep, Crayon Consulting. Get real-time competitive intelligence and market analysis. 
+- Bouvet ASA: Actionnaires Dirigeants et Profil Société  BOUV  NO0010360266  Zonebourse : May 10, 2024 - Bouvet propose des solutions qui contribuent à un approvisionnement énergétique stable, à un secteur public plus efficace, à… 
+- Bouvet ASA - Overview, Competitors & Employee Insights  AroundDeal : Bouvet ASA's headquarter are located at Norway. 
 
 ## Recherche web : résultats et perspectives
 
 - Bouvet ASA publie ses résultats annuels pour l'exercice clos ... : Apr 16, 2026 · Bouvet ASA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 3 912,34... (https://www.zonebourse.com/actualite-bourse/bouvet-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d2db89fe24)
-- Investor - Bouvet English : The Bouvet share is intended to be a profitable investment for its shareholders through value appreciation and dividend payments. A substantial share of last year’s net profit will be distributed to the owners. (https://en.bouvet.no/investor)
-- Bouvet ASA (OSL:BOUV) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Bouvet ASA (OSL:BOUV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BOUV/revenue/)
+- Bouvet ASA publie ses résultats annuels pour l'exercice clos ... : Apr 16, 2026 · Bouvet ASA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 3 912,34 millions... (https://ch.zonebourse.com/actualite-bourse/bouvet-asa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d2db89fe24)
 - Annual report 2024 - Bouvet English : Bouvet has delivered growth, results, and development in 2024 on a scale we have never experienced before. (https://en.bouvet.no/about-bouvet/bouvet-Annual-report-2024)
+- Investor - Bouvet English : The Bouvet share is intended to be a profitable investment for its shareholders through value appreciation and dividend payments. A substantial share of last year’s net profit will be distributed to the owners. (https://en.bouvet.no/investor)

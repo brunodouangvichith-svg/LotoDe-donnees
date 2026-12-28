@@ -1,6 +1,6 @@
 # Eni S.p.A. (ENI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 32,349
 - Devise : EUR
-- Capitalisation : 69,494,833,152
-- PER (12 mois) : 16.760273
-- PER (prévu) : 8.301809
-- Cours / valeur comptable : 1.2958059
+- Capitalisation : 70,219,038,720
+- PER (12 mois) : 16.93493
+- PER (prévu) : 8.388323
+- Cours / valeur comptable : 1.3093095
 - Marge nette : 7.9%
 - Marge opérationnelle : 8.5%
 - ROE : 13.1%
@@ -78,11 +78,14 @@ Prochaine publication de résultats : 2027-02-19
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eni Spa Market share relative to its competitors, as of Q4 ... : Dec 17, 2026 · Market share of Eni Spa relative to its competitors is part of the product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships such as partners and joint ventures. (https://csimarket.com/stocks/competitionSEG2.php?code=E)
+- Eni Spa Competitors: Market Share & Financial Comparison ... : 15 hours ago · Eni Spa's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/E-Competitors)
+- Eni SpA : secteur d’activité, comparables et performances ... : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ENIi)
+- ENI S.p.A. Competitors - Comparably : ENI S.p.A. competitors include Saipem, Engie, Chiyoda Corporation and Poste Italiane. ENI S.p.A. ranks 1st in CEO Score on Comparably vs its competitors. See below how ENI S.p.A. compares to its competitors with CEO Rankings, Overall Culture Score, e (https://www.comparably.com/companies/en/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Results and Reports - Eni : Financial Results and Reports Presentations made by Eni's Top Management to institutional investors and financial analysts. (https://www.eni.com/en-IT/investors/our-reports/financial-results.html)
 - Financial Statements  Eni : We have strengthened our portfolio and applied rigorous investment discipline, making Eni even more resilient to market volatility through a solid capital structure and low leverage. At the same time, we have increased shareholder remuneration delive (https://www.eni.com/en-IT/investors/our-reports.html)
 - Résultats entreprise ENI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENI ENI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENI/)
-- ENI.IT  ENI S.p.A. Annual Income Statement - WSJ : ENI S.p.A. annual income statement. View ENI.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/ENI/financials/annual/income-statement)
+- Résultats entreprise ENI S.P.A. EO 1, chiffre d'affaires (CA ... : Consultez les données financières de ENI S.P.A. EO 1 ENI XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1zENI/)

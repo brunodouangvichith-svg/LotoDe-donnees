@@ -1,6 +1,6 @@
 # Dipietro Group S.r.l. (DPG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Specialty Industrial Machinery
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 14,364,000
-- PER (12 mois) : 12.599999
+- Capitalisation : 14,592,000
+- PER (12 mois) : 12.799999
 - Marge nette : 4.4%
 - Marge opérationnelle : 8.4%
 - Dette / capitaux propres (%) : 38.135
@@ -61,11 +61,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- DIPIETRO GROUP SRL : Find company research, competitor information, contact details & financial data for DIPIETRO GROUP SRL of MELILLI, SIRACUSA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.dipietro_group_srl.e730926d93e36dd0e7d0a427bc14b271.html)
 - Dipietro Group S.r.l.: Sector Comparison (Other Industrial ... : Sector comparison Dipietro Group S.r.l. Other Industrial Machinery & Equipment (Industrials) - Sector performance DPG:BIT (https://www.marketscreener.com/quote/stock/DIPIETRO-GROUP-S-R-L-213577083/sector-consensus/)
-- Who we are - Dipietro Group : Our team of engineers and researchers work to develop cutting-edge solutions that increase efficiency, reduce costs and minimize environmental impact. Leveraging our industry expertise, we partner with our clients with a common goal of shaping the fu (https://www.dipietrogroup.it/en/who-we-are/)
 - Homepage-EN - Dipietro Group : Dipietro Group is a System Integration company specialized in providing turnkey solutions in the Oil & Gas, Chemical, Petrochemical and Energy sectors. (https://www.dipietrogroup.it/en/homepage-03-english/)
+- Who we are - Dipietro Group : Our team of engineers and researchers work to develop cutting-edge solutions that increase efficiency, reduce costs and minimize environmental impact. Leveraging our industry expertise, we partner with our clients with a common goal of shaping the fu (https://www.dipietrogroup.it/en/who-we-are/)
+- Dipietro Group SpA (DPG) Peers & Similar Stocks Comparison ... : Sep 25, 2026 · Dipietro Group SpA (DPG) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/DPG/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- FINANCIAL STATEMENTS AND PERIODIC REPORTS - Dipietro Group : Jun 30, 2026 · Copyright © 2023 Dipietro Group, Tutti i diritti riservati. (https://www.dipietrogroup.it/en/investor-relations-2/financial-statements-and-periodic-reports/)
+- Résultats entreprise DIPIETRO GROUP-RG, chiffre d'affaires ... : Consultez les données financières de DIPIETRO GROUP-RG DPG MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gDPG/)
+- Dipietro Group S.r.l. Reports Earnings Results for the Full ... : Jun 11, 2026 · Dipietro Group S.r.l. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 33.64 million compared to EUR 30.31 million a year ago. (https://www.marketscreener.com/news/dipietro-group-s-r-l-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7f50dcd088f627)
+- Dipietro Group S.r.l.: Financial Data Forecasts Estimates and ... : Nov 16, 2026 · Dipietro Group S.r.l.: Forcasts, revenue, earnings, analysts expectations, ratios for Dipietro Group S.r.l. Stock  DPG  IT0005716813 (https://www.marketscreener.com/quote/stock/DIPIETRO-GROUP-S-R-L-213577083/finances/)

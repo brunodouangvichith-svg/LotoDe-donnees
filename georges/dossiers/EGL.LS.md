@@ -1,6 +1,6 @@
 # Mota-Engil, SGPS, S.A. (EGL.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Portugal
 - Effectif : 21,034
 - Devise : EUR
-- PER (12 mois) : 11.427084
-- PER (prévu) : 8.780214
-- Cours / valeur comptable : 4.7162514
+- PER (12 mois) : 11.479167
+- PER (prévu) : 8.820234
+- Cours / valeur comptable : 4.7377477
 - Marge nette : 2.7%
 - Marge opérationnelle : 10.7%
 - ROE : 28.9%
@@ -71,11 +71,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Mota-Engil - Wikipedia : Mota-Engil is a Portuguese group in the sectors of civil construction, public works, port operations, waste, water, and logistics. The chairman of the board of directors is António Mota and Gonçalo Moura Martins 2 is the company's CEO. (https://en.wikipedia.org/wiki/Mota-Engil)
+- Motaengil SGPS SA (EGL) Comparaison des Concurrents Déclarés ... : Motaengil SGPS SA (EGL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/motaengil-sgps-EGL/concurrents)
+- Financial Information for Investors  Mota-Engil : Consult and download Mota-Engil’s most relevant financial reports and presentations. Stay updated with key information for investors. (https://www.mota-engil.com/en/investors/financial-information/)
+- Informations financières et rapports  Mota-Engil : Consultez et téléchargez les rapports annuels, présentations de résultats et mises à jour du marché. (https://www.mota-engil.com/fr/investisseurs/information-financiere/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Information for Investors  Mota-Engil : Consult and download Mota-Engil’s most relevant financial reports and presentations. Stay updated with key information for investors. (https://www.mota-engil.com/en/investors/financial-information/)
-- Informations financières et rapports  Mota-Engil : Consultez et téléchargez les rapports annuels, présentations de résultats et mises à jour du marché. (https://www.mota-engil.com/fr/investisseurs/information-financiere/)
-- Comptes et résultats Mota-Engil : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Mota-Engil : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mota-engil-PTMEN0AE0005-comptes.html)
-- Mota-Engil, SGPS, S.A. publie ses résultats financiers pour l ... : Mar 3, 2026 · Mota-Engil, SGPS, S.A. a publié ses résultats financiers pour l'année complète close le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/mota-engil-sgps-s-a-publie-ses-resultats-financiers-pour-l-annee-complete-close-le-31-decembre-20-ce7e5fd8d88cfe2c)
+- Publications & annual reports  Mota-Engil : Explore Mota-Engil publications, including annual reports and institutional content. Stay updated on our results. (https://www.mota-engil.com/en/media/publications/)
+- Comptes et résultats Mota-Engil : chiffre d'affaires ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Mota-Engil : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mota-engil-PTMEN0AE0005-comptes.html)
+- Mota-Engil - Annual Reports - CompaniesMarketCap.com : Mota-Engil, SGPS, S.A. is a Portuguese construction and infrastructure group based in Porto. It builds roads, railways, dams, ports and buildings in Europe, Africa and Latin America. It also runs waste management, road concessions and energy business (https://companiesmarketcap.com/mota-engil/annual-reports/)

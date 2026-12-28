@@ -1,6 +1,6 @@
 # Coca-Cola Europacific Partners PLC (CCEP.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United Kingdom
 - Effectif : 37,003
 - Devise : EUR
-- Capitalisation : 47,688,585,216
-- PER (12 mois) : 24.394619
-- PER (prévu) : 22.165993
-- Cours / valeur comptable : 5.824723
+- Capitalisation : 47,951,572,992
+- PER (12 mois) : 24.639639
+- PER (prévu) : 22.28823
+- Cours / valeur comptable : 5.8568444
 - Marge nette : 9.3%
 - Marge opérationnelle : 13.6%
 - ROE : 23.5%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Coca-Cola Europacific Partners - Wikipedia : Formerly known as Coca-Cola European Partners (2016–2021), the company was formed as a merger of the three main bottling companies for The Coca-Cola Company in Western Europe. (https://en.wikipedia.org/wiki/Coca-Cola_Europacific_Partners)
+- Coca-Cola Europacific Partners PLC (CCEP) Stock Competitors ... : Coca-Cola Europacific Partners PLC (CCEP) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/CCEP/peers/comparison)
+- Coca-Cola Europacific Partners (CCEP) Competitors : 4 days ago · Coca-Cola Europacific Partners (LON:CCEP) and Diageo (LON:DGE) are both large-cap consumer staples companies, but which is the superior investment? We will contrast the two companies based on the strength of their media sentiment, analys (https://www.marketbeat.com/stocks/LON/CCEP/competitors-and-alternatives/)
+- Coca-Cola Europacific Partners plc : Comparaison Sectorielle ... : Comparaison sectorielle Coca-Cola Europacific Partners plc Boissons gazeuses (Consommation non cyclique) - Performances sectorielles CCEP: (https://www.zonebourse.com/cours/action/COCA-COLA-EUROPACIFIC-PAR-177440792/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Financial Report  Coca-Cola Europacific Partners : Mar 13, 2026 · COCA-COLA EUROPACIFIC PARTNERS PLC FILES ANNUAL REPORT AND FORM 20-F LONDON, 13 March 2026 - Coca-Cola Europacific Partners plc ("CCEP") (ticker symbol CCEP) announces that, on 13 March 2026, it filed its 2025 Annual Report and Form 20 (https://www.cocacolaep.com/investors/regulatory-filings-and-news/regulatory-filings/annual-financial-report/)
+- Annual Reports - Coca-Cola Europacific Partners : Coca-Cola Europacific Partners is a leader in one of the largest FMCG sectors in Europe’s most significant markets. We offer consumers some of the world’s leading brands and a wide choice of high quality drinks. (https://www.cocacolaep.com/investors/financial-reports-and-results/integrated-reports/)
 - Coca-Cola Europacific Partners : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Coca-Cola Europacific Partners : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/coca-colaeuropacif-GB00BDCPN049-comptes.html)
-- Coca-Cola Europacific Partners (CCEP) Revenue 2012-2026 : 2 days ago · Current and historical revenue information for Coca-Cola Europacific Partners PLC (CCEP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/ccep/revenue/)
-- Résultats entreprise COCA-COLA EUPAC, chiffre d'affaires (CA ... : Consultez les données financières de COCA-COLA EUPAC CCEP NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/CCEP/)
+- Coca-Cola Europacific Partners (CCEP) Revenue 2012-2026 : 3 days ago · Current and historical revenue information for Coca-Cola Europacific Partners PLC (CCEP) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/ccep/revenue/)
+- Coca-Cola Europacific Partners (CCEP) Financials Overview : 3 days ago · Financials overview for Coca-Cola Europacific Partners (CCEP) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/ccep/financials/)

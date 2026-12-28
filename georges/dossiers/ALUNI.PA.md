@@ -1,6 +1,6 @@
 # Unify Group SA (ALUNI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,194
 - Devise : EUR
-- Capitalisation : 114,063,472
-- PER (12 mois) : 5.6914287
-- PER (prévu) : 3.5571427
-- Cours / valeur comptable : 0.8352201
+- Capitalisation : 122,251,768
+- PER (12 mois) : 6.1
+- PER (prévu) : 3.8125
+- Cours / valeur comptable : 0.8951782
 - Marge nette : 4.3%
 - Marge opérationnelle : 10.4%
 - ROE : 19.5%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.137
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.808
-- Plus haut 52 sem. : 2.105
+- Plus haut 52 sem. : 2.14
 - Plus bas 52 sem. : 1.408
 
 ## Activité (Yahoo Finance)
@@ -67,14 +67,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- UNIFY Group : Comparaison Sectorielle (Edition de journaux) par Consensus des Analystes :   COL GROUP CO.,LTD. Comparaison sectorielle UNIFY Group Edition de journaux (Consommation cyclique) - Performances sectorielles ALUNI:EPA 
-- Unify Group : secteur d’activité, comparables et performances boursières  ABC Bourse : July 1, 2026 - Dassault Systemes · 25.07 · 6.32% · 5.16% · 18.23 · -18.92% · 32 943 · Unify Group et son secteur d’activité en bourse : comparaison avec les sociétés du secteur Biens… 
-- Unify - Market Share, Competitor Insights in Cloud Business Telephony : Unify has market share of 0.14% in cloud-business-telephony market. Unify competes with 115 competitor tools in cloud-business-telephony category. 
-- Unify Group (DB:6H1) - Stock Analysis - Simply Wall St : October 20, 2026 - Research Unify Group's (DB:6H1) fundamentals, past performance, valuation, dividends and more. 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Unify Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Unify Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/reworld-media-FR0010820274-comptes.html)
 - UNIFY Group  Publications financières et informations ... : Consultez les publications financières d’UNIFY Group : présentations investisseurs, rapports financiers, documents d’assemblée générale et informations réglementées. (https://unifygroup.com/investisseurs/publications)
+- Comptes et résultats Unify Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Unify Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/reworld-media-FR0010820274-comptes.html)
 - Société UNIFY GROUP : Chiffre d'affaires, statuts, extrait d ... : Jul 13, 2026 · UNIFY GROUP à BOULOGNE BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/unify-group-439546011)
 - UNIFY Group  Investisseurs, action, résultats et ... : Retrouvez les informations investisseurs d’UNIFY Group : cours et caractéristiques de l’action, communiqués, publications financières, couverture analystes, agenda et Club Actionnaires. (https://unifygroup.com/investisseurs)

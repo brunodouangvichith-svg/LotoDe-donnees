@@ -1,6 +1,6 @@
 # Compagnie d'Entreprises CFE SA (CFEB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 2,580
 - Devise : EUR
-- Capitalisation : 227,115,632
-- PER (12 mois) : 5.8227844
-- PER (prévu) : 6.3511786
-- Cours / valeur comptable : 0.85692996
+- Capitalisation : 246,371,072
+- PER (12 mois) : 6.3164554
+- PER (prévu) : 6.889648
+- Cours / valeur comptable : 0.92958266
 - Marge nette : 3.8%
 - Marge opérationnelle : 2.9%
 - ROE : 15.5%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - CFE (Belgium) - Wikipedia : In 1930, creation of the Société Générale de Dragage active in dredging works both in Belgium and abroad. In 1965, adoption of the name Compagnie d'Entreprises (CFE), due to the large number of general contractor type activities. (https://en.wikipedia.org/wiki/CFE_(Belgium))
-- Compagnie d'entreprises CFE SA, CFEB:BRU profile - FT.com : 2 days ago · Compagnie d'entreprises CFE SA (CFEB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CFEB:BRU)
-- Compagnie d'Entreprises CFE (EBR:CFEB) Company Profile ...Company Compagnie d'Entreprises CFE SA - MarketScreener.comCom : 2 days ago · Compagnie d'Entreprises CFE SA engages in the real estate development, multitechnics, construction and renovation, and sustainable investment businesses in Belgium, Poland, Luxembourg, and internationally. The Real Estate Development seg (https://stockanalysis.com/quote/ebr/CFEB/company/)
-- Company Compagnie d'Entreprises CFE SA - MarketScreener.com : Mar 5, 2002 · Thanks to leading companies and innovative projects, the Group focuses on four segments: real estate development, multitechnics, construction & renovation and investments. From acquisition to maintenance: with complementary expertise, C (https://www.marketscreener.com/quote/stock/COMPAGNIE-D-ENTREPRISES-C-5978/company/)
+- Compagnie d'entreprises CFE SA, CFEB:BRU profile - FT.com : 15 hours ago · Compagnie d'entreprises CFE SA (CFEB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CFEB:BRU)
+- Compagnie d'Entreprises CFE (EBR:CFEB) Company Profile ...Compagnie d'Entreprises CFE SA: Objectif de Cours et ...Compan : 4 days ago · Compagnie d'Entreprises CFE SA engages in the real estate development, multitechnics, construction and renovation, and sustainable investment businesses in Belgium, Poland, Luxembourg, and internationally. The Real Estate Development seg (https://stockanalysis.com/quote/ebr/CFEB/company/)
+- Compagnie d'Entreprises CFE SA: Objectif de Cours et ... : 4 days ago · Compagnie d'Entreprises CFE SA: Evolution du consensus et de l'objectif de cours des analystes Action Compagnie d'Entreprises CFE SA  CFEB  BE0003883031  Euronext Bruxelles (https://www.zonebourse.com/cours/action/COMPAGNIE-D-ENTREPRISES-C-5978/consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports annuels  CFE Group : Mar 28, 2025 · Le 30 juin dernier, le groupe CFE s’est scindé en deux sociétés cotées distinctes : DEME Group (global marine solutions) et CFE (activités de construction, multitechnique, promotion immobilière et investissements). (https://www.cfe.be/fr/rapports-annuels)
-- Financial results  CFE Group : May 19, 2026 · Stay informed about our latest projects, articles and reports as well as our hero jobs. The CFE Group is building the future via its four divisions: Real Estate, Multitechnics, Construction & Renovation and Investments. (https://www.cfe.be/en/financial-results)
+- Résultats financiers  CFE Group : Le groupe CFE construit l'avenir via ses quatre pôles : Immobilier, Multitechnique, Construction & Rénovation et Investissements. (https://www.cfe.be/fr/resultats-financiers)
 - Compagnie d'Entreprises CFE SA —Annual Report 2025 - Rapport ... : Mar 31, 2026 · Le présent rapport contient une version abrégée des comptes annuels statutaires (établie conformément à l’article 3:17 du CSA) et une version intégrale des comptes annuels consolidés. (https://financialfilings.com/filings/compagnie-dentreprises-cfe-sa/annual-report/2026/33119200/)
-- Comptes et résultats CFE : chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de CFE : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cfe-BE0003883031-comptes.html)
+- Compagnie d'Entreprises CFE SA publie ses résultats annuels ... : Feb 25, 2026 · Compagnie d'Entreprises CFE SA a communiqué ses résultats financiers pour l'année complète achevée le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/compagnie-d-entreprises-cfe-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d089f725)

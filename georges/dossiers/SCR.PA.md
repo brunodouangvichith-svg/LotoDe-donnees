@@ -1,6 +1,6 @@
 # SCOR SE (SCR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,610
 - Devise : EUR
-- Capitalisation : 7,018,044,416
-- PER (12 mois) : 8.690266
-- PER (prévu) : 8.525471
-- Cours / valeur comptable : 1.6258278
+- Capitalisation : 7,039,484,928
+- PER (12 mois) : 8.716815
+- PER (prévu) : 8.551517
+- Cours / valeur comptable : 1.6307948
 - Marge nette : 5.2%
 - Marge opérationnelle : 8.3%
 - ROE : 12.8%
@@ -20,7 +20,7 @@
 - Liquidité générale : 4.097
 - Rendement du dividende (%) : 4.84
 - Bêta : 0.461
-- Plus haut 52 sem. : 39.36
+- Plus haut 52 sem. : 39.4
 - Plus bas 52 sem. : 26.68
 
 ## Activité (Yahoo Finance)
@@ -63,10 +63,10 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
+- Scor — Wikipédia : L'assureur mutualiste Covéa présidé par Thierry Derez, déjà actionnaire de Scor à hauteur de 8 %, essaie d'en prendre le contrôle total en août 2018 en proposant un prix de 43 €/action. (https://fr.wikipedia.org/wiki/Scor)
 - SCOR SE - Wikipedia : SCOR SE is a French 2 tier 1 reinsurance company providing Property and Casualty (P&C) and Life reinsurance. It is one of the leading reinsurers in the world. Created in 1970 with the backing of the French government, its original name was Société Co (https://en.wikipedia.org/wiki/SCOR_SE)
-- Les marques concurrente de SCOR : La marque SCOR, fondée en 1970 (France), a 32 marques sœurs et 330 marques concurrentes. SCOR appartient à SCOR SE, cotée à la bourse de Paris. Le code ISIN de SCOR SE (numéro mondial de société cotée) est FR0010411983. Le secteur de SCOR est Assuran (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-scor-20263277600-fr0010411983/marques-concurrentes/)
-- SCOR's Market share relative to its competitors, as of Q3 2026 : Apr 7, 2026 · Comscore Inc 's Q3 2026 quarter and 12 months market share, relative to the SCOR's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=SCOR)
-- Scor SE (SDRC) Comparaison des Concurrents Déclarés ... : Scor SE (SDRC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/SDRC/concurrents)
+- Top comScore (SCOR) Competitors 2026  MarketBeat : 3 days ago · Is comScore (NASDAQ:SCOR) the best stock in the Media industry? Compare SCOR to competitors like AEHL and NCMI with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/SCOR/competitors-and-alternatives/)
+- SCOR SE (SDRC) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of SCOR SE (SDRC). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/SDRC/competition)
 
 ## Recherche web : résultats et perspectives
 

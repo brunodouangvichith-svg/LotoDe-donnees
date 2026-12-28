@@ -1,6 +1,6 @@
 # Vetoquinol SA (VETO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,526
 - Devise : EUR
-- Capitalisation : 1,046,215,680
-- PER (12 mois) : 16.574587
-- PER (prévu) : 15.410958
-- Cours / valeur comptable : 1.7148409
+- Capitalisation : 1,038,078,528
+- PER (12 mois) : 16.415442
+- PER (prévu) : 15.291096
+- Cours / valeur comptable : 1.7015034
 - Marge nette : 11.9%
 - Marge opérationnelle : 16.0%
 - ROE : 10.7%
@@ -72,14 +72,11 @@ Prochaine publication de résultats : 2027-03-25
 
 ## Recherche web : secteur et parts de marché
 
-- Vetoquinol (VETO) Comparaison des Concurrents Déclarés ... : Vetoquinol (VETO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/vetoquinol-VETO/concurrents)
-- Vetoquinol : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/VETOp)
-- Chiffres clés de Vetoquinol : Nous sommes une société indépendante qui se concentre exclusivement sur l’innovation, le développement, la production et la vente de médicaments vétérinaires et de produits de soins partout dans le monde. (https://www.vetoquinol.com/fr/qui-sommes-nous/chiffres-cles)
-- Vetoquinol SA: Actionnaires Dirigeants et Profil Société ... : 2 days ago · Vetoquinol SA est spécialisé dans la recherche, le développement, la fabrication et la commercialisation de médicaments et de produits vétérinaires destinés aux animaux de compagnie (71,6% ... (https://www.zonebourse.com/cours/action/VETOQUINOL-SA-36676/societe/)
+- Hiring Now: 2,915 Part Time Jobs in West Des Moines, IA ... : Explore 2,915 Part Time job openings in West Des Moines, IA on Indeed. Find flexible work near you that fits your schedule from retail, food service, delivery, and more. (https://www.indeed.com/q-Part-Time-l-West-Des-Moines,-IA-jobs.html)
+- Vetoquinol France  Vetoquinol : En France, comme partout dans le monde, et en étroite relation avec les vétérinaires, Vetoquinol est exclusivement dédié à la santé animale. (https://www.vetoquinol.fr/)
+- Part de marché : définition, calcul et interprétation : Une part de marché (PDM), par définition, est un indicateur qui permet d’évaluer la position d'une entreprise par rapport à ses concurrents sur un marché spécifique. Elle peut être calculée : soit en valeur, en considérant le chiffre d'affaires génér (https://www.legalstart.fr/fiches-pratiques/business-plan/part-de-marche/)
+- Hiring Now: 2,915 Part Time Jobs in Des Moines, IA – Great ... : Explore 2,915 Part Time job openings in Des Moines, IA on Indeed. Find flexible work near you that fits your schedule from retail, food service, delivery, and more. (https://www.indeed.com/q-Part-Time-l-Des-Moines,-IA-jobs.html)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffre d’affaires annuel 2025 - Vetoquinol : Le chiffre d’affaires du laboratoire Vetoquinol pour l’exercice 2025 s’établit à 525,7 M€, en progression de +0,2 % à changes constants et en retrait de 2,5 % à données publiées. (https://www.vetoquinol.com/fr/news/chiffre-daffaires-annuel-2025)
-- Investisseurs - Vetoquinol : Vetoquinol s’engage à mettre en œuvre une politique cohérente en matière de sécurité, de santé et d’environnement. Le Groupe prône une attitude responsable de l’entreprise et de ses employés dans le domaine de la préservation de l’environnement et de (https://www.vetoquinol.com/fr/investisseurs)
-- Comptes et résultats Vetoquinol : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Vetoquinol : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/vetoquinol-FR0004186856-comptes.html)
-- Vetoquinol: RÉSULTATS ANNUELS 2025 - Business Wire : Mar 27, 2026 · Le chiffre d’affaires de l’exercice 2025 s’établit à 525,7 M€, en légère croissance à changes constants (+0,2 %). À données publiées, il recule de -2,5 %, impacté par des effets ... (https://www.businesswire.com/news/home/20260327167367/fr)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

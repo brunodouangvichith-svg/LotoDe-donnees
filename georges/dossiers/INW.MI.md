@@ -1,6 +1,6 @@
 # Infrastrutture Wireless Italiane S.p.A. (INW.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 345
 - Devise : EUR
-- Capitalisation : 7,129,676,800
-- PER (12 mois) : 21.944445
-- PER (prévu) : 23.218224
-- Cours / valeur comptable : 2.2885284
+- Capitalisation : 7,161,264,128
+- PER (12 mois) : 22.041666
+- PER (prévu) : 23.321089
+- Cours / valeur comptable : 2.2986674
 - Marge nette : 30.5%
 - Marge opérationnelle : 52.3%
 - ROE : 9.6%
@@ -78,14 +78,11 @@ Prochaine publication de résultats : 2027-03-09
 
 ## Recherche web : secteur et parts de marché
 
-- Infrastrutture Wireless Italiane - Wikipedia : Infrastrutture Wireless Italiane S.p.A. or INWIT S.p.A., is an Italian public company headquartered in Milan, which operates in the wireless network infrastructure sector. 12 (https://en.wikipedia.org/wiki/Infrastrutture_Wireless_Italiane)
-- INFRASTRUTTURE WIRELESS ITALIANE SPA - Dun & Bradstreet : Find company research, competitor information, contact details & financial data for INFRASTRUTTURE WIRELESS ITALIANE SPA of NAPOLI, NAPOLI. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.infrastrutture_wireless_italiane_spa.edfb78c5241c2c1cd771bb267e8c8e57.html)
-- Infrastrutture Wireless Italiane (BIT:INW) Revenue : 5 days ago · Current and historical revenue information for Infrastrutture Wireless Italiane S.p.A. (BIT:INW) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/INW/revenue/)
-- Infrastrutture Wireless Italiane S.p.A. Capitalisation : Nous avons identifié les entreprises suivantes comme étant similaires à Infrastrutture Wireless Italiane S.p.A. car elles opèrent dans une industrie ou un secteur connexe. (https://fr.investing.com/pro/DB:WI8/explorer/marketcap)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Infrastrutture Wireless Italiane SpA Annual Report 2025 : Apr 9, 2026 · Infrastrutture Wireless Italiane SpA (INW · IT0005090300) Annual Report 2025, published April 9, 2026. Covers: energy (GRI 302), emissions (GRI 305), employment (GRI 401), diversity (GRI 405). (https://financialfilings.com/filings/inwit/annual-report/2026/33909292/)
-- Infrastrutture Wireless Italiane SpA 2026 filings — annual ... : Jul 13, 2026 · All 131 regulatory filings released by Infrastrutture Wireless Italiane SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/inwit/2026/)
+- Infrastrutture Wireless Italiane SpA: 2026 filings : Jul 13, 2026 · All 131 regulatory filings released by Infrastrutture Wireless Italiane SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/inwit/2026/)
 - INW.IT  Infrastrutture Wireless Italiane S.p.A. Annual ...Infrastrutture Wireless Italiane S.p.A. (INW.MI) : chiffres .. : Infrastrutture Wireless Italiane S.p.A. annual income statement. View INW.IT financial statements in full, including balance sheets and ratios. Historique du chiffre d'affaires, du bénéfice net, de la marge nette et du bénéfice par action de Infrastr (https://www.wsj.com/market-data/quotes/IT/XMIL/INW/financials/annual/income-statement)
 - Infrastrutture Wireless Italiane S.p.A. (INW.MI) : chiffres ... : Historique du chiffre d'affaires, du bénéfice net, de la marge nette et du bénéfice par action de Infrastrutture Wireless Italiane S.p.A., année par année de 2015 à 2025. (https://investlytic.co/societe-inw-mi)

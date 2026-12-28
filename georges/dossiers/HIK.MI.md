@@ -1,6 +1,6 @@
 # Haiki+ S.p.a (HIK.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 817
 - Devise : EUR
-- Capitalisation : 167,564,912
-- PER (prévu) : 129.8
-- Cours / valeur comptable : 3.8978977
+- Capitalisation : 152,331,728
+- PER (prévu) : 118.0
+- Cours / valeur comptable : 3.5435433
 - Marge nette : -1.1%
 - Marge opérationnelle : 0.7%
 - ROE : -5.8%
@@ -60,14 +60,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Haiki+ SpA, HIK:MIL profile - FT.com - Financial Times : 3 days ago · Haiki+ SpA (HIK:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=HIK:MIL)
-- Haiki+ S.p.a Stock (HIK) - Quote Borsa Italiana- MarketScreener : Company Profile Haiki+ SpA is an Italy-based company engaged in waste management. The Company offers services, such a collection, transportation, treatment, disposal, reuse, recovery and commercial recycling of industrial waste, hazardous waste, mini (https://www.marketscreener.com/quote/stock/HAIKI-S-P-A-180865169/)
-- Haiki+ S.p.a (BIT:HIK) Statistics & Valuation MetricsHaiki+ (BIT:HIK) Stock Valuation, Peer Comparison & Price ...Azioni : 5 days ago · Detailed statistics for Haiki+ S.p.a (BIT:HIK) stock, including valuation metrics, financial numbers, share information and more. 3 days ago · Research Haiki+'s (BIT:HIK) stock key valuation metrics while comparing it with its industry p (https://stockanalysis.com/quote/bit/HIK/statistics/)
-- Haiki+ (BIT:HIK) Stock Valuation, Peer Comparison & Price ... : 3 days ago · Research Haiki+'s (BIT:HIK) stock key valuation metrics while comparing it with its industry peers & market side by side. (https://simplywall.st/stocks/it/commercial-services/bit-hik/haiki--shares/valuation)
+- Haiki+ S.p.a (BIT:HIK) Statistics & Valuation MetricsHaiki+ SpA Stock Price Today  BIT: HAIK Live - Investing.comHaiki+  : Dec 21, 2026 · Detailed statistics for Haiki+ S.p.a (BIT:HIK) stock, including valuation metrics, financial numbers, share information and more. View today's Haiki+ SpA stock price and latest HAIK news and analysis. Create real-time notifications to  (https://stockanalysis.com/quote/bit/HIK/statistics/)
+- Haiki+ SpA Stock Price Today  BIT: HAIK Live - Investing.com : View today's Haiki+ SpA stock price and latest HAIK news and analysis. Create real-time notifications to follow any changes in the live stock price. (https://www.investing.com/equities/haiki)
+- Haiki+ SpA, HIK:MIL profile - FT.com - Financial Times : 5 days ago · Haiki+ SpA (HIK:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=HIK:MIL)
+- Haiki+ S.p.a: Valuation Ratios, Analysts' Forecasts ... : 4 days ago · Find analyst estimates regarding the valuation of Haiki+ S.p.a. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/HAIKI-S-P-A-180865169/valuation/)
 
 ## Recherche web : résultats et perspectives
 
 - HAIKI+ SpA 2026 filings — annual reports & disclosures : Apr 30, 2026 · All 140 regulatory filings released by HAIKI+ SpA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/haiki-spa/2026/)
-- Haiki+ S.p.a (BIT:HIK) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Haiki+ S.p.a (BIT:HIK) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/HIK/financials/)
-- Haiki+ SpA, HIK:MIL profile - FT.com - Financial Times : 3 days ago · Haiki+ SpA (HIK:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=HIK:MIL)
-- Haiki+ S.p.a: Valuation Ratios, Analysts' Forecasts ... : 3 days ago · Find analyst estimates regarding the valuation of Haiki+ S.p.a. Enterprise Value, P/E Ratio, PEG, FCF, and many other Ratios. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/HAIKI-S-P-A-180865169/valuation/)
+- Haiki+ S.p.a (BIT:HIK) Financials Overview - Stock Analysis : 5 days ago · Financials overview for Haiki+ S.p.a (BIT:HIK) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/HIK/financials/)
+- Haikiplus  Investor Relations : Approfondisci il mondo Haiki+: dalla consulenza ambientale all’innovazione e sviluppo tecnologico, passando per sostenibilità, persone e, non da ultimo, filiera circolare. (https://www.haikiplus.it/investor-relations)
+- Haiki+ SpA, HIK:MIL profile - FT.com - Financial Times : 5 days ago · Haiki+ SpA (HIK:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=HIK:MIL)

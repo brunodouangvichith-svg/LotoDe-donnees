@@ -1,6 +1,6 @@
 # Nekkar ASA (NKR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 174
 - Devise : NOK
-- Capitalisation : 2,376,180,736
-- PER (prévu) : 15.816395
-- Cours / valeur comptable : 7.8965054
+- Capitalisation : 2,426,737,664
+- PER (prévu) : 16.152914
+- Cours / valeur comptable : 8.064516
 - Marge nette : -6.3%
 - Marge opérationnelle : -2.7%
 - ROE : -8.2%
@@ -19,7 +19,7 @@
 - Liquidité générale : 1.067
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.332
-- Plus haut 52 sem. : 23.9
+- Plus haut 52 sem. : 24.0
 - Plus bas 52 sem. : 11.75
 
 ## Activité (Yahoo Finance)
@@ -65,15 +65,18 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nekkar ASA : Comparaison sectorielle de la santé financière ... : Oct 9, 2026 · Comparaison sectorielle Nekkar ASA Ascenceurs (Valeurs industrielles) - Performances sectorielles NKRo: (https://www.zonebourse.com/cours/action/NEKKAR-ASA-111962820/secteur-finances/)
+- Analyse comparative pour Nekkar Asa. Comparez la performance ... : Comprenez rapidement comment les performances financières de Nekkar Asa se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/OB:NKR/compare/OB:HEX,OB:GOD,OM:ALFA,OB:KOG,HLSE:WRT1V,XTRA:RRU)
+- Action Nekkar ASA  Cours NKR Bourse Oslo Bors - Zonebourse : 5 days ago · La société possède deux filiales à part entière : Syncrolift AS et Nekkar AS. (https://www.zonebourse.com/cours/action/NEKKAR-ASA-65218290/)
+- Nekkar ASA Investor Relations  Oslo Børs: NKR : Nekkar is an industrial long-term owner of technology companies within ocean-based industries. The group combines deep domain expertise with disciplined and flexible ownership to build profitable, sustainable businesses in sectors such as aquaculture (https://www.nekkar.com/)
 
 ## Recherche web : résultats et perspectives
 

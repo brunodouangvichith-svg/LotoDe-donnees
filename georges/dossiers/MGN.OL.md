@@ -1,6 +1,6 @@
 # Magnora ASA (MGN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 43
 - Devise : NOK
-- Capitalisation : 1,484,485,760
-- PER (prévu) : 13.553147
-- Cours / valeur comptable : 2.3018458
+- Capitalisation : 1,487,986,944
+- PER (prévu) : 13.585113
+- Cours / valeur comptable : 2.3072746
 - Marge nette : -149.7%
 - Marge opérationnelle : -186.9%
 - ROE : -15.0%
@@ -73,13 +73,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Magnora ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Magnora ASA Energie renouvelable - Equipements et services - Autres (Energie) - Performances sectorielles MGNo: (https://www.zonebourse.com/cours/action/MAGNORA-ASA-111964121/secteur-valorisation/)
-- Magnora ASA: Actionnaires Dirigeants et Profil Société  MGN ... : 3 days ago · Magnora ASA est une société d'investissement basée en Norvège. Elle investit dans des entreprises et des projets d'énergie renouvelable et a pu, au cours de l'année écoulée, se développer ... (https://www.zonebourse.com/cours/action/MAGNORA-ASA-1413275/societe/)
-- Magnora ASA (SVMRF) Stock Competitors & Similar Stocks ...Magnora ASA, MGN:OSL profile - FT.com - Financial TimesCompare : Magnora ASA (SVMRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · Magnora ASA (MGN:OSL) company profile with history, revenue, mergers & acquisi (https://seekingalpha.com/symbol/SVMRF/peers/comparison)
-- Magnora ASA, MGN:OSL profile - FT.com - Financial Times : 3 days ago · Magnora ASA (MGN:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MGN:OSL)
+- Magnora Data Center ASA : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Magnora Data Center ASA Logiciels - Autres (Technologie) - Performances sectorielles MDATA: (https://www.zonebourse.com/cours/action/MAGNORA-DATA-CENTER-ASA-209670711/secteur-consensus/)
+- Compare MAGNORA DATA CENTER ASA (MDATA) vs. Competitors : Find MAGNORA DATA CENTER ASA Stock competitors. Compare other Stocks that are similar to MDATA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:mdata/similar-stocks)
+- Magnora ASA, MGN:OSL profile - FT.com - Financial Times : 5 days ago · Magnora ASA (MGN:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MGN:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Summary of 2025 – Annual Report 2025 – Magnora ASA : Looking ahead, Magnora expects continued income from milestone payments, and we remain focused on profitability, disciplined capital allocation, and delivering high quality projects that contribute meaningfully to the energy and digital transitions. (https://magnora.wrep.it/annual-report-2025/sec/2)
-- Magnora ASA 2026 filings — annual reports & disclosures : Jun 1, 2026 · All 140 regulatory filings released by Magnora ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/magnora-asa/2026/)
 - Annual Report 2025 – Magnora ASA : Magnora has consistently adapted to shifts in the marketplace, and in 2025 the company expanded into data center development and operations, adding a strategic new segment and creating a source of recurring revenue. (https://magnora.wrep.it/annual-report-2025)
+- Magnora ASA 2026 filings — annual reports & disclosures : Jun 1, 2026 · All 140 regulatory filings released by Magnora ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/magnora-asa/2026/)
+- Summary of 2025 – Annual Report 2025 – Magnora ASA : Looking ahead, Magnora expects continued income from milestone payments, and we remain focused on profitability, disciplined capital allocation, and delivering high quality projects that contribute meaningfully to the energy and digital transitions. (https://magnora.wrep.it/annual-report-2025/sec/2)
 - Magnora ASA - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🌞 Énergie renouvelable ⚡ Énergie Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/magnora-asa/rapports-annuels/)

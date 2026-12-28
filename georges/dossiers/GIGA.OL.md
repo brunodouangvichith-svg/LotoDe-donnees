@@ -1,6 +1,6 @@
 # Gigante Salmon AS (GIGA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 22
 - Devise : NOK
-- Capitalisation : 503,097,120
-- PER (prévu) : -19.60441
-- Cours / valeur comptable : 0.46989718
+- Capitalisation : 514,326,944
+- PER (prévu) : -20.04201
+- Cours / valeur comptable : 0.48038596
 - Marge nette : -20.1%
 - Marge opérationnelle : -2.3%
 - ROE : -3.2%
@@ -71,13 +71,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Top Gigante Salmon Alternatives, Competitors - CB Insights : Gigante Salmon 's top competitors include Froy, Andfjord Salmon, and AquaMaof Aquaculture Technologies. Froy specializes in maritime services for the aquaculture industry. The company offers a range of services including wellboat transport, sea freig (https://www.cbinsights.com/company/gigante-salmon/alternatives-competitors)
+- Marché du saumon : taille et parts de marché, prévisions de ... : Le marché du saumon, par forme, est segmenté entre les produits frais, surgelés, fumés, en conserve et autres. Les produits frais devraient détenir une part de marché de 42,4 % en 2024 et progresser à un TCAC de 8,5 % en raison de leur goût prononcé  (https://www.gminsights.com/fr/industry-analysis/salmon-fish-market)
 - Marché du saumon : taille, part de marché, rapport du secteur ... : Le segment Atlantique devrait détenir une part importante du marché mondial. Le saumon de l'Atlantique est l'espèce de saumon la plus élevée commercialement. (https://www.fortunebusinessinsights.com/fr/salmon-fish-market-109137)
 - Analyse comparative pour Gigante Salmon AS. Comparez la ... : Comprenez rapidement comment les performances financières de Gigante Salmon AS se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges,... (https://fr.investing.com/pro/OB:GIGA/compare/OB:NOHAL,OB:ANDF,OB:PROXI,OB:GSF,OB:MAS,OB:NOAP)
-- Part de marché du saumon en conserve d'ici 2034 : Sep 10, 2026 · La concurrence s'intensifie entre les entreprises mondiales du secteur des produits de la mer, qui cherchent à améliorer leurs processus de production, à explorer de nouveaux marchés et à investir dans des produits de qualité. (https://www.theinsightpartners.com/fr/reports/canned-salmon-market)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and presentations - Gigante Salmon : Jan 8, 2026 · Gigante Salmon AS builds and operates land-based aquaculture facilities. Our headquarters are in Bodø, Norway, and we are listed on the Euronext Growth exchange. (https://gigantesalmon.no/en/investor-2/rapporter-og-presentasjoner2/)
 - Gigante Salmon AS 2026 filings — annual reports & disclosures : All 102 regulatory filings released by Gigante Salmon AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gigante-salmon-as/2026/)
 - Gigante Salmon AS Annual Report 2025 - financialfilings.com : Mar 4, 2026 · Gigante Salmon seeks long-term profitability and sustainable growth through land-based salmon farming and places significant emphasis on acting as a responsible stakeholder in the communities in which it operates. (https://financialfilings.com/filings/gigante-salmon-as/annual-report/2026/32874568/)
-- Gigante Salmon AS - Org.nr. 983 478 638 - Bodø - Proff : Se selskapsinformasjon for Gigante Salmon AS. Oversikt med kontaktinfo, regnskapstall, ledelse, styre, eiere og kunngjøringer. (https://www.proff.no/selskap/gigante-salmon-as/bodø/akvakultur/IG9JCZ2000M)
+- Investor - Gigante Salmon : Dec 17, 2026 · Gigante Salmon AS: Gigante Salmon AS is a land-based salmon farming company developing its first production facility on Lille Indre Rosøy in Rødøy Municipality, Norway. The Company's aquaculture concept is based on a flow-through syste (https://gigantesalmon.no/investor-2/)

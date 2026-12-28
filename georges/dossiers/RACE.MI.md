@@ -1,6 +1,6 @@
 # Ferrari N.V. (RACE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 5,752
 - Devise : EUR
-- Capitalisation : 67,432,390,656
-- PER (12 mois) : 40.43547
-- PER (prévu) : 34.88975
-- Cours / valeur comptable : 17.28337
+- Capitalisation : 67,677,376,512
+- PER (12 mois) : 40.710526
+- PER (prévu) : 34.826027
+- Cours / valeur comptable : 17.34616
 - Marge nette : 22.5%
 - Marge opérationnelle : 29.7%
 - ROE : 43.8%
@@ -70,22 +70,22 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Yahoo Finance Video · Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs
+- 2026-12-28 · The Hustle · Why Nobody Wants German Cars in China Anymore
 - 2026-12-24 · 24/7 Wall St. · Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028
 - 2026-12-24 · Zacks · ALSN vs. RACE: Which Stock Should Value Investors Buy Now?
 - 2026-12-20 · Simply Wall St. · Formula One Group (FWON.K) Stock Looks Stretched As Its 85% Run Continues
-- 2026-12-16 · Yahoo Finance · Hagerty's 2027 Bull Market list: From a Dodge Neon to a Bugatti Veyron, millennials are reshaping collector cars
-- 2026-12-16 · Simply Wall St. · Ferrari (NYSE:RACE) Stock Sees Modest Fair Value Cut As Analysts Weigh Valuation
 
 ## Recherche web : secteur et parts de marché
 
-- Top Ferrari (RACE) Competitors 2026  MarketBeat : 2 days ago · Ferrari's main competitors and comparable companies include Tesla (TSLA), Ford Motor (F), Toyota Motor (TM), General Motors (GM), and Honda Motor (HMC). Companies are selected based on similarities in market, industry, and size. These co (https://www.marketbeat.com/stocks/NYSE/RACE/competitors-and-alternatives/)
-- Ferrari N V Market share relative to its competitors, as of ... : Jul 18, 2026 · Ferrari N V 's Q4 2025 quarter and 12 months market share, relative to the RACE's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=RACE)
+- Ferrari N V Competitors: Market Share & Financial Comparison ... : Dec 3, 2026 · Ferrari N V's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Ferrari N V (RACE) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus e (https://csimarket.com/stocks/RACE-Competitors)
+- Top Ferrari (RACE) Competitors 2026  MarketBeat : 4 days ago · Ferrari's main competitors and comparable companies include Tesla (TSLA), Ford Motor (F), Toyota Motor (TM), General Motors (GM), and Honda Motor (HMC). Companies are selected based on similarities in market, industry, and size. These co (https://www.marketbeat.com/stocks/NYSE/RACE/competitors-and-alternatives/)
 - Ferrari NV (2FE) Comparaison des Concurrents Déclarés ... : Ferrari NV (2FE) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/2FE/concurrents)
-- Ferrari N.V. (RACE) Stock Competitors & Similar Stocks ...Ferrari N.V. : Performances sectorielles - Automobiles et ...F : Ferrari N.V. (RACE) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Nov 17, 2026 · Comparaison sectorielle Ferrari N.V. Automobiles et véhicules utilitaires (C (https://seekingalpha.com/symbol/RACE/peers/comparison)
+- Ferrari N V Market share relative to its competitors, as of ... : Jul 18, 2026 · Ferrari N V 's Q4 2025 quarter and 12 months market share, relative to the RACE's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=RACE)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Documents  Ferrari Corporate : Shareholders and bondholders may request a hard copy of Ferrari’s complete audited financial statements included on annual reports on Form 20-F, free of charge, through the following contacts: media@ferrari.com (https://www.ferrari.com/en-EN/corporate/financial-documents)
 - FERRARI N.V. 2025 ANNUAL REPORT AND FORM 20-F : Feb 20, 2026 · 2025 FIA World Endurance Championship season. Ferrari won both the world Manufacturers’ and Drivers’ cham-pionship titles – the first time the Prancing Horse has secured this incredible overall victory since returning. (https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025)
-- Comptes et résultats Ferrari Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Ferrari Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ferrari-group-GB00BN0VZ646-comptes.html)
 - Ferrari NV Annual Report 2024 (AFM Filing) : The official Annual Report of Ferrari N.V. in ESEF single reporting package, as filed with the AFM, is available on Ferrari’s website. (https://cdn.ferrari.com/cms/network/media/pdf/Ferrari+NV+Annual+Report+2024.pdf)
+- Comptes et résultats Ferrari Group : chiffre d'affaires ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Ferrari Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ferrari-group-GB00BN0VZ646-comptes.html)

@@ -1,6 +1,6 @@
 # Cembre S.p.A. (CMB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 988
 - Devise : EUR
-- Capitalisation : 1,309,885,440
-- PER (12 mois) : 23.677813
-- PER (prévu) : 20.353243
-- Cours / valeur comptable : 5.6196795
+- Capitalisation : 1,304,840,832
+- PER (12 mois) : 23.80368
+- PER (prévu) : 20.27486
+- Cours / valeur comptable : 5.5980377
 - Marge nette : 20.4%
 - Marge opérationnelle : 25.8%
 - ROE : 24.2%
@@ -69,22 +69,22 @@ Prochaine publication de résultats : 2027-03-12
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Cembre S.p.A. : Comparaison Sectorielle (Composants ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-consensus/)
-- Cembre S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-valorisation/)
 - Top Cembre Competitors and Alternatives  Craft.co : Cembre's main competitors include Zoppas Industries, Iscar Metals, Aircraft & Commercial Enterprises and LS Cable & System USA. Compare Cembre to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/cembre/competitors)
 - Cembre SpA Competitors  Companies like Cembre SpA - RocketReach : View Cembre SpA's top competitors like 3M, Amphenol, and Draka Elevator. 3M touches virtually every part of your life. Our people and technology make the impossible, possible. Every day we apply our science to enhance people’s lives. This is 3M Scien (https://rocketreach.co/cembre-spa-competitors_b7084eb4c4ca1b1f)
+- Cembre S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Cembre S.p.A. Composants électroniques (Valeurs industrielles) - Performances sectorielles CMB:BIT (https://www.zonebourse.com/cours/action/CEMBRE-S-P-A-76230/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
 - ANNUAL FINANCIAL REPORT 2025 - cdn.cembre.com : During 2025, CEMBRE S.p.A. controlled three companies incorporated and regulated under the laws of non-EU countries: CEMBRE INC., HQ in the USA; CEMBRE Ltd., HQ in the United Kingdom; and CEMBRE Electrical Connections Shanghai Ltd., HQ in China, the  (https://cdn.cembre.com/en/documents/annual-financial-report-2025)
 - Société CEMBRE SARL : Chiffre d'affaires, statuts, extrait d ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Modification survenue sur l'administration. (https://www.pappers.fr/entreprise/cembre-sarl-348716754)
-- Cembre (Lyon 3e) : chiffre d'affaires, santé financière, bilans : En bref 16,5 M€ de chiffre d'affaires (+6,8 %) et 1,12 M€ de bénéfice : une entreprise de commerce de gros, dont le résultat doit beaucoup à des éléments ponctuels. Son chiffre d'affaires a progressé de 83 % depuis 2016 (9,03 M€). (https://www.lescomptes.com/entreprise/cembre-sarl-348716754)
+- Résultats entreprise CEMBRE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de CEMBRE CMB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCMB/)
 - Cembre S.p.A. - Rapports annuels - CompaniesMarketCap.com : Cembre S.p.A. est un fabricant italien de connecteurs électriques et d'outils de pose basé à Brescia. Il est surtout connu pour ses cosses, ses connecteurs et ses presse-étoupes. Il fabrique aussi des outils à batterie, du matériel d'entretien de voi (https://companiesmarketcap.com/fr/cembre-spa/rapports-annuels/)
