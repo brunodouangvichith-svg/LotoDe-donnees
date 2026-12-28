@@ -1,6 +1,6 @@
 # Intercos S.p.A. (ICOS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 4,230
 - Devise : EUR
-- Capitalisation : 1,381,062,016
-- PER (12 mois) : 29.254902
-- PER (prévu) : 18.228022
-- Cours / valeur comptable : 2.9254904
+- Capitalisation : 1,382,913,280
+- PER (12 mois) : 29.294117
+- PER (prévu) : 18.252455
+- Cours / valeur comptable : 2.9294116
 - Marge nette : 5.5%
 - Marge opérationnelle : 9.3%
 - ROE : 12.1%
@@ -74,13 +74,13 @@ Prochaine publication de résultats : 2027-03-04
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Intercos  Similarweb : Voir les performances de Intercos en juin 2026, analyser l'état des actions et la situation financière de Intercos, découvrir les principaux concurrents de Intercos, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/intercos.com/)
-- Intercos S.p.A. (ICOSF) Stock Competitors & Similar Stocks ...Intercos Competitors  Companies like Intercos - RocketReac : Intercos S.p.A. (ICOSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. View Intercos's top competitors like Albéa Group, Coty, and Givaudan. No.1 Beauty Group (https://seekingalpha.com/symbol/ICOSF/peers/comparison)
-- Intercos Competitors  Companies like Intercos - RocketReach : View Intercos's top competitors like Albéa Group, Coty, and Givaudan. No.1 Beauty Group Worldwide. No.1 most innovative company in Europe (Fortune's ranking). We are 90K employees across 150 countries on five continents, united by our shared purpose: (https://rocketreach.co/intercos-competitors_b5c6fe72f42e0cd5)
-- Intercos S.p.A. Research & Ratings  ICOS  Barron's : Dec 18, 2026 · Intercos S.p.A. research and ratings by Barron's. View ICOS revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/icos/research-ratings?countrycode=it)
+- Intercos S.p.A. (ICOSF) Stock Competitors & Similar Stocks ...Intercos Competitors  Companies like Intercos - RocketReac : Intercos S.p.A. (ICOSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. View Intercos's top competitors like Albéa Group, Coty, and Givaudan. 5 days ago · Inte (https://seekingalpha.com/symbol/ICOSF/peers/comparison)
+- Intercos Competitors  Companies like Intercos - RocketReach : View Intercos's top competitors like Albéa Group, Coty, and Givaudan. (https://rocketreach.co/intercos-competitors_b5c6fe72f42e0cd5)
+- Intercos S.p.A., ICOS:MIL profile - FT.com - Financial Times : 5 days ago · Intercos S.p.A. (ICOS:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ICOS:MIL)
 
 ## Recherche web : résultats et perspectives
 
+- Intercos - Consolidated Annual Financial Statements December ... : Dec 31, 2024 · For dissemination and storage of regulated information, Intercos S.p.A. uses the "1INFO-SDIR" dissemination system and the "1INFO" storage mechanism, available at www.1info.it, both managed by Computershare S.p.A., with legal seat in M (https://www.intercos-investor.com/en/investors/documenti-finanziari/bilanci-e-relazioni/intercos-consolidated-annual-financial-statements-december-31-2024/)
+- Investor Relations - Intercos Group : The Investor Relations section provides investors and analysts with information on the Intercos Group. This section offers all relevant communications concerning the Group, financial results and business developments in order to establish a transpare (https://www.intercos-investor.com/en/investors/)
 - Résultats entreprise INTERCOS, chiffre d'affaires (CA) et ... : Consultez les données financières de INTERCOS ICOS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gICOS/)
-- Société INTERCOS PARIS : Chiffre d'affaires, statuts, extrait ... : INTERCOS PARIS à PARIS (75016) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/intercos-paris-322358359)
-- INTERCOS EUROPE S.P.A. : Chiffre d'affaires, statuts, extrait ... : May 1, 2025 · INTERCOS EUROPE S.P.A. à MILAN (20123) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/intercos-europe-spa-944634765)
-- Intercos S.p.A., ICOS:MIL profile - FT.com - Financial Times : 3 days ago · Intercos S.p.A. (ICOS:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ICOS:MIL)
+- ICOS.IT  Intercos S.p.A. Annual Balance Sheet - WSJIntercos S.p.A., ICOS:MIL profile - FT.com - Financial TimesSociété I : Intercos S.p.A. annual balance sheet for ICOS.IT company financials. 5 days ago · Intercos S.p.A. (ICOS:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. INTERCOS PARIS à PARIS (75 (https://www.wsj.com/market-data/quotes/IT/XMIL/ICOS/financials/annual/balance-sheet)

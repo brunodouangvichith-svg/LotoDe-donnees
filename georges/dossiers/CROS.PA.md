@@ -1,6 +1,6 @@
 # Crosswood SA (CROS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -59,22 +59,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
+- Crosswood SA, CROS:PAR profile - FT.com - Financial Times : Dec 7, 2026 · Crosswood SA (CROS:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CROS:PAR)
 - Accueil - Crosswood : Dec 15, 2026 · CROSSWOOD est une société immobilière dont l'activité se répartit entre des opérations de promotion, la gestion d'un portefeuille foncier (https://www.crosswood.fr/)
-- Crosswood SA, CROS:PAR profile - FT.com - Financial Times : Dec 7, 2026 · Crosswood SA is a France-based real estate company primarily engaged in property development. The Company’s main assets are offices, commercial buildings, and houses. (https://markets.ft.com/data/equities/tearsheet/profile?s=CROS:PAR)
-- Crosswood Stock (CROS) - Quote Euronext Paris- MarketScreener : Dec 31, 2025 · Crosswood (CROS:EPA): Stock quote, stock chart, quotes, analysis, advice, financials and news for Stock Crosswood  Euronext Paris: CROS  Euronext Paris (https://www.marketscreener.com/quote/stock/CROSSWOOD-5349/)
-- Crosswood (FR0000050395): price, analysis, analyst consensus ... : 21 hours ago · Crosswood share price (FR0000050395), complete market analysis, analyst consensus, earnings, news and outlook. (https://www.ideal-investisseur.fr/en/stocks/crosswood-FR0000050395.html)
+- Crosswood (EPA:CROS) Stock Price, Chart & NewsCrosswood Stock (CROS) - Quote Euronext Paris- MarketScreenerCrosswood (EN : 4 days ago · Get the latest Crosswood SA (EPA:CROS) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 31, 2025 · Crosswood specializes in the management and development of real estate assets. Also, the gr (https://stockanalysis.com/quote/epa/CROS/)
+- Crosswood Stock (CROS) - Quote Euronext Paris- MarketScreener : Dec 31, 2025 · Crosswood specializes in the management and development of real estate assets. Also, the group provides support for the listed real estate investment company SCBSM (Société Centrale des Bois et Scieries de la Manche) which owns 35.15%  (https://www.marketscreener.com/quote/stock/CROSSWOOD-5349/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Crosswood : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Crosswood : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/crosswood-FR0000050395-comptes.html)
-- Crosswood - Information financière : Apr 27, 2026 · CROSSWOOD est une société immobilière dont l'activité se répartit entre des opérations de promotion, la gestion d'un portefeuille foncier (https://www.crosswood.fr/information-financiere/)
-- Crosswood - Documents : CROSSWOOD est une société immobilière dont l'activité se répartit entre des opérations de promotion, la gestion d'un portefeuille foncier (https://www.crosswood.fr/information-financiere/documents.html)
+- Crosswood - Information financière : Apr 27, 2026 · Information financière Communiqués Recevez gratuitement par email toute l'information financière de Crosswood en vous inscrivant ici . (https://www.crosswood.fr/information-financiere/)
+- Crosswood - Documents : Documents Recevez gratuitement par email toute l'information financière de Crosswood en vous inscrivant ici . (https://www.crosswood.fr/information-financiere/documents.html)
 - Crosswood 2026 filings: annual reports & disclosures : All 6 regulatory filings released by Crosswood in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/crosswood/2026/)

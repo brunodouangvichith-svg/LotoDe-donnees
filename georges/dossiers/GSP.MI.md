@@ -1,6 +1,6 @@
 # Gas Plus S.p.A. (GSP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 133
 - Devise : EUR
-- Capitalisation : 296,731,744
-- PER (12 mois) : 11.74138
-- PER (prévu) : 8.781092
-- Cours / valeur comptable : 1.1729245
+- Capitalisation : 304,139,136
+- PER (12 mois) : 12.034483
+- PER (prévu) : 10.821201
+- Cours / valeur comptable : 1.2022046
 - Marge nette : 14.4%
 - Marge opérationnelle : 24.7%
 - ROE : 10.4%
@@ -68,14 +68,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Gas Plus S.p.A. (GSP) vs. Competitors - TipRanks : Find Gas Plus S.p.A. Stock competitors. Compare other Stocks that are similar to GSP in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:gsp/similar-stocks)
-- Gas Plus S.p.A. : Performances sectorielles - Pétrole et gaz ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-200101/secteur/)
-- Gas Plus S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Pétrole et gaz - exploration / production - Autres Bourse Actions (https://www.zonebourse.com/cours/action/GAS-PLUS-S-P-A-4006635/secteur-notations/)
-- Gas Plus SpA, GSP:MIL profile - FT.com - Financial Times : 3 days ago · Gas Plus SpA is an Italy-based company engaged in the natural gas sector. Its activities follow the whole energy chain, including exploration and production of hydrocarbons; natural gas... (https://markets.ft.com/data/equities/tearsheet/profile?s=GSP:MIL)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
+- Gas Plus -Annual Report 2025 - financialfilings.com : Apr 29, 2026 · Gas Plus (GSP · IT0004098510) Annual Report 2025, published April 29, 2026. "Relazione Finanziaria Annuale al 31 dicembre 2025 – Formato" (https://financialfilings.com/filings/gas-plus/annual-report/2026/38423653/)
 - Résultats entreprise GAS PLUS, chiffre d'affaires (CA) et ... : Consultez les données financières de GAS PLUS GSP MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gGSP/)
 - Gas Plus 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Gas Plus in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/gas-plus/2026/)
-- Gas Plus -Annual Report 2025 - financialfilings.com : Apr 29, 2026 · Gas Plus (GSP · IT0004098510) Annual Report 2025, published April 29, 2026. "Relazione Finanziaria Annuale al 31 dicembre 2025 – Formato" (https://financialfilings.com/filings/gas-plus/annual-report/2026/38423653/)
-- GAS PLUS S.p.A. BILANCIO CONSOLIDATO E BILANCIO D’ESERCIZIO ... : Business Unit Exploration & Production Nella seguente tabella sono evidenziati i risultati delle singole società facenti parte della B.U. E&P ed operanti in Italia ossia Gas Plus Italiana S.r.l. (di seguito “GPI”) e Società Padana Energia S.r.l. (di  (https://ir.gasplus.it/file_upload/GasPlusSpA-RelazioneFinanziariaAnnuale2025filecompleto.pdf)
+- GAS PLUS S.p.A. BILANCIO CONSOLIDATO E BILANCIO D’ESERCIZIO ... : Relazione sulla gestione al 31 dicembre 2025 Sintesi dei risultati economici e patrimoniali consolidati Scenario di riferimento Commento ai risultati economici e patrimoniali consolidati Commento ai risultati della Capogruppo Altre informazioni Indic (https://ir.gasplus.it/file_upload/GasPlusSpA-RelazioneFinanziariaAnnuale2025filecompleto.pdf)

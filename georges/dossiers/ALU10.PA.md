@@ -1,6 +1,6 @@
 # U10 Corp (ALU10.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -68,13 +68,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Les marques concurrente de U10 : La marque U10, fondée en 2002 (Allemagne), a 2170 marques sœurs et 10286 marques concurrentes. La marque U10 est détenue par Siemens, société cotée à Francfort. Son code de société cotée dit ISIN est DE0007236101. U10 fait partie du secteur d’activit (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-u10-10078755600-de0007236101/marques-concurrentes/)
-- U10 Corp : Performances sectorielles - Appareils, outils et ... : Principaux concurrents ... Appareils, outils et articles ménagers - Autres Bourse Actions (https://www.zonebourse.com/cours/action/U10-CORP-5118/secteur/)
-- U10  Interior decoration supplier  Corporate : You may request to purchase U10 Corp shares in this form from your bank or financial intermediary to be registered and maintained in a securities account opened in your name. (https://u10.com/en/corporate-page/)
-- U10 Corp. : secteur d’activité, comparables et performances ...U10 Corp (FR0000079147) : cours, analyse, consensus des . : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. 4 days ago · Cette page centralise les principales données d (https://www.abcbourse.com/marches/secteur/ALU10p)
+- U10 Corp. : secteur d’activité, comparables et performances ...Compare U10 Corp SA (ALU10) vs. Competitors - TipRanksU10 : U10 Corp. évolue au sein du secteur Biens ménagers et construction de maisons. Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché v (https://www.abcbourse.com/marches/secteur/ALU10p)
+- Compare U10 Corp SA (ALU10) vs. Competitors - TipRanks : Oct 26, 2024 · Find U10 Corp SA Stock competitors. Compare other Stocks that are similar to ALU10 in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:alu10/similar-stocks)
+- U10 Corp SA, ALU10:PAR profile - FT.com - Financial Times : 4 days ago · U10 Corp SA (ALU10:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALU10:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 RAPPORT ANNUEL - u10.com : U10 affinera les résultats obtenus par le calcul annuel de son empreinte et suivra les effets des actions mises en place, notamment la réduction des émissions issues de ses achats de biens et services (scope 3). (https://u10.com/app/uploads/2026/04/U10-Rapport-annuel-2025.pdf)
+- 2025 RAPPORT ANNUEL - u10.com : Le chiffre d’affaires de ce pôle s’élève à 65 692 k€ contre 71 281 k€ en 2024. Les ventes à destination des clients tiers représentent 65,2 % du total et celles à destination des sociétés françaises du Groupe 34,8 %. (https://u10.com/app/uploads/2026/04/U10-Rapport-annuel-2025.pdf)
 - U10 Corp : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'U10 Corp : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/u10-corp-FR0000079147-comptes.html)
 - U10 Corp 2026 filings — annual reports & disclosures : All 35 regulatory filings released by U10 Corp in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/u10-corp/2026/)
-- Résultats entreprise U10 CORP, chiffre d'affaires (CA) et ... : Consultez les données financières de U10 CORP ALU10 Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALU10/)
+- Résultats entreprise U10 CORP, chiffre d'affaires (CA) et ... : Consultez les données financières de U10 CORP ALU10 Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALU10/)

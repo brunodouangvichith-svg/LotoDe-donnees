@@ -1,6 +1,6 @@
 # Avio S.p.A. (AVIO.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,643
 - Devise : EUR
-- Capitalisation : 2,073,470,464
-- PER (12 mois) : 88.270836
-- PER (prévu) : 134.01866
-- Cours / valeur comptable : 2.7886007
+- Capitalisation : 2,074,449,280
+- PER (12 mois) : 88.3125
+- PER (prévu) : 134.08192
+- Cours / valeur comptable : 2.789917
 - Marge nette : 3.5%
 - Marge opérationnelle : 1.6%
 - ROE : 4.1%
@@ -76,11 +76,11 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Recherche web : secteur et parts de marché
 
-- Avio (entreprise) — Wikipédia : En 2003, le groupe Fiat, aux prises avec la crise du secteur automobile, a vendu Fiat Avio S.p.A. à un consortium formé par le fonds américain The Carlyle Group (70 %) et Finmeccanica S.p.A. (30 %), qui a remporté la compétition face à la société fra (https://fr.wikipedia.org/wiki/Avio_(entreprise))
+- Avio (entreprise) — Wikipédia : Avio S.p.A. est une entreprise aérospatiale italienne qui opère dans le secteur des lanceurs et de la propulsion appliquée aux systèmes de lancement, aux missiles et aux satellites. La société est notamment connue pour sa participation au programme s (https://fr.wikipedia.org/wiki/Avio_(entreprise))
+- Avio SpA (FRA:2ZP) Competitors 2025 - GuruFocus : Compare Avio SpA (FRA:2ZP) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:2ZP/analysis)
 - Analyse & Aperçu des parts de marché de Avio Aero  Similarweb : Voir les performances de Avio Aero en novembre 2026, analyser l'état des actions et la situation financière de Avio Aero, découvrir les principaux concurrents de Avio Aero, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/avioaero.com/)
 - Avio S.p.A. : Comparaison Sectorielle (Fabrication de pièces ... : Sep 17, 2026 · Comparaison sectorielle Avio S.p.A. Fabrication de pièces d'avions (Valeurs industrielles) - Performances sectorielles 2ZP: (https://www.zonebourse.com/cours/action/AVIO-S-P-A-185002641/secteur-consensus/)
-- Avio SpA (FRA:2ZP) Competitors 2025 - GuruFocus : Compare Avio SpA (FRA:2ZP) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:2ZP/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

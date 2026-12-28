@@ -1,6 +1,6 @@
 # MFE-Mediaforeurope N.V. (MFEB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 10,941
 - Devise : EUR
-- Capitalisation : 1,730,884,992
-- PER (prévu) : 4.297825
-- Cours / valeur comptable : 0.4968869
+- Capitalisation : 1,743,478,400
+- PER (prévu) : 4.3290944
+- Cours / valeur comptable : 0.5005021
 - Marge nette : -0.2%
 - Marge opérationnelle : 3.9%
 - ROE : -0.1%
@@ -73,14 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Compare MFE-MediaForEurope NV Class A (MFEA) vs. Competitors : Find MFE-MediaForEurope NV Class A Stock competitors. Compare other Stocks that are similar to MFEA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:mfea/similar-stocks)
-- MFE-MediaForEurope NV Peers & Key Competitors - GlobalData : Discover information and data insights on MFE-MediaForEurope NV key competitors and market peers. (https://www.globaldata.com/company-profile/mfe-mediaforeurope-nv/competitors/)
-- MFE Group - Annual Report 2025 : This copy of the annual report of MFE-MediaForEurope N.V. for the year 2025 is not in the ESEF format as specified by the European Commission in Regulatory Technical Standard on ESEF (Regulation (EU) 2019/815). (https://www.mfemediaforeurope.com/binary/documentRepository/25/MFE+Group+Annual+Report+2025_2495.pdf)
-- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · Download Interim Financial Report at 30 September 2026 Download MFE RESULTS FOR THE FIRST NINE MONTHS OF 2026: PROFITABILITY IMPROVES, EFFICIENCIES DELIVERED FASTER THAN EXPECTED Download (https://www.mfemediaforeurope.com/en/investors/financial-results/)
+- MediaForEurope - Wikipedia : MFE – MediaForEurope N.V., commonly referred to as MediaForEurope, formerly Mediaset Group (Italian: Gruppo Mediaset), is an Italian multinational media and communications company which is majority-owned by the Berlusconi family 's Fininvest Group. (https://en.wikipedia.org/wiki/MediaForEurope)
+- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · THE BOARD OF DIRECTORS OF MFE–MEDIAFOREUROPE N.V. APPROVES RESULTS FOR FIRST QUARTER OF 2026 GROUP PERFORMANCE SHOWS STRONG GROWTH (https://www.mfemediaforeurope.com/en/investors/financial-results/)
+- MEDIAFOREUROPE - homepage en : Grupo Audiovisual Mediaset España Comunicación S.A.U. wholly-owned subsidiary of MFE-MEDIAFOREUROPE N.V. following the effectiveness of the cross-border merger by absorption of Mediaset España Comunicación, S.A. with and into MFE-MEDIAFOREUROPE N.V. (https://www.mfemediaforeurope.com/en/)
+- Compare MFE-MediaForEurope NV Class B (MFEB) vs. Competitors : Find MFE-MediaForEurope NV Class B Stock competitors. Compare other Stocks that are similar to MFEB in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:mfeb/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · Download Interim Financial Report at 30 September 2026 Download MFE RESULTS FOR THE FIRST NINE MONTHS OF 2026: PROFITABILITY IMPROVES, EFFICIENCIES DELIVERED FASTER THAN EXPECTED Download (https://www.mfemediaforeurope.com/en/investors/financial-results/)
-- MFE MediaForEurope 2026 filings — annual reports ... : All 89 regulatory filings released by MFE MediaForEurope in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mfe-mediaforeurope/2026/)
-- MFE-Mediaforeurope - Rapports annuels - CompaniesMarketCap.com : MFE-MediaForEurope N.V. est un groupe de médias européen dirigé depuis Cologno Monzese, près de Milan, en Italie. Il est connu pour les chaînes Mediaset Canale 5, Italia 1 et Rete 4. (https://companiesmarketcap.com/fr/mfe-mediaforeurope/rapports-annuels/)
-- MFE-Mediaforeurope : résultats, chiffre d'affaires et PER : Consultez les données financières de MFE-Mediaforeurope (BIT MFEA, NL0015000MZ1) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/mfea-mfe-a/finances)
+- MEDIAFOREUROPE - Financial results : Sep 30, 2026 · THE BOARD OF DIRECTORS OF MFE–MEDIAFOREUROPE N.V. APPROVES RESULTS FOR FIRST QUARTER OF 2026 GROUP PERFORMANCE SHOWS STRONG GROWTH (https://www.mfemediaforeurope.com/en/investors/financial-results/)
+- MFE Group - Annual Report 2025 : This copy of the annual report of MFE-MediaForEurope N.V. for the year 2025 is not in the ESEF format as specified by the European Commission in Regulatory Technical Standard on ESEF (Regulation (EU) 2019/815). (https://www.mfemediaforeurope.com/binary/documentRepository/25/MFE+Group+Annual+Report+2025_2495.pdf)
+- MFE MediaForEurope 2026 filings: annual reports & disclosures : All 89 regulatory filings released by MFE MediaForEurope in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mfe-mediaforeurope/2026/)
+- MFE-MediaForEurope NV Financial Report Information - GlobalData : Discover details on MFE-MediaForEurope NV’s annual and quarterly financial performance covering key metrics like revenue, net income, growth ratios, equity ratios, profitability ratios, cost ratios, liquidity ratios, leverage ratios and so on. This s (https://www.globaldata.com/company-profile/mfe-mediaforeurope-nv/financials/)

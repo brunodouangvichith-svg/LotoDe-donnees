@@ -1,6 +1,6 @@
 # Séché Environnement SA (SCHP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 7,400
 - Devise : EUR
-- Capitalisation : 639,821,120
-- PER (12 mois) : 35.982533
-- PER (prévu) : 13.881776
-- Cours / valeur comptable : 0.97341996
+- Capitalisation : 632,832,768
+- PER (12 mois) : 35.58952
+- PER (prévu) : 13.730154
+- Cours / valeur comptable : 0.9627879
 - Marge nette : 1.4%
 - Marge opérationnelle : 6.4%
 - ROE : 3.9%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-03-15
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Concurrents de Séché Environnement - FranceEnvironnement : Concurrents potentiels de Séché Environnement Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à Séché Environnement. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n (https://www.franceenvironnement.com/entreprise/seche-environnement-400036320/concurrents)
+- Les marques concurrente de SECHE ENVIRONNEMENT : La marque SECHE ENVIRONNEMENT, fondée en 1985 (France), a 3 marques sœurs et 501 marques concurrentes. La marque SECHE ENVIRONNEMENT est détenue par SÉCHÉ ENVIRONNEMENT SA, société cotée à Paris. Le code ISIN de SÉCHÉ ENVIRONNEMENT SA (numéro mondial (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-seche-environnement-40000000866-fr0000039109/marques-concurrentes/)
 - Seche Environnement (SCHP) Comparaison des Concurrents ... : Seche Environnement (SCHP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/seche-environnement-SCHP/concurrents)
-- Séché_Environnement_DEU_2024_FR - groupe-seche.com : Ainsi, Séché Environnement a conforté ses positions sur ses marchés en France comme à l'International grâce à la signature de contrats de services de moyen et long terme d'importance significative qui ajoutent pérennité et visibilité à l'activité des (https://www.groupe-seche.com/uploads/2025/04/24-rapport-annuel_ex-2024-fr.pdf)
-- Les marques concurrente de SECHE ENVIRONNEMENT : La marque SECHE ENVIRONNEMENT, fondée en 1985 (France), a 3 marques sœurs et 501 marques concurrentes. La marque SECHE ENVIRONNEMENT est détenue par SÉCHÉ ENVIRONNEMENT SA, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-seche-environnement-40000000866-fr0000039109/marques-concurrentes/)
+- Seche Environnement SA (PK) (SECVY) Comparaison des ... : Seche Environnement SA (PK) (SECVY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/SECVY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Documents Publications financières - Séché Environnement : May 4, 2026 · Une performance extra-financière renforcée et à nouveau récompensée pour Séché Environnement Téléchargez le communiqué 23 avril 2026 Documents financiers (https://www.groupe-seche.com/documents/publications-financieres)
-- Résultats annuels 2024 - Séché Environnement : Mar 5, 2025 · Au 31 décembre 2024, Séché Environnement affiche un chiffre d'affaires contributif de 1 110,4 M€, en progression de + 9,6 % par rapport à 2023. à périmètre et change constants, l'activité affiche une quasi-stabilité (- 0,6 %) par rappor (https://www.groupe-seche.com/actualites/finance/resultats-annuels-2024)
-- Comptes et résultats Séché Environnement : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Séché Environnement : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/seche-environnem-FR0000039109-comptes.html)
-- Chiffre d'affaires et résultat Séché Environnement, comptes ... : Consultez les comptes détaillés de la société Séché Environnement. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/seche-environnement-FR0000039109,FR.html)
+- Résultats annuels 2024 - Séché Environnement : Mar 5, 2025 · Les perspectives de notre Groupe sont favorables : Séché Environnement confirme ses anticipations de croissance solide et d’amélioration régulière de sa performance opérationnelle telles qu’elles ressortaient, pour l’essentiel, de la fe (https://www.groupe-seche.com/actualites/finance/resultats-annuels-2024)
+- Comptes et résultats Séché Environnement : chiffre d'affaires ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Séché Environnement : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/seche-environnem-FR0000039109-comptes.html)
+- Séché Environnement vise un redressement de sa rentabilité en ... : Mar 9, 2026 · Au 31 décembre 2025, Séché Environnement réalise un chiffre d'affaires contributif de 1,152 milliard d'euros, en progression de 3,7% par rapport à l'exercice 2024. (https://www.boursorama.com/bourse/actualites/seche-environnement-vise-un-redressement-de-sa-rentabilite-en-2026-54efbdcf91182b7369eabd20c27bbf71)
+- Séché Environnement confirme son objectif de chiffre d ... : Oct 27, 2026 · Sur 9 mois, Séché Environnement réalise un chiffre d'affaires contributif de 916,6 ME (857,4 ME un an plus tôt) en hausse de +6,9% en données publiées et de +0,2% en organique. Perspectives (https://www.boursier.com/actions/actualites/news/seche-environnement-confirme-son-objectif-de-chiffre-d-affaires-2026-996992.html)

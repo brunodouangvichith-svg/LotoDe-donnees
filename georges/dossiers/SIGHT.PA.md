@@ -1,6 +1,6 @@
 # GenSight Biologics S.A. (SIGHT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 18
 - Devise : EUR
-- Capitalisation : 16,842,494
-- PER (prévu) : -0.083142415
-- Cours / valeur comptable : -0.47202796
+- Capitalisation : 16,468,215
+- PER (prévu) : -0.081294805
+- Cours / valeur comptable : -0.46153843
 - Marge nette : 0.0%
 - Marge opérationnelle : 5098.0%
 - Liquidité générale : 0.353
@@ -61,14 +61,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Animal Drug Manufacturing - Faster Biologics To Market : Animal Health CDMO Delivering Accessible, High-quality Biologics Products At Scale. An Integrated Animal Health Biologics CDMO: Discovery, Dev, Mfr. & Commercialization (https://www.bing.com/aclick?ld=e8uUiIPM_TuE_BCUqeGUhinDVUCUyn2YhRrrkfWEN5T_bopcyzNynJK6CEjjOElMYZR6InDaUYoZ9bKgEfZqPkqmEYxYNR33XDcO8BEqxH-jwjlaJTs6hUpfjCLnw9fLAttK5cR_FpvwMv-xSbbqhAP7MRhdJAbdCo2iHwmOHs9Nnka-i7-0E7nomoaZgN5auWT_YUqg&u=aHR0cHMlM2ElMmYlMmZ3d3cuZW56ZW5lLmNvbSUyZmFuaW1hbC1oZWFsdGglM2Z1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2QlMjZ1dG1fY29udGVudCUzZCUyNnV0bV90ZXJtJTNkQW5pbWFsJTI1MjBoZWFsdGglMjUyMGJpb2xvZ2ljcyUyNTIwTWFudWZhY3R1cmVyJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkJTI2dXRtX2NvbnRlbnQlM2QlMjZ1dG1fdGVybSUzZEFuaW1hbCUyNTIwaGVhbHRoJTI1MjBiaW9sb2dpY3MlMjUyME1hbnVmYWN0dXJlciUyNm1zY2xraWQlM2Q2ZWY2Mzc2YTJhYzgxNDgzZDhlYjVjNWEwNzFhODAwYw&rlid=6ef6376a2ac81483d8eb5c5a071a800c)
 - GenSight Biologics S.A. : Comparaison Sectorielle ... : Comparaison sectorielle GenSight Biologics S.A. Médicaments bio-thérapeutiques (Santé) - Performances sectorielles SIGHT:EPA (https://www.zonebourse.com/cours/action/GENSIGHT-BIOLOGICS-S-A-29750724/secteur-consensus/)
-- GenSight Biologics : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/SIGHTp)
-- GenSight Biologics S.A. : Comparaison Sectorielle ... : Comparaison sectorielle GenSight Biologics S.A. Médicaments bio-thérapeutiques (Santé) - Performances sectorielles SIGHTp: (https://www.zonebourse.com/cours/action/GENSIGHT-BIOLOGICS-S-A-111967289/secteur-consensus/)
+- GenSight Biologics S.A. : Performances sectorielles ... : Comparaison sectorielle GenSight Biologics S.A. Médicaments bio-thérapeutiques (Santé) - Performances sectorielles SIGHT:EPA (https://www.zonebourse.com/cours/action/GENSIGHT-BIOLOGICS-S-A-29750724/secteur/)
+- GENSIGHT BIOLOGICS Cours Action SIGHT, Cotation Bourse ... : Le cours de l'action GENSIGHT BIOLOGICS SIGHT en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPSIGHT/)
+- GenSight Biologics : secteur d’activité, comparables et ... : GenSight Biologics et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum GenSight Biologics fait partie du secteur Produits pharmaceutiques et biotechnologies, qui regroupe 62 société (https://www.abcbourse.com/marches/secteur/SIGHTp)
 
 ## Recherche web : résultats et perspectives
 
+- GenSight Biologics confirme que les résultats financiers ... : GenSight Biologics confirme que les résultats financiers consolidés définitifs de l'exercice 2025 sont conformes aux estimations Paris, France, 3 avril 2026, 17h00 CET – GenSight Biologics (Euronext : SIGHT, ISIN : FR0013183985, éligible au PEA-PME), (https://www.gensight-biologics.com/wp-content/uploads/2026/04/GENSIGHT-BIOLOGICS-CP-FY25-Results-Vdef.pdf)
+- Société GENSIGHT BIOLOGICS : Chiffre d'affaires, statuts ... : GENSIGHT BIOLOGICS à PARIS 12 (75012) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/gensight-biologics-751164757)
 - GenSight Biologics : comptes, chiffre d'affaires, résultat ... : Dec 10, 2026 · Retrouvez les comptes consolidés IFRS de GenSight Biologics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gensight-biologics-FR0013183985-comptes.html)
-- GenSight Biologics publie ses résultats financiers consolidés ... : A la suite des difficultés de production rencontrées chez le partenaire de la Société, les dernières doses disponibles avaient été utilisées en mars 2022 et le chiffre d’affaires généré sur le premier trimestre 2022 s’était élevé à 2,6 millions d’eur (https://www.gensight-biologics.com/wp-content/uploads/2026/07/GENSIGHT-BIOLOGICS-CP-2023-Financial-Results-vdef.pdf)
-- Résultats entreprise GENSIGHT BIOLOGICS, chiffre d'affaires ... : Consultez les données financières de GENSIGHT BIOLOGICS SIGHT Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSIGHT/)
-- GenSight Biologics (EPA:SIGHT) Revenue - Stock Analysis : 3 days ago · GenSight Biologics had revenue of -856.00K EUR in the half year ending June 30, 2026. In the year 2025, GenSight Biologics had annual revenue of 652.00K, down 75.16%. That makes GenSight Biologics the 48,228th largest company in the worl (https://stockanalysis.com/quote/epa/SIGHT/revenue/)
+- GenSight Biologics publie ses résultats financiers consolidés ... : Paris, France, le vendredi 22 mars 2024, 18h00 CET – GenSight Biologics (Euronext : SIGHT, ISIN: FR0013183985, éligible PEA-PME), société biopharmaceutique dédiée au développement et à la commercialisation de thérapies géniques innovantes pour les ma (https://www.gensight-biologics.com/wp-content/uploads/2026/07/GENSIGHT-BIOLOGICS-CP-2023-Financial-Results-vdef.pdf)

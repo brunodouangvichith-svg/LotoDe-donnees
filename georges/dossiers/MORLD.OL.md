@@ -1,6 +1,6 @@
 # Moreld ASA (MORLD.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 2,800
 - Devise : NOK
-- Capitalisation : 5,432,031,744
-- PER (12 mois) : 19.25
-- PER (prévu) : 11.202444
-- Cours / valeur comptable : 7.5564275
+- Capitalisation : 5,678,942,720
+- PER (12 mois) : 20.125
+- PER (prévu) : 11.711647
+- Cours / valeur comptable : 7.899902
 - Marge nette : 3.5%
 - Marge opérationnelle : 5.3%
 - ROE : 37.7%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.037
 - Rendement du dividende (%) : 6.49
 - Bêta : -0.798
-- Plus haut 52 sem. : 31.6
+- Plus haut 52 sem. : 32.25
 - Plus bas 52 sem. : 15.48
 
 ## Activité (Yahoo Finance)
@@ -74,10 +74,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Moreld ASA, MORLD:OSL profile - FT.com - Financial Times : 5 days ago · Moreld ASA (MORLD:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MORLD:OSL)
+- Moreld ASA: Shareholders Board Members Managers and Company ... : 4 days ago · Moreld ASA is a Norway-based industrial multi-disciplinary engineering group offering services across offshore energy and marine industries. The Company scope pf activity revolves around providing comprehensive range of services, includi (https://www.marketscreener.com/quote/stock/MORELD-ASA-180320347/company/)
+- Moreld ASA: Actionnaires Dirigeants et Profil Société  MORLD ... : 15 hours ago · Moreld ASA est un groupe d'ingénierie industrielle multidisciplinaire basé en Norvège qui propose des services dans les secteurs de l'énergie offshore et de l'industrie maritime. Le champ d ... (https://www.zonebourse.com/cours/action/MORELD-ASA-180320347/societe/)
 - Moreld ASA : Performances sectorielles - Construction et ... : Comparaison sectorielle Moreld ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles MORLD: (https://www.zonebourse.com/cours/action/MORELD-ASA-180320347/secteur/)
-- Moreld ASA, MORLD:OSL profile - FT.com - Financial Times : 3 days ago · Moreld ASA (MORLD:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MORLD:OSL)
-- Moreld ASA publie ses résultats pour le troisième trimestre ... : Nov 5, 2026 · La société opère dans de nombreux secteurs, notamment l'énergie offshore, les énergies renouvelables, l'industrie maritime, l'aquaculture et les marchés terrestres. (https://www.zonebourse.com/actualite-bourse/moreld-asa-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-30-septembre-20-ce785fddd88ef020)
-- Moreld - Enabling the energy transition : Moreld is the parent company of Ocean Installer, Moreld Apply and Global Maritime. Ocean Installer are specialists within marine and subsea construction, and experts in delivering large and complex subsea projects worldwide. (https://www.moreld.com/)
 
 ## Recherche web : résultats et perspectives
 

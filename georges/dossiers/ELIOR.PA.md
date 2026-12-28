@@ -1,6 +1,6 @@
 # Elior Group SA (ELIOR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 61,826
 - Devise : EUR
-- Capitalisation : 423,251,840
-- PER (12 mois) : 84.350006
-- PER (prévu) : 4.6220446
-- Cours / valeur comptable : 0.5011884
+- Capitalisation : 421,244,704
+- PER (12 mois) : 83.950005
+- PER (prévu) : 4.6001263
+- Cours / valeur comptable : 0.49881166
 - Marge nette : 0.1%
 - Marge opérationnelle : 2.2%
 - ROE : 0.5%
@@ -72,12 +72,12 @@ Prochaine publication de résultats : 2027-05-20
 
 - Analyse & Aperçu des parts de marché de Elior Group  Similarweb : Voir les performances de Elior Group en novembre 2026, analyser l'état des actions et la situation financière de Elior Group, découvrir les principaux concurrents de Elior Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/elior.fr/)
 - Analyse & Aperçu des parts de marché de Elior Group  Similarweb : Voir les performances de Elior Group en octobre 2026, analyser l'état des actions et la situation financière de Elior Group, découvrir les principaux concurrents de Elior Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/eliorgroup.com/)
-- Elior Group Peers & Key Competitors - GlobalData : Discover information and data insights on Elior Group's key competitors and market peers. (https://www.globaldata.com/company-profile/elior-group/competitors/)
-- Elior Group (ELIOR) Publicly Disclosed Competitors ... - ADVFN : Elior Group (ELIOR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ELIOR/competitors)
+- Elior Group Peers & Key Competitors - GlobalData : Elior Group peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/elior-group/competitors/)
+- Elior Group (ELIOR) Comparaison des Concurrents Déclarés ... : Elior Group (ELIOR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/elior-ELIOR/concurrents)
 
 ## Recherche web : résultats et perspectives
 
 - Financial results and reports - Elior Group : May 20, 2026 · This page contains all the information related to Elior Group's financial results and Universal Registration Documents (Annual Reports). (https://www.eliorgroup.com/investors/financial-results-and-reports)
-- Résultats et rapports financiers - Elior Group : May 20, 2026 · Retrouvez dans cette rubrique nos derniers résultats financiers ainsi que le document d’enregistrement universel. (https://www.eliorgroup.com/fr/investisseurs/resultats-et-rapports-financiers)
-- Comptes et résultats Elior Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Elior Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/elior-group-FR0011950732-comptes.html)
-- Elior affiche une rentabilité résiliente en 2025/2026 et ... : Nov 19, 2026 · - Le chiffre d’affaires annuel s’établit à 6 134 millions d’euros , soit une croissance organique de 0,9%, portée par celle des Multiservices qui s'élève à 1,9%. - La rentabilité... (https://www.afp.com/fr/infos/elior-affiche-une-rentabilite-resiliente-en-20252026-et-investit-pour-accompagner-son)
+- Résultats et rapports financiers - Elior Group : May 20, 2026 · Résultats et rapports financiers Retrouvez dans cette rubrique nos derniers résultats financiers ainsi que le document d’enregistrement universel. (https://www.eliorgroup.com/fr/investisseurs/resultats-et-rapports-financiers)
+- Comptes et résultats Elior Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Elior Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/elior-group-FR0011950732-comptes.html)
+- Elior Group : résultats annuels résilients à Paris en 2025-2026 : Nov 19, 2026 · Découvrez les résultats annuels d'Elior Group : croissance organique, bénéfices et perspectives pour le leader de la restauration collective. (https://presseagence.fr/paris-restauration-collective-elior-group-affiche-une-rentabilite-resiliente-pour-2025-2026/)

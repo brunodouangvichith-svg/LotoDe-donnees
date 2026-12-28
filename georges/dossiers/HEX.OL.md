@@ -1,6 +1,6 @@
 # Hexagon Composites ASA (HEX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,8 @@
 - Pays : Norway
 - Effectif : 868
 - Devise : NOK
-- Capitalisation : 4,252,166,144
-- PER (prévu) : 24.401432
-- Cours / valeur comptable : 1.5280603
+- PER (prévu) : 24.726273
+- Cours / valeur comptable : 1.5484024
 - Marge nette : -14.1%
 - Marge opérationnelle : 4.4%
 - ROE : -14.0%
@@ -68,22 +67,22 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Hexagon Composites ASA (HXGCF) Stock Competitors & Similar ...Hexagon Composites ASA (HAM:2HX) Competitors 2025 - GuruFo : Hexagon Composites ASA (HXGCF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Hexagon Composites ASA (HAM:2HX) to competitors with price, technicals,  (https://seekingalpha.com/symbol/HXGCF/peers/comparison)
 - Hexagon Composites ASA (HAM:2HX) Competitors 2025 - GuruFocus : Compare Hexagon Composites ASA (HAM:2HX) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/HAM:2HX/analysis)
 - Hexagon Composites Asa (PK) (HXGCF) Publicly Disclosed ... : Hexagon Composites Asa (PK) (HXGCF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/HXGCF/competitors)
-- Hexagon Composites ASA: Sector Comparison (Other Industrial ... : Sector comparison Hexagon Composites ASA Other Industrial Machinery & Equipment (Industrials) - Sector performance HEX: (https://www.marketscreener.com/quote/stock/HEXAGON-COMPOSITES-ASA-1413167/sector-consensus/)
+- Hexagon Composites ASA : Comparaison Sectorielle (Machines et ... : Comparaison sectorielle Hexagon Composites ASA Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles HEX: (https://www.zonebourse.com/cours/action/HEXAGON-COMPOSITES-ASA-1413167/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
+- Financial information  Hexagon : Hexagon’s commitment to financial transparency is backed by comprehensive accounting policies and financial reporting structures within the company. (https://investors.hexagon.com/financial-information)
 - Reports and presentations  Hexagon : Hexagon’s commitment to financial transparency is backed by comprehensive accounting policies and financial reporting structures within the company. (https://investors.hexagon.com/financial-information/reports-and-presentations)
-- Financial information  Hexagon : Detailed figures can be found and downloaded in the financial statements section. Acquisitions play a vital role in strengthening Hexagon’s solutions portfolio and accelerating the growth strategy. You can order financial information and decide how y (https://investors.hexagon.com/financial-information)
-- Investors - Hexagon : Nov 6, 2026 · Hexagon is committed to provide all shareholders and potential investors with relevant financial information in a consistent and transparent manner. We are a world leader in composite cylinder technology, enabling the safe delivery of c (https://hexagongroup.com/investors/)
+- Investors - Hexagon : Nov 6, 2026 · Hexagon Composites ASA: Invitation to third quarter 2026 results The share Hexagon is committed to provide all shareholders and potential investors with relevant financial information in a consistent and transparent manner. (https://hexagongroup.com/investors/)
 - Hexagon Composites ASA Financials  HEX  Barron's : Dec 18, 2026 · Hexagon Composites ASA detailed financials by Barron's. View HEX business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/hex/financials?countrycode=no)

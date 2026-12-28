@@ -1,6 +1,6 @@
 # HiPay Group SA (ALHYP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 243
 - Devise : EUR
-- Capitalisation : 21,627,078
-- PER (12 mois) : 5.3076925
-- PER (prévu) : 3.3495147
-- Cours / valeur comptable : 0.5191874
+- Capitalisation : 18,806,154
+- PER (12 mois) : 4.6153846
+- PER (prévu) : 2.9126215
+- Cours / valeur comptable : 0.45146728
 - Marge nette : 5.7%
 - Marge opérationnelle : 4.4%
 - ROE : 10.5%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 1.294
 - Plus haut 52 sem. : 8.42
-- Plus bas 52 sem. : 3.3
+- Plus bas 52 sem. : 2.95
 
 ## Activité (Yahoo Finance)
 
@@ -67,14 +67,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Hipay Group SA, ALHYP:PAR profile - FT.com - Financial Times : 2 days ago · Hipay Group SA (ALHYP:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALHYP:PAR)
-- Hipay Group (FR0012821916): price, analysis, analyst ... : 3 days ago · Marché fermé Sector : Industrial Support Services – Indices : EN GROWTH ALLSHARE, EN G ALL-SHARE GR Cette page centralise les principales données de marché et financières de Hipay Group : le cours de Bourse, la variation, la valorisation (https://www.ideal-investisseur.fr/en/stocks/hipay-group-FR0012821916.html)
-- Hipay Group (FR0012821916) : cours, analyse, consensus des ... : 3 days ago · Cette page centralise les principales données de marché et financières de Hipay Group : le cours de Bourse, la variation, la valorisation, le consensus des analystes, le calendrier financier, les résultats publiés et les dernières actual (https://www.ideal-investisseur.fr/actions/hipay-group-FR0012821916.html)
-- HiPay Group - Rapports annuels - CompaniesMarketCap.com : HiPay Group SA est une société française de paiement basée à Levallois-Perret, près de Paris. Elle traite les paiements en ligne et en magasin des commerçants et des places de marché en Europe. Elle propose aussi des outils antifraude et de nombreux  (https://companiesmarketcap.com/fr/hipay-group/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- HiPay – Investisseurs : Depuis 2013, HiPay se positionne en tant que spécialiste européen du paiement, en ligne comme en magasin. Choisir HiPay, c’est bénéficier d’une expérience client fluide, d’une augmentation du taux de conversion à l’achat et d’une croissance du chiffr (https://hipay.com/fr/investisseurs/)
-- Société HIPAY GROUP : Chiffre d'affaires, statuts, extrait d ...Comptes et résultats Hipay Group : chiffre d'affaires .. : Sep 24, 2020 · Ces questions doivent être adressées au siège social de la société, par lettre recommandée avec accusé de réception à l’adresse suivante : HIPAY GROUP ou par voie électronique à l’adresse suivante infofin@hipay.com , au plus tard le qu (https://www.pappers.fr/entreprise/hipay-group-810246421)
 - Comptes et résultats Hipay Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Hipay Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/hipay-group-FR0012821916-comptes.html)
+- Société HIPAY GROUP : Chiffre d'affaires, statuts, extrait d ...HiPay Group Investor Relations — Annual Reports & Filing : Sep 24, 2020 · Description : HIPAY GROUP SA au capital de 25.255.896 € Siège social : 94 Rue de Villiers 92300 Levallois-Perret RCS Nanterre 810 246 421 Par décisions d'Assemblée générale mixte du 04/06/2025, il a été décidé de nommer en qualité d'Ad (https://www.pappers.fr/entreprise/hipay-group-810246421)
+- HiPay Group Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · H1 2026 results HiPay Group - Résultats Consolidés annuels 2025 HiPay Group - 2025 Annual Consolidated Results Comptes annuels 2024 Comptes annuels consolidés 2024 Etats Financiers Consolidés au 30 juin 2025 Résultats Semestriels 30-06 (https://financialfilings.com/companies/hipay-group/)
 - HiPay – Investors : Find information about the company HiPay, its mission, its managers and its investors. (https://hipay.com/en/investors/)

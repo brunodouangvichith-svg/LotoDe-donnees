@@ -1,6 +1,6 @@
 # Maison Pommery & Associés (POMRY.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 583
 - Devise : EUR
-- Capitalisation : 71,095,792
-- PER (12 mois) : 2.4096386
-- PER (prévu) : 33.333336
-- Cours / valeur comptable : 0.17049208
+- Capitalisation : 69,496,136
+- PER (12 mois) : 2.3554218
+- PER (prévu) : 32.583336
+- Cours / valeur comptable : 0.16665602
 - Marge nette : 10.5%
 - Marge opérationnelle : 6.1%
 - ROE : 7.2%
@@ -71,12 +71,9 @@ Prochaine publication de résultats : 2027-04-01
 
 - Chiffres clés - Maison Pommery & Associés : Au sein de Maison Pommery & Associés, nous mettons nos collaborateurs au centre de nos engagements et de notre stratégie. Nous sommes fiers de cet engagement constant pour une plus grande égalité professionnelle. (https://www.maisonpommery.com/chiffres-cles/)
 - Maison Pommery and Associes SA (POMRY) Comparaison des ... : Maison Pommery and Associes SA (POMRY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/maison-pommery-and-assoc-POMRY/concurrents)
-- Maison Pommery : chiffre d'affaires en baisse de 3,6 %, mais ... : Mar 31, 2026 · Maison Pommery : chiffre d'affaires en baisse de 3,6 %, mais des parts de marché en hausse Maison Pommery & Associés a présenté ses résultats 2025 marqués par une tension : le groupe consolide sa position concurrentielle sur ses marque (https://www.ideal-investisseur.fr/actions-b/maison-pommery-chiffre-daffaires-en-baisse-de-36-mais-des-parts-de-march-en-hausse/16712.html)
+- Maison Pommery and Associes SA (POMRY) - ADVFN : Maison Pommery and Associes SA (POMRY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/POMRY/competitors)
 - Maison Pommery & Associes : secteur d’activité, comparables ... : Maison Pommery & Associes et son secteur d’activité en bourse Cours Graphique Analyse et conseil Société Calendrier Historiques Secteur Forum Maison Pommery & Associes fait partie du secteur Boissons, qui regroupe 19 sociétés cotées suivies par ABC B (https://www.abcbourse.com/marches/secteur/POMRYp)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés - Maison Pommery & Associés : Chiffre d’affaires 293.166 304.004 Résultat Opérationnel Courant 19.986 35.733 en % du chiffre d’affaires 7% 12% Résultat Net 31.868 827 Résultat Net part du groupe 31.973 915 Dividende par action (en Euros) 0.38 0.80 Données en K€ Exercice 2025 Exer (https://www.maisonpommery.com/chiffres-cles/)
-- Espace Investisseurs - Maison Pommery & Associés : 30/03/2026 Résultats annuels 16/07/2026 Chiffre d’affaires semestriel 07/09/2026 Document d’enregistrement universel 07/09/2026 Résultats semestriels 19/10/2026 Assemblée Générale Annuelle 14/12/2026 Distribution de dividendes Ethique et conduite des (https://www.maisonpommery.com/investisseurs-medias/)
-- Comptes et résultats Maison Pommery : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Maison Pommery : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/maison-pommery-FR0000062796-comptes.html)
-- Maison Pommery & Associes : chiffres clés, résultats et ... : Maison Pommery & Associes : profil de la société (Agroalimentaire), chiffre d'affaires 2025 de 293 M€. Résultats, bilan, ratios, dirigeants et actionnaires. (https://www.abcbourse.com/analyses/chiffres/POMRYp)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

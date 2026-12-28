@@ -1,6 +1,6 @@
 # I.M.D. International Medical Devices S.p.A. (IMD.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 108
 - Devise : EUR
-- Capitalisation : 18,187,234
-- PER (12 mois) : 14.999999
-- PER (prévu) : 7.4999995
-- Cours / valeur comptable : 0.79125845
+- Capitalisation : 18,360,446
+- PER (12 mois) : 15.142857
+- PER (prévu) : 7.5714283
+- Cours / valeur comptable : 0.7987942
 - Marge nette : 3.9%
 - Marge opérationnelle : 4.3%
 - ROE : 5.7%
@@ -62,14 +62,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- I.M.D. INTERNATIONAL MEDICAL DEVICES SPA - Dun & BradstreetI.M.D. International Medical Devices S.p.A.: Shareholders ... : Find company research, competitor information, contact details & financial data for I.M.D. INTERNATIONAL MEDICAL DEVICES SPA of GRASSOBBIO, BERGAMO. Get the latest business insights from Dun & Bradstreet. Apr 16, 2023 · IMD International Medical Devi (https://www.dnb.com/business-directory/company-profiles.imd_international_medical_devices_spa.6e0a0cfde4af666f51f660fb246b0b1c.html)
-- I.M.D. International Medical Devices S.p.A.: Shareholders ... : Apr 16, 2023 · IMD International Medical Devices SpA, also known as IMD Group, is an Italy-based holding company engaged in the design, development, manufacturing, and distribution of diagnostic systems. (https://www.marketscreener.com/quote/stock/I-M-D-INTERNATIONAL-MEDIC-156430645/company/)
+- I.M.D. INTERNATIONAL MEDICAL DEVICES SPA - Dun & BradstreetIMD International Medical Devices SpA (IMD) Comparaison des . : Find company research, competitor information, contact details & financial data for I.M.D. INTERNATIONAL MEDICAL DEVICES SPA of GRASSOBBIO, BERGAMO. Get the latest business insights from Dun & Bradstreet. IMD International Medical Devices SpA (IMD) c (https://www.dnb.com/business-directory/company-profiles.imd_international_medical_devices_spa.6e0a0cfde4af666f51f660fb246b0b1c.html)
+- IMD International Medical Devices SpA (IMD) Comparaison des ... : IMD International Medical Devices SpA (IMD) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/IMD/comparaison-des-pairs)
+- I.M.D. International Medical Devices S.p.A.: Shareholders ... : Apr 16, 2023 · Business description: I.M.D. International Medical Devices S.p.A. IMD International Medical Devices SpA, also known as IMD Group, is an Italy-based holding company engaged in the design, development, manufacturing, and distribution of  (https://www.marketscreener.com/quote/stock/I-M-D-INTERNATIONAL-MEDIC-156430645/company/)
 - Sector ratings I.M.D. International Medical Devices S.p.A. : Sector comparison I.M.D. International Medical Devices S.p.A. Medical Diagnostic & Testing Equipment (Healthcare) - Sector performance IMD:BIT (https://www.marketscreener.com/quote/stock/I-M-D-INTERNATIONAL-MEDIC-156430645/sector-ratings/)
-- IMD International Medical Devices SpA (IMD) Comparaison des ... : La page Pairs aide les investisseurs à identifier et à comparer des sociétés présentant des caractéristiques similaires, comme le secteur d’activité, le modèle économique ou l’exposition aux... (https://fr.advfn.com/bourses/BIT/IMD/comparaison-des-pairs)
 
 ## Recherche web : résultats et perspectives
 
 - IMD.IT  I.M.D. International Medical Devices S.p.A ... : I.M.D. International Medical Devices S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IMD.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/IMD/financials)
 - IMD.IT  I.M.D. International Medical Devices S.p.A. Annual ... : I.M.D. International Medical Devices S.p.A. annual income statement. View IMD.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/IMD/financials/annual/income-statement)
-- I.M.D. International Medical Devices — 2025 filings : All 13 regulatory filings released by I.M.D. International Medical Devices in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/imd-international-medical-devices/2025/)
 - I.M.D. International Medical Devices Investor Relations ... : Dec 31, 2025 · I.M.D. International Medical Devices investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/imd-international-medical-devices/)
+- I.M.D. International Medical Devices — 2025 filings : All 13 regulatory filings released by I.M.D. International Medical Devices in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/imd-international-medical-devices/2025/)

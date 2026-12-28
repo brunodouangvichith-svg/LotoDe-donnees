@@ -1,6 +1,6 @@
 # Leone Film Group S.p.A. (LFG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,11 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Leone Film Group S.p.A. : Comparaison sectorielle par ... : Comparaison sectorielle Leone Film Group S.p.A. Production et distribution de films et téléfilms (Consommation cyclique) - Performances sectorielles LFG:BIT (https://www.zonebourse.com/cours/action/LEONE-FILM-GROUP-S-P-A-14899979/secteur-notations/)
+- Secteur Leone Film Group S.p.A. - Zonebourse.com : Principaux concurrents ... Production et distribution de films et téléfilms Bourse Actions Action LFG Secteur Leone Film Group S.p.A. (https://www.zonebourse.com/cours/action/LEONE-FILM-GROUP-S-P-A-14899979/secteur/)
+- Leone Film Group SpA (LFG) Capitalisation - Investing.com : Aug 22, 2026 · Le Capitalisation actuel de Leone Film Group SpA est de 18,036 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de LFG à ses concurrents. (https://fr.investing.com/pro/BIT:LFG/explorer/marketcap)
+- Leone Film Group Alternatives & Competitors 2026  CompWorth : Leone Film Group operates in movies and serves businesses in Roma. Below is a curated list of companies that buyers most often evaluate alongside Leone Film Group, with quick access to revenue, team size, location and links to detailed comparison pag (https://compworth.com/company/leone-film-group/alternatives)
 
 ## Recherche web : résultats et perspectives
 
-- Leone Film Group SpA (LFG) Compte de résultats : Cette page présente les comptes de résultats (bilan/résultat net) de NAME_TRANS%%. Vous découvrirez les performances financières de l'entreprise, son chiffre d'affaires, et bien plus encore. (https://fr.investing.com/equities/leone-film-group-spa-income-statement)
-- Leone Film Group Investor Relations — Annual Reports ... : Dec 31, 2025 · Leone Film Group investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/leone-film-group/)
+- Leone Film Group Investor Relations — Annual Reports ... : Dec 31, 2025 · Leone Film Group is an independent production and distribution company operating in the film and audiovisual market. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 2 years of figures from  (https://financialfilings.com/companies/leone-film-group/)
 - Leone Film Group 2025 filings — annual reports & disclosures : All 4 regulatory filings released by Leone Film Group in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/leone-film-group/2025/)
-- Leone Film Group S.p.A. publie ses résultats pour l'exercice ... : Mar 31, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 44,3 millions d'euros, contre 40 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/leone-film-group-s-p-a-publie-ses-resultats-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d2dd8cf620)
+- Leone Film Group SpA (LFG) Compte de résultats : Dans son dernier rapport trimestriel, Leone Film Group SpA a annoncé un chiffre d'affaires de 25,385. Quel était le résultat net de Leone Film Group SpA pour l'année ? Pour l'ensemble de l'année, Leone Film Group SpA a déclaré un résultat net de 0,08 (https://fr.investing.com/equities/leone-film-group-spa-income-statement)
+- LFG.IT  Leone Film Group S.p.A. Financial Statements - WSJLFG.IT  Leone Film Group S.p.A. Annual Balance Sheet - WSJBIT: : Dec 31, 2019 · Leone Film Group S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View LFG.IT financial statements in full. Leone Film Group S.p.A. annual balance sheet for LFG.IT company financials. Explore  (https://www.wsj.com/market-data/quotes/IT/LFG/financials)

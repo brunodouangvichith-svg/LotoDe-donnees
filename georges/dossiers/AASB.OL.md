@@ -1,6 +1,6 @@
 # Aasen Sparebank (AASB.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,14 +56,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Aasen Sparebank : Comparaison Sectorielle (Banques ... : Comparaison sectorielle Aasen Sparebank Banques commerciales (Services Financiers) - Performances sectorielles AASB: (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur-consensus/)
-- Aasen Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Aasen Sparebank Banques commerciales (Services Financiers) - Performances sectorielles AASB: (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur-valorisation/)
-- Aasen Sparebank - 2026 Company Profile & Team - Tracxn : Nov 19, 2026 · Explore Aasen Sparebank's in-depth company profile, including leadership and competitors. (https://tracxn.com/d/companies/aasen-sparebank/__T0wtc_UnlG3rGyIsCbtTXVpqr9GqSxGHqsYbV5zSSjU)
-- Top Aasen Sparebank Alternatives, Competitors - CB Insights : Aasen Sparebank 's alternatives and competitors See how Aasen Sparebank compares to similar products. Aasen Sparebank 's top competitors include Totalbanken, Denmark State Bank, and Sbanken. Totalbanken Unclaimed (https://www.cbinsights.com/company/aasen-sparebank/alternatives-competitors)
+- Aasen Sparebank : Comparaison Sectorielle (Banques ... : 06/11 Aasen Sparebank publie ses résultats pour le troisième trimestre et les neuf premiers mois clos le 30 septembre 2025 CI 06/11 Aasen Sparebank : Revenu net d'intérêts et de commissions à ... (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur-consensus/)
+- Aasen Sparebank - 2026 Company Profile & Team - Tracxn : Nov 19, 2026 · Aasen Sparebank is a public company based in Asen (Norway), founded in 1862. It operates as a Commercial bank. The company has 55 active competitors, including 1 funded and 18 that have exited. Its top competitor s include companies li (https://tracxn.com/d/companies/aasen-sparebank/__T0wtc_UnlG3rGyIsCbtTXVpqr9GqSxGHqsYbV5zSSjU)
+- Aasen Sparebank : Performances sectorielles - Banques ... : Comparaison sectorielle Aasen Sparebank Banques commerciales (Services Financiers) - Performances sectorielles AASB: (https://www.zonebourse.com/cours/action/AASEN-SPAREBANK-39436384/secteur/)
+- Aasen Sparebank: Sector comparison by Surperformance© Rating : Sector comparison Aasen Sparebank Commercial Banks (Financials) - Sector performance AASB: (https://www.marketscreener.com/quote/stock/AASEN-SPAREBANK-39436384/sector-ratings/)
 
 ## Recherche web : résultats et perspectives
 
 - Aasen Sparebank (OB:AASB) Stock Forecast & Analyst Predictions - Simply Wall St : Aasenrebank is forecast to grow earnings and revenue by 34.6% and 11.1% per annum respectively. EPS is expected to grow by 32.5% per annum. 
 - Aasen Sparebank (AASB.OL) Analyst Ratings, Estimates & Forecasts - Yahoo Finance : Revenue 53.92M Earnings 20.79M · See Aasen Sparebank (AASB.OL) stock analyst estimates, including earnings and revenue, EPS, upgrades and downgrades. 
+- Aasen Sparebank (AASB) Financial Summary - Investing.com Canada : 45.1M / -- · This page provides a brief financial summary of Aasen Sparebank as well as the most significant critical numbers from each of its… 
 - Aasen Sparebank, AASB:OSL profile - FT.com : Aasen Sparebank had relatively flat revenues (432.28m to 441.39m), though the company grew net income 3.73% from 78.98m to 81.93m. 
-- Aasen Sparebank (OB:AASB) - Stock Analysis - Simply Wall St : July 20, 2026 - Research Aasen Sparebank's (OB:AASB) fundamentals, past performance, valuation, dividends and more. 

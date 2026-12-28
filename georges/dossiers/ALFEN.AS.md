@@ -1,6 +1,6 @@
 # Alfen N.V. (ALFEN.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 909
 - Devise : EUR
-- Capitalisation : 208,894,672
-- PER (12 mois) : 320.16666
-- PER (prévu) : 35.768814
-- Cours / valeur comptable : 1.3703809
+- Capitalisation : 208,242,224
+- PER (12 mois) : 319.16666
+- PER (prévu) : 35.657093
+- Cours / valeur comptable : 1.3661008
 - Marge nette : 0.1%
 - Marge opérationnelle : 1.7%
 - ROE : 0.4%
@@ -74,13 +74,13 @@ Prochaine publication de résultats : 2027-02-17
 ## Recherche web : secteur et parts de marché
 
 - Alfen NV (ALFEN) Publicly Disclosed Competitors Comparison ... : Alfen NV (ALFEN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALFEN/competitors)
-- Alfen N.V. (703) Competitive Analysis & Comparison (2026) : Oct 21, 2026 · Executive Summary A comprehensive competitive analysis of Alfen N.V. (703) in the Grid and Electrical Infra Equipment (Energy and Electrification Tech.) within the Germany stock market, comparing it against Kempower Oyj, Zaptec ASA, SM (https://koalagains.com/stocks/XETRA/703/competition)
-- Alfen NV (ALFEN) Peers & Similar Stocks Comparison  ADVFN : Alfen NV (ALFEN) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALFEN/peers-comparison)
 - Compare Alfen NV (ALFEN) vs. Competitors - TipRanks : Find Alfen NV Stock competitors. Compare other Stocks that are similar to ALFEN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:alfen/similar-stocks)
+- Top Alfen Alternatives, Competitors - CB Insights : Alfen 's alternatives and competitors See how Alfen compares to similar products. Alfen 's top competitors include innogy, Smappee, and Hapam. (https://www.cbinsights.com/company/alfen/alternatives-competitors)
+- Top Alfen Competitors and Alternatives  Craft.co : Alfen's main competitors include VTTI, Nexgrid, Swissgrid and Ador Digatron. Compare Alfen to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/alfen/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Données financières Alfen N.V. (ALFEN.AS) : Le chiffre d'affaires 2025 de la société Alfen N.V. est de 435.62 M (EUR), en diminution de -10.67%. 
-- Alfen N.V.: Prévisions et Estimations des Analystes  ALFEN  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 249,7; 2022: 439,9; 2023: 504,5; 2024: 487,6; 2025: 435,6; 2026: 459,1; 2027: 492,3… 
-- Alfen N.V. publie ses résultats annuels pour l'exercice clos le 31 décembre 2025  Zonebourse : February 10, 2026 - Sur l'année complète, la société affiche un chiffre d'affaires de 435,62 millions EUR contre 487,64 millions EUR un an plus tôt. 
-- Compte rendu des résultats d’Alfen : chiffre d’affaires T3 2026 en baisse, marges en hausse Par Investing.com : November 4, 2026 - …améliorée et la Société néerlandaise d’infrastructure énergétique a réaffirmé ses perspectives pour l’ensemble de l’année. 
+- Alfen : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Alfen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/alfen-NL0012817175-comptes.html)
+- Publications  Alfen : Investor relations Publications Explore Alfen's latest financial publications, including annual and quarterly reports, trading updates, and presentations. (https://alfen.com/fr-fr/investor-relations/publications)
+- Alfen reports results FY2025: transforming to support ... : Oct 2, 2026 · Any forward-looking statements reflect Alfen’s current view with respect to future events and are subject to risks relating to future events and other risks, uncertainties and assumptions relating to Alfen’s business, results of operati (https://alfen.com/en/investor-relations/investor-relations-news/alfen-reports-results-fy2025-transforming-to-support-european-energy-independence)
+- Alfen N.V. 2026 filings: annual reports & disclosures : All 20 regulatory filings released by Alfen N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/alfen-nv/2026/)

@@ -1,6 +1,6 @@
 # CBo Territoria SA (CBOT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 39
 - Devise : EUR
-- Capitalisation : 131,021,104
-- PER (12 mois) : 7.957447
-- PER (prévu) : 7.6326528
-- Cours / valeur comptable : 0.5160044
+- Capitalisation : 129,970,128
+- PER (12 mois) : 7.893617
+- PER (prévu) : 7.5714283
+- Cours / valeur comptable : 0.5118653
 - Marge nette : 32.9%
 - Marge opérationnelle : 46.1%
 - ROE : 7.0%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Chiffres clés  CBo Territoria : 53,3 M€ Revenus + 23,3 M€ Résultat des activités + 26,6 M€ Résultat opérationnel YC SME + 17,2 M€ Résultat Net part du groupe + 253,1 M€ 7,23€ par action Actif Net Réévalué + 8,4 M€ 0,24€ par action Dividende versé + (https://www.cboterritoria.com/fr/chiffres-cles)
-- Les marques concurrente de CBo Territoria : CBo Territoria, créée en 2005 (France), appartient à notre Top notoriété web Immobilier, a 1 marque sœur et 48 marques concurrentes. La marque CBo Territoria est détenue par CBo Territoria, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-cbo-territoria-40000002866-fr0010193979/marques-concurrentes/)
-- CBO Territoria : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/CBOTp)
-- CBO TERRITORIA Cours Action CBOT, Cotation Bourse Euronext ... : Le cours de l'action CBO TERRITORIA CBOT en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rEPCBOT/)
+- Chiffres clés  CBo Territoria : Contact CBo Territoria Cour de l’Usine - La Mare CS 91005 97833 Sainte-Marie Cedex +262 (0) 262 203 204 Contactez nous (https://www.cboterritoria.com/fr/chiffres-cles)
+- CBO Territoria : secteur d’activité, comparables et ... : CBO Territoria et son secteur d’activité en bourse CBO Territoria fait partie du secteur Investissements et services immobiliers, qui regroupe 19 sociétés cotées suivies par ABC Bourse. Elle se classe au 10e rang du secteur par la capitalisation. Dep (https://www.abcbourse.com/marches/secteur/CBOTp)
+- Les marques concurrente de CBo Territoria : CBo Territoria, créée en 2005 (France), appartient à notre Top notoriété web Immobilier, a 1 marque sœur et 48 marques concurrentes. La marque CBo Territoria est détenue par CBo Territoria, société cotée à Paris. Le code ISIN de CBo Territoria (numér (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-cbo-territoria-40000002866-fr0010193979/marques-concurrentes/)
+- Société CBO TERRITORIA : Chiffre d'affaires, statuts, extrait ... : CBO TERRITORIA à SAINTE-MARIE (97438) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/cbo-territoria-452038805)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats CBO Territoria : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de CBO Territoria : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cbo-territoria-FR0010193979-comptes.html)
-- Investors' corner - CBo TerritoriaFinancial and non-financial documents  CBo TerritoriaSociété CBO TERRITORIA : Chiffre  : Dec 31, 2025 · Les informations recueillies font l’objet d’un traitement informatique à des fins de gestion de la relation commerciale, de simulation de financement et de prospection commerciale mis en œuvre par CBo Territoria et ses filiales. Financ (https://www.cboterritoria.com/en/investors-corner)
+- Investors' corner - CBo Territoria : Dec 31, 2025 · 29 avril 2027 Assemblée Générale 12 mars 2027 Résultats annuels 2026 23 février 2027 Chiffre d’affaires annuel 2026 (https://www.cboterritoria.com/en/investors-corner)
 - Financial and non-financial documents  CBo Territoria : Financial documents 10 September 2026 Rapport Financier Semestriel 2026 pdf - 1.16 MB 9 September 2026 Présentation Résultats semestriels 2026 pdf - 6.7 MB 3 April 2026 Annual Financial Report 2025 pdf - 7.4 MB (https://www.cboterritoria.com/en/documents-financiers)
-- Société CBO TERRITORIA : Chiffre d'affaires, statuts, extrait ... : CBO TERRITORIA à SAINTE-MARIE (97438) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/cbo-territoria-452038805)
+- Société CBO TERRITORIA : Chiffre d'affaires, statuts, extrait ... : Description : CBo Territoria SA Société anonyme au capital de 46 860 000 € Cour de l’Usine - La Mare 97438 Sainte-Marie (La Réunion) 452 038 805 RCS Saint-Denis I. Les comptes annuels et consolidés de l’exercice clos le 31 décembre 20 2 5 publiés dan (https://www.pappers.fr/entreprise/cbo-territoria-452038805)
+- Comptes et résultats CBO Territoria : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de CBO Territoria : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cbo-territoria-FR0010193979-comptes.html)

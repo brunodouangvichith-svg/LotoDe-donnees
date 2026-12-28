@@ -1,6 +1,6 @@
 # EDP Renewables, S.A. (EDPR.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Spain
 - Effectif : 2,551
 - Devise : EUR
-- Capitalisation : 14,888,770,560
-- PER (12 mois) : 41.32353
-- PER (prévu) : 27.533361
-- Cours / valeur comptable : 1.4156171
+- Capitalisation : 14,878,173,184
+- PER (12 mois) : 41.294117
+- PER (prévu) : 27.513765
+- Cours / valeur comptable : 1.4146096
 - Marge nette : 24.8%
 - Marge opérationnelle : -2.3%
 - ROE : 5.7%
@@ -75,7 +75,4 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - edpr-investors.com : Reports and presentations Find out here how EDP Renewables is performing by accessing our reports, presentations and operating data (https://edpr-investors.com/en/investor-information/reports-and-presentations/reports-and-presentations)
-- Comptes et résultats EDP : chiffre d'affaires, résultat net ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'EDP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/edp-PTEDP0AM0009-comptes.html)
-- Comptes et résultats EDP Renováveis : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'EDP Renováveis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/edp-renovaveis-ES0127797019-comptes.html)
-- Key data - edp.com : Find all the latest facts and figures on the EDP Group here, including the key performance indicators on its financial results and on power generation. (https://www.edp.com/en/investors/investor-information/key-data)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

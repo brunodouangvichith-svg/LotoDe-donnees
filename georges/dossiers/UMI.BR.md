@@ -1,6 +1,6 @@
 # Umicore SA (UMI.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 11,213
 - Devise : EUR
-- Capitalisation : 4,353,672,704
-- PER (12 mois) : 8.781553
-- PER (prévu) : 9.82106
-- Cours / valeur comptable : 1.8082768
+- Capitalisation : 4,363,299,328
+- PER (12 mois) : 8.800971
+- PER (prévu) : 9.842776
+- Cours / valeur comptable : 1.812275
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.6%
 - ROE : 22.9%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-02-19
 
 ## Recherche web : secteur et parts de marché
 
-- Umicore SA (UMICY) Stock Competitors & Similar Stocks ...Top Umicore Competitors and Alternatives  Craft.coUmicore NV/SA : Umicore SA (UMICY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Umicore's main competitors include BASF Environmental Catalyst and Metal Solutions, Johnson  (https://seekingalpha.com/symbol/UMICY/peers/comparison)
 - Top Umicore Competitors and Alternatives  Craft.co : Umicore's main competitors include BASF Environmental Catalyst and Metal Solutions, Johnson Matthey, Arkema and Solvay. Compare Umicore to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/umicore/competitors)
-- Umicore NV/SA Peers & Key Competitors - GlobalData : Discover information and data insights on Umicore NV/SA's key competitors and market peers. (https://www.globaldata.com/company-profile/umicore-nvsa/competitors/)
-- Umicore Sa (PK) (UMICF) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Umicore Sa (PK) (UMICF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/UMICF/concurrents)
+- Umicore NV/SA Peers & Key Competitors - GlobalData : Discover information and data insights on Umicore NV/SA key competitors and market peers. (https://www.globaldata.com/company-profile/umicore-nvsa/competitors/)
+- Umicore SA (PK) (UMICY) Publicly Disclosed Competitors ... : Umicore SA (PK) (UMICY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/UMICY/competitors)
+- Umicore Competitors and Alternatives - Owler : Umicore's top competitors include Corning, Clariant and AeriNOx. See the full list of Umicore alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/umicore/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports  Umicore : Access Umicore's latest and past financial results and performance reports. (https://www.umicore.com/en/investor-relations/publications-reports/financial-reports/)
-- Résultats Annuels 2025 d'Umicore : La performance forte des activités clés et le déploiement efficace de la stratégie CORE soutiennent des résultats solides sur l'ensemble de l'exercice 2025. Les revenus du Groupe atteignent € 3,6 milliards, en hausse de 3 % par rapport à 2024. (https://www.umicore.com/files/secure-documents/053a0ccc-f7d4-4d35-ab86-7b7eb752b2e5.pdf)
-- Comptes et résultats Umicore : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Umicore : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/umicore-BE0974320526-comptes.html)
-- RÉSULTATS ANNUELS 2022 D’UMICORE PERFORMANCE OPÉRATIONNELLE ... : Umicore reste résolument engagée en termes d’approvisionnement durable et responsable. S’appuyant sur une approche de longue date en matière d’approvisionnement éthique en cobalt, un domaine dans lequel Umicore est un leader de l’industrie, Umicore a (https://www.umicore.com/en/files/secure-documents/bd0a42f0-7cca-4eca-8bfb-0b2d7f570b99.pdf)
+- Comptes et résultats Umicore : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Umicore : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/umicore-BE0974320526-comptes.html)
+- Résultats Annuels 2025 d'Umicore : Perspectives 2026 S'appuyant sur la mise en œuvre de la stratégie CORE en 2025, le Groupe aborde l'exercice avec des fondamentaux renforcés. En maintenant sa focalisation sur la discipline du capital, la génération de liquidités et l'efficacité, Umic (https://www.umicore.com/files/secure-documents/053a0ccc-f7d4-4d35-ab86-7b7eb752b2e5.pdf)
+- UMICORE RÉSULTATS ANNUELS 2024 : 4 Voir le communiqué de presse sur les résultats semestriels de 2024 « Point sur l'examen stratégique des activités Battery Materials et des dépréciations d'actifs » (page 2) et « Perspectives 2024 » (page 4). (https://www.umicore.com/files/secure-documents/c9a7b894-46fc-42b4-aa72-83d90b6bcab4.pdf)

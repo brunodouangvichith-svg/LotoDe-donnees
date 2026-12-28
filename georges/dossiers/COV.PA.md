@@ -1,6 +1,6 @@
 # Covivio (COV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 979
 - Devise : EUR
-- Capitalisation : 5,175,985,664
-- PER (12 mois) : 7.955782
-- PER (prévu) : 9.364596
-- Cours / valeur comptable : 0.6123437
+- Capitalisation : 5,164,921,344
+- PER (12 mois) : 7.9387755
+- PER (prévu) : 9.344579
+- Cours / valeur comptable : 0.6110348
 - Marge nette : 55.9%
 - Marge opérationnelle : 73.4%
 - ROE : 8.5%
@@ -65,19 +65,19 @@ Prochaine publication de résultats : 2027-02-17
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats annuels 2024 - Covivio : Feb 19, 2025 · Découvrez les résultats annuels 2024 de Covivio : un bilan renforcé et des perspectives favorables. (https://www.covivio.eu/fr/groupe/communications-groupe/communiques-de-presse/resultats-annuels-2024/)
 - Chiffres clés - Covivio : Découvrez les chiffres clés de Covivio : patrimoine immobilier, engagements RSE, investissements et présence européenne. (https://www.covivio.eu/fr/groupe/a-propos-de-covivio/chiffres-cles/)
 - Comptes et résultats Covivio : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Covivio : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/covivio-FR0000064578-comptes.html)
-- Comptes et résultats Covivio Hotels : chiffre d'affaires ... : Nov 26, 2026 · Retrouvez les comptes consolidés IFRS de Covivio Hotels : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/covivio-hotels-FR0000060303-comptes.html)
+- Comptes et résultats Covivio Hotels : chiffre d'affaires ... : Nov 26, 2026 · Retrouvez les comptes consolidés IFRS de Covivio Hotels : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/covivio-hotels-FR0000060303-comptes.html)

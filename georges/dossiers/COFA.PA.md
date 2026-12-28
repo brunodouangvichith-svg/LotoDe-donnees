@@ -1,6 +1,6 @@
 # COFACE SA (COFA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 5,190
 - Devise : EUR
-- Capitalisation : 2,490,760,192
-- PER (12 mois) : 12.34074
-- PER (prévu) : 11.4051
-- Cours / valeur comptable : 1.1633266
+- Capitalisation : 2,487,769,856
+- PER (12 mois) : 12.325925
+- PER (prévu) : 11.391408
+- Cours / valeur comptable : 1.16193
 - Marge nette : 11.1%
 - Marge opérationnelle : 18.1%
 - ROE : 9.4%
@@ -68,11 +68,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Coface SA (COFA) Comparaison des Concurrents Déclarés ... : Coface SA (COFA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/coface-COFA/concurrents)
+- Top Coface Competitors & Lookalikes : Discover Coface's top competitors in 2026: Allianz Trade, Crédit Agricole Assurances, Groupama. Get real-time competitive intelligence and market analysis. Updated hourly with semantic AI. (https://markets.apistemic.com/companies/coface-3yzwn)
+- Top Coface Competitors and Alternatives  Craft.co : Coface's main competitors include Atradius, Allianz Trade France, AXA, Societe Generale, APRIL and Groupe BPCE. Compare Coface to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/coface/competitors)
+- Coface SA (COFA) Publicly Disclosed Competitors Comparison ... : Coface SA (COFA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/COFA/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats et - Coface : Jul 30, 2021 · Découvrez les résultats financiers et les rapports d'activité du Groupe Coface, qui offrent une transparence et une vue d'ensemble de nos performances. (https://www.coface.com/fr/investors/financial-results-and-reports)
-- Rapports annuels  DEU, Rapport d’activité ... - Coface : Consultez l'historique des documents de référence, les rapports d'activité, les rapports solvabilité, et les rapports sur la Responsabilité Sociale d'Entreprise du groupe Coface. (https://www.coface.com/fr/investisseurs/informations-reglementees/rapports-annuels)
-- Comptes et résultats Coface : chiffre d'affaires, résultat ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Coface : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/coface-FR0010667147-comptes.html)
-- Résultats 2025 : bénéfice net de 222,0 M€  Coface : Coface enregistre des résultats solides avec un bénéfice net 2025 de 222,0 M€, une solvabilité à 197% et un taux de distribution de 84% pour une proposition de dividende à 1,25 € par action (https://www.coface.com/fr/actualites-economie-conseils-d-experts/coface-enregistre-des-resultats-2025-solides-avec-un-benefice-net-de-222-0-m)
+- Rapports annuels  DEU, Rapport d’activité ... - Coface : Consultez les documents de référence, Rapports d'activité, Rapports solvabilité, et Rapports sur la Responsabilité Sociale d'Entreprise du groupe Coface. (https://www.coface.com/fr/investisseurs/informations-reglementees/rapports-annuels)
+- Relations Investisseurs Coface : informations financières ... : Explorez les informations Investisseurs de Coface : Données financières détaillées, rapports d'activité. Suivez nos performances jour après jour. (https://www.coface.com/fr/investisseurs)
+- Résultats 2025 : bénéfice net de 222,0 M€  Coface : Coface publie ses résultats annuels 2025, avec un résultat net de 222 M€, et une proposition de versement d'un dividende de 1,40€ par action (https://www.coface.com/fr/actualites-economie-conseils-d-experts/coface-enregistre-des-resultats-2025-solides-avec-un-benefice-net-de-222-0-m)

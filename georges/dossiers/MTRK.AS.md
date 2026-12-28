@@ -1,6 +1,6 @@
 # MotorK plc (MTRK.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- MotorK - Wikipedia : MotorK is an AI-centric SaaS vendor working in the automotive retail sector 1 in the Europe region. It is based in Milan, Italy and publicly traded on the Euronext Amsterdam. 2345 (https://en.wikipedia.org/wiki/Motork)
-- Financial Reports - MotorK plc : Financial Reports  Annual and Half-year Reports 2025 2024 2023 2022 2021  MotorK plc (https://investor.motork.io/financial-reports/)
-- MotorK plc : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle MotorK plc Logiciels - Autres (Technologie) - Performances sectorielles 5FS:FRA (https://www.zonebourse.com/cours/action/MOTORK-PLC-129226280/secteur-valorisation/)
+- MotorK - Wikipedia : The company was founded as Drivek in Milan, Italy in 2010 67 as a car comparison website. 8910 In 2016, it raised the venture capital with €9 million in equity funding. 211 In 2018, the company got €15 million from the European Investment Bank. 1211  (https://en.wikipedia.org/wiki/Motork)
+- MotorK Plc (MTRK) Peers & Similar Stocks Comparison  ADVFN : Oct 6, 2026 · MotorK Plc (MTRK) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/MTRK/peers-comparison)
 - MotorK plc : Comparaison Sectorielle (Logiciels - Autres) par ... : Comparaison sectorielle MotorK plc Logiciels - Autres (Technologie) - Performances sectorielles MTRK:AMS (https://www.zonebourse.com/cours/action/MOTORK-PLC-128408816/secteur-consensus/)
+- Financial Reports - MotorK plc : Financial Reports  Annual and Half-year Reports 2025 2024 2023 2022 2021  MotorK plc (https://investor.motork.io/financial-reports/)
 
 ## Recherche web : résultats et perspectives
 
+- Financial Reports - MotorK plc : Financial Reports  Annual and Half-year Reports 2025 2024 2023 2022 2021  MotorK plc (https://investor.motork.io/financial-reports/)
 - Financial Reports  MotorK Investors : Annual and half-year financial reports for MotorK plc from 2021 onwards. (https://www.motork.ai/investor/financial-reports)
-- MotorK Financials  Investor Reports & Key Performance Metrics : Apr 16, 2025 · Access detailed financial information, reports and metrics on MotorK's performance as a leading automotive SaaS company. (https://investor.motork.io/quarterly-results/)
 - Financial Information  MotorK Investors : Quarterly and full-year results for MotorK plc, from 2021 to today. (https://www.motork.ai/investor/financial-information)
-- Comptes et résultats MotorK : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de MotorK : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/motork-GB00BMXH3352-comptes.html)
+- MotorK FY25 Annual Report Publication - MotorK plc : Apr 30, 2026 · MotorK PLC today published its Board of Directors has approved the Annual Report and Accounts for the financial year ended 31 December 2025. (https://investor.motork.io/regulated-information/motork-plc-annual-report-publication-fy2025/)

@@ -1,6 +1,6 @@
 # Pexip Holding ASA (PEXIP.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -77,14 +77,14 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Recherche web : secteur et parts de marché
 
-- Pexip Holding ASA (PEPXY) Stock Competitors & Similar Stocks ...Pexip Holding ASA : Comparaison Sectorielle (Logiciel d  : Pexip Holding ASA (PEPXY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Pexip Holding ASA Logiciel d'application (Technologie) - Perf (https://seekingalpha.com/symbol/PEPXY/peers/comparison)
-- Pexip Holding ASA : Comparaison Sectorielle (Logiciel d ... : Comparaison sectorielle Pexip Holding ASA Logiciel d'application (Technologie) - Performances sectorielles PXPHF: (https://www.zonebourse.com/cours/action/PEXIP-HOLDING-ASA-120797860/secteur-consensus/)
-- Action Pexip Holding ASA  Cours PEXIP Bourse Oslo Bors ...Investor Relations  PexipMeilleures alternatives et concurrent : Feb 23, 2026 · Les clients de Pexip sont principalement des organisations privées et publiques. La société se concentre sur trois domaines d'activité : L'infrastructure vidéo, les réunions vidéo critiques et... Pexip technology powers everything from (https://www.zonebourse.com/cours/action/PEXIP-HOLDING-ASA-106843415/)
-- Investor Relations  Pexip : Pexip technology powers everything from daily communication to ultra-secure meetings, medical appointments, and legal proceedings. Pexip is certified by the highest security standards and serves large enterprise organizations and governments worldwid (https://investor.pexip.com/)
+- Pexip Holding ASA : Comparaison Sectorielle (Logiciel d ... : 03/07 Pareto Securities relève l'objectif de cours de Pexip à 100 couronnes norvégiennes (92), maintient son conseil à l'achat FW 06/05 SB1 Markets relève son objectif de cours sur Pexip à ... (https://www.zonebourse.com/cours/action/PEXIP-HOLDING-ASA-120797860/secteur-consensus/)
+- Pexip Holding ASA (PXPHF) Stock Competitors & Similar Stocks ... : Pexip Holding ASA (PXPHF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/PXPHF/peers/comparison)
+- Action Pexip Holding ASA  Cours PEXIP Bourse Oslo Bors ...Investor - Reports and Presentations - PexipMeilleures alterna : Feb 23, 2026 · Pexip Holding ASA est une société norvégienne de technologie logicielle qui fournit une plateforme de réunion vidéo et une infrastructure numérique. Les clients de Pexip sont principalement ... Annual and quarterly reports as well as a (https://www.zonebourse.com/cours/action/PEXIP-HOLDING-ASA-106843415/)
+- Meilleures alternatives et concurrents de 10 Pexip en ... - G2 : Jun 9, 2026 · Les meilleures alternatives à Pexip en Novembre 2026 : Zoom WorkplaceetMicrosoft TeamsetWebex Suite. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/pexip/competitors/alternatives)
 
 ## Recherche web : résultats et perspectives
 
 - Investor Relations  Pexip : The Pexip Investor Relations site hosts our financial reports and presentations, corporate governance and shareholder information. (https://investor.pexip.com/)
 - Pexip Holding 2026 filings — annual reports & disclosures : All 70 regulatory filings released by Pexip Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pexip-holding/2026/)
-- Pexip Holding Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Pexip Holding investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/pexip-holding/)
-- OL:PEXIP Financials  Pexip Holding ASA - Investing.com : Find the Pexip financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Pexip... (https://www.investing.com/equities/pexip-holding-asa-financial-summary)
+- Pexip Holding Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Pexip Holding is a video technology company that provides a secure, scalable, and interoperable video communication platform. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figu (https://financialfilings.com/companies/pexip-holding/)
+- Pexip Holding ASA (PXPHF) (Q3 2026) Earnings Call Highlights ... : Nov 10, 2026 · Pexip Holding ASA (PXPHF) posts 17% ARR growth and doubled EBITDA in Q3 2026, but flags a potential $3-4 million ARR loss from a large Connected Spaces customer heading into Q4. (https://finance.yahoo.com/markets/stocks/articles/pexip-holding-asa-pxphf-q3-050418049.html?fr=sycsrp_catchall)

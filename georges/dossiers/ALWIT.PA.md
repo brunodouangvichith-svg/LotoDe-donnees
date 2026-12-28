@@ -1,6 +1,6 @@
 # Witbe S.A. (ALWIT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 93
 - Devise : EUR
-- Capitalisation : 19,007,802
-- PER (12 mois) : 6.5070424
-- PER (prévu) : 12.833332
-- Cours / valeur comptable : 3.0275228
+- Capitalisation : 18,390,666
+- PER (12 mois) : 6.2957745
+- PER (prévu) : 12.416666
+- Cours / valeur comptable : 2.9292266
 - Marge nette : 14.4%
 - Marge opérationnelle : -10.6%
 - ROE : 60.0%
@@ -66,14 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Meilleures alternatives et concurrents de 10 Witbe en ... - G2 : Comparez les évaluations des utilisateurs par secteur pour trouver le meilleur choix. Parcourez les options ci-dessous. (https://www.g2.com/fr/products/witbe/competitors/alternatives)
-- WITBE Company Profile  NANTERRE, ILE DE FRANCE  Competitors ... : Find company research, competitor information, contact details & financial data for WITBE of NANTERRE, ILE DE FRANCE. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.witbe.d9ffa008ead26f2054b5e4bd02ebd451.html)
-- Witbe Brand Value & Ranking — Trend and Mark : Witbe brand value $3.9M, global rank 14901, 298 in France. Founded 2000, owned by Witbe S.A.. (https://www.trendandmark.com/brand/witbe)
+- Witbe : secteur d’activité, comparables et performances ... : Witbe et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Witbe fait partie du secteur Logiciels et services informatiques, qui regroupe 100 sociétés cotées suivies par ABC Bourse. Elle se  (https://www.abcbourse.com/marches/secteur/ALWITp)
+- Meilleures alternatives et concurrents de 10 Witbe en ... - G2 : Les meilleures alternatives à Witbe en Décembre 2026 : DynatraceetLogRocketetLogicMonitor. Comparez les avis vérifiés, les prix et les fonctionnalités. (https://www.g2.com/fr/products/witbe/competitors/alternatives)
 - Witbe SA, ALWIT:PAR profile - FT.com - Financial Times : Nov 27, 2026 · Witbe SA (ALWIT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALWIT:PAR)
+- Witbe  Video service testing and monitoring on real devices : Witbe tests and monitors video services like a viewer, on real devices with no player-side instrumentation. Automate with AI and see every KPI with video proof. (http://www.witbe.net/)
 
 ## Recherche web : résultats et perspectives
 
-- WITBE : Résultats annuels 2025 - Perspectives - Boursorama : Apr 28, 2026 · En 2025, Witbe a réalisé un chiffre d'affaires annuel consolidé de 19,6 M€, en repli de -12% par rapport à 2024 (-10% à taux de change constants), conforme à l'objectif de 20 M€. (https://www.boursorama.com/bourse/actualites/witbe-resultats-annuels-2025-perspectives-2747641e8f230775b13e37fe551ba842)
-- Witbe : comptes, chiffre d'affaires, résultat net et bilan : Nov 19, 2026 · Retrouvez les comptes consolidés IFRS de Witbe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/witbe-FR0013143872-comptes.html)
-- WITBE : Résultats annuels 2025 - Perspectives  FinancialContent : Apr 28, 2026 · En 2025, Witbe a réalisé un chiffre d'affaires annuel consolidé de 19,6 M€, en repli de -12% par rapport à 2024 (-10% à taux de change constants), conforme à l'objectif de 20 M€. (https://www.financialcontent.com/article/actus-2026-4-28-witbe-rsultats-annuels-2025-perspectives)
-- Witbe S.A. - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 👨💻 Logiciels informatique 👩💻 Tech Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/witbe-alwit/rapports-annuels/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

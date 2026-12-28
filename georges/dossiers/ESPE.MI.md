@@ -1,6 +1,6 @@
 # Espe S.p.A. (ESPE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,11 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
 - Espe S.p.A. publie ses résultats annuels pour l'exercice clos ... : May 25, 2026 · Le chiffre d'affaires s'est établi à 83,31 millions d'euros, comparativement aux 66,02 millions d'euros enregistrés lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/espe-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f5adddb8ef122)
-- Société ESPE (402956908) : Chiffre d'affaires, statuts ... : Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/espe-402956908)
+- Espe SpA (ESPE.MI) Annual Report, Segments & Filings : Espe SpA (ESPE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/espe-mi/annual-report/)
 - Investor relations - Espe : Visit the Investor Relations section of ESPE S.p.A. for financial information, regulated documents, and updates for the financial community. (https://www.espe.it/en/investor-relations/)
-- Société ESPE EMBALLAGES : Chiffre d'affaires, statuts ... : Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/espe-emballages-333109783)
+- Espe S.p.A. (BIT:ESPE) Revenue - Stock Analysis : 5 days ago · Espe S.p.A. had revenue of 16.60M EUR in the quarter ending June 30, 2026, with 25.42% growth. This brings the company's total for the last twelve months to 93.76M, up 98.86% year-over-year. (https://stockanalysis.com/quote/bit/ESPE/revenue/)

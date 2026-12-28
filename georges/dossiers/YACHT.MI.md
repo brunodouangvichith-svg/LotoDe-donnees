@@ -1,6 +1,6 @@
 # Ferretti S.p.A. (YACHT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,067
 - Devise : EUR
-- Capitalisation : 878,700,992
-- PER (12 mois) : 10.384
-- PER (prévu) : 10.877854
-- Cours / valeur comptable : 0.9324713
+- Capitalisation : 878,024,064
+- PER (12 mois) : 10.376
+- PER (prévu) : 10.869474
+- Cours / valeur comptable : 0.9317529
 - Marge nette : 6.5%
 - Marge opérationnelle : 8.1%
 - ROE : 9.1%
@@ -72,11 +72,11 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse Ferretti Group de la part de marché pour avril 2026 : Consultez les performances de Ferretti Group pendant avril 2026, analysez l'état des actions Ferretti Group et la situation financière, découvrez les principaux concurrents de Ferretti Group, les présences numériques et plus encore - Cliquez ici (https://www.similarweb.com/fr/company/ferrettigroup.com/)
+- Top Ferretti Group Competitors and Alternatives  Craft.co : Ferretti Group's main competitors include Diesse Arredamenti, Meyer Turku, Beneteau and Huntington Ingalls Industries. Compare Ferretti Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/ferretti-group/competitors)
+- Ferretti SpA (YACHT) Publicly Disclosed Competitors ... - ADVFN : Ferretti SpA (YACHT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/YACHT/competitors)
+- Ferretti Group Competitors  Companies like Ferretti Group : View Ferretti Group's top competitors like Azimut Yachts, Benetti Yachts, and Cobalt Boats. (https://rocketreach.co/ferretti-group-competitors_b5c6d0adf42e0cfe)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and Presentations - Ferretti Group : Oct 7, 2026 · Access Ferretti Group’s financial reports and corporate presentations. Download official documents to explore performance, strategy, and investor insights. (https://www.ferrettigroup.com/en-us/Investor-relations/Reports-and-presentations)
-- FERRETTI S.P.A (992291641) : Chiffre d'affaires, statuts ... : Jul 1, 2025 · FERRETTI S.P.A à CATTOLICA (RN) (47841) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/ferretti-spa-992291641)
-- Ferretti Group Annual Report 2025 - 2025 ANNUAL REPORT (Apr ... : Apr 24, 2026 · Ferretti Group (YACHT · IT0005383291) Annual Report 2025 (2025 ANNUAL REPORT), published April 24, 2026. Covers: climate change (ESRS E1), water (ESRS E3), own workforce (ESRS S1). (https://financialfilings.com/filings/ferretti-group/annual-report/2026/35930215/)
-- Société GROUPE FERRETTI : Chiffre d'affaires, statuts ... : Apr 21, 2021 · GROUPE FERRETTI à CALVI (20260) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/groupe-ferretti-899372254)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

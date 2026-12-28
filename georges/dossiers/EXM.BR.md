@@ -1,6 +1,6 @@
 # Exmar NV (EXM.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,7 @@
 - Pays : Belgium
 - Effectif : 1,387
 - Devise : EUR
-- Capitalisation : 982,025,088
 - PER (12 mois) : 13.722223
-- PER (prévu) : 42.58621
 - Cours / valeur comptable : 1.9205755
 - Marge nette : 34.5%
 - Marge opérationnelle : 14.1%
@@ -62,22 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Exmar NV (EXMRF) Stock Competitors & Similar Stocks ...Top Exmar Alternatives, Competitors - CB InsightsEXMAR NV (0EEV)  : Exmar NV (EXMRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. See how Exmar compares to similar products. Exmar 's top competitors include EST-Floattech, BW (https://seekingalpha.com/symbol/EXMRF/peers/comparison)
-- Top Exmar Alternatives, Competitors - CB Insights : See how Exmar compares to similar products. Exmar 's top competitors include EST-Floattech, BW Group, and Aseco Europe. EST-Floattech provides energy storage solutions for the maritime industry. The company offers battery systems designed for zero-em (https://www.cbinsights.com/company/exmar/alternatives-competitors)
 - EXMAR NV (0EEV) Comparaison des Concurrents Déclarés ... : EXMAR NV (0EEV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0EEV/concurrents)
-- Exmar NV’s Competitors, Revenue, Number of ... - Owler : EXMAR owns and operates shipping carriers that transports and distributes liquefied natural and petroleum gases. Exmar NV’s primary competitors include Euronav, GasLog, Freeport LNG and 17 more. (https://www.owler.com/company/exmar)
+- Top Exmar Alternatives, Competitors - CB Insights : Exmar 's alternatives and competitors See how Exmar compares to similar products. Exmar 's top competitors include EST-Floattech, BW Group, and Aseco Europe. (https://www.cbinsights.com/company/exmar/alternatives-competitors)
+- Exmar NV (EXMRF) Stock Competitors & Similar Stocks ...Exmar NV (EBR:EXM) Market Cap & Net Worth - Stock AnalysisExmar N : Exmar NV (EXMRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Exmar NV has a market cap or net worth of €982.03 million as of December 24, 2026 (https://seekingalpha.com/symbol/EXMRF/peers/comparison)
+- Exmar NV (EBR:EXM) Market Cap & Net Worth - Stock Analysis : 4 days ago · Exmar NV has a market cap or net worth of €982.03 million as of December 24, 2026. It is the 9,402nd most valuable company in the world and the 44th biggest in Belgium. (https://stockanalysis.com/quote/ebr/EXM/market-cap/)
 
 ## Recherche web : résultats et perspectives
 
+- Annual Reports  EXMAR : EXMAR’s annual report this year centers visually and thematically on ship construction, a deliberate choice reflecting the company’s most significant newbuilding and fleet renewal program in recent years. These images of vessels under construction ca (https://exmar.com/en/investors/financial-documents/annual-reports/)
 - Exmar : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés U.S. GAAP d'Exmar : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/exmar-BE0003808251-comptes.html)
-- Exmar NV (EBR:EXM) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Exmar NV (EBR:EXM) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/EXM/revenue/)
-- EXMAR NV 2026 filings — annual reports & disclosures : All 48 regulatory filings released by EXMAR NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/exmar-nv/2026/)
-- Exmar NV (EBR:EXM) Financials Overview - Stock Analysis : 2 days ago · Financials overview for Exmar NV (EBR:EXM) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/EXM/financials/)
+- Exmar NV (EBR:EXM) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Exmar NV (EBR:EXM) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/EXM/revenue/)
+- EXMAR NV 2026 filings: annual reports & disclosures : All 48 regulatory filings released by EXMAR NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/exmar-nv/2026/)

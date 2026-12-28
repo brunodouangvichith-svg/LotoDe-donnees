@@ -1,6 +1,6 @@
 # Pelagic Credit Plc (PLGC.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Cyprus
 - Effectif : 2
 - Devise : NOK
-- Capitalisation : 629,000,000
-- PER (prévu) : 10.6763
-- Cours / valeur comptable : 0.89451504
+- Capitalisation : 666,000,000
+- PER (prévu) : 11.304317
+- Cours / valeur comptable : 0.9471336
 - Marge nette : 37.5%
 - Marge opérationnelle : -16.7%
 - Dette / capitaux propres (%) : 93.536
@@ -51,14 +51,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Reports & Presentations – Pelagic Credit : Quarterly and annual reports, investor presentations and other financial disclosures. Pelagic Credit Plc. Annual Report 2025. (https://pelagic-credit.com/investor-relations/reports-presentations/)
+- Compare Pelagic Credit Plc (PLGC) vs. Competitors - TipRanks : Find Pelagic Credit Plc Stock competitors. Compare other Stocks that are similar to PLGC in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:plgc/similar-stocks)
+- Pelagic Credit Plc (PLGC) PER - Investing.com : Mar 11, 2026 · Consulter tendances, graphiques du PER de Pelagic Credit Plc et plus. (https://fr.investing.com/pro/OB:PLGC/explorer/pe_ltm)
+- Pelagic Credit Plc (PLGC) Capitalisation - Investing.com : Mar 11, 2026 · Le Capitalisation actuel de Pelagic Credit Plc est de 739,6 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de PLGC à ses concurrents. (https://fr.investing.com/pro/XOSL:PLGC/explorer/marketcap)
 - Pelagic Credit Plc : Performances sectorielles - Location d ... : Comparaison sectorielle Pelagic Credit Plc Location d'équipements commerciaux (Valeurs industrielles) - Performances sectorielles PLGC: (https://www.zonebourse.com/cours/action/PELAGIC-CREDIT-PLC-205410691/secteur/)
-- ANNUAL REPORT - pelagic-credit.com : Pelagic Credit invests in sale and leaseback transactions and other secured maritime credit structures with established counterparties. Investments are typically executed through project subsidiaries, where vessels are acquired and leased under long- (https://pelagic-credit.com/wp-content/uploads/2026/04/Pelagic-Credit-Plc.-Annual-Report-2025.pdf)
-- Pelagic Credit Plc (PLGC) PER - Investing.com : Mar 11, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Pelagic Credit Plc car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:PLGC/explorer/pe_ltm)
 
 ## Recherche web : résultats et perspectives
 
-- Reports & Presentations – Pelagic Credit : Quarterly and annual reports, investor presentations and other financial disclosures. Pelagic Credit Plc. Annual Report 2025. (https://pelagic-credit.com/investor-relations/reports-presentations/)
-- ANNUAL REPORT - pelagic-credit.com : Pelagic Credit maintains a sector-agnostic approach within the maritime space, allowing capital to be allocated to opportunities offering the most attractive risk-adjusted returns. (https://pelagic-credit.com/wp-content/uploads/2026/04/Pelagic-Credit-Plc.-Annual-Report-2025.pdf)
-- Pelagic Credit Plc - Rapports annuels - CompaniesMarketCap.com : Pelagic Credit Plc est une société chypriote d'investissement maritime basée à Limassol. Elle finance des navires par des opérations de cession-bail garanties. Elle achète des navires et les loue aux armateurs en affrètement coque nue de long terme,  (https://companiesmarketcap.com/fr/pelagic-credit-plc/rapports-annuels/)
+- ANNUAL REPORT - pelagic-credit.com : The Board of Directors of Pelagic Credit Plc (the ''Company'') presents to the members its first Management Report and audited consolidated financial statements of the Company and its subsidiaries (together with the Company, the ''Group'') for the pe (https://pelagic-credit.com/wp-content/uploads/2026/04/Pelagic-Credit-Plc.-Annual-Report-2025.pdf)
 - Pelagic Credit Plc - Annual Reports - CompaniesMarketCap.com : Pelagic Credit Plc is a maritime investment company based in Limassol, Cyprus. It provides secured financing for ships through sale-and-leaseback deals. It buys vessels and leases them back to shipowners under long-term bareboat charters, without ope (https://companiesmarketcap.com/pelagic-credit-plc/annual-reports/)
+- OL:PLGC Financials  Pelagic Credit Plc - Investing.com : Explore the OL:PLGC financials. Find the Pelagic Credit financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key ... (https://www.investing.com/equities/pelagic-credit-plc-financial-summary)
+- Pelagic Credit Plc Investor Relations — Annual Reports ... : Pelagic Credit Plc is a Cyprus-incorporated maritime leasing and ship-owning platform that provides asset-backed financing to established shipowners through long-term bareboat charter structures. (https://financialfilings.com/companies/pelagic-credit-plc/)

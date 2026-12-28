@@ -1,6 +1,6 @@
 # Veidekke ASA (VEI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 7,858
 - Devise : NOK
-- Capitalisation : 33,266,720,768
-- PER (12 mois) : 18.125
-- PER (prévu) : 18.731003
-- Cours / valeur comptable : 10.501428
+- Capitalisation : 33,604,112,384
+- PER (12 mois) : 18.308823
+- PER (prévu) : 18.920973
+- Cours / valeur comptable : 10.607933
 - Marge nette : 4.0%
 - Marge opérationnelle : 4.9%
 - ROE : 60.4%
@@ -20,7 +20,7 @@
 - Liquidité générale : 0.835
 - Rendement du dividende (%) : 4.56
 - Bêta : 0.74
-- Plus haut 52 sem. : 246.5
+- Plus haut 52 sem. : 249.5
 - Plus bas 52 sem. : 170.8
 
 ## Activité (Yahoo Finance)
@@ -77,11 +77,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Veidekke - Wikipedia : Veidekke's contracts include construction of residential and non-residential buildings, schools and other public buildings and renovation of buildings in addition to heavy construction projects such as roads, railways and industrial development proje (https://en.wikipedia.org/wiki/Veidekke)
+- Veidekke Competitors: Complete List & Market Landscape : 3 days ago · The complete competitive landscape for Veidekke, including Skanska, NCC, Peab, Per Aarsleff, HENT, AF Gruppen, and Consto. (https://www.distillintelligence.com/competitors/veidekke)
+- Top Veidekke Norge Competitors & Lookalikes : Discover Veidekke Norge's top competitors in 2026: Vedal, Asplan Viak AS, GK. Get real-time competitive intelligence and market analysis. Updated hourly with semantic AI. (https://markets.apistemic.com/companies/veidekke-asa-po5oz)
+- Compare Veidekke ASA (VEI) vs. Competitors - TipRanks : Find Veidekke ASA Stock competitors. Compare other Stocks that are similar to VEI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:vei/similar-stocks)
 - Veidekke ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Veidekke ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles VEIo: (https://www.zonebourse.com/cours/action/VEIDEKKE-ASA-111962857/secteur-valorisation/)
-- Veidekke ASA: Actionnaires Dirigeants et Profil Société  VEI ... : 3 days ago · Veidekke ASA est la société mère du groupe Veidekke, un entrepreneur en bâtiment qui développe, construit et assure la maintenance de projets de construction et d’infrastructure. (https://www.zonebourse.com/cours/action/VEIDEKKE-ASA-1413310/societe/)
-- VEIDEKKE ASA (VDEKF) Stock Competitors & Similar Stocks ... : VEIDEKKE ASA (VDEKF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/VDEKF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor  Veidekke : Investor Relations These pages provide investors and capital markets with precise, equable and reliable information about Veidekke. (https://www.veidekke.com/investor-relations/)
+- Veidekke ASA (OSL:VEI) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Veidekke ASA (OSL:VEI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VEI/revenue/)
+- Veidekke 2026 filings — annual reports & disclosures : All 274 regulatory filings released by Veidekke in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/veidekke/2026/)
+- Veidekke Annual Report 2025 - mb.cision.com : Veidekke’s infrastructure operations encompass public transport projects such as roads, railways and airports, power generation facilities, water supply and sewerage, foundations, road maintenance, asphalting, deliveries of aggregates and landfill se (https://mb.cision.com/Main/17348/4328063/4012434.pdf)

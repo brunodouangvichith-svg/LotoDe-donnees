@@ -1,6 +1,6 @@
 # Sanofi (SAN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 74,846
 - Devise : EUR
-- Capitalisation : 121,039,003,648
-- PER (12 mois) : 29.302326
-- PER (prévu) : 10.715607
-- Cours / valeur comptable : 1.6597238
+- Capitalisation : 121,351,733,248
+- PER (12 mois) : 29.377905
+- PER (prévu) : 10.743246
+- Cours / valeur comptable : 1.6640047
 - Marge nette : 8.2%
 - Marge opérationnelle : 22.3%
 - ROE : 5.7%
@@ -71,14 +71,14 @@ Prochaine publication de résultats : 2027-01-28
 
 ## Recherche web : secteur et parts de marché
 
-- Sanofi : analyse du groupe et chiffres clés - Xerfi : Mar 31, 2026 · Il opère principalement dans la recherche, le développement, la production et la commercialisation de médicaments. Grâce à sa filiale Sanofi Pasteur, il est l’un des leaders mondiaux sur le marché des vaccins humains. (https://www.xerfi.com/presentationetude/sanofi-etude-groupe_ent25)
-- Top Sanofi (SNY) Competitors 2026  MarketBeat : 2 days ago · Sanofi's main competitors and comparable companies include Merck & Co., Inc. (MRK), Novartis (NVS), AstraZeneca (AZN), Novo Nordisk A/S (NVO), and Pfizer (PFE). Companies are selected based on similarities in market, industry, and size.  (https://www.marketbeat.com/stocks/NASDAQ/SNY/competitors-and-alternatives/)
+- Sanofi : analyse du groupe et chiffres clés - Xerfi : Mar 31, 2026 · Étude de marché : Sanofi – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/sanofi-etude-groupe_ent25)
+- Top Sanofi (SNY) Competitors 2026  MarketBeat : 3 days ago · Is Sanofi (NASDAQ:SNY) the best stock in the Pharmaceuticals industry? Compare SNY to competitors like MRK and NVS with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/SNY/competitors-and-alternatives/)
+- Sanofi Competitors: Complete List & Market Landscape : Sanofi competitors View the competitive landscape for Sanofi, featuring companies like AstraZeneca, Eli Lilly and Company, and Novartis. Mapping a different industry? Browse our competitor database or generate a competitor list for any company. (https://www.distillintelligence.com/competitors/sanofi)
 - Sanofi Market share relative to its competitors, as of Q4 ... : Dec 17, 2026 · Market share of Sanofi relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relationships (https://csimarket.com/stocks/competitionSEG2.php?code=SNY)
-- Les marques concurrente de SANOFI-AVENTIS : La marque SANOFI-AVENTIS, fondée en 2004 (France), a 2760 marques sœurs et 13642 marques concurrentes. SANOFI-AVENTIS appartient à SANOFI, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-sanofi-aventis-20405419300-fr0000120578/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers et autres publications l Sanofi - Sanofi : Téléchargez les rapports financiers annuels et semestriels de Sanofi, le Document d’Enregistrement Universel, le Formulaire 20-F et les rapports ESG. (https://www.sanofi.com/fr/investisseurs/rapports-financiers-et-information-reglementee)
-- Résultats Financiers et Évènements l Sanofi : Consultez les résultats financiers, rapports annuels et événements investisseurs de Sanofi. Restez informé des performances et perspectives du groupe. (https://www.sanofi.com/fr/investisseurs/resultats-et-evenements)
+- Investisseurs : Résultats Financiers l Sanofi : Accédez aux résultats financiers trimestriels et annuels de Sanofi, aux webcasts en direct et aux présentations pour les investisseurs. Informations à jour et détaillées. (https://www.sanofi.com/fr/investisseurs/resultats-et-evenements/resultats-financiers)
 - Comptes et résultats Sanofi : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Sanofi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sanofi-FR0000120578-comptes.html)
-- Résultats entreprise SANOFI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SANOFI SAN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSAN/)
+- Résultats entreprise SANOFI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SANOFI SAN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSAN/)

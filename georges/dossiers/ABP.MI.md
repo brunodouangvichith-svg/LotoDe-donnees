@@ -1,6 +1,6 @@
 # Azienda Bresciana Petroli Nocivelli S.p.A. (ABP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Engineering & Construction
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 167,475,008
-- PER (12 mois) : 13.75
-- PER (prévu) : 10.050802
-- Cours / valeur comptable : 1.9305019
+- Capitalisation : 164,430,000
+- PER (12 mois) : 13.5
+- PER (prévu) : 9.868061
+- Cours / valeur comptable : 1.895402
 - Marge nette : 14.8%
 - Marge opérationnelle : 18.7%
 - ROE : 14.1%
@@ -63,14 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- AZIENDA BRESCIANA PETROLI NOCIVELLI SPAAzienda Bresciana Petroli Nocivelli S p A : A.B.P. Nocivelli ...Azienda Bresciana : Find company research, competitor information, contact details & financial data for AZIENDA BRESCIANA PETROLI NOCIVELLI SPA of CASTEGNATO, BRESCIA. Get the latest business insights from Dun & Bradstreet. Azienda Bresciana Petroli Nocivelli SpA is an  (https://www.dnb.com/business-directory/company-profiles.azienda_bresciana_petroli_nocivelli_spa.a1679c44d97a41fef545a228f01d4838.html)
-- Azienda Bresciana Petroli Nocivelli S p A : A.B.P. Nocivelli ... : Azienda Bresciana Petroli Nocivelli SpA is an Italy- based company primarily engaged in the Facility Management Industry. The Company provides Public Private Partnership transactions for the design and construction of health care and hospital facilit (https://www.marketscreener.com/quote/stock/AZIENDA-BRESCIANA-PETROLI-120835015/news/Azienda-Bresciana-Petroli-Nocivelli-S-p-A-A-B-P-Nocivelli-FY-2023-2024-Financial-results-and-stra-47973198/)
 - Azienda Bresciana Petroli Nocivelli S.p.A. : Comparaison ... : Comparaison sectorielle Azienda Bresciana Petroli Nocivelli S.p.A. Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles ABP:BIT (https://www.zonebourse.com/cours/action/AZIENDA-BRESCIANA-PETROLI-120835015/secteur-notations/)
+- Azienda Bresciana Petroli Nocivelli S p A : A.B.P. Nocivelli ... : Sep 26, 2025 · Azienda Bresciana Petroli Nocivelli SpA is an Italy- based company primarily engaged in the Facility Management Industry. The Company provides Public Private Partnership transactions for the design and construction of health care and h (https://www.marketscreener.com/news/azienda-bresciana-petroli-nocivelli-s-p-a-a-b-p-nocivelli-fy-2024-2025-financial-results-ce7d58d3de81f721)
 - Secteur Azienda Bresciana Petroli Nocivelli S.p.A. : Comparaison sectorielle Azienda Bresciana Petroli Nocivelli S.p.A. Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles ABP:BIT (https://www.zonebourse.com/cours/action/AZIENDA-BRESCIANA-PETROLI-120835015/secteur/)
+- Azienda Bresciana Petroli Nocivelli S.p.A. (ABP.MI) : Find the latest Azienda Bresciana Petroli Nocivelli S.p.A. (ABP.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ABP.MI/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
+- Investor Relations – ABP Nocivelli S.p.A. : +39 030 2140310 VAT nr.: IT00303020176 Fis.Code: 00303020176 REA: BS 180538 Authorized capital: € 1.138.000,00 mailbox@abpnocivelli.com (https://abpnocivelli.com/en/investor-relations/)
 - Azienda Bresciana Petroli Nocivelli S.p.A. Reports Earnings ... : Sep 27, 2026 · Azienda Bresciana Petroli Nocivelli S.p.A. reported earnings results for the full year ended June 30, 2026. For the full year, the company reported sales was EUR 81.64 million compared to EUR 81.47 million a year ago. (https://www.marketscreener.com/news/azienda-bresciana-petroli-nocivelli-s-p-a-reports-earnings-results-for-the-full-year-ended-june-30-ce7850d8df81f62d)
-- Investor Relations – ABP Nocivelli S.p.A. : Brandico Brandico (BS) Abp Nocivelli S.p.A. ... Tel.: +39 030 2142011 Fax: +39 030 2140310 ... REA: BS 180538 Cap.Soc.: € 1.138.000,00 mailbox@abpnocivelli.com © 2021 ABP Nocivelli S.p.A. (https://abpnocivelli.com/investor-relations/)
-- Azienda Bresciana Petroli Nocivelli SpA (ABP) : This summary highlights critical numbers from key financial reports, including the Azienda Bresciana Petroli Nocivelli SpA annual report, the income statement, balance sheet, and cash... (https://www.investing.com/equities/azienda-bresciana-petroli-nocivelli-financial-summary)
-- Azienda Bresciana Petroli Nocivelli S.p.A.: Financial Data ... : 3 days ago · Azienda Bresciana Petroli Nocivelli S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Azienda Bresciana Petroli Nocivelli S.p.A. Stock  ABP  IT0005439861 (https://www.marketscreener.com/quote/stock/AZIENDA-BRESCIANA-PETROLI-120835015/finances/)
+- Investor Relations – ABP Nocivelli S.p.A. : +39 030 2140310 P.IVA: IT00303020176 Cod.Fisc.:00303020176 REA: BS 180538 Cap.Soc.: € 1.138.000,00 mailbox@abpnocivelli.com (https://abpnocivelli.com/investor-relations/)
+- Azienda Bresciana Petroli Nocivelli S.p.A.: dati finanziari ... : 5 days ago · Azienda Bresciana Petroli Nocivelli S.p.A.: dati finanziari e stime degli analisti per il conto degli utili, la situazione del bilancio e la valutazione della società Azienda Bresciana Petroli Nocivelli S.p.A.  ABP  IT0005439861 (https://it.marketscreener.com/quotazioni/azione/AZIENDA-BRESCIANA-PETROLI-120835015/finanza/)

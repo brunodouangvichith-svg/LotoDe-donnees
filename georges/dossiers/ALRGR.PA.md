@@ -1,6 +1,6 @@
 # Rougier S.A. (ALRGR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,19 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Rougier (ALRGR) Publicly Disclosed Competitors Comparison  ADVFN : Rougier (ALRGR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALRGR/competitors)
+- Rougier SA, ALRGR:PAR profile - FT.com - Financial Times : 4 days ago · Rougier SA (ALRGR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALRGR:PAR)
+- Publications financières  GROUPE ROUGIER : Jun 30, 2026 · Avec un chiffre d’affaires 2017 en baisse, le groupe Rougier subit de plein fouet la situation du port de Douala (https://www.rougier.fr/publications-financieres/)
+- Société ROUGIER S.A. : Chiffre d'affaires, statuts, extrait d ... : ROUGIER S.A. à NIORT (79000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/rougier-sa-025580143)
 - Concurrents de ROUGIER - FranceEnvironnement : Concurrents potentiels de ROUGIER Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ROUGIER. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/rougier--st-junien-400060261/concurrents)
-- Publications financières  GROUPE ROUGIER : Jun 30, 2026 · 06.02.2026 Chiffre d’affaires 2025 estimé à 75,5 M€ 04.02.2026 Nombre de droits de vote et d'actions au 31 janvier 2026 20.01.2026 Conclusion d’un pacte d’actionnaires entre certains membres du groupe familial Rougier 12.01.2026 (https://www.rougier.fr/publications-financieres/)
-- ROUGIER S.A.  FR0000037640  Euronext exchange Live quotes : Dec 18, 2026 · ROUGIER : Information relative au nombre total de droits de vote et d'actions composant le capita... (https://live.euronext.com/en/product/equities/FR0000037640-ALXP)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- RSA_Rapport_Financier_Annuel_2025 - rougier.fr : Le chiffre d’affaires de Rougier Afrique International s’inscrit en recul et s’élève à 45,2 millions d’euros, contre 54,9 millions d’euros en 2024, en lien avec la baisse des flux intra-groupe et le ralentissement de la demande internationale. (https://www.rougier.fr/wp-content/uploads/2026/05/RSA_Rapport_Financier_Annuel_2025.pdf)
+- Publications financières  GROUPE ROUGIER : Jun 30, 2026 · 15.05.2024 Résultats annuels 2023 29.04.2024 Report de la publication des résultats annuels 2023 08.02.2024 Chiffre d’affaires annuel estimé 2023 : 99 M€ 27.10.2023 (https://www.rougier.fr/publications-financieres/)
+- Comptes et résultats Rougier : chiffre d'affaires, résultat ... : 4 days ago · Retrouvez les comptes consolidés IFRS de Rougier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/rougier-s-a-FR0000037640-comptes.html)
+- Société ROUGIER S.A. : Chiffre d'affaires, statuts, extrait d ... : ROUGIER S.A. à NIORT (79000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/rougier-sa-025580143)

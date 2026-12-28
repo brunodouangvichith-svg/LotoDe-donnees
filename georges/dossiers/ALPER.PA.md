@@ -1,6 +1,6 @@
 # Gérard Perrier Industrie S.A. (ALPER.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,800
 - Devise : EUR
-- Capitalisation : 296,523,296
-- PER (12 mois) : 15.943205
-- PER (prévu) : 14.395604
-- Cours / valeur comptable : 2.1755376
+- Capitalisation : 295,014,272
+- PER (12 mois) : 15.862069
+- PER (prévu) : 14.322344
+- Cours / valeur comptable : 2.1644661
 - Marge nette : 5.4%
 - Marge opérationnelle : 7.2%
 - ROE : 14.0%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- Société GERARD PERRIER INDUSTRIE : Chiffre d'affaires ... : GERARD PERRIER INDUSTRIE à COLOMBIER-SAUGNIEU (69124) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/gerard-perrier-industrie-349315143)
+- Chiffres clés – Finance  Groupe Gérard Perrier Industrie : Retrouvez les chiffres clés financiers du groupe Gérard Perrier Industrie concernant l’évolution de l’activité, des résultats, des dividendes distribués, et de la répartition du capital. (https://www.gerard-perrier.com/chiffres-clefs/)
 - Nos marchés - Gerard Perrier Industrie – GPI : Grâce aux expertises complémentaires de nos filiales, nous accompagnons les acteurs des industries stratégiques à chaque étape de leurs projets, en mobilisant des compétences techniques reconnues et une connaissance approfondie des environnements les (https://www.gerard-perrier.com/nos-marches/)
-- Accueil - Gerard Perrier Industrie – GPI : Depuis plus de 60 ans, nous accompagnons les industriels dans la conception, la fabrication, l’installation et la maintenance de leurs équipements électriques, électroniques et systèmes automatisés. (https://www.gerard-perrier.com/)
 - Gerard Perrier Industrie (ALPER) Peers & Similar Stocks ... : Gerard Perrier Industrie (ALPER) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALPER/peers-comparison)
-- Gerard Perrier Industrie SA - Company Profile and NewsGérard Perrier Industrie 2026 Company Profile: Stock ...GERARD PER : Company profile page for Gerard Perrier Industrie SA including stock price, company news, executives, board members, and contact information Dec 11, 2025 · Information on stock, financials, earnings, subsidiaries, investors, and executives for Gérard (https://www.bloomberg.com/profile/company/PERR:FP)
 
 ## Recherche web : résultats et perspectives
 
 - Rapport annuel – Actionnariat  Groupe Gérard Perrier Industrie : Retrouvez et téléchargez tous les rapports annuels de l’activité du groupe Gérard Perrier Industrie. (https://www.gerard-perrier.com/rapport-annuel/)
-- Chiffres clés – Finance  Groupe Gérard Perrier Industrie : Retrouvez les chiffres clés financiers du groupe Gérard Perrier Industrie concernant l’évolution de l’activité, des résultats, des dividendes distribués, et de la répartition du capital. (https://www.gerard-perrier.com/chiffres-clefs/)
-- Société GERARD PERRIER INDUSTRIE : Chiffre d'affaires ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Modification de l'administration. (https://www.pappers.fr/entreprise/gerard-perrier-industrie-349315143)
-- Comptes et résultats Gérard Perrier : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Gérard Perrier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/perrier-gerard-FR0000061459-comptes.html)
+- Avis financiers  Groupe Gérard Perrier Industrie : Avis financiers : Gerard Perrier - Télécharger les communiqués trimestriels de 2007 à cette annéeRetrouvez et téléchargez les communiqués financiers trimestriels du groupe Gérard Perrier Industrie. (https://www.gerard-perrier.com/avis-financiers/)
+- Société GERARD PERRIER INDUSTRIE : Chiffre d'affaires ... : GERARD PERRIER INDUSTRIE à COLOMBIER-SAUGNIEU (69124) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF ... (https://www.pappers.fr/entreprise/gerard-perrier-industrie-349315143)
+- Comptes et résultats Gérard Perrier : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Gérard Perrier : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/perrier-gerard-FR0000061459-comptes.html)

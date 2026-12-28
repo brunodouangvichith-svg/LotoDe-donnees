@@ -1,6 +1,6 @@
 # AF Gruppen ASA (AFG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 6,600
 - Devise : NOK
-- Capitalisation : 25,858,818,048
-- PER (12 mois) : 18.890743
-- PER (prévu) : 17.159092
-- Cours / valeur comptable : 7.6301165
+- Capitalisation : 26,087,151,616
+- PER (12 mois) : 19.057549
+- PER (prévu) : 17.310606
+- Cours / valeur comptable : 7.69749
 - Marge nette : 3.8%
 - Marge opérationnelle : 5.7%
 - ROE : 39.5%
@@ -20,7 +20,7 @@
 - Liquidité générale : 0.733
 - Rendement du dividende (%) : 2.87
 - Bêta : 0.534
-- Plus haut 52 sem. : 227.0
+- Plus haut 52 sem. : 228.5
 - Plus bas 52 sem. : 165.0
 
 ## Activité (Yahoo Finance)
@@ -69,22 +69,22 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- AF Gruppen ASA, AFG:OSL profile - FT.com - Financial Times : 5 days ago · Af Gruppen ASA is a Norway-based contractor and industrial group. The Company has activities within facilities, construction, real estate, energy and the environment, as well as offshore. (https://markets.ft.com/data/equities/tearsheet/profile?s=AFG:OSL)
-- AF Gruppen ASA (PK) (AGRUF) - InvestorsHub : AF Gruppen ASA (PK) (AGRUF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/USOTC/af-gruppen-asa-pk-AGRUF/competitors)
-- AF Gruppen Competitors: Complete List  Distill : 1 day ago · The complete competitive landscape for AF Gruppen, including Skanska, Peab, NCC, NRC Group, Backe, Veidekke, Consto, and HENT. (https://www.distillintelligence.com/competitors/af-gruppen)
+- AF Gruppen ASA : Performances sectorielles - Construction et ... : Comparaison sectorielle AF Gruppen ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles AFGO:STO (https://www.zonebourse.com/cours/action/AF-GRUPPEN-ASA-61747190/secteur/)
 - AF Gruppen ASA : Comparaison Sectorielle (Construction et ... : Comparaison sectorielle AF Gruppen ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles AF8: (https://www.zonebourse.com/cours/action/AF-GRUPPEN-ASA-127643656/secteur-consensus/)
+- AF Gruppen ASA (PK) (AGRUF) Publicly Disclosed Competitors ... : AF Gruppen ASA (PK) (AGRUF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/AGRUF/competitors)
+- AF Gruppen ASA, AFG:OSL profile - FT.com - Financial Times : 5 days ago · AF Gruppen ASA (AFG:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AFG:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Af Gruppen ASA (AFG) Chiffre d'affaires - Investing.com : Nov 18, 2026 · En termes de chiffre d'affaires, Af Gruppen a affiché une médiane de 30,584 milliards pour les exercices financiers se terminant de décembre 2021 to 2025. Le maximum en termes de chiffre... (https://fr.investing.com/pro/OB:AFG/explorer/total_rev)
-- AF Gruppen ASA (OSL:AFG) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for AF Gruppen ASA (OSL:AFG) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/AFG/revenue/)
-- AF Gruppen ASA (OSL:AFG) Financials Overview - Stock Analysis : 3 days ago · Financials overview for AF Gruppen ASA (OSL:AFG) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/AFG/financials/)
-- Reports - AF Gruppen : CEO Amund Tøftum describes 2025 as a year with strong results, solid cash flow and very good order intake. High satisfaction and motivation among our employees, together with a solid order backlog, give us a strong foundation for continued profitable (https://www.afgruppen.com/investor/reports/)
+- OL:AFGA Financials  Af Gruppen ASA - Investing.com : November 21, 2025 - Af Gruppen reported sales of 7,803.00, net income of 258.00, and EPS of 2.36 for the latest quarter., net income of 258.00, and EPS of… 
+- AF Gruppen (DB:AF8) Stock Forecast & Analyst Predictions - Simply Wall St : Discover AF Gruppen's earnings and revenue growth rates, forecasts, and the latest analyst predictions while comparing them to its industry peers. 
+- Af Gruppen Income Statement - Investing.com : At the end of the last reported fiscal year, Af Gruppen (AFGA) recorded total revenue of 31,951.00 million NOK. 
+- Af Gruppen (AFGA) Earnings Date & Report - Investing.com : On this page, you can find detailed information about Af Gruppen earnings and financial performance, including the latest Af Gruppen earnings report… 

@@ -1,6 +1,6 @@
 # L.D.C. S.A. (LOUP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 29,600
 - Devise : EUR
-- Capitalisation : 3,807,827,968
-- PER (12 mois) : 11.684665
-- PER (prévu) : 10.079181
-- Cours / valeur comptable : 1.4136214
+- Capitalisation : 3,821,904,896
+- PER (12 mois) : 11.727861
+- PER (prévu) : 10.116442
+- Cours / valeur comptable : 1.4188474
 - Marge nette : 4.1%
 - Marge opérationnelle : 5.9%
 - ROE : 12.5%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-05-26
 
 ## Recherche web : secteur et parts de marché
 
-- LDC Group - Wikipedia : LDC also expanded in the French poultry farming and took over multiple competitors. In 2018, LDC took over parts of the insolvent Groupe Doux, 89 and in 2022 the company Matines, one of the leading French egg producers, from the Avril group. 4 (https://en.wikipedia.org/wiki/LDC_Group)
 - Classement mondial des entreprises leader par secteur : Le classement mondial des entreprises par secteur d'activité économique regroupe les listes des plus grandes firmes transnationales par chiffre d'affaires et leur capitalisation boursière. Pour un classement tous secteurs confondus, voir l'article Cl (https://fr.wikipedia.org/wiki/Classement_mondial_des_entreprises_leader_par_secteur)
-- Société SOCIETE L.D.C. à SABLE-SUR-SARTHE (72300). Chiffre d ... : May 5, 2015 · Prise de tous intérêts et participations par tous moyens, apports, souscriptions, acquisitions d'actions, d'obligations ou de droits sociaux dans toutes sociétés dépendant du secteur agroalimentaire. (https://www.societe.com/societe/societe-l-d-c-576850697.html)
+- LDC Group - Wikipedia : LDC (Lambert Dodard Chancereul) is the largest poultry meat group in Europe. 1 LDC carries out 578 million animal slaughters per year. 4 The total revenue amounted to € 5.1 billion in 2021/22. 3 The company is headquartered in Sablé-sur-Sarthe in Fra (https://en.wikipedia.org/wiki/LDC_Group)
+- Ldc : chiffres clés, résultats et profil de la société  ABC ... : Résultats financiers de Ldc Retrouvez les chiffres clés Ldc et l’analyse financière de la société : résultats, bilan, compte de résultat et principaux ratios pour évaluer la performance et la solidité du groupe. (https://www.abcbourse.com/analyses/chiffres/LOUPp)
 - LDC - Accueil - LDC Le Groupe LDC, groupe agroalimentaire ... : LDC, un groupe responsable parmi les leaders européens de la volaille et du traiteur, ancré dans les territoires et reconnu pour la qualité de ses produits. (https://www.ldc.fr/)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats LDC : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de LDC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ldc-FR001400SF56-comptes.html)
-- Résultats Archives - Groupe LDLC : POURSUITE D’UNE DYNAMIQUE POSITIVE AU 3ÈME TRIMESTRE 2025-2026 : CHIFFRE D’AFFAIRES EN HAUSSE DE +7,6%, À 164,5 M€ – ACTIVITÉ BTOC EN CROISSANCE DE +8,7% ET REPRISE CONFIRMÉE DE L’ACTIVITÉ BTOB (+3,7%) – RETOUR MARQUÉ À LA CROISSANCE DE L’ACTIVITÉ AR (https://www.groupe-ldlc.com/publications-financieres/resultats/)
-- RÉSULTATS ANNUELS 2025-2026 - Groupe LDLC : L’exercice en cours sera très probablement marqué par un recul significatif du chiffre d'affaires, principalement lié au décalage de la sortie de nouveaux produits porteurs vers fin 2027, ainsi qu’à un environnement tarifaire toujours susceptible de  (https://www.groupe-ldlc.com/wp-content/uploads/2026/06/GROUPE-LDLC-110626-RA-25-26-FR.pdf)
-- LDC : résultats financiers 2025-2026 et ambitions 2027 - Infonet : May 28, 2026 · LDC dévoile des résultats records pour 2025-2026, avec un chiffre d'affaires dépassant 7 milliards d'euros et des ambitions renforcées pour l'avenir. +15,2 % sur un an : LDC a bouclé l’exercice 2025-2026 sur des niveaux inédits et relè (https://infonet.fr/actualite/focus/ldc-resultats-2025-2026-croissance/)
+- Résultats Archives - Groupe LDLC : RÉSULTATS ANNUELS 2025-2026 – CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE +3,7% – TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE – EXCÉDENT BRUT D’EXPLOITATION DE 24,2 M€ (EN HAUSSE DE +22,7 M€) – RÉSULTAT NE (https://www.groupe-ldlc.com/publications-financieres/resultats/)
+- Groupe LDLC SA (via Public) / RÉSULTATS ANNUELS 2025-2026 ... : Jun 11, 2026 · RÉSULTATS ANNUELS 2025-2026 – CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE 3,7% – TAUX DE MARGE BRUTE DE 24,5%, AU-DELÀ DU NIVEAU NORMATIF DU GROUPE – ... (https://ebs.publicnow.com/view/BB41269BA58DFF0E1063BD41107C56EB442681AE)
+- RÉSULTATS ANNUELS 2025-2026 - Groupe LDLC : RÉSULTATS ANNUELS 2025-2026 CHIFFRE D’AFFAIRES ANNUEL CONSOLIDÉ DE 554,1 M€, EN CROISSANCE DE +3,7% (https://www.groupe-ldlc.com/wp-content/uploads/2026/06/GROUPE-LDLC-110626-RA-25-26-FR.pdf)

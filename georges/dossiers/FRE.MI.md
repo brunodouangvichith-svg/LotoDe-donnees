@@ -1,6 +1,6 @@
 # Frendy Energy S.p.A. (FRE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -64,14 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur Frendy Energy S.p.A. - Zonebourse.com : Comparaison sectorielle Frendy Energy S.p.A. Producteurs indépendants dénergie renouvelable (Services aux collectivités) - Performances sectorielles FDE:BIT (https://www.zonebourse.com/cours/action/FRENDY-ENERGY-S-P-A-10871236/secteur/)
-- FRENDY ENERGY SPA : Find company research, competitor information, contact details & financial data for FRENDY ENERGY SPA of CASSOLNOVO, PAVIA. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.frendy_energy_spa.f774226b80153bc4ab4ecd80f3f85b5c.html)
-- FRENDY ENERGY SPA Company Profile  MILANO, MILANO, Italy ... : Find company research, competitor information, contact details & financial data for FRENDY ENERGY SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.frendy_energy_spa.992ca591c45865a20baaffa4881b2194.html)
-- Frendy Energy (BIT:FRE) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Frendy Energy S.p.A. (BIT:FRE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/FRE/revenue/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
 - Frendy Energy Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Frendy Energy S.p.A. is an energy producer specializing in the generation of electricity from hydraulic power. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from the re (https://financialfilings.com/companies/frendy-energy/)
 - Frendy Energy 2026 filings — annual reports & disclosures : All 15 regulatory filings released by Frendy Energy in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/frendy-energy/2026/)
-- Frendy Energy S.p.A. publie ses résultats annuels pour l ... : Apr 9, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 1,83 million d'euros, contre 2,36 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/frendy-energy-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9dc80f727)
-- Résultats entreprise FRENDY ENERGY, chiffre d'affaires (CA ... : Consultez les données financières de FRENDY ENERGY FRE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gFRE/)
+- Frendy Energy (BIT:FRE) Revenue - Stock Analysis : 5 days ago · Frendy Energy had revenue of 884.00K EUR in the half year ending June 30, 2026, a decrease of 28.88%. In the year 2025, Frendy Energy had annual revenue of 2.03M, down 16.89%. That makes Frendy Energy the 42,627th largest company in the  (https://stockanalysis.com/quote/bit/FRE/revenue/)
+- Résultats entreprise FRENDY ENERGY, chiffre d'affaires (CA ... : Consultez les données financières de FRENDY ENERGY FRE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gFRE/)

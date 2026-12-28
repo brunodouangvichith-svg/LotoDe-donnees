@@ -1,6 +1,6 @@
 # Teixeira Duarte, S.A. (TDSA.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Portugal
 - Effectif : 8,896
 - Devise : EUR
-- Capitalisation : 181,860,000
-- PER (12 mois) : 8.66
-- Cours / valeur comptable : 1.0560975
+- Capitalisation : 179,340,000
+- PER (12 mois) : 8.54
+- Cours / valeur comptable : 1.0414634
 - Marge nette : 2.4%
 - Marge opérationnelle : 1.0%
 - ROE : 12.2%
@@ -65,11 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Teixeira Duarte - Wikipedia : Having expanded and diversified its distribution business, the Group currently operates in several markets, namely Angola (through DCG and CND), Brazil (through TDD Brazil), Portugal (through TDD) and South Africa (through GND). (https://en.wikipedia.org/wiki/Teixeira_Duarte)
-- Teixeira Duarte — Wikipédia : La société principale du groupe, Teixeira Duarte - Engenharia e Construções, S.A. œuvre plus spécifiquement dans les domaines de la géotechnique et de la réhabilitation, des édifications, des infrastructures, de la mécanique et de la métallurgie, des (https://fr.wikipedia.org/wiki/Teixeira_Duarte)
+- Teixeira Duarte - Wikipedia : Teixeira Duarte, S.A. is a company that leads a large conglomerate with more than 11,000 workers, present in 22 countries, in 6 activity sectors, achieving in 2019 a turnover of 877 million Euros. (https://en.wikipedia.org/wiki/Teixeira_Duarte)
+- Teixeira Duarte — Wikipédia : Teixeira Duarte, S.A. est une société anonyme à capital ouvert, en droit portugais, dont le siège est établi à Lagoas Park (pt), Oeiras. C'est un conglomérat coté en bourse, sur Euronext Lisbon depuis 1998. Ayant commencé son activité en 1921, Teixei (https://fr.wikipedia.org/wiki/Teixeira_Duarte)
 - Analyse & Aperçu des parts de marché de Teixeira Duarte ... : Voir les performances de Teixeira Duarte en septembre 2026, analyser l'état des actions et la situation financière de Teixeira Duarte, découvrir les principaux concurrents de Teixeira Duarte, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/teixeiraduarte.pt/)
-- Top Teixeira Duarte Alternatives, Competitors - CB Insights : Explore Teixeira Duarte's alternatives and competitors. (https://www.cbinsights.com/company/teixeira-duarte/alternatives-competitors)
+- Top Teixeira Duarte Alternatives, Competitors - CB Insights : Teixeira Duarte 's alternatives and competitors See how Teixeira Duarte compares to similar products. Teixeira Duarte 's top competitors include Banco BMG, Energisa, and Banco Safra. (https://www.cbinsights.com/company/teixeira-duarte/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Teixeira Duarte : comptes, chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Teixeira Duarte : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/teixeira-duarte-PTTD10AM0000-comptes.html)
+- Análise fundamental de TEIXEIRA DUARTE - Negocios : 4 days ago · Análise fundamental de TEIXEIRA DUARTE Mercado Volume: 4.472.125 Máximo: 0,4460€ Mínimo: 0,4290€ Variação Anual: -0,2300€ Máximo anual: 0,6680€ Mínimo ... (https://www.jornaldenegocios.pt/cotacoes/cotacao/TEIXEIRA-DUARTE/analisis-fundamental)
+- Teixeira Duarte I Relatório e Contas 2025 : INTRODUÇÃO Este Relatório de Gestão e respetivas contas referem-se a uma análise individual da Teixeira Duarte - Engenharia e Construções, S.A., sendo as informações globais e consolidadas do Grupo Teixeira Duarte, em que esta se insere, apresentadas (https://www.teixeiraduarteconstrucao.com.br/wp-content/uploads/2026/06/Relatorio-TD-EC-2025.pdf)
+- Finanzas Teixeira Duarte  Mercados en Cinco Días : 15 hours ago · Conoce las finanzas de Teixeira Duarte y la rentabilidad de cada una de las empresas del Mercado en Cinco Días. (https://cincodias.elpais.com/mercados/empresas/teixeira-duarte/finanzas/)

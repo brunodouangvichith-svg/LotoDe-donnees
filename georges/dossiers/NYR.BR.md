@@ -1,6 +1,6 @@
 # Nyrstar NV (NYR.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,7 @@
 - Industrie : Other Industrial Metals & Mining
 - Pays : Belgium
 - Devise : EUR
-- Capitalisation : 4,065,301
-- PER (prévu) : 0.060655735
-- Cours / valeur comptable : -0.35576922
+- Cours / valeur comptable : -0.3826923
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Liquidité générale : 0.794
@@ -56,14 +54,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Nyrstar - Wikipedia : Nyrstar has mining, smelting and other operations located in Europe, the United States and Australia and employs approximately 4,000 people. Its headquarters are in Budel-Dorplein, the Netherlands. (https://en.wikipedia.org/wiki/Nyrstar)
-- Nyrstar NV (EBR:NYR) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Nyrstar NV (EBR:NYR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/NYR/revenue/)
-- Nyrstar: Business Model, SWOT Analysis, and Competitors 2026 : Jan 2, 2026 · Nyrstar, a global mining and metals company, has established itself as a key player in the industry. This blog article aims to provide an in-depth analysis of Nyrstar's business model, SWOT (Strengths, Weaknesses, Opportunities, and Thr (https://pitchgrade.com/companies/nyrstar)
-- Nyrstar NV, NYR:BRU profile - FT.com - Financial Times : 2 days ago · Nyrstar NV's operations comprise of two segments: Mining operations (mines located in Mexico, Peru, Chile, Canada, the United States and Honduras) and Metals Processing (smelters located in... (https://markets.ft.com/data/equities/tearsheet/profile?s=NYR:BRU)
+- Nyrstar: Business Model, SWOT Analysis, and Competitors 2026 : Jan 2, 2026 · In-depth 2026 analysis of Nyrstar: business model, SWOT analysis, and competitive landscape. Updated with current data for investors and analysts. (https://pitchgrade.com/companies/nyrstar)
+- Nyrstar NV, NYR:BRU profile - FT.com - Financial Times : 4 days ago · Nyrstar NV (NYR:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NYR:BRU)
+- Nyrstar NV (EBR:NYR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Nyrstar NV (EBR:NYR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/NYR/revenue/)
+- Nyrstar NV (NYR) Actions en circulation - Investing.com : Le actions en circulation de Nyrstar est de 109,9 millions. Consulter tendances, graphiques du Actions en circulation de Nyrstar NV et plus. (https://fr.investing.com/pro/XBRU:NYR/explorer/shares_out)
 
 ## Recherche web : résultats et perspectives
 
 - Results, Reports and Presentations 2025 – Nyrstar IR : Nyrstar  Nyrstar NV Investors  Results, Reports and Presentations  2025 2026 2025 2024 2023 2022 2021 2020 2019 Archive 17 September 2025 2025 Half Year Financial Statements (https://www.nyrstarnv.be/en/investors/results-reports-and-presentations/2025)
-- Results, Reports and Presentations 2024 – Nyrstar IR : Jul 31, 2019 · Nyrstar  Nyrstar NV Investors  Results, Reports and Presentations  2024 2026 2025 2024 2023 2022 2021 2020 2019 Archive 20 September 2024 2024 Half Year Financial Statements (https://www.nyrstarnv.be/en/investors/results-reports-and-presentations/2024)
+- Results, Reports and Presentations 2024 – Nyrstar IR : Nyrstar  Nyrstar NV Investors  Results, Reports and Presentations  2024 2026 2025 2024 2023 2022 2021 2020 2019 Archive 20 September 2024 2024 Half Year Financial Statements (https://www.nyrstarnv.be/en/investors/results-reports-and-presentations/2024)
 - Comptes et résultats Nyrstar : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Nyrstar : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/nyrstar-BE0974294267-comptes.html)
-- Nyrstar NV (EBR:NYR) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Nyrstar NV (EBR:NYR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/NYR/revenue/)
+- Nyrstar NV (EBR:NYR) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Nyrstar NV (EBR:NYR) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/NYR/financials/)

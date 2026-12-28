@@ -1,6 +1,6 @@
 # Baltic Sea Properties AS (BALT.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -70,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Baltic Sea Properties competitors and alternatives - Tracxn : Baltic Sea Properties has 36 active competitors. Competitors include L&T, Skanska. (https://tracxn.com/d/companies/baltic-sea-properties/__6VTUkxXgfXBFlKTD1NROkrOmrPE8_I4JSCgRJ6LEfv8/competitors)
+- Baltic Sea Properties competitors and alternatives - Tracxn : The company manages and rents apartments, offices, retail shops, warehouses, banks, hotels, and others. In 2022, the company recorded annual revenues of $1.04B and a net profit of $1.01B Get competitors list of Baltic Sea Properties, delivered to you (https://tracxn.com/d/companies/baltic-sea-properties/__6VTUkxXgfXBFlKTD1NROkrOmrPE8_I4JSCgRJ6LEfv8/competitors)
 - Compare Baltic Sea Properties AS (BALT) vs. Competitors : Find Baltic Sea Properties AS Stock competitors. Compare other Stocks that are similar to BALT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:balt/similar-stocks)
 - Secteur Baltic Sea Properties - Zonebourse.com : Comparaison sectorielle Baltic Sea Properties Développement de l'immobilier commercial (Immobilier) - Performances sectorielles BALT: (https://www.zonebourse.com/cours/action/BALTIC-SEA-PROPERTIES-39437356/secteur/)
-- Baltic Sea Properties AS (BALT) Capitalisation - Investing.com : Le Capitalisation actuel de Baltic Sea Properties AS est de 425,7 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de BALT à ses concurrents. (https://fr.investing.com/pro/OB:BALT/explorer/marketcap)
+- Baltic Sea Properties AS (BALT) Capitalisation - Investing.com : Le Capitalisation actuel de Baltic Sea Properties AS est de 406,1 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de BALT à ses concurrents. (https://fr.investing.com/pro/OB:BALT/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 – Baltic Sea Properties (BALT) : Apr 16, 2026 · The Board of Directors in Baltic Sea Properties AS (“BALT” or “the Company”, and together with the Company’s subsidiaries, “BSP”) has approved the Company’s annual report for 2025. (https://balticsea.no/new/annual-report-2025-baltic-sea-properties-balt/)
+- BALTIC SEA PROPERTIES : About us Baltic Sea Properties (BALT) is a Norwegian real estate investment company listed on Euronext Growth Oslo. We acquire, develop, and manage high-quality commercial properties, focusing on logistics, industrial, and retail segments. Our portfo (https://balticsea.no/wp-content/uploads/2026/04/2026-04-16-Annual-report-2025-BALT.pdf)
+- Annual Report 2025 – Baltic Sea Properties (BALT) : Apr 16, 2026 · The Board of Directors in Baltic Sea Properties AS (“BALT” or “the Company”, and together with the Company’s subsidiaries, “BSP”) has approved the Company’s annual report for 2025. Attached is the Annual Report 2025, including the audi (https://balticsea.no/new/annual-report-2025-baltic-sea-properties-balt/)
 - Baltic Sea Properties 2026 filings — annual reports ... : All 67 regulatory filings released by Baltic Sea Properties in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/baltic-sea-properties/2026/)
-- Baltic Sea Properties AS publie ses résultats annuels pour l ... : Feb 27, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 105,6 millions NOK, contre 96,41 millions NOK un an plus tôt. (https://www.zonebourse.com/actualite-bourse/baltic-sea-properties-as-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cdcd98dff22)
 - Baltic Sea Properties Annual Report 2025 - Notice of Annual ... : Apr 28, 2026 · Baltic Sea Properties (BALT · NO0010810476) Annual Report 2025, published April 28, 2026. "Notice of Annual General Meeting 12 May 2026 – Baltic Sea Properties AS (BALT) - Attachment: Attachment 2" (https://financialfilings.com/filings/baltic-sea-properties/annual-report/2026/38001859/)

@@ -1,14 +1,14 @@
 # Distribuzione Elettrica Adriatica S.p.a. (DEA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
 - Devise : EUR
-- Capitalisation : 61,190,428
-- PER (12 mois) : 9.011628
-- PER (prévu) : 9.810126
-- Cours / valeur comptable : 0.72119856
+- Capitalisation : 61,585,204
+- PER (12 mois) : 9.069768
+- PER (prévu) : 9.873418
+- Cours / valeur comptable : 0.7258515
 - Plus haut 52 sem. : 9.75
 - Plus bas 52 sem. : 7.2
 
@@ -52,11 +52,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Distribuzione Elettrica Adriatica SpA, DEA:MIL profile - FT.com : 5 days ago · Distribuzione Elettrica Adriatica SpA (DEA:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=DEA:MIL)
+- Distribuzione Elettrica Adriatica SpA Stock Price Today  BIT ... : View today's Distribuzione Elettrica Adriatica SpA stock price and latest DEA news and analysis. Create real-time notifications to follow any changes in the live stock price. (https://www.investing.com/equities/distribuzione-elettrica)
+- Distribuzione Elettrica Adriatica S.p.a. (BIT:DEA) Statistics ... : 4 days ago · Detailed statistics for Distribuzione Elettrica Adriatica S.p.a. (BIT:DEA) stock, including valuation metrics, financial numbers, share information and more. (https://stockanalysis.com/quote/bit/DEA/statistics/)
+- Distribuzione Elettrica Adriatica S.p.a. (BIT:DEA) Company ...Distribuzione Elettrica Adriatica SpA (BIT:DEA) Market Cap : 5 days ago · Distribuzione Elettrica Adriatica S.p.a. engages in managing the electricity network in Central and Northern Italy. It manages electricity network in the municipalities of Magliano di Tenna, Offida, Osimo, Polverigi, and Recanati in the  (https://stockanalysis.com/quote/bit/DEA/company/)
 
 ## Recherche web : résultats et perspectives
 
 - Distribuzione Elettrica Adriatica S.p.A.: 2026 filings : All 50 regulatory filings released by Distribuzione Elettrica Adriatica S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/distribuzione-elettrica-adriatica-spa/2026/)
 - Distribuzione Elettrica Adriatica S.p.A. — 2025 filings : All 17 regulatory filings released by Distribuzione Elettrica Adriatica S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/distribuzione-elettrica-adriatica-spa/2025/)
 - DEA.IT  Distribuzione Elettrica Adriatica S.p.A. Annual ... : Distribuzione Elettrica Adriatica S.p.A. annual income statement. View DEA.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/DEA/financials/annual/income-statement)
-- Distribuzione Elettrica Adriatica S.p.a. Reports Earnings ... : Apr 13, 2026 · Distribuzione Elettrica Adriatica S.p.a. reported earnings results for the full year ended December 31, 2025. For the full year, the company reported sales was EUR 39.4 million compared to EUR 32.98 million a year ago. Revenue was EUR  (https://www.marketscreener.com/news/distribuzione-elettrica-adriatica-s-p-a-reports-earnings-results-for-the-full-year-ended-december-3-ce7e50dcd089f423)
+- Distribuzione Elettrica Adriatica S.p.a. Reports Earnings ... : Apr 13, 2026 · Distribuzione Elettrica Adriatica SpA is an Italy-based company engaged in the electric utilities sector. The Company focuses primarily on distribution of electrical energy as well as on public lightning systems. (https://www.marketscreener.com/news/distribuzione-elettrica-adriatica-s-p-a-reports-earnings-results-for-the-full-year-ended-december-3-ce7e50dcd089f423)

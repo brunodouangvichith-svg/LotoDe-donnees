@@ -1,6 +1,6 @@
 # Tetragon Financial Group Limited (TFG.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -58,11 +58,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Reports & Presentations - Tetragon : Download the latest Tetragon reports & presentations. (https://www.tetragoninv.com/shareholders/reports-and-presentations/)
-- 2025 ANNUAL REPORT - tetragoninv.com : Tetragon Partners. Through the platform, Tetragon invests in a range of underlying strategies – often alongside other investors – and, when appropriate, also aims to realise the value of its ownership stakes, or GP stakes, i (https://www.tetragoninv.com/wp-content/uploads/2026/03/Tetragon-Financial-Group-Annual-Report-2025.pdf)
-- Tetragon Financial Group : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de Tetragon Financial Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tetragon-fin-grp-GG00B1RMC548-comptes.html)
-- Tetragon Financial Group Ltd. 2025 filings — annual reports ... : All 90 regulatory filings released by Tetragon Financial Group Ltd. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/tetragon-financial-group-ltd/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Doxee S.p.A. (DOX.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 154
 - Devise : EUR
-- Capitalisation : 42,898,280
-- PER (12 mois) : 123.66667
-- PER (prévu) : 16.130434
-- Cours / valeur comptable : 4.762516
+- Capitalisation : 42,551,396
+- PER (12 mois) : 122.66667
+- PER (prévu) : 16.0
+- Cours / valeur comptable : 4.724005
 - Marge nette : 1.1%
 - Marge opérationnelle : 3.1%
 - ROE : 3.9%
@@ -71,14 +71,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Doxee S.p.A. Alternatives & Competitors - G2 : The best Doxee S.p.A. alternatives in December 2026: PandaDoc, Nintex, and Assembly. Compare verified reviews, pricing, and features. (https://www.g2.com/products/doxee-s-p-a/competitors/alternatives)
+- Top 10 Doxee S.p.A. Alternatives & Competitors - G2 : Based on G2 reviews, Doxee S.p.A. is often evaluated alongside top-rated alternatives that vary by use case, pricing, and features. Customer Communications Management Software is used by teams seeking simple, sophisticated platforms with features lik (https://www.g2.com/products/doxee-s-p-a/competitors/alternatives)
+- Top Doxee Alternatives, Competitors - CB Insights : Doxee 's alternatives and competitors See how Doxee compares to similar products. Doxee 's top competitors include Havant, Avanteam, and RGI. (https://www.cbinsights.com/company/doxee/alternatives-competitors)
 - Meilleures alternatives et concurrents de 10 Doxee S.p.A ... - G2 : Recherchez des solutions alternatives à Doxee S.p.A. sur G2, avec de vrais avis d'utilisateurs sur des outils concurrents. D'autres facteurs importants à prendre en compte lors de la recherche d'alternatives à Doxee S.p.A. comprennent fiabilitéetfaci (https://www.g2.com/fr/products/doxee-s-p-a/competitors/alternatives)
-- Investor Relations  Doxee : Doxee S.p.A (DOX) has been listed on Euronext Growth Milan (formerly AIM Italia) since December 2019, the Italian Stock Exchange market for small and medium companies with high growth potential. (https://doxee.com/investors/investor-relations/)
-- Top Doxee Alternatives, Competitors - CB Insights : Doxee 's top competitors include Havant, Avanteam, and RGI. Havant focuses on digital innovation and transformation, providing services across various sectors. The company offers integrated solutions to optimize processes and da… (https://www.cbinsights.com/company/doxee/alternatives-competitors)
+- Investor Relations  Doxee : Financial reports, governance and key information for Doxee investors. (https://doxee.com/investors/investor-relations/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports - Doxee : Access official Doxee financial reports with insights and analysis on company performance and results. (https://doxee.com/investors/investor-relations/financial-reports/)
+- Investor Relations  Doxee : Financial reports, governance and key information for Doxee investors. (https://doxee.com/investors/investor-relations/)
 - Résultats entreprise DOXEE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de DOXEE DOX MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDOX/)
-- Doxee S.p.A. publie ses résultats pour l'exercice clos au 31 ... : Mar 30, 2026 · Doxee S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 32,99... (https://www.zonebourse.com/actualite-bourse/doxee-s-p-a-publie-ses-resultats-pour-l-exercice-clos-au-31-decembre-2025-ce7e51ddd081f025)
-- Doxee clôture 2025 avec une croissance à deux chiffres de son ... : Feb 3, 2026 · (Alliance News) - Doxee Spa a annoncé que le conseil d'administration a examiné les données préliminaires de l'exercice 2025, clos avec un chiffre d'affaires compris entre 30,7 millions... (https://www.zonebourse.com/actualite-bourse/doxee-cloture-2025-avec-une-croissance-a-deux-chiffres-de-son-chiffre-d-affaires-ce7e5bd2dc88f423)
+- Doxee Investor Relations: Annual Reports & Filings ... : Dec 31, 2025 · Doxee is a high-tech company specializing in Customer Communications Management (CCM) and Customer Experience Management (CXM). Investor relations documents and filings, free to browse, in your AI assistant and by API, plus 3 years of  (https://financialfilings.com/companies/doxee/)

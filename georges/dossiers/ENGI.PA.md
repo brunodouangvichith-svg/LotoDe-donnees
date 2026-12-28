@@ -1,6 +1,6 @@
 # Engie SA (ENGI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 84,786
 - Devise : EUR
-- Capitalisation : 67,605,581,824
-- PER (12 mois) : 16.325153
-- PER (prévu) : 12.242363
-- Cours / valeur comptable : 1.9836005
+- Capitalisation : 67,859,636,224
+- PER (12 mois) : 16.386503
+- PER (prévu) : 12.288369
+- Cours / valeur comptable : 1.9910548
 - Marge nette : 6.0%
 - Marge opérationnelle : 12.7%
 - ROE : 12.2%
@@ -73,10 +73,10 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents Engie : prix, notes et comparatif (2026) : Mar 8, 2019 · En 2026, Engie reste leader sur le gaz mais ses parts de marché s'érodent face à EDF, à des majors comme TotalEnergies, à des coopératives comme Enercoop, et à des acteurs verts comme Ilek ou Mint Énergie. (https://www.fournisseurs-electricite.com/fournisseurs/engie/concurrents)
-- Concurrents Engie : la liste pour l'électricité et le gaz : 4 days ago · Les concurrents d'Engie sont EDF, TotalEnergies, Plenitude et 16 autres fournisseurs de gaz et d'électricité. Notre liste complète des fournisseurs d'électricité et de gaz compare leurs offres sur un même logement : budget annuel au prix (https://selectra.info/energie/fournisseurs/engie/concurrents)
-- Engie : analyse du groupe et chiffres clés - Xerfi : Jul 31, 2026 · Il s’agit d’un acteur de premier plan du secteur de l’énergie, actif dans la distribution de gaz naturel et d’électricité. En 2025, le groupe se positionnait parmi les principaux acteurs européens, avec un chiffre d’affaires de 71,9 Md (https://www.xerfi.com/presentationetude/engie-etude-groupe_ent22)
-- Engie (ENGI) Comparaison des Concurrents Déclarés ... : Engie (ENGI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/engie-ENGI/concurrents)
+- Concurrents Engie : prix, notes et comparatif (2026) : Mar 8, 2019 · Les 8 principaux concurrents d'Engie en 2026 : EDF, TotalEnergies, Plenitude, Mint, Enercoop, Ekwateur, Ilek, OHM. Prix live, notes Selectra, taux de saisines ... (https://www.fournisseurs-electricite.com/fournisseurs/engie/concurrents)
+- Concurrents Engie : la liste pour l'électricité et le gaz : 6 days ago · Les concurrents d'Engie sont EDF, l'autre fournisseur historique, et TotalEnergies, qui se présente comme le troisième fournisseur d'énergie en France. Au total, 19 fournisseurs de gaz et 30 fournisseurs d'électricité vendent aux particu (https://selectra.info/energie/fournisseurs/engie/concurrents)
+- Top ENGIE Competitors and Alternatives  Craft.co : ENGIE's main competitors include British Petroleum, Veolia, Vattenfall, TotalEnergies, Electricite de France and Exelon. Compare ENGIE to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/engie/competitors)
+- ENGIE (PK) (ENGIY) Comparaison des Concurrents Déclarés ... : La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités commerciales. Si les sociétés comparables (pairs) sont utiles po (https://fr.advfn.com/bourses/USOTC/ENGIY/concurrents)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # Kinepolis Group NV (KIN.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 5,000
 - Devise : EUR
-- Capitalisation : 1,420,351,488
-- PER (12 mois) : 23.599998
-- PER (prévu) : 15.466034
-- Cours / valeur comptable : 4.87469
+- Capitalisation : 1,425,701,248
+- PER (12 mois) : 23.688889
+- PER (prévu) : 15.524286
+- Cours / valeur comptable : 4.8930507
 - Marge nette : 8.7%
 - Marge opérationnelle : 16.6%
 - ROE : 25.3%
@@ -74,13 +74,13 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Kinepolis  Similarweb : Voir les performances de Kinepolis en août 2026, analyser l'état des actions et la situation financière de Kinepolis, découvrir les principaux concurrents de Kinepolis, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/kinepolis.fr/)
-- Kinepolis Group NV : Comparaison sectorielle par Notation ... : Sep 4, 2026 · Comparaison sectorielle Kinepolis Group NV Salles et produits de cinéma (Consommation cyclique) - Performances sectorielles KINb: (https://www.zonebourse.com/cours/action/KINEPOLIS-GROUP-NV-111961813/secteur-notations/)
-- Kinepolis Group : After a record first half, Kinepolis strengthens its lead in the third quarter Press release (https://corporate.kinepolis.com/en)
-- Kinepolis Group NV, KIN:BRU profile - FT.com - Financial Times : 2 days ago · Kinepolis Group NV is a Belgium-based company, which is primarily engaged in the operation of cinemas. The Company's activities are divided into such business units, as Box office, In-theatre... (https://markets.ft.com/data/equities/tearsheet/profile?s=KIN:BRU)
+- Kinepolis Group NV : Comparaison Sectorielle (Salles et ... : Sep 17, 2026 · Comparaison sectorielle Kinepolis Group NV Salles et produits de cinéma (Consommation cyclique) - Performances sectorielles KINb: (https://www.zonebourse.com/cours/action/KINEPOLIS-GROUP-NV-111961813/secteur-consensus/)
+- KINEPOLIS GROUP Cours Action KIN, Cotation Bourse Euronext ... : Le cours de l'action KINEPOLIS GROUP KIN sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-KIN/)
+- Kinepolis Group NV, KIN:BRU profile - FT.com - Financial Times : 4 days ago · Kinepolis Group NV (KIN:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=KIN:BRU)
 
 ## Recherche web : résultats et perspectives
 
-- Kinepolis Group : comptes, chiffre d'affaires, résultat net ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Kinepolis Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/kinepolis-group-BE0974274061-comptes.html)
-- KINEPOLIS GROUP NV : Chiffre d'affaires, statuts, extrait d ... : KINEPOLIS GROUP NV à 1020 BRUXELLES () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/kinepolis-group-nv-534059316)
-- KINEPOLIS GROUP (0415.928.179) : Chiffre d'affaires & dirigeants : Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour des application (https://www.pappers.be/fr/company/kinepolis-group-0415928179)
-- Kinepolis Group NV 2026 filings — annual reports & disclosures : All 54 regulatory filings released by Kinepolis Group NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kinepolis-group-nv/2026/)
+- Rapports annuels  Kinepolis Group : Rapport annuel 2020 Avr, 2021 Lire la suite Rapport annuel 2019 (EN) Avr, 2020 Lire la suite Charger plus des rapports annuels (https://corporate.kinepolis.com/fr/relations-investisseurs/rapports-annuels)
+- Kinepolis Group : comptes, chiffre d'affaires, résultat net ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Kinepolis Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kinepolis-group-BE0974274061-comptes.html)
+- KINEPOLIS GROUP NV : Chiffre d'affaires, statuts, extrait d ... : KINEPOLIS GROUP NV à 1020 BRUXELLES () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS ... (https://www.pappers.fr/entreprise/kinepolis-group-nv-534059316)
+- Kinepolis Group NV 2026 filings: annual reports & disclosures : All 54 regulatory filings released by Kinepolis Group NV in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kinepolis-group-nv/2026/)

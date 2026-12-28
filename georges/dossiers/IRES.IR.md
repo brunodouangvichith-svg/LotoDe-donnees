@@ -1,6 +1,6 @@
 # Irish Residential Properties REIT Plc (IRES.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,14 +69,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Irish Residential Properties REIT plc : Comparaison ... : Comparaison sectorielle Irish Residential Properties REIT plc Sociétés de placement immobilier résidentiel (Immobilier) - Performances sectorielles IRES:FRA (https://www.zonebourse.com/cours/action/IRISH-RESIDENTIAL-PROPERT-122186721/secteur-consensus/)
-- Irish Residential Properties REIT Plc (RSHPF) Stock ...Irish Residential Properties REIT PLC (PK) (RSHPF)Irish Residenti : Irish Residential Properties REIT Plc (RSHPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Irish Residential Properties REIT PLC (PK) (RSHPF) key stats comp (https://seekingalpha.com/symbol/RSHPF/peers/comparison)
-- Irish Residential Properties REIT PLC (PK) (RSHPF) : Irish Residential Properties REIT PLC (PK) (RSHPF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/RSHPF/competitors)
-- Irish Residential Properties REIT (IRES) vs. Competitors ... : Find Irish Residential Properties REIT Stock competitors. Compare other Stocks that are similar to IRES in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:ires/similar-stocks)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Results centre  Irish Residential Properties REIT plc : View our latest results and presentations. Irish Residential Properties REIT plc (IRES) is the leading Irish Real Estate Investment Trust (REIT) growing a portfolio of residential rental accommodations and ancillary commercial property for the purpos (https://www.iresreit.ie/investors/results-centre)
-- Irish Residential Properties REIT plc Annual Report 2025 : The Irish residential market remains structurally undersupplied, particularly in Dublin, and demand for rental accommodation continues to exceed available supply. (https://www.iresreit.ie/sites/ires/files/2026-04/irish-residential-properties-reit-plc-annual-report-2025.pdf)
-- Financial Statements - annualreport.iresreit.ie : At the time of acquisition of a property or a portfolio of investment properties, the Group evaluates whether the acquisition is a business combination or asset acquisition. (https://annualreport.iresreit.ie/documents/IRES_Financial_Statements_2025.pdf)
-- Irish Residential Properties REIT 2025 filings — annual ... : All 104 regulatory filings released by Irish Residential Properties REIT in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/irish-residential-properties-reit/2025/)
+- Results centre  Irish Residential Properties REIT plc : Irish Residential Properties REIT plc (IRES) is the leading Irish Real Estate Investment Trust (REIT) growing a portfolio of residential rental accommodations and ancillary commercial property for the purposes of rental income located in major urban  (https://www.iresreit.ie/investors/results-centre)
+- Irish Residential Properties REIT plc Annual Report 2025 : It is my pleasure to address you as Chair of Irish Residential Properties REIT plc (“I-RES”) following a year of continued progress for I-RES, marked by disciplined execution of strategy, strong governance and a clear focus on doing the right thing f (https://www.iresreit.ie/sites/ires/files/2026-04/irish-residential-properties-reit-plc-annual-report-2025.pdf)
+- Financial Statements - annualreport.iresreit.ie : Opinion We have audited the financial statements of Irish Residential Properties REIT plc (“the Company”) and its consolidated undertakings (“the Group”) for the year ended 31 December 2025, contained within the reporting package 635400EOPACLULRENY18 (https://annualreport.iresreit.ie/documents/IRES_Financial_Statements_2025.pdf)
+- Irish Residential Properties REIT PLC (RSHPF) (H1 2026 ... : Aug 20, 2026 · Irish Residential Properties REIT PLC (RSHPF) reports a 2.1% like-for-like rental growth and a 6.8% total accounting return, driven by new rent regulations and a successful asset recycling program. (https://finance.yahoo.com/real-estate/articles/irish-residential-properties-reit-plc-050140536.html?fr=sycsrp_catchall)

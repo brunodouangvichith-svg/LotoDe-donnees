@@ -1,6 +1,6 @@
 # Acomo N.V. (ACOMO.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 1,330
 - Devise : EUR
-- Capitalisation : 684,659,776
-- PER (12 mois) : 11.760203
-- PER (prévu) : 10.215613
-- Cours / valeur comptable : 1.5393348
+- Capitalisation : 683,174,656
+- PER (12 mois) : 11.675127
+- PER (prévu) : 10.193454
+- Cours / valeur comptable : 1.5359957
 - Marge nette : 4.1%
 - Marge opérationnelle : 7.1%
 - ROE : 13.8%
@@ -71,14 +71,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Acomo N.V. (ACNFF) Stock Competitors & Similar Stocks ...“Acomo – over ons & missie in plantaardige ingrediënten” - Acom : Acomo N.V. (ACNFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. ACOMO N.V., listed on Euronext and headquartered in the Netherlands, is a business-to-busine (https://seekingalpha.com/symbol/ACNFF/peers/comparison)
-- “Acomo – over ons & missie in plantaardige ingrediënten” - Acomo : ACOMO N.V., listed on Euronext and headquartered in the Netherlands, is a business-to-business group active in plant-based food ingredients. The company has established strong positions in five segments: Spices and Nuts, Edible Seeds, Organic, Tea &  (https://acomo.nl/about)
+- Acomo N.V. (ACNFF) Stock Competitors & Similar Stocks ...Top acomo Competitors and Alternatives  Craft.co“Acomo – over o : Acomo N.V. (ACNFF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. acomo's main competitors include Hortiquality, Royal FloraHolland, C & N Tractors and Leslie (https://seekingalpha.com/symbol/ACNFF/peers/comparison)
 - Top acomo Competitors and Alternatives  Craft.co : acomo's main competitors include Hortiquality, Royal FloraHolland, C & N Tractors and Leslie's. Compare acomo to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/acomo/competitors)
-- Acomo NV (ACOMO) Peers & Similar Stocks Comparison  ADVFN : Acomo NV (ACOMO) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ACOMO/peers-comparison)
+- “Acomo – over ons & missie in plantaardige ingrediënten” - Acomo : ACOMO N.V., listed on Euronext and headquartered in the Netherlands, is a business-to-business group active in plant-based food ingredients. The company has established strong positions in five segments: Spices and Nuts, Edible Seeds, Organic, Tea &  (https://acomo.nl/about)
+- “Acomo – Your global plant-based ingredients partner”- Acomo : As the leading partner in plant-based ingredients solutions, Acomo’s main financial focus is generating long-term sustainable shareholder value & attractive dividend payments by delivering on our mission. (https://acomo.nl/)
 
 ## Recherche web : résultats et perspectives
 
-- Investor publications - Acomo : Acomo proposes to appoint two new Non-Executive Directors and announces prospective new chairman. 01. Acomo Non-Executive chairman Bernard Stuivinga will not seek a new term. 08. Acomo announces the resignation of Non-Executive director Victoria Vand (https://acomo.nl/investors/investors-publications)
+- Investor publications - Acomo : 02. Acomo proposes to appoint two new Non-Executive Directors and announces prospective new chairman (https://acomo.nl/investors/investors-publications)
 - Acomo : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Acomo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/acomo-NL0000313286-comptes.html)
-- Acomo (NL0000313286): price, analysis, analyst consensus and ... : 3 days ago · Cette page centralise les principales données de marché et financières de Acomo : le cours de Bourse, la variation, la valorisation, le dividende, le calendrier financier et les résultats publiés. (https://www.ideal-investisseur.fr/en/stocks/acomo-NL0000313286.html)
-- Résultats entreprise ACOMO, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ACOMO 8AC XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1z8AC/)
+- Annual Report 2025 - Acomo : Mar 5, 2026 · We proudly present our Annual Report 2025 “The Acomo Group achieved record-high sales owing to strong organic growth in several of our segments” (https://acomo.nl/annualreport)
+- ACOMO N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · ACOMO N.V. is a Dutch group that supplies plant-based food ingredients to food manufacturers. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/acomo-nv/)

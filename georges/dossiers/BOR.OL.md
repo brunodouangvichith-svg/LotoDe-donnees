@@ -1,6 +1,6 @@
 # Borgestad ASA (BOR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 294
 - Devise : NOK
-- Capitalisation : 556,369,024
-- PER (12 mois) : 37.976192
-- PER (prévu) : 13.181818
-- Cours / valeur comptable : 0.72158885
+- Capitalisation : 558,113,152
+- PER (12 mois) : 38.095238
+- PER (prévu) : 13.22314
+- Cours / valeur comptable : 0.7238509
 - Marge nette : 3.3%
 - Marge opérationnelle : 8.2%
 - ROE : 5.4%
@@ -73,11 +73,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Borgestad (company) - Wikipedia : Borgestad ASA (OSE: BOR) is a Norwegian shipping, industry and real estate company. 1 The corporation has two primary divisions: Borgestad Properties and Borgestad Industries. (https://en.wikipedia.org/wiki/Borgestad_(company))
+- Borgestad ASA  An investment company dating back to 1904 : Certain primary insiders, and a closely associated enterprise of a primary insider, in Borgestad ASA (the "Company"), have acquired shares in the Company as further specified in the attached notification form. (https://borgestad.no/)
+- Borgestad ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Borgestad ASA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles BOR: (https://www.zonebourse.com/cours/action/BORGESTAD-ASA-1413100/secteur-notations/)
+- Borgestad ASA, BOR:OSL profile - FT.com - Financial Times : Dec 10, 2026 · Borgestad ASA (BOR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BOR:OSL)
 
 ## Recherche web : résultats et perspectives
 
-- Borgestad ASA: Annual report 2025 : Apr 30, 2026 · Borgestad ASA’s Annual Report 2025 is attached and can be downloaded from www.newsweb.no and www.borgestad.no. The Annual Report 2025 is available in the European Single Electronic Format (ESEF) and pdf format. (https://borgestad.no/borgestad-asa-annual-report-2025/)
+- Borgestad ASA: Annual report 2025 : Apr 30, 2026 · Borgstad ASA (OSE: Borgestad ASA– ticker code “BOR”) is an investment company established in 1904 and listed on the Oslo Stock Exchange in 1917. The main areas of business are real estate and industry. (https://borgestad.no/borgestad-asa-annual-report-2025/)
 - Borgestad ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Borgestad ASA is a Norwegian investment company focused on industry and real estate. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/borgestad-asa/)
 - Borgestad ASA 2026 filings — annual reports & disclosures : All 48 regulatory filings released by Borgestad ASA in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/borgestad-asa/2026/)
-- Borgestad ASA (OSL:BOR) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Borgestad ASA (OSL:BOR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BOR/revenue/)
+- Borgestad ASA (OSL:BOR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Borgestad ASA (OSL:BOR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BOR/revenue/)

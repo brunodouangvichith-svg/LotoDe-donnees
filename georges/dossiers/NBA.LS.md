@@ -1,6 +1,6 @@
 # Novabase S.G.P.S., S.A. (NBA.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 1,270
 - Devise : EUR
-- Capitalisation : 258,446,080
-- PER (12 mois) : 34.3
-- PER (prévu) : 85.75
-- Cours / valeur comptable : 8.255115
+- Capitalisation : 247,143,776
+- PER (12 mois) : 32.8
+- PER (prévu) : 82.0
+- Cours / valeur comptable : 7.8941035
 - Marge nette : 2.5%
 - Marge opérationnelle : 8.2%
 - ROE : 21.4%
@@ -65,14 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Financial Information - Novabase : It operates according to a constantly-evolving corporate governance model, aimed at optimizing its performance and benefiting all of its stakeholders – those interested in its corporate activities, namely shareholders, investors, customers, partners  (https://www.novabase.com/en/investors/financial-information/)
-- Novabase S.G.P.S., S.A. Stock (NVQ) - Quote Deutsche Boerse ... : Mar 2, 2000 · Novabase S.G.P.S., S.A. is Portugal's number one computing company. The company currently has offices in Portugal, the United Kingdom, Ireland, the Netherlands, Germany and Middle East. (https://www.marketscreener.com/quote/stock/NOVABASE-S-G-P-S-S-A-435549/)
-- Novabase S.G.P.S., S.A.: Shareholders Board Members Managers ... : Novabase S.G.P.S., S.A. is Portugal's number one computing company. The company currently has offices in Portugal, the United Kingdom, Ireland, the Netherlands, Germany and Middle East. (https://in.marketscreener.com/quote/stock/NOVABASE-S-G-P-S-S-A-435549/company/)
-- Novabase S.G.P.S. (ELI:NBA) Stock Price, Chart & NewsNOVABASE,SGPS  PTNBA0AM0006  Euronext exchange Live quotesNovabase  : 2 days ago · Novabase S.G.P.S., S.A., through its subsidiaries, provides IT consulting and services in Portugal, Europe, Africa, the Middle East, and internationally. It operates in two segments, Next-Gen and Value Portfolio. Stock Novabase, SGPS - N (https://stockanalysis.com/quote/eli/NBA/)
+- Financial Information - Novabase : Financial information Novabase has been a publicly-traded company since July 2000. It operates according to a constantly-evolving corporate governance model, aimed at optimizing its performance and benefiting all of its stakeholders – those intereste (https://www.novabase.com/en/investors/financial-information/)
+- Novabase S.G.P.S., S.A. Stock (NVQ) - Quote Deutsche Boerse ... : Mar 2, 2000 · Novabase S.G.P.S., S.A. is Portugal's number one computing company. The company currently has offices in Portugal, the United Kingdom, Ireland, the Netherlands, Germany and Middle East. Novabase S.G.P.S., S.A.'s mission is to make life  (https://www.marketscreener.com/quote/stock/NOVABASE-S-G-P-S-S-A-435549/)
+- NOVABASE SGPS SA, NVQ:DUS profile - FT.com : 5 days ago · Novabase SGPS SA is a Portugal-based company active in the provision of information technology (IT) solutions. The Company provides services for a range of sectors, including finance, public administration, healthcare, energy and utiliti (https://markets.ft.com/data/equities/tearsheet/profile?s=NVQ:DUS)
+- Novabase S.G.P.S., S.A. (NVQ.F) company profile and facts ... : See the company profile for Novabase S.G.P.S., S.A. (NVQ.F), including business summary, industry/sector information, number of employees, corporate governance, key ... (https://sg.finance.yahoo.com/quote/NVQ.F/profile/)
 
 ## Recherche web : résultats et perspectives
 
-- Novabase : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Novabase : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/novabase-sgps-PTNBA0AM0006-comptes.html)
-- Novabase S.G.P.S. (FRA:NVQ) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Novabase S.G.P.S., S.A. (FRA:NVQ) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/fra/NVQ/revenue/)
-- Novabase S.G.P.S., S.A. publie ses résultats pour le premier ... : Jul 30, 2026 · Novabase S.G.P.S., S.A. a communiqué ses résultats financiers pour le semestre clos le 30 juin 2026. (https://www.zonebourse.com/actualite-bourse/novabase-s-g-p-s-s-a-publie-ses-resultats-pour-le-premier-semestre-clos-le-30-juin-2026-ce7f50d8dd80fe2d)
-- NOVABASE SGPS SA, NBA:LIS profile - FT.com : 3 days ago · NOVABASE SGPS SA (NBA:LIS) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NBA:LIS)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

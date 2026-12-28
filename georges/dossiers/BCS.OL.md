@@ -1,6 +1,6 @@
 # Bergen Carbon Solutions AS (BCS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 21
 - Devise : NOK
-- Capitalisation : 238,390,384
-- PER (prévu) : -7.2820516
-- Cours / valeur comptable : 1.986014
+- Capitalisation : 233,353,968
+- PER (prévu) : -7.1282053
+- Cours / valeur comptable : 1.944056
 - Marge nette : 0.0%
 - Marge opérationnelle : -33023.0%
 - ROE : -23.8%
@@ -75,14 +75,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Top Bergen Carbon Solutions Alternatives, Competitors : Explore Bergen Carbon Solutions's alternatives and competitors. (https://www.cbinsights.com/company/bergen-carbon-solutions/alternatives-competitors)
+- Top Bergen Carbon Solutions Alternatives, Competitors : Compare Bergen Carbon Solutions to Competitors C Carbon-12 Labs Carbon-12 Labs focuses on the development of Carbon, a cryptocurrency designed for payments within the financial technology sector. The company offers a cryptocurrency that is correlated (https://www.cbinsights.com/company/bergen-carbon-solutions/alternatives-competitors)
+- Top Bergen Carbon Solutions Competitors and Alternatives ... : Bergen Carbon Solutions's main competitors include Mitsubishi Gas Chemical, Sociedad Quimica y Minera de Chile, China Northern Rare Earth and PhosAgro. Compare Bergen Carbon Solutions to its competitors by revenue, employee growth and other metrics a (https://craft.co/bergen-carbon-solutions/competitors)
 - Compare Bergen Carbon Solutions AS (BCS) vs. Competitors : Find Bergen Carbon Solutions AS Stock competitors. Compare other Stocks that are similar to BCS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:bcs/similar-stocks)
-- Bergen Carbon Solutions : Comparaison Sectorielle (Chimie de ... : Comparaison sectorielle Bergen Carbon Solutions Chimie de base - Autres (Matériaux de base) - Performances sectorielles 7X7: (https://www.zonebourse.com/cours/action/BERGEN-CARBON-SOLUTIONS-122045452/secteur-consensus/)
-- Bergen Carbon Solutions : Comparaison Sectorielle de la ... : Comparaison sectorielle Bergen Carbon Solutions Chimie de base - Autres (Matériaux de base) - Performances sectorielles BCS: (https://www.zonebourse.com/cours/action/BERGEN-CARBON-SOLUTIONS-121299686/secteur-valorisation/)
+- The Green Supermaterial of the Future  Bergen Carbon Solutions : Why Choose Clean Carbon Carbon capture, storage and utilization (CCSU) are the only group of technologies that reduce and remove CO₂ emissions from the atmosphere. Powered by Norwegian green energy, our innovative technology transforms CO₂ molecules  (https://bergencarbonsolutions.com/)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2025 - Bergen Carbon Solutions : ANNUAL REPORT 2025. As we close 2025, Bergen Carbon Solutions exits the year in a stronger and more robust position than we entered it, with substantial technological progress and improved financial discipline. (https://bergencarbonsolutions.com/articles/annual-report-2025)
-- Presentation and financial report for Q3 2026  Bergen Carbon ... : Bergen Carbon Solutions AS (BCS), the carbon capture and utilization (CCU) company, today provides an operational update and financial results for the third quarter of 2026. (https://bergencarbonsolutions.com/articles/presentation-and-financial-report-for-q3-2026)
-- Bergen Carbon Solutions AS (OSL:BCS) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Bergen Carbon Solutions AS (OSL:BCS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BCS/revenue/)
-- Bergen Carbon Solutions AS (OSL:BCS) Financials Overview : 3 days ago · Financials overview for Bergen Carbon Solutions AS (OSL:BCS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/BCS/financials/)
+- ANNUAL REPORT 2025 - Bergen Carbon Solutions : NEWS ANNUAL REPORT 2025 ANNUAL REPORT 2025 As we close 2025, Bergen Carbon Solutions exits the year in a stronger and more robust position than we entered it, with substantial technological progress and improved financial discipline. (https://bergencarbonsolutions.com/articles/annual-report-2025)
+- Investor Relations  Bergen Carbon SolutionsBergen Carbon Solutions AS (OSL:BCS) Revenue - Stock AnalysisBergen Carbon So : News Contact for Investor Relations Management Board Shares Beneficial owners of nominee registered shares Top 20 shareholders Stock exchange announcements Reports ... 5 days ago · Bergen Carbon Solutions AS had revenue of 113.00K NOK in the quarter  (https://bergencarbonsolutions.com/investors)
+- Bergen Carbon Solutions AS (OSL:BCS) Revenue - Stock Analysis : 5 days ago · Bergen Carbon Solutions AS had revenue of 113.00K NOK in the quarter ending September 30, 2026. This brings the company's total for the last twelve months to 113.00K. That makes Bergen Carbon Solutions AS the 47,361st largest company in  (https://stockanalysis.com/quote/osl/BCS/revenue/)
+- Bergen Carbon Solutions AS (BCS) Annual Reports & Filings : Bergen Carbon Solutions AS annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/bergen-carbon-solutions-as/)

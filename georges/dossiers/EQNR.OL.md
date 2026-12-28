@@ -1,6 +1,6 @@
 # Equinor ASA (EQNR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 23,545
 - Devise : NOK
-- Capitalisation : 907,305,811,968
-- PER (12 mois) : 8.2178
-- PER (prévu) : 8.085874
-- Cours / valeur comptable : 2.167539
+- Capitalisation : 921,006,309,376
+- PER (12 mois) : 8.341891
+- PER (prévu) : 8.207972
+- Cours / valeur comptable : 2.2002692
 - Marge nette : 9.8%
 - Marge opérationnelle : 32.1%
 - ROE : 27.6%
@@ -70,22 +70,22 @@ Prochaine publication de résultats : 2027-02-02
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · MT Newswires · Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday
+- 2026-12-28 · Zacks · Can Wisting's Integrated Gas Infrastructure Drive Growth for Equinor?
+- 2026-12-28 · Oilprice.com · Aker Solutions Wins Equinor Gas Tie-Back Contract in Norwegian Sea
 - 2026-12-22 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Advance Tuesday
 - 2026-12-22 · Simply Wall St. · Why Equinor (OB:EQNR) Is Getting Attention Today
-- 2026-12-21 · Rigzone.com · Eni Awards 10-Year Gas Supply Contract to Equinor for France
-- 2026-12-18 · MT Newswires · Sector Update: Energy Stocks Higher Late Afternoon
-- 2026-12-18 · MT Newswires · European Equities Higher in Friday Trading; Equinor Advances Wisting Oil Field Development
 
 ## Recherche web : secteur et parts de marché
 
-- Equinor Asa Competitors: Market Share & Financial Comparison ... : 3 days ago · Equinor Asa's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/EQNR-Competitors)
-- Top Equinor ASA (EQNR) Competitors 2026  MarketBeat : 2 days ago · Is Equinor ASA (NYSE:EQNR) the best stock in the Oil, Gas & Consumable Fuels industry? Compare EQNR to competitors like SHEL and TTE with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/EQNR/competitors-and-alternatives/)
-- Equinor Competitors: Complete List & Market Landscape : 1 day ago · The complete competitive landscape for Equinor, including TotalEnergies, Aker BP, Chevron, Vår Energi, Eni, Repsol, Shell, bp, and ExxonMobil. (https://www.distillintelligence.com/competitors/equinor)
-- Equinor Asa Market share relative to its competitors, as of ... : Nov 21, 2026 · Market share of Equinor Asa relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relation (https://csimarket.com/stocks/competitionSEG2.php?code=EQNR)
+- Equinor Asa Competitors: Market Share & Financial Comparison ... : 1 day ago · Equinor Asa's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Equinor Asa (EQNR) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, plus eac (https://csimarket.com/stocks/EQNR-Competitors)
+- Top Equinor ASA (EQNR) Competitors 2026  MarketBeat : 4 days ago · Is Equinor ASA (NYSE:EQNR) the best stock in the Oil, Gas & Consumable Fuels industry? Compare EQNR to competitors like SHEL and TTE with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NYSE/EQNR/competitors-and-alternatives/)
+- Equinor ASA (EQNR) Stock Competitors & Similar Stocks ...Equinor ASA (EQNR) Stock Peers & Competitors ComparisonEquinor  : Equinor ASA (EQNR) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Compare Equinor ASA (EQNR) against its closest peers and competitors. Analyze k (https://seekingalpha.com/symbol/EQNR/peers/comparison)
+- Equinor ASA (EQNR) Stock Peers & Competitors Comparison : 4 days ago · Compare Equinor ASA (EQNR) against its closest peers and competitors. Analyze key financial metrics and performance ratios. (https://businessquant.com/stocks/eqnr/peers/)
 
 ## Recherche web : résultats et perspectives
 
-- Key figures - Equinor : See the full Annual Report for a complete description of definitions and compliance with accounting standards. Disclaimer: In the case of any discrepancy between this web page and the full Annual report PDF, the PDF applies. Find key figures for Equi (https://www.equinor.com/investors/key-figures)
-- Equinor ASA: Agenda Calendrier Financier et Publications de ... : 3 days ago · Equinor ASA: Agenda, historique des publications de résultats et attentes des analystes pour la société Equinor ASA  Oslo Bors (https://www.zonebourse.com/cours/action/EQUINOR-ASA-1413290/agenda/)
-- Equinor ASA publie ses résultats financiers pour l'exercice ... : Feb 4, 2026 · Equinor ASA a publié ses résultats financiers pour l'exercice clos au 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 105,828 millions USD... (https://www.zonebourse.com/actualite-bourse/equinor-asa-publie-ses-resultats-financiers-pour-l-exercice-clos-au-31-decembre-2025-ce7e5adade89f322)
+- Equinor ASA: Agenda Calendrier Financier et Publications de ... : 5 days ago · Equinor ASA: Agenda, historique des publications de résultats et attentes des analystes pour la société Equinor ASA  Oslo Bors (https://www.zonebourse.com/cours/action/EQUINOR-ASA-1413290/agenda/)
 - Résultats entreprise EQUINOR, chiffre d'affaires (CA) et ... : Consultez les données financières de EQUINOR DNQ Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1mTDNQ/)
+- Equinor Chiffre d'affaires 2011-2025  EQNR Historique : Equinor (EQNR) : chiffre d'affaires par an et par trimestre, 2011-2025. En annuel : USD 105,83B en FY2025. Chaque période en graphique, tableau et comparaison. (https://marketgenius.app/stocks/quotes/EQNR:XOSL/statistics/revenue?lang=fr)
+- Annual Report 2024 In Brief - cdn.equinor.com : We leverage diversity to drive performance, listening to everyone’s ideas and perspectives, challenge the status quo and encourage creativity. In Equinor everyone is responsible for creating an open, safe and inclusive environment to enable this. (https://cdn.equinor.com/files/h61q9gi9/global/d65c72ac6a977b11ec94d748ced386b83d78c190.pdf?annual-report-2024-in-brief-equinor.pdf)

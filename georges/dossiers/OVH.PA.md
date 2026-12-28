@@ -1,6 +1,6 @@
 # OVH Groupe S.A. (OVH.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,132
 - Devise : EUR
-- Capitalisation : 2,665,016,320
-- PER (12 mois) : 290.5
-- PER (prévu) : 37.786163
-- Cours / valeur comptable : 35.717213
+- Capitalisation : 2,706,298,880
+- PER (12 mois) : 295.00003
+- PER (prévu) : 38.37149
+- Cours / valeur comptable : 36.270493
 - Marge nette : 0.8%
 - Marge opérationnelle : 7.2%
 - ROE : 18.3%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-04-08
 
 ## Recherche web : secteur et parts de marché
 
-- OVH Groupe S.A. (OVHGY) Stock Competitors & Similar Stocks ...OVH Groupe SAS (PK) (OVHGY) Comparaison des Concurrents .. : OVH Groupe S.A. (OVHGY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. OVH Groupe SAS (PK) (OVHGY) comparaison des indicateurs - comparez les concurrents par  (https://seekingalpha.com/symbol/OVHGY/peers/comparison)
-- OVH Groupe SAS (PK) (OVHGY) Comparaison des Concurrents ... : OVH Groupe SAS (PK) (OVHGY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/OVHGY/concurrents)
-- OVH Groupe SAS (PK) (OVHGY) Publicly Disclosed ... - ADVFN : OVH Groupe SAS (PK) (OVHGY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/OVHGY/competitors)
+- OVH Groupe SAS (PK) (OVHGY) Comparaison des Concurrents ... : 6 days ago · OVH Groupe SAS (PK) (OVHGY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/OVHGY/concurrents)
+- OVH Groupe S.A. (OVHGY) Stock Competitors & Similar Stocks ...OVH Groupe (OVH) Publicly Disclosed Competitors Comparison : OVH Groupe S.A. (OVHGY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. OVH Groupe (OVH) key stats comparison - compare competitors by market cap, revenue, net (https://seekingalpha.com/symbol/OVHGY/peers/comparison)
 - OVH Groupe (OVH) Publicly Disclosed Competitors Comparison ... : OVH Groupe (OVH) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/OVH/competitors)
+- Ovh Groupe SA, OVH:PAR profile - FT.com - Financial Times : 15 hours ago · Ovh Groupe SA (OVH:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OVH:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats Financiers - OVHcloudFinancial Results - OVHcloudComptes et résultats OVH : chiffre d'affaires, résultat net . : 7 janvier 2027 : Chiffre d’affaires du premier trimestre 2027 Agenda 7 janvier 2027 : Chiffre d’affaires du premier trimestre 2027 Confcall : https://engagestream.euronext.com/ovhcloud/q1-fy2027-results/dial-in Webcast : https://ovhcloud.engagestream (https://corporate.ovhcloud.com/fr/investor-relations/financial-results/)
-- Financial Results - OVHcloudComptes et résultats OVH : chiffre d'affaires, résultat net ...OVH Groupe (Roubaix) : chiffr : Agenda 7 January 2027: Q1 2027 revenue Webcast: https://ovhcloud.engagestream.euronext.com/q1-fy2027-results Confcall: https://engagestream.euronext.com/ovhcloud/q1 ... Retrouvez les comptes consolidés IFRS d'OVH : chiffre d'affaires, résultat net, m (https://corporate.ovhcloud.com/en/investor-relations/financial-results/)
-- Comptes et résultats OVH : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'OVH : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/ovh-FR0014005HJ9-comptes.html)
-- OVH Groupe (Roubaix) : chiffre d'affaires, santé financière ... : Dec 16, 2026 · Chez OVH Groupe, le résultat net bascule dans le rouge : une perte de 20 M€ en 2025, après un bénéfice de 13,3 M€ en 2024. (https://www.lescomptes.com/entreprise/ovh-groupe-537407926)
+- Résultats Financiers - OVHcloudFinancial Results - OVHcloudRésultats FY2026 et perspectives FY2027 du Groupe OVHOVH Grou : Consultez les résultats financiers d'OVHcloud, leader européen du cloud, pour comprendre ses performances et sa croissance. Agenda 7 January 2027: Q1 2027 revenue Webcast: https://ovhcloud.engagestream.euronext.com/q1-fy2027-results Confcall: https:/ (https://corporate.ovhcloud.com/fr/investor-relations/financial-results/)
+- Financial Results - OVHcloudRésultats FY2026 et perspectives FY2027 du Groupe OVHOVH Groupe (Roubaix) : chiffre d'affair : Agenda 7 January 2027: Q1 2027 revenue Webcast: https://ovhcloud.engagestream.euronext.com/q1-fy2027-results Confcall: https://engagestream.euronext.com/ovhcloud/q1 ... Oct 18, 2026 · Résultats annuels FY2026 et perspectives FY2027 : découvrez la let (https://corporate.ovhcloud.com/en/investor-relations/financial-results/)
+- Résultats FY2026 et perspectives FY2027 du Groupe OVH : Oct 18, 2026 · Résultats annuels FY2026 et perspectives FY2027 : découvrez la lettre d’Octave Klaba aux actionnaires, collaborateurs et clients du Groupe OVH. (https://blog.ovhcloud.com/fr/posts/fy2026-annual-results-fy2027-outlook/)
+- OVH Groupe (Roubaix) : chiffre d'affaires, santé financière ... : Dec 16, 2026 · OVH Groupe (Roubaix) : société holding en perte (20 M€ en 2025). Bilans 2019-2025, statuts et actes. (https://www.lescomptes.com/entreprise/ovh-groupe-537407926)

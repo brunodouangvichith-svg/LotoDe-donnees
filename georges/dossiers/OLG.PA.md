@@ -1,6 +1,6 @@
 # Olympique Lyonnais Groupe Société Anonyme (OLG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 299
 - Devise : EUR
-- Capitalisation : 236,610,208
-- Cours / valeur comptable : -0.94075525
+- Capitalisation : 244,797,408
+- Cours / valeur comptable : -0.9733073
 - Marge nette : -60.9%
 - Marge opérationnelle : -222.8%
 - Liquidité générale : 0.457
@@ -63,14 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Olympique Lyonnais Groupe SA Fundamental Company Report ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, Olympique Lyonnais Groupe SA annual and quarterly forecasts made by stock market experts. (https://www.researchandmarkets.com/reports/3259917/olympique-lyonnais-groupe-sa-fundamental-company)
-- Olympique Lyonnais Groupe () (OQLGF) Comparaison des ... : La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités... (https://fr.advfn.com/bourses/USOTC/OQLGF/concurrents)
-- Olympique Lyonnais Groupe () (OQLGF) Publicly Disclosed ... : Olympique Lyonnais Groupe () (OQLGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/OQLGF/competitors)
-- Olympique Lyonnais Groupe Stock - MarketScreener.com : Jun 17, 2024 · Organized around Olympique Lyonnais, the football club founded in 1950, Olympique Lyonnais Groupe (formerly Eagle Football Group) has become a leader in the entertainment and media sector in France. (https://www.marketscreener.com/quote/stock/OLYMPIQUE-LYONNAIS-GROUPE-42519/)
+- Olympique Lyonnais Groupe () (OQLGF) Comparaison des ... : Olympique Lyonnais Groupe () (OQLGF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/OQLGF/concurrents)
+- Olympique Lyonnais Groupe SA Fundamental Company Report ... : Olympique Lyonnais Groupe SA Fundamental Company Report provides a complete overview of the company’s affairs. The report includes financial and SWOT information, industry analysis, opinions, estimates, Olympique Lyonnais Groupe SA annual and quarter (https://www.researchandmarkets.com/reports/3259917/olympique-lyonnais-groupe-sa-fundamental-company)
+- Olympique Lyonnais Groupe () (OQLGF) Peers & Similar Stocks ... : Olympique Lyonnais Groupe () (OQLGF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/USOTC/OQLGF/peers-comparison)
+- Olympique Lyonnais Groupe () (OQLGF) Publicly Disclosed ... : 4 days ago · Olympique Lyonnais Groupe () (OQLGF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/OQLGF/competitors)
 
 ## Recherche web : résultats et perspectives
 
+- Olympique Lyonnais Groupe – OL Groupe : chiffre d'affaires et ... : Olympique Lyonnais Groupe (Decines Charpieu) : société holding en perte (208 M€ en 2025). Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/olympique-lyonnais-groupe-421577495)
 - OL Groupe - Annual reports : Oct 26, 2026 · OL Groupe - Site investisseur Annual reports Subscribe to all OL Groupe financial information by registering here . (https://finance.ol.fr/en/financial-information/annual-reports.html)
-- Olympique Lyonnais Groupe – OL Groupe : chiffre d'affaires et ... : Ses dettes fiscales et sociales ont augmenté de 26 % en un an (16,4 M€, soit 149 jours de chiffre d'affaires contre 109), alors que son activité a reculé de 8,2 %. (https://www.lescomptes.com/entreprise/olympique-lyonnais-groupe-421577495)
-- Olympique Lyonnais : chiffre d'affaires, santé financière, bilans : Dec 19, 2026 · En bref 156 M€ de chiffre d'affaires (−2,2 %) et une perte de 209 M€ : une entreprise de sport ou de loisirs, lourdement endettée. (https://www.lescomptes.com/entreprise/olympique-lyonnais-385071881)
-- Accueil - OL Groupe : 2 days ago · Bienvenue sur le site finance de l’Olympique Lyonnais, à l’attention des actionnaires, investisseurs et analystes de la société OL Groupe. (https://finance.ol.fr/)
+- Olympique Lyonnais : chiffre d'affaires, santé financière, bilans : Dec 19, 2026 · Olympique Lyonnais (Decines Charpieu) : entreprise de sport ou de loisirs en perte (209 M€ en 2025). Bilans 2015-2025, statuts et actes. (https://www.lescomptes.com/entreprise/olympique-lyonnais-385071881)
+- OL GROUPE : RÉSULTATS ANNUELS DE L'EXERCICE 2025/2026 : Oct 21, 2026 · Le Conseil d'administration d'Olympique Lyonnais Groupe (« OL Groupe » ou la « Société »), réuni ce jour sous la présidence de Madame Michele Kang, a arrêté les comptes de l'exercice ... (https://www.boursorama.com/bourse/actualites/ol-groupe-resultats-annuels-de-l-exercice-2025-2026-5784c9333ab5e58546fab07e1ffc6609)

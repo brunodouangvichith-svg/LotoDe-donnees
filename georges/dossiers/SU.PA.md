@@ -1,6 +1,6 @@
 # Schneider Electric S.E. (SU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 156,399
 - Devise : EUR
-- Capitalisation : 138,573,807,616
-- PER (12 mois) : 28.347357
-- PER (prévu) : 18.713264
-- Cours / valeur comptable : 5.4214654
+- Capitalisation : 138,661,937,152
+- PER (12 mois) : 28.365385
+- PER (prévu) : 18.725164
+- Cours / valeur comptable : 5.4249134
 - Marge nette : 11.3%
 - Marge opérationnelle : 17.9%
 - ROE : 18.6%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Schneider Electric de la part de marché pour novembre ... : Comprendre la part de marché et la portée potentielle du marché de Schneider Electric. Analyser les métriques d'engagement Schneider Electric. Découvrez comment Schneider Electric maintenir l'engagement des utilisateurs, nourrir leur intérêt et les e (https://www.similarweb.com/fr/company/schneider-electric.com/)
+- Analyse Schneider Electric de la part de marché pour novembre ... : Consultez les performances de Schneider Electric pendant novembre 2026, analysez l'état des actions Schneider Electric et la situation financière, découvrez les principaux concurrents de Schneider Electric, les présences numériques et plus encore - C (https://www.similarweb.com/fr/company/schneider-electric.com/)
 - Schneider Electric SE (SU) Comparaison des Concurrents ... : Schneider Electric SE (SU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/schneider-electric-SU/concurrents)
-- Les marques concurrente de Schneider Electric : Schneider Electric, créée en 1836 (France), appartient à notre Top 50 Croissance Web Produits industriels, a 501 marques sœurs (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-schneider-electric-20110380300-fr0000121972/marques-concurrentes/)
-- Top 30 Schneider Electric Competitors & Alternatives in 2026 : Nov 29, 2024 · Schneider Electric is a global leader in energy management and automation solutions, with operations in over 100 countries. In this article, we discuss the top Schneider Electric Competitors and Alternatives. (https://www.marketing91.com/schneider-electric-competitors/)
+- Top 30 Schneider Electric Competitors & Alternatives in 2026 : Nov 29, 2024 · Schneider Electric is a France-based company that operates in energy management, sustainability, and automation. Schneider Electric is a global leader in energy management and automation solutions, with operations in over 100 countries (https://www.marketing91.com/schneider-electric-competitors/)
+- Schneider Electric : analyse du groupe et chiffres clés - Xerfi : Jun 1, 2026 · Étude de marché : Schneider Electric – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/schneider-electric-etude-groupe_ent46)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Schneider Electric Résultats annuels 2025 : Olivier Blum, Directeur général, commente : « 2025 est une année marquante. Le chiffre d’affaires atteint un niveau record, la marge d’EBITA ajusté croît malgré la volatilité, et la génération de cash-flow libre atteint un niveau historique, grâce à  (https://www.se.com/ww/fr/assets/342/document/528237/Communique-resultats-annuels-2025.pdf)
+- Chiffres clés annuels - Schneider Electric Global : Découvrez nos chiffres clés annuels incluant notre chiffre d’affaires, EBITA ajusté, résultat net, bénéfice net ajusté et dividende par action. (https://www.se.com/ww/fr/about-us/investor-relations/investment/key-figures/)
+- Schneider Electric : comptes, chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Schneider Electric : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/schneider-electric-FR0000121972-comptes.html)
+- Schneider Electric S.E. (EPA:SU) Financials Overview : 4 days ago · Financials overview for Schneider Electric S.E. (EPA:SU) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/SU/financials/)

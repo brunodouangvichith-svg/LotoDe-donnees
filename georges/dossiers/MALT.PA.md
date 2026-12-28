@@ -1,6 +1,6 @@
 # Malteries Franco-Belges Société Anonyme (MALT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 138
 - Devise : EUR
-- Capitalisation : 354,628,544
-- PER (12 mois) : 13.493112
-- Cours / valeur comptable : 0.9824492
+- Capitalisation : 357,108,480
+- PER (12 mois) : 13.587469
+- Cours / valeur comptable : 0.98931944
 - Marge nette : 21.9%
 - Marge opérationnelle : 2.8%
 - ROE : 7.3%
@@ -60,22 +60,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Malteries Franco-Belges : Le Groupe s'appuie sur quatre malteries situées en France (Pithiviers-le-Vieil, Prouvy, Brazey-en-Plaine et Saint-Saulve) et détient une participation minoritaire dans certaines filiales de Soufflet Malt implantées en Europe Centrale et en Europe de  (https://www.malteriesfrancobelges.fr/)
-- Malteries Franco Belges SA, MALT:PAR profile - FT.com : 2 days ago · Malteries Franco Belges SA (MALT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MALT:PAR)
-- Malteries Franco-Belges Société Anonyme Company DescriptionAction Malteries Franco-Belges (MALT) → analyse boursière ... : 5 days ago · Malteries Franco-Belges Société Anonyme engages in the malting business for brewing and distilling in France, European Union, and internationally. The company produces and sells malt and related malting products, as well as trades in bar (https://stockanalysis.com/quote/epa/MALT/company/)
-- Action Malteries Franco-Belges (MALT) → analyse boursière ... : Dec 16, 2026 · Analyse complète de l’action Malteries Franco-Belges : analyse fondamentale, performance boursière, graphiques, ratios financiers, dividendes, bilans annuels et trimestriels, et scores qualitatifs. (https://www.investisseurs-heureux.fr/bourse_malt.pa)
+- Malteries Franco-Belges : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Malteries Franco-Belges : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/malteries-fco-bel-FR0000030074-comptes.html)
+- Malteries Franco Belges SA, MALT:PAR profile - FT.com : 4 days ago · Malteries Franco Belges SA (MALT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MALT:PAR)
+- Malteries Franco-Belges S.A. Research & Ratings  MALT  Barron's : Dec 18, 2026 · About Malteries Franco-Belges S.A. Malteries Franco-Belges engages in the production of malt and barley. It produces and distributes malt to breweries and oversees. The company was founded on July ... (https://www.barrons.com/market-data/stocks/malt/research-ratings?countrycode=fr)
+- Malteries Franco-Belges: Actionnaires Dirigeants et Profil ... : Jul 1, 2021 · Malteries Franco-Belges: Présentation de la société Malteries Franco-Belges, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/MALTERIES-FRANCO-BELGES-5301/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Malteries Franco-Belges : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Malteries Franco-Belges : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/malteries-fco-bel-FR0000030074-comptes.html)
-- Société MALTERIES FRANCO BELGES (552121816) à NOGENT-SUR ... : Apr 16, 2026 · Chiffre d'affaires, extrait Kbis, bénéfice, statuts, extrait RNE, bilans, actionnaires, valeur, valorisation - 552121816. Vous travaillez pour MALTERIES FRANCO BELGES ? Modifier l'adresse, le nom, l'activité, les dirigeants. Solvabilit (https://www.societe.com/societe/malteries-franco-belges-552121816.html)
-- Chiffre d'affaires et résultat Malteries Franco-Belges ... : Consultez les comptes détaillés de la société Malteries Franco-Belges. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/malteries-franco-belges-FR0000030074,FR.html)
-- Communiqué de presse Résultats de l’exercice 2025-2026 MFB ... : Perspectives Dans la continuité de l’exercice 2025-2026, le marché de la bière devrait demeurer impacté par l’effet combiné des pressions inflationnistes, d’un environnement géopolitique toujours incertain et de l’évolution progressive des habitudes  (https://souffletprdmedias.blob.core.windows.net/malteriesfrancobelges/2026-10-27-MFB-CP-Resultats-FY25-26.pdf)
+- Malteries Franco-Belges : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Malteries Franco-Belges : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/malteries-fco-bel-FR0000030074-comptes.html)
+- Société MALTERIES FRANCO BELGES : Chiffre d'affaires, statuts ... : Description : MALTERIES FRANCO-BELGES Société Anonyme au capital de 15.123.000 € Siège social : Quai du Général Sarrail - 10400 NOGENT SUR SEINE 552 121 816 RCS TROYES AVIS PREALABLE A L’ASSEMBLEE Les actionnaires de la société sont informés qu’ils s (https://www.pappers.fr/entreprise/malteries-franco-belges-552121816)
+- Société MALTERIES FRANCO BELGES (552121816) à NOGENT-SUR ... : Apr 16, 2026 · MALTERIES FRANCO BELGES à NOGENT-SUR-SEINE (10400). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 552121816 (https://www.societe.com/societe/malteries-franco-belges-552121816.html)
+- Communiqué de presse Résultats de l’exercice 2025-2026 MFB ... : MFB affiche une bonne résistance dans un contexte de marché dégradé Nogent sur Seine, le 27 octobre 2026 - Malteries Franco-Belges (Euronext Paris / FR0000030074) publie ses résultats annuels clos au 30 juin 2026 arrêtés par le Conseil d’Administrati (https://souffletprdmedias.blob.core.windows.net/malteriesfrancobelges/2026-10-27-MFB-CP-Resultats-FY25-26.pdf)

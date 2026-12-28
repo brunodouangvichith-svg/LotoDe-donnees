@@ -1,6 +1,6 @@
 # Anima Holding SpA (ANIM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 500
 - Devise : EUR
-- Capitalisation : 2,165,937,152
-- PER (12 mois) : 7.835294
-- PER (prévu) : 7.951479
-- Cours / valeur comptable : 1.0526315
+- Capitalisation : 2,182,198,016
+- PER (12 mois) : 7.8941174
+- PER (prévu) : 8.011175
+- Cours / valeur comptable : 1.0605342
 - Marge nette : 18.8%
 - Marge opérationnelle : 30.4%
 - ROE : 14.5%
@@ -78,10 +78,10 @@ Prochaine publication de résultats : 2027-03-03
 ## Recherche web : secteur et parts de marché
 
 - Anima Holding - Wikipedia : Anima Holding SpA (Anima) is an Italian asset management company headquartered in Milan. It is currently publicly traded on the Borsa Italiana and is a constituent member of the FTSE Italia Mid Cap index. (https://en.wikipedia.org/wiki/Anima_Holding)
-- Anima Holding SPA (ANIM) Publicly Disclosed Competitors ... : Anima Holding SPA (ANIM) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ANIM/competitors)
-- Anima Holding SpA - Company Profile and News - Bloomberg MarketsAnima Holding - WikipediaANIMA HOLDING SPAAnima Holding  : Dec 18, 2026 · Company profile page for Anima Holding SpA including stock price, company news, executives, board members, and contact information Anima Holding SpA (Anima) is an Italian asset management company headquartered in Milan. It is currently (https://www.bloomberg.com/profile/company/ANIM:IM)
-- ANIMA HOLDING SPAAnima Holding SpA, ANIM:MIL profile - FT.comAnima Holding SpA (ANIM.MI)  Stock Price & Latest News  Reu : Find company research, competitor information, contact details & financial data for ANIMA HOLDING SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. 3 days ago · It is active in the formation, development, promotion and ma (https://www.dnb.com/business-directory/company-profiles.anima_holding_spa.412ce0c0030bdd1f363fe49accdc1616.html)
+- Anima Holding SpA - Company Profile and News - Bloomberg MarketsAnima Holding SpA, ANIM:MIL profile - FT.comAnima Holdin : Dec 18, 2026 · Company profile page for Anima Holding SpA including stock price, company news, executives, board members, and contact information 5 days ago · Anima Holding SpA (ANIM:MIL) company profile with history, revenue, mergers & acquisitions, (https://www.bloomberg.com/profile/company/ANIM:IM)
+- Anima Holding SpA, ANIM:MIL profile - FT.com : 5 days ago · Anima Holding SpA (ANIM:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ANIM:MIL)
+- Anima Holding SpA (ANIM.MI)  Stock Price & Latest News  Reuters : Nov 11, 2026 · Credit Agricole open to selling fund manager Anima in BPM deal, sources say France's Credit Agricole has signalled to Italy it would be open to a sale of fund manager Anima Holding as part of ... (https://www.reuters.com/markets/companies/ANIM.MI/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
