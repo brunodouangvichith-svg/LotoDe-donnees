@@ -1,6 +1,6 @@
 # Texaf S.A. (TEXF.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -68,9 +68,9 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - TEXAF - Wikipedia : TEXAF restructured in the 1930s, spinning off subsidiaries such as Usines Textiles de Léopoldville (UTEXLÉO, textiles), Société Immobilière, Agricole et Forestière du Congo (IMAFOR, real estate and agriculture), and transferring its maritime and hydr (https://en.wikipedia.org/wiki/TEXAF)
-- Texaf S.A.: Actionnaires Dirigeants et Profil Société  TEXF ... : Jun 30, 2026 · A fin 2025, le patrimoine immobilier s'élève en valeur de marché à 135,5 MEUR ; - production de concassés de grès (11,7%) ; - investissement dans le secteur des technologies numériques (3,1%). (https://www.zonebourse.com/cours/action/TEXAF-S-A-10015067/societe/)
-- Texaf S.A.: Shareholders Board Members Managers and Company ... : Texaf S.A. is a holding company organized around 3 areas of activity: - ownership and leasing of real estate assets (85.2% of net sales): residential and business properties located in Kinshasa. (https://www.marketscreener.com/quote/stock/TEXAF-S-A-10015067/company/)
+- Financial publications - Texaf : Apr 11, 2025 · Our press releases Stay up to date and be the first to receive our press releases straight to your inbox Leave this field blank © Texaf, 2011-2026 Privacy policy website by Astrix (https://www.texaf.be/en/for-the-investors/financial-publications)
 - Analyse & Aperçu des parts de marché de TEXA  Similarweb : Voir les performances de TEXA en avril 2026, analyser l'état des actions et la situation financière de TEXA, découvrir les principaux concurrents de TEXA, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/texa.com/)
+- TEXAF Cours Action TEXF, Cotation Bourse Euronext Bruxelles ...Texaf S.A.: Actionnaires Dirigeants et Profil Société  TE : Le cours de l'action TEXAF TEXF sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières Jun 30, 2026 · A fin 2025, le patrimoine immobilier s'élève en valeur de marc (https://www.boursorama.com/cours/FF11-TEXF/)
 
 ## Recherche web : résultats et perspectives
 

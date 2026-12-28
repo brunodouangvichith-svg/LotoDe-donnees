@@ -1,6 +1,6 @@
 # Met.Extra Group S.p.A. (MET.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -36,7 +36,7 @@ Met.Extra Group S.p.A. processes and markets ferrous and non-ferrous materials u
 | EBITDA | 7 | 5 | 6 | 6 |
 | Résultat net | 3 | 2 | 2 | 3 |
 | Total actif | 50 | 38 | 36 | 43 |
-| Actif courant | n/d | n/d | n/d | n/d |
+| Actif courant | 18 | n/d | n/d | n/d |
 | Passif courant | 9 | 6 | 5 | 15 |
 | Capitaux propres | 33 | 29 | 27 | 24 |
 | Dette brute | 9 | 4 | 5 | 14 |
@@ -66,11 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- MET.EXTRA GROUP  IT0005481855  Euronext exchange Live quotes : 4 days ago · Stock MET.EXTRA GROUP Common Stock IT0005481855 MTAA Euronext Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005481855-MTAA)
+- Action Met.Extra Group S.p.A.  Cours MET Bourse Borsa ... : Dec 1, 2023 · MetExtra Group SpA est une société basée en Italie et active dans le secteur financier. (https://www.zonebourse.com/cours/action/MET-EXTRA-GROUP-S-P-A-144605/)
+- Met.Extra Group S.p.A. : Met.Extra Group S.p.A. comunica che per la trasmissione delle Regulated Information, ha scelto di avvalersi del circuito SDIR-NIS, gestito da BIt Market Services, società del Gruppo London Stock Exchange, avente sede in Milano, Piazza degli Affari n. (https://www.metextragroup.com/)
+- Met.Extra Group (BIT:MET) Company Profile & Description : 5 days ago · Met.Extra Group S.p.A. processes and markets ferrous and non-ferrous materials used in the production of stainless steel in Italy and Europe. The company operates through Blend and Shredding segments. (https://stockanalysis.com/quote/bit/MET/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Met.Extra Group 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Met.Extra Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/metextra-group/2026/)
-- Met.Extra Group Annual Report 2025 - financialfilings.com : May 29, 2026 · Il bilancio consolidato del Gruppo Met.Extra Group al 31/12/2025 evidenzia i seguenti valori: I dati sono stati svolgsi in modo differente da indicare in base alla situazione attuale. (https://financialfilings.com/filings/metextra-group/annual-report/2026/47890541/)
-- Met.Extra Group : résultats, chiffre d'affaires et PER : Consultez les données financières de Met.Extra Group (BIT MET, IT0005481855) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/met-met-extra-group/finances)
-- Met.Extra Group SpA, MET:MIL profile - FT.com : 3 days ago · Met.Extra Group SpA (MET:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MET:MIL)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Cellularline S.p.A. (CELL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 300
 - Devise : EUR
-- Capitalisation : 50,698,144
-- PER (prévu) : 6.2992125
-- Cours / valeur comptable : 0.5226481
+- Capitalisation : 50,064,412
+- PER (prévu) : 6.220472
+- Cours / valeur comptable : 0.51611495
 - Marge nette : -21.9%
 - Marge opérationnelle : 1.9%
 - ROE : -29.7%
@@ -69,11 +69,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Cellularline de la part de marché pour septembre 2026 : Voir les performances de Cellularline en septembre 2026, analyser l'état des actions et la situation financière de Cellularline, découvrir les principaux concurrents de Cellularline, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/cellularline.com/)
-- Top Cellularline Competitors and Alternatives  Craft.co : Cellularline's main competitors include Helukabel, Prysmian Australia, United Avionics and Ripley Tools. Compare Cellularline to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/cellularline/competitors)
-- Cellularline SpA (CELL) Peers & Similar Stocks Comparison  ADVFN : Cellularline SpA (CELL) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/CELL/peers-comparison)
-- Cellularline S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Cellularline S.p.A. Détaillants de téléphones mobiles (Consommation cyclique) - Performances sectorielles CELL:BIT (https://www.zonebourse.com/cours/action/CELLULARLINE-S-P-A-34281604/secteur-valorisation/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Financial Reports and Presentations - Cellularline : Nov 6, 2026 · May Financial Reports Cellularline S.p.A.  Published: 07 May 2026 CELLULARLINE GROUP -Q1 2026 Financial Results Presentation (https://investors.cellularlinegroup.com/en/reports/)
+- Cellularline SpA (CELL.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Cellularline SpA (CELL.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/cell-mi/annual-report/)
+- Société CELLULARLINE SPA : Chiffre d'affaires, statuts ... : Feb 22, 2019 · Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que CELLULARLINE SPA applique soit différente. (https://www.pappers.fr/entreprise/cellularline-spa-849189964)
+- Cellularline SpA (CELL.MI) Financial Statements & Ratios : Nov 27, 2026 · Cellularline SpA (CELL.MI) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/cell-mi/financials/)

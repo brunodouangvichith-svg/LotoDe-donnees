@@ -1,6 +1,6 @@
 # Vente-Unique.com SA (ALVU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 435
 - Devise : EUR
-- Capitalisation : 158,786,128
-- PER (12 mois) : 19.069767
-- PER (prévu) : 13.609958
-- Cours / valeur comptable : 3.5513208
+- Capitalisation : 157,333,824
+- PER (12 mois) : 18.895348
+- PER (prévu) : 13.4854765
+- Cours / valeur comptable : 3.5188394
 - Marge nette : 3.8%
 - Marge opérationnelle : 5.6%
 - ROE : 19.0%
@@ -75,5 +75,5 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Comptes et résultats Vente-unique.com : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Vente-unique.com : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/vente-unique-com-FR0010766667-comptes.html)
 - Résultats annuels de Vente-Unique: l’insolente réussite du ... : De quoi finir l’année 2025-2026 avec un chiffre d’affaires de 243,1 millions d’euros, en hausse de 21 %, quand le volume d’affaires s’établit, lui, à 348,7 millions d’euros, en progression ... (https://www.lsa-conso.fr/marches/meuble-et-deco/resultats-annuels-de-vente-unique-linsolente-reussite-du-specialiste-du-meuble-decryptee-dans-un-marche-morose.DKK3YUF33VH7XEQ2ZZRZW2Z36I.html)
-- Société VENTE-UNIQUE.COM : Chiffre d'affaires, statuts ... : Vente sous toutes formes de tout objet et de toute prestation. Toutes operations de toute nature s'y rapportant directement ou indirectement. (https://www.pappers.fr/entreprise/vente-uniquecom-484922778)
+- Vente-Unique.com - Annual Reports : Vente-unique.com SA is a French online retailer of furniture and home furnishings, based in Le Pré-Saint-Gervais. It sells its own products and runs a marketplace for other sellers in many European countries. It also operates the Habitat brand under  (https://companiesmarketcap.com/vente-unique-com-sa/annual-reports/)
 - Vente-Unique.com SA publie ses résultats annuels pour l ... : Jan 13, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 200,9 millions d'euros, contre 178,7 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/vente-unique-com-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-30-septembre-2025-ce7e58d9d08fff26)

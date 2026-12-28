@@ -1,6 +1,6 @@
 # Bourse Direct SA (BSD.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 148
 - Devise : EUR
-- Capitalisation : 268,366,608
-- PER (12 mois) : 12.380952
-- PER (prévu) : 10.833333
-- Cours / valeur comptable : 3.055229
+- Capitalisation : 264,237,888
+- PER (12 mois) : 12.190476
+- PER (prévu) : 10.666667
+- Cours / valeur comptable : 3.0082254
 - Marge nette : 26.2%
 - Marge opérationnelle : 35.4%
 - ROE : 26.4%
@@ -52,19 +52,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Bourse Direct — Wikipédia : Bourse Direct est une société de courtage en ligne française agréée par le CECEI (Comité des Etablissement de Crédit et des Entreprises d’Investissement) et cotée à la Bourse de Paris. Elle est l'une filiale de Viel & Cie, professionnel de l'interméd (https://fr.wikipedia.org/wiki/Bourse_Direct)
-- Concurrents de boursedirect.fr - Top sites comme ... - Similarweb : boursedirect.fr, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme boursedirect.fr classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/boursedirect.fr/competitors/)
-- Bourse Direct: Actionnaires Dirigeants et Profil Société ... : 2 days ago · Bourse Direct est le leader français indépendant du courtage boursier sur Internet. L’activité du groupe s’organise principalement autour de 2 pôles : - courtage en ligne : à travers les ... (https://www.zonebourse.com/cours/action/BOURSE-DIRECT-5179/societe/)
-- Bourse Direct : secteur d’activité, comparables et ...Informations financières - Site Corporate de Bourse DirectBourse D : Bourse Direct et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Calendrier Historiques Secteur Forum Bourse Direct fait partie du secteur Services de banque d'investissement et de courtage , qui regroupe 29 sociétés cotées s (https://www.abcbourse.com/marches/secteur/BSDp)
+- Bourse Direct — Wikipédia : En juin 2004, Bourse Direct se rapproche de la société Capitol (courtier en ligne de Viel et Compagnie), qui l'acquiert via une fusion inversée. Le nouvel ensemble conserve le nom de Bourse Direct et totalise alors 30 000 comptes clients. (https://fr.wikipedia.org/wiki/Bourse_Direct)
+- Part de marché — Wikipédia : La part de marché d'un produit, d'un service, ou d'une entreprise d'un marché donné est le pourcentage de ses ventes sur ce marché par rapport au total des ventes de ce produit faites par ses concurrents et elle-même. (https://fr.wikipedia.org/wiki/Part_de_marché)
+- Concurrents de boursedirect.fr - Top sites comme ... - Similarweb : boursedirect.fr, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme boursedirect.fr classés par mot-clés et similarité d'audience gratuitement en un clic ici. (https://www.similarweb.com/fr/website/boursedirect.fr/competitors/)
+- Bourse Direct  Cotations, actualités et analyses boursières : Dec 21, 2026 · Au micro de Bourse Direct, François Chaulet, Président de Montségur Finance, société de gestion indépendante spécialiste des actions européennes, décrypte les grandes tendances des marchés et... (https://www.boursedirect.fr/fr/actualites)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Informations financières - Site Corporate de Bourse Direct : Oct 4, 2021 · Derniers communiqués sur les résultats Chiffre d'affaires du 3ème trimestre 2026 337.95 KB Date: 14 octobre 2026 Télécharger (https://groupe.boursedirect.fr/informations-financieres)
+- Résultats - Site Corporate de Bourse Direct : Résultats du 1er semestre 2022 891.28 KB Date: 28 juillet 2022 Télécharger Résultats annuels 2021 864.12 KB Date: 25 février 2022 Télécharger (https://groupe.boursedirect.fr/publications/resultats)
+- Publications - Site Corporate de Bourse Direct : Chiffre d'affaires du 3ème trimestre 2024 647.12 KB Date: 16 octobre 2024 Télécharger Chiffre d'affaires du 1er trimestre 2024 737.33 KB Date: 18 avril 2024 Télécharger Chiffre d'affaires... (https://groupe.boursedirect.fr/publications)
+- Archives des Annuelle - Site Corporate de Bourse Direct : Sep 22, 2026 · Prêt de titres : Bourse Direct étend son service aux PEA ! (https://groupe.boursedirect.fr/actualites/downloads/annuelle)

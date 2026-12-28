@@ -1,6 +1,6 @@
 # SMCP S.A. (SMCP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 6,286
 - Devise : EUR
-- Capitalisation : 325,890,784
-- PER (12 mois) : 14.9
-- PER (prévu) : 5.4389486
-- Cours / valeur comptable : 0.27255502
+- Capitalisation : 325,265,856
+- PER (12 mois) : 14.8714285
+- PER (prévu) : 5.4285192
+- Cours / valeur comptable : 0.2720324
 - Marge nette : 1.8%
 - Marge opérationnelle : 8.0%
 - ROE : 1.9%
@@ -71,12 +71,12 @@ Prochaine publication de résultats : 2027-02-18
 
 - SMCP SA (SMCP) Publicly Disclosed Competitors Comparison  ADVFN : SMCP SA (SMCP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/SMCP/competitors)
 - Segments d'Activités SMCP SA - Zonebourse.com : Comprendre l'activité et la répartition du chiffre d'affaires de SMCP SA (SMCP). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/SMCP-SA-38166115/finances-segments/)
-- SMCP SA, SMCP:PAR profile - FT.com - Financial Times : 2 days ago · Use our equities screener to discover other potential opportunities. SMCP SA is a France-based company specialized in the apparel and accessories industry. (https://markets.ft.com/data/equities/tearsheet/profile?s=SMCP:PAR)
-- SMCP SA : Comparaison Sectorielle (Détaillants de vêtements ... : Comparaison sectorielle SMCP SA Détaillants de vêtements et accessoires - Autres (Consommation cyclique) - Performances sectorielles SFC:FRA (https://www.zonebourse.com/cours/action/SMCP-SA-38209848/secteur-consensus/)
+- SMCP SA : Comparaison Sectorielle (Détaillants de vêtements ... : Comparaison sectorielle SMCP SA Détaillants de vêtements et accessoires - Autres (Consommation cyclique) - Performances sectorielles 0RVA:LON (https://www.zonebourse.com/cours/action/SMCP-SA-38495686/secteur-consensus/)
+- SMCP SA, SMCP:PAR profile - FT.com - Financial Times : 4 days ago · Use our equities screener to discover other potential opportunities. SMCP SA is a France-based company specialized in the apparel and accessories industry. (https://markets.ft.com/data/equities/tearsheet/profile?s=SMCP:PAR)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats 2025 - SMCP : Feb 26, 2026 · Forte amélioration de la rentabilité et génération record de free cash- flow, reflétant la pertinence de la stratégie du Groupe • Chiffre d’affaires 2025 de 1 217 M€, en hausse de +1,7% en organique (1) par rapport à 2024 (1 212M€) (https://www.smcp.com/fr/resultats-2025/)
 - Publications & événements - SMCP : Apr 28, 2026 · Chiffre d'affaires T1 Communiqué de presse Webcast Résultats Financiers 9M 2026 Sales presentation 22 Octobre 2026 - 8h58 Synthèse consensus Q3 2026 (https://www.smcp.com/fr/finance/publications-evenements/)
 - SMCP : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de SMCP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/smcp-FR0013214145-comptes.html)
-- Société SMCP GROUP : Chiffre d'affaires, statuts, extrait d ... : Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. (https://www.pappers.fr/entreprise/smcp-group-819258773)
+- SMCP S.A Annual Report 2025 - financialfilings.com : Apr 9, 2026 · SMCP S.A (SMCP · FR0013214145) Annual Report 2025, published April 9, 2026. Covers: climate change (ESRS E1), own workforce (ESRS S1), value chain workers (ESRS S2), business conduct (ESRS G1). (https://financialfilings.com/filings/smcp-sa/annual-report-esef/2026/34551988/)

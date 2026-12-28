@@ -1,6 +1,6 @@
 # Compagnie Lebon (ALBON.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 632
 - Devise : EUR
-- Capitalisation : 108,523,352
-- PER (12 mois) : 17.163122
-- PER (prévu) : 12.6206
-- Cours / valeur comptable : 0.6664097
+- Capitalisation : 108,299,128
+- PER (12 mois) : 17.127659
+- PER (prévu) : 12.594523
+- Cours / valeur comptable : 0.6650328
 - Marge nette : 5.2%
 - Marge opérationnelle : 20.2%
 - ROE : -3.6%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Leboncoin  Similarweb : Voir les performances de Leboncoin en novembre 2026, analyser l'état des actions et la situation financière de Leboncoin, découvrir les principaux concurrents de Leboncoin, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/leboncoin.fr/)
-- Compagnie Lebon - Products, Competitors, Financials ... : Dec 7, 2026 · About Compagnie Lebon Compagnie Lebon is an investment company that focuses on developing French expertise and supporting companies in the hospitality and thermal spa sectors. The company provides operational services and capital invest (https://www.cbinsights.com/company/compagnie-lebon)
-- Compagnie Lebon: Shareholders Board Members Managers and ... : Mar 25, 1998 · Compagnie Lebon is a holding company organized into 5 areas of activity: - hotel management (48.2% of net sales; Esprit de France): owned and operated 12 hotels at the end of 2025; - capital-investment (32.4%): management of investment (https://www.marketscreener.com/quote/stock/COMPAGNIE-LEBON-5400/company/)
-- Compagnie Lebon SA, ALBON:PAR profile - FT.com : Dec 18, 2026 · Compagnie Lebon SA (ALBON:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBON:PAR)
+- Compagnie Lebon - Products, Competitors, Financials ... : Dec 7, 2026 · Compagnie Lebon is an investment company that focuses on developing French expertise and supporting companies in the hospitality and thermal spa sectors. The company provides operational services and capital investment in these industri (https://www.cbinsights.com/company/compagnie-lebon)
+- Compagnie Lebon SA, ALBON:PAR profile - FT.com : 4 days ago · Compagnie Lebon SA (ALBON:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBON:PAR)
+- Compagnie Lebon: Shareholders Board Members Managers and ... : Mar 25, 1998 · Compagnie Lebon is a holding company organized into 5 areas of activity: - hotel management (48.2% of net sales; Esprit de France): owned and operated 12 hotels at the end of 2025; (https://www.marketscreener.com/quote/stock/COMPAGNIE-LEBON-5400/company/)
 
 ## Recherche web : résultats et perspectives
 
 - Lebon : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Lebon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lebon-FR0000121295-comptes.html)
-- Communication Financière - Compagnie Lebon : Communication financière : chiffres clés, agenda, communiqués, infos réglementées et rapports RSE de Compagnie Lebon. Accédez à l'espace actionnaire. (https://compagnielebon.fr/communication-financieres/)
-- Compagnie Lebon 2026 filings — annual reports & disclosures : All 34 regulatory filings released by Compagnie Lebon in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/compagnie-lebon/2026/)
-- Société COMPAGNIE LEBON : Chiffre d'affaires, statuts ... : Description : COMPAGNIE LEBON Société anonyme au capital de 12.903.000 euros Siège social : 24 rue Murillo 75008 PARIS 552 018 731 RCS Paris AVIS DE REUNION Mesdames et Messieurs les actionnaires sont informés qu’ils sont convoqués à l’assemblée géné (https://www.pappers.fr/entreprise/compagnie-lebon-552018731)
+- Communication Financière - Compagnie Lebon : Bienvenue dans l’espace actionnaires de la Compagnie Lebon. Vous trouverez l’ensemble des informations financières : Chiffres Clés (Actif Net Réévalué, Résultat Net Part du Groupe, Dividende), informations réglementées et documents liés aux assemblée (https://compagnielebon.fr/communication-financieres/)
+- Société COMPAGNIE LEBON : Chiffre d'affaires, statuts ... : Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que COMPAGNIE LEBON applique soit différente. (https://www.pappers.fr/entreprise/compagnie-lebon-552018731)
+- Compagnie Lebon (EPA:ALBON) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Compagnie Lebon (EPA:ALBON) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/ALBON/revenue/)

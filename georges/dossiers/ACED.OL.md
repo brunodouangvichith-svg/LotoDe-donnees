@@ -1,6 +1,6 @@
 # Ace Digital AS (ACED.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 2
 - Devise : NOK
-- Capitalisation : 45,304,200
-- Cours / valeur comptable : 1.309091
+- Capitalisation : 41,528,852
+- Cours / valeur comptable : 1.2
 - Marge nette : -38.4%
 - Marge opérationnelle : -46.0%
 - Liquidité générale : 51.638
@@ -56,14 +56,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Cours Action ACED  Cotation Action Ace Digital As bourse OL:ACED en direct - Investing.com : Cours de l'action Ace Digital As en bourse Oslo, y compris cotation action ACED en direct, dernier prix OL:ACED: 0,40, et bien plus encore. 
-- Ace Digital (DB:ZR9) - Stock Analysis - Simply Wall St : September 16, 2026 - UMT United Mobility Technology · Research Ace Digital's (DB:ZR9) fundamentals, past performance, valuation, dividends and more. 
-- ACE Digital Competitors  Companies like ACE Digital : View ACE Digital's top competitors like Blue Corona, Corra, and DMA. Thrive is a full-service digital marketing agency headquartered in Arlington… 
-- Ace Digital (OB:ACED) - Stock Analysis - Simply Wall St : 1 month ago - Research Ace Digital's (OB:ACED) fundamentals, past performance, valuation, dividends and more. 
+- Analyse & Aperçu des parts de marché de Acer Group  Similarweb : Voir les performances de Acer Group en novembre 2026, analyser l'état des actions et la situation financière de Acer Group, découvrir les principaux concurrents de Acer Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/acer-group.com/)
+- Analyse & Aperçu des parts de marché de Ace  Similarweb : Voir les performances de Ace en août 2026, analyser l'état des actions et la situation financière de Ace, découvrir les principaux concurrents de Ace, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/e-ace.jp/)
+- Meilleures alternatives et concurrents de 10 ACE dans 2026  G2 : Trouvez des applications gratuites et payantes de premier plan similaires à ACE pour vos besoins en Logiciel d'analyse marketing. Lisez les derniers avis, détails sur les prix et fonctionnalités. (https://www.g2.com/fr/products/ewards-ace/competitors/alternatives)
+- ACE DIGITALe – C'est 40 Experts en Cybersécu Dev et Ops à ... : La transformation numérique d’une entreprise s’accompagne de mesures concrètes destinées à valoriser son offre de services et transformer son organisation. Pour recruter les meilleurs talents, nous avons décidé de créer notre cellule recrutement pour (https://www.acedigitale.com/)
 
 ## Recherche web : résultats et perspectives
 
-- Ace Digital Income Statement - Investing.com : Analyze the Ace Digital As income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/ace-digital-as-income-statement)
-- Ace Digital AS 2026 filings — annual reports & disclosures : All 56 regulatory filings released by Ace Digital AS in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/ace-digital-as/2026/)
-- OL:ACED Financials  Ace Digital As - Investing.com : Access OL:ACED financials, view the annual report and financial statements, including income statement, balance sheet, cash flow. (https://www.investing.com/equities/ace-digital-as-financial-summary)
-- Société ACE DIGITALE : Chiffre d'affaires, statuts, extrait d ... : Mar 15, 2018 · ACE DIGITALE à LYON (69003) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/ace-digitale-838363216)
+- Ace Digital Income Statement - Investing.com : Explore the detailed Ace Digital As income statement, offering a comprehensive view of the company’s financial performance. Review essential metrics such as revenue, gross profit, operating... (https://www.investing.com/equities/ace-digital-as-income-statement)
+- OL:ACED Financials  Ace Digital As - Investing.com : This summary highlights critical numbers from key financial reports, including the Ace Digital annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/ace-digital-as-financial-summary)
+- Ace Digital Annual Report  OL:ACED Financials - Investing.com UK : Get an overview of the most important figures from each Ace Digital financial report, including the income statement, balance sheet and cash flow statement, along with key financial ratios. (https://uk.investing.com/equities/ace-digital-as-financial-summary)
+- Ace Digital As (ACED) Income Statement - Investing.com India : The Income Statement (earnings report) for Ace Digital As. Find the company's financial performance, revenue, and more. (https://in.investing.com/equities/ace-digital-as-income-statement)

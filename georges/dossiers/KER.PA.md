@@ -1,6 +1,6 @@
 # Kering SA (KER.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 41,147
 - Devise : EUR
-- Capitalisation : 18,537,068,544
-- PER (prévu) : 17.970991
-- Cours / valeur comptable : 1.2796979
+- Capitalisation : 18,595,938,304
+- PER (prévu) : 18.028065
+- Cours / valeur comptable : 1.283762
 - Marge nette : -1.5%
 - Marge opérationnelle : 11.3%
 - ROE : -1.6%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-02-09
 
 ## Recherche web : secteur et parts de marché
 
+- Kering — Wikipédia : En avril 2025, le groupe Kering fait l'objet d'une cyberattaque de la part du groupe de hackers ShinyHunters, ciblant les marques Gucci, Balenciaga et Alexander McQueen. (https://fr.wikipedia.org/wiki/Kering)
+- Kering SA (PPRUF) Stock Competitors & Similar Stocks ...Kering (KER) Comparaison des Concurrents Déclarés ...Kering : an : Kering SA (PPRUF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Kering (KER) comparaison des indicateurs - comparez les concurrents par capitalisation boursi (https://seekingalpha.com/symbol/PPRUF/peers/comparison)
 - Kering (KER) Comparaison des Concurrents Déclarés ... : Kering (KER) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/kering-KER/concurrents)
-- Kering SA Peers & Key Competitors - GlobalData : Discover information and data insights on Kering SA key competitors and market peers. (https://www.globaldata.com/company-profile/kering/competitors/)
-- Les chiffres clés du Groupe Kering et de ses Maisons : Sep 2, 2026 · Groupe de luxe mondial, Kering regroupe et fait grandir un ensemble de Maisons emblématiques dans la Mode, la Maroquinerie, la Joaillerie et la Lunetterie. Retrouvez ci-dessous toutes les données financières clés du Groupe. (https://www.kering.com/fr/finance/a-propos-de-kering/)
-- Kering Competitors - Comparably : See below how Kering compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/kering/competitors)
+- Kering : analyse du groupe et chiffres clés - XerfiKering SA Peers & Key Competitors - GlobalDataTop Kering Competitors  : VUE D'ENSEMBLE 1. La fiche d'identité du groupe LA PRÉSENTATION DU GROUPE 1. L'organisation du groupe 1. La répartition géographique de l'activité 1. Gucci 1. Yves Saint Laurent 1. Bottega Veneta 1. Les autres maisons de luxe 1. Le parc de magasins L (https://www.xerfi.com/presentationetude/kering-etude-group_ent10)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats 2025 : amélioration séquentielle, cap sur une ... : Feb 9, 2026 · En 2025, le chiffre d’affaires total du segment Kering Eyewear et Corporate, s’élève à 1,6 milliard d’euros, en hausse de 1 % en données publiées et de 3 % en comparable. (https://www.kering.com/fr/actualites/resultats-2025-amelioration-sequentielle-cap-sur-une-nouvelle-phase-de-croissance-durable-et-profitable/)
 - Résultats Annuels 2024  Kering : - Au quatrième trimestre 2024, le chiffre d’affaires est en retrait de 12% en données publiées ainsi qu’en comparable. Les ventes dans le réseau en propre sont en baisse de 13% en comparable. Les tendances dans toutes les régions, hors Japon, s’améli (https://www.kering.com/fr/actualites/resultats-annuels-2024/)
+- Résultats 2025 : amélioration séquentielle, cap sur une ... : En 2025, le chiffre d’affaires total du segment Kering Eyewear et Corporate, s’élève à 1,6 milliard d’euros, en hausse de 1 % en données publiées et de 3 % en comparable. (https://www.kering.com/fr/actualites/resultats-2025-amelioration-sequentielle-cap-sur-une-nouvelle-phase-de-croissance-durable-et-profitable/)
 - Comptes et résultats Kering : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Kering : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kering-FR0000121485-comptes.html)
-- Résultats entreprise KERING, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de KERING KER Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPKER/)
+- Chiffre d'affaires et résultat Kering (ex-PPR), comptes ... : Consultez les comptes détaillés de la société Kering (ex-PPR). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/kering-ex-ppr-FR0000121485,FR.html)

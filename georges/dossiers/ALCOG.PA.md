@@ -1,6 +1,6 @@
 # Cogra 48 Société Anonyme (ALCOG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 74
 - Devise : EUR
-- Capitalisation : 21,213,560
-- PER (12 mois) : 41.6
-- PER (prévu) : 8.432432
-- Cours / valeur comptable : 1.0097088
+- Capitalisation : 21,077,576
+- PER (12 mois) : 41.333332
+- PER (prévu) : 8.378378
+- Cours / valeur comptable : 1.0032363
 - Marge nette : -13.7%
 - Marge opérationnelle : -13.9%
 - ROE : -20.0%
@@ -64,14 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Cogra 48 Société Anonyme (EPA:ALCOG) Stock Price, Chart & News : 5 days ago · Get the latest Cogra 48 Société Anonyme (EPA:ALCOG) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/epa/ALCOG/)
-- Cogra 48 Société Anonyme Statistics - Stock AnalysisCogra 48 Société Anonyme (ALCOG.PA)Cogra 48 (ALCOG) Peers & Similar  : 2 days ago · Detailed statistics for Cogra 48 Société Anonyme (EPA:ALCOG) stock, including valuation metrics, financial numbers, share information and more. Find the latest Cogra 48 Société Anonyme (ALCOG.PA) stock quote, history, news and other vita (https://stockanalysis.com/quote/epa/ALCOG/statistics/)
+- Cogra 48 Société Anonyme (EPA:ALCOG) Stock Price, Chart & News : 6 days ago · Get the latest Cogra 48 Société Anonyme (EPA:ALCOG) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/epa/ALCOG/)
+- Cogra 48 Société Anonyme (ENXTPA:ALCOG) - Stock Analysis ...COGRA Cours Action ALCOG, Cotation Bourse ... - BoursoramaCo : Research Cogra 48 Société Anonyme's (ENXTPA:ALCOG) fundamentals, past performance, valuation, dividends and more. Le cours de l'action COGRA ALCOG en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, con (https://simplywall.st/stocks/fr/materials/epa-alcog/cogra-48-societe-anonyme-shares)
+- COGRA Cours Action ALCOG, Cotation Bourse ... - Boursorama : Le cours de l'action COGRA ALCOG en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALCOG/)
 - Cogra 48 Société Anonyme (ALCOG.PA) : Find the latest Cogra 48 Société Anonyme (ALCOG.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ALCOG.PA/?fr=sycsrp_catchall)
-- Cogra 48 (ALCOG) Peers & Similar Stocks Comparison  ADVFN : 2 days ago · Cogra 48 (ALCOG) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/EURONEXT/ALCOG/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Cogra 48 2026 filings — annual reports & disclosures : All 14 regulatory filings released by Cogra 48 in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cogra-48/2026/)
-- Société COGRA 48 : Chiffre d'affaires, statuts, extrait d ... : Description : COGRA 48 Société Anonyme au capital de 2 570 080,50 € Siège social : Zone de Gardès 48000 MENDE 324 894 666 RCS MENDE AVIS DE CONVOCATION Le s actionnaires de COGRA 48 sont avisés que le Conseil d’Administration a décidé de convoquer un (https://www.pappers.fr/entreprise/cogra-48-324894666)
-- Société COGRA QUARANTE HUIT : Chiffre d'affaires, statuts ... : COGRA QUARANTE HUIT à MENDE (48000) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/cogra-quarante-huit-324894666)
-- Cogra 48 Société Anonyme (EPA:ALCOG) Financials Overview : Dec 10, 2026 · Financials overview for Cogra 48 Société Anonyme (EPA:ALCOG) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/ALCOG/financials/)
+- recherche indisponible (No results found.)

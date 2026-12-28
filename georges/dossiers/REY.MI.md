@@ -1,6 +1,6 @@
 # Reply S.p.A. (REY.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 16,429
 - Devise : EUR
-- Capitalisation : 5,202,203,136
-- PER (12 mois) : 19.144384
-- PER (prévu) : 16.82244
-- Cours / valeur comptable : 3.458436
+- Capitalisation : 5,234,898,944
+- PER (12 mois) : 19.55224
+- PER (prévu) : 16.928167
+- Cours / valeur comptable : 3.4801722
 - Marge nette : 12.5%
 - Marge opérationnelle : 15.0%
 - Dette / capitaux propres (%) : 11.87
@@ -77,11 +77,11 @@ Prochaine publication de résultats : 2027-03-11
 - Reply (company) - Wikipedia : Reply was founded in Turin in 1996. 4 The company uses a network model made up of dozens of companies, controlled by a parent company and each focused on a specific business, operating in areas such as big data, cloud computing, digital media and the (https://en.wikipedia.org/wiki/Reply_(company))
 - Reply S.p.A. : Comparaison Sectorielle (Conseil en ... : Comparaison sectorielle Reply S.p.A. Conseil en technologie et services d'externalisation (Technologie) - Performances sectorielles REJA: (https://www.zonebourse.com/cours/action/REPLY-S-P-A-68970730/secteur-consensus/)
 - Reply S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Reply S.p.A. Conseil en technologie et services d'externalisation (Technologie) - Performances sectorielles REJA: (https://www.zonebourse.com/cours/action/REPLY-S-P-A-68970730/secteur-valorisation/)
-- Investors - Reply : Mar 31, 2023 · Made up of a network of highly-specialised companies in different areas of expertise, Reply's defining characteristics are its knowledge, flexible structure, and commitment to technological innovation, which enable it to anticipate mar (https://www.reply.com/en/investors)
+- Reply Spa (REY) Publicly Disclosed Competitors Comparison  ADVFN : 4 days ago · Reply Spa (REY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/BIT/REY/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports  Reply : Mar 31, 2023 · Discover all of Reply's financial reports directly from the official website. (https://www.reply.com/en/investors/financial-reports)
-- Relazioni finanziarie  Reply : Financial Reports: scopri tutte le relazioni finanziarie di Reply direttamente dal sito ufficiale. (https://www.reply.com/it/investors/financial-reports)
-- Reply S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 2.449,99 millions d'euros, contre 2.295,94 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/reply-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dfd98ffe2c)
-- Reply France (Paris 9e) : chiffre d'affaires, santé ... : Présidée par la société Reply S.p.A., elle fait vraisemblablement partie d'un groupe, ce que confirme l'Insee : ses comptes dépendent en partie des décisions du groupe (frais refacturés entre sociétés, trésorerie placée ou avancée, dividendes remonté (https://www.lescomptes.com/entreprise/reply-france-802136671)
+- Données financières Reply S.p.A. (REY.MI) : Le chiffre d'affaires 2025 de la société Reply S.p. A. est de 2.45 Mrd (EUR), en augmentation de 6.71%. 
+- Reply S.p.A.: Agenda Calendrier Financier et Publications de Résultats  REY  IT0005282865  Zonebourse : May 8, 2026 - Période Fiscale: Chiffre d'affairesMillions EUR; Décembre: PubliéPrévisionEcart; 2022: 1 8911 8711.06%; 2023: 2… 
+- Down 20% Over the Past Year, Here’s What Would Drive Reply Stock’s Recovery in 2026  TIKR.com : January 17, 2026 - Reply a généré un chiffre d'affaires d'environ 2,45 milliards d'euros au cours des douze derniers mois, avec une croissance historique du… 
+- Reply S.p.A.  La croissance de Reply SpA est alimentée par les projets d'IA : March 13, 2026 - Le 12 mars 2026, Reply SpA a annoncé ses résultats financiers annuels, affichant une croissance de son chiffre d'affaires de 8 % par… 

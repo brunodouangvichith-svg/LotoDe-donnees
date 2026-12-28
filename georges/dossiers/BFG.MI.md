@@ -1,6 +1,6 @@
 # B.F. S.p.A. (BFG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,684
 - Devise : EUR
-- Capitalisation : 2,330,133,760
-- PER (12 mois) : 177.99998
-- PER (prévu) : 64.17189
-- Cours / valeur comptable : 3.2258062
+- Capitalisation : 2,372,023,808
+- PER (12 mois) : 181.20001
+- PER (prévu) : 65.325554
+- Cours / valeur comptable : 3.2837985
 - Marge nette : 0.6%
 - Marge opérationnelle : 2.9%
 - ROE : 3.2%
@@ -71,11 +71,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- B.F. S.p.A.: Shareholders Board Members Managers and Company ... : May 29, 2014 · Business description: B.F. S.p.A. BF SpA is an Italy based company operating in the agricultural and agro-industrial sector. The Company manages an integrated supply chain covering seed production and distribution, crop cultivation, li (https://www.marketscreener.com/quote/stock/B-F-S-P-A-35928769/company/)
-- B.F. S.p.A.: Actionnaires Dirigeants et Profil Société  BFG ... : May 30, 2014 · BF SpA, anciennement B.F. Holding SpA, est une société basée en Italie qui fournit des activités agricoles. La société est active dans la culture et la commercialisation de produits ... (https://www.zonebourse.com/cours/action/B-F-S-P-A-35928769/societe/)
-- B.F. S.p.A. (BFG.MI) - Financial overview : B.F. S.p.A. is an Italian agri-food group. It farms land in several Italian regions and makes packaged foods under brands such as Le Stagioni d'Italia and Fabianelli. It also controls Consorzi Agrari d'Italia, which supplies farmers, and the seed com (https://companiesmarketcap.com/eur/bfspa/overview/)
-- Action B.F. S.p.A.  Cours BFG Bourse Borsa Italiana - Zonebourse : May 30, 2014 · BF SpA, anciennement B.F. Holding SpA, est une société basée en Italie qui fournit des activités agricoles. La société est active dans la culture et la commercialisation de produits ... (https://www.zonebourse.com/cours/action/B-F-S-P-A-35928769/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- B.F. S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Bilans Financiers Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/bfspa/rapports-annuels/)
+- B.F. S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 24, 2026 · B.F. S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos au 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 1 638,55... (https://www.zonebourse.com/actualite-bourse/b-f-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-decembre-2025-ce7f5bded18dfe27)
+- B.F. S.p.A. - Annual Reports - CompaniesMarketCap.com : B.F. S.p.A. is an Italian agri-food group. It farms land in several Italian regions and makes packaged foods under brands such as Le Stagioni d'Italia and Fabianelli. (https://companiesmarketcap.com/bfspa/annual-reports/)
+- B.F. S.p.A. ANNUAL FINANCIAL REPORT AT 31 DECEMBER 2023 : Milling Hub S.p.A. ("Milling Hub"), 51% owned by BF, as part of the Group's reorganisation process, which will be disclosed in the section "Significant events in 2023" below, Milling Hub was transferred to BF Agro-Industriale effective 1 July 2023. (https://www.bfspa.it/files/02678/bfs.p.a.relazionefinanziariaannualeal31dicembre2023en.pdf)

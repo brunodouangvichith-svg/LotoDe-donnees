@@ -1,6 +1,6 @@
 # Roularta Media Group NV (ROU.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 1,081
 - Devise : EUR
-- Capitalisation : 133,819,840
-- PER (12 mois) : 67.5
-- PER (prévu) : 13.5
-- Cours / valeur comptable : 0.7414527
+- Capitalisation : 132,580,768
+- PER (12 mois) : 66.875
+- PER (prévu) : 13.375
+- Cours / valeur comptable : 0.7345874
 - Marge nette : 0.7%
 - Marge opérationnelle : -0.1%
 - ROE : 1.0%
@@ -62,22 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- homepage - Roularta : Discover how Roularta Media Group performed in 2025. In the annual report “2025: A year of media with impact”, you’ll find everything about the growth, strategy, and future of one of the largest publishers in the Netherlands and Belgium. (https://www.roularta.com/en/)
+- Roularta - Wikipedia : Roularta announced the deal fit well with its intention to refocus on local media and the publication of quality magazines and newspapers for a quality-seeking target audience. (https://en.wikipedia.org/wiki/Roularta)
+- Roularta Media Group Nv (0HC8) Publicly Disclosed ... - ADVFN : Roularta Media Group Nv (0HC8) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0HC8/competitors)
 - Roularta Media Group Nv (0HC8) Comparaison des Concurrents ... : La page Concurrents aide les investisseurs à identifier les entreprises qui rivalisent avec une société pour conquérir des clients, des parts de marché, des capitaux ou des opportunités... (https://fr.advfn.com/bourses/LSE/0HC8/concurrents)
-- Roularta Media Group NV, ROU:BRU profile - FT.com : 3 days ago · Roularta Media Group NV (RMG) is a Belgium-based company engaged in the publication and printing of news and magazines, newspapers and free sheets, as well as in the audiovisual media and... (https://markets.ft.com/data/equities/tearsheet/profile?s=ROU:BRU)
-- Roularta Media Group N.V. (0HC8) Analyse des actions ... : Analysez et comparez les actions Roularta Media Group N.V. (0HC8) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0HC8/industry-analysis)
+- homepage - Roularta : Discover how Roularta Media Group performed in 2025. In the annual report “2025: A year of media with impact”, you’ll find everything about the growth, strategy, and future of one of the largest publishers in the Netherlands and Belgium. (https://www.roularta.com/en/)
 
 ## Recherche web : résultats et perspectives
 
 - financial and regulated information - Roularta : Discover the financial performance and results of Roularta Media Group in our IFRS annual reports, featuring clear and detailed information about our activities, strategy and outcomes. (https://www.roularta.com/en/on-the-stock-market/financial-and-regulated-information/)
+- Roularta Media Group N.V. 2026 filings — annual reports ... : All 33 regulatory filings released by Roularta Media Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/roularta-media-group-nv/2026/)
+- Roularta Media Group N.V. Investor Relations — Annual Reports ... : Dec 31, 2025 · Roularta Media Group N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/roularta-media-group-nv/)
 - informations financières et réglementées - Roularta : Découvrez les performances et les résultats financiers de Roularta Media Group dans nos rapports annuels IFRS, avec des informations claires et détaillées sur nos activités, notre stratégie et nos résultats. (https://www.roularta.com/fr/sur-la-bourse/informations-financieres-et-reglementees/)
-- ROULARTA MEDIA GROUP NV : Chiffre d'affaires, statuts ...ROULARTA MEDIA GROUP : Chiffre d'affaires, statuts ... - Papper : ROULARTA MEDIA GROUP NV à 8800 ROESELARE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. Jul 30, 2023 · ROULARTA MEDIA GROUP à ROESELARE () : Bilans, statuts, ch (https://www.pappers.fr/entreprise/roularta-media-group-nv-920223823)
-- ROULARTA MEDIA GROUP : Chiffre d'affaires, statuts ... - Pappers : Jul 30, 2023 · ROULARTA MEDIA GROUP à ROESELARE () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/roularta-media-group-493174270)

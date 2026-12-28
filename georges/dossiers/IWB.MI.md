@@ -1,6 +1,6 @@
 # Italian Wine Brands S.p.A. (IWB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 395
 - Devise : EUR
-- Capitalisation : 142,475,536
-- PER (12 mois) : 10.253333
-- PER (prévu) : 6.755481
-- Cours / valeur comptable : 0.60973674
+- Capitalisation : 141,549,168
+- PER (12 mois) : 10.1866665
+- PER (prévu) : 6.749265
+- Cours / valeur comptable : 0.60577226
 - Marge nette : 3.6%
 - Marge opérationnelle : 9.5%
 - ROE : 6.1%
@@ -68,13 +68,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Italian Wine Brands SPA (IWB) Comparaison des Concurrents ... : Italian Wine Brands SPA (IWB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/IWB/concurrents)
-- Investors deck - Italian Wine Brands : Jun 30, 2026 · Italian Wine Brands S.p.A. (IWB.MI) €15.38 0.04 (0.26%) (https://www.italianwinebrands.it/en/investors/investors-deck/)
-- Italian Wine Brands S.p.A. Company & People  IWB  Barron's : 3 days ago · Italian Wine Brands SpA engages in the production and distribution of wines. It operates through the Giordano and Provinco segments. (https://www.barrons.com/market-data/stocks/iwb/company-people?countrycode=it)
-- IWB  Italian Wine Brands S.p.A. Stock Overview (Italy: Milan ... : 5 days ago · Complete Italian Wine Brands S.p.A. stock information by Barron's. View real-time IWB stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/iwb?countrycode=it)
+- Italian Wine Brands S.p.A. Company & People  IWB  Barron's : 5 days ago · Italian Wine Brands SpA engages in the production and distribution of wines. It operates through the Giordano and Provinco segments. (https://www.barrons.com/market-data/stocks/iwb/company-people?countrycode=it)
+- Italian Wine Brands (BIT:IWB) Financials Overview : 5 days ago · Financials overview for Italian Wine Brands (BIT:IWB) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/IWB/financials/)
+- Italian Wine Brands S.p.A. (IWB) Stock Price Today - WSJItalian Wine Brands (BIT:IWB) Stock Price, Chart & NewsItalian W : View the latest Italian Wine Brands S.p.A. (IWB) stock price, news, historical charts, analyst ratings and financial information from WSJ. Mar 23, 2023 · Italian Wine Brands S.p.A., together with its subsidiaries, produces and sells wine in Italy, re (https://www.wsj.com/market-data/quotes/IT/XMIL/IWB)
 
 ## Recherche web : résultats et perspectives
 
-- Investors deck - Italian Wine Brands : Jun 30, 2026 · Italian Wine Brands S.p.A. (IWB.MI) €15.38 0.04 (0.26%) (https://www.italianwinebrands.it/en/investors/investors-deck/)
+- BIT:ITWB Financials  Italian Wine Brands SpA - Investing.com : This summary highlights critical numbers from key financial reports, including the Italian Wine Brands SpA annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/italian-wine-brands-spa-financial-summary)
 - Italian Wine Brands 2026 filings — annual reports & disclosures : All 94 regulatory filings released by Italian Wine Brands in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/italian-wine-brands/2026/)
-- Italian Wine Brands : chiffre d'affaires consolidé ... : Jan 30, 2026 · Italian Wine Brands SpA est une société basée en Italie qui opère dans le secteur viticole. La société se concentre principalement sur la production et la distribution de vins nationaux. (https://www.zonebourse.com/actualite-bourse/italian-wine-brands-chiffre-d-affaires-consolide-preliminaire-annuel-de-395-9-millions-d-euros-ce7e5bdfd18ef321)
+- IWB.IT  Italian Wine Brands S.p.A. Annual Income Statement - WSJIWB.IT  Italian Wine Brands S.p.A. Financial Statements  : Italian Wine Brands S.p.A. annual income statement. View IWB.IT financial statements in full, including balance sheets and ratios. Italian Wine Brands S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IW (https://www.wsj.com/market-data/quotes/IT/XMIL/IWB/financials/annual/income-statement)
 - IWB.IT  Italian Wine Brands S.p.A. Financial Statements - WSJ : Italian Wine Brands S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IWB.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/IWB/financials)

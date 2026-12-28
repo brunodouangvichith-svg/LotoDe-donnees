@@ -1,6 +1,6 @@
 # Origin Enterprises plc (OIZ.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,14 +67,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- 6 Best Origin Enterprises Plc Alternatives & Competitors ... : Looking for companies like Origin Enterprises Plc? Compare 6 alternatives and competitors — including funding stage, team size, and growth signals. Competitive intelligence for prospect research and deal sourcing. (https://bouncewatch.com/alternatives/origin-enterprises-plc)
-- Investors - Origin Enterprises Plc : Investors Origin Enterprises is a leading international group focused on improving how land is managed – providing advice, products, and supporting services across the agriculture, sports & recreation, urban & infrastructure development, and environm (https://originenterprises.com/investors/)
-- Origin Enterprises plc, OIZ:ISE profile - FT.com : 2 days ago · Origin Enterprises plc (OIZ:ISE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OIZ:ISE)
-- Origin Enterprises PLC - Company Profile and SWOT Analysis : Origin Enterprises PLC (Origin) is a provider of value -added services, technologies and inputs that support food production systems for primary food producers. It provides technically led solutions, products, and services across the agriculture, spo (https://www.researchandmarkets.com/reports/5527519/origin-enterprises-plc-company-profile-and)
+- Origin Enterprises plc, OIZ:ISE profile - FT.com : 4 days ago · Origin Enterprises plc (OIZ:ISE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=OIZ:ISE)
+- Results, Reports & Presentations - Origin Enterprises Plc : Origin Enterprises Plc's results centre includes our results, reports, webcasts and presentations from 2007 to the present day. (https://originenterprises.com/investors/results/)
+- Origin Enterprises Competitive Landscape and Rival Strategy : Sep 2, 2026 · Explore how Origin Enterprises competes in agronomy, which rivals pressure it most, and where its strengths and vulnerabilities lie across key regions. (https://bcgmatrixtemplate.com/blogs/company-competition/originenterprises)
+- Origin Enterprises plc (ORENF) Stock Price, News, Quote ... : Find the latest Origin Enterprises plc (ORENF) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ORENF/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
-- Results, Reports & Presentations - Origin Enterprises Plc : Origin Enterprises Plc's results centre includes our results, reports, webcasts and presentations from 2007 to the present day. (https://originenterprises.com/investors/results/)
-- Origin Enterprises plc 2025 Annual Report : Oct 24, 2025 · 24 October 2025 Reports, Presentations, & Events Read more PreviousQ1 FY26 Trading Update NextOrigin Enterprises plc 2025 Sustainability Report (https://originenterprises.com/origin-enterprises-plc-2025-annual-report/)
-- Compte rendu d’appel de résultats : Origin Enterprises publie ... : Sep 22, 2026 · Le résultat apparaît stable plutôt que surprenant. Une croissance du chiffre d’affaires de 2,3% et une croissance du bénéfice opérationnel de 2,9% sont modestes, mais elles sont notables... (https://fr.investing.com/news/transcripts/compte-rendu-dappel-de-resultats--origin-enterprises-publie-des-resultats-t4-2026-resilients-93CH-3603971)
-- Origin Enterprises Plc 2025 filings — annual reports ... : May 11, 2026 · All 80 regulatory filings released by Origin Enterprises Plc in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/origin-enterprises-plc/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

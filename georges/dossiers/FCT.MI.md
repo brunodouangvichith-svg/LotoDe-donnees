@@ -1,6 +1,6 @@
 # Fincantieri S.p.A. (FCT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 24,451
 - Devise : EUR
-- Capitalisation : 5,440,202,752
-- PER (12 mois) : 27.103775
-- PER (prévu) : 18.612816
-- Cours / valeur comptable : 3.1865573
+- Capitalisation : 5,464,819,200
+- PER (12 mois) : 27.226418
+- PER (prévu) : 18.697039
+- Cours / valeur comptable : 3.2009761
 - Marge nette : 2.2%
 - Marge opérationnelle : 4.4%
 - ROE : 14.9%
@@ -76,8 +76,11 @@ Prochaine publication de résultats : 2027-03-22
 - Fincantieri — Wikipédia : Fincantieri S.p.A. est un groupe industriel italien spécialisé dans la construction navale dont le siège est situé à Trieste. La société est présente dans les secteurs de la construction navale de haute technologie, des navires de croisière aux navir (https://fr.wikipedia.org/wiki/Fincantieri)
 - Analyse Fincantieri de la part de marché pour novembre 2026 : Voir les performances de Fincantieri en novembre 2026, analyser l'état des actions et la situation financière de Fincantieri, découvrir les principaux concurrents de Fincantieri, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fincantieri.com/)
 - Top Fincantieri Competitors and Alternatives  Craft.co : Fincantieri's main competitors include SUMEC, HD Hyundai Heavy Industries, General Dynamics, Everllence and Naval Group. Compare Fincantieri to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/fincantieri/competitors)
-- Fincantieri SpA (1F80) Publicly Disclosed Competitors ... - ADVFN : Fincantieri SpA (1F80) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/TG/1F80/competitors)
+- Fincantieri SpA (1F80) Comparaison des Concurrents Déclarés ... : Fincantieri SpA (1F80) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/1F80/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Fincantieri  Financial Statements and Presentations : Apr 8, 2026 · Financial Statements & Presentations: Archive of Fincantieri's reports. Access quarterly results, half-year reports, and investor presentations. (https://www.fincantieri.com/en/investor-relations/data-documents-and-financial-highlights/financial-statements-and-presentations)
+- Fincantieri  Data, documents and Financial highlights : Download Fincantieri's financial statements, presentations, and earnings results. (https://www.fincantieri.com/en/investor-relations/data-documents-and-financial-highlights)
+- Fincantieri SpA (FCT.MI) Annual Report, Segments & Filings : 1 day ago · Fincantieri SpA (FCT.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/fct-mi/annual-report/)
+- Fincantieri Annual Report 2025 : Apr 20, 2026 · We are proud to share with you our extraordinary achievements in 2025. These reflect Fincantieri's ability to seize the opportunities offered by rapidly expanding market demand. At the same time, we have maintained financial stability  (https://financialfilings.com/filings/fincantieri/annual-report/2026/34692793/)

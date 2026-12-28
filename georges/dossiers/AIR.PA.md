@@ -1,6 +1,6 @@
 # Airbus SE (AIR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 171,027
 - Devise : EUR
-- Capitalisation : 165,877,481,472
-- PER (12 mois) : 26.948717
-- PER (prévu) : 24.753437
-- Cours / valeur comptable : 6.2029686
+- Capitalisation : 165,759,107,072
+- PER (12 mois) : 26.929487
+- PER (prévu) : 24.735773
+- Cours / valeur comptable : 6.198542
 - Marge nette : 8.0%
 - Marge opérationnelle : 8.8%
 - ROE : 23.5%
@@ -68,22 +68,19 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · MarketBeat · Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits
 - 2026-12-26 · Simply Wall St. · Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch
 - 2026-12-23 · Simply Wall St. · Airbus (ENXTPA:AIR) Has The Market Looking Closer, But What Is Behind It?
 - 2026-12-22 · WSJ · How JetBlue’s $3.8B Bet on Spirit Airlines Backfired
 - 2026-12-22 · Zacks · UAL Debuts New Coastliner Aircraft to Elevate Transcontinental Travel
-- 2026-12-21 · Investing.com · Jefferies sees growing opportunities in defense space as Europe advances satellite
 
 ## Recherche web : secteur et parts de marché
 
-- Airbus SE: Business Model, SWOT Analysis, and Competitors 2026 - PitchGrade : October 7, 2025 - Airbus SE competes in the Aerospace & Defense sector against companies including Honeywell (HON), Caterpillar (CAT), 3M (MMM). 
-- Airbus SE Competitive Landscape: 3 Rivals, 2025 Outlook – Pestel-analysis.com : September 9, 2026 - Airbus SE led 2024 deliveries, held 8,600+ backlog, and faces Boeing, COMAC, and Embraer as 2025 supply chains and SAF rules reshape demand. 
-- Airbus in the Evtol Aircraft Market:Company Profile & Analysis : November 23, 2026 - Airbus SE, together with its subsidiaries, engages in the design, manufacture, and delivery of aeronautics and aerospace products… 
-- Airbus SE : Comparaison Sectorielle de la Valorisation (Fabrication d'avions commerciaux) : Comparaison sectorielle Airbus SE Fabrication d'avions commerciaux (Valeurs industrielles) - Performances sectorielles AIR:BME 
+- Concurrence entre Airbus et Boeing — Wikipédia : La concurrence entre Airbus et Boeing est décrite comme un duopole dans le marché des avions de ligne de grande taille depuis les années 1990. Ce duopole est la suite d'une série de fusions de l'industrie aéronautique mondiale entre les années 1970 e (https://fr.wikipedia.org/wiki/Concurrence_entre_Airbus_et_Boeing)
+- Airbus (société) — Wikipédia : Il regroupe de nombreuses entreprises internationales avec des lieux de production situés essentiellement en France, en Allemagne, en Espagne et au Royaume-Uni. Ses filiales les plus notoires sont Airbus Commercial Aircraft, Airbus Defence and Space  (https://fr.wikipedia.org/wiki/Airbus_(société))
+- Competition between Airbus and Boeing - Wikipedia : A Lufthansa Airbus A380 and Boeing 747-8 at Frankfurt Airport in 2015 The competition between Airbus and Boeing has been characterized as a duopoly 1 in the large jet airliner market since the 1990s. 2 The duopoly resulted from a series of mergers wi (https://en.wikipedia.org/wiki/Competition_between_Airbus_and_Boeing)
+- Airbus SE : Comparaison sectorielle par Notation ... : Sep 29, 2026 · Comparaison sectorielle Airbus SE Fabrication d'avions commerciaux (Valeurs industrielles) - Performances sectorielles AIR:EPA (https://www.zonebourse.com/cours/action/AIRBUS-SE-4637/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- 19/02/2026: Résultats 2025 Airbus - UNSA AIRBUS : February 26, 2026 - Chiffre d’affaires : 73,4 milliards d’euros (+6 % par rapport à 2024). 
-- Airbus SE: Agenda Calendrier Financier et Publications de Résultats  AIR  NL0000235190  Zonebourse : Airbus SE: Agenda, historique des publications de résultats et attentes des analystes pour la société Airbus SE  Euronext Paris 
-- Airbus : Le chiffre d’affaires consolidé progresse de 11 % en glissement annuel à 65,4 milliards 
-- Airbus plombé par ses perspectives malgré une année record en 2025  Zonebourse : February 19, 2026 - De son côté, le chiffre d'affaires consolidé s'établit à 73,4 milliards d'euros, en hausse de 6% par rapport à 2024, dont 14,2… 
+- recherche indisponible (No results found.)

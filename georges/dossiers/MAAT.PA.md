@@ -1,6 +1,6 @@
 # MaaT Pharma SA (MAAT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 60
 - Devise : EUR
-- Capitalisation : 10,918,166
-- PER (prévu) : -0.5979381
-- Cours / valeur comptable : -0.6736353
+- Capitalisation : 10,842,868
+- PER (prévu) : -0.5932823
+- Cours / valeur comptable : -0.66898954
 - Marge nette : 0.0%
 - Marge opérationnelle : -1070.0%
 - Liquidité générale : 1.362
@@ -62,14 +62,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- MAAT PHARMA SA (MATPF) Stock Competitors & Similar Stocks ... : MAAT PHARMA SA (MATPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/MATPF/peers/comparison)
-- MAAT PHARMA Cours Action MAAT, Cotation Bourse ... - Boursorama : Un analyste de Stifel a annoncé le maintien de sa notation pour Maat Pharma (EPA: MAAT) à ’conserver’ avec une cible de 0,70€ contre une cible précédente de 3,00€. (https://www.boursorama.com/cours/1rPMAAT/)
-- Maat Pharma : secteur d’activité, comparables et performances ...MaaT Pharma, the leading microbiome company in oncology : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MAATp)
-- MaaT Pharma, the leading microbiome company in oncology : Nov 16, 2026 · La mission de MaaT Pharma est de restaurer la fonction du microbiote afin de traiter des maladies potentiellement mortelles. We are a late stage microbiome company aiming to improve survival in cancer. (https://www.maatpharma.com/)
+- Maat Pharma SA (MAAT) Peers & Similar Stocks Comparison  ADVFN : Maat Pharma SA (MAAT) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/MAAT/peers-comparison)
+- Maat Pharma SA, MAAT:PAR profile - FT.com - Financial Times : 14 hours ago · Maat Pharma SA is a France-based company, which is engaged into research and development in biotechnology sector. The Company specializes in the microbiome therapy that is aimed to treatment of Gut Microbiota alteration (Dysbiosis) usi (https://markets.ft.com/data/equities/tearsheet/profile?s=MAAT:PAR)
+- Maat Pharma : secteur d’activité, comparables et performances ...MaaT Pharma (EPA:MAAT) Stock Price, Chart & NewsInvesto : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/MAATp)
+- MaaT Pharma (EPA:MAAT) Stock Price, Chart & NewsInvestors - MaaT PharmaMaaT Pharma, the leading microbiome company in on : 1 hour ago · Get the latest MaaT Pharma SA (EPA:MAAT) stock price quote with financials, statistics, dividends, charts, historical data and more. Nov 8, 2021 · Using its proprietary pooling and co-cultivation technologies, MaaT Pharma develops high d (https://stockanalysis.com/quote/epa/MAAT/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats MAAT Pharma : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de MAAT Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/maat-pharma-FR0012634822-comptes.html)
 - MaaT Pharma annonce ses résultats annuels pour : Chiffre d’affaires EAP 2025 : 4,4 M€, en hausse de 38 % par rapport à 2024, représentant le CA le plus élevé jusqu’à présent généré par le programme EAP. (https://www.maatpharma.com/wp-content/uploads/2026/03/260331_CP_MaaTPharma_ResultatsAnnuels2025-VF-3.pdf)
+- Comptes et résultats MAAT Pharma : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de MAAT Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/maat-pharma-FR0012634822-comptes.html)
 - Maat Pharma : Nous avons pris connaissance du processus mis en place par votre société pour identifier si elle a un engagement pour des livraisons futures en vertu des accords, et pour déterminer le chiffre d’affaires correspondant. (https://www.maatpharma.com/wp-content/uploads/2026/05/2512-Maat-Pharma-Rapport-comptes-annuels-FR-signed.pdf)
-- MaaT Pharma SA publie ses résultats annuels pour l'exercice ... : Mar 31, 2026 · MaaT Pharma SA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a fait état d'un chiffre d'affaires... (https://www.zonebourse.com/actualite-bourse/maat-pharma-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51ddde8df720)
+- MAAT PHARMA - lesechos-comfi.lesechos.fr : Mar 31, 2026 · MaaT Pharma annonce ses résultats annuels pour l'année 2025 et fait le point sur ses activités. Avancées MaaT013, pipeline MaaT033 et MaaT034, accord de financement, trésorerie et... (https://lesechos-comfi.lesechos.fr/press-release/maat-pharma-epa-informations-privilegiees-information-sur-chiffre-daffaires-annuel-oVQl4fZQJCG)

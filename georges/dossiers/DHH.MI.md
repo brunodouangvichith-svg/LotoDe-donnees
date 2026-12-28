@@ -1,6 +1,6 @@
 # Dominion Hosting Holding S.p.A. (DHH.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 211
 - Devise : EUR
-- Capitalisation : 125,580,240
-- PER (12 mois) : 27.108435
-- PER (prévu) : 23.722416
-- Cours / valeur comptable : 2.958191
+- Capitalisation : 125,022,104
+- PER (12 mois) : 26.987951
+- PER (prévu) : 23.616983
+- Cours / valeur comptable : 2.9450433
 - Marge nette : 8.9%
 - Marge opérationnelle : 16.2%
 - ROE : 10.5%
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur Dominion Hosting Holding S.p.A. - Zonebourse.com : Sep 18, 2026 · Comparaison sectorielle Dominion Hosting Holding S.p.A. Services de traitements de données (Valeurs industrielles) - Performances sectorielles DHH:BIT (https://www.zonebourse.com/cours/action/DOMINION-HOSTING-HOLDING--30353178/secteur/)
-- Dominion Hosting Holding S.p.A.Dominion Hosting Holding SpA (DHH.MI)  Stock Price & Latest ...Dominion Hosting Holding S : The data used in our company analysis is from S&P Global Market Intelligence LLC. The following data is used in our analysis model to generate this report. Data is normalised which can introduce a delay from the source being available. *example for U (https://simplywall.st/stocks/it/software/bit-dhh/dominion-hosting-holding-shares)
-- Dominion Hosting Holding SpA (BIT:DHH) Market Cap : Nov 26, 2026 · We've identified the following companies as similar to Dominion Hosting Holding SpA because they operate in a related industry or sector. (https://www.investing.com/pro/BIT:DHH/explorer/marketcap)
-- Dominion Hosting Holding (BIT:DHH) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Dominion Hosting Holding S.p.A. (BIT:DHH) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/DHH/revenue/)
+- Dominion Hosting Holding S.p.A. Company Profile & Data: stocks, market cap, financials, digital and more : Company Profile of Dominion Hosting Holding S.p.A. with information on the company's activities, financials, digital presence, market capitalization, stocks and… 
+- Dominion Hosting Holding S.p.A.: Actionnaires Dirigeants et Profil Société  DHH  IT0005203622  Zonebourse Suisse : DHH SpA, anciennement connue sous le nom de Dominion Hosting Holding SpA, est une entreprise italienne active dans le secteur de la technologie. 
+- Dominion Hosting Holding Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Key People, Su : Company Summary: Sectors: - Technology · cloud services(SaaS) · consumer software · web hosting 
+- Dominion Hosting Holding (BIT:DHH) - Stock Analysis - Simply Wall St : June 1, 2026 - Research Dominion Hosting Holding's (BIT:DHH) fundamentals, past performance, valuation, dividends and more. 
 
 ## Recherche web : résultats et perspectives
 
-- Dominion Hosting Holding (DHH) 2026 filings — annual reports ... : All 73 regulatory filings released by Dominion Hosting Holding (DHH) in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/dominion-hosting-holding-dhh/2026/)
-- Dominion Hosting Holding (DHH) 2025 filings — annual reports ... : All 93 regulatory filings released by Dominion Hosting Holding (DHH) in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/dominion-hosting-holding-dhh/2025/)
-- Dominion Hosting Holding (BIT:DHH) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Dominion Hosting Holding S.p.A. (BIT:DHH) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/DHH/revenue/)
-- Dominion Hosting Holding S.p.A. (DHH.MI) Income Statement ... : Get the detailed quarterly/annual income statement for Dominion Hosting Holding S.p.A. (DHH.MI). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/DHH.MI/financials/?fr=sycsrp_catchall)
+- Dominion Hosting Holding SpA (DHH) Compte de résultats : Vous trouverez sur cette page les comptes de résultats (bilan/résultat net) de Dominion Hosting Holding SpA, présentant les performances financières de l'entreprise pour ses activités... (https://fr.investing.com/equities/dominion-hosting-holding-spa-income-statement)
+- Dominion Hosting Holding (BIT:DHH) Income Statement : Detailed annual and quarterly income statement for Dominion Hosting Holding (BIT:DHH). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/bit/DHH/financials/income-statement/)
+- Dominion Hosting Holding SpA (DHH) : This page provides a brief financial summary of Dominion Hosting Holding SpA as well as the most significant critical numbers from each of its financial reports. (https://ca.investing.com/equities/dominion-hosting-holding-spa-financial-summary)
+- Dominion Hosting Holding SpA (DHH) - Investing.com : This summary highlights critical numbers from key financial reports, including the Dominion Hosting Holding annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/dominion-hosting-holding-spa-financial-summary)

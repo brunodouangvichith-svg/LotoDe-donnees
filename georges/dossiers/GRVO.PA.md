@@ -1,6 +1,6 @@
 # Graines Voltz S.A. (GRVO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 561
 - Devise : EUR
-- Capitalisation : 18,281,274
-- PER (12 mois) : 16.466667
-- PER (prévu) : 3.158568
-- Cours / valeur comptable : 0.26021367
+- Capitalisation : 18,577,326
+- PER (12 mois) : 16.733334
+- PER (prévu) : 3.2097187
+- Cours / valeur comptable : 0.26442766
 - Marge nette : 0.8%
 - Marge opérationnelle : 1.3%
 - ROE : 1.6%
@@ -63,19 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Graines Voltz Alternatives, Competitors - CB Insights : Graines Voltz 's top competitors include Vilmorin & Cie, Semillas Batlle, and Sakata Seed. Vilmorin & Cie operates as an agricultural company specializing in the creation, production, and commercialization of vegetable and field-crop seeds. The compa (https://www.cbinsights.com/company/graines-voltz/alternatives-competitors)
+- Concurrents de voltz-maraichage.com - Top sites comme voltz ... : La Bonne Graine est le spécialiste sur Internet de la vente de graines potagères et de bulbes de qualité au meilleur prix. D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de voltz-maraichage.com en juin 2026 e (https://www.similarweb.com/fr/website/voltz-maraichage.com/competitors/)
+- Les marques concurrente de GRAINES VOLTZ : La marque GRAINES VOLTZ, fondée en 2009 (France), a 4 marques sœurs et 598 marques concurrentes. GRAINES VOLTZ est une marque de la société Graines VOLTZ, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-graines-voltz-10103791200-fr0000065971/marques-concurrentes/)
+- Concurrents de GRAINES VOLTZ - FranceNature : Concurrents potentiels de GRAINES VOLTZ Découvrez les entreprises qui peuvent aussi proposer des prestations de Graines biologiques à germer, similaires à GRAINES VOLTZ. Bien que cette liste soit la plus précise possible au vu des informations dont n (https://www.francenature.fr/entreprise/graines-voltz--colmar-1000113156/concurrents)
 
 ## Recherche web : résultats et perspectives
 
+- Résultats annuels 2023/2024 - graines-voltz.com : Ce document ne contient aucune prévision de résultats chiffrée. La société ne prend aucun engagement ni ne donne aucune garantie sur la réalisation de ses objectifs ni de l'ambition qu'elle peut être amenée à exprimer dans le cadre de ses business pl (https://www.graines-voltz.com/wp-content/uploads/formidable/2/GRV25.01.30-FY_Presentation-vDEF.pdf)
 - Publications - Graines-Voltz : 31Jan 2022 Presentation Annual Results 2020/2021 15Dec 2021 Presentation of the group Graines Voltz (https://www.graines-voltz.com/en/finance/publications/)
-- Toutes les publications financières de VOLTZ - Graines-Voltz : Feb 6, 2026 · 12Juin 2026 Fin du contrat de liquidité conclu avec Gilbert Dupont 30Jan 2026 Mise à disposition du rapport financier annuel 2025 Groupe Graines Voltz (https://www.graines-voltz.com/finance/publications/)
 - Comptes et résultats Graines Voltz : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Graines Voltz : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/graines-voltz-FR0000065971-comptes.html)
-- Chiffre d'affaires et résultat Graines Voltz, comptes ... : Consultez les comptes détaillés de la société Graines Voltz. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/graines-voltz-FR0000065971,FR.html)
+- Graines Voltz S.A. 2026 filings: annual reports & disclosures : All 13 regulatory filings released by Graines Voltz S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/graines-voltz-sa/2026/)

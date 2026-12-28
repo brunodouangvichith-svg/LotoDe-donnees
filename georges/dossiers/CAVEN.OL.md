@@ -1,6 +1,6 @@
 # Cavendish Hydrogen ASA (CAVEN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 88
 - Devise : NOK
-- Capitalisation : 135,093,872
-- PER (prévu) : -1.1833218
-- Cours / valeur comptable : 0.31677973
+- Capitalisation : 138,648,976
+- PER (prévu) : -1.2144619
+- Cours / valeur comptable : 0.32511604
 - Marge nette : -167.9%
 - Marge opérationnelle : -140.9%
 - ROE : -41.7%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Cavendish Hydrogen ASA (CANVF) Stock Competitors & Similar ...Compare Cavendish Hydrogen ASA (CAVEN) vs. CompetitorsCave : Cavendish Hydrogen ASA (CANVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find Cavendish Hydrogen ASA Stock competitors. Compare other Stocks that are sim (https://seekingalpha.com/symbol/CANVF/peers/comparison)
-- Compare Cavendish Hydrogen ASA (CAVEN) vs. Competitors : Find Cavendish Hydrogen ASA Stock competitors. Compare other Stocks that are similar to CAVEN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:caven/similar-stocks)
+- Cavendish Hydrogen ASA (CANVF) Stock Competitors & Similar ...Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburan : Cavendish Hydrogen ASA (CANVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - P (https://seekingalpha.com/symbol/CANVF/peers/comparison)
+- Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburant ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles ZB_171638411: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-consensus/)
 - Cavendish Hydrogen ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Cavendish Hydrogen ASA Carburant hydrogène (Energie) - Performances sectorielles ZB_171638411: (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-notations/)
-- Cavendish Hydrogen ASA : Comparaison Sectorielle (Carburant ... : 27/08 Cavendish Hydrogen ASA publie ses résultats pour le deuxième trimestre et le premier semestre clos le 30 juin 2026 CI ... (https://www.zonebourse.com/cours/action/CAVENDISH-HYDROGEN-ASA-171638411/secteur-consensus/)
+- Cavendish Hydrogen ASA Research & Ratings  CAVEN  Barron's : 5 days ago · Cavendish Hydrogen ASA research and ratings by Barron's. View CAVEN revenue estimates and earnings estimates, as well as in-depth analyst breakdowns. (https://www.barrons.com/market-data/stocks/caven/research-ratings?countrycode=no)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Cavendish Hydrogen ASA -Annual Report 2025 - Annual report ... : Apr 28, 2026 · Cavendish Hydrogen ASA (Cavendish Hydrogen or the company) is a leading hydrogen fueling company that specializes in the development, production, sales, installation, commissioning and service of equipment for fueling hydrogen to on-ro (https://financialfilings.com/filings/cavendish-hydrogene/annual-report/2026/38032401/)
+- 2025 - cavendishh2.com : We reached record levels of hydrogen dispensed, driven both by increased real‐world usage and the strong availability and performance of our stations. These results demonstrate the maturity of our technology, and pave the way for continued commercial (https://cavendishh2.com/wp-content/uploads/2026/05/cavendish-hydrogen-asa-annual-report-2025.pdf)
+- Cavendish Hydrogen ASA Investor Relations — Annual Reports ... : Cavendish Hydrogen ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/cavendish-hydrogene/)
+- Cavendish Hydrogen ASA : Cavendish Hydrogen ASA (Cavendish Hydrogen) is a leading hydrogen fueling company that specializes in the development, production, sales, installation, commissioning and service of equipment for fueling hydrogen to onroad vehicles. (https://cavendishh2.com/wp-content/uploads/2026/11/Cavendish-Hydrogen-ASA-Q3-2026-Report.pdf)

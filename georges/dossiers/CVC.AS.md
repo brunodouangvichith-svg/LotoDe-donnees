@@ -1,6 +1,6 @@
 # CVC Capital Partners plc (CVC.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 1,587
 - Devise : EUR
-- Capitalisation : 15,880,381,440
-- PER (12 mois) : 18.935066
-- PER (prévu) : 16.007729
-- Cours / valeur comptable : 9.739479
+- Capitalisation : 15,956,624,384
+- PER (12 mois) : 19.025974
+- PER (prévu) : 16.084583
+- Cours / valeur comptable : 9.786239
 - Marge nette : 48.2%
 - Marge opérationnelle : 51.2%
 - ROE : 51.1%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-03-09
 
 ## Recherche web : secteur et parts de marché
 
-- CVC Capital Partners - Wikipedia : CVC Capital Partners plc is a Jersey -based private equity and investment advisory firm with approximately €205 billion of assets under management 3 and approximately €157 billion in secured commitments since inception across American, European, and  (https://en.wikipedia.org/wiki/CVC_Capital_Partners)
-- CVC Capital Partners — Wikipédia : CVC Capital Partners Ltd. est l’un des dix plus grands fonds de capital-investissement au monde 3. L’entreprise compte aujourd'hui un réseau de dix-huit bureaux dans toute l’ Europe, aux États-Unis et en Asie. (https://fr.wikipedia.org/wiki/CVC_Capital_Partners)
-- CVC Capital Partners Plc (CVC) Comparaison des Concurrents ... : CVC Capital Partners Plc (CVC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/cvc-capital-partners-CVC/concurrents)
-- CVC Capital Partners Plc (CVC) Publicly Disclosed ... - ADVFN : CVC Capital Partners Plc (CVC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/CVC/competitors)
+- CVC Capital Partners plc : Comparaison sectorielle par Notation Surperformance© : Comparaison sectorielle CVC Capital Partners plc Capital investissement (Services Financiers) - Performances sectorielles CVC:AMS 
+- Our Portfolio  CVC : Formed through the combination of CVC-backed Tipico with Betclic and Admiral, Banijay Gaming brings together complementary brands, proprietary… 
+- CVC Capital Partners plc : Sector performance - Private Equity : Oct. 29 · CVC says next buyout fund might surpass latest, assets jump one-fourth · RE 
+- CVC Capital Partners PLC (CVC) Chiffre d'affaires - Investing.com : Nom: The Blackstone Group LP; Ticker: DB:BBN1; Chiffre d'affaires: 12,098 B · Le chiffre d'affaires de CVC Capital pour les douze derniers mois est de… 
 
 ## Recherche web : résultats et perspectives
 
+- Annual Report & Accounts 2025  CVC : Comparative figures for the year ended 31 December 2025 include pro forma adjustments to reflect the results of the Group as if the Pre-IPO Reorganisation and acquisition of CVC DIF occurred at the start of the comparative period. (https://www.cvc.com/shareholders/annual-report-2025/)
 - Reports and Presentations - CVC : Jun 17, 2026 · CVC Private Equity Deep Dive Download Presentation 3mb PDF Replay Webcast 29/10/26 (https://www.cvc.com/shareholders/reports-and-presentations/)
-- CVC_Annual Report_FY25 : CVC plans to continue investing in its fundraising capabilities, driving diversified sources of capital from Institutional investors and increasingly from Private Wealth and Insurance clients. (https://www.cvc.com/media/odrlaa1z/cvc-annual-report-and-accounts-2025.pdf)
-- CVCCF  CVC Capital Partners PLC Financial Statements - WSJ : CVC Capital Partners PLC balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View CVCCF financial statements in full. (https://www.wsj.com/market-data/quotes/CVCCF/financials)
 - CVC.NL  CVC Capital Partners PLC Annual Income Statement - WSJ : CVC Capital Partners PLC annual income statement. View CVC.NL financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NL/XAMS/CVC/financials/annual/income-statement)
+- AS:CVC Financials  CVC Capital Partners PLC - Investing.com : Find the CVC Capital Partners financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports,... (https://www.investing.com/equities/cvc-holdings-financial-summary)

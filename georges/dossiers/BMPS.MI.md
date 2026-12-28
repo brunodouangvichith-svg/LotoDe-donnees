@@ -1,6 +1,6 @@
 # Banca Monte dei Paschi di Siena S.p.A. (BMPS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 21,769
 - Devise : EUR
-- Capitalisation : 33,556,289,536
-- PER (12 mois) : 11.155555
-- PER (prévu) : 12.169294
-- Cours / valeur comptable : 1.2510195
+- Capitalisation : 33,519,828,992
+- PER (12 mois) : 11.143434
+- PER (prévu) : 12.156072
+- Cours / valeur comptable : 1.2496601
 - Marge nette : 71.9%
 - Marge opérationnelle : 45.6%
 - ROE : 7.4%
@@ -66,13 +66,13 @@ Prochaine publication de résultats : 2027-02-09
 ## Recherche web : secteur et parts de marché
 
 - Banca Monte Dei Paschi Di Siena Spa (BMPS) Comparaison des ... : Sep 17, 2026 · Banca Monte Dei Paschi Di Siena Spa (BMPS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/BMPS/concurrents)
-- Banca Monte dei Paschi di Siena S.p.A. : Comparaison ... : Comparaison sectorielle Banca Monte dei Paschi di Siena S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BMPS:BIT (https://www.zonebourse.com/cours/action/BANCA-MONTE-DEI-PASCHI-DI-32053194/secteur-notations/)
 - Banca Monte dei Paschi di Siena S.p.A. : Comparaison ... : Comparaison sectorielle Banca Monte dei Paschi di Siena S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BMPS:VIE (https://www.zonebourse.com/cours/action/BANCA-MONTE-DEI-PASCHI-DI-205826061/secteur-consensus/)
-- Banca Monte dei Paschi di Siena SpA (BIT:BMPS) Market Cap : Dec 19, 2026 · Banca Monte dei Paschi di Siena SpA (BIT:BMPS) Market Cap as of today is 32.578 B. Compare the current Market Cap against historical performance and benchmark the BMPS Market Cap against competitors. (https://www.investing.com/pro/BIT:BMPS/explorer/marketcap)
+- Banca Monte dei Paschi di Siena SpA (BIT:BMPS) Market Cap : Dec 19, 2026 · We've identified the following companies as similar to Banca Monte dei Paschi di Siena SpA because they operate in a related industry or sector. (https://www.investing.com/pro/BIT:BMPS/explorer/marketcap)
+- Banca Monte dei Paschi di Siena S.p.A. : Comparaison ... : Comparaison sectorielle Banca Monte dei Paschi di Siena S.p.A. Banques - Autres (Services Financiers) - Performances sectorielles BMPS:BIT (https://www.zonebourse.com/cours/action/BANCA-MONTE-DEI-PASCHI-DI-32053194/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial results - Banca MPS – ENG : Financial calendar Analyst coverage Pillar III Reports Voluntary Public Exchange Offer on Banca Generali Spa Voluntary Public Exchange Offer on Banco BPM Spa Business Plans & Capital Increases BMPS UK Pension Fund Issuance programmes & prospectuses M (https://www.gruppomps.it/en/investor-relations/financial-results/financial-results.html)
-- Risultati Finanziari - Banca Monte dei Paschi di Siena (MPS) : Risultati finanziari di Banca Monte dei Paschi di Siena - MPS - organizzati per anno di esercizio. (https://www.gruppomps.it/investor-relations/risultati-finanziari/risultati-finanziari.html)
-- Banca Monte dei Paschi di Siena SpA (BMPS) - Investing.com : Get the latest Monte dei Paschi earnings report, revenues and EPS as well as upcoming BMPS earnings dates. (https://www.investing.com/equities/b-m.-pashi-siena-earnings)
-- Banca Monte dei Paschi di Siena S.p.A.: Financial Data ... : 3 days ago · Banca Monte dei Paschi di Siena S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Banca Monte dei Paschi di Siena S.p.A. Stock  BMPS  IT0005508921 (https://www.marketscreener.com/quote/stock/BANCA-MONTE-DEI-PASCHI-DI-32053194/finances/)
+- Annual Report as at 31 december 2024 - Banca Monte dei Paschi ... : Banca Monte dei Paschi di Siena operates in the different segments of banking and finance, from traditional banking including leasing and factoring products, to special purpose loans, assets under management, bancassurance and investment banking. (https://www.gruppomps.it/static/upload/ann/annual-report_31-12-2024.pdf)
+- Banca Monte dei Paschi di Siena : chiffre d'affaires ... : Chiffre d'affaires, bénéfice net et comptes de Banca Monte dei Paschi di Siena (BMPS) de 2016 à 2025 : compte de résultat, bilan et flux de trésorerie, annuels et trimestriels. (https://tickerlandia.com/fr/actions/banca-monte-dei-paschi-di-siena-bmps/finances)
+- Banca Monte dei Paschi di Siena SpA (BMPS) - Investing.com : On this page, you can find detailed information about Monte dei Paschi earnings and financial performance, including the latest Monte dei Paschi earnings report, Monte dei Paschi... (https://www.investing.com/equities/b-m.-pashi-siena-earnings)

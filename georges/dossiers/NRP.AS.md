@@ -1,6 +1,6 @@
 # NEPI Rockcastle N.V. (NRP.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 676
 - Devise : EUR
-- Capitalisation : 5,623,027,712
-- PER (12 mois) : 10.89041
-- PER (prévu) : 11.521739
-- Cours / valeur comptable : 1.1064718
+- Capitalisation : 5,531,786,240
+- PER (12 mois) : 10.713698
+- PER (prévu) : 11.334783
+- Cours / valeur comptable : 1.0885178
 - Marge nette : 54.5%
 - Marge opérationnelle : 61.6%
 - ROE : 10.3%
@@ -71,8 +71,14 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- NEPI Rockcastle NV (NRP) Comparaison des Concurrents Déclarés ... : NEPI Rockcastle NV (NRP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nepi-rockcastle-nv-NRP/concurrents)
+- NEPI Rockcastle NV (NRP) Publicly Disclosed Competitors ... : NEPI Rockcastle NV (NRP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NRP/competitors)
+- NEPI Rockcastle N.V. : Comparaison Sectorielle (Autre ... : Comparaison sectorielle NEPI Rockcastle N.V. Autre développement et opérations immobilières (Immobilier) - Performances sectorielles NRP:AMS (https://www.zonebourse.com/cours/action/NEPI-ROCKCASTLE-N-V-36846974/secteur-consensus/)
+- NEPI Rockcastle N.V. : Comparaison Sectorielle de la ... : Comparaison sectorielle NEPI Rockcastle N.V. Autre développement et opérations immobilières (Immobilier) - Performances sectorielles NRP:AMS (https://www.zonebourse.com/cours/action/NEPI-ROCKCASTLE-N-V-36846974/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Information – NEPI Rockcastle : Business update – Q3 2018 Unaudited Condensed Consolidated Financial Results for the Six Months Ended 30 June 2018 2017 Condensed Consolidated Financial Results for the Year Ended 31 December 2017 Unaudited Condensed Consolidated Financial Results fo (https://nepirockcastle.com/investors/financial-information/)
+- 2025 - nepirockcastle.com : NEPI Rockcastle delivered another year of excellent performance in 2025. Distributable earnings per share increased to an all-time high, in line with revised guidance and demonstrating the resilience of our business model in what proved to be a year  (https://nepirockcastle.com/wp-content/uploads/2026/03/NEPI_Rockcastle_Annual_Report_2025.pdf)
+- NEPI Rockcastle N.V. Annual Report 2025 (Mar 18, 2026) : Mar 18, 2026 · This document is the PDF/printed version of the 2025 Annual Report of NEPI Rockcastle N.V. and has been prepared for ease of use. (https://financialfilings.com/filings/nepi-rockcastle-nv/annual-report/2026/32977586/)
+- NEPI Rockcastle : comptes, chiffre d'affaires, résultat net ... : 4 days ago · Retrouvez les comptes consolidés IFRS de NEPI Rockcastle : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/nepi-rockcastle-NL0015000RT3-comptes.html)

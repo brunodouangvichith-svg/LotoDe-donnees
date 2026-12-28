@@ -1,6 +1,6 @@
 # Class Editori Spa (CLE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 340
 - Devise : EUR
-- Capitalisation : 37,116,720
-- Cours / valeur comptable : 10.454546
+- Capitalisation : 38,246,360
+- Cours / valeur comptable : 10.772727
 - Marge nette : -2.9%
 - Marge opérationnelle : 2.5%
 - Rendement du dividende (%) : 0.0
@@ -67,14 +67,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Class Editori Spa (BIT:CLE) Market Cap & Net Worth : 3 days ago · Class Editori Spa has a market cap or net worth of €37.12 million as of December 24, 2026. It is the 31,249th most valuable company in the world and the 233rd biggest in Italy. (https://stockanalysis.com/quote/bit/CLE/market-cap/)
-- Investor Relation: Quote - Class EditoriClass Editori Spa (CLE.MI) Stock Price, News, Quote & History ...Class Editori S : Class Editori S.p.A. has adopted from 1 february 2017 as it method of disclosure of regulated information the system known as "1Info" (www.1info.it), which is managed by Computershare S.p.A.(based in Milan), and authorised by Consob with resolution n (https://www.classeditori.it/en/investor-relation)
-- Class Editori Spa (CLE.MI) Stock Price, News, Quote & History ... : Find the latest Class Editori Spa (CLE.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/CLE.MI/?fr=sycsrp_catchall)
-- Class Editori Spa, CLE:MIL profile - FT.com - Financial Times : 3 days ago · Class Editori Spa (CLE:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CLE:MIL)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relation: Final Year Report - Class Editori : The shares of Class Editori (Ticker: CLE) have been quoted on the Milan Stock Exchange since 30 November 1998. Please, click on the above links to get more information about Class Editori's stock performance and its economic and financial results. Cl (https://www.classeditori.it/en/investor-relation/final-year-reports)
-- Résultats entreprise CLASS EDITORI, chiffre d'affaires (CA ... : Consultez les données financières de CLASS EDITORI CLE MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gCLE/)
-- Class Editori Spa (BIT:CLE) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Class Editori Spa (BIT:CLE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CLE/revenue/)
-- Class Editori Annual Report 2025 - financialfilings.com : Apr 30, 2026 · Class Editori (CLE · IT0005117848) Annual Report 2025, published April 30, 2026. "Relazione finanziaria annuale consolidata e d'esercizio 2025" (https://financialfilings.com/filings/class-editori/annual-report/2026/39233609/)
+- Class Editori Spa (BIT:CLE) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Class Editori Spa (BIT:CLE) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/CLE/revenue/)
+- Class Editori Spa (BIT:CLE) Financials Overview - Stock Analysis : 4 days ago · Financials overview for Class Editori Spa (BIT:CLE) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/CLE/financials/)
+- Class Editori Income Statement - Investing.com : Analyze the Class Editori SpA income statement, including revenue, gross profit, operating income, and net income. (https://www.investing.com/equities/class-editori-spa-income-statement)
+- Class Editori SpA (CLED) Financial Ratios - Investing.com : This table contains core financial ratios such as Price-to-Earnings (P/E ratio), Return-On-Investment (ROI), Earnings per share (EPS), Dividend yield and others based on Class Editori... (https://www.investing.com/equities/class-editori-spa-ratios)

@@ -1,6 +1,6 @@
 # Siav S.p.A. (SIAV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 298
 - Devise : EUR
-- Capitalisation : 23,576,446
-- PER (12 mois) : 13.875001
-- PER (prévu) : 6.201117
-- Cours / valeur comptable : 1.7817014
+- Capitalisation : 21,900,320
+- PER (12 mois) : 13.500001
+- PER (prévu) : 6.0335197
+- Cours / valeur comptable : 1.7335473
 - Marge nette : 3.3%
 - Marge opérationnelle : 8.6%
 - ROE : 11.4%
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Siav Spa (SIAV) Comparaison des Pairs et Actions Similaires ... : Sep 23, 2026 · Siav Spa (SIAV) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et avis. (https://fr.advfn.com/bourses/BIT/SIAV/comparaison-des-pairs)
-- SIAV SPA Company Profile  RUBANO, PADOVA, Italy ... : Who are SIAV SPA's top competitors? Get the big picture on a company's affiliates and who they do business with. See similar companies for insight and prospecting. *Contacts and Principals counts are estimates and may differ from the actual number of (https://www.dnb.com/business-directory/company-profiles.siav_spa.62693ae1dbd2ffa1e162a45ead2eb2cd.html)
-- Siav SpA, SIAV:MIL profile - FT.com - Financial Times : 4 days ago · About the company Siav SpA is an Italy based software company operating in the enterprise content management and information management industry. The Company focuses on document management,... (https://markets.ft.com/data/equities/tearsheet/profile?s=SIAV:MIL)
-- Siav S.p.A.: Financial Data Forecasts Estimates and ... : 4 days ago · Siav S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Siav S.p.A. Stock  SIAV  IT0005504128 (https://www.marketscreener.com/quote/stock/SIAV-S-P-A-142003997/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Siav S.p.A. Benefit corporation  Consolidated Financial ... : We are proud to present to you the Annual Report for the financial year ended 31 December 2025, a year that marked a turning point and a period of significant consolidation for the Siav Group. (https://www.siav.com/wp-content/uploads/2026/04/Bilancio-Consolidato-SIAV-2025_EN.pdf)
-- Siav S.p.A. publie ses résultats annuels pour l'exercice clos ... : Apr 11, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 35,71 millions d'euros, contre 33,31 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/siav-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9d08ef622)
-- Siav S.p.A.: Financial Data Forecasts Estimates and ... : 4 days ago · Siav S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Siav S.p.A. Stock  SIAV  IT0005504128 (https://www.marketscreener.com/quote/stock/SIAV-S-P-A-142003997/finances/)
-- Bilancio Consolidato SIAV 2025 DEF : con orgoglio vi presentiamo la Relazione Annuale per l'esercizio chiuso al 31 dicembre 2025, un anno che ha segnato un momento di svolta e di forte consolidamento per il Gruppo Siav. (https://www.siav.com/wp-content/uploads/2026/04/Bilancio-consolidato-SIAV-2025-DEFrel-BDO.pdf)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Energy Solar Tech, S.A. (ALETC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,14 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Energy Solar Tech competitors and similar companies  Seedtable : Who Energy Solar Tech competes with and the companies most like it, including SolarDuck, Dynelectro, Nuclear Turbines, on Seedtable. (https://seedtable.com/companies/energy-solar-tech/competitors)
-- Energy Solar Tech - 2026 Company Profile & Team - Tracxn : Feb 12, 2026 · Energy Solar Tech is a public company based in Las Rozas de Madrid (Spain), founded in 2020 by Jose Abel Martín Sanchez. It operates as a Company specializing in solar energy solutions. The company has 81 active competitors, including  (https://tracxn.com/d/companies/energysolartech/__1FD9Ishs4RC0-2Vjy4B-waKQ_XqGkCNz6DPdl99EToM)
-- Energy Solar Tech, S.a, ETC:MCE profile - FT.com : 3 days ago · Energy Solar Tech SA (Energy Solar) is a Spain-based company primarily engaged in the energy sector. The Company’s scope of activities includes, among others, generation of electricity together with manufacturing electronic devices and d (https://markets.ft.com/data/equities/tearsheet/profile?s=ETC:MCE)
+- Energy Solar Tech - 2026 Company Profile & Team - Tracxn : Feb 12, 2026 · Explore Energy Solar Tech's in-depth company profile, including leadership and competitors. (https://tracxn.com/d/companies/energysolartech/__1FD9Ishs4RC0-2Vjy4B-waKQ_XqGkCNz6DPdl99EToM)
+- Energy Solar Tech competitors and similar companies  Seedtable : Energy Solar Tech: the 50 companies most like it. Closest matches to Energy Solar Tech, ranked on shared categories and backers, then on how comparable the company is in stage, size and location. Find more like this (https://seedtable.com/companies/energy-solar-tech/competitors)
 - Secteur — Energy Solar Tech - Le Guide boursier : Comparez Energy Solar Tech avec les autres actions du secteur : cours, variations, ISIN et fiches complètes. (https://www.leguideboursier.com/bourse/actions/energy-solar-tech/secteur/)
+- About Energy Solar Tech SA (ETC) - Investing.comEnergy Solar Tech (BME:ETC) Company Profile & DescriptionEnergy Solar Te : Energy Solar Tech, S.A. primarily provides energy outsourcing services for solar plants in Spain, Chile, and internationally. The company operates through Outsourcing and energy... 4 days ago · Energy Solar Tech, S.A. primarily provides energy outsou (https://www.investing.com/equities/energy-solar-tech-company-profile)
 
 ## Recherche web : résultats et perspectives
 
-- ETC.ES  Energy Solar Tech S.A. Annual Balance Sheet - WSJEnergy Solar Tech S.A. 2026 filings — annual reports ...ETC.ES  : Energy Solar Tech S.A. annual balance sheet for ETC.ES company financials. All 28 regulatory filings released by Energy Solar Tech S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings (https://www.wsj.com/market-data/quotes/ES/XMAD/ETC/financials/annual/balance-sheet)
-- Energy Solar Tech S.A. 2026 filings — annual reports ... : All 28 regulatory filings released by Energy Solar Tech S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/energy-solar-tech-sa/2026/)
-- ETC.ES  Energy Solar Tech S.A. Financial Statements - WSJ : Energy Solar Tech S.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View ETC.ES financial statements in full. (https://www.wsj.com/market-data/quotes/ES/ETC/financials)
-- Energy Solar Tech (BME:ETC) Income Statement - Stock Analysis : Dec 31, 2021 · Detailed annual and quarterly income statement for Energy Solar Tech (BME:ETC). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/bme/ETC/financials/income-statement/)
+- ETC.ES  Energy Solar Tech S.A. Annual Balance Sheet - WSJEnergy Solar Tech (BME:ETC) Annual Report - Investing.com UKBME : Energy Solar Tech S.A. annual balance sheet for ETC.ES company financials. Get an overview of the most important figures from each Energy Solar Tech financial report, including the income statement, balance sheet and cash flow statement, along with k (https://www.wsj.com/market-data/quotes/ES/XMAD/ETC/financials/annual/balance-sheet)
+- Energy Solar Tech (BME:ETC) Annual Report - Investing.com UK : Get an overview of the most important figures from each Energy Solar Tech financial report, including the income statement, balance sheet and cash flow statement, along with key financial... (https://uk.investing.com/equities/energy-solar-tech-financial-summary)
+- BME:ETC Financials  Energy Solar Tech SA - Investing.com : This summary highlights critical numbers from key financial reports, including the Energy Solar Tech annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/energy-solar-tech-financial-summary)
+- Résultats de Energy Solar Tech - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Energy Solar Tech (ETC). (https://fr.investing.com/equities/energy-solar-tech-earnings)

@@ -1,6 +1,6 @@
 # BIO-UV Group S.A. (ALTUV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 143
 - Devise : EUR
-- Capitalisation : 16,399,260
-- PER (12 mois) : 121.00001
-- PER (prévu) : 6.05
-- Cours / valeur comptable : 0.3984195
+- Capitalisation : 17,009,150
+- PER (12 mois) : 125.5
+- PER (prévu) : 6.275
+- Cours / valeur comptable : 0.41323677
 - Marge nette : 0.5%
 - Marge opérationnelle : 1.9%
 - ROE : 0.5%
@@ -68,13 +68,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Concurrents de BIO-UV Group - FranceEnvironnement : Concurrents potentiels de BIO-UV Group Découvrez les entreprises qui peuvent aussi proposer des prestations de Désinfection par UV, Equipement pour le traitement des eaux, Installations de traitement d'eau, Traitement des eaux par UV etc... similaire (https://www.franceenvironnement.com/entreprise/bio-uv--lunel-cdx-400135666/concurrents)
-- Bio UV Group : secteur d’activité, comparables et ...Société BIO-UV GROUP : Chiffre d'affaires, statuts, extrait d ...BI : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALTUVp)
+- Bio UV Group : secteur d’activité, comparables et ...BIO-UV  Solutions innovantes pour le traitement de l’eauBIO-UV GROU : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALTUVp)
 - BIO-UV  Solutions innovantes pour le traitement de l’eau : BIO-UV Group : solutions innovantes de traitement de l'eau UV & ozone pour aquaculture, industrie, eaux municipales et ballast. 35+ ans d'expertise. (https://www.bio-uv.com/)
 - BIO-UV GROUP (52762605500026) , LUNEL, Verif : Dans quel secteur opère l’entreprise BIO-UV GROUP ? L’activité principale de l'entreprise BIO-UV GROUP correspond au code NAF ou APE : 2829B, Fabrication d'autres machines d'usage général. (https://www.verif.com/societe/BIO-UV-GROUP-527626055/)
 
 ## Recherche web : résultats et perspectives
 
-- BIO-UV GROUP : Résultats annuels 2025 - Perspectives 2026 - 08/04/2026 à 17:45 - Boursorama : April 8, 2026 - …et poursuite du désendettement financier Perspectives 2026 Confirmation de l'objectif de chiffre d'affaires cible compris entre 38 M€ 
-- Chiffre d'affaires 2025 : 35,9 M€ Perspectives 2026 : January 22, 2026 - À l’issue de l’exercice 2025, BIO-UV Group a réalisé un chiffre d’affaires consolidé de 35,9 M€, 
-- BIO-UV GROUP - Résultats annuels 2025 - Perspectives 2026 - 08/04/2026 - 17H45 - Actusnews Wire : April 8, 2026 - À l'issue de l'exercice 2025, BIO-UV Group a réalisé un chiffre d'affaires consolidé de 35,9 M€, en repli de -9% par rapport à 2024. 
-- BIO-UV Group  Rapport Financier Annuel 2025 1 BIO-UV GROUP : Le · résultat comptable s’est établi à 1 798 K€ soit une progression de + 1 037 K€ vs 2024. Le chiffre d’affaires a diminué en 2025 de -12% à 7.62 M€ pour un résultat net positif de 16 k€. 
+- Résultats annuels 2025 - bio-uv.com : À l'issue de l'exercice 2025, BIO-UV Group a réalisé un chiffre d'affaires consolidé de 35,9 M€, en repli de -9% par rapport à 2024. La division Prestation de services & marché après-vente a vu ses facturations annuelles progresser fortement de +17%, (https://www.bio-uv.com/app/uploads/2026/04/BIO_UV_CP_RA-2025_08042026_FR_VDEF.pdf)
+- Communiqués financiers - BIO-UV : Sep 18, 2026 · Retrouvez sur cette page tous les communiqués de presse financiers de BIO-UV Group. (https://www.bio-uv.com/communiques-financiers/)
+- Résultats annuels 2025 - Perspectives 2026 - ABC Bourse : Apr 8, 2026 · À l'issue de l'exercice 2025, BIO-UV Group a réalisé un chiffre d'affaires consolidé de 35,9 M€, en repli de -9% par rapport à 2024. La division Prestation de services & marché après-vente a vu ses facturations annuelles progresser fort (https://www.abcbourse.com/marches/resultats-annuels-2025--perspectives-2026_694304)
+- BIO-UV Group : résultats annuels solides et guidance 2026 : Apr 9, 2026 · BIO-UV Group publie un chiffre d’affaires 2025 de 35,9 M€, avec une marge EBITDA de 12,3 %, et confirme sa guidance pour 2026 entre 38 et 42 M€. (https://www.lerevenu.com/reussir-bourse/conseils-bourse/bio-uv-group-resultats-2025/)

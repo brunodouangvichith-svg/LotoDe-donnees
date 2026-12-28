@@ -1,6 +1,6 @@
 # Nord Gas Solutions ASA (NGS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,8 @@
 - Industrie : Specialty Industrial Machinery
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 3,080,999,936
-- PER (12 mois) : 12.423387
-- PER (prévu) : 64.1875
+- Capitalisation : 3,200,500,224
+- PER (prévu) : 66.677086
 - Marge nette : 5.1%
 - Marge opérationnelle : 5.2%
 - Dette / capitaux propres (%) : 5.02
@@ -47,7 +46,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Nord Gas Solutions ASA (OSL:NGS) Stock Price, Chart & News : 5 days ago · Get the latest Nord Gas Solutions ASA (OSL:NGS) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/osl/NGS/)
+- Nord Gas Solutions ASA : Ratios de Valorisations, Prévisions ... : 5 days ago · Retrouvez les estimations des analystes concernant la valorisation de Nord Gas Solutions ASA. Valeur d'entreprise, PER, PEG, FCF et bien d'autres Ratios. Toute la bourse est sur Zonebourse. (https://www.zonebourse.com/cours/action/NORD-GAS-SOLUTIONS-ASA-222159519/valorisation/)
+- Nord Gas Solutions ASA (NGS.OL) Stock Price, News, Quote ... : Find the latest Nord Gas Solutions ASA (NGS.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/NGS.OL/?fr=sycsrp_catchall)
+- About Nord Gas Solutions ASA (NGS) - Investing.com : This page offers an in-depth profile of Nord Gas Solutions ASA, including a general overview of the company's business and key management. (https://www.investing.com/equities/nord-gas-solutions-company-profile)
 
 ## Recherche web : résultats et perspectives
 

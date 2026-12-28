@@ -1,6 +1,6 @@
 # Kaufman & Broad S.A. (KOF.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 693
 - Devise : EUR
-- Capitalisation : 413,138,240
-- PER (12 mois) : 7.7389703
-- PER (prévu) : 7.5774207
-- Cours / valeur comptable : 1.8848494
+- Capitalisation : 412,156,928
+- PER (12 mois) : 7.720588
+- PER (prévu) : 7.559422
+- Cours / valeur comptable : 1.8803724
 - Marge nette : 4.9%
 - Marge opérationnelle : 8.2%
 - ROE : 28.4%
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-02-01
 
 ## Recherche web : secteur et parts de marché
 
-- Espace investisseurs & analystes  Kaufman & Broad : 4 days ago · CDP 2026 : Kaufman & Broad obtient la note A sur le Climat et l’Eau, ainsi que la note B sur les Forêts, au classement international du CDP. Une reconnaissance qui distingue le Groupe dans le secteur immobilier et salue l’étendue de ses  (https://corporate.kaufmanbroad.fr/finance/investisseurs-et-analystes/)
+- Kaufman & Broad S.A. - Wikipedia : Kaufman & Broad is a developer and constructor in a number of real estate sectors, including single-family homes, apartments, accommodations and office spaces. It operates through its many subsidiaries. (https://en.wikipedia.org/wiki/Kaufman_&_Broad_S.A.)
+- Kaufman & Broad — Wikipédia : La société a été la première de son secteur à s'introduire au Premier marché de la Bourse de Paris en 2000 3. Aujourd'hui, Kaufman & Broad est implanté dans plusieurs villes de France. Kaufman & Broad figure parmi les leaders du secteur 4. (https://fr.wikipedia.org/wiki/Kaufman_&_Broad)
+- Kaufman Et Broad : secteur d’activité, comparables et ...Les marques concurrente de Kaufman & BroadKaufman & Broad S.A.  : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/KOFp)
 - Les marques concurrente de Kaufman & Broad : Kaufman & Broad, créée en 2000 (France), appartient à notre Top notoriété web Bâtiment et construction, a 6 marques sœurs et 90 marques concurrentes. Kaufman & Broad appartient à KAUFMAN & BROAD SA, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-kaufman-broad-40000003493-fr0004007813/marques-concurrentes/)
-- Kaufman & Broad SA, KOF:PAR profile - FT.com : 2 days ago · Kaufman & Broad SA is a France-based property developer and builder. The Company is principally engaged in the development of single family homes and apartments, commercial real estate... (https://markets.ft.com/data/equities/tearsheet/profile?s=KOF:PAR)
-- Kaufman and Broad (KOF) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Quelles sociétés sont les principaux concurrents de Kaufman and Broad (KOF) ? Les principaux concurrents de Kaufman and Broad (KOF) sont Vinci SA, CBRE Group, Inc. et Eiffage SA. (https://fr.advfn.com/bourses/EURONEXT/kaufman-and-broad-KOF/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres & indicateurs clés  Kaufman & Broad : Jul 31, 2026 · Attestant de la solidité du modèle économique de Kaufman & Broad et de sa capacité à préparer la croissance future, tout en préservant sa rentabilité et sa trésorerie, les résultats de l’exercice 2025 sont en ligne avec les objectifs. (https://corporate.kaufmanbroad.fr/finance/chiffres-et-indicateurs-cles/)
+- Publications financières  Kaufman & Broad : Téléchargez les résultats annuels, semestriels et trimestriels. (https://corporate.kaufmanbroad.fr/finance/publications-financieres/)
 - Résultats annuels 2025 - newsroom.kaufmanbroad.fr : Jan 28, 2026 · « Les résultats 2025 de Kaufman & Broad sont conformes aux guidances annoncées en janvier 2025. La hausse de 9,5 % des réservations en volume enregistrée sur les neuf premiers mois a subi un net ralentissement au cours du 4ème trimestr (https://newsroom.kaufmanbroad.fr/actualites/resultats-annuels-2025-e1a5c-72211.html)
 - Kaufman & Broad : le chiffre d'affaires dépasse 1,13 milliard ... : Jan 29, 2026 · Kaufman & Broad a dévoilé ses résultats annuels pour l’exercice clos le 30 novembre 2025. Le promoteur immobilier affiche des performances conformes à ses objectifs, une structure financière solide et maintient des perspectives stables (https://www.abcbourse.com/marches/kaufman-broad-le-chiffre-d-affaires-depasse-1-13-milliard-d-euros-en-2025_687148)
-- Comptes et résultats Kaufman et Broad : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés IFRS de Kaufman et Broad : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/kaufman-et-broad-FR0004007813-comptes.html)
+- Résultats de Kaufman & Broad SA - Investing.com : Sep 29, 2026 · Croissance du chiffre d'affaires prévue pour l'ensemble de l'année : 5 % ; l'EBIT devrait représenter entre 7,5 et 8 % du chiffre d'affaires. Le PDG a souligné l'importance de maintenir une... (https://fr.investing.com/equities/kaufman-broad-earnings)

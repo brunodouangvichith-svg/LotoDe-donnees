@@ -1,6 +1,6 @@
 # Gentili Mosconi S.p.A. (GM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 248
 - Devise : EUR
-- Capitalisation : 40,000,000
-- PER (12 mois) : 200.0
-- PER (prévu) : 13.230138
-- Cours / valeur comptable : 1.0845987
+- Capitalisation : 39,800,000
+- PER (12 mois) : 199.0
+- PER (prévu) : 13.163987
+- Cours / valeur comptable : 1.0791757
 - Marge nette : 0.3%
 - Marge opérationnelle : 2.2%
 - ROE : 0.3%
@@ -71,11 +71,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Top Gentili Mosconi Alternatives, Competitors - CB Insights : Gentili Mosconi 's alternatives and competitors See how Gentili Mosconi compares to similar products. Gentili Mosconi 's top competitors include Beltrami, MyCamicia, and Gommatex Spalmati. Beltrami Unclaimed (https://www.cbinsights.com/company/gentili-mosconi/alternatives-competitors)
-- Gentili Mosconi - 2026 Company Profile & Team - TracxnGentili Mosconi : un acteur italien du luxe qui collabore ...Genti : Sep 21, 2026 · Explore Gentili Mosconi's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. May 6, 2026 · Le spécialiste italien du textile, accessoires de modes et produits de maison, est p (https://tracxn.com/d/companies/gentili-mosconi/__ITUvM2LlmT8ufCSr-QH33AwS6CvmhhJdvlCj494ftow)
-- Gentili Mosconi S.p.A. Company & People  GM  Barron's : Dec 14, 2026 · Gentili Mosconi SpA engages in providing textile products. It offers printed and dyed fabrics, in jacquard and yarn-dyed processes, fabrics with original prints or garment prints, and other... (https://www.barrons.com/market-data/stocks/gm/company-people?countrycode=it)
+- Gentili Mosconi - 2026 Company Profile & Team - TracxnGentili Mosconi S.p.A. Research & Ratings  GM  Barron'sTop Gentili : Sep 21, 2026 · Explore Gentili Mosconi's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. Dec 3, 2026 · Gentili Mosconi SpA engages in providing textile products. It offers printed and dye (https://tracxn.com/d/companies/gentili-mosconi/__ITUvM2LlmT8ufCSr-QH33AwS6CvmhhJdvlCj494ftow)
 - Gentili Mosconi S.p.A. Research & Ratings  GM  Barron's : Dec 3, 2026 · Gentili Mosconi SpA engages in providing textile products. It offers printed and dyed fabrics, in jacquard and yarn-dyed processes, fabrics with original prints or garment prints, and other... (https://www.barrons.com/market-data/stocks/gm/research-ratings?countrycode=it)
+- Top Gentili Mosconi Alternatives, Competitors - CB Insights : Gentili Mosconi 's alternatives and competitors See how Gentili Mosconi compares to similar products. Gentili Mosconi 's top competitors include Beltrami, MyCamicia, and Gommatex Spalmati. Beltrami Unclaimed (https://www.cbinsights.com/company/gentili-mosconi/alternatives-competitors)
+- Gentili Mosconi S.p.A. Company & People  GM  Barron's : Dec 14, 2026 · Gentili Mosconi SpA engages in providing textile products. It offers printed and dyed fabrics, in jacquard and yarn-dyed processes, fabrics with original prints or garment prints, and other... (https://www.barrons.com/market-data/stocks/gm/company-people?countrycode=it)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Gentili Mosconi S.p.A. 2026 filings — annual reports ... : All 15 regulatory filings released by Gentili Mosconi S.p.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/gentili-mosconi-spa/2026/)
+- Gentili Mosconi S.p.A. 2025 filings — annual reports ... : All 27 regulatory filings released by Gentili Mosconi S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/gentili-mosconi-spa/2025/)
+- BIT:GMN Financials  Gentili Mosconi SpA - Investing.com : Find the Gentili Mosconi financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/gentili-mosconi-financial-summary)
+- Gentili Mosconi S.p.A. (GMSPF) Stock Financials: Balance ... : Get the detailed balance sheet for Gentili Mosconi S.p.A. (GMSPF). Up to 10 years of financial statements. Quarterly or annual. View as % YoY growth or as % of revenue. (https://seekingalpha.com/symbol/GMSPF/balance-sheet)

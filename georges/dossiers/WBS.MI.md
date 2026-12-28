@@ -1,6 +1,6 @@
 # Websolute S.p.A. (WBS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 216
 - Devise : EUR
-- Capitalisation : 13,979,080
-- Cours / valeur comptable : 5.422535
+- Capitalisation : 14,069,853
+- Cours / valeur comptable : 5.457746
 - Marge nette : -1.5%
 - Marge opérationnelle : 1.7%
 - ROE : -4.9%
@@ -60,11 +60,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Compare Websolute SpA (WBS) vs. Competitors - TipRanks : Find Websolute SpA Stock competitors. Compare other Stocks that are similar to WBS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:wbs/similar-stocks)
+- Meilleures alternatives et concurrents de 10 Websolute en ... : Basé sur les données d'évaluation de G2, Websolute est le plus couramment utilisé dans des industries comme Services de marketing numérique, Agences PPC, Sociétés de génération de leads. Comparez les évaluations des utilisateurs par secteur pour trou (https://www.g2.com/fr/products/websolute/competitors/alternatives)
+- Websolute S.p.A. (WBS.MI) Stock Price, News, Quote & History ... : Find the latest Websolute S.p.A. (WBS.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/WBS.MI/?fr=sycsrp_catchall)
+- WBS.IT  Websolute S.p.A. Company Profile & Executives - WSJ : Company profile for Websolute S.p.A. including key executives, insider trading, ownership, revenue and average growth rates. View detailed WBS.IT description & address. (https://www.wsj.com/market-data/quotes/IT/XMIL/WBS/company-people)
 
 ## Recherche web : résultats et perspectives
 
-- WEBSOLUTE S.P.A. (833000441) : Chiffre d'affaires, statuts ... : Jul 28, 2023 · Actionnaires et bénéficiaires effectifs de WEBSOLUTE S.P.A. Aucun bénéficiaire n'est disponible pour cette entreprise. (https://www.pappers.fr/entreprise/websolute-spa-833000441)
+- Websolute SpA (WBS.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Websolute SpA (WBS.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/wbs-mi/annual-report/)
+- WBS.IT  Websolute S.p.A. Financial Statements - WSJ : Websolute S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View WBS.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/WBS/financials)
 - Bilanci e Relazioni  Investor Relations  Websolute spa : Websolute spa - Sezione Investor Relations  Bilanci e Relazioni. (https://www.websolute.com/investor-relations/bilanci-e-relazioni-periodiche)
-- WEBSOLUTE S.P.A. (PESARO PU) Chiffre d'affaires, résultat ... : WEBSOLUTE S.P.A., société étrangère non immatriculée au registre du commerce, immatriculée sous le SIREN 833000441, est active depuis 5 ans. Localisée à PESARO PU (99127), elle est spécialisée dans le secteur d'activité de la vente à distance sur cat (https://www.societe.com/societe/websolute-s-p-a-833000441.html)
 - Highlights Finanziari  Investor Relations  Websolute spa : Sep 30, 2026 · Websolute spa - Sezione Investor Relations  Highlights Finanziari. (https://www.websolute.com/investor-relations)

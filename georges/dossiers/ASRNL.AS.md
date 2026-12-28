@@ -1,6 +1,6 @@
 # ASR Nederland N.V. (ASRNL.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 9,542
 - Devise : EUR
-- Capitalisation : 16,615,746,560
-- PER (12 mois) : 15.884394
-- PER (prévu) : 12.545329
-- Cours / valeur comptable : 1.5860862
+- Capitalisation : 16,660,087,808
+- PER (12 mois) : 16.144533
+- PER (prévu) : 12.578808
+- Cours / valeur comptable : 1.5903188
 - Marge nette : 6.6%
 - Marge opérationnelle : 38.9%
 - ROE : 12.2%
@@ -64,13 +64,13 @@ Prochaine publication de résultats : 2027-02-17
 ## Recherche web : secteur et parts de marché
 
 - ASR Nederland NV (ASRNL) Comparaison des Concurrents Déclarés ... : ASR Nederland NV (ASRNL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/asr-nederland-nv-ASRNL/concurrents)
+- ASR Nederland NV (ASRNL) Publicly Disclosed Competitors ... : ASR Nederland NV (ASRNL) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ASRNL/competitors)
 - ASR Nederland N.V.: Industry and Sector Chart  ASRNL ... : Dec 25, 2025 · ASR Nederland N.V.: Industry and sector chart comparison Insurance Stock ASR Nederland N.V.  ASRNL  NL0011872643  Euronext Amsterdam (https://www.marketscreener.com/quote/stock/ASR-NEDERLAND-N-V-28377340/graphics-sector/)
 - ASR Nederland NV Peers & Key Competitors - GlobalData : Discover information and data insights on ASR Nederland NV key competitors and market peers. (https://www.globaldata.com/company-profile/asr-nederland-nv/competitors/)
-- ASR Nederland NV (ASRNL) Capitalisation - Investing.com : Dec 1, 2026 · La section suivante rassemble les informations en termes de Capitalisation pour ASR Nederland NV : Nous avons identifié les entreprises suivantes comme étant similaires à ASR Nederland... (https://fr.investing.com/pro/ENXTAM:ASRNL/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Annual reports  ASR Nederland N.V. : Download the annual reports and interim reports of ASR Nederland N.V. (https://www.asrnl.com/investor-relations/annual-reports)
 - Financial publications - ASR Nederland N.V. : All financial publications of ASR Nederland N.V. are available as download on this page. (https://www.asrnl.com/investor-relations/financial-publications)
 - Comptes et résultats ASR Nederland : chiffre d'affaires ... : Nov 26, 2026 · Retrouvez les comptes consolidés IFRS d'ASR Nederland : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/asr-nederland-NL0011872643-comptes.html)
-- Jaarverslagen - ASR Nederland N.V. : Download de jaarverslagen en halfjaarcijfers van ASR Nederland N.V. (Documenten zijn in het Engels) (https://www.asrnederland.nl/investor-relations/jaarverslagen)
+- Annual Report - downloads.asr.nl : This document is the PDF/printed version of the Annual Report 2025 of ASR Nederland N.V. (a.s.r.) and has been prepared for ease of use and does not contain ESEF information as specified in the Regulatory Technical Standards on ESEF (Delegated Regula (https://downloads.asr.nl/files/2025-annual-report-asr.pdf)

@@ -1,6 +1,6 @@
 # ESI S.p.A. (ESI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 50
 - Devise : EUR
-- Capitalisation : 22,564,500
-- Cours / valeur comptable : 1.9341176
+- Capitalisation : 22,646,852
+- Cours / valeur comptable : 1.9411765
 - Marge nette : -16.2%
 - Marge opérationnelle : -15.0%
 - ROE : -39.1%
@@ -60,7 +60,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- ESI S.p.A. (ESI) Stock Price Today - WSJ : View the latest ESI S.p.A. (ESI) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/IT/ESI)
+- ESI S.p.A. : Performances sectorielles - Construction d ... : Comparaison sectorielle ESI S.p.A. Construction d'infrastructures éléctriques (Valeurs industrielles) - Performances sectorielles ESIGM:BIT (https://www.zonebourse.com/cours/action/ESI-S-P-A-114160867/secteur/)
+- Analyse & Aperçu des parts de marché de ESI  Similarweb : Voir les performances de ESI en juin 2026, analyser l'état des actions et la situation financière de ESI, découvrir les principaux concurrents de ESI, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/ecoledeski.fr/)
+- Esi Group : secteur d’activité, comparables et performances ...ESI S.p.A. : Comparaison Sectorielle (Construction d ...E : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ESIp)
 
 ## Recherche web : résultats et perspectives
 

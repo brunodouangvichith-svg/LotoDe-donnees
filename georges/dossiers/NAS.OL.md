@@ -1,6 +1,6 @@
 # Norwegian Air Shuttle ASA (NAS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 6,352
 - Devise : NOK
-- Capitalisation : 15,372,175,360
-- PER (12 mois) : 17.011627
-- PER (prévu) : 10.1256895
-- Cours / valeur comptable : 1.672
+- Capitalisation : 15,419,457,536
+- PER (12 mois) : 17.063953
+- PER (prévu) : 10.299402
+- Cours / valeur comptable : 1.6771429
 - Marge nette : 2.3%
 - Marge opérationnelle : 4.3%
 - ROE : 10.7%
@@ -69,16 +69,22 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Norwegian Air Shuttle - Wikipedia : Norwegian's flights are operated by itself and Norwegian Air Sweden, a fully owned subsidiary. Each airline holds a unique air operator's certificate (AOC) but shares branding, corporate identity, and commercial functions. (https://en.wikipedia.org/wiki/Norwegian_Air_Shuttle)
+- Norwegian Air Shuttle ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Norwegian Air Shuttle ASA Compagnies aériennes - Autres (Valeurs industrielles) - Performances sectorielles NASo: (https://www.zonebourse.com/cours/action/NORWEGIAN-AIR-SHUTTLE-ASA-111963953/secteur-valorisation/)
+- Norwegian Air Shuttle ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Norwegian Air Shuttle ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/norwegian-air-shuttle-asa/competitors/)
+- Norwegian Air Shuttle ASA (NWARF) Stock Price, News ...Norwegian Air Shuttle ASA (OSL:NAS) Stock Price, Chart & NewsSect : 5 days ago · Should You Buy or Sell Norwegian Air Shuttle ASA Stock? Get The Latest NWARF Stock Analysis, Price Target, Earnings Estimates, and Headlines at MarketBeat. 57 minutes ago · Get the latest Norwegian Air Shuttle ASA (OSL:NAS) stock price q (https://www.marketbeat.com/stocks/OTCMKTS/NWARF/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Investor Relations - Norwegian : Oct 28, 2026 · Norwegian presents financial data through its quarterly reports and presentations, as well as a monthly traffic development report. Our investor relations section is published in English only. (https://www.norwegian.com/en/about/company/investor-relations/)
+- OL:NAS Financials  Norwegian Air Shuttle - Investing.com : Find the Norwegian Air Shuttle financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports,... (https://www.investing.com/equities/norwegian-air-shuttle-asa-financial-summary)
+- Norwegian Air Shuttle ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Norwegian Air Shuttle ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/norwegian-air-shuttle-asa/)
+- Norwegian Air Shuttle ASA (NWARF) Income Statement - Yahoo ... : Get the detailed quarterly/annual income statement for Norwegian Air Shuttle ASA (NWARF). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/NWARF/financials/?fr=sycsrp_catchall)

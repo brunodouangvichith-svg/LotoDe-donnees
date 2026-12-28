@@ -1,6 +1,6 @@
 # Aalberts N.V. (AALB.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 13,000
 - Devise : EUR
-- Capitalisation : 4,412,494,336
-- PER (12 mois) : 29.956835
-- PER (prévu) : 12.253907
-- Cours / valeur comptable : 1.8502555
+- Capitalisation : 4,393,419,776
+- PER (12 mois) : 29.197184
+- PER (prévu) : 12.108292
+- Cours / valeur comptable : 1.8422573
 - Marge nette : 4.9%
 - Marge opérationnelle : 10.9%
 - ROE : 6.2%
@@ -71,11 +71,14 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Recherche web : secteur et parts de marché
 
-- Aalberts N.V. (AALB.AS) : cours, analyse et score  Investlytic : P/E sur 12 mois glissants. Secteur : médiane des sociétés du même secteur cotées sur la même place, relevée le 30/10/2026. 
-- Données boursières Aalberts Industries: equity research, objectif de cours  Bourse24.be : Année: 2021; Chiffre d'affaires: 2,979; Total du secteur: 358,235; Part de marché: 0.83 % 
-- Top Aalberts N.V. Competitors & Lookalikes : Discover Aalberts N.V.'s top competitors in 2026: Aalberts advanced mechatronics, SLB, Aliaxis. 
-- Aalberts Peer Comparison  Macroaxis : June 24, 2026 - Aalberts NV is grouped alongside Cargotec, FLSmidth, Nabtesco, Rotork Plc, and Sany Heavy for cross-company financial comparison. 
+- Aalberts - Wikipedia : Aalberts N.V. is a Dutch company founded by Jan Aalberts in 1975. It became public in 1987 and is currently listed in the AEX index. (https://en.wikipedia.org/wiki/Aalberts)
+- Aalberts NV (AALB) Publicly Disclosed Competitors ... - ADVFN : Aalberts NV (AALB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AALB/competitors)
+- Aalberts NV (AALB) Comparaison des Concurrents Déclarés ... : Aalberts NV (AALB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/aalberts-nv-AALB/concurrents)
+- Top Aalberts Competitors and Alternatives  Craft.co : Aalberts's main competitors include Euro-Composites, CoorsTek, TPI Composites and Premier Composite Technologies. Compare Aalberts to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/aalberts/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Aalberts : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Aalberts : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aalberts-nv-NL0000852564-comptes.html)
+- Aalberts - Annual Reports - CompaniesMarketCap.com : Aalberts N.V. is a Dutch engineering and industrial company based in Utrecht. It makes valves, connection systems and heating and cooling systems for buildings. It also provides heat treatment and coating services to industry. It makes precision part (https://companiesmarketcap.com/aalberts/annual-reports/)
+- AS:AALB Financials  Aalberts NV - Investing.com : Find the Aalberts financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/aalberts-industr-financial-summary)
+- Aalberts - Rapports annuels - CompaniesMarketCap.com : Aalberts N.V. est un groupe industriel néerlandais d'Utrecht. Il produit des vannes, des raccords et des systèmes de chauffage et de froid pour bâtiments. Il traite aussi thermiquement et revêt des pièces industrielles. Il usine des pièces de précisi (https://companiesmarketcap.com/fr/aalberts/rapports-annuels/)

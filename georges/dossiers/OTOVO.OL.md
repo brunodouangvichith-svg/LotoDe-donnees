@@ -1,6 +1,6 @@
 # Otovo ASA (OTOVO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 186
 - Devise : NOK
-- Capitalisation : 512,148,928
-- PER (prévu) : 3.8860757
-- Cours / valeur comptable : 1.9541693
+- Capitalisation : 527,163,104
+- PER (prévu) : 4.0
+- Cours / valeur comptable : 2.0114577
 - Marge nette : -128.5%
 - Marge opérationnelle : -95.7%
 - ROE : -204.4%
@@ -79,12 +79,12 @@ Prochaine publication de résultats : 2027-02-11
 
 - Les marques concurrente de Otovo ASA : Le code ISIN de Otovo ASA (numéro mondial de société cotée) est NO0010809783. Otovo ASA fait partie du secteur d’activité Semi-conducteurs. Otovo ASA est une marque de Otovo ASA (89K) Marques concurrentes NO0010809783 Dépôt international : Secteur d' (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-otovo-asa-40000036194-no0010809783/marques-concurrentes/)
 - Otovo ASA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Otovo ASA (OTOVD). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/OTOVO-ASA-202622551/finances-segments/)
-- Otovo Competitors & Alternatives (2026) - alion.io : 6 days ago · Otovo competitors and alternatives As of Dec 20, 2026, Alion lists 10 companies most like Otovo: 1 Arc Power, Intersect, Enphase Energy, Dcbel +6 more. (https://alion.io/company/otovo/competitors)
+- Concurrents d'Otovo : le top 5 des installateurs solaires en 2026 : Oct 21, 2026 · Découvrez les 5 meilleurs concurrents d'Otovo pour vos panneaux solaires : comparatif, avis et alternative idéale. (https://www.hellowatt.fr/avis/concurrent-otovo)
 - Top Otovo Alternatives, Competitors - CB Insights : See how Otovo compares to similar products. Otovo 's top competitors include Samara, Fauna Eco, and Lean Energy Co., Ltd.. Samara is a company that provides solar energy solutions within the renewable energy sector. They offer services such as solar  (https://www.cbinsights.com/company/otovo/alternatives-competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Otovo - 2025 Annual Report WIP : Otovo today is being built around a larger ambition than being simply a distributor or installer of residential solar systems. We are building a service-led energy platform that can support customers over the life of their systems and extend into adj (https://investor.otovo.com/api/v1/website-media/files/01a1d6b6-0bb0-7883-ac05-f27225aecca2/Otovo+-+2025+Annual+Report+Final.pdf)
-- Otovo ASA 2026 filings — annual reports & disclosures : All 121 regulatory filings released by Otovo ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/otovo-asa/2026/)
-- Otovo ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Otovo ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/otovo-asa/)
-- Otovo ASA (OSL:OTOVO) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Otovo ASA (OSL:OTOVO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/OTOVO/revenue/)
+- Otovo ASA 2026 Q3 - Results - Earnings Call Presentation : Nov 13, 2026 · The following slide deck was published by Otovo ASA in conjunction with their 2026 Q3 earnings call. (https://seekingalpha.com/article/4967604-otovo-asa-2026-q3-results-earnings-call-presentation)
+- OL:OTOVO Financials  Otovo AS - Otovo AS - Investing.com : Find the Otovo AS financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Otovo... (https://www.investing.com/equities/otovo-as-financial-summary)
+- Otovo ASA 2026 filings: annual reports & disclosures : All 121 regulatory filings released by Otovo ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/otovo-asa/2026/)
+- OTOVO.NO  Otovo ASA Financial Statements - WSJ : Otovo ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View OTOVO.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/OTOVO/financials)

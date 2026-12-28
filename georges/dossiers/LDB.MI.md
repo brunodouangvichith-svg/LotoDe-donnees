@@ -1,6 +1,6 @@
 # Lindbergh S.p.A. (LDB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 263
 - Devise : EUR
-- Capitalisation : 105,920,760
-- PER (12 mois) : 34.84375
-- PER (prévu) : 26.235292
-- Cours / valeur comptable : 8.610039
+- Capitalisation : 111,620,536
+- PER (12 mois) : 36.71875
+- PER (prévu) : 27.647058
+- Cours / valeur comptable : 9.0733595
 - Marge nette : 8.1%
 - Marge opérationnelle : 11.5%
 - ROE : 28.3%
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Homepage - Lindbergh : Since 2021, Lindbergh S.p.A. has been listed on the Euronext Growth Milan market, which is dedicated to small and medium-sized enterprises with great growth potential that operate in a dynamic, competitive market. We would like to share the present a (https://lindberghspa.it/en/)
-- LINDBERGH  IT0005469272  Euronext exchange Live quotes : 3 days ago · Stock LINDBERGH Common Stock IT0005469272 EXGM Euronext Growth Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005469272-EXGM)
-- Lindbergh S.p.A. : Comparaison Sectorielle (Gestion des ... : Comparaison sectorielle Lindbergh S.p.A. Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles LDBMF: (https://www.zonebourse.com/cours/action/LINDBERGH-S-P-A-193316373/secteur-consensus/)
-- Lindbergh S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Lindbergh S.p.A. Gestion des déchets, services de recyclage et d'élimination des déchets (Valeurs industrielles) - Performances sectorielles LDB:BIT (https://www.zonebourse.com/cours/action/LINDBERGH-S-P-A-130945935/secteur-valorisation/)
+- Lindbergh S.p.A. (LDBMF) Stock Competitors & Similar Stocks ...LDB  Lindbergh S.p.A. Stock Overview (Italy: Milan)  Barr : Lindbergh S.p.A. (LDBMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 6 days ago · Complete Lindbergh S.p.A. stock information by Barron's. View real-time L (https://seekingalpha.com/symbol/LDBMF/peers/comparison)
+- LDB  Lindbergh S.p.A. Stock Overview (Italy: Milan)  Barron's : 6 days ago · Complete Lindbergh S.p.A. stock information by Barron's. View real-time LDB stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/ldb?countrycode=it)
+- Lindbergh S.p.A. (LDB) Stock Price Today - WSJ : View the latest Lindbergh S.p.A. (LDB) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/IT/XMIL/LDB)
+- Lindbergh SpA (BIT:LDB) Market Cap - Investing.com : 5 days ago · How does Lindbergh's Market Cap benchmark against competitors? We've identified the following companies as similar to Lindbergh SpA because they operate in a related industry or... (https://www.investing.com/pro/BIT:LDB/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
 - Financial statements and reports - Lindbergh : Esplora i bilanci e le relazioni finanziarie di Lindbergh S.p.A., con dettagli trasparenti sulle performance aziendali e le strategie di crescita. (https://lindberghspa.it/en/financial-statements-and-reports/)
 - Bilanci e Relazioni - Lindbergh : Esplora i bilanci e le relazioni finanziarie di Lindbergh S.p.A., con dettagli trasparenti sulle performance aziendali e le strategie di crescita. (https://lindberghspa.it/it/bilanci-e-relazioni/)
-- Lindbergh S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 26, 2026 · Le chiffre d'affaires s'est établi à 32,83 millions d'euros, comparativement aux 24,13 millions d'euros affichés lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/lindbergh-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51d8de80f221)
-- Lindbergh : le résultat net annuel s'tablit à 2,6 millions d ... : Mar 26, 2026 · Lindbergh S.p.A. est une société basée en Italie dont l'activité principale consiste à fournir une plateforme technologique (T-LINQ) pour les services, les produits et les solutions ... (https://www.zonebourse.com/actualite-bourse/lindbergh-le-resultat-net-annuel-s-tablit-a-2-6-millions-d-euros-ce7e51dad088f720)
+- BIT:LDB Financials  Lindbergh SpA - Investing.com : Find the Lindbergh financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/lindbergh-financial-summary)
+- Lindbergh (BIT:LDB) Annual Report - Investing.com UK : Get an overview of the most important figures from each Lindbergh financial report, including the income statement, balance sheet and cash flow statement, along with key financial ratios. (https://uk.investing.com/equities/lindbergh-financial-summary)

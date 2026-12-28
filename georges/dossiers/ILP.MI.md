@@ -1,6 +1,6 @@
 # ILPRA S.p.A. (ILP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,13 +63,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - ILPRA SpA - 2026 Company Profile & Competitors - Tracxn : Mar 7, 2026 · Explore ILPRA SpA's in-depth company profile, including leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/ilpraspa/__w5KeQ24M6HcLynOvRJJrWM0iKUJTVGHb1I_QxDjj2Bc)
-- ILPRA Ends 2025 with a Strong and Strategic Global Presence : Oct 8, 2025 · As 2025 draws to a close, ILPRA reaffirms its role as a global leader in packaging technologies by consolidating its presence across key international markets. (https://ilpra.com/ilpra-ends-2025-with-a-strong-and-strategic-global-presence/)
-- ILPRA S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle ILPRA S.p.A. Machines industrielles (Valeurs industrielles) - Performances sectorielles ILP:BIT (https://www.zonebourse.com/cours/action/ILPRA-S-P-A-54842054/secteur-valorisation/)
-- Global Packaging Machine Manufacturer  ILPRA : Discover ILPRA packaging machines for food, medical and consumer goods, combining automation, reliability and worldwide technical support. (https://ilpra.com/)
+- ILP  ILPRA S.p.A. Stock Overview (Italy: Milan)  Barron's : Complete ILPRA S.p.A. stock information by Barron's. View real-time ILP stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/ilp?countrycode=it)
+- ILPRA S.p.A.: Analyse Fondamentale et Notations Financières ... : Sep 11, 2026 · L'entreprise fait partie des plus attractives du marché en termes de valorisation basée sur les multiples de résultat. (https://www.zonebourse.com/cours/action/ILPRA-S-P-A-54842054/notations/)
+- Analyse comparative pour ILPRA SpA. Comparez la performance ... : Comprenez rapidement comment les performances financières de ILPRA SpA se comparent à celles d'autres entreprises ayant des activités similaires. Analysez la croissance, les marges, la... (https://fr.investing.com/pro/BIT:ILP/compare/BIT:OMER,BIT:MARP,BIT:FVI,BIT:RDUE,BIT:COM)
 
 ## Recherche web : résultats et perspectives
 
 - Budgets & Reports – CORPORATE ILPRA SPA : 1H Consolidated Financial Results Download CONSOLIDATED FINANCIAL STATEMENTS AS AT 31 DECEMBER 2023 Download ILPRA Spa Via Mattei, 21/23 - 27036 Mortara (PV) - Italy P.IVA - IT 01054200157 Tel. +39 0384 2905 Email info@ilpra.com Governance Board Of D (https://en.corporate.ilpra.com/investor-relations/budgets-reports/)
 - ILPRA S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 30, 2026 · Sur cette période, la société a enregistré un chiffre d'affaires de 86,63 millions d'euros, contre 72,3 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/ilpra-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dfd88cf52d)
-- Bilanci e Relazioni – CORPORATE ILPRA SPA : Jun 30, 2025 · RELAZIONE FINANZIARIA SEMESTRALE CONSOLIDATA AL 30 GIUGNO 2026 RELAZIONE SOCIETA’ DI REVISIONE AL BILANCIO CONSOLIDATO 2025 RELAZIONE FINANZIARIA CONSOLIDATA GRUPPO ILPRA AL 31 DICEMBRE 2025 RELAZIONE DELLA SOCIETA’ DI REVISIONE AL BIL (https://corporate.ilpra.com/?dlm_download_category=bilanci-e-relazioni)
+- ILP.IT  ILPRA S.p.A. Annual Balance Sheet - WSJ : ILPRA S.p.A. annual balance sheet for ILP.IT company financials. (https://www.wsj.com/market-data/quotes/IT/ILP/financials/annual/balance-sheet)
 - Ilpra 2026 filings — annual reports & disclosures : All 44 regulatory filings released by Ilpra in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ilpra/2026/)

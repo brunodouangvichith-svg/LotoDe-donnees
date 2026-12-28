@@ -1,6 +1,6 @@
 # Proximar Seafood AS (PROXI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 53
 - Devise : NOK
-- Capitalisation : 11,200,167
-- PER (prévu) : 0.33474115
-- Cours / valeur comptable : 0.041796874
+- Capitalisation : 12,142,237
+- PER (prévu) : 0.36289692
+- Cours / valeur comptable : 0.045312498
 - Marge nette : -145.8%
 - Marge opérationnelle : -94.4%
 - ROE : -105.1%
@@ -71,14 +71,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- Proximar Seafood : Comparaison Sectorielle (Aquaculture) par ... : Comparaison sectorielle Proximar Seafood Aquaculture (Consommation non cyclique) - Performances sectorielles PROXI: (https://www.zonebourse.com/cours/action/PROXIMAR-SEAFOOD-118501089/secteur-consensus/)
 - Proximar Seafood AS : Comparaison Sectorielle (Aquaculture ... : Comparaison sectorielle Proximar Seafood AS Aquaculture (Consommation non cyclique) - Performances sectorielles 84Q.FRA (https://www.zonebourse.com/cours/action/PROXIMAR-SEAFOOD-AS-122419080/secteur-consensus/)
-- Proximar Seafood : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Proximar Seafood Aquaculture (Consommation non cyclique) - Performances sectorielles PROXI. (https://www.zonebourse.com/cours/action/PROXIMAR-SEAFOOD-118501089/secteur-valorisation/)
-- Proximar Seafood AS: Sector Comparison (Aquaculture) by ... : Sector comparison Proximar Seafood AS Aquaculture (Consumer Non-Cyclicals) - Sector performance 84Q:FRA (https://www.marketscreener.com/quote/stock/PROXIMAR-SEAFOOD-AS-122419080/sector-consensus/)
-- Proximar Seafood AS (OSL:PROXI) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Proximar Seafood AS (OSL:PROXI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PROXI/revenue/)
+- Compare Proximar Seafood AS (PROXI) vs. Competitors : Find Proximar Seafood AS Stock competitors. Compare other Stocks that are similar to PROXI in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:proxi/similar-stocks)
+- Proximar Seafood AS (OSL:PROXI) Statistics & Valuation MetricsProximar Seafood AS (OSL:PROXI) Stock Price, Chart & NewsR : Nov 27, 2026 · Detailed statistics for Proximar Seafood AS (OSL:PROXI) stock, including valuation metrics, financial numbers, share information and more. 5 days ago · Proximar Seafood AS, a seafood company, engages in the land-based fish farming in J (https://stockanalysis.com/quote/osl/PROXI/statistics/)
 
 ## Recherche web : résultats et perspectives
 
 - Proximar Seafood AS 2026 filings — annual reports ... : All 76 regulatory filings released by Proximar Seafood AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/proximar-seafood-as/2026/)
 - Proximar Seafood - Rapports annuels - CompaniesMarketCap.com : Changement (1 an) 🍴 Alimentation Catégories Capitalisation boursière Revenus Bénéfices Historique des prix Ratio C/B Ratio C/CA Rapports annuels Plus (https://companiesmarketcap.com/fr/proximar-seafood-as/rapports-annuels/)
 - Proximar Seafood - Annual Reports - CompaniesMarketCap.com : Proximar Seafood Annual Reports from 2020 to 2025 (https://companiesmarketcap.com/proximar-seafood-as/annual-reports/)
-- Proximar Seafood AS Investor Relations — Annual Reports ... : Dec 31, 2025 · Proximar Seafood AS investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/proximar-seafood-as/)
+- OL:PROXI Financials  Proximar Seafood AS - Investing.com : OL:PROXI Financials Explore the OL:PROXI financials. Find the Proximar Seafood AS financial statements for a comprehensive overview of the company’s financial health. (https://www.investing.com/equities/proximar-seafood-as-financial-summary)

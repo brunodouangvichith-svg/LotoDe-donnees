@@ -1,6 +1,6 @@
 # Société Anonyme des Bains de Mer et du Cercle des Étrangers à Monaco (BAIN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Monaco
 - Effectif : 5,514
 - Devise : EUR
-- Capitalisation : 3,579,432,448
-- PER (12 mois) : 21.889055
-- Cours / valeur comptable : 1.9888841
+- Capitalisation : 3,542,657,280
+- PER (12 mois) : 21.664167
+- Cours / valeur comptable : 1.9684504
 - Marge nette : 18.0%
 - Marge opérationnelle : 11.0%
 - ROE : 9.3%
@@ -34,6 +34,7 @@ Société Anonyme des Bains de Mer et du Cercle des Étrangers à Monaco operate
 | Marge brute | 777 | 689 | 637 | 604 |
 | Résultat opérationnel | 104 | 98 | 88 | 94 |
 | EBITDA | 225 | 216 | 195 | 999 |
+| Résultat net | 113 | n/d | n/d | n/d |
 | Total actif | 2,280 | 2,192 | 2,101 | 2,056 |
 | Actif courant | 424 | 395 | 316 | 427 |
 | Passif courant | 433 | 350 | 323 | 350 |
@@ -50,6 +51,8 @@ Ratios calculés :
 |---|---|---|---|---|
 | Marge brute | 90.2% | 89.7% | 90.4% | 90.5% |
 | Marge opérationnelle | 12.1% | 12.7% | 12.6% | 14.0% |
+| Marge nette | 13.1% | n/d | n/d | n/d |
+| ROE | 6.7% | n/d | n/d | n/d |
 | Croissance du CA | 12.2% | 9.1% | 5.5% | n/d |
 
 ## Résultats trimestriels (derniers trimestres publiés)
@@ -60,22 +63,19 @@ Prochaine publication de résultats : 2027-01-26
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Société des bains de mer de Monaco - Wikipedia : SBM was founded on 2 April 1863 by a sovereign order issued by Charles III, Prince of Monaco. He ceded the company to the businessman François Blanc for 1.7 million gold francs for the privilege of exploiting the monopoly on gambling in the Principal (https://en.wikipedia.org/wiki/Société_des_Bains_de_Mer_de_Monaco)
 - Société des bains de mer de Monaco — Wikipédia : Ses activités principales sont essentiellement tournées vers les métiers de l’hôtellerie-restauration, des jeux, du bien-être, des spectacles, du shopping et, plus largement, du tourisme de luxe. (https://fr.wikipedia.org/wiki/Société_des_bains_de_mer_de_Monaco)
-- Biggest Companies in Monaco by Market Cap in 2026 : Aug 1, 2026 · Des Bains de Mer Et Du Cercle Des Etrangers A Monaco S.A., usually called Monte-Carlo Société des Bains de Mer, earns its revenue from hotels, restaurants and gambling, and from renting out shops, offices and homes it owns. (https://www.value.today/headquarters/companies/monaco)
 - Largest companies in Monaco by market cap  MarketCapOf : The largest company in Monaco by market cap is S.A. des Bains de Mer et du Cercle des Étrangers à Monaco (BMRMF), worth $3.97B. Which are the three largest companies in Monaco? (https://marketcapof.com/stocks/country/monaco/)
+- Biggest Companies in Monaco by Market Cap in 2026 : Aug 1, 2026 · Des Bains de Mer Et Du Cercle Des Etrangers A Monaco S.A., usually called Monte-Carlo Société des Bains de Mer, earns its revenue from hotels, restaurants and gambling, and from renting out shops, offices and homes it owns. (https://www.value.today/headquarters/companies/monaco)
 
 ## Recherche web : résultats et perspectives
 
-- SOCIETE ANONYME DES BAINS DE MER ET DU CERCLE DES ETRANGERS A ... : La Société Anonyme des Bains de Mer et du Cercle des Étrangers à Monaco est une société anonyme de droit monégasque, ayant son siège social Place du Casino à Monte-Carlo (Principauté de Monaco). (https://www.montecarlosbm-corporate.com/wp-content/uploads/2026/11/20260930_rapport-financier-semestriel-vdef.pdf)
-- "SBM" SOCIETE ANONYME DES BAINS DE MER ET DU CERCLE ... - Pappers : 1 day ago · "SBM" SOCIETE ANONYME DES BAINS DE MER ET DU CERCLE DES ETRANGERS A MONACO à ROQUEBRUNE CAP MARTIN () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sbm-societe-anonyme-des-bains-de-mer-et-du-cercle-des-etrangers-a-monaco-775751878)
-- Société Anonyme des Bains de Mer et du Cercle des Étrangers à ... : Chiffre d'affaires, bénéfice net et comptes de Société Anonyme des Bains de Mer et du Cercle des Étrangers à Monaco (BAIN) de 2022 à 2026 : compte de résultat, bilan et flux de trésorerie, annuels et trimestriels. (https://tickerlandia.com/fr/actions/societe-anonyme-des-bains-de-mer-et-du-cercle-des-etrangers-a-monaco-bain/finances)
-- La Société Anonyme des Bains de Mer et du Cercle des ... : Jul 8, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 861,57 millions d'euros, contre 768,03 millions d'euros l'exercice précédent. Le bénéfice net... (https://www.zonebourse.com/actualite-bourse/la-societe-anonyme-des-bains-de-mer-et-du-cercle-des-etrangers-a-monaco-publie-ses-resultats-pour-l-ce7f5ed9d180f12c)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Passat Société Anonyme (ALPAS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 195
 - Devise : EUR
-- Capitalisation : 18,408,982
-- PER (12 mois) : 5.5294113
-- Cours / valeur comptable : 0.41235304
+- Capitalisation : 19,192,344
+- PER (12 mois) : 5.6976743
+- Cours / valeur comptable : 0.4299
 - Marge nette : 5.7%
 - Marge opérationnelle : 7.3%
 - ROE : 8.3%
@@ -65,14 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Passat Société Anonyme (6JF) Chiffre d'affaires - Investing.com : Nov 17, 2026 · Le chiffre d'affaires de Passat Société Anonyme pour les douze derniers mois est de 58,576 millions. Consulter tendances, graphiques du Chiffre d'affaires de Passat Société Anonyme et plus. (https://fr.investing.com/pro/DB:6JF/explorer/total_rev)
-- Informations investisseurs du groupe PASSAT Passat.fr : Mise à disposition des informations financières de la société PASSAT à travers les communiqués et documents financiers classés par années. (https://www.passat.fr/informations-investisseurs.html)
-- Passat Société Anonyme (PSATP) Capitalisation - Investing.com : Mar 31, 2024 · Le Capitalisation actuel de Passat Société Anonyme est de 18,503 M. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de PSATP à ses concurrents. (https://fr.investing.com/pro/BATS-CHIXE:PSATP/explorer/marketcap)
-- Action Passat  Cours ALPAS Bourse Euronext Paris - Zonebourse : 2 days ago · La répartition géographique du CA est la suivante : France et Belgique (88,1%), Europe (2,2%), Etats-Unis et Canada (9,7%). (https://www.zonebourse.com/cours/action/PASSAT-15737493/)
+- Groupe PSA — Wikipédia : PSA (Peugeot Société Anonyme) est fondé en 1966 7 à Sochaux. Il s'agit en fait d'un transfert juridique de la Société des Automobiles Peugeot qui devient PSA. (https://fr.wikipedia.org/wiki/Groupe_PSA)
+- Passat: Actionnaires Dirigeants et Profil Société  ALPAS ... : Passat: Présentation de la société Passat, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/PASSAT-15737493/societe/)
+- Passat Société Anonyme (6JF) Chiffre d'affaires - Investing.com : Nov 17, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à Passat Société Anonyme car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte... (https://fr.investing.com/pro/DB:6JF/explorer/total_rev)
+- Passat Société Anonyme (FRA:6JF) Stock Price & OverviewSociété PASSAT (342721107) à SAINT-GERMAIN-EN-LAYE (78100).Groupe : Dec 7, 2026 · Get the latest Passat Société Anonyme (FRA:6JF) stock price quote with financials, statistics, dividends, charts, historical data and more. Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur  (https://stockanalysis.com/quote/fra/6JF/)
 
 ## Recherche web : résultats et perspectives
 
-- Informations investisseurs du groupe PASSAT Passat.fr : Mise à disposition des informations financières de la société PASSAT à travers les communiqués et documents financiers classés par années. (https://www.passat.fr/informations-investisseurs.html)
+- EPA:ALPAS Financials  Passat - Investing.com : Find the Passat financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Passat... (https://www.investing.com/equities/passat-financial-summary)
 - Comptes et résultats Passat : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Passat : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/passat-FR0000038465-comptes.html)
-- Société PASSAT (342721107) : Chiffre d'affaires, statuts ... : PASSAT à SAINT-GERMAIN-EN-LAYE (78100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/passat-342721107)
-- Société PASSAT à SAINT-GERMAIN-EN-LAYE (78100). Chiffre d ... : Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. (https://www.societe.com/societe/passat-342721107.html)
+- Informations investisseurs du groupe PASSAT Passat.fr : Mise à disposition des informations financières de la société PASSAT à travers les communiqués et documents financiers classés par années. (https://www.passat.fr/informations-investisseurs.html)
+- Passat Société Anonyme (EPA:ALPAS) Financials Overview : 4 days ago · Financials overview for Passat Société Anonyme (EPA:ALPAS) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/ALPAS/financials/)

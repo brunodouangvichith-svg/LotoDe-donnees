@@ -1,6 +1,6 @@
 # ABIONYX Pharma SA (ABNX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 49
 - Devise : EUR
-- Capitalisation : 67,463,560
-- PER (prévu) : -4.529412
-- Cours / valeur comptable : 12.031249
+- Capitalisation : 72,194,776
+- PER (prévu) : -4.847059
+- Cours / valeur comptable : 12.874999
 - Marge nette : -136.6%
 - Marge opérationnelle : -136.3%
 - ROE : -92.3%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Abionyx Pharma : secteur d’activité, comparables et performances boursières  ABC Bourse : Abionyx Pharma évolue au sein du secteur Produits pharmaceutiques et biotechnologies. 
-- Faut-il Acheter l'Action ABIONYX PHARMA ? : 1 week ago - Cette liste n’est pas exhaustive et il existe de nombreuses autres entreprises pharmaceutiques et biotechnologiques qui… 
-- ABIONYX Pharma S.A. (ABNX.PA) : cours, analyse et score  Investlytic : Secteur : médiane des sociétés du même secteur cotées sur la même place, relevée le 06/11/2026. Concurrents : sociétés comparables désignées par le fournisseur de données. 
-- ABIONYX Pharma : Comparaison sectorielle par Notation Surperformance© : December 20, 2024 - Comparaison sectorielle ABIONYX Pharma Médicaments bio-thérapeutiques (Santé) - Performances sectorielles ABNX.EPA 
+- Abionyx Pharma : secteur d’activité, comparables et ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ABNXp)
+- ABIONYX Pharma SA : Comparaison sectorielle par Notation ... : Comparaison sectorielle ABIONYX Pharma SA Médicaments bio-thérapeutiques (Santé) - Performances sectorielles ABNX:EPA (https://www.zonebourse.com/cours/action/ABIONYX-PHARMA-SA-64752195/secteur-notations/)
+- ABIONYX PHARMA Cours Action ABNX, Cotation ... - Boursorama : Le cours de l'action ABIONYX PHARMA ABNX en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPABNX/)
+- ABIONYX Pharma SA : Comparaison Sectorielle (Médicaments bio ... : Comparaison sectorielle ABIONYX Pharma SA Médicaments bio-thérapeutiques (Santé) - Performances sectorielles 0RAG:LON (https://www.zonebourse.com/cours/action/ABIONYX-PHARMA-SA-23420167/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
+- Comptes et résultats Abionyx Pharma : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Abionyx Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/abionyx-pharma-FR0012616852-comptes.html)
 - Société ABIONYX PHARMA : Chiffre d'affaires, statuts, extrait ... : ABIONYX PHARMA à BALMA (31130) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/abionyx-pharma-481637718)
-- Comptes et résultats Abionyx Pharma : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Abionyx Pharma : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/abionyx-pharma-FR0012616852-comptes.html)
-- ABIONYX Pharma annonce ses résultats annuels 2025 : Toulouse, FRANCE, Fullerton, CA, USA, 12 mars 2026 à 18h00 CET - ABIONYX Pharma, (FR0012616852 – ABNX – éligible PEA PME), société biopharmaceutique de nouvelle génération qui développe des thérapies innovantes dans le sepsis et les soins intensifs,  (https://www.abionyx.com/images/pdfs/cp/2026/CP_Abionyx_120326_f0e3b.pdf)
-- ABIONYX Pharma annonce ses résultats annuels 2024 : Toulouse, FRANCE, Lakeland MI, USA, le 5 mars 2025 à 7h30 – ABIONYX Pharma (FR0012616852 - ABNX - éligible PEA PME), biopharma de nouvelle génération dédiée au développement de biomédicaments innovants basés sur une apolipoprotéine apoA-I recombinant (https://www.abionyx.com/images/pdfs/cp/2025/CP_Abionyx_050325_FR_56129.pdf)
+- ABIONYX Pharma annonce ses résultats annuels 2024 : Comme publié le 27 février dernier, le groupe ABIONYX Pharma a enregistré un chiffre d'affaires consolidé de 4,6 M€ pour l'exercice 2024, dont 4,26 M€ en préclinique et 0,28 M€ en clinique. (https://www.abionyx.com/images/pdfs/cp/2025/CP_Abionyx_050325_FR_56129.pdf)
+- ABIONYX Pharma : chiffre d'affaires et trésorerie 2026 - Infonet : Aug 31, 2026 · Sur la même période de l'an dernier, le chiffre d'affaires consolidé s'élevait à 2,1 millions d'euros, déjà intégralement issu d'IRIS Pharma. Le repli est donc réel en rythme semestriel, mais il reste circonscrit à une base de revenus  (https://infonet.fr/actualite/levees-de-fonds/abionyx-pharma-activite-financiere-2026/)

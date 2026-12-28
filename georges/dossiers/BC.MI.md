@@ -1,6 +1,6 @@
 # Brunello Cucinelli S.p.A. (BC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,542
 - Devise : EUR
-- Capitalisation : 4,859,279,872
-- PER (12 mois) : 35.909546
-- PER (prévu) : 26.864458
-- Cours / valeur comptable : 8.868206
+- Capitalisation : 4,925,920,256
+- PER (12 mois) : 35.68473
+- PER (prévu) : 27.349371
+- Cours / valeur comptable : 8.989824
 - Marge nette : 9.4%
 - Marge opérationnelle : 16.9%
 - ROE : 26.8%
@@ -73,14 +73,11 @@ Prochaine publication de résultats : 2027-02-22
 
 ## Recherche web : secteur et parts de marché
 
-- Top Brunello Cucinelli Competitors & Lookalikes : Discover Brunello Cucinelli's top competitors in 2026: Columbia Sportswear Company, Crocs, Inc., Van Cleef & Arpels. Get real-time competitive intelligence and market analysis. (https://markets.apistemic.com/companies/brunello-cucinelli-s-p-a-89k7g)
-- Brunello Cucinelli SpA (PK) (BCUCY) Comparaison des ... : Dec 12, 2026 · Brunello Cucinelli SpA (PK) (BCUCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BCUCY/concurrents)
 - Brunello Cucinelli S.p.A. (BCUCY) Stock Competitors & Similar ... : Brunello Cucinelli S.p.A. (BCUCY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BCUCY/peers/comparison)
-- Brunello Cucinelli Competitors - Comparably : See below how Brunello Cucinelli compares to its competitors with CEO Rankings, Product & Services, NPS, Pricing, Customer Services, Overall Culture Score, eNPS, Gender and Diversity Scores. (https://www.comparably.com/companies/brunello-cucinelli/competitors)
+- Brunello Cucinelli SpA (PK) (BCUCY) Comparaison des ... : Dec 12, 2026 · Brunello Cucinelli SpA (PK) (BCUCY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BCUCY/concurrents)
+- Top Brunello Cucinelli Competitors & Lookalikes : Discover Brunello Cucinelli's top competitors in 2026: Columbia Sportswear Company, Crocs, Inc., Van Cleef & Arpels. Get real-time competitive intelligence and market analysis. (https://markets.apistemic.com/companies/brunello-cucinelli-s-p-a-89k7g)
+- Brunello Cucinelli SpA (BCUCF) Competitors 2026 - GuruFocus : Compare Brunello Cucinelli SpA (BCUCF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/BCUCF/analysis)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports  Investor  Services  Brunello Cucinelli : Visit investor.brunellocucinelli.com and discover the Financial Reports from 2009 till date by Brunello Cucinelli S.p.A.. Download the documents. (https://investor.brunellocucinelli.com/en/services/archive/investor/financial-reports/2025)
-- Brunello Cucinelli S.p.A. publie ses résultats annuels pour l ... : Feb 18, 2026 · Sur l'ensemble de l'exercice, la société a enregistré un chiffre d'affaires de 1 407,95 millions EUR contre 1 278,54 millions EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/brunello-cucinelli-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ddddf8dfe26)
-- BCUCF  Brunello Cucinelli S.p.A. Annual Income Statement - WSJBrunello Cucinelli Annual Report 2025 - Bilancio Consolida : Brunello Cucinelli S.p.A. annual income statement. View BCUCF financial statements in full, including balance sheets and ratios. Apr 1, 2026 · Brunello Cucinelli (BC · IT0004764699) Annual Report 2025, published April 1, 2026. "Bilancio Consolidato 2 (https://www.wsj.com/market-data/quotes/BCUCF/financials/annual/income-statement)
-- Brunello Cucinelli Annual Report 2025 - Bilancio Consolidato… : Apr 1, 2026 · Brunello Cucinelli (BC · IT0004764699) Annual Report 2025, published April 1, 2026. "Bilancio Consolidato 2025 comprensivo della Rendicontazione Consolidata di Sostenibilità (Pdf)" (https://financialfilings.com/filings/brunello-cucinelli/annual-report/2026/33136505/)
+- recherche indisponible (No results found.)

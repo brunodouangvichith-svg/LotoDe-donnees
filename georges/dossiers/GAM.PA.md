@@ -1,6 +1,6 @@
 # Gaumont SA (GAM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -60,22 +60,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Gaumont — Wikipédia : La société se diversifie dans la production de films en 1897, en raison du nombre important de produits concurrents bien que le marché soit très récent. (https://fr.wikipedia.org/wiki/Gaumont)
-- Analyse Pathé Gaumont Cinemas de la part de marché pour ... : Voir les performances de Pathé Gaumont Cinemas en septembre 2026, analyser l'état des actions et la situation financière de Pathé Gaumont Cinemas, découvrir les principaux concurrents de Pathé Gaumont Cinemas, son empreinte numérique et bien plus enc (https://www.similarweb.com/fr/company/cinemaspathegaumont.com/)
-- Gaumont SA (GAM.PA) Stock Price, News, Quote & History ... : Gaumont SA, together with its subsidiaries, engages in production of all media in Central and Eastern Europe, Asia, North America, Latin America, Western Europe, and internationally. (https://finance.yahoo.com/quote/GAM.PA/?fr=sycsrp_catchall)
-- Gaumont : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Gaumont Production et distribution de films et téléfilms (Consommation cyclique) - Performances sectorielles GAM:EPA (https://www.zonebourse.com/cours/action/GAUMONT-5020/secteur-finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats et Publications  Gaumont : Information réglementée, résultats, rapports annuels et assemblées générales : consultez les publications financières de Gaumont. (https://www.gaumont.com/fr/finance)
 - Communiqué de presse - Résultats 2025 - gaumont.com : Le chiffre d'affaires de l'activité de production et de distribution de programmes audiovisuels s'élève à M€ 70,3 en 2025 contre M€ 51,1 en 2024. Huit programmes ont été livrés en 2025, contre quatre en 2024. (https://www.gaumont.com/sites/com/files/2026-03/Résultats+annuels+consolidés+au+31+décembre+2025.pdf)
 - Comptes et résultats Gaumont : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Gaumont : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gaumont-FR0000034894-comptes.html)
-- GAUMONT : Résultats annuels consolidés au 31 décembre 2025 : Mar 12, 2026 · Le chiffre d'affaires de la distribution de films en salles en France s'élève à M€ 14,0 en 2025 contre M€ 7,4 en 2024. Huit films sortis en 2025 ont enregistré au cours de l'année 5,0 millions... (https://fr.finance.yahoo.com/actualites/gaumont-résultats-annuels-consolidés-au-200000272.html)
+- Gaumont SA (via Public) / GAUMONT : Résultats annuels ... : Mar 12, 2026 · GAUMONT : Résultats annuels consolidés au 31 décembre 2025 Gaumont SA published this content on March 12, 2026, and is solely responsible for the information contained herein. (https://ebs.publicnow.com/view/3FDABD146CDB5F07377EF47AF2A65E09C89F817C)

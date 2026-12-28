@@ -1,6 +1,6 @@
 # SpareBank 1 Nord-Norge (NONG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Norway
 - Effectif : 930
 - Devise : NOK
-- Capitalisation : 18,686,078,976
-- PER (12 mois) : 13.332377
-- PER (prévu) : 11.228281
-- Cours / valeur comptable : 0.95916885
+- Capitalisation : 18,872,817,664
+- PER (12 mois) : 13.465615
+- PER (prévu) : 11.340492
+- Cours / valeur comptable : 0.96875435
 - Marge nette : 51.5%
 - Marge opérationnelle : 65.4%
 - ROE : 15.3%
 - Rendement du dividende (%) : 4.57
 - Bêta : 0.367
-- Plus haut 52 sem. : 186.26
+- Plus haut 52 sem. : 187.98
 - Plus bas 52 sem. : 141.3
 
 ## Activité (Yahoo Finance)
@@ -63,8 +63,14 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- SpareBank 1 - Wikipedia : SpareBank 1 is a Norwegian alliance and brand name for a group of savings banks. The alliance is organised through the holding company SpareBank 1 Gruppen AS owned by the participating banks. (https://en.wikipedia.org/wiki/Sparebank_1)
+- SpareBank 1 Nord-Norge (SPXXF) Stock Competitors & Similar ...Sparebank 1 Nord Norge (0J1N) Publicly Disclosed ... - ADV : SpareBank 1 Nord-Norge (SPXXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sparebank 1 Nord Norge (0J1N) key stats comparison - compare competitors by mark (https://seekingalpha.com/symbol/SPXXF/peers/comparison)
+- Sparebank 1 Nord Norge (0J1N) Publicly Disclosed ... - ADVFN : Sparebank 1 Nord Norge (0J1N) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0J1N/competitors)
+- Sparebank 1 Nord Norge (0J1N) Comparaison des Concurrents ... : Sparebank 1 Nord Norge (0J1N) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J1N/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sparebank 1 Nord-Norge (NONG.OL) Annual Report : Dec 16, 2026 · Sparebank 1 Nord-Norge (NONG.OL) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/nong-ol/annual-report/)
+- Annual reports and presentations  Sparebanken Norge : Quarterly reports, annual reports and other financial publications from Sparebanken Norge. (https://ir.sparebankennorge.no/en/reports-and-presentations)
+- SpareBank 1 Nord-Norge Annual Report 2025 - Meeting of the ... : Mar 5, 2026 · Selskapet eies 85 prosent av SpareBank 1 Nord-Norge, og 15 prosent av SpareBank 1 Helgeland. Selskapet har forretningsansvar for produktområdene leasing og salgspantfinansiering, med Nord-Norge som det primære markedsområdet. (https://financialfilings.com/filings/sparebank-1-nord-norge/annual-report/2026/32903576/)
+- SpareBank 1 Nord-Norge 2026 filings: annual reports ... : All 294 regulatory filings released by SpareBank 1 Nord-Norge in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-nord-norge/2026/)

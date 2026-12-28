@@ -1,6 +1,6 @@
 # Argan SA (ARG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 28
 - Devise : EUR
-- Capitalisation : 1,627,468,288
-- PER (12 mois) : 6.1359224
-- PER (prévu) : 10.317273
-- Cours / valeur comptable : 0.6573473
+- Capitalisation : 1,625,233,792
+- PER (12 mois) : 6.1262136
+- PER (prévu) : 10.300947
+- Cours / valeur comptable : 0.6563072
 - Marge nette : 102.8%
 - Marge opérationnelle : 78.5%
 - ROE : 11.1%
@@ -83,4 +83,4 @@ Prochaine publication de résultats : 2027-01-21
 - Actualités & Chiffres clés - Argan : 4 days ago · Découvrez en détails les actualités et les chiffres clés des dernières années. ARGAN vous dévoile les informations importantes. (https://www.argan.fr/actualites-chiffres-cles/)
 - Résultats annuels 2025 d'ARGAN : Jul 20, 2026 · Au premier semestre 2026, ARGAN enregistre une nouvelle fois des performances financières excellentes qui illustrent la solidité de son modèle de croissance rentable, conjuguée à une gestion rigoureuse de son endettement, dans un envir (https://www.argan.fr/resultats-du-s1-2026-des-revenus-et-un-patrimoine-renforces/)
 - Argan : comptes, chiffre d'affaires, résultat net et bilan : Les comptes 2025 d'Argan prolongent la trajectoire des exercices précédents. Le chiffre d'affaires progresse de 6,9 %, à 212 M€ contre 198 M€ sur l'exercice précédent. Le résultat net s'établit à 245 M€. Sur 4 ans, le chiffre d'affaires affiche une c (https://www.ideal-investisseur.fr/actions/argan-FR0010481960-comptes.html)
-- Résultats entreprise ARGAN, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ARGAN ARG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPARG/)
+- Résultats de Argan SA - Investing.com : Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Argan SA (ARGAN). (https://fr.investing.com/equities/argan-sa-earnings)

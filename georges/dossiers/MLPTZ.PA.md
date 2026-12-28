@@ -1,6 +1,6 @@
 # Reboost Blockchain Corp. (MLPTZ.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -51,14 +51,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Société REBOOST BLOCKCHAIN CORP : Chiffre d ... - Pappers : May 19, 2026 · La Société a pour objet, directement ou indirectement, en France et dans tout autre pays : la prise d'intérêts et de participations dans toutes société ou entreprise française ou étrangère par tout moyen,... Voir plus. Domiciliez votre (https://www.pappers.fr/entreprise/reboost-blockchain-corp-833663172)
-- Reboost Blockchain Corp. : Résultats annuels 202 : REBOOST BLOCKCHAIN CORP. est une société spécialisée dans la prise de participations dans des entreprises technologiques et dans la sécurisation de protocoles décentralisés. (https://pyratzcorp.com/documents/press/2026-04-17-annual-results-2025.pdf)
 - Reboost Blockchain Corp. (MLPTZ.PA) - Yahoo Finance : Find the latest Reboost Blockchain Corp. (MLPTZ.PA) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/MLPTZ.PA/?fr=sycsrp_catchall)
-- Coretech 5 devient Reboost Blockchain Corp - Boursier.com : Jul 2, 2025 · Conseils et cours de l'action Pyratz Corp (ex Reboost Blockchain Corp, ex-Coretech 5) - MLPTZ - FR0013371507. Retrouvez nos infos exclusives, l'historique de cotation. (https://www.boursier.com/actions/actualites/news/coretech-5-devient-reboost-blockchain-corp-961825.html)
+- Société REBOOST BLOCKCHAIN CORP : Chiffre d ... - Pappers : May 19, 2026 · La Société a pour objet, directement ou indirectement, en France et dans tout autre pays : la prise d'intérêts et de participations dans toutes société ou entreprise française ou étrangère par tout moyen,... Voir plus. Domiciliez votre (https://www.pappers.fr/entreprise/reboost-blockchain-corp-833663172)
+- Reboost Blockchain Corp. Company Information - Simply Wall St : Learn more about Reboost Blockchain Corp. (MLCOT). From their employee growth over the years and their exchange listings. (https://www.simplywall.st/stocks/fr/pharmaceuticals-biotech/epa-mlcot/reboost-blockchain-shares/information)
+- Reboost Blockchain Corp. : Résultats annuels 202 : REBOOST BLOCKCHAIN CORP. est une société spécialisée dans la prise de participations dans des entreprises technologiques et dans la sécurisation de protocoles décentralisés. (https://pyratzcorp.com/documents/press/2026-04-17-annual-results-2025.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- Société REBOOST BLOCKCHAIN CORP : Chiffre d'affaires, statuts ... : May 19, 2026 · REBOOST BLOCKCHAIN CORP à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/reboost-blockchain-corp-833663172)
 - Reboost Blockchain Corp. : Résultats annuels 2025 : Les comptes annuels de l'exercice du 1er janvier 2025 au 31 décembre 2025, certifiés par les Commissaires aux Comptes, sont caractérisés par les données suivantes : (https://www.pyratzlabs.com/documents/press/2026-04-17-annual-results-2025.pdf)
-- REBOOST BLOCKCHAIN CORP - docs.publicnow.com : Au terme de la mission de présentation et d’établissement des comptes annuels de l’entreprise REBOOST BLOCKCHAIN CORP que vous nous avez confiée, nous déclarons que les comptes annuels de l’exercice du 1er janvier 2025 au 31 décembre 2025, caractéris (https://docs.publicnow.com/viewDoc?filename=167978\EXT\50C423EEC4E91E9F4A981BC5EF838A1042D1D3DF_0A9E3588BEB4CD64702D70E4FAAE7E2D6BCB80BA.PDF)
-- Société REBOOST BLOCKCHAIN CORP à PARIS (75008). Chiffre d ... : Valeur économique calculée à partir de sa rentabilité, sa structure financière, ses perspectives de croissance et son environnement de marché. Bilan, annexes, rapport de gestions, rapport du CAC… Publiez votre annonce légale avec Societe.com et recev (https://www.societe.com/societe/reboost-blockchain-corp-833663172.html)
+- Société REBOOST BLOCKCHAIN CORP : Chiffre d'affaires, statuts ... : May 19, 2026 · REBOOST BLOCKCHAIN CORP à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/reboost-blockchain-corp-833663172)
+- Résultats Annuels - 17/04/2026 à 23:59 - Boursorama : Apr 17, 2026 · REBOOST BLOCKCHAIN CORP. est une société spécialisée dans la prise de participations dans des entreprises technologiques et dans la sécurisation de protocoles décentralisés. (https://www.boursorama.com/bourse/actualites/resultats-annuels-1a31846f430c62f126c598c94e680af3)
+- Reboost Blockchain Balance Sheet Health - Simply Wall St : Jul 2, 2026 · Discover Reboost Blockchain's balance sheet and financial health metrics. From total debt, total equity, assets to cash-on-hand, interest coverage and more. (https://simplywall.st/stocks/fr/pharmaceuticals-biotech/epa-mlptz/reboost-blockchain-shares/health)

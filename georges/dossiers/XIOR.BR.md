@@ -1,6 +1,6 @@
 # Xior Student Housing NV (XIOR.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 252
 - Devise : EUR
-- Capitalisation : 1,228,081,024
-- PER (12 mois) : 15.028571
-- PER (prévu) : 11.080682
-- Cours / valeur comptable : 0.6915593
+- Capitalisation : 1,225,746,304
+- PER (12 mois) : 15.0
+- PER (prévu) : 11.059616
+- Cours / valeur comptable : 0.69024456
 - Marge nette : 50.5%
 - Marge opérationnelle : 51.4%
 - ROE : 6.7%
@@ -69,12 +69,12 @@ Prochaine publication de résultats : 2027-02-02
 
 - Xior Student Housing NV : Comparaison Sectorielle de la ... : Comparaison sectorielle Xior Student Housing NV Sociétés de placement immobilier résidentiel (Immobilier) - Performances sectorielles 0RD8:LON (https://www.zonebourse.com/cours/action/XIOR-STUDENT-HOUSING-NV-25531281/secteur-valorisation/)
 - Xior Student Housing NV : Comparaison sectorielle de la santé ... : Comparaison sectorielle Xior Student Housing NV Sociétés de placement immobilier résidentiel (Immobilier) - Performances sectorielles XIORb: (https://www.zonebourse.com/cours/action/XIOR-STUDENT-HOUSING-NV-111967173/secteur-finances/)
-- Xior Student Housing NV (XIOR.BR) Stock Price, News, Quote ... : Find the latest Xior Student Housing NV (XIOR.BR) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/XIOR.BR/?fr=sycsrp_catchall)
-- XIOR ST HOUS Cours Action XIOR, Cotation Bourse Euronext ... : Le cours de l'action XIOR ST HOUS XIOR sur Boursorama : historique de la cotation sur Euronext Bruxelles, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/FF11-XIOR/)
+- Xior Student Housing N.V. Research & Ratings  XIOR  Barron's : Xior Student Housing NV operates as a real estate company, which engages in the provision of student housing services. It operates through the Belgium and The Netherlands geographical... (https://www.barrons.com/market-data/stocks/xior/research-ratings?countrycode=be)
+- Xior Student Housing NV (XIOR.F) Bêta (5 ans) - Investing.com : La section suivante rassemble les informations en termes de Bêta (5 ans) pour Xior Student Housing NV : Nous avons identifié les entreprises suivantes comme étant similaires à Xior... (https://fr.investing.com/pro/OTCPK:XIOR.F/explorer/beta)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025 Xior Student Housing : L'Assemblée Générale Annuelle de Xior Student Housing NV s'est tenue le 15 mai 2025, au cours de laquelle, entre autres, les comptes annuels de 2024 ont été approuvés. (https://uploads.xior.be/website/6980c1bdcc2bb/xior-annual-results-2025-fr-03-02-2026.pdf)
 - Xior investor reports and presentations - Xior : Consult Xior's most recent reports and presentations. Annual reports & company presentations. (https://corporate.xior.be/en/investors/reports-and-presentations)
+- Résultats annuels 2025 Xior Student Housing : Le rapport annuel sera mis à la disposition des actionnaires sur le site corporate.xior.be à partir du 14 avril 2026 (avant l'ouverture de la bourse) et pourra être obtenu sur simple demande au siège de la Société (Frankrijklei 64-68, 2000 Anvers ou  (https://uploads.xior.be/website/6980c1bdcc2bb/xior-annual-results-2025-fr-03-02-2026.pdf)
 - Xior rapports et présentations relations d'investtiseurs : Apr 14, 2026 · Consultez les derniers rapports et présentations des relations avec les investisseurs de Xior Student Housing ici. Vous trouverez ici les rapports annuels et les présentations des entreprises. (https://corporate.xior.be/fr/investisseurs/rapports-et-presentations)
 - Comptes et résultats Xior : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Xior : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/xior-BE0974288202-comptes.html)

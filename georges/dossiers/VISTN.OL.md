@@ -1,6 +1,6 @@
 # Vistin Pharma ASA (VISTN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 74
 - Devise : NOK
-- Capitalisation : 818,157,760
-- PER (12 mois) : 13.085107
-- Cours / valeur comptable : 2.4715338
+- Capitalisation : 813,723,264
+- PER (12 mois) : 13.014185
+- Cours / valeur comptable : 2.458138
 - Marge nette : 14.5%
 - Marge opérationnelle : 16.5%
 - ROE : 19.5%
@@ -72,11 +72,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Vistin Pharma ASA: Actionnaires Dirigeants et Profil Société ... : Oct 29, 2026 · Vistin Pharma propose les produits suivants Metformine HCl (API) ; Metformine DC (granulés compressibles directs) ; Distribution personnalisée des particules (PSD) et Premix (Metformine + MgSt,... (https://www.zonebourse.com/cours/action/VISTIN-PHARMA-ASA-22400915/societe/)
-- Vistin Pharma ASA (OSL:VISTN) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Vistin Pharma ASA (OSL:VISTN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VISTN/revenue/)
+- Compare Vistin Pharma ASA (VISTN) vs. Competitors : Find Vistin Pharma ASA Stock competitors. Compare other Stocks that are similar to VISTN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:vistn/similar-stocks)
 - Vistin Pharma ASA : Performances sectorielles - Pharmacies ... : Comparaison sectorielle Vistin Pharma ASA Pharmacies génériques (Santé) - Performances sectorielles VISTN: (https://www.zonebourse.com/cours/action/VISTIN-PHARMA-ASA-22400915/secteur/)
+- Vistin Pharma ASA (OSL:VISTN) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Vistin Pharma ASA (OSL:VISTN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/VISTN/revenue/)
 - Investors - Vistin Pharma : Vistin Pharma is strongly committed to maintaining an open dialogue with our shareholders, potential investors, analysts, investment banks and the financial markets. (https://www.vistin.com/investors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- 2025 Annual Report Vistin Pharma ASA : Please find attached the Annual Report for 2025 for Vistin Pharma ASA (VISTN). There is no material changes in the financial statement compared to the preliminary full year result presented on 12 February 2026. (https://www.vistin.com/announcement/2025-annual-report-vistin-pharma-asa)
+- OL:VISTN Financials  Vistin Pharma ASA - Investing.com : This summary highlights critical numbers from key financial reports, including the Vistin Pharma ASA annual report, the income statement, balance sheet, and cash flow statement. (https://www.investing.com/equities/vistin-pharma-asa-financial-summary)
+- Vistin Pharma ASA (VISTN) Earnings Date & Report - Investing.com : On this page, you can find detailed information about Vistin Pharma ASA earnings and financial performance, including the latest Vistin Pharma ASA earnings report, Vistin... (https://www.investing.com/equities/vistin-pharma-asa-earnings)
+- Vistin Pharma Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Vistin Pharma investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/vistin-pharma/)

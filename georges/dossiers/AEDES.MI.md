@@ -1,6 +1,6 @@
 # Aedes Spa (AEDES.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Italy
 - Effectif : 1
 - Devise : EUR
-- Capitalisation : 10,473,962
-- Cours / valeur comptable : 0.9008811
+- Capitalisation : 10,243,483
+- Cours / valeur comptable : 0.88105726
 - Marge nette : -2.8%
 - Marge opérationnelle : -15.4%
 - ROE : -10.5%
@@ -63,14 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Aedes Spa (BIT:AEDES) Revenue by Segment & Geography : Detailed annual and quarterly revenue breakdowns for Aedes Spa (BIT:AEDES), including sales by segment and geography. 
-- Spa Market Size, Growth & 2032 Research Report : October 23, 2026 - The global spa market size is valued at $164.7B in 2026 and projected to reach $236.8B by 2032, driven by subscription-based… 
-- Aedes (BIT:AEDES) Stock Price - Simply Wall St : Find the latest Aedes Spa (BIT:AEDES) stock price, share price history, and explore other investor’s opinions to make your investment… 
-- Aedes Spa: Shareholders Board Members Managers and Company Profile  IT0005708174  MarketScreener : …Ligure per Imprese e Costruzioni SpA, formerly known as Restart SpA, is an Italy-based company active in the real estate investment sector. 
+- Aedes Spa (BIT:AEDES) Stock Price, Chart & NewsAction Aedes Spa  Cours AEDES Bourse Borsa Italiana - ZonebourseAedes Spa : 4 days ago · Fundamental and historical data is provided by S&P Global Market Intelligence. Get the latest Aedes Spa (BIT:AEDES) stock price quote with financials, statistics, dividends, charts, historical data and more. Dec 11, 2026 · Les principale (https://stockanalysis.com/quote/bit/AEDES/)
+- Aedes Spa : Performances sectorielles - Sociétés de placement ... : Comparaison sectorielle Aedes Spa Sociétés de placement immobilier diversifié (Immobilier) - Performances sectorielles AEDES:BIT (https://www.zonebourse.com/cours/action/AEDES-SPA-46980234/secteur/)
+- Aedes Spa (BIT:AEDES) Financials Overview - Stock Analysis : 5 days ago · Financials overview for Aedes Spa (BIT:AEDES) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/AEDES/financials/)
+- Spa Taille Du Marché, Part Et Prévisions à 2032Étude de marché Spa et bien-être par ville - MarketLensAedes SpA (AEDES)  : Explorez la taille globale du marché Spa, la part, les tendances et le paysage concurrentiel. Analyse complète et prévisions de l'industrie à 2032. L'emplacement doit offrir une visibilité et un flux de clientèle compatible avec vos prix : centres-vi (https://www.databridgemarketresearch.com/fr/reports/global-spa-market)
 
 ## Recherche web : résultats et perspectives
 
 - Aedes S.p.A. 2026 filings — annual reports & disclosures : All 62 regulatory filings released by Aedes S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/restart/2026/)
 - Aedes S.p.A. -Annual Report 2025 - financialfilings.com : Apr 2, 2026 · Aedes S.p.A. (IT0005708174) Annual Report 2025, published April 2, 2026. "AEDES SPA: RELAZIONE FINANZIARIA ANNUALE AL 31 DICEMBRE 2025 (PDF)" (https://financialfilings.com/filings/restart/annual-report/2026/33168091/)
-- Société AEDES (819878158) : Chiffre d'affaires, statuts ... : Jun 28, 2019 · AEDES à LAMBESC (13410) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/aedes-819878158)
+- Aedes Spa (BIT:AEDES) Financials Overview - Stock Analysis : 5 days ago · Financials overview for Aedes Spa (BIT:AEDES) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/AEDES/financials/)
 - Aedes Spa (BIT:AEDES) Cash Flow Statement - Stock Analysis : Detailed annual and quarterly cash flow statements for Aedes Spa (BIT:AEDES), including operating cash flow, capital expenditures and free cash flow. (https://stockanalysis.com/quote/bit/AEDES/financials/cash-flow-statement/)

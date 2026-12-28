@@ -1,6 +1,6 @@
 # Green Earth Group N.V. (EARTH.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 41
 - Devise : EUR
-- Capitalisation : 11,120,779
-- Cours / valeur comptable : -0.7447698
+- Capitalisation : 10,995,826
+- Cours / valeur comptable : -0.7364016
 - Marge nette : 0.0%
 - Marge opérationnelle : -651.9%
 - Liquidité générale : 0.24
@@ -30,7 +30,7 @@ Green Earth Group N.V. invests in, develops, and manages carbon credits and biod
 | Chiffre d'affaires | 0 | 0 | 0 | 1 |
 | Marge brute | 0 | -0 | 0 | 0 |
 | Résultat opérationnel | -3 | -4 | -3 | -1 |
-| EBITDA | n/d | n/d | -3 | n/d |
+| EBITDA | -3 | n/d | -3 | n/d |
 | Résultat net | -5 | -4 | -3 | -1 |
 | Total actif | 12 | 8 | 11 | 9 |
 | Actif courant | 2 | 1 | 6 | 6 |
@@ -63,11 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- GREEN EARTH GROUP  NL0009169515  Euronext exchange Live quotes : Stock GREEN EARTH GROUP N.V. Common Stock NL0009169515 XAMS Euronext Amsterdam Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/NL0009169515-XAMS/market-information)
-- Green Earth Group N.V. Stock (EARTH) - Quote Euronext ... : Sep 3, 2020 · Green Earth Group N.V. is a project developer of high-qualisty, large-Scale carbon and biodiversity projects accredited by third parties. The Group is focused on nature conservation and helping biodiversity flourish by assisting governm (https://www.marketscreener.com/quote/stock/GREEN-EARTH-GROUP-N-V-6434/)
-- Green Earth Group NV (EARTH) Peers & Similar Stocks ... - ADVFN : Green Earth Group NV (EARTH) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/EURONEXT/EARTH/peers-comparison)
 - Green Earth Group N.V. Company & People  EARTH  Barron's : Dec 15, 2026 · Green Earth Group NV is a holding company, which engages in the development of projects to generate nature compensation in the form of biodiversity offsets and carbon offsets. (https://www.barrons.com/market-data/stocks/earth/company-people?countrycode=nl)
+- EARTH.NL  Green Earth Group N.V. Company Profile ... : Company profile for Green Earth Group N.V. including key executives, insider trading, ownership, revenue and average growth rates. View detailed EARTH.NL description & address. (https://www.wsj.com/market-data/quotes/NL/XAMS/EARTH/company-people)
+- Green Earth Group (AMS:EARTH) Company Profile & DescriptionGreen Earth Group NV Market Cap - Investing.comGreen Earth Gr : 4 days ago · Green Earth Group N.V. invests in, develops, and manages carbon credits and biodiversity projects for businesses and governments in the Netherlands, the United States, and internationally. We've identified the following companies as simi (https://stockanalysis.com/quote/ams/EARTH/company/)
+- Green Earth Group NV Market Cap - Investing.com : We've identified the following companies as similar to Green Earth Group NV because they operate in a related industry or sector. (https://www.investing.com/pro/ENXTAM:EARTH/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Green Earth  Financial reports : The Green Earth annual reports and publication archive, with information about our financial performance since 2016 in carbon market and carbon finance. (https://www.green.earth/financial-reports)
+- Comptes et résultats Green Earth Group : chiffre d'affaires ... : Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Green Earth Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/dgb-group-n-v-NL0009169515-comptes.html)
+- Green Earth Group (EARTH.AS) Annual Report : Nov 20, 2026 · Green Earth Group (EARTH.AS) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/earth-as/annual-report/)
+- Green Earth Group (AMS:EARTH) Income Statement - Stock Analysis : Dec 18, 2026 · Detailed annual and quarterly income statement for Green Earth Group (AMS:EARTH). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/ams/EARTH/financials/income-statement/)

@@ -1,6 +1,6 @@
 # Next Geosolutions Europe SpA (NXT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 375
 - Devise : EUR
-- Capitalisation : 775,200,000
-- PER (12 mois) : 16.649483
-- PER (prévu) : 10.346065
-- Cours / valeur comptable : 3.7315156
+- Capitalisation : 772,800,000
+- PER (12 mois) : 16.770834
+- PER (prévu) : 10.3140335
+- Cours / valeur comptable : 3.719963
 - Marge nette : 12.3%
 - Marge opérationnelle : 17.0%
 - ROE : 26.5%
@@ -69,8 +69,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Next Geosolutions Europe SpA, NXT:MIL profile - FT.com : 5 days ago · Next Geosolutions Europe SpA is an Italy-based marine geoscience and offshore construction support service provider. The Company is operating primarily in the energy sector, with focus on... (https://markets.ft.com/data/equities/tearsheet/profile?s=NXT:MIL)
+- Next Geosolutions Europe SpA (BIT:NXT) Company Profile ...Marine Geoscience and Offshore Support  NextGeoNext Geosolutio : 5 days ago · Company profile for Next Geosolutions Europe SpA (BIT:NXT) with a description, list of executives, contact details and other key facts. Next Geosolutions is a leading international player in marine geoscience and offshore construction su (https://stockanalysis.com/quote/bit/NXT/company/)
+- Marine Geoscience and Offshore Support  NextGeo : Next Geosolutions is a leading international player in marine geoscience and offshore construction support services across the whole project lifecycle. (https://www.nextgeo.eu/en/)
+- Next Geosolutions Europe SpA : Comparaison Sectorielle ... : Comparaison sectorielle Next Geosolutions Europe SpA Services de topographie et cartographie géophysique (Matériaux de base) - Performances sectorielles LV8: (https://www.zonebourse.com/cours/action/NEXT-GEOSOLUTIONS-EUROPE--170601517/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financial Statements and Periodic Reports  NextGeo : Jun 30, 2026 · Next Geosolutions annual and consolidated financial statements and half-year financial reports from 2021 onwards, available to download in PDF. (https://www.nextgeo.eu/en/investor/financial-statements-and-periodic-reports/)
+- Investor: Information for Investors  NextGeo : Welcome to the Investors section of Next Geosolutions. This area is organised to respond efficiently and transparently to the information needs of the entire financial community. (https://www.nextgeo.eu/en/investor/)
+- Next Geosolutions Europe 2026 filings — annual reports ... : All 47 regulatory filings released by Next Geosolutions Europe in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/next-geosolutions-europe/2026/)
+- NXT.IT  Next Geosolutions Europe S.p.A. Financial Statements ... : Next Geosolutions Europe S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View NXT.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/NXT/financials)

@@ -1,6 +1,6 @@
 # Amazon.com, Inc. (AMZN)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 1,638,000
 - Devise : USD
-- Capitalisation : 2,965,070,413,824
-- PER (12 mois) : 22.16734
-- PER (prévu) : 25.084734
-- Cours / valeur comptable : 4.8312984
+- Capitalisation : 2,951,338,000,384
+- PER (12 mois) : 22.064672
+- PER (prévu) : 24.968555
+- Cours / valeur comptable : 4.8089223
 - Marge nette : 16.9%
 - Marge opérationnelle : 13.1%
 - ROE : 27.4%
@@ -70,22 +70,19 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-26 · Simply Wall St. · Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?
-- 2026-12-26 · TIKR · UPS Pays $5.4 Billion in Dividends and Just Ordered 20 Boeing 777s. Can Its Cash Cover Both?
-- 2026-12-26 · 24/7 Wall St. · The Calculator Company Is Beating Every Magnificent Seven Stock in 2026
-- 2026-12-26 · 24/7 Wall St. · Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined
-- 2026-12-26 · TIKR · SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?
+- 2026-12-28 · 24/7 Wall St. · AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel
+- 2026-12-28 · 24/7 Wall St. · Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI
+- 2026-12-28 · Trefis · Why CVS Health Stock Costs Less Than Slower-Growing Peers
+- 2026-12-28 · 24/7 Wall St. · Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened
+- 2026-12-28 · Trefis · If Stocks Gain $1 Trillion, Poorer Homes Get $66
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse Amazon.com, Inc. de la part de marché pour novembre 2026 : Consultez les performances de Amazon.com, Inc. pendant novembre 2026, analysez l'état des actions Amazon.com, Inc. et la situation financière, découvrez les principaux concurrents de Amazon.com, Inc., les présences numériques et plus encore - Cliquez (https://www.similarweb.com/fr/company/amazon.com/)
-- Who Are Amazon's (AMZN) Main Competitors? - InvestopediaAmazon Com Inc Competitors: Market Share & Financial ...Les 5 pr : Jan 13, 2026 · Learn about companies that Amazon competes with—including Google, Alibaba Group, Walmart, and Target—in each of its different revenue segments. 21 hours ago · Amazon Com Inc's Competitiveness A competitive positioning analysis and fina (https://www.investopedia.com/ask/answers/120314/who-are-amazons-amzn-main-competitors.asp)
-- Amazon Com Inc Competitors: Market Share & Financial ... : 21 hours ago · Amazon Com Inc's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Amazon Com Inc (AMZN) against its publicly traded competitors: sales growth, net income, profitability, valuation and market share, (https://csimarket.com/stocks/AMZN-Competitors)
-- Les 5 principaux concurrents d'Amazon en 2026 Rapport basé ... : Dec 22, 2025 · Comme vous pouvez le constater, selon l'analyse SEO de Semrush, Amazon est en concurrence avec Walmart, eBay, Etsy et Target (ignorons les plateformes de médias sociaux et Wikipedia, qui restent en dehors du secteur des marchés en lign (https://brand24.com/blog/fr/concurrents-damazon/)
+- Top Amazon.com (AMZN) Competitors 2026  MarketBeat : 3 days ago · Is Amazon.com (NASDAQ:AMZN) the best stock in the Broadline Retail industry? Compare AMZN to competitors like TSLA and BABA with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/AMZN/competitors-and-alternatives/)
+- Who Are Amazon's (AMZN) Main Competitors? - InvestopediaAmazon's Top Competitors and Peers in 2026 ($AMZN)Amazon Com Inc : Jan 13, 2026 · Learn about companies that Amazon competes with—including Google, Alibaba Group, Walmart, and Target—in each of its different revenue segments. Mar 11, 2026 · See Amazon's top competitors in 2026. Compare AMZN to Microsoft, Walmart, Sh (https://www.investopedia.com/ask/answers/120314/who-are-amazons-amzn-main-competitors.asp)
+- Amazon's Top Competitors and Peers in 2026 ($AMZN) : Mar 11, 2026 · See Amazon's top competitors in 2026. Compare AMZN to Microsoft, Walmart, Shopify, IBM, and Oracle by market cap and sector. (https://www.hudson-labs.com/research/amazon-competitors-amzn)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats entreprise AMAZON.COM, chiffre d'affaires (CA) et ... : Consultez les données financières de AMAZON.COM AMZN NASDAQ : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/AMZN/)
-- Amazon.com, Inc.: Agenda Calendrier Financier et Publications ... : Nov 26, 2026 · Amazon.com, Inc.: Agenda, historique des publications de résultats et attentes des analystes pour la société Amazon.com, Inc.  Nasdaq (https://www.zonebourse.com/cours/action/AMAZON-COM-INC-12864605/agenda/)
-- Résultats de Amazon.com - Investing.com : Oct 28, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Amazon.com (AMZN). (https://fr.investing.com/equities/amazon-com-inc-earnings)
-- Chiffre d'affaires et résultat Amazon.com, comptes détaillés ... : Consultez les comptes détaillés de la société Amazon.com. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/amazon-com-US0231351067,US.html)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Edison S.p.A. (EDNR.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Oil & Gas Integrated
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 7,956,676,608
-- PER (12 mois) : 84.0
-- Cours / valeur comptable : 1.2698413
+- Capitalisation : 7,918,788,096
+- PER (12 mois) : 83.600006
+- Cours / valeur comptable : 1.2637945
 - Marge nette : 0.7%
 - Marge opérationnelle : 0.3%
 - ROE : 1.8%
@@ -31,7 +31,7 @@ Edison S.p.A. engages in the supply, production, and sale of electric power and 
 |---|---|---|---|---|
 | Chiffre d'affaires | 17,986 | 15,623 | 18,652 | 30,465 |
 | Marge brute | 2,372 | 2,861 | 3,015 | 1,979 |
-| Résultat opérationnel | n/d | n/d | 1,536 | 842 |
+| Résultat opérationnel | 823 | 1,249 | 1,536 | 842 |
 | EBITDA | 1,785 | 2,478 | 2,351 | 1,625 |
 | Résultat net | 240 | 403 | 515 | 151 |
 | Total actif | 12,765 | 13,260 | 13,627 | 17,336 |
@@ -50,7 +50,7 @@ Ratios calculés :
 | | 2025 | 2024 | 2023 | 2022 |
 |---|---|---|---|---|
 | Marge brute | 13.2% | 18.3% | 16.2% | 6.5% |
-| Marge opérationnelle | n/d | n/d | 8.2% | 2.8% |
+| Marge opérationnelle | 4.6% | 8.0% | 8.2% | 2.8% |
 | Marge nette | 1.3% | 2.6% | 2.8% | 0.5% |
 | ROE | 3.7% | 6.2% | 8.0% | 2.7% |
 | Croissance du CA | 15.1% | -16.2% | -38.8% | n/d |
@@ -66,22 +66,19 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Edison (entreprise) — Wikipédia : Edison S.p.A. est une société italienne spécialisée dans la production et la fourniture d'électricité et de gaz naturel. Elle est contrôlée par Électricité de France (EDF). (https://fr.wikipedia.org/wiki/Edison_(entreprise))
-- Edison SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Edison SpA key competitors and market peers. (https://www.globaldata.com/company-profile/edison-spa/competitors/)
-- Les marques concurrente de Edison SpA : Créée en 2000 (Italie), Edison SpA fait partie du Top notoriété web Services publics — Réglementé, possède 138 marques concurrentes. La marque Edison SpA est détenue par Edison SpA, société cotée à Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-edison-spa-40000010165-it0003372205/marques-concurrentes/)
-- Edison SpA, EDNR:MIL profile - FT.com - Financial Times : 3 days ago · Edison SpA is an Italy-based company involved in the production, procurement, distribution and sale of electric energy and natural gas. The Company’s activities are divided into three business... (https://markets.ft.com/data/equities/tearsheet/profile?s=EDNR:MIL)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
 - Annual financial statements and reports - Edison : Oct 20, 2014 · Careers Investors Media Suppliers Edison Group EN Who we are Energy Sustainability Innovation Contacts (https://www.edison.it/en/node/1311)
-- Annual Report 2025 - edison.it : Jun 15, 2026 · Careers Investors Media Suppliers Edison Group EN Who we are Energy Sustainability Innovation Contacts (https://www.edison.it/en/annual-report-2025)
-- EDISON SPA (845227362) : Chiffre d'affaires, statuts, extrait ...Edison - Rapports annuels - CompaniesMarketCap.comFinan : May 7, 2026 · EDISON SPA à MILAN () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. Edison S.p.A. est un énergéticien italien basé à Milan. Il est contrôlé par EDF. (https://www.pappers.fr/entreprise/edison-spa-845227362)
+- Annual Report 2025  Edison : Jun 15, 2026 · Credits Privacy Cookie Notice Capitale Soc. euro 4.736.117.250,00 i.v. - Reg. Imprese di MILANO - MONZA - BRIANZA - LODI e C.F. 06722600019 Partita IVA 08263330014 - REA di Milano 1698754 - PEC: email protected Copyright © 2025 Edison  (https://www.edison.it/en/annual-report-2025)
 - Edison - Rapports annuels - CompaniesMarketCap.com : Edison S.p.A. est un énergéticien italien basé à Milan. Il est contrôlé par EDF. Il produit de l'électricité dans des centrales hydrauliques, éoliennes, solaires et au gaz. C'est un grand importateur de gaz. Il vend de l'électricité et du gaz aux mén (https://companiesmarketcap.com/fr/edison/rapports-annuels/)
+- Financial & Statistical Reports  Edison International : Access a comprehensive annual summary presenting the financial and operating results and financial condition of Edison International and its subsidiaries in statistical and graphic formats. (https://www.edison.com/investors/financial-reports-information/financial-statistical-reports)

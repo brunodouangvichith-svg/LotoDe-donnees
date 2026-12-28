@@ -1,6 +1,6 @@
 # Hera S.p.A. (HER.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 10,051
 - Devise : EUR
-- Capitalisation : 5,413,343,232
-- PER (12 mois) : 11.7875
-- PER (prévu) : 11.509475
-- Cours / valeur comptable : 1.3399645
+- Capitalisation : 5,436,305,408
+- PER (12 mois) : 11.837501
+- PER (prévu) : 11.558295
+- Cours / valeur comptable : 1.3456483
 - Marge nette : 3.4%
 - Marge opérationnelle : 5.2%
 - ROE : 12.1%
@@ -70,22 +70,22 @@ Prochaine publication de résultats : 2027-03-24
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Hera S.p.A. - Wikipedia : Managing networks spanning 20 thousand km, Hera Group distributes natural gas in the provinces of Bologna, Ravenna, Forlì-Cesena, Ferrara, Modena, Rimini, Padua, Trieste, Gorizia and Udine. Through its subsidiary Marche Multiservizi, it also has a pr (https://en.wikipedia.org/wiki/Hera_S.p.A.)
 - Hera Spa (HER) Comparaison des Concurrents Déclarés ... : Hera Spa (HER) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/HER/concurrents)
+- HER  Hera S.p.A. Stock Overview (Italy: Milan)  Barron's : 5 days ago · Complete Hera S.p.A. stock information by Barron's. View real-time HER stock price and news, along with industry-best analysis. (https://www.barrons.com/market-data/stocks/her?countrycode=it)
 - Hera SpA (PK) (HRASF) Comparaison des Concurrents Déclarés ... : Hera SpA (PK) (HRASF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/HRASF/concurrents)
-- Hera Spa (HER) Publicly Disclosed Competitors Comparison  ADVFN : Hera Spa (HER) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/HER/competitors)
 
 ## Recherche web : résultats et perspectives
 
+- HER.IT  Hera S.p.A. Annual Income Statement - WSJHera S.p.A. publie ses résultats annuels pour l'exercice clos ...Hera - : Hera S.p.A. annual income statement. View HER.IT financial statements in full, including balance sheets and ratios. Mar 25, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 12.812,2 millions d'euros, contre 12.889,7 millions d'eur (https://www.wsj.com/market-data/quotes/IT/HER/financials/annual/income-statement)
 - Hera S.p.A. publie ses résultats annuels pour l'exercice clos ... : Mar 25, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 12.812,2 millions d'euros, contre 12.889,7 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/hera-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3d08cf326)
-- Results and Presentations - Hera Group : Summary data and overall documentation regarding Hera Group's financial statements and results. (https://eng.gruppohera.it/group_eng/investor-relations/results-and-presentations)
-- Risultati e presentazioni - Gruppo Hera : In questa sezione si trovano dati di sintesi e tutta la documentazione su bilanci e risultati del Gruppo Hera. (https://www.gruppohera.it/gruppo/investitori/risultati-e-presentazioni)
-- Société HERA GROUPE : Chiffre d'affaires, statuts, extrait d ... : Mar 18, 2022 · Chargement des comptes annuels... Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Description : Nouveau siège. (https://www.pappers.fr/entreprise/hera-groupe-911533818)
+- Hera -Annual Report 2025 - Consolidated Financial Statement… : Apr 7, 2026 · Hera's corporate governance system enables strategies to be handled uniformly and consistently. The Risk committee is the main policy-making, monitoring and reporting organ for risk management strategies. (https://financialfilings.com/filings/hera/annual-report/2026/33718213/)
+- BIT:HRA Financials  Hera - Investing.com : Find the Hera financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Hera... (https://www.investing.com/equities/hera-spa-financial-summary)

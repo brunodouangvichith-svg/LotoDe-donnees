@@ -1,6 +1,6 @@
 # Redelfi S.p.A. (RDF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Utilities - Renewable
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 124,973,272
-- PER (12 mois) : 16.51515
-- PER (prévu) : 11.845895
-- Cours / valeur comptable : 6.2179117
+- Capitalisation : 123,138,800
+- PER (12 mois) : 16.272726
+- PER (prévu) : 11.67201
+- Cours / valeur comptable : 6.12664
 - Marge nette : 470.3%
 - Marge opérationnelle : 932.0%
 - ROE : 17.8%
@@ -66,9 +66,9 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Redelfi SpA (RDF) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Redelfi SpA (RDF)? The main peers of Redelfi SpA (RDF) are Wrkr Ltd, SharonAI Holdings Inc., Tialis Essential IT PLC, Cloudia Research S.p.A. and... (https://www.advfn.com/stock-market/BIT/RDF/peers-comparison)
 - Redelfi S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z: (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-203230104/secteur-notations/)
 - Redelfi S.p.A. : Comparaison Sectorielle (Services de ... : Comparaison sectorielle Redelfi S.p.A. Services de conseils en environnement (Valeurs industrielles) - Performances sectorielles B0Z:FRA (https://www.zonebourse.com/cours/action/REDELFI-S-P-A-139374437/secteur-consensus/)
+- Redelfi SpA (RDF) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Redelfi SpA (RDF)? The main peers of Redelfi SpA (RDF) are Wrkr Ltd, SharonAI Holdings Inc., Tialis Essential IT PLC, Cloudia Research S.p.A. and... (https://www.advfn.com/stock-market/BIT/RDF/peers-comparison)
 - Investor Relations - Redelfi : Redelfi Investor Relations: financial statements, press releases, corporate documents, and financial calendar for investors and shareholders (https://redelfi.com/en/investor-relations/)
 
 ## Recherche web : résultats et perspectives
@@ -76,4 +76,4 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - Financial Statements & Reports  Redelfi : Access Redelfi's financial statements and reports, including annual and consolidated financial statements and financial documents. (https://redelfi.com/en/financial-statements-reports/)
 - Bilanci  Redelfi : Jun 30, 2026 · Consulta i Bilanci e le Relazioni Finanziarie di Redelfi: bilanci d'esercizio, bilanci consolidati, e documenti finanziari. (https://redelfi.com/bilanci-relazioni-finanziari/)
 - Redelfi 2026 filings — annual reports & disclosures : All 64 regulatory filings released by Redelfi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/redelfi/2026/)
-- Résultats entreprise REDELFI, chiffre d'affaires (CA) et ... : Consultez les données financières de REDELFI RDF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gRDF/)
+- BIT:RDF Financials  Redelfi SpA - Investing.com : Find the Redelfi financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/redelfi-financial-summary)

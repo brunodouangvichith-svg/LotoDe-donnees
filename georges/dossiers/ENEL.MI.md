@@ -1,6 +1,6 @@
 # Enel SpA (ENEL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 62,274
 - Devise : EUR
-- Capitalisation : 100,150,624,256
-- PER (12 mois) : 22.904545
-- PER (prévu) : 13.13899
-- Cours / valeur comptable : 4.4163013
+- Capitalisation : 100,488,503,296
+- PER (12 mois) : 22.98182
+- PER (prévu) : 13.183318
+- Cours / valeur comptable : 4.431201
 - Marge nette : 5.5%
 - Marge opérationnelle : 17.7%
 - ROE : 12.4%
@@ -66,7 +66,7 @@ Ratios calculés :
 | Résultat net | 1,891 | 1,882 | 1,861 | -1,011 |
 | Croissance du CA sur un an | 25.9% | n/d | n/d | n/d |
 
-Prochaine publication de résultats : 2027-03-18
+Prochaine publication de résultats : 2027-03-11
 
 ## Actualités récentes (Yahoo Finance)
 
@@ -78,14 +78,14 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- Enel SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Enel SpA key competitors and market peers. (https://www.globaldata.com/company-profile/enel-spa/competitors/)
 - Enel SpA : secteur d’activité, comparables et performances ... : Retrouvez ci-dessous l'évolution de l'indice sectoriel, le comparatif des performances et les PER des sociétés du secteur, ainsi que la market map (valeurs françaises). (https://www.abcbourse.com/marches/secteur/ENELi)
+- Enel SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Enel SpA key competitors and market peers. (https://www.globaldata.com/company-profile/enel-spa/competitors/)
+- Enel Spa (ENEL) Publicly Disclosed Competitors Comparison  ADVFN : What companies are the main competitors of Enel Spa (ENEL)? The main competitors of Enel Spa (ENEL) are TotalEnergies SE, Equinor ASA and Petróleo Brasileiro S.A. - Petrobras. (https://www.advfn.com/stock-market/BIT/ENEL/competitors)
 - Enel SpA (ENL) Competitive Analysis & Comparison (2026) : Oct 21, 2026 · Competition analysis of Enel SpA (ENL). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/ENL/competition)
-- Enel SpA : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Enel SpA (ENEL). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/ENEL-SPA-37958094/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
 - Enel Financial Reports, Results & Key Data  Enel Group ... : Discover all updated financial data and information for Enel Group: reports, results, ratios and key indicators for investors. (https://www.enel.com/investors/financials)
-- REPORT AND FINANCIAL STATEMENTS OF ENEL SPA : In order to present the results of the Company and ana-lyze its financial structure, Enel has prepared separate reclassified schedules that differ from those envisaged under the IFRS-EU adopted by Enel SpA and presented in the separate financial stat (https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2025/annuali/en/enel-spa-financial-statements_2025.pdf)
-- Résultats entreprise ENEL, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de ENEL ENEL MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gENEL/)
-- Résultats entreprise ENEL S.P.A. EO 1, chiffre d'affaires (CA ... : Consultez les données financières de ENEL S.P.A. EO 1 ENL XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1zENL/)
+- Enel - Annual Reports - CompaniesMarketCap.com : Enel SpA is an Italian multinational power company based in Rome. It generates electricity, mainly from wind, solar, hydro and geothermal plants. It also runs electricity distribution grids. It sells electricity and gas to customers in Europe and the (https://companiesmarketcap.com/enel/annual-reports/)
+- Résultats de Enel - Investing.com : Nov 10, 2026 · Les dernières informations concernant les bénéfices, chiffre d'affaires et rapports financiers de Enel (ENEI). (https://fr.investing.com/equities/enel-earnings)
+- Enel SpA (BIT:ENEL) Financials Overview - Stock Analysis : 4 hours ago · Financials overview for Enel SpA (BIT:ENEL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/ENEL/financials/)

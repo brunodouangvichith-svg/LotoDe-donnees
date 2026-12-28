@@ -1,6 +1,6 @@
 # Scana ASA (SCANA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 549
 - Devise : NOK
-- Capitalisation : 658,188,160
-- PER (12 mois) : 17.8125
-- PER (prévu) : 6.4772725
-- Cours / valeur comptable : 1.0602678
+- Capitalisation : 653,569,280
+- PER (12 mois) : 17.6875
+- PER (prévu) : 6.431818
+- Cours / valeur comptable : 1.0404412
 - Marge nette : 2.4%
 - Marge opérationnelle : 5.4%
 - ROE : 6.0%
@@ -68,11 +68,11 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
@@ -80,7 +80,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Scana : News & Media Contact Anette Netteland Dybvik (on parental leave) Head of Communication & Sustainability anette.dybvik@scana.no (https://scana.no/investors/annual-reports/)
-- Scana ASA Chiffre d'affaires - Investing.com : Dec 4, 2026 · Le chiffre d'affaires de Scana pour les douze derniers mois est de 1,603 milliards. Consulter tendances, graphiques du Chiffre d'affaires de Scana ASA et plus. (https://fr.investing.com/pro/XOSL:SCANA/explorer/total_rev)
-- Scana ASA (OSL:SCANA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Scana ASA (OSL:SCANA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SCANA/revenue/)
-- Category: Annual Reports - Scana : Nov 12, 2026 · Second quarter results 2026 – Stable revenue & solid profitab... (https://scana.no/download-category/annual-reports/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

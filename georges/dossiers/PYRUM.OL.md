@@ -1,6 +1,6 @@
 # Pyrum Innovations AG (PYRUM.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -71,9 +71,9 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Pyrum Innovations AG (PYRIF) Stock Competitors & Similar ... : Pyrum Innovations AG (PYRIF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/PYRIF/peers/comparison)
-- Pyrum Innovations AG: Financial Data Forecasts Estimates and ... : Pyrum Innovations AG: Forcasts, revenue, earnings, analysts expectations, ratios for Pyrum Innovations AG Stock  PYRUM  DE000A2G8ZX8 (https://www.marketscreener.com/quote/stock/PYRUM-INNOVATIONS-AG-127579647/finances/)
-- Pyrum Innovations AG (ETR:PYR) Stock Price, Chart & NewsPyrum Innovations AG: Aktionäre Vorstände Geschäftsführer und .. : 5 days ago · Get the latest Pyrum Innovations AG (ETR:PYR) stock price quote with financials, statistics, dividends, charts, historical data and more. 3 days ago · Die Pyrum Innovations AG (Pyrum), ehemals Pyrum Innovations ESC GmbH, ist ein in Deuts (https://stockanalysis.com/quote/etr/PYR/)
-- Pyrum Innovations AG: Aktionäre Vorstände Geschäftsführer und ... : 3 days ago · Die Pyrum Innovations AG (Pyrum), ehemals Pyrum Innovations ESC GmbH, ist ein in Deutschland ansässiges Recyclingunternehmen. Das Unternehmen entwickelt, baut und betreibt Recyclingsysteme, die mittels Thermolyse-Verfahren Rohstoffe aus  (https://de.marketscreener.com/kurs/aktie/PYRUM-INNOVATIONS-AG-127579647/unternehmen/)
+- Compare Pyrum Innovations AG (PYRUM) vs. Competitors : Find Pyrum Innovations AG Stock competitors. Compare other Stocks that are similar to PYRUM in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:pyrum/similar-stocks)
+- Investor Relations – Pyrum Innovations AG : Sep 30, 2021 · Investor Relations Pyrum combines a patented recycling technology with a scalable business model and growing industrial demand for circular raw materials. Strategic partnerships, new plant projects, and the expansion of our own capacit (https://www.pyrum.net/en/investor-relations/)
+- Pyrum Innovations AG: Aktionäre Vorstände Geschäftsführer und ... : 5 days ago · Die Pyrum Innovations AG (Pyrum), ehemals Pyrum Innovations ESC GmbH, ist ein in Deutschland ansässiges Recyclingunternehmen. Das Unternehmen entwickelt, baut und betreibt Recyclingsysteme, die mittels Thermolyse-Verfahren Rohstoffe aus  (https://de.marketscreener.com/kurs/aktie/PYRUM-INNOVATIONS-AG-127579647/unternehmen/)
 
 ## Recherche web : résultats et perspectives
 

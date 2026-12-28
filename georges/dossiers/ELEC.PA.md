@@ -1,6 +1,6 @@
 # Électricite de Strasbourg Société Anonyme (ELEC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,130
 - Devise : EUR
-- Capitalisation : 1,207,324,544
-- PER (12 mois) : 9.172112
-- Cours / valeur comptable : 1.8791916
+- Capitalisation : 1,194,419,712
+- PER (12 mois) : 9.174009
+- Cours / valeur comptable : 1.8591053
 - Marge nette : 10.8%
 - Marge opérationnelle : 15.0%
 - ROE : 20.8%
@@ -61,18 +61,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
 - Électricité de Strasbourg — Wikipédia : Électricité de Strasbourg (ES) est une société anonyme française de production d'électricité et de commercialisation de gaz et d'électricité dans le Bas-Rhin. Fondée en 1899 et installée à Strasbourg, elle est aujourd'hui rattachée au groupe Électric (https://fr.wikipedia.org/wiki/Électricité_de_Strasbourg)
 - Électricite de Strasbourg Société Anonyme (ELECP) PER : Oct 3, 2026 · La section suivante rassemble les informations en termes de PER pour Électricite de Strasbourg Société Anonyme : Nous avons identifié les entreprises suivantes comme étant similaires à... (https://fr.investing.com/pro/BATS-CHIXE:ELECP/explorer/pe_ltm)
 - Electricité de Strasbourg S.A.: Shareholders Board Members ... : May 25, 2009 · Electricité de Strasbourg S.A.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext ... (https://www.marketscreener.com/quote/stock/ELECTRICITE-DE-STRASBOURG-5007/company/)
-- Électricité de Strasbourg_RA_2024 : Le chiffre d’affaires des offres de marché sur l’exercice 2024, en baisse de l'ordre de –20 % vs 2023, reflète l’écart de prix du marché pour les années 2023 et 2024, tel qu’il était au moment des contractualisations. (https://images.connaissancedesenergies.org/articles/pdf-actualites/rapport-d-activite-2024.pdf)
+- Electricite de Strasbourg SA, ELEC:PAR profile - FT.com : 4 days ago · Electricite de Strasbourg SA (ELEC:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ELEC:PAR)
 
 ## Recherche web : résultats et perspectives
 

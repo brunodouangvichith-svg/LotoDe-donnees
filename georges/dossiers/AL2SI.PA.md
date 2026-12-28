@@ -1,6 +1,6 @@
 # 2CRSI S.A. (AL2SI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 103
 - Devise : EUR
-- Capitalisation : 417,003,840
-- PER (12 mois) : 24.289473
-- PER (prévu) : 4.5580244
-- Cours / valeur comptable : 8.969872
+- Capitalisation : 428,072,800
+- PER (12 mois) : 24.934212
+- PER (prévu) : 4.6790123
+- Cours / valeur comptable : 9.207969
 - Marge nette : 4.4%
 - Marge opérationnelle : 4.3%
 - ROE : 45.0%
@@ -68,14 +68,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- 2CRSI S.a. (2CRSI.PA) : cours, analyse et score  Investlytic : …sociétés du même secteur cotées sur la même place, relevée le 02/11/2026. Concurrents : sociétés comparables désignées par le fournisseur de données. 
-- Cours 2CRSI : Ascension Explosive ou Risque Caché ? in 2026 - CreativeSurge : June 22, 2026 - 5. Quels sont les concurrents de 2CRSI ? Ses principaux concurrents sont Dell, HPE, Supermicro, Lenovo et Inspur sur le marché mondial des… 
-- Action 2crsi - Guide bourse complet : 3. 2crsi et son secteur d'activité : Matériels informatiques 4. Acheter ou vendre 2crsi en 2023 4.1. Le mécanisme d'achat vente sur le titre 2crsi 
-- 2CRSi : Comparaison Sectorielle de la Valorisation (Matériel informatique - Autres) : July 23, 2024 - 09:48 · 2CRSi et Chemours unissent leurs forces pour accélérer le développement du refroidissement liquide biphasé · RE 
+- 2CRSI SA (AL2SI) Comparaison des Concurrents Déclarés ... : 2CRSI SA (AL2SI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/2crsi-AL2SI/concurrents)
+- 2crsi : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/AL2SIp)
+- 2Crsi SA (AL2SI) PER - Investing.com : Nov 24, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à 2Crsi SA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la taille, de... (https://fr.investing.com/pro/XPAR:AL2SI/explorer/pe_ltm)
+- Concurrents de 2crsi.com - Top sites comme 2crsi.com  Similarweb : 2crsi.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme 2crsi.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/2crsi.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025-2026  Investors 2CRSi : Oct 30, 2026 · Résultats annuels 2025-2026 Chiffre d’affaires de 386,5 M€ (+75 %) – EBITDA de 34,2 M€ – Résultat net part du Groupe de 17,0 M€ 30 octobre 2026 par 2CRSI (https://investors.2crsi.com/blog/communiques-de-presse-3/resultats-annuels-2025-2026-184)
-- Rapports financiers annuels & semestriels  2CRSi Investisseurs : Oct 30, 2025 · Consultez les rapports financiers de 2CRSi : rapports annuels et semestriels, résultats et documents financiers publiés par le Groupe. (https://investors.2crsi.com/blog/rapports-financiers-4)
-- 2CRSI : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de 2CRSI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/2crsi-FR0013341781-comptes.html)
-- 2CRSi SA: Résultats annuels 2025-2026 - fr.advfn.com : Oct 30, 2026 · Communiqué de presse Résultats annuels 2025-2026 Chiffre d’affaires de 386,5 M€ (+75 %) – EBITDA de 34,2 M€ – Résultat net part du Groupe de 17,0 M€ Chiffre d’affaires consolidé de 386,5 M€ (+75 %), porté par le succès de la gamme Godì (https://fr.advfn.com/bourses/EURONEXT/2crsi-AL2SI/actualites/99600042/2crsi-sa-resultats-annuels-2025-2026)
+- 2CRSi SA: Résultats annuels 2025-2026 — Actualités TradingView : November 6, 2026 - Communiqué de presseRésultats annuels 2025-2026Chiffre d’affaires de 386,5 M€ (+75 %) – EBITDA de 34,2 M€ – R… 
+- 2CRSi poursuit sa trajectoire de croissance rentable  Investors 2CRSi : August 12, 2026 - Groupe 2CRSI : nouvelle année de croissance et maintien d’une rentabilité solide · Avec un chiffre d’affaires consolidés de 220,7 M€, en… 
+- 2CRSi SA  : October 30, 2026 - …et NAND, le Groupe confirme son ambition d’atteindre un milliard d’euros de chiffre d’affaires sur l’exercice 2026-2027 ; cette… 
+- 2CRSi SA  : October 30, 2026 - …et NAND, le Groupe confirme son ambition d’atteindre un milliard d’euros de chiffre d’affaires sur l’exercice 2026-2027 ; cette… 

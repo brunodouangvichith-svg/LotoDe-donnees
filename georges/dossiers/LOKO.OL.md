@@ -1,6 +1,6 @@
 # Lokotech Group AS (LOKO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Norway
 - Effectif : 5
 - Devise : NOK
-- Capitalisation : 292,924,832
-- Cours / valeur comptable : 1.9813083
+- Capitalisation : 279,798,496
+- Cours / valeur comptable : 1.8925234
 - Marge nette : 0.0%
 - Marge opérationnelle : -330.6%
 - ROE : -22.0%
@@ -65,12 +65,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Lokotech Group AS Compare against Competitors - Investing.com : Compare Lokotech Group AS against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:LOKO/compare/OM:OODA,OM:SIVE,DB:R1T,BIT:YKY,NASDAQCM:ALMU)
 - Top Lokotech Group Alternatives, Competitors - CB Insights : Explore Lokotech Group's alternatives and competitors. (https://www.cbinsights.com/company/lokotech-group/alternatives-competitors)
-- Lokotech Group AS (OSL:LOKO) Company Profile & Description : 3 days ago · Company profile for Lokotech Group AS (OSL:LOKO) with a description, list of executives, contact details and other key facts. (https://stockanalysis.com/quote/osl/LOKO/company/)
-- Lokotech Group - 2025 Company Profile & Competitors - TracxnLokotech Group AS, LOKO:OSL profile - FT.comLokotech Group A : Jun 23, 2025 · Lokotech Group is an unfunded company based in Oslo (Norway), founded in 2017. It operates as a Developer of ASIC for blockchain and edge AI applications. Lokotech Group has not raised any funding yet. The company has 46 active competi (https://tracxn.com/d/companies/lokotech-group/__ZSk-QIHivAqvA3jJrvByWD_kbAhoA3DWPoKf21Cebxs)
+- Lokotech Group AS, LOKO:OSL profile - FT.com : 5 days ago · Lokotech Group AS is a Norway-based management and holding company engaged in programming services. The Company creates blockchain solutions within the insurance industry and develops an ASIC... (https://markets.ft.com/data/equities/tearsheet/profile?s=LOKO:OSL)
+- Lokotech Group - 2025 Company Profile & Competitors - TracxnLokotech Group AS (OSL:LOKO) Company Profile & DescriptionLo : Jun 23, 2025 · Lokotech Group is an unfunded company based in Oslo (Norway), founded in 2017. It operates as a Developer of ASIC for blockchain and edge AI applications. Lokotech Group has not raised any funding yet. The company has 46 active competi (https://tracxn.com/d/companies/lokotech-group/__ZSk-QIHivAqvA3jJrvByWD_kbAhoA3DWPoKf21Cebxs)
 
 ## Recherche web : résultats et perspectives
 
+- LOKO.NO  Lokotech Group A/S Financial Statements - WSJ : Lokotech Group A/S balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View LOKO.NO financial statements in full. (https://www.wsj.com/market-data/quotes/NO/LOKO/financials)
+- OL:LOKO Financials  Lokotech Group AS - Investing.com : Find the Lokotech Gr financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/harmonychain-as-financial-summary)
+- Lokotech Group AS (OSL:LOKO) Income Statement - Stock Analysis : Dec 31, 2021 · Detailed annual and quarterly income statement for Lokotech Group AS (OSL:LOKO). See many years of revenue, expenses and profits or losses. (https://stockanalysis.com/quote/osl/LOKO/financials/income-statement/)
 - Lokotech Group ASA 2026 filings — annual reports ... : All 105 regulatory filings released by Lokotech Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/harmonychain-as/2026/)
-- Lokotech Group AS publie ses résultats annuels pour l ... : Mar 27, 2026 · Le chiffre d'affaires s'est établi à 10,33 millions de NOK, comparativement à 3,8 millions de NOK lors de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/lokotech-group-as-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e51dbdd8afe26)
-- Lokotech Group - 2026 Company Profile, Financials  The ... : Sep 20, 2026 · What is the annual revenue of Lokotech Group? Annual revenue of Lokotech Group is $1.02M as on Dec 31, 2025. What does Lokotech Group do? Lokotech Group AS is a holding company that oversees subsidiaries focused on developing ASICs for (https://www.thecompanycheck.com/company/b/lokotech-group/7c3cf43afdd84188b)
-- Lokotech Group ASA Annual Report 2025 - financialfilings.com : Mar 26, 2026 · Executive Summary – 2025 In 2025, Lokotech Group AS advanced significantly toward commercializing its core technology. The company raised NOK 139 million through a Rights Issue, strengthening its balance sheet and enabling the commerci (https://financialfilings.com/filings/harmonychain-as/annual-report/2026/33051728/)

@@ -1,6 +1,6 @@
 # DOF Group ASA (DOFG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 6,067
 - Devise : NOK
-- Capitalisation : 36,966,428,672
-- PER (12 mois) : 8.018163
-- PER (prévu) : 8.833748
-- Cours / valeur comptable : 1.8519735
+- Capitalisation : 37,606,748,160
+- PER (12 mois) : 8.157051
+- PER (prévu) : 8.986764
+- Cours / valeur comptable : 1.884053
 - Marge nette : 21.1%
 - Marge opérationnelle : 25.9%
 - ROE : 23.4%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.737
 - Rendement du dividende (%) : 9.46
 - Bêta : -0.006
-- Plus haut 52 sem. : 151.0
+- Plus haut 52 sem. : 153.0
 - Plus bas 52 sem. : 93.85
 
 ## Activité (Yahoo Finance)
@@ -76,10 +76,10 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Action DOF Group ASA  Cours DOFG Bourse Oslo Bors - Zonebourse : May 16, 2025 · DOF Group ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action DOF Group ASA  DOFG  NO0012851874  Oslo... (https://www.zonebourse.com/cours/action/DOF-GROUP-ASA-155689952/)
-- DOF Group ASA : Comparaison sectorielle par Notation ... : Principaux concurrents ... Services et équipements liés au pétrole - Autres Bourse Actions (https://www.zonebourse.com/cours/action/DOF-GROUP-ASA-167578576/secteur-notations/)
-- Investor relations  DOF Group ASA : Delivering trust & confidence. Presenting key information for DOF's financial performance, including investor news and announcements. DOF Group ASA is the parent company for: DOF Subsea AS, Norskan Offshore Ltda, DOF Rederi AS, & DOF Management AS. (https://www.dof.com/investor-relations)
-- DOF  Global Subsea & Offshore Solutions : DOF combines skilled professionals with a fleet of state-of-the-art, purpose-built vessels to provide services across the entire offshore energy life-cycle. (https://www.dof.com/)
+- DOF ASA - Wikipedia : Founded in 1981, the DOF Group is a global offshore services company combining asset ownership and project engineering to deliver integrated services to the offshore energy sector. (https://en.wikipedia.org/wiki/DOF_ASA)
+- DOF Group ASA : Comparaison Sectorielle (Services et ... : Principaux concurrents ... Services et équipements liés au pétrole - Autres Bourse Actions (https://www.zonebourse.com/cours/action/DOF-GROUP-ASA-167578580/secteur-consensus/)
+- Action DOF Group ASA  Cours DOFG Bourse Oslo Bors - ZonebourseDOF Group ASA: Financial Data Forecasts Estimates and ...D : May 16, 2025 · DOF Group ASA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action DOF Group ASA  DOFG  NO0012851874  Oslo... 1 hour ago · DOF Group ASA: Forcasts, revenue, earni (https://www.zonebourse.com/cours/action/DOF-GROUP-ASA-155689952/)
+- DOF Group ASA: Financial Data Forecasts Estimates and ... : 1 hour ago · DOF Group ASA: Forcasts, revenue, earnings, analysts expectations, ratios for DOF Group ASA Stock  DOFG  NO0012851874 (https://www.marketscreener.com/quote/stock/DOF-GROUP-ASA-155689952/finances/)
 
 ## Recherche web : résultats et perspectives
 

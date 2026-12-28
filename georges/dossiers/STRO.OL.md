@@ -1,6 +1,6 @@
 # StrongPoint ASA (STRO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 513
 - Devise : NOK
-- Capitalisation : 511,338,816
-- PER (prévu) : 73.07693
-- Cours / valeur comptable : 1.0384784
+- Capitalisation : 518,874,368
+- PER (prévu) : 74.153854
+- Cours / valeur comptable : 1.0537823
 - Marge nette : -2.1%
 - Marge opérationnelle : -1.1%
 - ROE : -6.7%
@@ -73,14 +73,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- StrongPoint - 2026 Company Profile, Competitors & Financials ...StrongPoint ASA : Comparaison sectorielle de la santé .. : Dec 1, 2026 · Explore StrongPoint's in-depth company profile, including leadership, competitors, and acquisitions. Comparaison sectorielle StrongPoint ASA Périphériques informatiques (Technologie) - Performances sectorielles 0JEZ:LON Strongpoint Asa  (https://tracxn.com/d/companies/strongpoint/__DIt1JNjR_xnuiigcbn3m66ep6-T345YJ_9GNHOV_gCQ)
-- StrongPoint ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle StrongPoint ASA Périphériques informatiques (Technologie) - Performances sectorielles 0JEZ:LON (https://www.zonebourse.com/cours/action/STRONGPOINT-ASA-5241221/secteur-finances/)
+- StrongPoint - 2026 Company Profile, Competitors & Financials ...Compare StrongPoint ASA (STRO) vs. Competitors - TipRank : Dec 1, 2026 · Explore StrongPoint's in-depth company profile, including leadership, competitors, and acquisitions. Find StrongPoint ASA Stock competitors. Compare other Stocks that are similar to STRO in performance, different metrics, and ratios. St (https://tracxn.com/d/companies/strongpoint/__DIt1JNjR_xnuiigcbn3m66ep6-T345YJ_9GNHOV_gCQ)
+- Compare StrongPoint ASA (STRO) vs. Competitors - TipRanks : Find StrongPoint ASA Stock competitors. Compare other Stocks that are similar to STRO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:stro/similar-stocks)
 - Strongpoint Asa Company Profile — SWOT, Financials & Market ... : Strongpoint Asa is profiled as a key player in 3+ market research reports spanning Finance and Payments, Consumer Goods and Retail. Explore the reports below to see how Strongpoint Asa is positioned against competitors. (https://www.marketresearchintellect.com/fr/companies/strongpoint-asa/)
-- StrongPoint ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de StrongPoint ASA (STRON). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/STRONGPOINT-ASA-1413251/finances-segments/)
+- StrongPoint ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle StrongPoint ASA Périphériques informatiques (Technologie) - Performances sectorielles 0JEZ:LON (https://www.zonebourse.com/cours/action/STRONGPOINT-ASA-5241221/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - StrongPoint : StrongPoint annual reports from 2013 to 2025 in the investor section, with separate print versions of the annual reports for 2023, 2024 and 2025. (https://www.strongpoint.com/investor/annual-reports/)
-- Investor - StrongPoint : Oct 28, 2026 · StrongPoint presented the financial results for the third quarter 2026 on 28 October. You can watch the presentation via the link below. You can also sign up to automatically receive all stock notices from StrongPoint. (https://www.strongpoint.com/investor/)
-- StrongPoint ASA (OSL:STRO) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for StrongPoint ASA (OSL:STRO) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/STRO/revenue/)
-- StrongPoint Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · StrongPoint is a Norwegian retail technology company that provides solutions and services mainly for grocery retailers in more than 20 countries. Investor relations documents and filings, free to read, in your AI assistant and by API,  (https://financialfilings.com/companies/strongpoint/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

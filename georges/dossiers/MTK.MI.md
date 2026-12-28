@@ -1,6 +1,6 @@
 # Metriks AI S.p.A. Società Benefit (MTK.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 80
 - Devise : EUR
-- Capitalisation : 33,379,342
-- PER (12 mois) : 53.666668
-- PER (prévu) : 10.733333
-- Cours / valeur comptable : 4.6734395
+- Capitalisation : 33,793,992
+- PER (12 mois) : 54.333336
+- PER (prévu) : 10.866666
+- Cours / valeur comptable : 4.731495
 - Marge nette : 6.4%
 - Marge opérationnelle : 14.5%
 - Dette / capitaux propres (%) : 61.391
@@ -69,7 +69,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Metriks AI S.p.A. Società Benefit: Sector comparison of ... : Oct 31, 2025 · Sector comparison Metriks AI S.p.A. Società Benefit Enterprise Software (Technology) - Sector performance YF3:FRA (https://www.marketscreener.com/quote/stock/METRIKS-AI-S-P-A-SOCIETA--189859319/sector-finances/)
+- Metriks Ai SpA Sb (BIT:MTK) Market Cap - Investing.com : Nov 25, 2026 · We've identified the following companies as similar to Metriks Ai SpA Sb because they operate in a related industry or sector. (https://www.investing.com/pro/BIT:MTK/explorer/marketcap)
+- Metriks - Products, Competitors, Financials, Employees ... : Metriks is a company that utilizes data and artificial intelligence within the technology sector. They provide services that include a platform for data management, business intelligence, and strategic planning, which assist in decision-making and op (https://www.cbinsights.com/company/metriks)
+- Metriks AI S.p.A. Società Benefit: Financial Data Forecasts ... : Apr 10, 2026 · Metriks AI S.p.A. Società Benefit: Forcasts, revenue, earnings, analysts expectations, ratios for Metriks AI S.p.A. Società Benefit Stock  MTK  IT0005651481 (https://www.marketscreener.com/quote/stock/METRIKS-AI-S-P-A-SOCIETA--189507315/finances/)
 
 ## Recherche web : résultats et perspectives
 

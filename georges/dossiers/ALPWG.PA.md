@@ -1,6 +1,6 @@
 # Prodways Group SA (ALPWG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 306
 - Devise : EUR
-- Capitalisation : 18,530,858
-- PER (12 mois) : 2.1185186
-- PER (prévu) : -28.600002
-- Cours / valeur comptable : 0.42307696
+- Capitalisation : 18,336,476
+- PER (12 mois) : 2.096296
+- PER (prévu) : -28.3
+- Cours / valeur comptable : 0.41863903
 - Marge nette : 37.1%
 - Marge opérationnelle : -1.0%
 - ROE : -2.6%
@@ -69,12 +69,9 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Prodways Group — Wikipédia : Son activité se divise entre sa division Systems, qui se concentre sur la conception et la commercialisation d'imprimantes 3D et des logiciels assortis, tandis que sa division Products s'occupe de la production de pièces en plastique et en métal avec (https://fr.wikipedia.org/wiki/Prodways_Group)
 - Prodways Group SA (ALPWG) Publicly Disclosed Competitors ... : Prodways Group SA (ALPWG) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALPWG/competitors)
-- Prodways Group SA (PRWYF) Stock Competitors & Similar Stocks ... : Prodways Group SA (PRWYF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/PRWYF/peers/comparison)
-- Prodways Group : chiffres clés, résultats et profil de la ... : Prodways Group : profil de la société (Autres biens d'équipement), chiffre d'affaires 2025 de 41 M€. Résultats, bilan, ratios, dirigeants et actionnaires. (https://www.abcbourse.com/analyses/chiffres/ALPWGp)
+- About Prodways Group SA (ALPWG) - Investing.comProdways Group (ENXTPA:ALPWG) Stock Forecast & Analyst ...PRODWAYS GROUP  : This page offers an in-depth profile of Prodways Group SA, including a general overview of the company's business and key management. Oct 28, 2026 · Discover Prodways Group's earnings and revenue growth rates, forecasts, and the latest analyst predic (https://www.investing.com/equities/prodways-sas-company-profile)
+- Prodways Group (ENXTPA:ALPWG) Stock Forecast & Analyst ... : Oct 28, 2026 · Discover Prodways Group's earnings and revenue growth rates, forecasts, and the latest analyst predictions while comparing them to its industry peers. (https://simplywall.st/stocks/fr/capital-goods/epa-alpwg/prodways-group-shares/future)
 
 ## Recherche web : résultats et perspectives
 
-- Prodways group : Prodways, résultats annuels et perspectives - BFM Bourse : March 25, 2026 - Pour l'exercice en cours, le groupe conserve cette priorité et vise à maintenir des revenus stables ou en légère augmentation dans son… 
-- PRODWAYS : Résultats annuel 2025 : amélioration de la marge d'EBITDA courant - 24/03/2026 à 18:30 - Boursorama : March 24, 2026 - 24 mars 2025 à 18h30 Prodways Group a réalisé en 2025 un chiffre d'affaires de 41 M€, en baisse de 9 % sur une base comparable, dans un… 
-- Prodways Group : comptes, chiffre d'affaires, résultat net et bilan : October 15, 2026 - Le groupe Prodways Group a publié sur l'exercice 2025 un chiffre d'affaires de 41 M€ (-30,2 % vs 2024). 
-- Prodways affiche un recul de 7% de son chiffre d'affaires annuel à 54,5 millions d'euros : February 12, 2026 - Prodways Group a enregistré un chiffre d'affaires de 54,5 millions d'euros sur l'année 2025, contre 59 millions d'euros en 2024, soit un… 
+- recherche indisponible (No results found.)

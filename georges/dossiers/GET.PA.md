@@ -1,6 +1,6 @@
 # Getlink SE (GET.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,626
 - Devise : EUR
-- Capitalisation : 11,394,594,816
-- PER (12 mois) : 35.0
-- PER (prévu) : 32.67008
-- Cours / valeur comptable : 4.663558
+- Capitalisation : 11,362,038,784
+- PER (12 mois) : 34.899998
+- PER (prévu) : 32.576736
+- Cours / valeur comptable : 4.6502337
 - Marge nette : 18.8%
 - Marge opérationnelle : 38.6%
 - ROE : 13.3%
@@ -80,7 +80,7 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : résultats et perspectives
 
+- Résultats et rapports financiers - Getlink : Mar 20, 2026 · Retrouvez l'ensemble de l'information financière du groupe Getlink : résultats, rapports et présentations aux investisseurs institutionnels et analystes financiers. (https://www.getlinkgroup.com/actionnaires-et-investisseurs/resultats-rapports-financiers/)
 - Annual financial reports - Getlink : Download Getlink SE's Universal Registration Documents, which include the annual financial reports filed with the AMF, year by year. (https://www.getlinkgroup.com/en/shareholders-investors/regulated-information/annual-financial-reports/)
-- Financial Information - Getlink : Mar 23, 2026 · Find out in one click all the publications per year of the quarterly trafic and revenue figures, half-year and annual results of Getlink. View the presentations made to the institutional investors and financial analysts, which include  (https://www.getlinkgroup.com/en/shareholders-investors/financial-results-and-reports/)
-- résultats annuels - Getlink : Feb 26, 2026 · Résultats annuels 2025 : EBITDA à 859 millions d’euros, au-dessus de la guidance - Dividende de 80 centimes d’euro par action résultats annuels Getlink Eurotunnel (https://presse.getlinkgroup.com/resultats-annuels.html)
 - annual results - Getlink : Feb 26, 2026 · Annual results 2025: EBITDA at €859 million, above guidance - Dividend of €0.80 per share Finance annual results Getlink Eurotunnel LeShuttle LeShuttle Freight (https://press.getlinkgroup.com/annual-results.html)
+- résultats annuels - Getlink : Feb 26, 2026 · Résultats annuels 2025 : EBITDA à 859 millions d’euros, au-dessus de la guidance - Dividende de 80 centimes d’euro par action résultats annuels Getlink Eurotunnel (https://presse.getlinkgroup.com/resultats-annuels.html)

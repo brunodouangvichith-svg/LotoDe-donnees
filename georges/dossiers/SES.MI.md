@@ -1,6 +1,6 @@
 # SeSa S.p.A. (SES.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 6,734
 - Devise : EUR
-- Capitalisation : 1,332,899,456
-- PER (12 mois) : 16.476637
-- PER (prévu) : 10.383831
-- Cours / valeur comptable : 2.8997664
+- Capitalisation : 1,351,044,480
+- PER (12 mois) : 16.89036
+- PER (prévu) : 10.472412
+- Cours / valeur comptable : 2.9392414
 - Marge nette : 2.0%
 - Marge opérationnelle : 3.8%
 - ROE : 16.5%
@@ -76,14 +76,11 @@ Prochaine publication de résultats : 2027-03-15
 
 ## Recherche web : secteur et parts de marché
 
+- Sesa SpA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sesa SpA Matériels et logiciels intégrés (Technologie) - Performances sectorielles ZB_34031065: (https://www.zonebourse.com/cours/action/SESA-SPA-34031065/secteur-notations/)
 - SeSa SpA - 2026 Company Profile & Team - Tracxn : Oct 15, 2026 · Explore SeSa SpA's in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. (https://tracxn.com/d/companies/sesa-spa/__AR-ajf4OkVWpswWp4tC5DgGHnPQPDvkwe-i43-X0K4k)
 - Compare Sesa S.p.A. (SES) vs. Competitors - TipRanks : Find Sesa S.p.A. Stock competitors. Compare other Stocks that are similar to SES in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:ses/similar-stocks)
-- Sesa SpA (SESPF) Competitors 2025 - GuruFocus : Compare Sesa SpA (SESPF) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/SESPF/analysis)
-- Sesa SpA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sesa SpA Matériels et logiciels intégrés (Technologie) - Performances sectorielles ZB_34031065: (https://www.zonebourse.com/cours/action/SESA-SPA-34031065/secteur-notations/)
+- SeSa S.p.A. : Comparaison Sectorielle (Matériels et logiciels ... : Comparaison sectorielle SeSa S.p.A. Matériels et logiciels intégrés (Technologie) - Performances sectorielles SES:BIT (https://www.zonebourse.com/cours/action/SESA-S-P-A-8253632/secteur-revisions/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements and Reports - SeSa S.p.A. : Jul 31, 2026 · On this page you can read and download all SeSa Financial Statements and Reports from 2011 to the present day. (https://www.sesa.it/en/investors/financial-statements-and-reports/)
-- Bilanci e Relazioni - SeSa S.p.A. : Jul 31, 2026 · In questa sezione sono raccolti, suddivisi per esercizio di competenza, tutti i bilanci e le relazioni trimestrali e semestrali del Gruppo. I documenti sono in formato PDF oppure consultabili in versione online. Sesa pubblica la Relazi (https://www.sesa.it/investors/bilanci-e-relazioni/)
-- SeSa S.p.A. publie ses résultats annuels pour l'exercice clos ... : Jul 16, 2026 · Sur la période, la société a enregistré un chiffre d'affaires de 3 565,3 millions d'euros, contre 3 214,6 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/sesa-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-30-avril-2026-ce7f5ed3df89f425)
-- Société SESA SYSTEMS : Chiffre d'affaires, statuts, extrait d ... : Oct 1, 2002 · SESA SYSTEMS à CRIQUEBEUF-SUR-SEINE (27340) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sesa-systems-443592456)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

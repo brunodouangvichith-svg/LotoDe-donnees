@@ -1,6 +1,6 @@
 # Mr.Bricolage S.A. (ALMRB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 474
 - Devise : EUR
-- Capitalisation : 31,793,088
-- PER (12 mois) : 4.402985
-- PER (prévu) : 5.784314
-- Cours / valeur comptable : 0.18307061
+- Capitalisation : 32,439,728
+- PER (12 mois) : 4.492537
+- PER (prévu) : 5.901961
+- Cours / valeur comptable : 0.18679409
 - Marge nette : 2.7%
 - Marge opérationnelle : 4.8%
 - ROE : 4.8%
@@ -63,22 +63,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse Mr Bricolage de la part de marché pour juin 2026 : Voir les performances de Mr Bricolage en juin 2026, analyser l'état des actions et la situation financière de Mr Bricolage, découvrir les principaux concurrents de Mr Bricolage, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/mr-bricolage.bg/)
 - Concurrents de mr-bricolage.fr - Top sites comme mr-bricolage ... : D'après les données Similarweb relatives aux visites mensuelles, le principal concurrent de mr-bricolage.fr en novembre 2026 est leroymerlin.fr. Le deuxième site le plus similaire à mr-bricolage.fr est bricodepot.fr, tandis que castorama.fr complète  (https://www.similarweb.com/fr/website/mr-bricolage.fr/competitors/)
-- Les marques concurrente de Mr.Bricolage : La marque Mr.Bricolage, fondée en 2005 (France), a 29 marques sœurs et 203 marques concurrentes. La marque Mr.Bricolage est détenue par Mr. Bricolage, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-mrbricolage-20826668600-fr0004034320/marques-concurrentes/)
-- Étude de marché du bricolage 2025 : les grands gagnants : Jun 15, 2026 · Le marché français du bricolage poursuit son repli. Selon la dernière étude réalisée par la Fédération des magasins de bricolage (FMB) et Inoha, les grandes surfaces de bricolage (GSB) ont généré un chiffre d’affaires de 21,8 milliards (https://www.republikgroup.com/articles/35b2e2ee-b5b2-f111-a6a7-6045bd9f5987/bricolage-qui-sont-les-grands-gagnants-du-marche-en-2025-)
+- Mr Bricolage : secteur d’activité, comparables et ...Mr Bricolage : Comparaison Sectorielle (Détaillants de ...Les marqu : Mr Bricolage et son secteur Détaillants : comparaison avec 23 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Comparaison sectorielle Mr Bricolage Détaillants de produits et services d'amélioration du foy (https://www.abcbourse.com/marches/secteur/ALMRBp)
+- Mr Bricolage : Comparaison Sectorielle (Détaillants de ... : Comparaison sectorielle Mr Bricolage Détaillants de produits et services d'amélioration du foyer (Consommation cyclique) - Performances sectorielles ALMRB:EPA (https://www.zonebourse.com/cours/action/MR-BRICOLAGE-4778/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports annuels - Mr.Bricolage : Dec 17, 2025 · Retrouvez toute l’actualité économique et financière du Groupe Mr.Bricolage. (https://mr-bricolage.com/investisseurs/rapports-annuels/)
 - Annual reports - Mr.Bricolage : Find all the economic and financial news from the Mr.Bricolage Group. (https://mr-bricolage.com/en/investors/annual-reports/)
 - Comptes et résultats Mr Bricolage : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Mr Bricolage : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/mr-bricolage-FR0004034320-comptes.html)
-- Mr Bricolage 2025 filings — annual reports & disclosures : All 43 regulatory filings released by Mr Bricolage in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/mr-bricolage/2025/)
+- Chiffre d'affaires et résultat Monsieur Bricolage, comptes ... : Consultez les comptes détaillés de la société Monsieur Bricolage. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/monsieur-bricolage-FR0004034320,FR.html)

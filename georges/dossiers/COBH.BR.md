@@ -1,6 +1,6 @@
 # Brouwerij Handelsmaatschappij NV (COBH.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,19 +56,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Brouwerij - Handelsmaatschappij NV, COBH:BRU profile - FT.com : 5 days ago · Brouwerij Handelsmaatschappij NV, also known as Societe Commerciale de Brasserie - Brouwerij - Handelsmaatschappij, is a Belgium-based brewery. Through its subsidiaries, the Company is... (https://markets.ft.com/data/equities/tearsheet/profile?s=COBH:BRU)
+- Brouwerij - Handelsmaatschappij NV, COBH:BRU summary - FT.comBrouwerij Handelsmaatschappij NV (EBR:COBH) Company Profile : 4 days ago · Latest Brouwerij - Handelsmaatschappij NV (COBH:BRU) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. 4 days ago · Brouwerij Handelsmaatschappij NV operates as a beer bre (https://markets.ft.com/data/equities/tearsheet/summary?s=COBH:BRU)
+- Brouwerij Handelsmaatschappij NV (EBR:COBH) Company Profile ...Brouwerij Handelsmaatschappij NV (EBR:COBH) Stock Price . : 4 days ago · Brouwerij Handelsmaatschappij NV operates as a beer brewery in Belgium and internationally. The company offers a range of beers, wines, lemonades and water, and coffee products, as well as hard seltzers, mixers, and syrups. Dec 21, 2026  (https://stockanalysis.com/quote/ebr/COBH/company/)
+- Brouwerij Handelsmaatschappij NV (EBR:COBH) Stock Price ...Brouwerij Handelsmaatschappij NV (COBH.BR) - Yahoo FinanceBro : Dec 21, 2026 · Brouwerij Handelsmaatschappij NV operates as a beer brewery in Belgium and internationally. The company offers a range of beers, wines, lemonades and water, and coffee products, as well as hard seltzers, mixers, and syrups. Brouwerij H (https://stockanalysis.com/quote/ebr/COBH/)
 
 ## Recherche web : résultats et perspectives
 
-- Brouwerij Handelsmaatschappij - Annual Reports : Brouwerij-Handelsmaatschappij NV is a Belgian brewing group based in Boortmeerbeek. Through its subsidiary Brouwerij Haacht, it brews beers such as Primus pils and SUPER 8. (https://companiesmarketcap.com/brouwerij-handelsmaatschappij/annual-reports/)
-- Brouwerij - Handelsmaatschappij (COBH.BR) Annual Report : Dec 19, 2026 · Brouwerij - Handelsmaatschappij (COBH.BR) annual report: fiscal-year results, revenue by business segment and region, and the company's filings. (https://www.globalbankingandfinance.com/markets/cobh-br/annual-report/)
-- Brouwerij Handelsmaatschappij - Rapports annuels : Brouwerij-Handelsmaatschappij NV est un groupe brassicole belge basé à Boortmeerbeek. Par sa filiale Brouwerij Haacht, il brasse des bières comme la pils Primus et la SUPER 8. Il possède et loue aussi des cafés et des restaurants en Belgique, aux Pay (https://companiesmarketcap.com/fr/brouwerij-handelsmaatschappij/rapports-annuels/)
-- Brouwerij Handelsmaatschappij NV (EBR:COBH) Financial Ratios : Dec 31, 2022 · Financial ratios for Brouwerij Handelsmaatschappij NV (EBR:COBH). Includes annual, quarterly and trailing numbers with history and charts. (https://stockanalysis.com/quote/ebr/COBH/financials/ratios/)
+- recherche indisponible (No results found.)

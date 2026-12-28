@@ -1,6 +1,6 @@
 # Tecno S.p.a. (TCG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Consulting Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 61,463,724
-- PER (12 mois) : 70.666664
-- PER (prévu) : 31.407404
+- Capitalisation : 62,333,500
+- PER (12 mois) : 71.66667
+- PER (prévu) : 31.851852
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Dette / capitaux propres (%) : 56.496
@@ -64,11 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - Analyse & Aperçu des parts de marché de Tecno Spa  Similarweb : Voir les performances de Tecno Spa en juin 2026, analyser l'état des actions et la situation financière de Tecno Spa, découvrir les principaux concurrents de Tecno Spa, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tecnospa.com/)
 - Tecno S.p.a. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Tecno S.p.a. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles TCG:BIT (https://www.zonebourse.com/cours/action/TECNO-S-P-A-191494906/secteur-notations/)
 - Analyse & Aperçu des parts de marché de Tecno  Similarweb : Voir les performances de Tecno en mars 2024, analyser l'état des actions et la situation financière de Tecno, découvrir les principaux concurrents de Tecno, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/tecno.com.sg/)
-- Tecno S.p.a. : Comparaison Sectorielle (Sociétés holdings ... : Comparaison sectorielle Tecno S.p.a. Sociétés holdings - Autres (Services Financiers) - Performances sectorielles TCG:BIT (https://www.zonebourse.com/cours/action/TECNO-S-P-A-191494906/secteur-consensus/)
+- Tecno Spa Societa Benefit (TCG) Stock Chart - Investing.com : Stay updated with the latest Tecno Spa Societa Benefit stock price movements on our real-time chart. Access comprehensive data, historical trends, and advanced technical analysis. (https://www.investing.com/equities/tecno-chart)
 
 ## Recherche web : résultats et perspectives
 
-- Tecno S.p.A. S.B. Investor Relations — Annual Reports ... : Dec 31, 2025 · Tecno S.p.A. S.B. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/tecno-spa-sb/)
-- Tecno S.p.a. Societa Benefit, TCG:MIL profile - FT.com : 3 days ago · Tecno S.p.a. Societa Benefit (TCG:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=TCG:MIL)
-- Tecno S.p.a.: Financial Data Forecasts Estimates and ... : 3 days ago · Tecno S.p.a.: Forcasts, revenue, earnings, analysts expectations, ratios for Tecno S.p.a. Stock  TCG  IT0005658841 (https://www.marketscreener.com/quote/stock/TECNO-S-P-A-191494906/finances/)
+- BIT:TCG Financials  Tecno Spa Societa Benefit - Investing.com : Find the Tecno financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the Tecno... (https://www.investing.com/equities/tecno-financial-summary)
 - Tecno Income Statement - Investing.com : Explore the detailed Tecno Spa Societa Benefit income statement, offering a comprehensive view of the company’s financial performance. Review essential metrics such as revenue, gross profit,... (https://www.investing.com/equities/tecno-income-statement)
+- Tecno S.p.a. (TCG.MI) Income Statement - Yahoo Finance : Get the detailed quarterly/annual income statement for Tecno S.p.a. (TCG.MI). Find out the revenue, expenses and profit or loss over the last fiscal year. (https://finance.yahoo.com/quote/TCG.MI/financials/?fr=sycsrp_catchall)
+- Tecno Spa Societa Benefit (TCG) Income Statement - Investing ... : The Income Statement (earnings report) for Tecno Spa Societa Benefit. Find the company's financial performance, revenue, and more. (https://ph.investing.com/equities/tecno-income-statement)

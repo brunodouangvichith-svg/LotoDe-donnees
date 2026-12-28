@@ -1,6 +1,6 @@
 # Diagnostic Medical Systems S.A. (ALDMS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Diagnostic Medical Systems (ALDMS.PA) Analyst Ratings : 3 days ago · Diagnostic Medical Systems (ALDMS.PA) analyst ratings: the consensus recommendation, price targets and earnings forecasts from the brokers that cover the stock. (https://www.globalbankingandfinance.com/markets/aldms-pa/analysts/)
-- Diagnostic Medical Systems SA (ALDMS) Chiffre d'affaires : Le chiffre d'affaires de Diagnostic Medical Systems pour les douze derniers mois est de 46,526 millions. Consulter tendances, graphiques du Chiffre d'affaires de Diagnostic Medical Systems SA et plus. (https://fr.investing.com/pro/ENXTPA:ALDMS/explorer/total_rev)
-- Diagnostic Medical Systems SA (ALDMS) - Investing.comDiagnostic Medical Systems : Comparaison sectorielle par ...Diagnos : This page offers an in-depth profile of Diagnostic Medical Systems SA, including a general overview of the company's business and key management. Comparaison sectorielle Diagnostic Medical Systems Systèmes d'imagerie médical (Santé) - Performances se (https://www.investing.com/equities/diagnostic-medical-company-profile)
-- Diagnostic Medical Systems : Comparaison sectorielle par ... : Comparaison sectorielle Diagnostic Medical Systems Systèmes d'imagerie médical (Santé) - Performances sectorielles ALDMS:EPA (https://www.zonebourse.com/cours/action/DIAGNOSTIC-MEDICAL-SYSTEM-30049815/secteur-notations/)
+- Diagnostic Medical Systems SA (ALDMS) - Investing.comDiagnostic Medical Systems SA (ALDMS) - Investing.comDiagnostic Med : Diagnostic Medical Systems S.A. designs, develops, manufactures, and sells medical imaging systems in France. Dec 30, 2020 · View today's Diagnostic Medical Systems SA stock price and latest ALDMS news and analysis. Create real-time notifications to  (https://www.investing.com/equities/diagnostic-medical-company-profile)
+- Diagnostic Medical Systems SA (ALDMS) - Investing.com : Dec 30, 2020 · View today's Diagnostic Medical Systems SA stock price and latest ALDMS news and analysis. Create real-time notifications to follow any changes in the live stock price. (https://www.investing.com/equities/diagnostic-medical)
+- Diagnostic Medical Systems SA - Crunchbase : Who are Diagnostic Medical Systems SA's competitors? Alternatives and possible competitors to Diagnostic Medical Systems SA may include DMS Imaging, UMT+, and Technix. (https://www.crunchbase.com/organization/diagnostic-medical-systems-sa)
+- Diagnostic Medical Systems (ALDMS.PA) Analyst Ratings : 5 days ago · Diagnostic Medical Systems (ALDMS.PA) analyst ratings: the consensus recommendation, price targets and earnings forecasts from the brokers that cover the stock. (https://www.globalbankingandfinance.com/markets/aldms-pa/analysts/)
 
 ## Recherche web : résultats et perspectives
 
 - Diagnostic Medical Systems 2026 filings — annual reports ... : All 50 regulatory filings released by Diagnostic Medical Systems in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/diagnostic-medical-systems/2026/)
-- Société DMS DIAGNOSTIC MEDICAL SYSTEMS : Chiffre d'affaires ... : DMS DIAGNOSTIC MEDICAL SYSTEMS à GALLARGUES-LE-MONTUEUX (30660) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales ... (https://www.pappers.fr/entreprise/dms-diagnostic-medical-systems-389873142)
-- DIAGNOSTIC MEDICAL SYSTEMS : Jul 2, 2017 · DIAGNOSTIC MEDICAL SYSTEMS à GALLARGUES-LE-MONTUEUX (30660). Chiffre d'affaires, bénéfice, statuts, extrait RNE, bilans, actionnaires - 389873142 (https://www.societe.com/societe/diagnostic-medical-systems-389873142.html)
-- Données financières Diagnostic Medical Systems S.A. (ALDMS.PA) : Consultez les données financières de Diagnostic Medical Systems S.A. (ALDMS.PA) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/aldms-diagnostic-medical-systems/finances)
+- Chiffre d'affaires et résultat DMS - Diagnostic Medical ... : Consultez les comptes détaillés de la société DMS - Diagnostic Medical Systems. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de... (https://www.boursier.com/actions/societe/comptes-detailles/dms-diagnostic-medical-systems-FR0012202497,FR.html)
+- Diagnostic Medical Systems SA (ALDMS) Chiffre d'affaires : Cliquez sur le lien ci-dessous pour télécharger une feuille de calcul avec un exemple de calcul de Chiffre d'affaires pour Diagnostic Medical Systems SA ci-dessous : (https://fr.investing.com/pro/ENXTPA:ALDMS/explorer/total_rev)
+- Diagnostic Medical Systems Investor Relations — Annual ... : Dec 31, 2020 · Diagnostic Medical Systems (DMS) specializes in the development, design, and manufacturing of medical imaging systems. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures fro (https://financialfilings.com/companies/diagnostic-medical-systems/)

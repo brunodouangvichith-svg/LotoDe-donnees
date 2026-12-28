@@ -1,6 +1,6 @@
 # Polaris Media ASA (POL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 1,844
 - Devise : NOK
-- Capitalisation : 3,076,688,640
-- PER (12 mois) : 46.176468
-- Cours / valeur comptable : 1.796904
+- Capitalisation : 3,106,083,840
+- PER (12 mois) : 46.61765
+- Cours / valeur comptable : 1.8140719
 - Marge nette : 2.0%
 - Marge opérationnelle : 5.0%
 - ROE : 3.9%
@@ -75,14 +75,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Polaris Media ASA (OSL:POL) Stock Price, Chart & NewsCompare Polaris Media ASA (93J) vs. Competitors - TipRanksPolaris M : 5 days ago · Get the latest Polaris Media ASA (OSL:POL) stock price quote with financials, statistics, dividends, charts, historical data and more. Find Polaris Media ASA Stock competitors. Compare other Stocks that are similar to 93J in performance, (https://stockanalysis.com/quote/osl/POL/)
-- Compare Polaris Media ASA (93J) vs. Competitors - TipRanks : Find Polaris Media ASA Stock competitors. Compare other Stocks that are similar to 93J in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:93j/similar-stocks)
-- Polaris Media ASA, POL:OSL summary - FT.comPolaris Media ASA: Actionnaires Dirigeants et Profil Société ...Polaris Media : 3 days ago · Latest Polaris Media ASA (POL:OSL) share price with interactive charts, historical prices, comparative analysis, forecasts, business profile and more. L'objet social de la société consiste à gérer des maisons d'édition, des activités d'i (https://markets.ft.com/data/equities/tearsheet/summary?s=POL)
-- Polaris Media ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Polaris Media ASA (POL). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/POLARIS-MEDIA-ASA-5291034/finances-segments/)
+- Polaris Media ASA (OSL:POL) Stock Price, Chart & NewsPolaris Media ASA, POL:OSL profile - FT.com - Financial TimesPolari : Dec 21, 2026 · Get the latest Polaris Media ASA (OSL:POL) stock price quote with financials, statistics, dividends, charts, historical data and more. 5 days ago · Polaris Media ASA (POL:OSL) company profile with history, revenue, mergers & acquisitio (https://stockanalysis.com/quote/osl/POL/)
+- Polaris Media ASA, POL:OSL profile - FT.com - Financial Times : 5 days ago · Polaris Media ASA (POL:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=POL:OSL)
+- Polaris Media ASA Financials  POL  Barron's : 5 days ago · Polaris Media ASA detailed financials by Barron's. View POL business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/pol/financials?countrycode=no)
+- Polaris Media ASA (POL.OL) Stock Price, News, Quote & History ... : Find the latest Polaris Media ASA (POL.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/POL.OL/?fr=sycsrp_catchall)
 
 ## Recherche web : résultats et perspectives
 
 - Polaris Media ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Polaris Media ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/polaris-media-asa/)
-- Polaris Media ASA 2025 filings — annual reports & disclosures : All 40 regulatory filings released by Polaris Media ASA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/polaris-media-asa/2025/)
-- Polaris Media ASA (OSL:POL) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Polaris Media ASA (OSL:POL) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/POL/revenue/)
-- Investor – Polaris Media : Jul 7, 2026 · Kontaktinformasjon Besøksadresse Ferjemannsveien 10 7042 Trondheim Postadresse Polaris Media ASA Postboks 3200 Torgarden 7003 Trondheim E-post firmapost@polarismedia.no Informasjon om bruk av informasjonskapsler («cookies») og personver (https://www.polarismedia.no/investor/)
+- Polaris Media ASA 2026 filings: annual reports & disclosures : All 46 regulatory filings released by Polaris Media ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/polaris-media-asa/2026/)
+- POL.NO  Polaris Media ASA Annual Income Statement - WSJPOL.NO  Polaris Media ASA Financial Statements - WSJPolaris Media : Polaris Media ASA annual income statement. View POL.NO financial statements in full, including balance sheets and ratios. Polaris Media ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View POL.NO financial sta (https://www.wsj.com/market-data/quotes/NO/POL/financials/annual/income-statement)
+- POL.NO  Polaris Media ASA Financial Statements - WSJPolaris Media ASA (POL.OL) Income Statement - Yahoo FinanceOL:POL Fi : Polaris Media ASA balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View POL.NO financial statements in full. Get the detailed quarterly/annual income statement for Polaris Media ASA (POL.OL). Find out the revenue,  (https://www.wsj.com/market-data/quotes/NO/POL/financials)

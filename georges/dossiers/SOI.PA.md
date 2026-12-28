@@ -1,6 +1,6 @@
 # Soitec SA (SOI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 2,000
 - Devise : EUR
-- Capitalisation : 3,940,688,896
-- PER (prévu) : 26.14854
-- Cours / valeur comptable : 3.0227323
+- Capitalisation : 3,951,426,816
+- PER (prévu) : 26.219791
+- Cours / valeur comptable : 3.0309687
 - Marge nette : -29.2%
 - Marge opérationnelle : 1.7%
 - ROE : -14.4%
@@ -71,14 +71,11 @@ Prochaine publication de résultats : 2027-05-25
 
 ## Recherche web : secteur et parts de marché
 
-- SOITEC (SOI) Comparaison des Concurrents Déclarés ... : SOITEC (SOI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/soitec-SOI/concurrents)
 - Les marques concurrente de SOITEC : Créée en 1992 (France), SOITEC fait partie du Top 50 Croissance Web Semi-conducteurs, possède 5 marques sœurs et 392 marques concurrentes. La marque SOITEC est détenue par SOITEC, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-soitec-40000010128-fr0013227113/marques-concurrentes/)
-- Soitec : Performances sectorielles - Semi-conducteurs - Autres : 2 days ago · Comparaison sectorielle Soitec Semi-conducteurs - Autres (Technologie) - Performances sectorielles SOI:EPA (https://www.zonebourse.com/cours/action/SOITEC-4695/secteur/)
+- SOITEC (SOI) Comparaison des Concurrents Déclarés ... : SOITEC (SOI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/soitec-SOI/concurrents)
 - Top Soitec Competitors and Alternatives  Craft.co : Soitec's main competitors include Okmetic, Besi, Asteelflash, STMicroelectronics Grenoble, IBIDEN, HRL Laboratories, Sequans Communications, Hemlock Semiconductor, Qualcomm and AXT. Compare Soitec to its competitors by revenue, employee growth and ot (https://craft.co/soitec/competitors)
+- Soitec SA (SLOIY) Stock Competitors & Similar Stocks ...Soitec SA Peers & Key Competitors - GlobalDataSoitec : Performan : Soitec SA (SLOIY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Soitec SA's key competitors and market peers. 4 day (https://seekingalpha.com/symbol/SLOIY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports et résultats financiers et autres ... - Soitec : Soitec conçoit et fabrique des matériaux semi-conducteurs avancés et joue un rôle clé dans l'industrie microélectronique. Accédez aux rapports et résultats financiers ainsi qu’aux autres communiqués réglementés de Soitec. (https://www.soitec.com/fr/home/investisseurs/information-reglementee/rapports-financiers--resultats-et-communiques)
-- Soitec publie les résultats annuels de son exercice 2025-2026 : May 27, 2026 · Le chiffre d’affaires annuel consolidé s’établit à 592 millions d’euros au titre de l’exercice 2025-2026, en baisse de 34% en données publiées par rapport à l’exercice 2024-2025. (https://www.soitec.com/fr/home/groupe/corporate/nouvelles/communiques-de-presse/2026/05/27/soitec-publie-les-resultats-annuels-de-son-exercice-2025-2026)
-- Comptes et résultats Soitec : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Soitec : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/soitec-FR0013227113-comptes.html)
-- Résultats entreprise SOITEC, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOITEC SOI Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPSOI/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
