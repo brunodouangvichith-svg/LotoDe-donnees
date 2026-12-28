@@ -1,6 +1,6 @@
 # Assystem S.A. (ASY.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 7,583
 - Devise : EUR
-- Capitalisation : 668,885,504
-- PER (prévu) : 14.375895
-- Cours / valeur comptable : 2.4893513
+- Capitalisation : 656,251,072
+- PER (prévu) : 14.10435
+- Cours / valeur comptable : 2.4423301
 - Marge nette : -0.5%
 - Marge opérationnelle : 5.3%
 - ROE : -1.6%
@@ -66,14 +66,11 @@ Prochaine publication de résultats : 2027-03-09
 
 ## Recherche web : secteur et parts de marché
 
-- Assystem (ASY) Comparaison des Concurrents Déclarés ... : Assystem (ASY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/assystem-ASY/concurrents)
-- Concurrents de ASSYSTEM FRANCE - FranceEnvironnement : Concurrents de la société ASSYSTEM FRANCE. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/assystem-france-400030705/concurrents)
-- ASSYSTEM Cours Action ASY, Cotation Bourse ... - Boursorama : Le cours de l'action ASSYSTEM ASY en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPASY/)
-- Assystem Competitors and Alternatives - Owler : Assystem's top competitors include ALTEN, AtkinsRealis and Arup. See the full list of Assystem alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/assystem/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués financiers - Assystem : Mar 10, 2026 · Restez informé des performances financières d'Assystem avec nos communiqués sur les résultats et chiffres d'affaires. (https://www.assystem.com/fr/investisseurs/communiques-financiers/)
-- Financial releases - Assystem : Feb 10, 2026 · Explore Assystem's financial releases for the latest updates on company performance, reports, and investor information. (https://www.assystem.com/en/investors/financial-releases/)
-- Comptes et résultats Assystem : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Assystem : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/assystem-FR0000074148-comptes.html)
-- Communiqués financiers – Assystem : Jul 25, 2024 · Résultats des votes et dividende au titre de l’exercice 2024 (Communiqué de Presse) 23 mai 2025 (https://assystem.cosavostra.com/fr/investisseurs/communiques-financiers/)
+- ASSYSTEM : Résultats annuels 2024 : March 18, 2025 - En 2024, le chiffre d’affaires consolidé d’Assystem s’établit à 611,3 M€ en croissance de +5,8% par rapport au chiffre d’affaires 2023 (577,5 M€), dont +5,2% en organique… 
+- ASSYSTEM : Résultats annuels 2025 : March 10, 2026 - En 2025, Assystem enregistre un chiffre d’affaires consolidé de 656,6 M€ contre 611,3 M€ en 2024, soit une croissance totale de +7,4%… 
+- ASSYSTEM : Résultats annuels 2025 : March 10, 2026 - En 2025, Assystem enregistre un chiffre d'affaires consolidé de 656,6 M€ contre 611,3 M€ en 2024, soit une croissance totale de +7,4%… 
+- ASSYSTEM : Résultats annuels 2025 : En 2025, Assystem enregistre un chiffre d’affaires consolidé de 656,6 M€ contre 611,3 M€ en 2024, soit une croissance totale de +7,4%, dont +4,5% en organique, +4,2% d’effet périmètre et –… 

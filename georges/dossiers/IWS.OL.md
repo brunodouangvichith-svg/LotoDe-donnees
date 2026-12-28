@@ -1,6 +1,6 @@
 # Integrated Wind Solutions ASA (IWS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 133
 - Devise : NOK
-- Capitalisation : 2,860,781,824
-- PER (12 mois) : 10.766917
-- PER (prévu) : 10.963653
-- Cours / valeur comptable : 1.6021729
+- Capitalisation : 2,972,656,128
+- PER (12 mois) : 11.18797
+- PER (prévu) : 11.392399
+- Cours / valeur comptable : 1.6648278
 - Marge nette : 17.0%
 - Marge opérationnelle : 27.2%
 - ROE : 15.0%
@@ -20,7 +20,7 @@
 - Liquidité générale : 2.495
 - Rendement du dividende (%) : 5.59
 - Bêta : 0.443
-- Plus haut 52 sem. : 72.6
+- Plus haut 52 sem. : 75.0
 - Plus bas 52 sem. : 48.2
 
 ## Activité (Yahoo Finance)
@@ -76,7 +76,4 @@ Ratios calculés :
 
 ## Recherche web : résultats et perspectives
 
-- Integrated Wind Solutions  Investor  Reports : Integrated Wind Solutions is listed on Euronext Growth. See our latest reports & presentations. (https://www.integratedwind.com/investor/reports-presentations)
-- Integrated Wind Solutions ASA 2026 filings — annual reports ... : All 36 regulatory filings released by Integrated Wind Solutions ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/integrated-wind-solutions-asa/2026/)
-- Integrated Wind Solutions - Rapports annuels : Changement (1 an) 🏗 Construction 🌞 Énergie renouvelable Catégories Aperçu Capitalisation boursière Revenus Bénéfices Flux de trésorerie disponible Indicateurs Employés Rapports annuels Plus (https://companiesmarketcap.com/fr/integrated-wind-solutions-asa/rapports-annuels/)
-- Integrated Wind Solutions ASA Investor Relations — Annual ... : Dec 31, 2024 · Integrated Wind Solutions ASA is an integrated service provider for the offshore wind industry. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from the reports. (https://financialfilings.com/companies/integrated-wind-solutions-asa/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

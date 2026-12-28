@@ -1,6 +1,6 @@
 # Maire S.p.A. (MAIRE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 11,453
 - Devise : EUR
-- Capitalisation : 4,946,520,064
-- PER (12 mois) : 18.214287
-- PER (prévu) : 14.836076
-- Cours / valeur comptable : 7.7862597
+- Capitalisation : 4,927,121,920
+- PER (12 mois) : 18.142857
+- PER (prévu) : 14.777895
+- Cours / valeur comptable : 7.755725
 - Marge nette : 3.7%
 - Marge opérationnelle : 5.7%
 - ROE : 45.2%
@@ -82,7 +82,4 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : résultats et perspectives
 
-- Investors  Maire : Oct 27, 2026 · A complete source of information and online tools for the investors of Maire. Find presentations, financial results, press releases and much more. (https://www.groupmaire.com/en/investors/)
-- MAIRE enregistre une année record, avec bénéfice et chiffre d ... : Mar 4, 2026 · MAIRE Spa a annoncé mercredi avoir clôturé l'exercice 2025 avec un bénéfice net de 284,5 millions d'euros, en hausse de 34 % par rapport aux 212,4 millions d'euros de l'exercice précédent ... (https://www.zonebourse.com/actualite-bourse/maire-enregistre-une-annee-record-avec-benefice-et-chiffre-d-affaires-en-forte-hausse-ce7e5cd3de8cf120)
-- Maire SpA (MAIRE.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Maire SpA (MAIRE.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/maire-mi/annual-report/)
-- Maire (BIT MAIRE) : résultats, chiffre d'affaires et PER : Consultez les données financières de Maire (BIT MAIRE, IT0004931058) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/maire-maire/finances)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

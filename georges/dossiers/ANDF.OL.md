@@ -1,6 +1,6 @@
 # Andfjord Salmon Group AS (ANDF.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 31
 - Devise : NOK
-- Capitalisation : 3,393,235,456
-- PER (prévu) : -186.66666
-- Cours / valeur comptable : 1.2473826
+- Capitalisation : 3,381,116,928
+- PER (prévu) : -185.99998
+- Cours / valeur comptable : 1.2429278
 - Marge nette : -180.8%
 - Marge opérationnelle : -256.6%
 - ROE : -3.7%
@@ -73,14 +73,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Andfjord Salmon Alternatives, Competitors - CB Insights : Andfjord Salmon 's top competitors include Cryogenetics, Soul of Japan, and Engesund Fish Farming. Cryogenetics focuses on cryopreservation and fertilization in the aquaculture and conservation sectors. The company provides services for the preservat (https://www.cbinsights.com/company/andfjord-salmon/alternatives-competitors)
-- Andfjord Salmon Group AS Compare against Competitors : Compare Andfjord Salmon Group AS against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/OB:ANDF/compare)
-- Andfjord Salmon : Comparaison sectorielle par Notation ... : Comparaison sectorielle Andfjord Salmon Aquaculture (Consommation non cyclique) - Performances sectorielles 50R: (https://www.zonebourse.com/cours/action/ANDFJORD-SALMON-118328518/secteur-notations/)
-- Andfjord Salmon : 3 days ago · Here, the salmon are completely secure and safe. The clean salt water flows in from the sea, with almost no use of additional power. And biomass is collected and reused. We call our technology natural flow. (https://www.andfjordsalmon.com/en/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and Presentations - Andfjord Salmon : Welcome to Andfjord Salmon's financial statements and reports page. Here you can discover our interim and integrated annual reports, quarterly reports, presentations, news and webcasts. (https://www.andfjordsalmon.com/en/our-investors/reports-and-presentations/)
-- Andfjord Salmon 2026 filings — annual reports & disclosures : All 58 regulatory filings released by Andfjord Salmon in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/andfjord-salmon/2026/)
-- Integrated annual report 2025 - andfjordsalmon.com : Apr 14, 2026 · The integrated annual report, which includes Andfjord Salmon's approach to environmental, social and governmental (ESG) topics and details of how sustainability is integrated with the company's business strategy, is enclosed to this an (https://www.andfjordsalmon.com/en/news/integrated-annual-report-2025)
-- Andfjord Salmon Annual Report 2025 - Integrated annual… (ZIP) : Apr 14, 2026 · After almost two years of construction work, fish farming operations once again took centre stage for Andfjord Salmon. The biological results have so far been convincingly strong. For those who remember, we completed our first producti (https://financialfilings.com/filings/andfjord-salmon/annual-report/2026/34470034/)
+- recherche indisponible (No results found.)

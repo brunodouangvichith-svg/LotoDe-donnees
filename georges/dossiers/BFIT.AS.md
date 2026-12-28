@@ -1,6 +1,6 @@
 # Basic-Fit N.V. (BFIT.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 7,906
 - Devise : EUR
-- Capitalisation : 2,150,227,456
-- PER (12 mois) : 47.37143
-- PER (prévu) : 14.916176
-- Cours / valeur comptable : 4.819067
+- Capitalisation : 2,151,524,352
+- PER (12 mois) : 47.4
+- PER (prévu) : 14.925172
+- Cours / valeur comptable : 4.821974
 - Marge nette : 2.9%
 - Marge opérationnelle : 12.2%
 - ROE : 10.9%
@@ -68,19 +68,13 @@ Prochaine publication de résultats : 2027-03-09
 - 2026-11-26 · Simply Wall St. · Basic Fit (ENXTAM:BFIT) Stock May Be 29% Below Fair Value
 - 2026-11-04 · Insider Monkey · 1 Main Capital Expands Limbach Holdings (LMB) Position Following Market Overreaction to Q2 Guidance
 - 2026-11-04 · Insider Monkey · Here’s Why Hilton Grand Vacations (HGV) is Facing Temporary Sales Friction
-- 2026-11-03 · Insider Monkey · Retail Flows and Industry Consolidation Power KKR & Co.’s (KKR) Growth Runway
 - 2026-10-21 · Investing.com · Basic-Fit reiterates guidance as membership growth continues
+- 2026-10-17 · Simply Wall St. · Basic Fit (ENXTAM:BFIT) Gets A UBS Boost As Investors Weigh The Valuation Case
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Basic-Fit  Similarweb : Voir les performances de Basic-Fit en septembre 2026, analyser l'état des actions et la situation financière de Basic-Fit, découvrir les principaux concurrents de Basic-Fit, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/basic-fit.com/)
-- Top Basic-Fit Competitors and Alternatives  Craft.co : Basic-Fit's main competitors include Go Fitness, Fitness Park, Laco Recreatie and Xprime Academia. Compare Basic-Fit to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/basic-fit/competitors)
-- Concurrents de basic-fit.com - Top sites comme basic-fit.com ... : Les 10 sites les plus performants comme basic-fit.com en novembre 2026 sont classés par leur affinité avec basic-fit.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/basic-fit.com/competitors/)
-- Basic-Fit : analyse, chiffres clés et valorisation : 2 days ago · Basic-Fit : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/basic-fit-NL0011872650.html)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports - Basic-Fit : Explore the latest Basic-Fit Annual Report 2025, financial performance, business strategy and previous annual reports. (https://corporate.basic-fit.com/investors/annual-reports)
-- Basic-Fit : Our Locations France Netherlands Belgium Spain Luxembourg Germany Cookie Statement Ⓒ Basic-Fit Disclamer (https://corporate.basic-fit.com/investors/financial-results)
-- Comptes et résultats Basic-Fit : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Basic-Fit : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/basic-fit-NL0011872650-comptes.html)
-- Basic-Fit France : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Analyse financière et comptes expliqués de Basic-Fit France Ce que disent ses chiffres, en langage clair. Comment c'est calculé ? Son résultat, sa trésorerie, la solidité de son bilan et sa rentabilité réelle en 2025, et ce qui a changé (https://www.lescomptes.com/entreprise/basic-fit-france-798233011)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

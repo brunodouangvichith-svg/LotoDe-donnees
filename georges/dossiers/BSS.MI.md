@@ -1,6 +1,6 @@
 # Biesse S.p.A. (BSS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,9 @@
 - Pays : Italy
 - Effectif : 3,562
 - Devise : EUR
-- PER (prévu) : 35.78863
-- Cours / valeur comptable : 0.534625
+- Capitalisation : 118,946,144
+- PER (prévu) : 35.828663
+- Cours / valeur comptable : 0.53522307
 - Marge nette : -2.0%
 - Marge opérationnelle : 1.0%
 - ROE : -5.5%
@@ -66,19 +67,16 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Biesse - Gouvernance et investisseurs / Documents financiers : À partir du 1er juin 2015, pour la diffusion et le stockage des informations réglementées, Biesse S.p.A. a choisi d'utiliser le système 1INFO (www.1info.it), géré par Computershare S.p.A. dont le siège est à Milan, via Lorenzo Mascheroni 19, et autor (https://biesse.com/fr/fr/financial-documents/)
-- Biesse - Gouvernance et investisseur / Points forts : À partir du 1er juin 2015, pour la diffusion et le stockage des informations réglementées, Biesse S.p.A. a choisi d'utiliser le système 1INFO (www.1info.it), géré par Computershare S.p.A. dont le siège est à Milan, via Lorenzo Mascheroni 19, et autor (https://biesse.com/fr/fr/highlights/)
-- Résultats entreprise BIESSE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BIESSE BSS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gBSS/)
-- Biesse SpA (BSS.MI) Annual Report, Segments & Filings : Biesse SpA (BSS.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/bss-mi/annual-report/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

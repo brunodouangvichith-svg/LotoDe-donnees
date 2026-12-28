@@ -1,6 +1,6 @@
 # SES S.A. (SESG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Luxembourg
 - Effectif : 3,830
 - Devise : EUR
-- Capitalisation : 2,031,246,336
-- PER (prévu) : -33.920193
-- Cours / valeur comptable : 1.0798528
+- Capitalisation : 2,012,521,472
+- PER (prévu) : -33.607502
+- Cours / valeur comptable : 1.0698982
 - Marge nette : -6.6%
 - Marge opérationnelle : 7.3%
 - Dette / capitaux propres (%) : 262.963
@@ -74,10 +74,7 @@ Prochaine publication de résultats : 2027-03-01
 
 ## Recherche web : secteur et parts de marché
 
-- SES SA (SESG) Comparaison des Concurrents Déclarés ... : SES SA (SESG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/ses-SESG/concurrents)
-- SES SA Peers & Key Competitors - GlobalData : SES SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/ses-sa/competitors/)
-- SES Sa : secteur d’activité, comparables et performances ...SES Sa : chiffres clés, résultats et profil de la société .. : SES Sa et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum SES Sa fait partie du secteur Équipements de télécommunications, qui regroupe 16 sociétés cotées suivies par ABC Bourse. E (https://www.abcbourse.com/marches/secteur/SESGp)
-- SES Sa : chiffres clés, résultats et profil de la société ... : SES Sa est une société du secteur Communication Médias Multimédias, cotée sur la place de Bourse du Luxembourg. Sur l'exercice 2025, elle a réalisé un chiffre d'affaires de 2 627 M€ et un résultat net de -94 M€. Dernier dividende (2026) : 0,25 € par  (https://www.abcbourse.com/analyses/chiffres/SESGp)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 

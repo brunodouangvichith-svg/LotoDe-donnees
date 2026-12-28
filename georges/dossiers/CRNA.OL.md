@@ -1,6 +1,6 @@
 # Circio Holding ASA (CRNA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 10
 - Devise : NOK
-- Capitalisation : 2,676,965,376
-- PER (prévu) : -29.677418
-- Cours / valeur comptable : 4.8703017
+- Capitalisation : 2,516,929,280
+- PER (prévu) : -27.903225
+- Cours / valeur comptable : 4.579142
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -25.6%
@@ -64,8 +64,8 @@ Prochaine publication de résultats : 2027-04-14
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

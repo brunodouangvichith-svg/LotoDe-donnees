@@ -1,6 +1,6 @@
 # Navamedic ASA (NAVA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 38
 - Devise : NOK
-- Capitalisation : 254,202,608
-- PER (prévu) : 24.274624
-- Cours / valeur comptable : 0.8823775
+- Capitalisation : 255,401,664
+- PER (prévu) : 24.389126
+- Cours / valeur comptable : 0.8865396
 - Marge nette : -4.5%
 - Marge opérationnelle : -0.2%
 - ROE : -10.0%
@@ -77,14 +77,8 @@ Prochaine publication de résultats : 2027-02-12
 
 ## Recherche web : secteur et parts de marché
 
-- Navamedic ASA : Comparaison Sectorielle (Pharmacies - Autres ... : Comparaison sectorielle Navamedic ASA Pharmacies - Autres (Santé) - Performances sectorielles NAVA: (https://www.zonebourse.com/cours/action/NAVAMEDIC-ASA-1413207/secteur-consensus/)
-- Navamedic ASA : Performances sectorielles - Pharmacies - Autres : Comparaison sectorielle Navamedic ASA Pharmacies - Autres (Santé) - Performances sectorielles NAVA: (https://www.zonebourse.com/cours/action/NAVAMEDIC-ASA-1413207/secteur/)
-- Navamedic ASA: Revenue, Competitors, Alternatives - Growjo : Navamedic ASA top competitors are Imaging Endpoints, Southern Scripts and Alfasigma USA and they have annual revenue of $10.7M and 53 employees. (https://growjo.com/company/Navamedic_ASA)
-- Navamedic - : Navamedic is a nordic pharma company and a reliable supplier of high-quality products. Take part of up-to-date financial results in our quarterly webcasts and reports. Navamedic introduces a groundbreaking advancement in Parkinson’s care, enhancing p (https://navamedic.com/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Annual report 2025 - navamedic.com : The operational and financial risks faced by Navamedic are largely comparable to those of other pharmaceutical companies, but with a few notable differences. Unlike many peers, Navamedic has limited exposure to product development risk and only indir (https://navamedic.com/wp-content/uploads/2026/03/Navamedic-ASA-Annual-Report-2025.pdf)
-- Navamedic ASA (OSL:NAVA) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Navamedic ASA (OSL:NAVA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/NAVA/revenue/)
-- Navamedic Annual Report 2025 - financialfilings.com : Mar 25, 2026 · Navamedic (NAVA · NO0010205966) Annual Report 2025, published March 25, 2026. "Annual Report 2025 - Attachment: Navamedic ASA Annual Report 2025" (https://financialfilings.com/filings/navamedic/annual-report/2026/33039851/)
-- Navamedic Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Navamedic is a Nordic pharmaceutical company that supplies prescription drugs, hospital products and consumer health products to hospitals and pharmacies. Investor relations documents and filings, free to read, in your AI assistant and (https://financialfilings.com/companies/navamedic/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

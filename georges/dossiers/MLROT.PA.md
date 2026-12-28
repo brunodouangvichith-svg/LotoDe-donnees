@@ -1,6 +1,6 @@
 # Roth Mions S.A. (MLROT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -58,14 +58,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Roth Mions SA (MLROT) vs. Competitors - TipRanks : Jun 18, 2026 · Find Roth Mions SA Stock competitors. Compare other Stocks that are similar to MLROT in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:mlrot/similar-stocks)
-- Société ROTH MIONS à MIONS (69780). Chiffre d'affaires ... : Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entreprise à partir d'u (https://www.societe.com/societe/roth-mions-479340234.html)
-- Roth Mions : secteur d’activité, comparables et performances ... : Roth Mions et son secteur Génie industriel : comparaison avec 27 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/MLROTp)
-- ROTH MIONS Cours Action MLROT, Cotation Bourse ... - Boursorama : Jun 9, 2026 · Le cours de l'action ROTH MIONS MLROT en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPMLROT/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- RAPPORT FINANCIER ANNUEL AU 31 MARS 2026 - roth2.com : Votre Conseil d’administration vous a réunis en Assemblée Générale afin de vous informer de la marche des affaires de notre Société au cours de l’exercice social clos le 31 mars 2026, de vous présenter les comptes et résultats et de les soumettre à v (https://roth2.com/wp-content/uploads/2026/07/ROTH2-Rapport-financier-annuel-20260331-vFINAL.pdf)
-- ROTH MIONS S.A. 2026 filings — annual reports & disclosures : All 8 regulatory filings released by ROTH MIONS S.A. in 2026 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/roth-mions-sa/2026/)
-- Roth Mions S.a. : RESULTATS FINANCIERS 2025/26  Zonebourse : Jul 1, 2026 · Roth Mions S.A. est spécialisé dans la fabrication et la commercialisation de réservoirs en acier utilisés pour le stockage de gaz à haute pression. (https://www.zonebourse.com/actualite-bourse/roth-mions-s-a-resultats-financiers-2025-26-ce7f5fd2db8cf121)
-- Roth Mions S.a. : RESULTATS FINANCIERS 2025/26 : Jul 1, 2026 · En 2025/26, ROTH 2 (Euronext Access+ – MLROT), l'expert des solutions de stockage des gaz à très haute pression, affiche un chiffre d'affaires de 6,2 M€ en progression de 12% par rapport à... (https://ch.zonebourse.com/actualite-bourse/roth-mions-s-a-resultats-financiers-2025-26-ce7f5fd2db8cf121)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

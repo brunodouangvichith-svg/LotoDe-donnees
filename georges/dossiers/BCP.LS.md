@@ -1,6 +1,6 @@
 # Banco Comercial Português, S.A. (BCP.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 15,543
 - Devise : EUR
-- Capitalisation : 15,616,656,384
-- PER (12 mois) : 18.025002
-- PER (prévu) : 11.045858
-- Cours / valeur comptable : 2.0959303
+- Capitalisation : 15,609,435,136
+- PER (12 mois) : 18.016666
+- PER (prévu) : 11.040751
+- Cours / valeur comptable : 2.0949614
 - Marge nette : 29.9%
 - Marge opérationnelle : 57.7%
 - ROE : 14.1%
@@ -63,14 +63,8 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Banco Comercial Portugues SA (PK) (BPCGF) Comparaison des ... : Banco Comercial Portugues SA (PK) (BPCGF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/BPCGF/concurrents)
-- Banco Comercial Português, S.A. : Comparaison Sectorielle ... : Jul 30, 2026 · Comparaison sectorielle Banco Comercial Português, S.A. Banques - Autres (Services Financiers) - Performances sectorielles BCPu: (https://www.zonebourse.com/cours/action/BANCO-COMERCIAL-PORTUGUES-111961345/secteur-consensus/)
-- Banco Comercial Português, S.A.: Financial Data Forecasts ... : 2 days ago · Banco Comercial Português, S.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Banco Comercial Português, S.A. Stock  BCP  PTBCP0AM0015 (https://www.marketscreener.com/quote/stock/BANCO-COMERCIAL-PORTUGUES-5813/finances/)
-- Banco Comercial Portugues SA (BCP) Publicly Disclosed ... - ADVFN : Banco Comercial Portugues SA (BCP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/BCP/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Banco Comercial Português : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Banco Comercial Português : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/b-com-portugues-PTBCP0AM0015-comptes.html)
-- Société BANCO COMERCIAL PORTUGUES : Chiffre d'affaires ... : BANCO COMERCIAL PORTUGUES à PR DOM JOAO () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/banco-comercial-portugues-702016320)
-- Banco Comercial Português, S.A.: Financial Data Forecasts ... : 2 days ago · Banco Comercial Português, S.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Banco Comercial Português, S.A. Stock  BCP  PTBCP0AM0015 (https://www.marketscreener.com/quote/stock/BANCO-COMERCIAL-PORTUGUES-5813/finances/)
-- Banco Comercial Português (Millennium bcp) - Annual Reports : Banco Comercial Português, S.A. is a major Portuguese bank with its registered office in Porto and its operational headquarters in Oeiras. It is best known for its Millennium bcp retail banking brand. It also owns Bank Millennium in Poland and Millen (https://companiesmarketcap.com/banco-comercial-portugues/annual-reports/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Europris ASA (EPR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 3,706
 - Devise : NOK
-- Capitalisation : 13,763,765,248
-- PER (12 mois) : 16.361868
-- PER (prévu) : 12.803532
-- Cours / valeur comptable : 3.3956473
+- Capitalisation : 13,878,327,296
+- PER (12 mois) : 16.498056
+- PER (prévu) : 12.910102
+- Cours / valeur comptable : 3.4239109
 - Marge nette : 5.5%
 - Marge opérationnelle : 9.2%
 - ROE : 21.0%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-01-27
 
 ## Recherche web : secteur et parts de marché
 
-- Europris ASA : Performances sectorielles - Magasins à prix ... : Comparaison sectorielle Europris ASA Magasins à prix réduits avec épiceries (Consommation cyclique) - Performances sectorielles 2RG.FRA (https://www.zonebourse.com/cours/action/EUROPRIS-ASA-22619531/secteur/)
-- Europris ASA (OB:EPR) Market Cap - Investing.com : Dec 9, 2026 · We've identified the following companies as similar to Europris ASA because they operate in a related industry or sector. (https://www.investing.com/pro/OB:EPR/explorer/marketcap)
-- Europris ASA, EPR:OSL profile - FT.com - Financial Times : 3 days ago · Europris ASA (EPR:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=EPR:OSL)
-- Europris ASA (OSL:EPR) Company Profile & DescriptionEuropris ASA (OSL:EPR) Market Cap & Net Worth - Stock AnalysisEuropr : 3 days ago · Company profile for Europris ASA (OSL:EPR) with a description, list of executives, contact details and other key facts. 3 days ago · Current and historical market capitalization for Europris ASA (OSL:EPR) stock, including annual, quarter (https://stockanalysis.com/quote/osl/EPR/company/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Europris - Financials - Annual reports : 2023 Europris ASA annual report 2023 of 2023, PDF file, (opens in new window) ESEF file of 2023, ZIP archive, (opens in new window) (https://investor.europris.no/financials/annual-reports/default.aspx)
-- Europris ASA: Annual report 2025 : Mar 19, 2026 · Europris ASA's annual report 2025 is published. The report is attached to this stock exchange announcement and published on https://investor.europris.no . (https://investor.europris.no/news/news-details/2026/Europris-ASA-Annual-report-2025/default.aspx)
-- Europris 2026 filings — annual reports & disclosures : All 57 regulatory filings released by Europris in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/europris/2026/)
-- Europris ASA publie ses résultats financiers pour l'exercice ... : Jan 28, 2026 · Sur l'année complète, la société a enregistré un chiffre d'affaires de 14 878,47 millions de NOK, contre 12 750,26 millions de NOK l'année précédente. Le résultat net s'est élevé à 813,51... (https://www.zonebourse.com/actualite-bourse/europris-asa-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5bdfd189f126)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

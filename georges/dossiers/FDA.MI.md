@@ -1,6 +1,6 @@
 # Fidia S.p.A. (FDA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 143
 - Devise : EUR
-- Capitalisation : 15,742,589
-- PER (12 mois) : 0.63
-- PER (prévu) : 0.019090908
-- Cours / valeur comptable : 2.52
+- Capitalisation : 17,241,884
+- PER (12 mois) : 0.69
+- PER (prévu) : 0.02090909
+- Cours / valeur comptable : 2.76
 - Marge nette : -16.4%
 - Marge opérationnelle : -23.5%
 - ROE : -76.8%
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Fidia S.p.A. : Performances sectorielles - Machines industrielles : Comparaison sectorielle Fidia S.p.A. Machines industrielles (Valeurs industrielles) - Performances sectorielles FDA:BIT (https://www.zonebourse.com/cours/action/FIDIA-S-P-A-90951/secteur/)
-- Strategies and markets  FIDIA S.p.A. : With a view to expansion in overseas markets, Fidia is looking carefully at the United States, Canada, China and Brazil - countries in which the Company is already present but which are considered to possess high growth potential. (https://www.fidia.it/en/company/strategies-and-markets/)
-- Financial Results and Revenues  Fidia Farmaceutici : Dec 31, 2025 · Discover the financial results achieved by Fidia Farmaceutici in recent years by therapeutic area, category product and geographic area. (https://www.fidiapharma.com/our-group/financial-results/)
-- Fidia S.p.A. : Si è conclusa con grande successo la partecipazione di Fidia a MECSPE 2025, la più importante fiera dedicata all’industria manifatturiera. (https://www.fidia.it/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results and Revenues  Fidia Farmaceutici : Dec 31, 2025 · Discover the financial results achieved by Fidia Farmaceutici in recent years by therapeutic area, category product and geographic area. (https://www.fidiapharma.com/our-group/financial-results/)
-- Nos Résultats Financiers  Fidia Farmaceutici : Découvrez les résultats financiers de Fidia Farmaceutici par domaine therapeutique, catégorie de produits et zone géographique. (https://www.fidiapharma.fr/notre-groupe/resultats-financiers/)
-- Dati finanziari e Revenues  Fidia Farmaceutici : Dec 31, 2025 · Scopri revenues per area terapeutica, per categoria di prodotto e per area geografica di Fidia Farmaceutici in questi anni. (https://www.fidiapharma.it/il-nostro-gruppo/dati-finanziari/)
-- FIDIA FARMACEUTICI S.P.A. : Chiffre d'affaires, statuts ... : Feb 1, 2024 · Actionnaires et bénéficiaires effectifs de FIDIA FARMACEUTICI S.P.A. Aucun bénéficiaire n'est disponible pour cette entreprise. (https://www.pappers.fr/entreprise/fidia-farmaceutici-spa-901077552)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

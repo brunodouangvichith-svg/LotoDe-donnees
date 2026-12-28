@@ -1,6 +1,6 @@
 # Piscines Desjoyaux SA (ALPDX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 259
 - Devise : EUR
-- Capitalisation : 80,426,224
-- PER (12 mois) : 13.373134
-- Cours / valeur comptable : 0.7397622
+- Capitalisation : 80,067,176
+- PER (12 mois) : 13.313433
+- Cours / valeur comptable : 0.7364597
 - Marge nette : 5.4%
 - Marge opérationnelle : 7.6%
 - ROE : 4.7%
@@ -61,22 +61,16 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Piscines Desjoyaux : Des tendances lourdes portent notre marché  Piscine Desjoyaux : December 13, 2024 - …à savoir les artisans maçons d’une part, qui sont nos concurrents historiques et qui sont aujourd’hui moins agressifs car ils ne… 
-- Desjoyaux, 60 ans de piscines en octobre 2026 : September 18, 2026 - …monde, Piscines Desjoyaux évolue toutefois dans un secteur très concurrentiel, évalué entre 3.1 et 3.5 milliards d’euros dans l’Hexagone. 
-- « Piscines Desjoyaux : des tendances lourdes portent notre marché » Jean-Louis Desjoyaux , PDG – Piscines Desjoyaux : January 13, 2021 - …sur nos principaux concurrents, à savoir les artisans maçons d’une part, qui sont nos concurrents historiques et qui sont aujourd’hui moins agressifs car ils ne manquent… 
-- « Piscines Desjoyaux : des tendances lourdes portent notre marché » Jean-Louis Desjoyaux , PDG  Zonebourse : January 13, 2021 - …principaux concurrents, à savoir les artisans maçons d'une part, qui sont nos concurrents historiques et qui sont aujourd'hui moins… 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Rapport annuel 2025-2026 - desjoyaux.com : Le résultat net part du Groupe Piscines Desjoyaux s’établit à 6,06 M€ soit 6,1 % du chiffre d’affaires contre 6 M€ pour l’exercice clos au 31/08/2025 soit une progression de 0,9 %. (https://www.desjoyaux.com/wp-content/uploads/2026/12/Bilan-25-26.pdf)
-- PISCINES DESJOYAUX SA – Forez Piscines : Chiffre d'affaires ... : Dec 14, 2026 · Son chiffre d'affaires a reculé de 39 % depuis 2022 (133 M€). Société mère d'un groupe : comptes consolidés 2025, 97,7 M€ de chiffre d'affaires (−16 %), résultat net de 6 M€, dettes financières de 31,3 M€ pour 55 M€ de trésorerie. (https://www.lescomptes.com/entreprise/piscines-desjoyaux-sa-351914379)
-- Comptes et résultats Piscines Desjoyaux : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Piscines Desjoyaux : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/piscines-desjoyaux-FR0000061608-comptes.html)
-- Société PISCINES DESJOYAUX SA : Chiffre d'affaires, statuts ... : La fabrication, l'achat, la vente, la revente, la livraison, la mise en état de piscines d'agrément et leurs accessoires ainsi que tout ce qui peut leur servir d'ornementation, l'exécution de tous travaux s'y rattachant, la fabrication de panneaux ai (https://www.pappers.fr/entreprise/piscines-desjoyaux-sa-351914379)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # ICOP S.p.A. Società Benefit (ICOP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,100
 - Devise : EUR
-- Capitalisation : 905,643,328
-- PER (12 mois) : 21.67939
-- PER (prévu) : 13.950015
-- Cours / valeur comptable : 5.5960593
+- Capitalisation : 918,398,848
+- PER (12 mois) : 21.984734
+- PER (prévu) : 14.146494
+- Cours / valeur comptable : 5.6748767
 - Marge nette : 7.5%
 - Marge opérationnelle : 12.6%
 - ROE : 32.2%
@@ -68,14 +68,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- I.CO.P. - Wikipedia : ICOP S.p.A. Società Benefit is an Italian underground engineering company founded in 1920, operating internationally and specialising in special foundations, microtunnelling and maritime works. It is based in Basiliano in the province of Udine. (https://en.wikipedia.org/wiki/I.CO.P.)
-- Financial Statements and Rating – ICOP : It is one of the most solid companies in the European special foundations market. Taking into account the typical fluctuations of each sector, during its more than forty years of activity, ICOP has followed a path of constant growth, with a strong ac (https://www.icop.it/en/investor-relations/bilanci-rating/)
-- ICOP S.p.A. Societa Benefit, ICOP:MIL profile - FT.com : 4 days ago · ICOP SpA Societa Benefit is an Italy-based company which is focused on building and road constructions. The Company is engaged in designing new solutions and creating new construction... (https://markets.ft.com/data/equities/tearsheet/profile?s=ICOP:MIL)
-- ICOP S.p.A. Società Benefit (ICOP.MI) Stock Price, News ... : Find the latest ICOP S.p.A. Società Benefit (ICOP.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ICOP.MI/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Statements and Rating – ICOP : It is one of the most solid companies in the European special foundations market. Taking into account the typical fluctuations of each sector, during its more than forty years of activity, ICOP has followed a path of constant growth, with a strong ac (https://www.icop.it/en/investor-relations/bilanci-rating/)
-- I.CO.P. S.p.A. Società Benefit publie ses résultats annuels ... : Mar 23, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 417,57 millions d'euros, contre 175,6 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/i-co-p-s-p-a-societa-benefit-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3de8cf72d)
-- ICOP S.p.A. Societa Benefit : chiffre d'affaires, bénéfice et ... : Oct 21, 2026 · Chiffre d'affaires, bénéfice net et comptes de ICOP S.p.A. Societa Benefit (ICOP) de 2021 à 2025 : compte de résultat, bilan et flux de trésorerie, annuels et trimestriels. (https://tickerlandia.com/fr/actions/icop-s-p-a-societa-benefit-icop/finances)
-- I.CO.P. S.p.A. Società Benefit publie ses résultats annuels ... : Mar 23, 2026 · I.CO.P. S.p.A. Società Benefit a publié ses résultats financiers pour l'exercice clos le 31 décembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre... (https://ch.zonebourse.com/actualite-bourse/i-co-p-s-p-a-societa-benefit-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed3de8cf72d)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

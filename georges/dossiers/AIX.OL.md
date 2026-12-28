@@ -1,6 +1,6 @@
 # Ayfie International AS (AIX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,7 +8,7 @@
 - Industrie : Software - Application
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 82,285,784
+- Capitalisation : 79,631,408
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Rendement du dividende (%) : 0.0
@@ -58,14 +58,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Ayfie - Market Share, Competitor Insights in Artificial ... : The top three of Ayfie’s competitors in the Artificial Intelligence category are Grok with 25.86%, OpenAI with 17.59%, OpenAI ChatGPT with 10.06% market share. (https://6sense.com/tech/artificial-intelligence/ayfie-market-share)
-- Ayfie International AS (AYFIF) Stock Competitors & Similar ... : Ayfie International AS (AYFIF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/AYFIF/peers/comparison)
-- Meilleures alternatives et concurrents de 10 Ayfie dans 2025  G2 : Explorez les meilleures alternatives à Ayfie pour les utilisateurs qui ont besoin de nouvelles fonctionnalités logicielles ou qui souhaitent essayer différentes solutions. (https://www.g2.com/fr/products/ayfie/competitors/alternatives)
-- Ayfie’s Competitors, Revenue, Number of Employees, Funding ... : Ayfie’s Profile, Revenue and Employees. Ayfie is a Norway-based firm that provides predictive search and text analytics solutions for industries such as legal, compliance, finance, healthcare and media. Ayfie’s primary competitors include Luminance,  (https://www.owler.com/company/ayfie)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Ayfie International AS 2026 filings — annual reports ... : All 49 regulatory filings released by Ayfie International AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ayfie-group/2026/)
-- Ayfie International AS - Annual Report 2025  FinancialFilings : Mar 5, 2026 · This Board of Directors' report is prepared in accordance with the Norwegian Accounting Act and covers Ayfie International AS and its subsidiaries (the "Group") for the year ended 31 December 2025. (https://financialfilings.com/filings/ayfie-group/annual-report/2026/32903754/)
-- AYFIE INTERNATIONAL AS - 917913773 - Finance Info : Detailed yearly finacials for AYFIE INTERNATIONAL AS, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more. (https://yra.no/en/company/917913773/finances)
-- AYFIE INTERNATIONAL AS - 917913773 - Company Info : AYFIE INTERNATIONAL AS is VAT registered. In 2022, the company reported a net income of -NOK 23,088,000, total equity of NOK 8,770,000 and total assets of NOK 11,986,000. (https://yra.no/en/company/917913773)
+- recherche indisponible (No results found.)

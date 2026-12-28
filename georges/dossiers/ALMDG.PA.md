@@ -1,6 +1,6 @@
 # MGI Digital Technology Société Anonyme (ALMDG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 265
 - Devise : EUR
-- Capitalisation : 43,346,496
-- PER (12 mois) : 7.09
-- PER (prévu) : 6.817308
-- Cours / valeur comptable : 0.2939957
+- Capitalisation : 44,019,008
+- PER (12 mois) : 7.2
+- PER (prévu) : 6.923077
+- Cours / valeur comptable : 0.29855698
 - Marge nette : 9.5%
 - Marge opérationnelle : 8.4%
 - ROE : 3.9%
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- RAPPORT D’ACTIVITE MGI DIGITAL TECHNOLOGY AU 30 JUIN 2025 : Malgré les incertitudes et l’attentisme liés au contexte international actuel, MGI Digital Technology entend rester offensif et saisir les nouvelles opportunités offertes par ses marchés en poursuivant sa stratégie volontaire d’innovation et de diver (https://mgi-fr.com/wp-content/uploads/2025/10/Rapport-dactivite-S1-2025.pdf)
-- MGI Digital Technology: Actionnaires Dirigeants et Profil ... : Jul 13, 2010 · MGI Digital Technology est spécialisé dans la conception, le développement et la commercialisation de systèmes d'impression numériques destinés aux professionnels de l'imprimerie et des arts... (https://www.zonebourse.com/cours/action/MGI-DIGITAL-TECHNOLOGY-32730/societe/)
-- MGI Digital Technology : Fiche financière, CA et bilans  Xerfi : Sep 13, 2026 · MGI Digital Technology (94260 Fresnes) : Chiffre d'affaires, bilan, résultats et effectifs. Découvrez son positionnement dans le secteur 28.99A (Fabrication de machines d'imprimerie) avec les études de marché Xerfi. (https://www.xerfi.com/etudes-par-entreprise/mgi-digital-technology_324357151)
-- Société MGI DIGIT TECH ALMDG Euronext Paris : Secteur d ... : MGI Digital Technology est spécialisé dans la conception, le développement et la commercialisation de systèmes d'impression numériques destinés aux professionnels de l'imprimerie et des arts ... (https://www.boursorama.com/cours/societe/profil/1rPALMDG/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Société MGI DIGITAL TECHNOLOGY : Chiffre d'affaires, statuts ... : Troisième résolution ( Affectation des résultats ) L'Assemblée générale décide d'affecter le résultat net de l'exercice, soit 6.441.663 € au compte de réserve légale pour la somme de 500 € qui de 627.773 € se trouverait ainsi porté à 628.273 € et au  (https://www.pappers.fr/entreprise/mgi-digital-technology-324357151)
-- RAPPORT D’ACTIVITE MGI DIGITAL TECHNOLOGY AU 30 JUIN 2025 : MGI Digital Technology anticipe pour l'ensemble de l'exercice 2025 un chiffre d'affaires stable retraité de la contribution exceptionnelle des 10 M€ de licence d'exploitation de l'exercice 2024. (https://mgi-fr.com/wp-content/uploads/2025/10/Rapport-dactivite-S1-2025.pdf)
-- Résultats entreprise MGI DIGIT TECH, chiffre d'affaires (CA ... : Consultez les données financières de MGI DIGIT TECH ALMDG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALMDG/)
-- 2024 : un exercice réussi, supérieur aux attentes Chiffre d ... : Au titre de l’exercice 2024, MGI Digital Technology affiche un chiffre d’affaires de 67,6 M€, en hausse de 41%. A périmètre constant (hors contribution d’ALTIX intégré sur 6 mois à compter de juillet 2024), la progression ressort à près de 30%. (https://mgi-fr.com/wp-content/uploads/2025/02/MGI-CA-Version-FR.pdf)
+- recherche indisponible (No results found.)

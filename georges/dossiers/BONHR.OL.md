@@ -1,6 +1,6 @@
 # Bonheur ASA (BONHR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 2,392
 - Devise : NOK
-- Capitalisation : 12,440,578,048
-- PER (12 mois) : 11.842105
-- PER (prévu) : 8.614766
-- Cours / valeur comptable : 1.3420264
+- Capitalisation : 12,780,833,792
+- PER (12 mois) : 12.165992
+- PER (prévu) : 8.850384
+- Cours / valeur comptable : 1.3787314
 - Marge nette : 8.4%
 - Marge opérationnelle : 19.3%
 - ROE : 14.1%
@@ -20,7 +20,7 @@
 - Liquidité générale : 2.049
 - Rendement du dividende (%) : 2.5
 - Bêta : 0.418
-- Plus haut 52 sem. : 299.0
+- Plus haut 52 sem. : 301.0
 - Plus bas 52 sem. : 214.0
 
 ## Activité (Yahoo Finance)
@@ -78,11 +78,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Bonheur (company) - Wikipedia : Bonheur is controlled by Fred. Olsen & Co., the private investment vehicle of Norwegian billionaire Anette S. Olsen. In May 2016 Bonheur merged with another Olsen family associated holding company Ganger Rolf ASA, 3 giving Fred. Olsen & Co. a 49.53%  (https://en.wikipedia.org/wiki/Bonheur_(company))
-- Aperçu financier de Bonheur ASA (BONHR.OL) : Ces chiffres proviennent des rapports annuels et intermédiaires de Bonheur ASA. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les pério (https://companiesmarketcap.com/fr/bonheur/apercu/)
-- Bonheur ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Bonheur ASA Services en énergie renouvelable (Energie) - Performances sectorielles BNHU.F: (https://www.zonebourse.com/cours/action/BONHEUR-ASA-120789136/secteur-notations/)
-- Bonheur ASA : Comparaison Sectorielle (Services en énergie ... : Comparaison sectorielle Bonheur ASA Services en énergie renouvelable (Energie) - Performances sectorielles BONH: (https://www.zonebourse.com/cours/action/BONHEUR-ASA-1413099/secteur-consensus/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

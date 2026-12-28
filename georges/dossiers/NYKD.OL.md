@@ -1,6 +1,6 @@
 # Nykode Therapeutics AS (NYKD.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 59
 - Devise : NOK
-- Capitalisation : 1,143,315,584
-- PER (prévu) : -6.811767
-- Cours / valeur comptable : 1.1546222
+- Capitalisation : 1,121,780,480
+- PER (prévu) : -6.683463
+- Cours / valeur comptable : 1.1328741
 - Marge nette : 0.0%
 - Marge opérationnelle : -6208.5%
 - ROE : -22.6%
@@ -72,14 +72,8 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Best Nykode Therapeutics Alternatives & Competitors (2026) : How Nykode Therapeutics compares in its market Nykode Therapeutics operates in biotech and serves businesses in Oslo, Norway. Below is a curated list of companies that buyers most often evaluate alongside Nykode Therapeutics, with quick access to rev (https://compworth.com/company/nykode-therapeutics/alternatives)
-- Top Nykode Therapeutics Alternatives, Competitors - CB Insights : Compare Nykode Therapeutics to Competitors Imvax Imvax is a clinical-stage biotechnology company engaged in the development of whole tumor-derived immunotherapies within the healthcare sector. The company offers treatments that aim to capture a tumor (https://www.cbinsights.com/company/vaccibdoy/alternatives-competitors)
-- Compare Nykode Therapeutics ASA (NYKD) vs. Competitors : Find Nykode Therapeutics ASA Stock competitors. Compare other Stocks that are similar to NYKD in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:nykd/similar-stocks)
-- Our partnerships - Nykode : Stratis was selected by Nykode for it’s safe and effective delivery of Nykode’s nucleic acid based technologies, preference by patients/caregivers, and offers a de-risked path to commercialization. (https://nykode.com/partnering/our-partnerships/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports - for investors  Nykode : Nykode Therapeutics is a leading clinical-stage biopharmaceutical company. See our financial reports. (https://nykode.com/investors/financial-reports/)
-- Nykode Therapeutics – Annual Report 2025 - Nykode : Apr 17, 2026 · Nykode Therapeutics – Annual Report 2025 Oslo, Norway, April 17, 2026 – Nykode Therapeutics ASA (OSE: NYKD), a clinical-stage biopharmaceutical company dedicated to the discovery and development of novel immunotherapies, today announce (https://nykode.com/nykode-therapeutics-annual-report-2025/)
-- Nykode Therapeutics ASA 2026 filings: annual reports ... : All 83 regulatory filings released by Nykode Therapeutics ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/nykode-therapeutics-asa/2026/)
-- Nykode Therapeutics AS publie ses résultats annuels pour l ... : Feb 25, 2026 · Nykode Therapeutics AS a publié ses résultats financiers pour l'ensemble de l'année se terminant le 31 décembre 2025. Sur l'année complète, la société a enregistré un chiffre d'affaires ... (https://www.zonebourse.com/actualite-bourse/nykode-therapeutics-as-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cd8d980f327)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

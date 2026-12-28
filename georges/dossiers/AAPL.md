@@ -1,6 +1,6 @@
 # Apple Inc. (AAPL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : United States
 - Effectif : 167,000
 - Devise : USD
-- Capitalisation : 5,023,339,642,880
-- PER (12 mois) : 38.49332
-- PER (prévu) : 32.69384
-- Cours / valeur comptable : 44.816547
+- Capitalisation : 4,980,780,564,480
+- PER (12 mois) : 38.167194
+- PER (prévu) : 32.416847
+- Cours / valeur comptable : 44.436848
 - Marge nette : 27.6%
 - Marge opérationnelle : 33.0%
 - ROE : 142.3%
@@ -69,22 +69,19 @@ Prochaine publication de résultats : 2027-01-28
 
 ## Actualités récentes (Yahoo Finance)
 
-- 2026-12-26 · Yahoo Finance · Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day
-- 2026-12-26 · Motley Fool · Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.
-- 2026-12-26 · 24/7 Wall St. · SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016
-- 2026-12-26 · Motley Fool · Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?
-- 2026-12-26 · 24/7 Wall St. · The Calculator Company Is Beating Every Magnificent Seven Stock in 2026
+- 2026-12-28 · Yahoo Finance Video · Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs
+- 2026-12-28 · 24/7 Wall St. · Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It
+- 2026-12-28 · Trefis · IRA Deadline: Sell Apple Stock Or Move The Shares?
+- 2026-12-28 · Trefis · For Apple Stock, Memory Costs Matter More Than Demand
+- 2026-12-28 · Trefis · Qualcomm Owners Should Worry More About Phones Than Apple
 
 ## Recherche web : secteur et parts de marché
 
-- Top 20 Apple Competitors and Alternatives (2026) (2026) : Jul 19, 2024 · This article will explore the top 20 Apple competitors and options across multiple categories, including smartphones, computers, tablets, wearables, and services. (https://businessmodelanalyst.com/apple-competitors/)
-- Les 20 principaux concurrents et alternatives à Apple (2026) : Jul 19, 2024 · Cet article explorera les 20 principaux concurrents d'Apple et les alternatives possibles dans plusieurs catégories, notamment les smartphones, les ordinateurs, les tablettes, les objets connectés et les services. (https://businessmodelanalyst.com/fr/concurrents-dapple/)
-- Apple Inc (AAPL) Comparaison des Concurrents Déclarés ... : Apple Inc (AAPL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/NASDAQ/AAPL/concurrents)
-- Analyse du marché : Apple et ses concurrents dans l'industrie ... : Aug 8, 2025 · Dans cet article, nous procéderons à une comparaison complète de l’industrie en évaluant Apple (NASDAQ: AAPL) par rapport à ses principaux concurrents dans le secteur des matériels technologiques, du stockage et des périphériques. (https://fr.benzinga.com/latest-news/analyse-du-marche-apple-et-ses-concurrents-dans-lindustrie-des-materiels-technologiques-du-stockage-et-des-peripheriques/)
+- Apple Inc Competitors: Market Share & Financial Comparison - CSIMarket : November 26, 2026 - Key Findings: Apple Inc vs Its Competitors: TTM: Trailing 12-month revenue of 478,834M vs 2,216,817M combined for its competitors (17.8% combined share). 
+- Apple and Competitors 2026: Samsung, Google & Microsoft - FourWeekMBA : November 6, 2026 - It includes smartphone competitors such as Samsung, Google Pixel, Huawei, and OnePlus. 
+- Market Analysis: Apple And Competitors In Technology Hardware, Storage & Peripherals Industry - Apple - Benzinga : September 4, 2026 - For Apple in the Technology Hardware, Storage & Peripherals industry, the PE ratio is low compared to peers, indicating potential… 
+- Who Are Apple’s Main Competitors in Tech? : September 14, 2026 - Key Takeaways: The company’s competitors in the computer market include HP, Acer, Dell, Lenovo, and Toshiba, with Lenovo leading the market. 
 
 ## Recherche web : résultats et perspectives
 
-- Apple Inc. (AAPL) Stock Financials: Annual Income Statement ... : Get Apple Inc. (AAPL) income statement. Up to 10 years of financial statements. Quarterly or annual. View as % YoY growth or as % of revenue. (https://seekingalpha.com/symbol/AAPL/income-statement)
-- NASDAQ:AAPL Financials  Apple - Investing.com : Access NASDAQ:AAPL financials, view the annual report and financial statements, including income statement, balance sheet, cash flow. (https://www.investing.com/equities/apple-computer-inc-financial-summary)
-- Apple (AAPL) Financials Overview - Stock Analysis : 2 days ago · Financials overview for Apple (AAPL) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/aapl/financials/)
-- Apple Inc. : chiffres clés, résultats et profil de la société ... : Apple Inc. : profil de la société (Technologie), chiffre d'affaires 2025 de 416 161 M$. Résultats, bilan, ratios, dirigeants et actionnaires. (https://www.abcbourse.com/analyses/chiffres/AAPLu)
+- recherche indisponible (No results found.)

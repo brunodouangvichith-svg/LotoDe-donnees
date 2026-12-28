@@ -1,6 +1,6 @@
 # Compagnie du Cambodge (CBDG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Compagnie du Cambodge — Wikipédia : La Compagnie du Cambodge est une holding cotée, filiale du groupe Bolloré, propriétaire de concessions au Vietnam, à Sumatra, en Malaisie et en Afrique. La société est créée en 1922. (https://fr.wikipedia.org/wiki/Compagnie_du_Cambodge)
-- COMPAGNIE DU CAMBODGE : Entre le 1er et le 7 juillet 2025, la société Compagnie du Cambodge a acquis respectivement 54 213 actions de la société Financière Moncey et 175 actions de la Société Industrielle et Financière de l'Artois, représentant 0,29 % et 0,07 % de leur capi (https://www.compagnie-du-cambodge.com/wp-content/uploads/2026/07/cie_du_cambodge_rs_2025.pdf)
-- RFS Cie Cambodge 2026 - COMPAGNIE DU CAMBODGE : La valorisation de ces titres est basée sur le cours de bourse des titres Compagnie de l'Odet et intègre une décote qui reflète la moindre liquidité de ces titres, sur la base d'un modèle de valorisation dit du Protective Put (modèle de Chaffe). (https://www.compagnie-du-cambodge.com/wp-content/uploads/2026/09/RFS_Cie_Cambodge_2026_MEL.pdf)
-- COMPAGNIE DU CAMBODGE : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que COMPAGNIE DU CAMBODGE applique soit différente. (https://www.pappers.fr/entreprise/compagnie-du-cambodge-552073785)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Compagnie du Cambodge : comptes, chiffre d'affaires, résultat ... : Dec 11, 2026 · Retrouvez les comptes consolidés IFRS de Compagnie du Cambodge : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/cambodge-nom-FR001400SUB7-comptes.html)
-- Compagnie du Cambodge : Rapport financier annuel 2025 -PDF : Apr 29, 2026 · Compagnie du Cambodge est une société holding détenant 47,59% de la société IER (acteur majeur dans les systèmes d'accès piétons et sur les projets d'intégration de systèmes de contrôle ... (https://www.zonebourse.com/actualite-bourse/compagnie-du-cambodge-rapport-financier-annuel-2025-pdf-ce7f58dadd89f522)
-- Société COMPAGNIE DU CAMBODGE : Chiffre d'affaires, statuts ... : Nous certifions que les comptes annuels sont, au regard des règles et principes comptables français, réguliers et sincères et donnent une image fidèle du résultat des opérations de l’exercice écoulé ainsi que de la situation financière et du patrimoi (https://www.pappers.fr/entreprise/compagnie-du-cambodge-552073785)
-- Compagnie du Cambodge 2025 filings — annual reports ... : All 30 regulatory filings released by Compagnie du Cambodge in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/compagnie-du-cambodge/2025/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

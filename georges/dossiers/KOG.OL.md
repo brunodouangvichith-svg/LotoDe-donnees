@@ -1,6 +1,6 @@
 # Kongsberg Gruppen ASA (KOG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 7,586
 - Devise : NOK
-- Capitalisation : 356,001,185,792
-- PER (12 mois) : 61.643833
-- PER (prévu) : 35.166416
-- Cours / valeur comptable : 26.780401
+- Capitalisation : 355,913,302,016
+- PER (12 mois) : 61.628613
+- PER (prévu) : 35.15773
+- Cours / valeur comptable : 26.773788
 - Marge nette : 18.1%
 - Marge opérationnelle : 16.5%
 - ROE : 32.7%
@@ -77,14 +77,8 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Kongsberg Gruppen - Wikipedia : Kongsberg Gruppen ASA is a Norwegian multinational company based in Kongsberg that supplies high-technology systems to customers in the merchant marine, defence, aerospace, offshore oil and gas industries, and renewable and utilities industries. (https://en.wikipedia.org/wiki/Kongsberg_Gruppen)
-- Kongsberg Gruppen ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Kongsberg Gruppen ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/kongsberg-gruppen-asa/competitors/)
-- Les marques concurrente de Kongsberg Gruppen AS : Créée en 2000 (Norvège), Kongsberg Gruppen AS possède 2173 marques concurrentes. La marque Kongsberg Gruppen AS est détenue par Kongsberg Gruppen AS, société cotée à Etats-Unis. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-kongsberg-gruppen-as-40000014591-no0003043309/marques-concurrentes/)
-- Top KONGSBERG Competitors and Alternatives  Craft.co : KONGSBERG's main competitors include Elbit Systems, Saudi Eraad Defense Systems, Redwire Space Sensors and DRS RADA Technologies. Compare KONGSBERG to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/kongsberg/competitors)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Kongsberg Gruppen ASA (KOG) Chiffre d'affaires - Investing.com : Oct 15, 2026 · La performance de Kongsberg Gruppen en termes de chiffre d'affaires a baissé en 2024 (24,648 milliards, -39,3%) et a augmenté en 2021 (27,449 milliards, +7,2%), 2022 (31,803 milliards,... (https://fr.investing.com/pro/OB:KOG/explorer/total_rev)
-- Kongsberg Gruppen ASA: Financial Data Forecasts Estimates and ... : 3 days ago · Kongsberg Gruppen ASA: Forcasts, revenue, earnings, analysts expectations, ratios for Kongsberg Gruppen ASA Stock  KOG  NO0013536151 (https://www.marketscreener.com/quote/stock/KONGSBERG-GRUPPEN-ASA-1413189/finances/)
-- Kongsberg Gruppen ASA (OSL:KOG) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Kongsberg Gruppen ASA (OSL:KOG) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KOG/revenue/)
-- Kongsberg Gruppen ASA KOG Stock - global.morningstar.com : 5 days ago · Analyze Kongsberg Gruppen ASA KOG stock with quarterly and annual revenue, net income, and cash flow trends from the last fiscal year (https://global.morningstar.com/en-gb/investments/stocks/0P0000APXJ/financials)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

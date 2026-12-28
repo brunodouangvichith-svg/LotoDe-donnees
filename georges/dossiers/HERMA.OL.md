@@ -1,6 +1,6 @@
 # Hermana Holding ASA (HERMA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,11 +61,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Reports - Hermana : From 2026, financial reporting is half-yearly instead of quarterly. Hermana © 2024-2026. All Rights Reserved  Privacy Policy  Terms and Conditions. (https://hermanaholding.com/financial-reports/)
-- Hermana Holding 2026 filings — annual reports & disclosures : All 21 regulatory filings released by Hermana Holding in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hermana-holding/2026/)
-- The investment and royalty company Hermana Holding ASA ... : Feb 12, 2026 · Hermana Holding ASA (‘Hermana’) delivered strong cash flow in 2025, has a solid financial position and is evaluating further investments... (https://live.euronext.com/en/products/equities/company-news/2026-02-12-investment-and-royalty-company-hermana-holding-asa)
-- Annual Report 2025 – Hermana Holding ASA : Hermana Holding ASA (“Hermana”, “the Group”) is an investment and royalty company based in Oslo and listed on the Oslo Stock Exchange since June 2024. (https://hermana.wrep.it/annual-report-2025)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Giocamondo Study S.p.A. (GMS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -64,14 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur Giocamondo Study S.p.A. - Zonebourse.com : Comparaison sectorielle Giocamondo Study S.p.A. Prestataires de services éducatifs divers (Services académiques et éducatifs) - Performances sectorielles GMS:BIT (https://www.zonebourse.com/cours/action/GIOCAMONDO-STUDY-S-P-A-189859308/secteur/)
-- Giocamondo Study S.p.A. : Comparaison Sectorielle de la ... : Comparaison sectorielle Giocamondo Study S.p.A. Prestataires de services éducatifs divers (Services académiques et éducatifs) - Performances sectorielles GMS:BIT (https://www.zonebourse.com/cours/action/GIOCAMONDO-STUDY-S-P-A-189859308/secteur-valorisation/)
-- Compare Giocamondo Study S.P.A. (GMS) vs. Competitors - TipRanks : Find Giocamondo Study S.P.A. Stock competitors. Compare other Stocks that are similar to GMS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:gms/similar-stocks)
-- Giocamondo Study SpA (GMS) Peers & Similar Stocks ... - ADVFN : The main peers of Giocamondo Study SpA (GMS) are Porto Aviation Group S.p.A., Guidotti Ships S.R.L., Yakkyo S.p.A., Farmacosmo S.p.A. and Four Seasons Education (Cayman) Inc.. (https://www.advfn.com/stock-market/BIT/GMS/peers-comparison)
+- Giocamondo Study (BIT:GMS) - Stock Analysis - Simply Wall St : November 6, 2026 - Research Giocamondo Study's (BIT:GMS) fundamentals, past performance, valuation, dividends and more. 
+- Giocamondo Study (BIT:GMS) Stock Valuation, Peer Comparison & Price Targets - Simply Wall St : Research Giocamondo Study's (BIT:GMS) stock key valuation metrics while comparing it with its industry peers & market side by side. 
+- Giocamondo Study - Crunchbase Company Profile & Funding : Who are Giocamondo Study's competitors? Alternatives and possible competitors to Giocamondo Study may include Mindtrip, Inter•studioviaggi… 
+- Giocamondo Study S.p.A.: Shareholders Board Members Managers and Company Profile  IT0005652489  MarketScreener : Giocamondo Study SpA is an Italy-based company engaged in the educational sector. 
 
 ## Recherche web : résultats et perspectives
 
-- Giocamondo Study S.p.A. 2025 filings — annual reports ... : All 10 regulatory filings released by Giocamondo Study S.p.A. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/giocamondo-study-spa/2025/)
-- Giocamondo Study S.p.A. Investor Relations — Annual Reports ... : Sep 30, 2025 · Giocamondo Study S.p.A. is an educational travel provider and tour operator specializing in study abroad programs. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of figures from th (https://financialfilings.com/companies/giocamondo-study-spa/)
-- Giocamondo Study S.p.A.: Financial Data Forecasts Estimates ... : 3 days ago · Giocamondo Study S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Giocamondo Study S.p.A. Stock  GMS  IT0005652489 (https://www.marketscreener.com/quote/stock/GIOCAMONDO-STUDY-S-P-A-189859308/finances/)
-- Giocamondo Study : résultats, chiffre d'affaires et PER : Consultez les données financières de Giocamondo Study (BIT GMS) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/gms-giocamondo-study/finances)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

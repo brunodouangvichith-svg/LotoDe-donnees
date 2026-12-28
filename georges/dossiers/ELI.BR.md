@@ -1,6 +1,6 @@
 # Elia Group SA/NV (ELI.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 4,572
 - Devise : EUR
-- Capitalisation : 17,663,537,152
-- PER (12 mois) : 24.931034
-- PER (prévu) : 19.60593
-- Cours / valeur comptable : 2.0100083
+- Capitalisation : 17,614,673,920
+- PER (12 mois) : 24.862068
+- PER (prévu) : 19.551693
+- Cours / valeur comptable : 2.004448
 - Marge nette : 13.9%
 - Marge opérationnelle : 40.3%
 - ROE : 8.4%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : secteur et parts de marché
 
-- Elia Group SA NV (0NTU) Publicly Disclosed Competitors ... : Elia Group SA NV (0NTU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://investorshub.advfn.com/stock-market/london/0NTU/competitors)
-- Elia Group SA/NV (ELIAF) Stock Competitors & Similar Stocks ...Elia Group SA NV (0NTU) Comparaison des Concurrents Décla : Elia Group SA/NV (ELIAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Elia Group SA NV (0NTU) comparaison des indicateurs - comparez les concurrents par cap (https://seekingalpha.com/symbol/ELIAF/peers/comparison)
-- Elia Group SA NV (0NTU) Comparaison des Concurrents Déclarés ... : Elia Group SA NV (0NTU) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0NTU/concurrents)
-- Secteur Elia Group NV/SA - Zonebourse.com : 3 days ago · Comparaison sectorielle Elia Group NV/SA Services aux collectivités d'électricité - Autres (Services aux collectivités) - Performances sectorielles ELI:EBR (https://www.zonebourse.com/cours/action/ELIA-GROUP-NV-SA-5989/secteur/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Reports for Elia Group : Elia Group attaches great importance to transparent dialogue with shareholders, investors and other stakeholders. Our reports and results showcase the latest financial developments within the Group. (https://investor.eliagroup.eu/en/reports-and-results/reports-for-elia-group)
-- Reports and results - Elia Group : Elia is committed to regular and transparent dialogue with its shareholders, investors and other stakeholders. Our reports and results showcase the latest financial developments within Elia Transmission Belgium. (https://investor.eliagroup.eu/en/reports-and-results)
-- Elia Group NV/SA Investor Relations — Annual Reports ... : Dec 31, 2025 · Elia Group NV/SA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/elia-group-nvsa/)
-- Elia Group NV/SA 2026 filings — annual reports & disclosures : All 286 regulatory filings released by Elia Group NV/SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/elia-group-nvsa/2026/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

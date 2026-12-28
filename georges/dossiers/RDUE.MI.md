@@ -1,6 +1,6 @@
 # ErreDue S.p.A. (RDUE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 119
 - Devise : EUR
-- Capitalisation : 65,312,500
-- PER (12 mois) : 13.75
-- PER (prévu) : 10.096619
-- Cours / valeur comptable : 1.8294818
+- Capitalisation : 65,937,500
+- PER (12 mois) : 13.881579
+- PER (prévu) : 10.193237
+- Cours / valeur comptable : 1.8469889
 - Marge nette : 17.7%
 - Marge opérationnelle : 22.6%
 - ROE : 14.0%
@@ -66,14 +66,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- ErreDue S.p.A. Competitors  Companies like ErreDue S.p.A. : View ErreDue S.p.A.'s top competitors like Air Liquide, Air Products, and Chart Industries, Inc.. (https://rocketreach.co/erredue-spa-competitors_b548b243f9e983e7)
-- ErreDue S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle ErreDue S.p.A. Machines industrielles (Valeurs industrielles) - Performances sectorielles RDUE:BIT (https://www.zonebourse.com/cours/action/ERREDUE-S-P-A-147859958/secteur-notations/)
-- Erredue SpA, RDUE:MIL profile - FT.com - Financial Times : 3 days ago · Erredue SpA (RDUE:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=RDUE:MIL)
-- ErreDue S.p.A. (RDUE.MI) Stock Price, News, Quote & History ... : Find the latest ErreDue S.p.A. (RDUE.MI) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/RDUE.MI/?fr=sycsrp_catchall)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Financial statements and periodic reports - ErreDue Gas : Jun 30, 2025 · Financial statements and periodic reports ErreDue Balance Sheet Performance 2026 2025 2025 2024 2024 2023 2023 2023 2022 2022 2021 2021 2021 2020 2020 (https://www.erreduegas.it/en/financial-statements-and-periodic-reports/)
-- Erredue Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Erredue is a company that specializes in the design, manufacturing, and sale of on-site gas generation and purification systems. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 3 years of f (https://financialfilings.com/companies/erredue/)
-- ERREDUE S.P.A. (01524610506) - Bilancio, Fatturato, Visure ... : ERREDUE S.P.A. (Livorno, LI) - Fatturato € 19,35 Mln nel 2025 (Utile € 2,61 Mln). Bilanci, rating di affidabilità, soci e protesti su Report Aziende. (https://www.reportaziende.it/erredue_spa_li_01524610506)
-- ErreDue S.p.A. publie ses résultats pour le semestre clos le ... : Sep 29, 2026 · ErreDue S.p.A. a publié ses résultats pour le semestre clos le 30 juin 2026. Sur le semestre, la société a enregistré un chiffre d’affaires de 14,21 millions d’EUR, contre 7,22 millions d ... (https://www.zonebourse.com/actualite-bourse/erredue-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ad3da89f525)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Sparebanken Møre (MORG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 412
 - Devise : NOK
-- Capitalisation : 5,601,481,216
-- PER (12 mois) : 11.611511
-- PER (prévu) : 11.271704
-- Cours / valeur comptable : 0.64907163
+- Capitalisation : 5,627,262,464
+- PER (12 mois) : 11.664954
+- PER (prévu) : 11.323583
+- Cours / valeur comptable : 0.652059
 - Marge nette : 44.2%
 - Marge opérationnelle : 57.9%
 - ROE : 11.3%
@@ -63,7 +63,4 @@ Prochaine publication de résultats : 2027-01-28
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - Sparebanken Møre : Annual reports and quarterly reports from Sparebanken Møre og Møre Boligkreditt. (https://www.sbm.no/en/about-us/in-english/reports-and-presentations/)
-- Sparebanken Møre - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports trimestriels Rapports financiers Rapports de durabilité (https://companiesmarketcap.com/fr/sparebanken-more/rapports-annuels/)
-- Sparebanken Møre – Annual report 2025 - newsweb.oslobors.no : The General Meeting of Sparebanken Møre approved on 8 April 2026 the annual result for the 2025 financial year. The annual report is attached, including a zip file with XHTML/XBRL documents in accordance with the ESEF taxonomy. (https://newsweb.oslobors.no/message/670190)
-- Sparebanken Møre Investor Relations — Annual Reports ... : Sparebanken Møre investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sparebanken-mre/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

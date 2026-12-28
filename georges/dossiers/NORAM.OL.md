@@ -1,6 +1,6 @@
 # NorAm Drilling AS (NORAM.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 311
 - Devise : NOK
-- Capitalisation : 1,955,443,712
-- PER (12 mois) : 15.498281
-- PER (prévu) : 8.601125
-- Cours / valeur comptable : 3.7646685
+- Capitalisation : 1,964,115,328
+- PER (12 mois) : 15.56701
+- PER (prévu) : 8.639267
+- Cours / valeur comptable : 3.7813632
 - Marge nette : 11.5%
 - Marge opérationnelle : 12.9%
 - ROE : 22.6%
@@ -70,14 +70,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Les marques concurrente de Noram Drilling AS : La marque Noram Drilling AS, fondée en (Norvège), a 254 marques concurrentes. Noram Drilling AS est une marque de la société Noram Drilling AS, cotée à la bourse de Francfort. Le code ISIN de Noram Drilling AS (numéro mondial de société cotée) est NO (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-noram-drilling-as-40000036183-no0010360019/marques-concurrentes/)
-- Compare NorAm Drilling AS (NORAM) vs. Competitors : Find NorAm Drilling AS Stock competitors. Compare other Stocks that are similar to NORAM in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:noram/similar-stocks)
-- NorAm Drilling: Sector Comparison (Other Oil & Gas Drilling ... : May. 27 NorAm Drilling AS Reports Earnings Results for the First Quarter Ended March 31, 2026 CI ... (https://www.marketscreener.com/quote/stock/NORAM-DRILLING-144912234/sector-consensus/)
-- Noram Drilling AS, NORAM:OSL profile - FT.com : 3 days ago · Noram Drilling AS (NORAM:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=NORAM:OSL)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- ANNUAL REPORT 2025 NORAM DRILLING AS : NorAm Drilling AS owns 100% of NorAm Drilling Company, a Texas corporation (collectively referred to as “NorAm” or the “Company” herein). NorAm owns and operates a quality rig portfolio of “super spec” advanced high-end AC driven rigs tailored for th (https://noramdrilling.com/wp-content/uploads/2026/05/NorAm-Annual-Report-2025.pdf)
-- NorAm Drilling AS 2026 filings — annual reports & disclosures : All 86 regulatory filings released by NorAm Drilling AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/noram-drilling-as/2026/)
-- Investor Relations – NorAm Drilling : May 15, 2026 · NorAm Drilling AS – Monthly rig update and key information for September 2026 September 14, 2026 Read More » (https://noramdrilling.com/index.php/investor-relations/)
-- NorAm Drilling AS Annual Report 2025 (Jun 15, 2026) : Jun 15, 2026 · NorAm Drilling AS (NORAM · NO0010360019) Annual Report 2025, published June 15, 2026. "Notice of Annual General Meeting 2026 - Attachment: NorAm Annual Report 2025" (https://financialfilings.com/filings/noram-drilling-as/annual-report/2026/48076419/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

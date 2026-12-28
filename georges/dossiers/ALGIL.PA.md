@@ -1,6 +1,6 @@
 # Groupe Guillin S.A. (ALGIL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,776
 - Devise : EUR
-- Capitalisation : 367,862,304
-- PER (12 mois) : 7.1326165
-- PER (prévu) : 6.8150682
-- Cours / valeur comptable : 0.5513076
+- Capitalisation : 371,559,456
+- PER (12 mois) : 7.2043014
+- PER (prévu) : 6.8835616
+- Cours / valeur comptable : 0.5568484
 - Marge nette : 5.6%
 - Marge opérationnelle : 7.7%
 - ROE : 8.0%
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Investisseurs - Groupe GUILLIN : INNOVATION INVESTISSEMENT PRODUCTIVITÉ DÉVELOPPEMENT Une stratégie solide Un Groupe tourné vers l’avenir en savoir plus (https://www.groupeguillin.fr/investisseurs/)
-- Les marques concurrente de GUILLIN DEUTSCHLAND : La marque GUILLIN DEUTSCHLAND, fondée en 2014 (France), a 30 marques sœurs et 1128 marques concurrentes. GUILLIN DEUTSCHLAND appartient à GROUPE GUILLIN, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0012819381. Le secteur de (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-guillin-deutschland-21307079200-fr0012819381/marques-concurrentes/)
-- Groupe Guillin SA: Shareholders Board Members Managers and ... : Jul 19, 2010 · Groupe Guillin is one of the largest European manufacturers of plastic food packages. The group also produces packaged delivery equipment. Net sales break down by family of products as follows: (https://www.marketscreener.com/quote/stock/GROUPE-GUILLIN-SA-4001521/company/)
-- Société GROUPE GUILLIN : Chiffre d'affaires, statuts, extrait ... : GROUPE GUILLIN à ORNANS (25290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/groupe-guillin-349846303)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Groupe Guillin : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Groupe Guillin : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/groupe-guillin-FR0012819381-comptes.html)
-- Société GROUPE GUILLIN : Chiffre d'affaires, statuts, extrait ... : GROUPE GUILLIN à ORNANS (25290) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/groupe-guillin-349846303)
-- Groupe Guillin 2026 filings — annual reports & disclosures : All 14 regulatory filings released by Groupe Guillin in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/groupe-guillin/2026/)
-- Chiffre d'affaires et résultat Groupe Guillin, comptes ... : Consultez les comptes détaillés de la société Groupe Guillin. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/groupe-guillin-FR0012819381,FR.html)
+- recherche indisponible (No results found.)

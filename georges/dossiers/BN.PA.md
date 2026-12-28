@@ -1,6 +1,6 @@
 # Danone S.A. (BN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 88,670
 - Devise : EUR
-- Capitalisation : 42,887,815,168
-- PER (12 mois) : 22.205978
-- PER (prévu) : 15.971973
-- Cours / valeur comptable : 2.4418223
+- Capitalisation : 42,964,811,776
+- PER (12 mois) : 22.172186
+- PER (prévu) : 16.000648
+- Cours / valeur comptable : 2.446206
 - Marge nette : 7.1%
 - Marge opérationnelle : 13.5%
 - ROE : 12.2%
@@ -65,22 +65,16 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-21 · InvestorPlace · Sell This Carmaker, and Buy This One Instead
 - 2026-12-20 · Investing.com · Street Calls of the Week
 - 2026-12-18 · Simply Wall St. · Beiersdorf Stock And Other Eurozone Defensives With Low Debt In Focus
 - 2026-12-15 · Investing.com · Deutsche Bank upgrades Nestle, L’Oreal and cuts Danone in EU Staples rejig
 - 2026-12-10 · Food Dive · Mars, Danone partner on regenerative dairy for ice cream and yogurt
-- 2026-12-09 · Just Food · Hunter & Gather founders hand over leadership
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de Danone : Nestlé, Lactalis, Unilever : Dec 16, 2026 · Nestlé, Lactalis, Unilever, PepsiCo : tour d'horizon des rivaux de Danone par secteur, avec chiffres de performance comparés. (https://www.coincapital.fr/danone-concurrents/)
-- Les marques concurrente de DANONE : La marque DANONE, fondée en 1919 (France), a 480 marques sœurs et 4628 marques concurrentes. DANONE est une marque de la société Danone, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-danone-20676505100-fr0000120644/marques-concurrentes/)
-- Les Géants du Secteur Agroalimentaire face à Danone : Sep 15, 2026 · Découvrez les principaux concurrents de Danone et les acteurs majeurs du secteur agroalimentaire en France et à l'international. (https://www.dev-co.fr/concurrent-danone-agroalimentaire/)
-- Top Danone Competitors and Alternatives  Craft.co : Danone's main competitors include Ingredion, COFCO, Mondelez International, Unilever, PepsiCo, Nestle and Kraft Heinz. Compare Danone to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/danone/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats  Groupe Danone : Oct 27, 2026 · Retrouvez l'ensemble des résultats relatifs à l'actionnariat du groupe Danone. Consultez le site en ligne pour plus d'informations. (https://www.danone.com/fr/investisseurs/publications-et-evenements/resultats.html)
-- Comptes et résultats Danone : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Danone : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/danone-FR0000120644-comptes.html)
-- Danone réalise à nouveau une forte performance en 2025 : Le chiffre d'affaires en données comparables a progressé de +4,5%, porté par un volume/mix positif et soutenu par notre modèle de croissance diversifié. (https://www.danone.com/content/dam/corp/global/danonecom/investors/fr-all-publications/2026/pressreleases/danonecp200226.pdf)
-- Résultats entreprise DANONE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de DANONE BN Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPBN/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

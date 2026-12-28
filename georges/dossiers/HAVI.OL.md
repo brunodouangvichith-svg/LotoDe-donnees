@@ -1,6 +1,6 @@
 # Havila Shipping ASA (HAVI.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -71,11 +71,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and Financial Information  Havila Shipping : Browse annual reports, quarterly reports, and financial disclosures from Havila Shipping ASA’s investor relations section (https://www.havilashipping.no/ir/reports)
-- Havila Shipping ASA 2026 filings — annual reports ... : All 32 regulatory filings released by Havila Shipping ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/havila-shipping-asa/2026/)
-- Havila Shipping ASA (OSL:HAVI) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Havila Shipping ASA (OSL:HAVI) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HAVI/revenue/)
-- Havila Shipping ASA Investor Relations — Annual Reports ... : Dec 31, 2024 · Havila Shipping ASA is a supplier of marine support services to the international offshore energy industry. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the repor (https://financialfilings.com/companies/havila-shipping-asa/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

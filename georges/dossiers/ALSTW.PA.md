@@ -1,6 +1,6 @@
 # Streamwide S.A. (ALSTW.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 263
 - Devise : EUR
-- Capitalisation : 156,946,144
-- PER (12 mois) : 31.521738
-- PER (prévu) : -13.583138
-- Cours / valeur comptable : 4.7740555
+- Capitalisation : 156,404,944
+- PER (12 mois) : 31.413042
+- PER (prévu) : -13.5363
+- Cours / valeur comptable : 4.757593
 - Marge nette : 17.8%
 - Marge opérationnelle : 20.8%
 - ROE : 16.3%
@@ -21,7 +21,7 @@
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.95
 - Plus haut 52 sem. : 89.6
-- Plus bas 52 sem. : 58.0
+- Plus bas 52 sem. : 57.8
 
 ## Activité (Yahoo Finance)
 
@@ -69,14 +69,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- STREAMWIDE  FR0010528059  Euronext exchange Live quotes : 2 days ago · Stock STREAMWIDE Common Stock FR0010528059 ALXP Euronext Growth Paris Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/FR0010528059-XPAR)
-- Streamwide : secteur d’activité, comparables et performances ...Streamwide S.A. (ALSTW.PA) Stock Price, News, Quote & Hi : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALSTWp)
-- Streamwide S.A. (ALSTW.PA) Stock Price, News, Quote & History ... : Streamwide S.A. designs, develops, markets, and maintains a set of service software for mobiles and telecommunication operators worldwide. The company provides real-time voice, data... (https://finance.yahoo.com/quote/ALSTW.PA/?fr=sycsrp_catchall)
-- Streamwide (FR0010528059) : cours, analyse, consensus des ... : 3 days ago · Cette page centralise les principales données de marché et financières de Streamwide : le cours de Bourse, la variation, la valorisation, le dividende, le calendrier financier et les résultats publiés. (https://www.ideal-investisseur.fr/actions/streamwide-FR0010528059.html)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Streamwide : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Streamwide : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/streamwide-FR0010528059-comptes.html)
-- Rapport Financier Annuel - streamwide.com : En 2024, STREAMWIDE a atteint un chiffre d'affaires record de 21,0 M€. Cette croissance solide impacte directement et positivement le résultat opérationnel courant avant amortissements (EBITDA) qui progresse de 0,5 M€ (+4% à 11,9 M€) et représente 57 (https://www.streamwide.com/wp-content/uploads/2025/04/streamwide-_-rfa-2024-_.pdf)
-- STREAMWIDE (434188660) : chiffre d'affaires, solvabilité : Sur l’exercice 2025, STREAMWIDE déclare un chiffre d’affaires de 14.91 M€, en hausse de 3 % sur un an, pour un total de bilan de 51.79 M€ et un résultat net de 1.56 M€. (https://rubi.coface.com/fr-fr/companies/streamwide-434188660)
-- Société STREAMWIDE FRANCE : Chiffre d'affaires, statuts ... : Jun 27, 2011 · STREAMWIDE FRANCE à PARIS (75010) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/streamwide-france-533297768)
+- recherche indisponible (No results found.)

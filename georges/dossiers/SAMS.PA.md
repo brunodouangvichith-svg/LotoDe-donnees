@@ -1,6 +1,6 @@
 # Samse SA (SAMS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 6,590
 - Devise : EUR
-- Capitalisation : 387,339,904
-- PER (12 mois) : 11.991658
-- PER (prévu) : 7.2319765
-- Cours / valeur comptable : 0.65165776
+- Capitalisation : 389,023,968
+- PER (12 mois) : 12.043796
+- PER (prévu) : 7.26342
+- Cours / valeur comptable : 0.654491
 - Marge nette : 1.7%
 - Marge opérationnelle : 2.5%
 - ROE : 5.8%
@@ -67,14 +67,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Groupe SAMSE  Similarweb : Voir les performances de Groupe SAMSE en novembre 2026, analyser l'état des actions et la situation financière de Groupe SAMSE, découvrir les principaux concurrents de Groupe SAMSE, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/groupe-samse.fr/)
-- Samse (SAMS) Comparaison des Concurrents Déclarés ... : Samse (SAMS) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/samse-SAMS/concurrents)
-- Les marques concurrente de Samse : Créée en 1920 (France), Samse possède 22 marques sœurs et 581 marques concurrentes. Samse appartient à Samse, cotée à la bourse de Paris. Le code ISIN de Samse (numéro mondial de société cotée) est FR0000060071. Samse appartient au secteur d’activité (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-samse-40000004017-fr0000060071/marques-concurrentes/)
-- Samse : secteur d’activité, comparables et performances ... : Samse et son secteur Détaillants : comparaison avec 24 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. (https://www.abcbourse.com/marches/secteur/SAMSp)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Rapports annuels  Groupe SAMSE : 4 days ago · Rapports annuels Filtrer par année 2026 Rapport annuel 2025 Télécharger .pdf Données financières 2025 Télécharger .pdf (https://www.groupe-samse.fr/finances/publications/rapports-annuels)
-- Communiqués de presse financiers  Groupe SAMSE : 4 days ago · Communiqués de presse financiers Filtrer par année 2026 Chiffre d'affaires 3e trimestre 2026 Groupe SAMSE Télécharger .pdf Résultats 1er semestre 2026 Télécharger .pdf (https://www.groupe-samse.fr/finances/publications/communiques-de-presse-financiers)
-- Samse : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Samse : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/samse-FR0000060071-comptes.html)
-- GROUPE SAMSE : RESULTATS ANNUELS 2025 - Business Wire : Mar 19, 2026 · Regulatory News: GROUPE SAMSE (Paris:SAMS): Résultats consolidésEn M€ 2025 2024 Variation Chiffre d'affaires 1 924,6 1 932,1 -0,4% Résultat Opérationnel Cour... (https://www.businesswire.com/news/home/20260319470023/fr)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

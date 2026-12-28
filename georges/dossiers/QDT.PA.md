@@ -1,6 +1,6 @@
 # Quadient S.A. (QDT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 4,525
 - Devise : EUR
-- Capitalisation : 557,957,440
-- PER (prévu) : 8.8274975
-- Cours / valeur comptable : 0.58034766
+- Capitalisation : 564,096,320
+- PER (prévu) : 8.924622
+- Cours / valeur comptable : 0.5867329
 - Marge nette : -7.8%
 - Marge opérationnelle : 13.4%
 - ROE : -7.0%
@@ -69,14 +69,8 @@ Prochaine publication de résultats : 2027-03-24
 
 ## Recherche web : secteur et parts de marché
 
-- QUADIENT SA (QDT) Comparaison des Concurrents Déclarés ... : QUADIENT SA (QDT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/quadient-QDT/concurrents)
-- Quadient SA (PK) (NPACY) Comparaison des Concurrents Déclarés ... : Sep 19, 2026 · Quadient SA (PK) (NPACY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/NPACY/concurrents)
-- Concurrents de quadient.com - Top sites comme quadient.com ... : Prévoyez les évolutions du secteur, comprenez votre public et vos concurrents tout en augmentant votre part de marché grâce aux solutions de Traffic Intelligence Similarweb. (https://www.similarweb.com/fr/website/quadient.com/competitors/)
-- Top 4 des concurrents de quadient.com et de ses alternatives : Découvrez la liste complète des concurrents de quadient.com et ses alternatives. Analysez gratuitement des sites web comme quadient.com en fonction de leurs performances en ligne : sources de trafic, mots clés organiques, classements dans les moteurs (https://fr.semrush.com/website/quadient.com/competitors/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results - Quadient : Quadient Financial Results Find below all documentation related to the Group’s financial publications and access the available resources by clicking on the corresponding links. (https://invest.quadient.com/en/financial-results)
-- Résultats financiers  Quadient Relations Investisseurs : Résultats financiers Retrouvez ci-dessous l’ensemble de la documentation relative aux publications financières du Groupe et accédez aux ressources disponibles en cliquant sur les liens correspondants. (https://backendinv.quadient.com/fr/resultats-financiers)
-- Comptes et résultats Quadient : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Quadient : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/quadient-FR0000120560-comptes.html)
-- Financial results  Quadient Relations Investisseurs : Find Quadient results by year, interim period, and by type of document. Watch our webcasts to review the presentation of the quarterly and annual results. (https://backendinv.quadient.com/en/financial-results)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

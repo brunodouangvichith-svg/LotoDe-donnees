@@ -1,6 +1,6 @@
 # Polar Resources AS (POLAR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,8 +8,8 @@
 - Industrie : Other Industrial Metals & Mining
 - Pays : Norway
 - Devise : NOK
-- Capitalisation : 54,873,500
-- Cours / valeur comptable : -0.2915562
+- Capitalisation : 53,875,800
+- Cours / valeur comptable : -0.2862552
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - Liquidité générale : 22.702
@@ -52,10 +52,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Polar Resources AS (POLAR) vs. Competitors : Find Polar Resources AS Stock competitors. Compare other Stocks that are similar to POLAR in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:polar/similar-stocks)
-- Polar Resources : Polar Resources was established as a junior exploration company with an initial focus on critical minerals in Norway. We have selectively pursued several transactions, including a transformative deal involving a brownfield development asset. (https://polarresources.no/)
-- Polar Power, Inc. (POLA) Stock Competitors & Similar Stocks ...Top Polar Power (POLA) Competitors 2026  MarketBeatAction : Polar Power, Inc. (POLA) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Is Polar Power (NASDAQ:POLA) the best stock in the Electrical Equipment i (https://seekingalpha.com/symbol/POLA/peers/comparison)
-- Top Polar Power (POLA) Competitors 2026  MarketBeat : 2 days ago · Is Polar Power (NASDAQ:POLA) the best stock in the Electrical Equipment industry? Compare POLA to competitors like SUNE and UCAR with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/POLA/competitors-and-alternatives/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 

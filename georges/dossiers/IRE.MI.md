@@ -1,6 +1,6 @@
 # Iren SpA (IRE.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 12,168
 - Devise : EUR
-- Capitalisation : 2,989,566,208
-- PER (12 mois) : 10.130434
-- PER (prévu) : 9.674472
-- Cours / valeur comptable : 1.008658
+- Capitalisation : 2,984,434,176
+- PER (12 mois) : 10.113043
+- PER (prévu) : 9.657864
+- Cours / valeur comptable : 1.0069264
 - Marge nette : 4.5%
 - Marge opérationnelle : 7.8%
 - ROE : 8.7%
@@ -70,22 +70,16 @@ Prochaine publication de résultats : 2027-03-25
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Iren SPA (PK) (IRDEY) Comparaison des Concurrents Déclarés ... : Iren SPA (PK) (IRDEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/IRDEY/concurrents)
-- Iren SpA (IRDEY) Stock Competitors & Similar Stocks ... : Iren SpA (IRDEY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/IRDEY/peers/comparison)
-- Iren Spa (IRE) Peers & Similar Stocks Comparison  ADVFN : Iren Spa (IRE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/IRE/peers-comparison)
-- IREN SpA Peers & Key Competitors - GlobalData : Discover information and data insights on IREN SpA's key competitors and market peers. IREN SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/iren-spa/competitors/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- IREN Financial Reports  Quarterly Results & Investor Updates : Aug 28, 2026 · Access IREN's financial reports, earnings presentations, and monthly investor updates. Stay informed on our performance, growth, and operational milestones. (https://iren.com/investors/reports)
-- Iren Group's Integrated Annual Report - gruppoiren.it : Read the full 2025 Integrated Annual Report to get an overview of costs incurred and revenues earned by the Iren Group during the year. A single document that transparently discloses the Group's economic results and ESG impacts. (https://www.gruppoiren.it/en/investors/results-center/integrated-annual-report.html)
-- Iren SpA publie ses résultats annuels pour l'exercice clos le ... : Mar 23, 2026 · Iren SpA a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 6 333,39 millions... (https://www.zonebourse.com/actualite-bourse/iren-spa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5eddd98af02c)
-- IREN SEC Filings  6-K, 20-F, Prospectuses & Ownership Reports : Dec 1, 2026 · View IREN's official SEC filings including 6-Ks, 20-Fs, F-1s, S-8s, and ownership disclosures. (https://iren.com/investors/sec-filings)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

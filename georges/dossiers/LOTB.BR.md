@@ -1,6 +1,6 @@
 # Lotus Bakeries NV (LOTB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 3,559
 - Devise : EUR
-- Capitalisation : 11,982,868,480
-- PER (12 mois) : 62.771484
-- PER (prévu) : 51.663826
-- Cours / valeur comptable : 13.355272
+- Capitalisation : 11,950,350,336
+- PER (12 mois) : 62.60114
+- PER (prévu) : 51.52363
+- Cours / valeur comptable : 13.31903
 - Marge nette : 13.2%
 - Marge opérationnelle : 17.5%
 - ROE : 23.0%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-05
 
 ## Recherche web : secteur et parts de marché
 
-- Top Lotus Bakeries Competitors and Alternatives  Craft.co : Compare Lotus Bakeries to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/lotus-bakeries/competitors)
-- Lotus Bakeries NV (LOTBY) Stock Competitors & Similar Stocks ... : Lotus Bakeries NV (LOTBY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/LOTBY/peers/comparison)
-- Lotus Bakeries Competitors and Alternatives - Owler : Lotus Bakeries's top competitors include Mondelez, Unitedbiscuits and Furniss Foods. See the full list of Lotus Bakeries alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/lotusbakeries/competitors)
-- Lotus Bakeries NV: Objectif de Cours et Consensus des ... : 2 days ago · Lotus Bakeries NV: Evolution du consensus et de l'objectif de cours des analystes Action Lotus Bakeries NV  LOTB  BE0003604155  Euronext Bruxelles (https://www.zonebourse.com/cours/action/LOTUS-BAKERIES-NV-3732293/consensus/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Lotus Bakeries : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Lotus Bakeries : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/lotus-bakeries-BE0003604155-comptes.html)
-- Chiffre d'affaires et résultat LOTUS BAKERIES, comptes ... : Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/lotus-bakeries-BE0003604155,BE.html)
-- Résultats entreprise LOTUS BAKERIES, chiffre d'affaires (CA ... : Consultez les données financières de LOTUS BAKERIES LOTB Euronext Bruxelles : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/FF11-LOTB/)
-- Lotus Bakeries NV (EBR:LOTB) Revenue - Stock Analysis : 2 days ago · Current and historical revenue information for Lotus Bakeries NV (EBR:LOTB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/LOTB/revenue/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

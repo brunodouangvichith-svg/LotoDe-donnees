@@ -1,6 +1,6 @@
 # Generalfinance S.p.A. (GF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 111
 - Devise : EUR
-- Capitalisation : 238,802,736
-- PER (12 mois) : 9.792747
-- PER (prévu) : 6.9825697
-- Cours / valeur comptable : 2.4327455
+- Capitalisation : 248,279,040
+- PER (12 mois) : 10.181347
+- PER (prévu) : 7.2596555
+- Cours / valeur comptable : 2.529283
 - Marge nette : 35.6%
 - Marge opérationnelle : 56.0%
 - ROE : 25.9%
@@ -65,11 +65,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Home - Generalfinance : Generalfinance provides flexible services to address a company’s issues related to credits, that can also involve clients and suppliers. (https://generalfinance.eu/)
-- Generalfinance S.p.A., GF:MIL profile - FT.com : 3 days ago · GeneralFinance SpA is an Italy-based company engaged in the financial industry. The Company specializes in the services aimed at the resolution of credit issues of enterprises, which can also... (https://markets.ft.com/data/equities/tearsheet/profile?s=GF:MIL)
-- Generalfinance S.p.A.: Actionnaires Dirigeants et Profil ... : Oct 23, 1990 · GeneralFinance SpA est une société basée en Italie et active dans le secteur financier. La société est spécialisée dans les services destinés à la résolution des problèmes de crédit des... (https://www.zonebourse.com/cours/action/GENERALFINANCE-S-P-A-140214411/societe/)
-- GENERALFINANCE  IT0005144784  Euronext exchange Live quotes : Stock GENERALFINANCE Common Stock IT0005144784 MTAA Euronext Milan Live Euronext quotes, realtime prices, charts and regulated news (https://live.euronext.com/en/product/equities/IT0005144784-MTAA)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

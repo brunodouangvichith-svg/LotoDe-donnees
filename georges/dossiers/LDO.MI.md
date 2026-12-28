@@ -1,6 +1,6 @@
 # Leonardo S.p.a. (LDO.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 67,313
 - Devise : EUR
-- Capitalisation : 35,351,912,448
-- PER (12 mois) : 28.11468
-- PER (prévu) : 21.026594
-- Cours / valeur comptable : 3.554486
+- Capitalisation : 35,957,547,008
+- PER (12 mois) : 28.596329
+- PER (prévu) : 21.386814
+- Cours / valeur comptable : 3.61538
 - Marge nette : 5.9%
 - Marge opérationnelle : 10.2%
 - ROE : 13.0%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Leonardo (entreprise) — Wikipédia : Leonardo S.p.A., anciennement Finmeccanica S.p.A., est le deuxième groupe industriel italien, l'un des premiers constructeurs au monde d'hélicoptères civils 4 et l'un des principaux groupes internationaux du secteur aéronautique et spatial. (https://fr.wikipedia.org/wiki/Leonardo_(entreprise))
-- Meilleures alternatives et concurrents de 10 Leonardo S.P.A ... : Parcourez les options ci-dessous. Basé sur les données des évaluateurs, vous pouvez voir comment Leonardo S.P.A. se compare à la concurrence et trouver le meilleur produit pour votre entreprise. (https://www.g2.com/fr/products/leonardo-s-p-a/competitors/alternatives)
-- Les marques concurrente de Leonardo : La marque Leonardo, fondée en 1948 (Italie), a 51 marques sœurs et 2173 marques concurrentes. La marque Leonardo est détenue par LEONARDO S.P.A., société cotée à Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-leonardo-40000029800-it0003856405/marques-concurrentes/)
-- Leonardo SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Leonardo SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/leonardo-spa/competitors/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Budget archives, results and reports - Leonardo S.p.A. : Financial statements, quarterly results and archive of Leonardo's presentations. (https://www.leonardo.com/en/investors/results-and-reports)
-- Résultats entreprise LEONARDO, chiffre d'affaires (CA) et ... : Consultez les données financières de LEONARDO LDO MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gLDO/)
-- Leonardo reports preliminary FY2024 results and growth : Feb 20, 2025 · Leonardo reports preliminary FY2024 results, highlighting key growth metrics and revenue trends. (https://www.leonardo.com/en/press-release-detail/-/detail/20-02-2025-leonardos-fy2024-financial-preliminary-results)
-- Leonardo SpA (LDO) Chiffre d'affaires - Investing.com : Dec 31, 2021 · La chiffre d'affaires de Leonardo a augmenté au cours de chacun des 5 derniers exercices financiers de 14,135 milliards en 2021 à 19,503 milliards en 2025. Nous avons identifié les... (https://fr.investing.com/pro/XWBO:LDO/explorer/total_rev)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

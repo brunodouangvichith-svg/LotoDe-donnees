@@ -1,6 +1,6 @@
 # P/F Bakkafrost (BAKKA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Denmark
 - Effectif : 1,686
 - Devise : NOK
-- Capitalisation : 24,316,856,320
-- PER (12 mois) : 17.413063
-- PER (prévu) : 13.336932
-- Cours / valeur comptable : 1.5482577
+- Capitalisation : 24,328,699,904
+- PER (12 mois) : 17.421543
+- PER (prévu) : 13.343428
+- Cours / valeur comptable : 1.5490118
 - Marge nette : 12.5%
 - Marge opérationnelle : 18.8%
 - ROE : 8.6%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-02-15
 
 ## Recherche web : secteur et parts de marché
 
-- P/F Bakkafrost (BKFKY) Stock Competitors & Similar Stocks ... : P/F Bakkafrost (BKFKY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/BKFKY/peers/comparison)
-- P/F Bakkafrost : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle P/F Bakkafrost Aquaculture (Consommation non cyclique) - Performances sectorielles BKFKY: (https://www.zonebourse.com/cours/action/P-F-BAKKAFROST-136710812/secteur-valorisation/)
-- P/F Bakkafrost (OSL:BAKKA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for P/F Bakkafrost (OSL:BAKKA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BAKKA/revenue/)
-- P/f Bakkafrost (OB:BAKKA) Market Cap - Investing.com : 6 days ago · We've identified the following companies as similar to P/f Bakkafrost because they operate in a related industry or sector. (https://www.investing.com/pro/OB:BAKKA/explorer/marketcap)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Bakkafrost Publishes 2025 Integrated Annual Report - : Mar 27, 2026 · Bakkafrost has now published its 2025 Integrated Annual Report. The report provides a comprehensive and transparent overview of the Group's performance across financial, environmental, social, and governance dimensions over the past ye (https://www.bakkafrost.com/en/about-us/news/bakkafrost-publishes-2025-integrated-annual-report)
-- Bakkafrost P/f 2025 filings — annual reports & disclosures : All 63 regulatory filings released by Bakkafrost P/f in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/bakkafrost-pf/2025/)
-- P/F Bakkafrost (OSL:BAKKA) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for P/F Bakkafrost (OSL:BAKKA) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/BAKKA/revenue/)
-- P/F Bakkafrost publie ses résultats financiers pour l ... : Feb 9, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 7 007,15 millions DKK, contre 7 333,67 millions DKK l'année précédente. (https://www.zonebourse.com/actualite-bourse/p-f-bakkafrost-publie-ses-resultats-financiers-pour-l-exercice-clos-au-31-decembre-2025-ce7e5adedc8bfe21)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

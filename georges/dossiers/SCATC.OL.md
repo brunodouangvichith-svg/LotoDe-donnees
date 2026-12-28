@@ -1,6 +1,6 @@
 # Scatec ASA (SCATC.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 736
 - Devise : NOK
-- Capitalisation : 14,919,866,368
-- PER (prévu) : 14.590497
-- Cours / valeur comptable : 1.7813865
+- Capitalisation : 14,983,796,736
+- PER (prévu) : 14.653017
+- Cours / valeur comptable : 1.7890197
 - Marge nette : -29.4%
 - Marge opérationnelle : 28.7%
 - ROE : -14.2%
@@ -77,14 +77,8 @@ Prochaine publication de résultats : 2027-01-29
 
 ## Recherche web : secteur et parts de marché
 
-- Scatec - Wikipedia : Scatec ASA, formerly Scatec Solar ASA is a Norwegian company which specializes in renewable energy systems. The company was founded by Dr. Alf Bjørseth in 2007. 1 The two major shareholders of the company are Scatec Innovation AS and Equinor. 2 In No (https://en.wikipedia.org/wiki/Scatec)
-- Scatec ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Scatec ASA Producteurs indépendants dénergie renouvelable (Services aux collectivités) - Performances sectorielles SSOo: (https://www.zonebourse.com/cours/action/SCATEC-ASA-111966892/secteur-valorisation/)
-- Scatec ASA : Comparaison Sectorielle (Producteurs ... : Comparaison sectorielle Scatec ASA Producteurs indépendants dénergie renouvelable (Services aux collectivités) - Performances sectorielles SCATC: (https://www.zonebourse.com/cours/action/SCATEC-ASA-18138342/secteur-consensus/)
-- Scatec Group : At Scatec, we operate across five continents, navigate diverse markets, and work alongside partners and communities with different contexts and perspectives. Across that diversity, what helps us stay connected as one company – and what does it take t (https://www.scatec.com/en/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Scatec publishes annual integrated report 2025 – Scatec Group : Mar 27, 2026 · Scatec publishes annual integrated report 2025 Oslo, 27 March 2026: The Board of Directors of Scatec ASA has approved the annual accounts for 2025, and the 2025 Annual Integrated Report has been published today. “It is with pride that  (https://www.scatec.com/en/scatec-publishes-annual-integrated-report-2025/)
-- Financials – Scatec Group : Proportionate financials Scatec’s segments are reported on a proportionate basis which represents Scatec’s actual economic interest without eliminations. The proportionate financials were introduced to improve earnings visibility. (https://www.scatec.com/en/investors/financials/)
-- Scatec ASA - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Scatec ASA de 2013 à 2025 (https://companiesmarketcap.com/fr/scatec-asa/rapports-annuels/)
-- Scatec ASA 2026 filings — annual reports & disclosures : All 178 regulatory filings released by Scatec ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/scatec-asa/2026/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

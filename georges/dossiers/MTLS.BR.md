@@ -1,6 +1,6 @@
 # Materialise NV (MTLS.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 2,556
 - Devise : EUR
-- Capitalisation : 334,124,640
-- PER (12 mois) : 26.818182
-- Cours / valeur comptable : 1.3336349
+- Capitalisation : 336,956,192
+- PER (12 mois) : 27.045454
+- Cours / valeur comptable : 1.3449367
 - Marge nette : 4.6%
 - Marge opérationnelle : 3.4%
 - ROE : 5.0%
@@ -74,14 +74,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top Materialise (MTLS) Competitors 2026  MarketBeat : 3 days ago · Is Materialise (NASDAQ:MTLS) the best stock in the Healthcare Equipment & Supplies industry? Compare MTLS to competitors like BBNX and CNMD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/MTLS/competitors-and-alternatives/)
-- Materialise NV (MTLS) Stock Competitors & Similar Stocks ...Materialise Nv Market share relative to its competitors, as  : Materialise NV (MTLS) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. May 9, 2026 · Materialise Nv's Q4 2025 quarter and 12 months market share, relative to th (https://seekingalpha.com/symbol/MTLS/peers/comparison)
-- Materialise Nv Market share relative to its competitors, as ... : May 9, 2026 · Materialise Nv's Q4 2025 quarter and 12 months market share, relative to the MTLS's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=MTLS)
-- Materialise NV Peers & Key Competitors - GlobalData : Discover information and data insights on Materialise NV key competitors and market peers. (https://www.globaldata.com/company-profile/materialise-nv/competitors/)
+- Materialise Nv Market share relative to its competitors, as of Q4 2025 - CSIMarket : May 9, 2026 - …SHARE A Quarter Before Q3 2025 Materialise Nv 299.75 25.42% 25.42 % 95.75 % Xometry Inc 879.44 74.58% 77.11% 76.06% Note: Market share is calculated based on total revenue. 
+- Materialise Nv Comparisons to its Competitors and Market Share - CSIMarket : its Competitors Q4 2021 Comparing the results to its competitors, Materialise Nv reported Total Revenue increase in the 4 quarter 2021 by 20.53 % year on year. 
+- Materialise’s Competitors, Revenue, Number of Employees, Funding, Acquisitions & News - Owler Company Profile : …and additives for sectors including automotive and healthcare. Materialise’s primary competitors include 3D Systems, Stratasys, Carbon and 19 more. 
+- Top Materialise (MTLS) Competitors 2026  MarketBeat $MTLS : November 9, 2026 - Materialise's main competitors and comparable companies include NextNav (NN), Exzeo Group (XZO), Bitdeer Technologies Group (BTDR)… 
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Materialise : chiffre d'affaires ... : Dec 8, 2026 · Retrouvez les comptes consolidés IFRS de Materialise : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/materialise-BE0974501331-comptes.html)
-- Materialise Reports Fourth Quarter and Full Year 2025 Results : Feb 18, 2026 · Materialise NV announced its financial results for the fourth quarter and full year ended on December 31, 2025. (https://www.materialise.com/en/news/financial/fourth-quarter-and-full-year-2025-results)
-- MATERIALISE NV Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Materialise NV is a provider of additive manufacturing (AM) software and 3D printing services. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figures from the reports. (https://financialfilings.com/companies/materialise-nv/)
-- MATERIALISE NV 2025 filings — annual reports & disclosures : All 35 regulatory filings released by MATERIALISE NV in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/materialise-nv/2025/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

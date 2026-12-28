@@ -1,6 +1,6 @@
 # EDP, S.A. (EDP.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 11,858
 - Devise : EUR
-- Capitalisation : 21,000,321,024
-- PER (12 mois) : 14.941176
-- PER (prévu) : 15.620195
-- Cours / valeur comptable : 1.8168812
+- Capitalisation : 20,925,908,992
+- PER (12 mois) : 14.888234
+- PER (prévu) : 15.564848
+- Cours / valeur comptable : 1.8104434
 - Marge nette : 8.5%
 - Marge opérationnelle : 11.7%
 - ROE : 10.4%
@@ -78,14 +78,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- EDP Competitors: Complete List & Market Landscape : The complete competitive landscape for EDP, including Ørsted, RWE, ACCIONA Energía, ENGIE, Galp, Enel, Naturgy, Endesa, Iberdrola, and EDF. (https://www.distillintelligence.com/competitors/edp)
-- EDP Energias De Portugal SA (EDP) Comparaison des Concurrents ... : EDP Energias De Portugal SA (EDP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/edp-energias-de-portugal-EDP/concurrents)
-- EDP SA (PK) (ELCPF) Comparaison des Concurrents Déclarés ... : Nov 26, 2026 · EDP SA (PK) (ELCPF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/ELCPF/concurrents)
-- EDP Energias De Portugal SA (EDP) Publicly Disclosed ... - ADVFN : EDP Energias De Portugal SA (EDP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/EDP/competitors)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats EDP : chiffre d'affaires, résultat net ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'EDP : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/edp-PTEDP0AM0009-comptes.html)
-- Reports and presentations - edpr-investors.com : Reports and presentations Find out here how EDP Renewables is performing by accessing our reports, presentations and operating data (https://edpr-investors.com/en/investor-information/reports-and-presentations/reports-and-presentations)
-- Key data - edp.com : Find all the latest facts and figures on the EDP Group here, including the key performance indicators on its financial results and on power generation. (https://www.edp.com/en/investors/investor-information/key-data)
-- Résultats entreprise EDP S.A, chiffre d'affaires (CA) et ... : Consultez les données financières de EDP S.A EDP Euronext Lisbonne : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rLEDP/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

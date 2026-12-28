@@ -1,6 +1,6 @@
 # Valeo SE (FR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 86,226
 - Devise : EUR
-- Capitalisation : 2,890,813,952
-- PER (12 mois) : 14.493903
-- PER (prévu) : 6.257997
-- Cours / valeur comptable : 0.8429676
+- Capitalisation : 2,892,030,208
+- PER (12 mois) : 14.154763
+- PER (prévu) : 6.569025
+- Cours / valeur comptable : 0.8433222
 - Marge nette : 1.0%
 - Marge opérationnelle : 5.9%
 - ROE : 6.6%
@@ -73,11 +73,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats et présentations  Valeo : May 7, 2024 · Les informations financières du Groupe Valeo sont disponibles sur cette page. Elles incluent les chiffres d’affaires trimestriels à 3 et 9 mois, ainsi que les résultats semestriels et annuels. (https://www.valeo.com/fr/resultats-et-presentations/)
-- Results and presentations  Valeo : May 7, 2024 · Results and presentations The Valeo Group’s financial information is available on this page. They include first-quarter and third-quarter sales, as well as half-yearly and annual results. (https://www.valeo.com/en/results-and-presentations/)
-- Valeo Electrification : chiffre d'affaires, santé financière ... : Dec 9, 2026 · En 2025, Valeo Electrification a dégagé un bénéfice de 89,3 M€, soit 5,4 % de son chiffre d'affaires. 4 de ses 11 exercices connus depuis 2015 ont été bénéficiaires. (https://www.lescomptes.com/entreprise/valeo-electrification-479162695)
-- Valeo : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Valeo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/valeo-FR0013176526-comptes.html)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

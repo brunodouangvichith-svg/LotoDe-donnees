@@ -1,6 +1,6 @@
 # Exosens (EXENS.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,000
 - Devise : EUR
-- Capitalisation : 3,468,568,064
-- PER (12 mois) : 162.97618
-- PER (prévu) : 27.984806
-- Cours / valeur comptable : 7.729223
+- Capitalisation : 3,486,304,000
+- PER (12 mois) : 163.80954
+- PER (prévu) : 28.127901
+- Cours / valeur comptable : 7.768745
 - Marge nette : 6.0%
 - Marge opérationnelle : 17.4%
 - ROE : 12.7%
@@ -73,14 +73,8 @@ Prochaine publication de résultats : 2027-02-22
 
 ## Recherche web : secteur et parts de marché
 
-- Exosens : secteur d’activité, comparables et performances boursières  ABC Bourse : Exosens évolue au sein du secteur Équipements électroniques et électriques. Exosens et son secteur d’activité en bourse : comparaison avec les sociétés du secteur Biens personnels… 
-- Société EXOSENS EXENS Euronext Paris : Secteur d'activité, Actionnaire, PDG et Capitalisation - Boursorama : FR001400Q9V2 EXENS: secteur (niv. 2) Composants électroniques et fabrication · Indice de référence SBF 120 · ouverture 64,3000 · clôture veille 64,6000 · + haut 66,0500 · + bas 64,0500 
-- Décrypter Exosens : Croissance Explosive et Défis de Valorisation  Ithy : June 1, 2025 - Les principaux marchés d'Exosens sont la défense et la surveillance, la recherche et le contrôle industriel, les sciences de la vie et… 
-- Safran aurait-il des vues sur Exosens ? L'avis des analystes : 3 weeks ago - L'analyste ajoute enfin que les intérêts industriels concurrents de Safran et de Thales pourraient accroître la valeur stratégique… 
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats annuels 2025  Exosens : Feb 23, 2026 · Le chiffre d'affaires consolidé a atteint 468,2 millions d'euros, en forte hausse de +22,1 % (soit +€84,8 millions d'euros) comparé à 383,4 millions d'euros en 2024, surpassant les objectifs du Groupe. (https://www.exosens.com/fr/news/resultats-annuels-2025)
-- Exosens Perspectives 2025 : Jan 8, 2025 · Exosens annonce des résultats estimés annuels 2024 supérieurs aux perspectives présentées lors de l’introduction en bourse et prévoit pour 2025 une croissance de l'EBITDA ajusté dans le bas de la fourchette 20-25 %. (https://www.exosens.com/fr/news/exosens-perspectives-2025)
-- Comptes et résultats Exosens : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'Exosens : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/exosens-FR001400Q9V2-comptes.html)
-- Exosens relève ses perspectives 2026 avec la montée en ... : Sep 17, 2026 · 17 septembre (Reuters) - Exosens grimpe en Bourse jeudi après avoir relevé ses perspectives financières annuelles, le fabricant français d'instruments d'optique citant la montée en cadence... (https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/exosens-releve-ses-perspectives-2026-avec-la-montee-en-cadence-de-la-production-le-titre-grimpe-2251995)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Ease2pay N.V. (EAS2P.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Netherlands
 - Effectif : 13
 - Devise : EUR
-- Capitalisation : 14,831,596
-- Cours / valeur comptable : 2.3773587
+- Capitalisation : 15,067,018
+- Cours / valeur comptable : 2.4150944
 - Marge nette : -2.7%
 - Marge opérationnelle : 8.0%
 - ROE : -2.0%
@@ -64,14 +64,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Compare Ease2pay N.V. (EAS2P) vs. Competitors - TipRanks : Find Ease2pay N.V. Stock competitors. Compare other Stocks that are similar to EAS2P in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/nl:eas2p/similar-stocks)
-- Annual Report 2025 - investor.ease2pay.com : The Group has developed one or more labels for each of its target markets, for example Ease2pay On the GO, Ease2pay AanUit, Ease2pay NomadPower, Ease2pay Walstroom and Ease2pay Marktstroom. (https://investor.ease2pay.com/wp-content/uploads/2026/04/Annual-Report-2025-Ease2pay-N.V.pdf)
-- Ease2pay (NL0000345627): price, analysis, analyst consensus ... : 5 days ago · Cette page centralise les principales données de marché et financières de Ease2pay : le cours de Bourse, la variation, la valorisation, le dividende, les résultats publiés et les dernières actualités. (https://www.ideal-investisseur.fr/en/stocks/ease2pay-nv-NL0000345627.html)
-- Ease2pay N.V. : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Ease2pay N.V. (EAS2P). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/EASE2PAY-N-V-6322/finances-segments/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Annual Report 2025 - investor.ease2pay.com : the 2025 Report of the Management Board gives a true and fair view of the situation as at 31 December 2025 and developments at Ease2pay N.V. and the entities included in the consolidation during the 2025 financial year, and that the 2025 annual repor (https://investor.ease2pay.com/wp-content/uploads/2026/04/Annual-Report-2025-Ease2pay-N.V.pdf)
-- Comptes et résultats Ease2pay : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Ease2pay : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ease2pay-nv-NL0000345627-comptes.html)
-- Ease2pay N.V. 2025 filings — annual reports & disclosures : All 8 regulatory filings released by Ease2pay N.V. in 2025 — annual reports, quarterly results, ad-hoc disclosures, and corporate notices, sourced directly from the official regulator. (https://financialfilings.com/companies/ease2pay-nv/2025/)
-- Ease2pay N.V. 2026 filings — annual reports & disclosures : All 27 regulatory filings released by Ease2pay N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ease2pay-nv/2026/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

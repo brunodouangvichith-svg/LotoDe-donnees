@@ -1,6 +1,6 @@
 # doValue S.p.A. (DOV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 4,000
 - Devise : EUR
-- Capitalisation : 328,874,560
-- PER (prévu) : 7.243723
-- Cours / valeur comptable : 2.2967741
+- Capitalisation : 331,091,712
+- PER (prévu) : 7.2925572
+- Cours / valeur comptable : 2.3122582
 - Marge nette : -4.3%
 - Marge opérationnelle : 15.7%
 - ROE : -3.9%
@@ -76,14 +76,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- doValue - Wikipedia : At the end of June 2019, doValue acquired 85% of Altamira Asset Management, active in the problematic credit sector and present in Spain, Portugal, Cyprus, Greece, for 360 million. (https://en.wikipedia.org/wiki/DoValue)
-- doValue S.p.A. : Comparaison Sectorielle (Services financiers ... : Comparaison sectorielle doValue S.p.A. Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles DOV:BIT (https://www.zonebourse.com/cours/action/DOVALUE-S-P-A-60546393/secteur-consensus/)
-- Compare doValue S.p.A (DOV) vs. Competitors - TipRanks : Find doValue S.p.A Stock competitors. Compare other Stocks that are similar to DOV in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:dov/similar-stocks)
-- doValue S.p.A. (DOVXF) Stock Competitors & Similar Stocks ... : doValue S.p.A. (DOVXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/DOVXF/peers/comparison)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Financial reports and presentations - doValue : Click for full details on doValue financial reports: financial statements and reports, corporate presentations and securisation reports. (https://dovalue.it/en/investor-relations/financial-reports-and-presentations)
-- Dovalue 2026 filings — annual reports & disclosures : All 127 regulatory filings released by Dovalue in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/dovalue/2026/)
-- doValue S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 20, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 580,37 millions d'euros, contre 482,12 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/dovalue-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edfda8bf420)
-- doValue S.p.A.: Financial Data Forecasts Estimates and ... : 3 days ago · doValue S.p.A.: Forcasts, revenue, earnings, analysts expectations, ratios for doValue S.p.A. Stock  DOV  IT0005610958 (https://www.marketscreener.com/quote/stock/DOVALUE-S-P-A-60546393/finances/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

@@ -1,6 +1,6 @@
 # Norsk Hydro ASA (NHY.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 32,171
 - Devise : NOK
-- Capitalisation : 131,084,058,624
-- PER (12 mois) : 10.121395
-- PER (prévu) : 9.179778
-- Cours / valeur comptable : 1.233244
+- Capitalisation : 129,747,673,088
+- PER (12 mois) : 10.0182085
+- PER (prévu) : 9.086191
+- Cours / valeur comptable : 1.2206712
 - Marge nette : 6.3%
 - Marge opérationnelle : 21.7%
 - ROE : 12.0%
@@ -70,19 +70,16 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Norsk Hydro (OB:NHY) Stock Fair Value Edges Lower As Analysts Weigh Mixed Targets
 - 2026-12-03 · Proactive · JP Morgan upgrades Rio Tinto as miners offer value after 30% correction
 - 2026-12-03 · Investing.com · J.P. Morgan backs EU steelmakers on trade curbs, pricing power and margin growth
 - 2026-11-27 · Simply Wall St. · Norsk Hydro (OB:NHY) Stock Looks Fairly Valued Despite Its 43% Run
 - 2026-11-24 · Proactive · Deutsche Bank cuts price targets on 13 miners and upgrades Norsk Hydro to 'buy'
-- 2026-11-24 · Investing.com · Deutsche Bank upgrades Norsk Hydro on cheap valuation, earnings upside
 
 ## Recherche web : secteur et parts de marché
 
-- Norsk Hydro - Wikipedia : Norsk Hydro ASA (often referred to as just Hydro) is a Norwegian aluminium and renewable energy company, headquartered in Oslo. It is one of the largest aluminium companies worldwide. 3 (https://en.wikipedia.org/wiki/Norsk_Hydro)
-- Norsk Hydro ASA (NHYDY) Competitors 2026 - GuruFocus : Compare Norsk Hydro ASA (NHYDY) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/NHYDY/analysis)
-- Norsk Hydro ASA : Comparaison sectorielle par Notation ... : Comparaison sectorielle Norsk Hydro ASA Aluminium- Autres (Matériaux de base) - Performances sectorielles NOH1: (https://www.zonebourse.com/cours/action/NORSK-HYDRO-ASA-50910696/secteur-notations/)
-- Norsk Hydro ASA (NHYDY) Stock Competitors & Similar Stocks ...Norsk Hydro ASA (QX) (NHYDY) Publicly Disclosed ... - ADVF : Norsk Hydro ASA (NHYDY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Norsk Hydro ASA (QX) (NHYDY) key stats comparison - compare competitors by market cap,  (https://seekingalpha.com/symbol/NHYDY/peers/comparison)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

@@ -1,6 +1,6 @@
 # Keyrus S.A. (ALKEY.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 2,635
 - Devise : EUR
-- Capitalisation : 128,811,184
-- Cours / valeur comptable : 2.3560212
+- Capitalisation : 131,037,544
+- Cours / valeur comptable : 2.3967423
 - Marge nette : -2.5%
 - Marge opérationnelle : 1.9%
 - ROE : -11.8%
@@ -61,22 +61,19 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Keyrus  Similarweb : Voir les performances de Keyrus en août 2026, analyser l'état des actions et la situation financière de Keyrus, découvrir les principaux concurrents de Keyrus, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/keyrus.com/)
-- Top Keyrus Competitors and Alternatives  Craft.co : Keyrus's main competitors include Ricoh Europe, ATOS Integration, REALTECH and CDO Technologies. Compare Keyrus to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/keyrus/competitors)
-- Les marques concurrente de Keyrus : La marque Keyrus, fondée en 1996 (France), a 7 marques sœurs et 2346 marques concurrentes. La marque Keyrus est détenue par Keyrus, société cotée à Paris. Son code de société cotée dit ISIN est FR0004029411. Keyrus appartient au secteur d’activité Lo (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-keyrus-20744001900-fr0004029411/marques-concurrentes/)
-- Top 10 Alternatives et concurrents de Keyrus - G2 : En tirant parti de notre expertise en logiciels et technologies, nous avons livré avec succès des centaines de produits logiciels pour les PME et les marques leaders du marché, y compris des entreprises du Fortune 500. (https://www.g2.com/fr/products/keyrus/competitors/alternatives)
+- Keyrus : valorisation, redressement des marges et OPA des fondateurs  Les Investisseurs Heureux : L’univers concurrentiel du Groupe Keyrus, sur le segment de marché des Grands Comptes, peut être classé en plusieurs catégories en fonction du périmètre d’activité concerné. 
+- Keyrus : secteur d’activité, comparables et performances boursières  ABC Bourse : September 10, 2020 - Keyrus évolue au sein du secteur Logiciels et services informatiques. Keyrus et son secteur d’activité en bourse : comparaison avec les sociétés du secteur Biens personnels… 
+- Keyrus: Graphique Boursier Sectoriel  ALKEY  FR0004029411  Zonebourse : CLOUDFLARE, INC. Action Cloudflare, Inc.; Capi.: 97,43 Md · Keyrus: Graphique de comparaison sectorielle Logiciels et services informatiques Action… 
+- Keyrus: Actionnaires Dirigeants et Profil Société  ALKEY  FR0004029411  Zonebourse : Nom: KEYRUS 7,96 %; Actions: 1 375 826; %: 7,96 %; Valorisation: 12 M $ · Acteur international du conseil et des technologies, spécialiste en matière… 
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Keyrus : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Keyrus : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/keyrus-FR0004029411-comptes.html)
-- Publications et actualités financières  Keyrus : Apr 24, 2025 · Au 31 décembre 2013, le Groupe Keyrus a enregistré un chiffre d'affaires consolidé de 158,8 M€, soit une augmentation de +3,6 % par rapport au 31 décembre 2012. (https://keyrus.com/fr/fr/about-us/publications-and-financial-news)
-- Keyrus : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · En bref Une entreprise de services informatiques rentable et en recul : 52 k€ de ventes (−100 %) pour 4,3 k€ de bénéfice. Elle est lourdement endettée. Société mère d'un groupe : comptes consolidés 2025, 332 M€ de chiffre d'affaires (−6 (https://www.lescomptes.com/entreprise/keyrus-400149647)
-- Résultats entreprise KEYRUS, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de KEYRUS ALKEY Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALKEY/)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Broadpeak Société anonyme (ALBPK.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 210
 - Devise : EUR
-- Capitalisation : 17,985,850
-- PER (prévu) : 6.2608695
-- Cours / valeur comptable : 1.0818933
+- Capitalisation : 18,235,654
+- PER (prévu) : 6.347826
+- Cours / valeur comptable : 1.0969197
 - Marge nette : -6.5%
 - Marge opérationnelle : -14.6%
 - ROE : -17.3%
@@ -65,14 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Investisseurs - Broadpeak : Oct 27, 2026 · Avec 150 clients représentant 200 millions de spectateurs, dont des poids lourds comme Orange ou Bouygues Telecom, Broadpeak continue de tirer parti de l’explosion de la consommation vidéo streaming. (https://broadpeak.tv/fr/investisseurs/)
-- Broadpeak SA (ALBPK) Peers & Similar Stocks Comparison  ADVFN : Broadpeak SA (ALBPK) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/ALBPK/peers-comparison)
-- Qui sommes-nous - Broadpeak : La société Broadpeak a été fondée en 2010 et son siège social est situé à Cesson-Sévigné, en France. Broadpeak est une société cotée sur Euronext Growth (ISIN : FR001400AJZ7 – Ticker : ALBPK). (https://broadpeak.tv/fr/qui-sommes-nous/)
-- Broadpeak SA, ALBPK:PAR profile - FT.com - Financial Times : 4 days ago · Broadpeak SA (ALBPK:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALBPK:PAR)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués financiers et présentations - Broadpeak : Oct 27, 2026 · COMMUNIQUÉS FINANCIERS ET PRÉSENTATIONS Chiffres d’affaires et résultats Autres communiqués Présentations (https://broadpeak.tv/fr/communiques-financiers-et-presentations/)
-- Broadpeak publie ses résultats annuels : A cet horizon, Broadpeak réitère l'ensemble de ses objectifs financiers, visant un chiffre d'affaires supérieur à 50 M€, dont 50% de revenus récurrents (SaaS et Maintenance), assorti d'une marge d'EBITDA de l'ordre de 15%. (https://broadpeak.tv/wp-content/uploads/2026/04/CP-BPK-RA-2025-Vdef-FR.pdf)
-- Société BROADPEAK : Chiffre d'affaires, statuts, extrait d ... : Les textes des projets de résolutions présentés par les actionnaires et la liste des points ajoutés à l’ordre du jour à leur demande seront mis en ligne à la rubrique Investisseur du site Internet de la Société dès lors qu’ils remplissent les conditi (https://www.pappers.fr/entreprise/broadpeak-524473063)
-- Comptes et résultats Broadpeak : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Broadpeak : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/broadpeak-FR001400AJZ7-comptes.html)
+- BROADPEAK : Au cours de l’exercice 2025, la Société a réalisé un chiffre d’affaires net de 44.378.534 euros · contre 39.379.698 euros au cours de l’exercice précédent. 
+- BROADPEAK : Au cours de l’exercice 2024, la Société a réalisé un chiffre d’affaires net de 39.379.698 euros 
+- BROADPEAK : Le chiffre d’affaires annuel de Broadpeak s’établit à 39 millions d’euros, contre 41,9 millions d’euros 
+- BROADPEAK  Broadpeak publie ses résultats annuels. : April 15, 2026 - Broadpeak publie des résultats annuels solides avec croissance du chiffre d'affaires et amélioration de la rentabilité… 

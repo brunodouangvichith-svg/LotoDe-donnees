@@ -1,6 +1,6 @@
 # Grieg Seafood ASA (GSF.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 727
 - Devise : NOK
-- Capitalisation : 2,377,294,848
-- PER (prévu) : 15.459854
-- Cours / valeur comptable : 9.6098
+- Capitalisation : 2,363,825,664
+- PER (prévu) : 15.372262
+- Cours / valeur comptable : 9.555354
 - Marge nette : 44.8%
 - Marge opérationnelle : -5.6%
 - ROE : 9.3%
@@ -74,14 +74,8 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Grieg Seafood ASA de la part de marché pour février 2026 : Voir les performances de Grieg Seafood ASA en février 2026, analyser l'état des actions et la situation financière de Grieg Seafood ASA, découvrir les principaux concurrents de Grieg Seafood ASA, son empreinte numérique et bien plus encore - Cliquez  (https://www.similarweb.com/fr/company/griegseafood.com/)
-- Grieg Seafood ASA : Comparaison sectorielle de la santé ... : Comparaison sectorielle Grieg Seafood ASA Aquaculture (Consommation non cyclique) - Performances sectorielles GSF: (https://www.zonebourse.com/cours/action/GRIEG-SEAFOOD-ASA-1413163/secteur-finances/)
-- Best Grieg Seafood Alternatives & Competitors (2026) : Grieg Seafood operates in food and serves businesses in Bergen, Norway. Below is a curated list of companies that buyers most often evaluate alongside Grieg Seafood, with quick access to revenue, team size, location and links to detailed comparison p (https://compworth.com/company/grieg-seafood/alternatives)
-- Grieg Seafood ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Grieg Seafood ASA Aquaculture (Consommation non cyclique) - Performances sectorielles GSF: (https://www.zonebourse.com/cours/action/GRIEG-SEAFOOD-ASA-1413163/secteur-valorisation/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Results - Grieg Seafood : Get an overview of financial key performance figures for the Grieg Seafood Group and our farming regions. (https://investor.griegseafood.com/results)
-- Reports & presentations - Grieg Seafood : Aug 27, 2026 · Please find attached the material for the presentation of Grieg Seafood ASA, held by CEO Andreas Kvame at the IntraFish Seafood Investor Forum in London 19 September 2019. (https://investor.griegseafood.com/reports-&-presentations)
-- Grieg Seafood 2026 filings — annual reports & disclosures : All 78 regulatory filings released by Grieg Seafood in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/grieg-seafood/2026/)
-- Grieg Seafood Annual Report 2025 - Grieg Seafood ASA… (ZIP) : Mar 27, 2026 · Grieg Seafood ASA is the holding company of the farming and sales operations in the Grieg Seafood Group. Total operating income for the year ended at NOK 276 million in 2025, up NOK 4 million compared to NOK 271 million in 2024. (https://financialfilings.com/filings/grieg-seafood/annual-report/2026/33054361/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

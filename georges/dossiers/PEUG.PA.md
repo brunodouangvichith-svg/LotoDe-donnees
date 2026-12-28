@@ -1,6 +1,6 @@
 # Peugeot Invest Société anonyme (PEUG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Asset Management
 - Pays : France
 - Devise : EUR
-- Capitalisation : 1,355,413,504
-- PER (12 mois) : 5.705329
-- PER (prévu) : 6.5
-- Cours / valeur comptable : 0.37983134
+- Capitalisation : 1,340,518,912
+- PER (12 mois) : 5.6426334
+- PER (prévu) : 6.4285717
+- Cours / valeur comptable : 0.3756574
 - Marge nette : 91.3%
 - Marge opérationnelle : 84.0%
 - ROE : 5.8%
@@ -61,11 +61,8 @@ Prochaine publication de résultats : 2027-03-24
 
 ## Recherche web : secteur et parts de marché
 
-- actifs - Peugeot Invest : Peugeot Invest détient des participations, cotées ou non, dans des entreprises basées en Europe et en Amérique du Nord et relevant de nos quatre secteurs prioritaires. (https://peugeot-invest.com/actifs)
-- Peugeot Invest : Peugeot Invest est une société d'investissement cotée détenue majoritairement par la société Établissements Peugeot Frères. La mission de Peugeot Invest est de créer de la valeur grâce au développement de ses participations. (http://peugeot-invest.com/)
-- Société PEUGEOT INVEST : Chiffre d'affaires, statuts, extrait ... : Analyses financières et de rentabilité en vue de la prise de participation dans tous types de sociétés ; prises de participation dans toutes sociétés ou entreprises financières, commerciales, industrielles, mobilières ou immobilières ; activité de ca (https://www.pappers.fr/entreprise/peugeot-invest-562075390)
-- Peugeot Invest (0HV8) Comparaison des Concurrents Déclarés ... : Oct 12, 2026 · Peugeot Invest (0HV8) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0HV8/concurrents)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

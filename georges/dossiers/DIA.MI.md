@@ -1,6 +1,6 @@
 # DiaSorin S.p.A. (DIA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,212
 - Devise : EUR
-- Capitalisation : 3,930,378,240
-- PER (12 mois) : 29.330881
-- PER (prévu) : 18.357954
-- Cours / valeur comptable : 2.6924503
+- Capitalisation : 3,927,422,464
+- PER (12 mois) : 29.308825
+- PER (prévu) : 18.344149
+- Cours / valeur comptable : 2.6904256
 - Marge nette : 12.0%
 - Marge opérationnelle : 22.3%
 - ROE : 9.2%
@@ -76,14 +76,8 @@ Prochaine publication de résultats : 2027-03-26
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de DiaSorin S.p.A ... : Voir les performances de DiaSorin S.p.A en mars 2024, analyser l'état des actions et la situation financière de DiaSorin S.p.A, découvrir les principaux concurrents de DiaSorin S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/diasorin.com/)
-- DiaSorin SPA (DIA) Publicly Disclosed Competitors ... - ADVFN : What companies are the main competitors of DiaSorin SPA (DIA)? The main competitors of DiaSorin SPA (DIA) are Johnson & Johnson, Siemens Aktiengesellschaft and Roche Holding AG. (https://www.advfn.com/stock-market/BIT/DIA/competitors)
-- DiaSorin S.p.A. (DSRLF) Stock Competitors & Similar Stocks ...DiaSorin SpA Peers & Key Competitors - GlobalDataDIASORIN  : DiaSorin S.p.A. (DSRLF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on DiaSorin SpA's key competitors and market pee (https://seekingalpha.com/symbol/DSRLF/peers/comparison)
-- DiaSorin SpA Peers & Key Competitors - GlobalData : Discover information and data insights on DiaSorin SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/diasorin-spa/competitors/)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Annual and Interim Reports - DiaSorin : Diasorin Annual and Financial Reports: visit the website and download the documents and annual financial reports, as well as semi-annual reports. (https://int.diasorin.com/en/investors/finance/reports)
-- Results Presentations  Diasorin Investors : Visit the website and download the presentations of Diasorin’s annual and quarterly financial results. Also available in audio version. (https://int.diasorin.com/en/investors/finance/results)
-- Diasorin (Antony) : chiffre d'affaires, santé financière, bilans : Dec 11, 2026 · Filiale probable. Présidée par la société Diasorin S.p.a., elle fait vraisemblablement partie d'un groupe ; ses comptes dépendent en partie des décisions du groupe (frais refacturés entre sociétés, trésorerie placée ou avancée, dividen (https://www.lescomptes.com/entreprise/diasorin-410392971)
-- Société DIASORIN : Chiffre d'affaires, statuts, extrait d ... : DIASORIN à ANTONY (92160) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/diasorin-410392971)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

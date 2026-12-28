@@ -1,6 +1,6 @@
 # TXCOM Société Anonyme (ALTXC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -64,14 +64,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- TXCOM Société Anonyme (EPA:ALTXC) Stock Price, Chart & NewsAction TXCOM  Cours ALTXC Bourse Euronext Paris - ZonebourseT : 4 days ago · TXCOM Société Anonyme designs, manufactures, and markets communication products in France and internationally. The company offers thermal printing mechanisms; solenoid valves and rotary cylinders; and mechanical, and computers equipment. (https://stockanalysis.com/quote/epa/ALTXC/)
-- Action TXCOM  Cours ALTXC Bourse Euronext Paris - Zonebourse : Dec 31, 2025 · TXCOM est le leader européen du développement et de la commercialisation des systèmes d'impression thermique (destinés à la fabrication de pompes à essence et aux secteurs du transport et de la... (https://www.zonebourse.com/cours/action/TXCOM-4987514/)
-- TXCOM Société Anonyme (0EY) PER - Investing.com : Sep 8, 2026 · Nous avons identifié les entreprises suivantes comme étant similaires à TXCOM Société Anonyme car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de... (https://fr.investing.com/pro/BST:0EY/explorer/pe_ltm)
-- TXCOM: Actionnaires Dirigeants et Profil Société  ALTXC ... : TXCOM est le leader européen du développement et de la commercialisation des systèmes d'impression thermique (destinés à la fabrication de pompes à essence et aux secteurs du transport et de la... (https://www.zonebourse.com/cours/action/TXCOM-4987514/societe/)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- Informations financières - TXCOM Group : Apr 28, 2026 · TXCOM Comptes Consolidés 2024 TXCOM Communiqué de presse S1-2024 TXCOM Rapport d’Activité S1 2024 TXCOM Comptes Consolidés 1er semestre 2024 TXCOM Comptes Sociaux 1er semestre 2024 Demande d’ajout de points et de résolutions à l’ordre  (https://txcom-group.com/informations-financieres/)
-- TXCOM : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de TXCOM : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/txcom-FR0010654087-comptes.html)
-- Société TXCOM (489741546) : Chiffre d'affaires, statuts ... : TXCOM à LE PLESSIS-ROBINSON (92350) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/txcom-489741546)
-- TXCOM 2026 filings — annual reports & disclosures : All 32 regulatory filings released by TXCOM in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/txcom/2026/)
+- recherche indisponible (No results found.)
