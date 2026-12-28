@@ -1,6 +1,6 @@
 # ContextVision AB (publ) (CONTX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Sweden
 - Effectif : 42
 - Devise : NOK
-- Capitalisation : 310,887,136
-- PER (12 mois) : 17.12
-- PER (prévu) : 22.526318
-- Cours / valeur comptable : 3.5966387
+- Capitalisation : 312,339,872
+- PER (12 mois) : 17.2
+- PER (prévu) : 22.63158
+- Cours / valeur comptable : 3.6134453
 - Marge nette : 14.4%
 - Marge opérationnelle : 0.0%
 - ROE : 18.4%
@@ -74,9 +74,9 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- ContextVision AB (OSL:CONTX) Stock Price, Chart & NewsInvestors – ContextVisionContextVision AB (OSL:CONTX) Revenue - St : 3 days ago · ContextVision AB (publ), a software company, provides image analysis and imaging for medical systems in South Korea, China, Japan, the United States, and internationally. ContextVision is a medical technology software company specialized (https://stockanalysis.com/quote/osl/CONTX/)
+- ContextVision AB (OSL:CONTX) Stock Price, Chart & NewsInvestors – ContextVisionContextVision AB, CONTX:OSL profile - FT. : 4 days ago · ContextVision AB (publ), a software company, provides image analysis and imaging for medical systems in South Korea, China, Japan, the United States, and internationally. ContextVision is a medical technology software company specialized (https://stockanalysis.com/quote/osl/CONTX/)
 - Investors – ContextVision : ContextVision is a medical technology software company specialized in image analysis and artificial intelligence. As the global market leader within image enhancement, we are a trusted partner to leading manufacturers of ultrasound, X -ray and MRI eq (https://www.contextvision.se/investors/)
-- ContextVision AB (OSL:CONTX) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for ContextVision AB (publ) (OSL:CONTX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/CONTX/revenue/)
+- ContextVision AB, CONTX:OSL profile - FT.com : 5 days ago · ContextVision’s cutting-edge technology helps clinicians accurately interpret medical images, a crucial foundation for better diagnosis and treatment. The Company operates through two separate... (https://markets.ft.com/data/equities/tearsheet/profile?s=CONTX:OSL)
 - Annual reports - ContextVision : The annual report of ContextVision for the fiscal year 2024 is now available at www.contextvision.com. The annual report is a summary of the past year as well as an overview of the company’s development and progress. (https://www.contextvision.se/category/financial-reports/annual-reports/)
 
 ## Recherche web : résultats et perspectives

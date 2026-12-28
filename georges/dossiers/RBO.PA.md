@@ -1,6 +1,6 @@
 # Roche Bobois S.A. (RBO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,074
 - Devise : EUR
-- Capitalisation : 159,708,736
-- PER (12 mois) : 21.486486
-- PER (prévu) : 18.206177
-- Cours / valeur comptable : 1.858345
+- Capitalisation : 157,197,600
+- PER (12 mois) : 21.148647
+- PER (prévu) : 17.919916
+- Cours / valeur comptable : 1.8291258
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.4%
 - ROE : 8.7%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
+- Roche Bobois SA (RBO) Publicly Disclosed Competitors ... - ADVFN : Roche Bobois SA (RBO) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/RBO/competitors)
 - Roche Bobois SA (RBO) Comparaison des Concurrents Déclarés ... : Roche Bobois SA (RBO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/roche-bobois-RBO/concurrents)
 - Quel est le concurrent de Roche Bobois ? la liste choc. : Mar 26, 2026 · Découvrez quel est le concurrent de Roche Bobois pour aménager votre intérieur. Comparez Ligne Roset, Minotti et Cassina pour votre salon. (https://www.lametallerie.net/concurrent-roche-bobois/)
 - Roche Bobois Competitors and Alternatives - Owler : Roche Bobois's top competitors include Maisons Du Monde, Mis En Demeure and Tediber. See the full list of Roche Bobois alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/roche-bobois/competitors)
-- Top Roche Bobois Competitors and Alternatives  Craft.co : Roche Bobois's main competitors include Corporate Interior Systems, McWaters, Arnold's Office Furniture and Collov. Compare Roche Bobois to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/roche-bobois/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Roche Bobois - Communiqué sur comptes, résultats : Jan 29, 2026 · Roche Bobois SA, la référence internationale de l'ameublement haut de gamme et du French Art de Vivre. (https://www.finance-roche-bobois.com/fr/informations-financieres/communique-sur-comptes-resultats.html)
 - Comptes et résultats Roche Bobois : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Roche Bobois : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/roche-bobois-FR0013344173-comptes.html)
-- Chiffres clés - Roche Bobois : Dec 31, 2025 · Roche Bobois SA, la référence internationale de l'ameublement haut de gamme et du French Art de Vivre. (https://www.finance-roche-bobois.com/fr/societe/chiffres-cles.html)
-- Roche Bobois S.A. 9M 2026 Earnings Release (FR) : Oct 22, 2026 · Au vu de la tendance d’activité, le Groupe confirme ses perspectives pour le second semestre, à savoir un chiffre d’affaires et un EBITDA à des niveaux proches de ceux du premier semestre (au 1 er semestre 2026, le chiffre d’affaires é (https://financialfilings.com/filings/roche-bobois-sa/earnings-release/2026/74540278/)
+- Roche Bobois - Communiqué sur comptes, résultats : Le chiffre d'affaires ressort à 86,5 M€, en repli de -7,3% à change courants par rapport au 3ème trimestre 2025, dans la tendance des trimestres précédents, dans un contexte économique toujours globalement incertain. (https://www.finance-roche-bobois.com/fr/informations-financieres/communique-sur-comptes-resultats?ID=ACTUS-0-100935)
+- Roche Bobois S.A. 2026 filings: annual reports & disclosures : All 196 regulatory filings released by Roche Bobois S.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/roche-bobois-sa/2026/)

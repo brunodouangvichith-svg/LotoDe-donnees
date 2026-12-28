@@ -1,6 +1,6 @@
 # Mersen S.A. (MRN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 7,575
 - Devise : EUR
-- Capitalisation : 989,460,544
-- PER (12 mois) : 65.741936
-- PER (prévu) : 11.685813
-- Cours / valeur comptable : 1.2256066
+- Capitalisation : 986,547,520
+- PER (12 mois) : 65.548386
+- PER (prévu) : 11.65141
+- Cours / valeur comptable : 1.2219983
 - Marge nette : 1.3%
 - Marge opérationnelle : 9.0%
 - ROE : 1.8%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-03-16
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Mersen (MRN) Comparaison des Concurrents Déclarés ... : Nov 7, 2026 · Mersen (MRN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/mersen-MRN/concurrents)
 - Les marques concurrente de MERSEN : Créée en 1891 (France), MERSEN fait partie du Top 50 Croissance Web Produits industriels, possède 33 marques sœurs et 1500 marques concurrentes. La marque MERSEN est détenue par Mersen, société cotée à Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-mersen-20892035700-fr0000039620/marques-concurrentes/)
+- Mersen (MRN) Comparaison des Concurrents Déclarés ... : Nov 7, 2026 · Mersen (MRN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/mersen-MRN/concurrents)
 - Chiffres Clés - Mersen : Télécharger le fichier Excel Documentation corporate Chiffres clés Mersen 2025 xlsx - 16.64 Ko  7 avril 2026 Mersen, l'énergie d'innover En savoir plus sur le Groupe (https://www.mersen.com/fr/investisseurs/chiffres-cles)
-- Marchés porteurs - Mersen : Avec plus de 50 sites industriels répartis dans 30 pays, le Groupe allie agilité locale près des clients et de leurs procédés innovants et puissance d’une organisation mondiale intégrée pour développer et industrialiser des solutions d’ingénierie sur (https://www.mersen.com/fr/groupe/marches-porteurs)
+- Mersen (MRN) Publicly Disclosed Competitors Comparison  ADVFN : Mersen (MRN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/MRN/competitors)
 
 ## Recherche web : résultats et perspectives
 
+- Publications - Mersen : Dec 14, 2026 · Mersen développe des solutions sur- mesure et fournit des produits clés à ses clients pour répondre aux nouveaux défis technologiques qui façonneront le monde de demain. (https://www.mersen.com/fr/groupe/publications/resultats)
 - Chiffres Clés - Mersen : Chiffres clés 2025 1186.00 Chiffre d'affaires en M€ 9.20 % marge opérationnelle courante 129.00 Investissements industriels en M€ 0.90 dividende par action en € (https://www.mersen.com/fr/investisseurs/chiffres-cles)
-- Publications - Mersen : Dec 14, 2026 · Mersen develops customized solutions and delivers key products to its clients in order to meet the new technological challenges shaping tomorrow’s world. (https://www.mersen.com/fr/groupe/publications/resultats)
-- Key Figures  Mersen : Mersen's key figures Mersen 2025 Key Figures xlsx - 16.64 KB  Apr. 7, 2026 (https://us.mersen.com/en/investors/key-figures)
 - Comptes et résultats Mersen : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Mersen : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/mersen-FR0000039620-comptes.html)
+- Key Figures  Mersen : Download the Excel file Corporate documents Mersen 2025 Key Figures xlsx - 16.64 KB  Apr. 7, 2026 Mersen, Energy to innovate Find out more about us (https://us.mersen.com/en/investors/key-figures)

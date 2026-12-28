@@ -1,6 +1,6 @@
 # Saint Jean Groupe Société anonyme (SABE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,22 +61,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Saint Jean Groupe (SABE) Peers & Similar Stocks Comparison ... : Saint Jean Groupe (SABE) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/SABE/peers-comparison)
 - Saint Jean Groupe: Actionnaires Dirigeants et Profil Société ... : Saint Jean Groupe est une société opérant dans le secteur agroalimentaire et détenant, à fin 2025, 100% de Saint Jean (production de ravioles, de quenelles, de pâtes fraiches et de produits ... (https://www.zonebourse.com/cours/action/SAINT-JEAN-GROUPE-5704/societe/)
-- Société SAINT JEAN GRP SABE Euronext Paris : Secteur d ... : Site Web https://www.saint-jean-groupe.fr Téléphone +33 (0)4 72 52 22 00 Effectif Nombre de titres 3 200 000 Capitalisation boursière 83,84 M EUR Marché Compartiment C Dernier coupon 0,10 ... (https://www.boursorama.com/cours/societe/profil/1rPSABE/)
 - Société SAINT JEAN GROUPE à DARDILLY (69570). Chiffre d ... : Nov 17, 2019 · Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entrepri (https://www.societe.com/societe/saint-jean-groupe-958505729.html)
+- Société SAINT JEAN GRP SABE Euronext Paris : Secteur d ... : Saint Jean Groupe est une société opérant dans le secteur agroalimentaire et détenant, à fin 2025, 100% de Saint Jean (production de ravioles, de quenelles, de pâtes fraiches et de produits... (https://www.boursorama.com/cours/societe/profil/1rPSABE/)
+- RAPPORT FINANCIER ANNUEL 2024 - saint-jean-groupe.fr : En décembre 2024, le Conseil d’Administration de SAINT JEAN GROUPE a décidé l’annulation de 5 774 actions propres détenues par la société pour un prix de 115 K€, ventilé en réduction de capital à hauteur de 6 K€ et en « Autres Réserves » pour 109 K€. (https://www.saint-jean-groupe.fr/sites/default/files/2025-06/Saint-jean-2024-04-04_1.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- rapport financier annuel 2025  SAINT JEAN GROUPE : Apr 7, 2026 · SAINT JEAN GROUPE S.A à Conseil d'Administration Capital de 3.200.000 euros - 958 505 729 RCS LYON Siège social - B.P. 101 - 59, chemin du Moulin Carron - 69570 DARDILLY Cedex tél : 04 72 52 22 00 - e-mail : sabeton@sabeton.fr Liens div (https://saint-jean-groupe.fr/information-reglementee/rapport-financier-annuel-2025)
-- Comptes et résultats Saint Jean Groupe : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Saint Jean Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/saint-jean-groupe-FR0000060121-comptes.html)
-- SAINT-JEAN GROUPE (EPA:SABE)  : Mar 31, 2026 · Saint Jean Groupe publie ses résultats annuels 2025 : chiffre d'affaires en hausse de 2,45%. Perspectives : nouveaux lancements de produits, développement des activités et plan de... (https://lesechos-comfi.lesechos.fr/press-release/saint-jean-groupe-epa-sabe-resultats-annuels-2025-GDglBoh2O7P)
+- Comptes et résultats Saint Jean Groupe : chiffre d'affaires ... : 14 hours ago · Retrouvez les comptes consolidés IFRS de Saint Jean Groupe : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/saint-jean-groupe-FR0000060121-comptes.html)
+- SAINT-JEAN GROUPE (EPA:SABE) : Mar 31, 2026 · Saint Jean Groupe publie ses résultats annuels 2025 : chiffre d'affaires en hausse de 2,45%. Perspectives : nouveaux lancements de produits, développement des activités et plan de... (https://lesechos-comfi.lesechos.fr/press-release/saint-jean-groupe-epa-sabe-resultats-annuels-2025-GDglBoh2O7P)
+- RAPPORT FINANCIER ANNUEL 2024 - saint-jean-groupe.fr : La présente annexe fait partie intégrante des comptes consolidés de l'exercice clos le 31 décembre 2024 de la société SAINT JEAN GROUPE, Société Anonyme immatriculée en France sous le numéro 958 505 729 RCS de Lyon et dont le siège social est à Dardi (https://www.saint-jean-groupe.fr/sites/default/files/2025-06/Saint-jean-2024-04-04_1.pdf)
 - COMPAGNIE AGRICOLE DE LA CRAU - saint-jean-groupe.fr : Le chiffre d’affaires consolidé annuel 2025 de SAINT JEAN GROUPE, principalement constitué du chiffre d’affaires de SAINT JEAN et de DEROUX FRERES, s’est élevé à 120,7 M€ contre 118,2 M€ en 2024, en progression de 2,12 %. (https://saint-jean-groupe.fr/sites/default/files/2026-02/CA+du+4ème+trimestre+2025+avec+photos.pdf)

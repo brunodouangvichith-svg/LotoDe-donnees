@@ -1,6 +1,6 @@
 # Green Oleo S.p.A. (GRN.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 89
 - Devise : EUR
-- Capitalisation : 18,976,200
-- PER (prévu) : 600.0
-- Cours / valeur comptable : 1.2096775
+- Capitalisation : 22,771,440
+- PER (prévu) : 720.0
+- Cours / valeur comptable : 1.451613
 - Marge nette : -3.5%
 - Marge opérationnelle : -2.4%
 - ROE : -16.1%

@@ -1,6 +1,6 @@
 # Permanent TSB Group Holdings plc (PTSB.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -59,14 +59,14 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Permanent TSB Group (PTSB) Competitors - MarketBeat : 2 days ago · Permanent TSB Group (LON:PTSB) and Cavendish Financial (LON:FCAP) are both small-cap finance companies, but which is the better investment? We will compare the two businesses based on the strength of their media sentiment, earnings, anal (https://www.marketbeat.com/stocks/LON/PTSB/competitors-and-alternatives/)
+- Permanent TSB Group (PTSB) Competitors - MarketBeat : 4 days ago · Is Permanent TSB Group (LON:PTSB) the best stock in the Banks industry? Compare PTSB to competitors like FCAP and MFX with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/PTSB/competitors-and-alternatives/)
 - Permanent TSB Group Holdings Plc (PTSB) Comparaison des ... : Sep 17, 2026 · Permanent TSB Group Holdings Plc (PTSB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/PTSB/concurrents)
-- Compare permanent tsb Group Holdings (PTSB) vs. CompetitorsPermanent TSB Group Holdings plc : Comparaison Sectorielle .. : Find permanent tsb Group Holdings Share competitors. Compare other Shares that are similar to PTSB in performance, different metrics, and ratios. Comparaison sectorielle Permanent TSB Group Holdings plc Banques commerciales (Services Financiers) - Pe (https://www.tipranks.com/stocks/gb:ptsb/similar-stocks)
 - Permanent TSB Group Holdings plc : Comparaison Sectorielle ... : Comparaison sectorielle Permanent TSB Group Holdings plc Banques commerciales (Services Financiers) - Performances sectorielles PTSB: (https://www.zonebourse.com/cours/action/PERMANENT-TSB-GROUP-HOLDI-1412385/secteur-consensus/)
+- Permanent TSB Group Holdings plc : Comparaison Sectorielle ... : Comparaison sectorielle Permanent TSB Group Holdings plc Banques commerciales (Services Financiers) - Performances sectorielles PTSB.LON (https://www.zonebourse.com/cours/action/PERMANENT-TSB-GROUP-HOLDI-22148931/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
 - 25 Permanent TSB Group Holdings plc : The Group has delivered a strong financial performance in 2025, with continued focus on strengthening the foundations of the Bank for future success. The balance sheet has grown over €1.5bn year-on-year, with continued excellent asset quality and an  (https://www.permanenttsbgroup.ie/~/media/Files/P/Ptsb-CORP/documents/result-centre/annual-interim/2025/ptsbgh-annual-report-2025.pdf)
-- PTSB.IE  Permanent TSB Group Holdings PLC Financial ...IR:PTSB Financials  Permanent TSB Group Holdings PLC ...Permanent : Permanent TSB Group Holdings PLC balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View PTSB.IE financial statements in full. Find the Permanent TSB financial statements for a comprehensive overview of the company’s (https://www.wsj.com/market-data/quotes/IE/XDUB/PTSB/financials)
+- PTSB.IE  Permanent TSB Group Holdings PLC Financial ...IR:PTSB Financials  Permanent TSB Group Holdings PLC ...PTSB.IE   : Permanent TSB Group Holdings PLC balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View PTSB.IE financial statements in full. Find the Permanent TSB financial statements for a comprehensive overview of the company’s (https://www.wsj.com/market-data/quotes/IE/XDUB/PTSB/financials)
 - IR:PTSB Financials  Permanent TSB Group Holdings PLC ... : Find the Permanent TSB financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including... (https://www.investing.com/equities/permanent-tsb-financial-summary)
-- Permanent TSB Group Holding Investor Relations — Annual ... : Dec 31, 2025 · Permanent TSB Group Holding investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/permanent-tsb-group-holding/)
+- PTSB.IE  Permanent TSB Group Holdings PLC Annual Income ...Annual Financial Report - (PTSB)  London Stock ExchangePerman : Permanent TSB Group Holdings PLC annual income statement. View PTSB.IE financial statements in full, including balance sheets and ratios. Mar 4, 2025 · Permanent TSB Group Holdings plc announces that the Company's 2024 Annual Report has been publishe (https://www.wsj.com/market-data/quotes/IE/PTSB/financials/annual/income-statement)

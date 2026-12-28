@@ -1,6 +1,6 @@
 # Touax SCA (ALTOU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 238
 - Devise : EUR
-- Capitalisation : 18,279,778
-- PER (prévu) : 2.2026615
-- Cours / valeur comptable : 0.2580518
+- Capitalisation : 18,349,550
+- PER (prévu) : 2.2110689
+- Cours / valeur comptable : 0.25903675
 - Marge nette : -2.9%
 - Marge opérationnelle : 6.4%
 - ROE : -4.2%
@@ -62,22 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
+- Touax (ALTOU) Publicly Disclosed Competitors Comparison  ADVFN : Touax (ALTOU) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALTOU/competitors)
 - Chiffres clés - Touax : Le Groupe TOUAX loue des actifs tangibles (wagons de fret, barges fluviales et conteneurs intermodaux) tous les jours dans le monde, pour son propre compte et pour le compte d’investisseurs. (https://www.touax.com/fr/investisseurs/chiffres-cles)
-- Action TOUAX SCA  Cours ALTOU Bourse Euronext Paris - ZonebourseTOUAX SCA: Actionnaires Dirigeants et Profil Société  AL : 2 days ago · TOUAX SCA: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action TOUAX SCA  ALTOU  FR0000033003  Euronext Paris Dec 9, 2026 · TOUAX SCA est spécialisé dans la locatio (https://www.zonebourse.com/cours/action/TOUAX-SCA-5013/)
-- TOUAX SCA: Actionnaires Dirigeants et Profil Société  ALTOU ... : Dec 9, 2026 · TOUAX SCA est spécialisé dans la location (53,6% du CA), la vente (37,5%) et la gestion (8,9%) de matériel de transport et de constructions modulaires. Le CA activité se répartit comme suit ... (https://www.zonebourse.com/cours/action/TOUAX-SCA-5013/societe/)
-- TOUAX SCA Stock (ALTOU) - Quote Euronext Paris- MarketScreenerTouax SCA - Rapports annuels - CompaniesMarketCap.comDocum : Jun 30, 2026 · TOUAX SCA specializes in the rental (53.6% of net sales), sale (37.5%) and management (8.9%) of transport equipment and modular constructions. Net sales break down by activity as follows: - rental, management and sale of maritime conta (https://www.marketscreener.com/quote/stock/TOUAX-SCA-5013/)
+- Action TOUAX SCA  Cours ALTOU Bourse Euronext Paris - ZonebourseTOUAX SCA Stock (ALTOU) - Quote Euronext Paris- MarketSc : 4 days ago · Le groupe propose également des prestations de transport et d'affrètement de marchandises ; - autres (8,3%). La répartition géographique du CA est la suivante : Europe (38%), Asie et Afrique... Jun 30, 2026 · Net sales are distributed ge (https://www.zonebourse.com/cours/action/TOUAX-SCA-5013/)
+- TOUAX SCA Stock (ALTOU) - Quote Euronext Paris- MarketScreenerDocuments  TouaxTouax (0IXN) Comparaison des Concurrents D : Jun 30, 2026 · Net sales are distributed geographically as follows: Europe (38%), Asia and Africa (14%), the Americas (2%) and other (46%). Sep 22, 2026 · Le Groupe TOUAX loue des actifs tangibles (wagons de fret, barges fluviales et conteneurs inter (https://www.marketscreener.com/quote/stock/TOUAX-SCA-5013/)
 
 ## Recherche web : résultats et perspectives
 
 - RÉSULTATS ANNUELS 2025 - Touax® : Hausse du chiffre d’affaires locatif en Amérique du Sud et du Nord (+0,5 m€), et hausse de l’activité d’affrètement sur le bassin du Rhin (+1,6 m€) sans impact sur la profitabilité opérationnelle compte tenu des dépenses opérationnelles concomitantes (https://www.touax.com/sites/default/files/document/20260318-+SFAF+FR+Résultats+annuels.pdf)
-- Touax résultats annuel 2025  Touax : Volume d’affaires de 156,1 M€, en baisse de 5,4 % EBITDA opérationnel : 52,7 M€ Résultat Net part du Groupe : 1,7 M€, contre 3,9 M€ en 2024 « Dans un contexte de tensions économiques et géopolitiques fortes en 2025, le Groupe TOUAX a confirmé la rési (https://www.touax.com/fr/actualites/touax-resultats-annuel-2025)
+- Chiffres clés - Touax : Avec plus de 1,2 Md€ sous gestion TOUAX est l’un des leaders européens de la location opérationnelle dans le transport durable. (https://www.touax.com/fr/investisseurs/chiffres-cles)
 - Touax : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Touax : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/touax-FR0000033003-comptes.html)
-- Touax Container Services (Puteaux) : chiffre d'affaires et bilans : Dec 9, 2026 · Touax Container Services (Puteaux) : société holding rentable (1,41 M€ de bénéfice en 2024). Bilans 2015-2024, statuts et actes. (https://www.lescomptes.com/entreprise/touax-container-services-434080990)
+- Société TOUAX SCA - SGTR - CITE - SGT - CMTE - TAF - SLM ... : TOUAX SCA - SGTR - CITE - SGT - CMTE - TAF - SLM TOUAGE INVESTISSEMENTS REUNIES à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/touax-sca-sgtr-cite-sgt-cmte-taf-slm-touage-investissements-reunies-305729352)

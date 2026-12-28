@@ -1,6 +1,6 @@
 # Odfjell SE (ODF.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 2,300
 - Devise : NOK
-- Capitalisation : 10,358,269,952
-- PER (12 mois) : 6.5139446
-- PER (prévu) : 7.8342776
-- Cours / valeur comptable : 1.059771
+- Capitalisation : 10,484,975,616
+- PER (12 mois) : 6.593625
+- PER (prévu) : 7.9301095
+- Cours / valeur comptable : 1.0727344
 - Marge nette : 13.7%
 - Marge opérationnelle : 17.7%
 - ROE : 16.4%
@@ -79,12 +79,9 @@ Prochaine publication de résultats : 2027-02-10
 
 - Odfjell SE (0J78) Comparaison des Concurrents Déclarés ... : Odfjell SE (0J78) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0J78/concurrents)
 - Odfjell SE : Comparaison sectorielle de la santé financière ... : Sep 18, 2026 · Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles O7F1:FRA (https://www.zonebourse.com/cours/action/ODFJELL-SE-3009993/secteur-finances/)
+- Odfjell SE Peers & Key Competitors - GlobalData : Discover information and data insights on Odfjell SE key competitors and market peers. (https://www.globaldata.com/company-profile/odfjell-se/competitors/)
 - Odfjell SE (0J77) Publicly Disclosed Competitors Comparison ... : Odfjell SE (0J77) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/london/0J77/competitors)
-- Odfjell SE : Comparaison sectorielle par Notation ... : Aug 25, 2026 · Comparaison sectorielle Odfjell SE Pétroliers (Energie) - Performances sectorielles ODFo: (https://www.zonebourse.com/cours/action/ODFJELL-SE-111962843/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- Annual report 2025  Odfjell : Jul 4, 2026 · Odfjell SE has today published its annual report for 2025. The report reflects the company's solid results and performance through a year marked by softer markets and geopolitical volatility. (https://www.odfjell.com/about/news/annual-report-2025)
-- Investors  Odfjell : Investor relations at Odfjell SE: latest results and webcasts, stock market notices, reports, share information, general meetings and bonds. (https://www.odfjell.com/investors/)
-- Annual report 2025 - annual2025.odfjell.com : In a year defined by global uncertainty, Odfjell maintained strong performance while continuing to deliver on our core purpose. Through our global operations, we provide safe and reliable transport and storage of chemicals essential to industries and (https://annual2025.odfjell.com/reports/annual-report-2025/)
-- Financial statements - annual2025.odfjell.com : Odfjell is still in the process of assessing the impact of IFRS 18 with respect to the structure of the Group's primary financial statements, statement of cash flows and additional disclosures of MPM. (https://annual2025.odfjell.com/reports/financial-statements)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

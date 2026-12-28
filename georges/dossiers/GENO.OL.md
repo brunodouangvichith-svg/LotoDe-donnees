@@ -1,6 +1,6 @@
 # General Oceans ASA (GENO.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 372
 - Devise : NOK
-- Capitalisation : 2,798,448,896
-- PER (12 mois) : 23.0
-- PER (prévu) : 13.442923
-- Cours / valeur comptable : 2.1999702
+- Capitalisation : 2,737,613,056
+- PER (12 mois) : 22.5
+- PER (prévu) : 13.150684
+- Cours / valeur comptable : 2.1521447
 - Marge nette : 8.6%
 - Marge opérationnelle : 10.1%
 - Dette / capitaux propres (%) : 8.853
@@ -70,13 +70,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - General Oceans ASA (FRA:T0Y) Competitors 2026 - GuruFocus : Compare General Oceans ASA (FRA:T0Y) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:T0Y/analysis)
+- Compare General Oceans ASA (GENO) vs. Competitors : Find General Oceans ASA Stock competitors. Compare other Stocks that are similar to GENO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:geno/similar-stocks)
 - General Oceans ASA (GENO) - List of Industry Peers ... : View the list of industry peers and competitors for General Oceans ASA (GENO). (https://fiscal.ai/company/OB-GENO/industry/)
-- General Oceans ASA (OSL:GENO) Stock Price, Chart & NewsGeneral Oceans ASA Lists on Oslo Stock ExchangeGeneral Oceans  Sh : 3 days ago · General Oceans ASA develops and manufactures oceanographic sensors, underwater vehicle systems, robotic manipulators, and software in Norway and Internationally. The company operates through two segments: Sensors and Robotics. Mar 26, 20 (https://stockanalysis.com/quote/osl/GENO/)
-- General Oceans ASA Lists on Oslo Stock Exchange : Mar 26, 2026 · Learn all about General Oceans ASA Listing on Oslo Stock Exchange with information for customers and investors. (https://www.generaloceans.com/news/general-oceans-asa-lists-on-oslo-stock-exchange)
+- General Oceans ASA : Performances sectorielles - Matériel ... : Comparaison sectorielle General Oceans ASA Matériel électronique de pointe (Technologie) - Performances sectorielles GENO: (https://www.zonebourse.com/cours/action/GENERAL-OCEANS-ASA-206490476/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Our Reports  General Oceans ASA Investor Relations : Find General Oceans ASA investor information including quarterly reports, annual reports and Norwegian Transparency Act. (https://www.generaloceans.com/our-reports)
-- General Oceans  Investor Relations  General Oceans ASA ...General Oceans ASA 2026 filings — annual reports ...GENERAL OC : Find General Oceans ASA investor information, reports, share details, governance updates and financial calendar resources. Aug 13, 2026 · All 33 regulatory filings released by General Oceans ASA in 2026: annual reports, quarterly results, ad-hoc disc (https://www.generaloceans.com/investor-relations)
-- General Oceans ASA 2026 filings — annual reports ... : Aug 13, 2026 · All 33 regulatory filings released by General Oceans ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/general-oceans-asa/2026/)
+- General Oceans  Investor Relations  General Oceans ASA ...General Oceans ASA 2026 filings: annual reports & disclosuresG : Find General Oceans ASA investor information, reports, share details, governance updates and financial calendar resources. Aug 13, 2026 · All 36 regulatory filings released by General Oceans ASA in 2026: annual reports, quarterly results, ad-hoc disc (https://www.generaloceans.com/investor-relations)
+- General Oceans ASA 2026 filings: annual reports & disclosures : Aug 13, 2026 · All 36 regulatory filings released by General Oceans ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/general-oceans-asa/2026/)
 - GENERAL OCEANS ASA - 927002264 - Finance Info : Detailed yearly finacials for GENERAL OCEANS ASA, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more. (https://yra.no/en/company/927002264/finances)

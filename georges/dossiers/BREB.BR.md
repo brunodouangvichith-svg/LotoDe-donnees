@@ -1,6 +1,6 @@
 # Brederode SA (BREB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Luxembourg
 - Effectif : 7
 - Devise : EUR
-- Capitalisation : 3,018,475,264
-- PER (12 mois) : 4.9188156
-- Cours / valeur comptable : 0.6660717
+- Capitalisation : 3,000,892,160
+- PER (12 mois) : 4.8901625
+- Cours / valeur comptable : 0.6621917
 - Marge nette : 106.5%
 - Marge opérationnelle : 106.5%
 - ROE : 14.5%
@@ -55,11 +55,14 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Brederode S.A. : Performances sectorielles - Gestion des ... : Principaux concurrents ... Gestion des placements et exploitants de fonds - Autres Bourse Actions (https://www.zonebourse.com/cours/action/BREDERODE-S-A-198992396/secteur/)
+- Brederode SA, BREB:BRU profile - FT.com - Financial Times : 4 days ago · Brederode SA (BREB:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BREB:BRU)
+- Brederode SA (BREB.BR) Stock Price, News, Quote & History ... : Find the latest Brederode SA (BREB.BR) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/BREB.BR/?fr=sycsrp_catchall)
+- Brederode (EBR:BREB) Stock Price, Chart & NewsLa Société - BrederodeInvestissements  BrederodeBrederode se profile en ch : 4 days ago · Get the latest Brederode SA (EBR:BREB) stock price quote with financials, statistics, dividends, charts, historical data and more. Son portefeuille est désormais constitué de deux secteurs opérationnels distincts et complémentaires: celu (https://stockanalysis.com/quote/ebr/BREB/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers - Brederode : Transparence sur la performance des investissements Rapports financiers 2025 Rapport annuel Etats Financiers – IFRS Comptes annuels comptes sociaux Luxembourg GAAP (https://brederode.eu/fr/rapports-financiers/)
 - Comptes et résultats Brederode : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Brederode : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/brederode-LU1068091351-comptes.html)
 - Relations investisseurs  Brederode : Brederode est une société internationale d’investissement en capital à risque dont les actions sont cotées sur les marchés règlementés d’Euronext Bruxelles et de la Bourse de Luxembourg. (https://brederode.eu/fr/relations-investisseurs/)
-- Brederode SA publie ses résultats annuels pour l'exercice ... : Mar 19, 2026 · Brederode SA a fait part de ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 88,78... (https://www.zonebourse.com/actualite-bourse/brederode-sa-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5edfd88ef02d)
+- Brederode Annual Report 2025 (HTML) - financialfilings.com : Apr 9, 2026 · Brederode (BREL · LU1068091351) Annual Report 2025 (HTML), published April 9, 2026. "Brederode-Rapport-2025-EN" (https://financialfilings.com/filings/brederode/annual-report/2026/33913789/)

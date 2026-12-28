@@ -1,6 +1,6 @@
 # Ocean Sun AS (OSUN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 11
 - Devise : NOK
-- Capitalisation : 47,469,744
-- PER (prévu) : 10.559999
-- Cours / valeur comptable : 1.5348836
+- Capitalisation : 44,053,360
+- PER (prévu) : 9.8
+- Cours / valeur comptable : 1.4244186
 - Marge nette : 0.0%
 - Marge opérationnelle : -987.2%
 - ROE : -94.6%
@@ -67,8 +67,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ocean Sun : Performances sectorielles - Services d ... : Comparaison sectorielle Ocean Sun Services d'électricité solaire (Services aux collectivités) - Performances sectorielles OSUN: (https://www.zonebourse.com/cours/action/OCEAN-SUN-114228933/secteur/)
+- Compare Ocean Sun AS (OSUN) vs. Competitors - TipRanks : Find Ocean Sun AS Stock competitors. Compare other Stocks that are similar to OSUN in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:osun/similar-stocks)
+- Ocean Sun : Performances sectorielles - Services d ... : Comparaison sectorielle Ocean Sun Services d'électricité solaire (Services aux collectivités) - Performances sectorielles OW7:FRA (https://www.zonebourse.com/cours/action/OCEAN-SUN-122751336/secteur/)
+- Ocean Sun - A bold solution to our global energy needs : From Norway's coastal waters to islands in the Maldives and Philippine reservoirs, Ocean Sun technology operates across diverse marine environments on multiple continents. (https://oceansun.no/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ocean Sun (OSUN) Annual Reports & Filings  FinancialFilings : Ocean Sun annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/ocean-sun/)
+- Ocean Sun AS (OSL:OSUN) Financials Overview - Stock Analysis : 5 days ago · Financials overview for Ocean Sun AS (OSL:OSUN) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/OSUN/financials/)
+- OL:OSUN Financials  Ocean Sun As - Investing.com : Find the Ocean Sun financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports, including the... (https://www.investing.com/equities/ocean-sun-as-financial-summary)
+- Ocean Sun AS publie ses résultats financiers pour l'exercice ... : Feb 5, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 2,19 millions de NOK, contre 7,21 millions de NOK un an plus tôt. (https://www.zonebourse.com/actualite-bourse/ocean-sun-as-publie-ses-resultats-financiers-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ad8db81f32c)

@@ -1,6 +1,6 @@
 # Lottomatica Group S.p.A. (LTMC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,236
 - Devise : EUR
-- Capitalisation : 6,743,181,824
-- PER (12 mois) : 31.000002
-- PER (prévu) : 13.308629
-- Cours / valeur comptable : 37.756413
+- Capitalisation : 6,786,685,952
+- PER (12 mois) : 31.199999
+- PER (prévu) : 13.355201
+- Cours / valeur comptable : 38.0
 - Marge nette : 10.0%
 - Marge opérationnelle : 22.2%
 - ROE : 64.0%
@@ -70,19 +70,22 @@ Prochaine publication de résultats : 2027-03-02
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-17 · Investing.com · Citi names top European gaming and internet stock picks for 2027
 - 2026-12-08 · Simply Wall St. · Lottomatica Group (BIT:LTMC) Stock Could Be 19% Overvalued On Cash Flow
 - 2026-11-10 · Simply Wall St. · Lottomatica Group (BIT:LTMC) Stock Looks Overvalued Against Its Cash Flow Outlook
 - 2026-10-25 · Simply Wall St. · Lottomatica Group (BIT:LTMC) Stock Seems Reasonable Following Its 201% Three Year Run
 - 2026-09-02 · Moby · Lottomatica Goes All-In on Spanish Rival Cirsa
-- 2026-07-28 · GuruFocus.com · Lottomatica Group SpA (LOTMY) (H1 2026) Earnings Call Highlights: Strong Online Growth and ...
 
 ## Recherche web : secteur et parts de marché
 
 - Lottomatica Group SpA (LTMC) Publicly Disclosed ... - ADVFN : Lottomatica Group SpA (LTMC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/LTMC/competitors)
-- Lottomatica Group S.p.A. : Comparaison Sectorielle (Casinos ... : Comparaison sectorielle Lottomatica Group S.p.A. Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles LOTMY: (https://www.zonebourse.com/cours/action/LOTTOMATICA-GROUP-S-P-A-177565459/secteur-consensus/)
+- Lottomatica Group S.p.A. (LTMGF) Stock Competitors & Similar ...Lottomatica Group S.p.A. Competitors  Companies like ... : Lottomatica Group S.p.A. (LTMGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. View Lottomatica Group S.p.A.'s top competitors like Codere Colombia S.A., EVO (https://seekingalpha.com/symbol/LTMGF/peers/comparison)
 - Lottomatica Group S.p.A. Competitors  Companies like ... : View Lottomatica Group S.p.A.'s top competitors like Codere Colombia S.A., EVOLUTION GAMING LIMITED, and Holdings Public Limited Company. (https://rocketreach.co/lottomatica-group-spa-competitors_b4464b5bfaeac392)
-- Lottomatica Group S.p.A. (LTMGF) Stock Competitors & Similar ...Lottomatica Group owns 5 brands: full list & ownership t : Lottomatica Group S.p.A. (LTMGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends ... 1 day ago · Lottomatica Group (Italy) owns 5 consumer brands across 1 category. Full (https://seekingalpha.com/symbol/LTMGF/peers/comparison)
+- Lottomatica Group S.p.A. : Comparaison Sectorielle (Casinos ... : Comparaison sectorielle Lottomatica Group S.p.A. Casinos et centres de jeux (Consommation cyclique) - Performances sectorielles LOTMY: (https://www.zonebourse.com/cours/action/LOTTOMATICA-GROUP-S-P-A-177565459/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Documents and results  Lottomatica Group : May 6, 2026 · Headquarters ... VAT Group 15432831004 Tax Identification Number 11008400969 Contacts +39 06 89 86 51 +39 06 89 86 559 info@lottomatica.com Follow us on Useful links All rights reserved © 2009 - 2025 (https://lottomaticagroup.com/en-us/home/investors/documenti-e-risultati)
+- Lottomatica Group SpA, LTMC:MIL profile - FT.com : 5 days ago · Lottomatica Group SpA (LTMC:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=LTMC:MIL)
+- Lottomatica Group : résultats, chiffre d'affaires et PER : Consultez les données financières de Lottomatica Group (BIT LTMC, IT0005541336) : chiffre d'affaires, résultat net, marge, PER, PEG et autres indicateurs financiers. (https://rendementbourse.com/ltmc-lottomatica-group/finances)
+- Lottomatica Group SpA 2025 Annual Report with Sustainability ... : Jan 1, 2025 · Download Lottomatica Group SpA's 2025 Annual Report with Sustainability Disclosures PDF with structured document metadata from SustainabilityReports.com. (https://www.sustainabilityreports.com/lottomatica/2025/annual-report)

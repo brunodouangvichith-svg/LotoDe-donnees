@@ -1,6 +1,6 @@
 # Fugro N.V. (FUR.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 10,000
 - Devise : EUR
-- Capitalisation : 945,228,672
-- PER (prévu) : 11.472973
-- Cours / valeur comptable : 0.7426522
+- Capitalisation : 954,692,096
+- PER (prévu) : 11.587837
+- Cours / valeur comptable : 0.75008744
 - Marge nette : -3.4%
 - Marge opérationnelle : 4.4%
 - ROE : -5.0%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Fugro NV (FUR) Publicly Disclosed Competitors Comparison  ADVFN : Fugro NV (FUR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/FUR/competitors)
+- Fugro NV (FUR) Comparaison des Concurrents Déclarés ... : Fugro NV (FUR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fugro-nv-FUR/concurrents)
 - Analyse & Aperçu des parts de marché de Fugro  Similarweb : Voir les performances de Fugro en décembre 2025, analyser l'état des actions et la situation financière de Fugro, découvrir les principaux concurrents de Fugro, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fugro.com/)
-- Fugro N.V. (FUGRF) Stock Competitors & Similar Stocks ...Top Fugro Alternatives, Competitors - CB InsightsFugro NV (FUR) : Fugro N.V. (FUGRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. See how Fugro compares to similar products. Fugro 's top competitors include Esper, Earth Ma (https://seekingalpha.com/symbol/FUGRF/peers/comparison)
-- Top Fugro Alternatives, Competitors - CB Insights : See how Fugro compares to similar products. Fugro 's top competitors include Esper, Earth Mapping International, and dss+. Esper specializes in hyperspectral satellite imaging for environmental data analysis across various sectors. The company offers (https://www.cbinsights.com/company/fugro/alternatives-competitors)
+- Fugro NV (FUR) Publicly Disclosed Competitors Comparison  ADVFN : Fugro NV (FUR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/FUR/competitors)
+- Fugro N.V. (FUGRF) Stock Competitors & Similar Stocks ...Top Fugro Alternatives, Competitors - CB InsightsTop Fugro Comp : Fugro N.V. (FUGRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. See how Fugro compares to similar products. Fugro 's top competitors include Esper, Earth Ma (https://seekingalpha.com/symbol/FUGRF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Annual reports  Fugro : View our annual report online or download a PDF: For earlier versions, please check our Publications centre. Fugro faced a tough 2025 as energy markets shifted, but strategic adjustments and right‑sizing leave the company leaner and better positioned (https://www.fugro.com/investors/results-and-publications/annual-reports)
 - Results and publications - Fugro : Employing approximately 11,000 people in 52 countries, Fugro serves clients in the energy, infrastructure and water industries, both offshore and onshore. In 2024, revenue amounted to EUR 2.3 billion. Fugro is listed on Euronext Amsterdam. For Fugro, (https://www.fugro.com/investors/results-and-publications)
+- Annual reports  Fugro : View our annual report online or download a PDF: For earlier versions, please check our Publications centre. Fugro faced a tough 2025 as energy markets shifted, but strategic adjustments and right‑sizing leave the company leaner and better positioned (https://www.fugro.com/investors/results-and-publications/annual-reports)
 - Fugro : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Fugro : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fugro-NL00150003E1-comptes.html)
-- Financial statements 2025 - annualreport.fugro.com : Fugro primarily generates revenue from services by acquiring bespoke geo-data and providing analysis and map, model and monitor solutions. The Group’s services are typically sold in a bundled package of services. (https://annualreport.fugro.com/wp-content/uploads/2026/03/Fugro-Financial-statements-2025.pdf)
+- Fugro Annual Report : For Fugro, 2025 proved to be a challenging year. Rapidly changing energy markets – especially the headwinds facing offshore wind projects in several countries. (https://annualreport.fugro.com/)

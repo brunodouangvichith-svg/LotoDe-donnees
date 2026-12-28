@@ -1,6 +1,6 @@
 # Biosynex SA (ALBIO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 372
 - Devise : EUR
-- Capitalisation : 15,114,168
-- PER (prévu) : 1.7826086
-- Cours / valeur comptable : 0.49131215
+- Capitalisation : 14,561,211
+- PER (prévu) : 1.7173914
+- Cours / valeur comptable : 0.47333732
 - Marge nette : -15.3%
 - Marge opérationnelle : 13.2%
 - ROE : -34.7%
@@ -66,10 +66,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Action Biosynex - Guide bourse complet : …le même secteur d'activté sont : Acep france, Amplitude surgical, Audika, Bourgeois, Carmat, Crossject, Essilorluxottica, Eurocrystal… 
-- BIOSYNEX : marchés publics remportés : July 8, 2026 - Secteurs d'activité: Équipements et fournitures médicaux 39 marchés4,9 M€ · Équipements de laboratoire, optique 2 marchés322 k€ 
-- Biosynex Sa in the Point Of Care Diagnostics Market:Company Profile & Analysis : November 23, 2026 - BIOSYNEX SA is a global market leader and is profiled in every regional and country cutout of the Point of Care Diagnostics… 
-- EuroLand Finance Expert en Valeurs Moyennes Biosynex Équipements médicaux : Biosynex rencontre principalement l’acteur belge Zentech. Cet acteur 
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 

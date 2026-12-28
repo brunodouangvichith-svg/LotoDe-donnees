@@ -1,6 +1,6 @@
 # Renault SA (RNO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 100,000
 - Devise : EUR
-- Capitalisation : 8,449,703,936
-- PER (12 mois) : 8.929664
-- PER (prévu) : 4.74143
-- Cours / valeur comptable : 0.4118709
+- Capitalisation : 8,359,997,440
+- PER (12 mois) : 8.834863
+- PER (prévu) : 4.6910925
+- Cours / valeur comptable : 0.40749827
 - Marge nette : 1.6%
 - Marge opérationnelle : 5.8%
 - ROE : 5.0%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Analyse & Aperçu des parts de marché de Renault Group ... : Voir les performances de Renault Group en novembre 2026, analyser l'état des actions et la situation financière de Renault Group, découvrir les principaux concurrents de Renault Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/renault.sa/)
+- Renault : analyse du groupe et chiffres clés - Xerfi : Jun 15, 2026 · Son activité est organisée autour de 4 marques globales : Renault (marque française historique), Dacia (marque roumaine), Alpine (marque française sportive) et Mobilize, dédiée aux services de mobilité. Les marques du groupe ont représ (https://www.xerfi.com/presentationetude/renault-etude-groupe_ent08)
+- Renault SA (RNO) Comparaison des Concurrents Déclarés ... : Renault SA (RNO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/renault-RNO/concurrents)
+- Top Renault Competitors and Alternatives  Craft.co : Renault's main competitors include Stellantis, Volkswagen Group, Audi and Chesa. Compare Renault to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/renault/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats Financiers 2025 - Renault Group : Mar 10, 2026 · Résultats Financiers 2025 Résultats Financiers 2025 - 19 février 2026 Conférence Regarder Communiqué de presse (https://www.renaultgroup.com/popin/resultats-financiers-2025/)
 - Renault affiche une marge opérationnelle de 6,3 % en 2025 ... : Feb 19, 2026 · Renault Group a publié ses résultats annuels 2025 marqués par une croissance du chiffre d'affaires à 57,9 milliards d'euros et une solide marge opérationnelle. Le groupe a également relevé ses perspectives pour 2026 et confirmé sa poli (https://www.ideal-investisseur.fr/actions-b/renault-affiche-une-marge-oprationnelle-de-63-en-2025-malgr-limpact-nissan/14111.html)
 - Comptes et résultats Renault : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Renault : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/renault-FR0000131906-comptes.html)
+- Résultats Financiers 2025 - Renault Group : Mar 10, 2026 · Résultats Financiers 2025 Résultats Financiers 2025 - 19 février 2026 Conférence Regarder Communiqué de presse (https://www.renaultgroup.com/popin/resultats-financiers-2025/)
 - Résultats, rapports et infos investisseurs - Renault Group : Consultez les derniers résultats financiers de Renault Group, nos rapports annuels, publications officielles et toutes les infos utiles pour les investisseurs. (https://www.renaultgroup.com/finance/)

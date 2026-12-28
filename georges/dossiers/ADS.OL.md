@@ -1,6 +1,6 @@
 # ADS Maritime Holding Plc (ADS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -70,7 +70,7 @@ Ratios calculés :
 
 - ADS Maritime Holding (OB:ADS) - Stock Analysis - Simply Wall St : December 5, 2025 - Research ADS Maritime Holding's (OB:ADS) fundamentals, past performance, valuation, dividends and more. 
 - ADS Maritime Holding (OB:ADS) Stock Valuation, Peer Comparison & Price Targets - Simply Wall St : Research ADS Maritime Holding's (OB:ADS) stock key valuation metrics while comparing it with its industry peers & market side by side. 
-- ADS Maritime Holding Plc: Shareholders Board Members Managers and Company Profile  CY0108052115  MarketScreener : Ads Maritime Holding Plc is a Norway-based shipping investment company. The Companyâ€™s business is investments in shipping. 
+- ADS Maritime Holding Plc: Shareholders Board Members Managers and Company Profile  CY0108052115  MarketScreener : Ads Maritime Holding Plc is a Norway-based shipping investment company. 
 - ADS Maritime Holding Plc Délits d'initiés et structure de l'actionnariat - Simply Wall St : Découvrez les dernières transactions d'initiés pour ADS Maritime Holding Plc (ADS). 
 
 ## Recherche web : résultats et perspectives

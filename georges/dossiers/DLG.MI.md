@@ -1,6 +1,6 @@
 # De'Longhi S.p.A. (DLG.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 10,000
 - Devise : EUR
-- Capitalisation : 7,157,142,528
-- PER (12 mois) : 20.413504
-- PER (prévu) : 16.8187
-- Cours / valeur comptable : 3.3998597
+- Capitalisation : 7,154,183,680
+- PER (12 mois) : 20.405064
+- PER (prévu) : 16.811749
+- Cours / valeur comptable : 3.3984542
 - Marge nette : 9.0%
 - Marge opérationnelle : 13.4%
 - ROE : 18.2%
@@ -70,19 +70,22 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de De'Longhi  Similarweb : Voir les performances de De'Longhi en avril 2026, analyser l'état des actions et la situation financière de De'Longhi, découvrir les principaux concurrents de De'Longhi, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/delonghi.ua/)
 - Analyse & Aperçu des parts de marché de De'Longhi  Similarweb : Voir les performances de De'Longhi en octobre 2026, analyser l'état des actions et la situation financière de De'Longhi, découvrir les principaux concurrents de De'Longhi, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/delonghi.com/)
+- De'Longhi SpA Peers & Key Competitors - GlobalData : Discover information and data insights on De'Longhi SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/de-longhi-spa/competitors/)
 - Top De'Longhi Competitors and Alternatives  Craft.co : De'Longhi's main competitors include Tennant Company, Eugster / Frismag, Philips and Metall Zug. Compare De'Longhi to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/de-longhi/competitors)
-- De'Longhi SpA Peers & Key Competitors - GlobalData : De'Longhi SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/de-longhi-spa/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Results  De' Longhi Group - Corporate Website : De' Longhi Group - 9M & Q3 2026 Results.pdf3.92 MB delonghi Q3 26.mp312.29 MB De' Longhi Group - Q2 2026 Results.pdf2.35 MB delonghi Q2 2026_0.mp313.05 MB (https://www.delonghigroup.com/en/investor/results)
+- ANNUAL REPORT 2025 - delonghigroup.com : In 2025 the De’Longhi Group recorded positive results in terms of revenues, margins and cash generation which made it pos-sible to further strengthen the Group’s financial position. (https://www.delonghigroup.com/sites/default/files/2026-04/Financial+Annual+Report+2025_coutesy+copy_0_0.pdf)
+- De'Longhi S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 13, 2026 · Sur l'année, la société a enregistré un chiffre d'affaires de 3 801,5 millions d'euros, contre 3 497,6 millions d'euros l'année précédente. (https://www.zonebourse.com/actualite-bourse/de-longhi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fd3d188f12d)
+- De Longhi France : chiffre d'affaires, santé financière, bilans : En bref Une entreprise de commerce de gros de 196 M€ de chiffre d'affaires, rentable (3 % de marge nette) et aux ventes stables (+0,6 %), mais dont la trésorerie fond. Filiale probable. (https://www.lescomptes.com/entreprise/de-longhi-france-379959174)

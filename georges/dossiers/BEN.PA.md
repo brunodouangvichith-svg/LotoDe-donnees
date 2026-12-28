@@ -1,6 +1,6 @@
 # Bénéteau S.A. (BEN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 6,200
 - Devise : EUR
-- Capitalisation : 409,042,816
-- PER (prévu) : 23.14548
-- Cours / valeur comptable : 0.6088883
+- Capitalisation : 405,908,384
+- PER (prévu) : 22.968119
+- Cours / valeur comptable : 0.60422254
 - Marge nette : -4.4%
 - Marge opérationnelle : -0.0%
 - ROE : -7.5%
@@ -64,17 +64,17 @@ Prochaine publication de résultats : 2027-03-24
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Beneteau (BEN) Comparaison des Concurrents Déclarés ... : Beneteau (BEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/beneteau-BEN/concurrents)
 - Bénéteau S.A (BTEAF) Analyse des actions : Secteur ... : Analysez et comparez les actions Bénéteau S.A (BTEAF) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/OTC/BTEAF/industry-analysis)
-- Bénéteau S.A. (BTEAF) Stock Competitors & Similar Stocks ...Chiffres clés de Groupe BeneteauSociété BENETEAU : Chiffre d : Bénéteau S.A. (BTEAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Fort d’un réseau de plus de 1200 concessionnaires, l'activité commerciale de la division  (https://seekingalpha.com/symbol/BTEAF/peers/comparison)
+- Bénéteau : Performances sectorielles - Voiliers et bateaux à ... : Comparaison sectorielle Bénéteau Voiliers et bateaux à moteur (Consommation cyclique) - Performances sectorielles BEN:EPA (https://www.zonebourse.com/cours/action/BENETEAU-4622/secteur/)
 - Les concurrents Beneteau et Fountaine Pajot s’allient pour ... : Apr 22, 2026 · Plutôt que de développer chacun leur propre socle technologique, les deux groupes ont choisi de coconstruire une plateforme commune, ouverte à l’ensemble de l’industrie nautique. (https://www.lejournaldesentreprises.com/article/les-concurrents-beneteau-et-fountaine-pajot-sallient-pour-electrifier-le-marche-de-la-plaisance-la-2141589)
 
 ## Recherche web : résultats et perspectives
@@ -82,4 +82,4 @@ Prochaine publication de résultats : 2027-03-24
 - Résultats financiers - Groupe Beneteau : Sep 28, 2022 · Découvrez les résultats financiers du Groupe Beneteau, leader mondial de la plaisance avec 849 millions d'euros de chiffre d'affaires en 2025. Notre page présente les chiffres clés, marges opérationnelles et performance par division (B (https://presse.beneteau-group.com/resultats-financiers.html)
 - Rapports annuels Beneteau  Activité et résultats financiers : Consultez et téléchargez tous les rapports annuels du Groupe Beneteau : résultats financiers, engagements RSE et faits marquants. (https://www.beneteau-group.com/rapports-annuels/)
 - Chiffres clés de Groupe Beneteau : Résultats et chiffres clés Détenu à 54% par la holding familiale BERI 21, le Groupe Beneteau est un acteur mondial de la construction nautique. Il opère 16 sites de production dans le monde et est présent dans plus de 1200 points de vente via ses rés (https://finances.beneteau-group.com/chiffres-cles)
-- Financial Results – Groupe Beneteau : Apr 29, 2020 · With an international industrial presence spanning 15 production sites and a worldwide commercial network, the Group generated revenue of €849 million in 2025 and has a workforce of more than 6200 employees mainly in France, Poland, It (https://press.beneteau-group.com/financial-results.html)
+- Comptes et résultats Beneteau : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Beneteau : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/beneteau-FR0000035164-comptes.html)

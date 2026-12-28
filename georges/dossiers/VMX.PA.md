@@ -1,6 +1,6 @@
 # Verimatrix SA (VMX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 211
 - Devise : EUR
-- Capitalisation : 26,536,432
-- PER (prévu) : -17.075983
-- Cours / valeur comptable : 0.9305713
+- Capitalisation : 26,441,216
+- PER (prévu) : -17.019814
+- Cours / valeur comptable : 0.92751026
 - Marge nette : -37.9%
 - Marge opérationnelle : -12.1%
 - ROE : -39.8%
@@ -68,10 +68,10 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Recherche web : secteur et parts de marché
 
-- Verimatrix (VMX) Publicly Disclosed Competitors Comparison ... : Verimatrix (VMX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/VMX/competitors)
 - Verimatrix (VMX) Comparaison des Concurrents Déclarés ... : Verimatrix (VMX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/verimatrix-VMX/concurrents)
-- Verimatrix SA, VMX:PAR profile - FT.com - Financial Times : 2 days ago · Verimatrix SA (VMX:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VMX:PAR)
+- Verimatrix SA, VMX:PAR profile - FT.com - Financial Times : 4 days ago · Verimatrix SA (VMX:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=VMX:PAR)
 - Page d'accueil  Verimatrix Investisseurs : Consultez, rassemblez et téléchargez toutes les informations nécessaires en tant qu'investisseur de Verimatrix et abonnez-vous pour recevoir nos derniers communiqués de presse ! (https://investors.verimatrix.com/fr/)
+- Verimatrix (FR0010291245) : cours, analyse, consensus des ... : 15 hours ago · Action Verimatrix (FR0010291245) Cotation en continu Secteur : Logiciels d'entreprise – Indices : CAC ALL-TRADABLE, CAC ALL SHARES Cette page centralise les principales données de marché et financières de Verimatrix : le cours de Bours (https://www.ideal-investisseur.fr/actions/verimatrix-FR0010291245.html)
 
 ## Recherche web : résultats et perspectives
 

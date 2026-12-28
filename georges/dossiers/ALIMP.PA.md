@@ -1,6 +1,6 @@
 # Implanet S.A. (ALIMP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 49
 - Devise : EUR
-- Capitalisation : 18,984,104
-- Cours / valeur comptable : -11.0
+- Capitalisation : 17,891,080
+- Cours / valeur comptable : -10.366667
 - Marge nette : -32.1%
 - Marge opérationnelle : -28.6%
 - Liquidité générale : 0.676
@@ -63,14 +63,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Implanet (ALIMP) Publicly Disclosed Competitors Comparison ... : Implanet (ALIMP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ALIMP/competitors)
 - Implanet (ALIMP) Comparaison des Concurrents Déclarés ... : Implanet (ALIMP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/implanet-ALIMP/concurrents)
+- Implanet SA : Performances sectorielles - Instruments et ... : Comparaison sectorielle Implanet SA Instruments et implants médicaux (Santé) - Performances sectorielles ALIMP:EPA (https://www.zonebourse.com/cours/action/IMPLANET-SA-36846973/secteur/)
+- IMPLANET Cours Action ALIMP, Cotation Bourse ... - Boursorama : Le cours de l'action IMPLANET ALIMP en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALIMP/)
 - Implanet SA: Shareholders Board Members Managers and Company ... : Apr 5, 2011 · Implanet SA designs, produces, and sells medical implants and devices used in orthopedic surgery. The group's products include spinal bracing systems, intersomatic cages, pins, suture threads, screws, anchors, etc. Net sales break down  (https://www.marketscreener.com/quote/stock/IMPLANET-SA-36846973/company/)
-- Implanet S.A. (IMPZY) Stock Competitors & Similar Stocks ...Implanet : secteur d’activité, comparables et performances . : Implanet S.A. (IMPZY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de (https://seekingalpha.com/symbol/IMPZY/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Implanet : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Implanet : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/implanet-FR0013470168-comptes.html)
 - Implanet SA 2025 filings — annual reports & disclosures : All 32 regulatory filings released by Implanet SA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/implanet-sa/2025/)
 - IMPLANET met à disposition son rapport financier annuel 2025 : Mar 27, 2026 · IMPLANET a conclu en 2022 un partenariat commercial, technologique et financier avec SANYOU MEDICAL, deuxième fabricant chinois de dispositifs médicaux. IMPLANET emploie 46 collaborateurs et a... (https://www.businesswire.com/news/home/20260327388005/fr)
-- IMPLANET met à disposition son rapport financier annuel 2025 ... : IMPLANET met à disposition son rapport financier annuel 2025. 2026. 27 mars 2026. Previous. Next. © Implanet 2013 - Tous droits réservés. Mentions légales. Politique de protection des données personnelles. bottom of page. (https://www.implanet-invest.fr/news/implanet-met-à-disposition-son-rapport-financier-annuel-2025)
+- Implanet : le chiffre d'affaires dépasse 10 M€ sur 9 mois : Oct 13, 2026 · (Boursier.com) — Implanet a réalisé un chiffre d'affaires de 10,57 M€ sur les neuf premiers mois de l'exercice 2026, en croissance de +21% sur un an dont +18% au troisième trimestre. (https://www.boursier.com/actions/actualites/news/implanet-le-chiffre-d-affaires-depasse-10-m-sur-9-mois-995832.html)

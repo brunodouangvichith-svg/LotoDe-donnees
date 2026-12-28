@@ -1,6 +1,6 @@
 # Waga Energy SA (WAGA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 326
 - Devise : EUR
-- Capitalisation : 577,613,056
-- PER (prévu) : -24.827587
-- Cours / valeur comptable : 5.564142
+- Capitalisation : 578,950,144
+- PER (prévu) : -24.885057
+- Cours / valeur comptable : 5.577022
 - Marge nette : -47.9%
 - Marge opérationnelle : -12.6%
 - ROE : -27.8%
@@ -65,11 +65,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
 - Comptes et résultats Waga Energy : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Waga Energy : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/waga-energy-FR0012532810-comptes.html)
 - Société WAGA ENERGY : Chiffre d'affaires, statuts, extrait d ... : WAGA ENERGY à EYBENS (38320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/waga-energy-809233471)
 - ave un hiffre d’affaires en hausse de +22 % sur un an et un ... : Waga Energy a maintenu un haut niveau de performance au S1 2026, atteignant une disponibilité moyenne de 94 % pour les unités en exploitation depuis plus de 12 mois. (https://waga-energy.com/wp-content/uploads/2026-09-29_CP-HY2026-Results-FR.pdf)
-- Waga Energy passe en EBITDA positif sur 2025 : Waga Energy (EPA : WAGA), leader de la production de biométhane à partir du gaz des sites de stockage des déchets, publie les résultats de son exercice clos le 31 décembre 2025. (https://waga-energy.com/wp-content/uploads/2026-04-15_CP-Resultats-2025-2-1.pdf)
+- RAPPORT FINANCIER SEMESTRIEL 2026 - waga-energy.com : Le chiffre d'affaires du Groupe devrait poursuivre sa croissance au deuxième semestre sous l'effet de l'augmentation du parc d'unités en exploitation aux États-Unis. (https://waga-energy.com/wp-content/uploads/WAGA-Rapport-financier-semestriel-2026-DEF.pdf)

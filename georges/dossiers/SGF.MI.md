@@ -1,6 +1,6 @@
 # Sogefi S.p.A. (SGF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 3,055
 - Devise : EUR
-- Capitalisation : 277,916,512
-- PER (12 mois) : 33.285713
-- PER (prévu) : 8.81674
-- Cours / valeur comptable : 0.86681545
+- Capitalisation : 276,127,360
+- PER (12 mois) : 33.07143
+- PER (prévu) : 8.76562
+- Cours / valeur comptable : 0.86123514
 - Marge nette : 1.6%
 - Marge opérationnelle : 6.4%
 - ROE : 4.2%
@@ -68,22 +68,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse & Aperçu des parts de marché de Sogefi Group  Similarweb : Voir les performances de Sogefi Group en avril 2026, analyser l'état des actions et la situation financière de Sogefi Group, découvrir les principaux concurrents de Sogefi Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/sogefigroup.com/)
 - Sogefi SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Sogefi SpA key competitors and market peers. (https://www.globaldata.com/company-profile/sogefi-spa/competitors/)
-- Concurrents de SOGEFI - FranceEnvironnement : Concurrents potentiels de SOGEFI Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à SOGEFI. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/sogefi-400034080/concurrents)
 - Top Sogefi Competitors and Alternatives  Craft.co : Sogefi's main competitors include Comer Industries, Roechling Automotive, Hirschmann Automotive and UGN. Compare Sogefi to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/sogefi/competitors)
+- Concurrents de SOGEFI - FranceEnvironnement : Concurrents potentiels de SOGEFI Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à SOGEFI. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.franceenvironnement.com/entreprise/sogefi-400034080/concurrents)
+- Analyse & Aperçu des parts de marché de Sogefi Group  Similarweb : Voir les performances de Sogefi Group en avril 2026, analyser l'état des actions et la situation financière de Sogefi Group, découvrir les principaux concurrents de Sogefi Group, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/sogefigroup.com/)
 
 ## Recherche web : résultats et perspectives
 
 - Société SOGEFI S.P.A. : Chiffre d'affaires, statuts, extrait ... : Oct 4, 2026 · Activité : organisation et coordination de processus de fabrication des filiales françaises du groupe Sogefi. La cartographie est vide. Comment contacter SOGEFI S.P.A. ? Cette entreprise s'est opposée à l'utilisation de ses données à de (https://www.pappers.fr/entreprise/sogefi-spa-812247146)
 - Société SOGEFI (378972970) : Chiffre d'affaires, statuts ... : SOGEFI à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sogefi-378972970)
+- Résultats entreprise SOGEFI, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOGEFI SO MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSO/)
 - Sogefi S.p.A. (GEF) Chiffre d'affaires - Investing.com : Nov 30, 2026 · La performance de Sogefi en termes de chiffre d'affaires a baissé en 2023 (1,04 milliards, -32,6%), 2024 (1,022 milliards, -1,7%) et 2025 (984,8 millions, -3,7%) et a augmenté en 2021... (https://fr.investing.com/pro/XFRA:GEF/explorer/total_rev)
-- Sogefi SpA (SGFM) Chiffre d'affaires - Investing.com : Dec 31, 2021 · La performance de Sogefi en termes de chiffre d'affaires a baissé en 2023 (1,04 milliards, -32,6%), 2024 (1,022 milliards, -1,7%) et 2025 (984,8 millions, -3,7%) et a augmenté en 2021 (1,321... (https://fr.investing.com/pro/BATS-CHIXE:SGFM/explorer/total_rev)

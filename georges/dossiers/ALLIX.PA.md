@@ -1,6 +1,6 @@
 # WALLIX GROUP SA (ALLIX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 257
 - Devise : EUR
-- Capitalisation : 211,944,560
-- PER (12 mois) : 148.75
-- PER (prévu) : 34.59302
-- Cours / valeur comptable : 20.08778
+- Capitalisation : 224,768,096
+- PER (12 mois) : 157.75
+- PER (prévu) : 36.686047
+- Cours / valeur comptable : 21.303173
 - Marge nette : 2.7%
 - Marge opérationnelle : 1.9%
 - ROE : 15.2%
@@ -20,7 +20,7 @@
 - Liquidité générale : 0.744
 - Rendement du dividende (%) : 0.0
 - Bêta : 0.991
-- Plus haut 52 sem. : 30.5
+- Plus haut 52 sem. : 31.75
 - Plus bas 52 sem. : 20.55
 
 ## Activité (Yahoo Finance)
@@ -66,14 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Wallix Group SA, ALLIX:PAR profile - FT.com - Financial Times : 2 days ago · Wallix Group SA (ALLIX:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALLIX:PAR)
-- Société WALLIX GROUP : Chiffre d'affaires, statuts, extrait d ... : Description : WALLIX GROUP Sigle : WALLIX GROUP SA au capital de 678 707 € Siège social : 250 bis rue du Faubourg Saint-Honoré 75008 Paris 428 753 149 RCS PARIS Par Décisions du Président Directeur Général du 11/08/2026, le capital social a été augme (https://www.pappers.fr/entreprise/wallix-group-428753149)
-- Wallix Group: Actionnaires Dirigeants et Profil Société ... : 2 days ago · Wallix Group est spécialisé dans l'édition de suites logicielles de sécurité informatique. Le groupe propose des solutions de traçabilité et de contrôle destinées à gérer les accès des ... (https://www.zonebourse.com/cours/action/WALLIX-GROUP-22497377/societe/)
-- Wallix (FR0010131409) : cours, analyse, consensus des ... : 2 days ago · Cours de l'action Wallix (FR0010131409), analyse boursière complète, consensus des analystes, résultats financiers, actualités et perspectives. (https://www.ideal-investisseur.fr/actions/wallix-FR0010131409.html)
+- Wallix Group SA, 3WG:DUS profile - FT.com - Financial Times : 5 days ago · Wallix Group SA is a France-based company specialized in the security software industry. The Company publishes computer security software relating to the access control and the traceability of privileged accounts or privileged access man (https://markets.ft.com/data/equities/tearsheet/profile?s=3WG:DUS)
+- Société WALLIX GROUP : Chiffre d'affaires, statuts, extrait d ... : Les acquisitions pourront être effectuées en vue : d’assurer l’animation du marché secondaire ou la liquidité de l’action WALLIX GROUP par l’intermédiaire d’un prestataire de service d’investissement au travers d’un contrat de liquidité conforme à la (https://www.pappers.fr/entreprise/wallix-group-428753149)
+- WALLIX GROUP Cours Action ALLIX, Cotation Bourse Euronext ... : Le cours de l'action WALLIX GROUP ALLIX en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPALLIX/)
+- Aperçu financier de WALLIX Group (ALLIX.PA) : WALLIX GROUP SA est un éditeur français de logiciels de cybersécurité basé à Paris. Il est surtout connu pour la gestion des accès à privilèges, qui contrôle et enregistre les accès aux systèmes informatiques et industriels sensibles. Il gère aussi l (https://companiesmarketcap.com/fr/wallix-group/apercu/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Wallix : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Wallix : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/wallix-FR0010131409-comptes.html)
-- WALLIX GROUP (EPA:ALLIX) Financials Overview - Stock Analysis : 4 days ago · Financials overview for WALLIX GROUP (EPA:ALLIX) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/ALLIX/financials/)
-- Société WALLIX GROUP : Chiffre d'affaires, statuts, extrait d ... : Description : WALLIX GROUP Sigle : WALLIX GROUP SA au capital de 678 707 € Siège social : 250 bis rue du Faubourg Saint-Honoré 75008 Paris 428 753 149 RCS PARIS Par Décisions du Président Directeur Général du 11/08/2026, le capital social a été augme (https://www.pappers.fr/entreprise/wallix-group-428753149)
-- Wallix Group 2025 filings — annual reports & disclosures : All 55 regulatory filings released by Wallix Group in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/wallix-group/2025/)
+- recherche indisponible (No results found.)

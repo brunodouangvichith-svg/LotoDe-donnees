@@ -1,6 +1,6 @@
 # Stellantis N.V. (STLAM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 258,668
 - Devise : EUR
-- Capitalisation : 8,507,563,008
-- PER (prévu) : 3.7443273
-- Cours / valeur comptable : 0.15143211
+- Capitalisation : 8,493,040,128
+- PER (prévu) : 3.7379355
+- Cours / valeur comptable : 0.15117362
 - Marge nette : -9.5%
 - Marge opérationnelle : -0.8%
 - ROE : -26.5%
@@ -69,19 +69,22 @@ Prochaine publication de résultats : 2027-01-28
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Zacks · Europe's EV Market Heating Up: 4 Automakers to Watch in 2027
+- 2026-12-28 · Yahoo Finance Video · Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs
+- 2026-12-27 · TIKR · Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It
 - 2026-12-26 · Motley Fool · NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?
 - 2026-12-24 · 24/7 Wall St. · Stellantis Stock Is Down 71% This Year. Buy the Dip?
-- 2026-12-24 · Investing.com · Toyota vs Hyundai: valuation verdict for global auto stocks
-- 2026-12-24 · Trefis · Is Carvana Stock A Buy Today At This Price?
-- 2026-12-24 · Barchart · General Motors Outperformed Auto Stocks This Year. What GM Investors Can Expect in 2027.
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Who are Stellantis’ Top Competitors and Alternatives? : May 18, 2025 · Discover the top competitors of Stellantis and see how they stack up in the global auto industry in terms of innovation and electrification. (https://thebrandhopper.com/brand/who-are-stellantis-top-competitors-and-alternatives/)
+- Stellantis N V Market share relative to its competitors, as ... : Oct 22, 2026 · Market share of Stellantis N v relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relat (https://csimarket.com/stocks/competitionSEG2.php?code=STLA)
+- Stellantis NV (STLAP) Comparaison des Concurrents Déclarés ... : Stellantis NV (STLAP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/stellantis-nv-STLAP/concurrents)
+- Les marques concurrente de STELLANTIS : La marque STELLANTIS, fondée en 2018 (Pays-Bas), a 1399 marques sœurs et 6047 marques concurrentes. La marque STELLANTIS est détenue par STELLANTIS N.V., société cotée à New York. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-stellantis-40000026926-nl00150001q9/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- Stellantis présente ses résultats financiers pour l’année 2025 : • Confirmation des perspectives financières pour 2026. La société prévoit d'améliorer progressivement le chiffre d'affaires net, la marge AOI(3) et le free cash-flow industriel(4) en 2026, et de voir des améliorations progressives entre le premier se (https://www.stellantis.com/content/dam/stellantis-corporate/news/press-releases/2026/february/26-02-26/fr/FR-20260226-Stellantis-FY-2025-Financial-Results.pdf)
-- Résultats financiers pour le troisième trimestre de 2026 : Oct 28, 2026 · AMSTERDAM – Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/octobre/resultats-financiers-pour-le-troisieme-trimestre-de-2026)
+- Résultats de l’année 2025 - Stellantis : Feb 26, 2026 · AMSTERDAM – Stellantis N.V. a publié ses résultats pour l’année 2025, avec un chiffre d’affaires net de 153,5 milliards d’euros, en baisse de 2 % par rapport à 2024, en raison d’une évolution défavorable des taux de change et de la bai (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/fevrier/resultats-de-l-annee-2025)
 - Stellantis : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Stellantis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/stellantis-nv-NL00150001Q9-comptes.html)
-- Stellantis publie ses résultats financiers du 3e trimestre 2026 : Oct 28, 2026 · AMSTERDAM – 28 octobre 2026 — Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-publie-ses-resultats-financiers-du-3e-trimestre-2026)
+- Résultats financiers pour le troisième trimestre de 2026 : Oct 28, 2026 · AMSTERDAM – Stellantis a publié ses résultats financiers du troisième trimestre 2026, avec un chiffre d’affaires net en hausse de 1 % par rapport à l’année précédente, à 37,6 milliards d’euros. (https://www.stellantis.com/fr/actualite/communiques-de-presse/2026/octobre/resultats-financiers-pour-le-troisieme-trimestre-de-2026)
+- Stellantis présente ses résultats financiers pour l’année 2025 : Feb 26, 2026 · AMSTERDAM - Le 26 février 2026 - Stellantis N.V. a publié ses résultats pour l’année 2025, avec un chiffre d’affaires net de 153,5 milliards d’euros, en baisse de 2 % par rapport à 2024, en raison d’une évolution défavorable des taux d (https://www.media.stellantis.com/fr-fr/corporate/press/stellantis-presente-ses-resultats-financiers-pour-l-annee-2025)

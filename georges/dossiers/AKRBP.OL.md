@@ -1,6 +1,6 @@
 # Aker BP ASA (AKRBP.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 3,013
 - Devise : NOK
-- Capitalisation : 196,586,684,416
-- PER (12 mois) : 9.404473
-- PER (prévu) : 9.971621
-- Cours / valeur comptable : 1.718438
+- Capitalisation : 199,556,644,864
+- PER (12 mois) : 9.546553
+- PER (prévu) : 10.122268
+- Cours / valeur comptable : 1.7443995
 - Marge nette : 16.1%
 - Marge opérationnelle : 68.8%
 - ROE : 17.7%
@@ -70,19 +70,22 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · What Aker BP (OB:AKRBP) Holders Bought Into
 - 2026-12-09 · Offshore Technology · Who carries the risk in Europe’s CCS value chain: DECARBON 2027
 - 2026-11-26 · Simply Wall St. · 3 Oil Stocks With Direct Exposure To Higher Crude Prices
 - 2026-11-18 · TIKR · Enterprise Products or BP: The One Dividend Stock I’d Hold for the Next 10 Years
 - 2026-11-17 · Zacks · Here's Why BP's Partial Aker BP Stake Sale Is a Timely Move
-- 2026-11-10 · Simply Wall St. · Is Aker BP (OB:AKRBP) Undervalued After Strong Q3 2026 Results?
 
 ## Recherche web : secteur et parts de marché
 
-- Aker BP ASA (AKRBF) vs. Competitors: Compare Ratings, Earnings & Price - TipRanks.com : Name: NO:OKEA OKEA ASA; Price: $48.30; Market Cap: $5.11B; P/E Ratio: 8.10; Yearly Gain: 129.45%; Analyst Consensus: ―; Analyst Price Target: Unlock… 
-- Aker (AKER) : la holding cachée de Norvège ! : 1 month ago - Les participations sont regroupées en grands secteurs, l’énergie, l’intelligence artificielle et le numérique, les produits de la mer et… 
-- Aker BP - Marque - Cours - Action - Bourse : Le code ISIN de Aker BP ASA (numéro mondial de société cotée) est NO0010345853. Aker BP fait partie du secteur d’activité Pétrole & Gaz. 
-- Aker BP (OTCPK:AKRB.F) - Stock Analysis - Simply Wall St : April 8, 2026 - Research Aker BP's (OTCPK:AKRB.F) fundamentals, past performance, valuation, dividends and more. 
+- Aker BP - Wikipedia : The deal left Aker ASA, the industrial investment company controlled by Kjell Inge Røkke, with 40 percent of the merged company's stock, BP with 30 percent, and other public shareholders with the remaining 30 percent. (https://en.wikipedia.org/wiki/Aker_BP)
+- Aker BP ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Aker BP ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/aker-bp-asa/competitors/)
+- Aker BP ASA (AKRBY) Stock Competitors & Similar Stocks ...Compare Aker BP ASA (AKRBP) vs. Competitors - TipRanksAker BP  : Aker BP ASA (AKRBY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Find Aker BP ASA Stock competitors. Compare other Stocks that are similar to AKRBP in perfo (https://seekingalpha.com/symbol/AKRBY/peers/comparison)
+- Compare Aker BP ASA (AKRBP) vs. Competitors - TipRanks : Find Aker BP ASA Stock competitors. Compare other Stocks that are similar to AKRBP in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:akrbp/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Aker BP ASA (FRA ARC) : résultats, chiffre d'affaires et PER : Le chiffre d'affaires 2025 de la société Aker BP ASA est de 10.7 Mrd (EUR), en diminution de -12.61%. 
+- Société Actions Aker BP - ARC NO0010345853 - Investir : 10 943 000 · Profil société de l’action Aker BP ASA - ARC - NO0010345853 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués financiers, l’agenda… 
+- Aker BP ASA: Prévisions et Estimations des Analystes  AKRBP  Zonebourse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2020: 25 749; 2021: 49 883; 2022: 131 997; 2023: 144 516; 2024: 138 654; 2025: 104 251… 
+- Société Actions Aker BP - 0M5J NO0010345853 - Investir : 10 943 000 · Profil société de l’action Aker BP ASA - 0M5J - NO0010345853 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués financiers, l’agenda… 

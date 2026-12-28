@@ -1,6 +1,6 @@
 # The Navigator Company, S.A. (NVG.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 3,883
 - Devise : EUR
-- Capitalisation : 2,083,766,400
-- PER (12 mois) : 22.538464
-- PER (prévu) : 11.238541
-- Cours / valeur comptable : 1.4533731
+- Capitalisation : 2,082,343,936
+- PER (12 mois) : 22.523077
+- PER (prévu) : 11.230869
+- Cours / valeur comptable : 1.4523809
 - Marge nette : 5.0%
 - Marge opérationnelle : 5.9%
 - ROE : 6.5%
@@ -69,19 +69,19 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Navigator Company SA (NVG) Comparaison des Concurrents ... : Sep 19, 2026 · Navigator Company SA (NVG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/navigator-NVG/concurrents)
-- The Navigator Company, S.A. : Comparaison Sectorielle (Papier ... : Comparaison sectorielle The Navigator Company, S.A. Papier - Autres (Matériaux de base) - Performances sectorielles POELF: (https://www.zonebourse.com/cours/action/THE-NAVIGATOR-COMPANY-S-A-120788976/secteur-consensus/)
-- The Navigator Company, S.A. : Comparaison Sectorielle (Papier ... : Comparaison sectorielle The Navigator Company, S.A. Papier - Autres (Matériaux de base) - Performances sectorielles 0KLO:LON (https://www.zonebourse.com/cours/action/THE-NAVIGATOR-COMPANY-S-A-9676283/secteur-consensus/)
-- The Navigator Company SA (NVG) Capitalisation - Investing.com : Nov 25, 2026 · Le Capitalisation actuel de The Navigator Company SA est de 2,101 B. Comparez le Capitalisation actuel à la performance historique et comparez le Capitalisation de NVG à ses concurrents. (https://fr.investing.com/pro/ENXTLS:NVG/explorer/marketcap)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Annual Report 2024 - The Navigator Company : 4 days ago · The Navigator Company presents its Annual Report, highlighting its activity and performance during 2024. (https://thenavigatorcompany.com/en/investors/annual-report-2023/)
+- The Navigator Company : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de The Navigator Company : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/the-navigator-comp-PTPTI0AM0006-comptes.html)
+- Société NAVIGATOR COMPANY : Chiffre d'affaires, statuts ... : Oct 19, 2026 · NAVIGATOR COMPANY à NOGENT-SUR-MARNE (94130) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. (https://www.pappers.fr/entreprise/navigator-company-999446842)
+- THE NAVIGATOR COMPANY SA : Chiffre d'affaires, statuts ...Relatório Anual 2023 - The Navigator CompanySociété THE NAVIGA : Jan 1, 2017 · THE NAVIGATOR COMPANY SA à 2901-861 SETUBAL () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET. 4 days ago · A The Navigator Company, apresenta o seu R (https://www.pappers.fr/entreprise/the-navigator-company-sa-824296008)

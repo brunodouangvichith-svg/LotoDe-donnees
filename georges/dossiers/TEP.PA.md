@@ -1,6 +1,6 @@
 # Teleperformance SE (TEP.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 446,716
 - Devise : EUR
-- Capitalisation : 3,698,488,832
-- PER (12 mois) : 7.9848294
-- PER (prévu) : 4.6811886
-- Cours / valeur comptable : 0.87567765
+- Capitalisation : 3,706,686,976
+- PER (12 mois) : 8.002528
+- PER (prévu) : 4.6915646
+- Cours / valeur comptable : 0.8776187
 - Marge nette : 4.7%
 - Marge opérationnelle : 11.5%
 - ROE : 11.4%
@@ -65,11 +65,11 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
@@ -81,6 +81,6 @@ Prochaine publication de résultats : 2027-02-25
 ## Recherche web : résultats et perspectives
 
 - Publications financières  Investisseurs Teleperformance : Delve into our comprehensive range of financial publications available in France. Stay informed about the latest news from Teleperformance. Discover more today. (https://www.tp.com/fr-fr/investisseurs/publications-et-evenements/publications-financieres/)
-- Teleperformance : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Teleperformance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/teleperformance-FR0000051807-comptes.html)
 - Résultats entreprise TELEPERFORMANCE, chiffre d'affaires (CA ... : Consultez les données financières de TELEPERFORMANCE TEP Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net...... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPTEP/)
-- Société TELEPERFORMANCE SE : Chiffre d'affaires, statuts ... : Ce numéro de TVA a été validé sur le portail VIES de la commission européenne. Information générée automatiquement à partir des actes publiés par les sociétés TELEPERFORMANCE SE et INST FORMATION PERFECT. SCES ET ACCUEIL. (https://www.pappers.fr/entreprise/teleperformance-se-301292702)
+- Teleperformance : comptes, chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Teleperformance : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/teleperformance-FR0000051807-comptes.html)
+- Teleperformance SE: Agenda Calendrier Financier et ... : 4 days ago · Teleperformance SE: Agenda, historique des publications de résultats et attentes des analystes pour la société Teleperformance SE  Euronext Paris (https://www.zonebourse.com/cours/action/TELEPERFORMANCE-SE-4709/agenda/)

@@ -1,6 +1,6 @@
 # SBM Offshore N.V. (SBMO.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 6,716
 - Devise : EUR
-- Capitalisation : 6,365,990,912
-- PER (12 mois) : 8.498905
-- PER (prévu) : 10.452672
-- Cours / valeur comptable : 1.6196597
+- Capitalisation : 6,408,605,696
+- PER (12 mois) : 8.5185175
+- PER (prévu) : 10.522643
+- Cours / valeur comptable : 1.6305017
 - Marge nette : 15.8%
 - Marge opérationnelle : 30.5%
 - ROE : 18.0%
@@ -20,7 +20,7 @@
 - Liquidité générale : 1.256
 - Rendement du dividende (%) : 2.61
 - Bêta : 0.628
-- Plus haut 52 sem. : 39.04
+- Plus haut 52 sem. : 39.1
 - Plus bas 52 sem. : 24.3
 
 ## Activité (Yahoo Finance)
@@ -72,14 +72,11 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Top SBM Offshore Competitors & Lookalikes : Discover SBM Offshore's top competitors in 2026: MODEC, Transocean, TechnipFMC. Get real-time competitive intelligence and market analysis. Updated hourly with semantic AI. (https://markets.apistemic.com/companies/sbmoffshore-x9pwq)
-- SBM Offshore NV (SBMO) Comparaison des Concurrents Déclarés ... : SBM Offshore NV (SBMO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/sbm-offshore-nv-SBMO/concurrents)
-- SBM Offshore N.V. : Performances sectorielles - Services et ... : Dec 14, 2026 · Principaux concurrents Ajouter à une liste ... Services et équipements liés au pétrole - Autres Bourse (https://www.zonebourse.com/cours/action/SBM-OFFSHORE-N-V-6284/secteur/)
-- SBM Offshore N.V. (SBFFY) Stock Competitors & Similar Stocks ...SBM Offshore N.V.: Objectif de Cours et Consensus des .. : SBM Offshore N.V. (SBFFY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 3 days ago · SBM Offshore N.V.: Evolution du consensus et de l'objectif de cours des  (https://seekingalpha.com/symbol/SBFFY/peers/comparison)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats SBM Offshore : chiffre d'affaires ... : 3 days ago · Retrouvez les comptes consolidés U.S. GAAP de SBM Offshore : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sbm-offshore-NL0000360618-comptes.html)
+- Comptes et résultats SBM Offshore : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de SBM Offshore : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/sbm-offshore-NL0000360618-comptes.html)
+- SBM Offshore - Annual Report 2025 : The principal risks which could affect the future operations of SBM Offshore N.V. are described in the ‘Impacts, Risks & Opportunities’ section of this 2025 Annual Report. (https://annualreport.sbmoffshore.com/)
 - Annual Report 2025  Annual Report 2025 - SBM Offshore : SBM Offshore provides floating production solutions to the offshore energy industry, over the full product life-cycle Navigation Business Environment Governance Sustainability Statement Financial Information 2025 Additional Information Contact us Our (https://annualreport.sbmoffshore.com/downloads)
-- SBM OFFSHORE - Annual Report 2025 : The principal risks which could affect the future operations of SBM Offshore N.V. are described in the ‘Impacts, Risks & Opportunities’ section of this 2025 Annual Report. (https://2025.annualreport.sbmoffshore.com/)
 - Résultats entreprise SBM OFFSHORE, chiffre d'affaires (CA) et ... : Consultez les données financières de SBM OFFSHORE SBMO Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rASBMO/)

@@ -1,6 +1,6 @@
 # Holland Colours N.V. (HOLCO.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 421
 - Devise : EUR
-- Capitalisation : 52,911,588
-- PER (12 mois) : 15.769231
-- PER (prévu) : 10.284281
-- Cours / valeur comptable : 0.86701536
+- Capitalisation : 53,341,760
+- PER (12 mois) : 15.897435
+- PER (prévu) : 10.367893
+- Cours / valeur comptable : 0.87406427
 - Marge nette : 3.1%
 - Marge opérationnelle : 4.3%
 - ROE : 5.6%
@@ -66,7 +66,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Holland Colours Alternatives, Competitors - CB Insights : Holland Colours 's top competitors include GNT Group, Platinum Industries, and DCL. GNT Group is involved in the production of plant-based colors for the food and beverage industry. The company's offerings include natural color solutions derived from (https://www.cbinsights.com/company/holland-colours/alternatives-competitors)
+- Top Holland Colours Competitors and Alternatives  Craft.co : Holland Colours's main competitors include Gujarat Fluorochemicals, Gujarat State Fertilizers & Chemicals, Resonac and PETRONAS Chemicals Group. Compare Holland Colours to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/holland-colours/competitors)
+- Holland Colours - Research and Markets : View market research reports for Holland Colours containing financial statements, market shares, risk factors, competitor analysis and more (https://www.researchandmarkets.com/companies/holland-colours)
+- ANNUAL REPORT 2025/2026 - hollandcolours.com : Holland Colours’ product innovation strategy focuses on two priorities: customer-specific product development in close collaboration with key partners, and the development of new products and technologies that align with long-term market trends. (https://www.hollandcolours.com/hubfs/Holland+Colours+Annual+Report+2025-2026.pdf)
 
 ## Recherche web : résultats et perspectives
 

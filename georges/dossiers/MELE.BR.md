@@ -1,6 +1,6 @@
 # Melexis NV (MELE.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 2,000
 - Devise : EUR
-- Capitalisation : 2,233,870,336
-- PER (12 mois) : 21.466164
-- PER (prévu) : 14.917145
-- Cours / valeur comptable : 4.9360304
+- Capitalisation : 2,222,133,760
+- PER (12 mois) : 21.353382
+- PER (prévu) : 14.838772
+- Cours / valeur comptable : 4.9100966
 - Marge nette : 12.6%
 - Marge opérationnelle : 16.9%
 - ROE : 21.6%
@@ -69,22 +69,22 @@ Prochaine publication de résultats : 2027-02-03
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Top Melexis Competitors and Alternatives  Craft.co : Melexis's main competitors include Photonis, Analog Devices, Elmos Semiconductor, Honeywell International and Allegro Microsystems. Compare Melexis to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/melexis/competitors)
-- Melexis NV (MELE) PER - Investing.com : Dec 8, 2026 · Le per de Melexis pour les douze derniers mois est de 20,8x. Consulter tendances, graphiques du PER de Melexis NV et plus. (https://fr.investing.com/pro/XBRU:MELE/explorer/pe_ltm)
+- Melexis NV (MLXSF) Stock Competitors & Similar Stocks ...Les marques concurrente de MELEXISMelexis NV Peers & Key Compet : Melexis NV (MLXSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. La marque MELEXIS, fondée en 1996 (Belgique), a 8 marques sœurs et 392 marques concurrentes. (https://seekingalpha.com/symbol/MLXSF/peers/comparison)
 - Les marques concurrente de MELEXIS : La marque MELEXIS, fondée en 1996 (Belgique), a 8 marques sœurs et 392 marques concurrentes. MELEXIS appartient à Melexis, cotée à la bourse de Bruxelles. Le code ISIN de Melexis (numéro mondial de société cotée) est BE0165385973. MELEXIS fait partie (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-melexis-21342290200-be0165385973/marques-concurrentes/)
-- Melexis NV (MLXSF) Stock Competitors & Similar Stocks ...Melexis NV Peers & Key Competitors - GlobalDataMelexis N.V. : C : Melexis NV (MLXSF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Melexis NV - Company Profile Powered by All the sales intelligence you need on Melexis NV in (https://seekingalpha.com/symbol/MLXSF/peers/comparison)
+- Melexis NV Peers & Key Competitors - GlobalData : Discover information and data insights on Melexis NV key competitors and market peers. (https://www.globaldata.com/company-profile/melexis-nv/competitors/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial results and presentations  Melexis : Easy access to Melexis financial information: press releases, reports and key figures. (https://www.melexis.com/en/investors/results-and-presentations)
 - Financial Reports I Melexis : Search and download latest and archived financial reports of Melexis. (https://www.melexis.com/en/investors/results-and-presentations/financial-reports)
-- Melexis Q3 2026 résultats  Melexis : Oct 28, 2026 · Perspectives Melexis confirme ses perspectives pour le second semestre 2026, prévoyant un chiffre d'affaires compris entre 445 et 455 millions d'euros, une marge bénéficiaire brute d'environ 41% et une marge opérationnelle d'environ 18 (https://www.melexis.com/fr/news/2026/financial/melexis-q3-2026-results)
+- Financial results and presentations  Melexis : Read up on our Annual, Half Year, Statutory and prospective reports. Easy access to Melexis financial information: press releases, reports and key figures. (https://www.melexis.com/en/investors/results-and-presentations)
 - Comptes et résultats Melexis : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Melexis : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/melexis-BE0165385973-comptes.html)
+- Melexis N.V. Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Melexis N.V. designs, develops, tests, and markets advanced microelectronic solutions and integrated semiconductor devices. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of figure (https://financialfilings.com/companies/melexis-nv/)

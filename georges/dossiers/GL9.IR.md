@@ -1,6 +1,6 @@
 # Glanbia plc (GL9.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 4,483,372,544
 - PER (12 mois) : 22.349398
-- PER (prévu) : 12.103358
+- PER (prévu) : 12.047382
 - Cours / valeur comptable : 2.6536915
 - Marge nette : 5.8%
 - Marge opérationnelle : 9.6%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Top Glanbia (GLB) Competitors 2026  MarketBeat : 2 days ago · GLB vs. KYGA, FIF, CAM, PAL, and SIS Should you buy Glanbia stock or one of its competitors? Glanbia's main competitors and comparable companies include Kerry Group (KYGA), Finsbury Food Group (FIF), Camellia (CAM), Equatorial Palm Oil p (https://www.marketbeat.com/stocks/LON/GLB/competitors-and-alternatives/)
-- Glanbia plc (GLAPF) Stock Competitors & Similar Stocks ...Glanbia plc Peers & Key Competitors - GlobalDataGlanbia (GLB)  : Glanbia plc (GLAPF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Glanbia plc's key competitors and market peers. G (https://seekingalpha.com/symbol/GLAPF/peers/comparison)
 - Glanbia plc Peers & Key Competitors - GlobalData : Discover information and data insights on Glanbia plc's key competitors and market peers. Glanbia plc peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/glanbia-plc/competitors/)
-- Glanbia (GLB) Comparaison des Concurrents Déclarés ... : Sep 17, 2026 · Glanbia (GLB) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/GLB/concurrents)
+- Glanbia PLC (PK) (GLAPY) Comparaison des Concurrents Déclarés ... : Oct 3, 2026 · Glanbia PLC (PK) (GLAPY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GLAPY/concurrents)
+- Glanbia (GLB) Peers & Similar Stocks Comparison  ADVFN : Glanbia (GLB) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/GLB/peers-comparison)
+- Glanbia plc : Performances sectorielles - Produits laitiers : Comparaison sectorielle Glanbia plc Produits laitiers (Consommation non cyclique) - Performances sectorielles GL9: (https://www.zonebourse.com/cours/action/GLANBIA-PLC-1412376/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Key financials - Glanbia : Find key financial information for Glanbia in this financial year's group statement of cashflows.  Glanbia (https://www.glanbia.com/investors/key-financials)
-- Glanbia PLC (GLAPF) Financials - The Wall Street Journal : 5 days ago · View the latest Glanbia PLC (GLAPF) stock price, news, historical charts, analyst ratings and financial information from The Wall Street Journal. (https://www.wsj.com/market-data/stock/glapf/financials/income-statement/annual)
 - Résultats entreprise GLANBIA, chiffre d'affaires (CA) et ... : Consultez les données financières de GLANBIA GLAPF OTCBB : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/3kGLAPF/)
-- Glanbia Plc Investor Relations — Annual Reports & Filings ... : Jan 3, 2026 · Glanbia Plc investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/glanbia-plc/)
+- GLB - Glanbia PLC Financials  Morningstar : Dec 17, 2026 · Review quarterly and annual revenue, net income, and cash flow for Glanbia PLC (GLB:XLON) stock through the last fiscal year. (https://www.morningstar.com/stocks/xlon/glb/financials)
+- Glanbia plc (GL9.IR) - Aperçu financier : Ces chiffres proviennent des rapports annuels et intermédiaires de Glanbia plc. Les valeurs sont affichées telles que publiées initialement : un retraitement ou une nouvelle structure de segments peut donc apparaître comme une rupture entre les pério (https://companiesmarketcap.com/fr/glanbia-plc/apercu/)

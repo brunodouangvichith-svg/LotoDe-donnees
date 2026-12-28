@@ -1,6 +1,6 @@
 # Friends S.p.A. (AMI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -54,14 +54,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Part de marché — Wikipédia : La part de marché d'un produit, d'un service, ou d'une entreprise d'un marché donné est le pourcentage de ses ventes sur ce marché par rapport au total des ventes de ce produit faites par ses concurrents et elle-même. Le marché d'un produit donné est (https://fr.wikipedia.org/wiki/Part_de_marché)
-- Friends S.p.A. : Comparaison Sectorielle (Sociétés écrans ... : Valorisation Consensus Agenda Secteur Dérivés Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Consensus sectoriel Révisions sectorielles ... (https://www.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-revisions/)
-- Friends Share Price Today  BIT: AMI - Investing.com IN : The Friends share price today is 1.48, view BIT AMI stock exchange data. Track the latest Friends share price with real-time updates on AMI stock performance including market cap, day range, 52-week range and dividend yield. Access AMI charts, earnin (https://in.investing.com/equities/friends)
-- Friends S.p.A. : Comparaison sectorielle par Notation ... : Graphiques Actualités Finances Consensus Dérivés Performances sectorielles Valorisations sectorielles Dividendes sectoriels Comparaisons Financières Notations sectorielles Consensus sectoriel Révisions sectorielles Secteur: Services Financiers Sociét (https://ch.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-notations/)
+- Classement mondial des entreprises leader par secteur : Le classement mondial des entreprises par secteur d'activité économique regroupe les listes des plus grandes firmes transnationales par chiffre d'affaires et leur capitalisation boursière. Pour un classement tous secteurs confondus, voir l'article Cl (https://fr.wikipedia.org/wiki/Classement_mondial_des_entreprises_leader_par_secteur)
+- Friends S.p.A. : Comparaison Sectorielle (Sociétés écrans ... : Comparaison sectorielle Friends S.p.A. Sociétés écrans (Services Financiers) - Performances sectorielles AMI:BIT (https://www.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-consensus/)
+- Friends S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Friends S.p.A. Sociétés écrans (Services Financiers) - Performances sectorielles AMI:BIT (https://ch.zonebourse.com/cours/action/FRIENDS-S-P-A-193472811/secteur-notations/)
+- Friends S.p.A.: Shareholders Board Members Managers and ... : Business description: Friends S.p.A. Friends SpA is an Italy based Special Purpose Acquisition Company (SPAC). (https://www.marketscreener.com/quote/stock/FRIENDS-S-P-A-193472811/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Friends (AMI) Earnings Date & Report - Investing.com : Sep 22, 2026 · Get the latest Friends earnings report, revenues and EPS as well as upcoming AMI earnings dates. (https://www.investing.com/equities/friends-earnings)
-- Friends SpA (AMI) Income Statement - Investing.com India : The Income Statement (earnings report) for Friends SpA. Find the company's financial performance, revenue, and more. (https://in.investing.com/equities/friends-income-statement)
-- Friends (AMI) Balance Sheet - Investing.com UK : Access the Friends balance sheet and AMI annual (and quarterly) reports to assess assets, liabilities, shareholder equity and financial health. (https://uk.investing.com/equities/friends-balance-sheet)
-- Friends S.p.A. (AMI) Company Information - Simply Wall St : Friends S.p.A. is covered by 1 analysts. 1 of those analysts submitted the estimates of revenue or earnings used as inputs to our report. Analysts submissions are updated throughout the day. (https://simplywall.st/stocks/it/media/bit-ami/friends-shares/information)
+- recherche indisponible (No results found.)

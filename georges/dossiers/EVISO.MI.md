@@ -1,6 +1,6 @@
 # eVISO S.p.A. (EVISO.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 157
 - Devise : EUR
-- Capitalisation : 169,977,536
-- PER (12 mois) : 37.0
-- PER (prévu) : 19.107983
-- Cours / valeur comptable : 6.7439938
+- Capitalisation : 168,098,176
+- PER (12 mois) : 36.59091
+- PER (prévu) : 18.896713
+- Cours / valeur comptable : 6.6694283
 - Marge nette : 1.5%
 - Marge opérationnelle : 2.1%
 - ROE : 19.3%
@@ -66,14 +66,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- eVISO - 2025 Company Profile & Competitors - Tracxn : Aug 28, 2025 · eVISO - About the company eVISO is an unfunded company based in Saluzzo (Italy), founded in 2013. It operates as an AI-based platform for trade in electricity. eVISO has not raised any funding yet. The company has 4 active competitors. (https://tracxn.com/d/companies/eviso/__YbEMLpRaV3zZD2-XivGZOrAKJaJEocD3wCv-DhFYXcQ)
-- Eviso SPA (EVISO) Peers & Similar Stocks Comparison  ADVFN : What companies are the main peers of Eviso SPA (EVISO)? The main peers of Eviso SPA (EVISO) are Ecosuntek S.p.A., Allcore S.p.A., Jersey Electricity plc, Innovatec S.p.A. and Directa... (https://www.advfn.com/stock-market/BIT/EVISO/peers-comparison)
-- eVISO S.p.A. Financials  EVISO  Barron's : 3 days ago · eVISO SpA engages in the purchase, sale, and distribution of electricity, heat, and gas to small and medium-sized enterprises. It offers power supply at low and medium voltage, utility... (https://www.barrons.com/market-data/stocks/eviso/financials?countrycode=it)
-- eVISO S.p.A. : Performances sectorielles - Services aux ... : Principaux concurrents ... Services aux collectivités d'électricité - Autres Bourse Actions (https://www.zonebourse.com/cours/action/EVISO-S-P-A-117136854/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports – eVISO : Jun 30, 2026 · eVISO S.p.A. ... Cod.Fisc. / P.IVA: 03468380047 Codice Destinatario: YQKBMIA Cap.soc: 369.924,39 euro i.v. TICKER BORSA ITALIANA: EVISO CODICE ISIN: IT0005430936 (https://eviso.ai/en/investor-relations/financial-report/)
 - Eviso 2026 filings — annual reports & disclosures : All 91 regulatory filings released by Eviso in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/eviso/2026/)
 - EVISO S.p.A. publie ses résultats annuels pour l'exercice ... : Oct 13, 2025 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 316,39 millions d'euros, contre 224,9 millions d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/eviso-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-30-juin-2025-ce7d5ddad18af322)
-- eVISO (BIT:EVISO) Financials Overview - Stock Analysis : 3 days ago · Financials overview for eVISO (BIT:EVISO) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/bit/EVISO/financials/)
+- eVISO S.p.A. Financials  EVISO  Barron's : 5 days ago · eVISO S.p.A. detailed financials by Barron's. View EVISO business summary and company performance, for a clear financial breakdown. (https://www.barrons.com/market-data/stocks/eviso/financials?countrycode=it)

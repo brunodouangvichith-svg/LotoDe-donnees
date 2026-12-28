@@ -1,6 +1,6 @@
 # Ascopiave S.p.A. (ASC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 750
 - Devise : EUR
-- Capitalisation : 627,669,824
-- PER (12 mois) : 17.058825
-- PER (prévu) : 15.804677
-- Cours / valeur comptable : 0.69611144
+- Capitalisation : 626,587,584
+- PER (12 mois) : 17.029411
+- PER (prévu) : 15.850854
+- Cours / valeur comptable : 0.6949112
 - Marge nette : 13.3%
 - Marge opérationnelle : 37.6%
 - ROE : 4.2%
@@ -76,13 +76,13 @@ Prochaine publication de résultats : 2027-03-04
 ## Recherche web : secteur et parts de marché
 
 - Ascopiave (ASC) Comparaison des Concurrents Déclarés ... : Ascopiave (ASC) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/ASC/concurrents)
-- Ascopiave S.p.A. (ASCOF) Stock Competitors & Similar Stocks ... : Ascopiave S.p.A. (ASCOF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/ASCOF/peers/comparison)
-- Compare Ascopiave S.p.A. (ASC) vs. Competitors - TipRanks : Find Ascopiave S.p.A. Stock competitors. Compare other Stocks that are similar to ASC in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:asc/similar-stocks)
-- Ascopiave SpA Peers & Key Competitors - GlobalData : Ascopiave SpA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/ascopiave-spa/competitors/)
+- Ascopiave (ASC) Publicly Disclosed Competitors Comparison  ADVFN : Ascopiave (ASC) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/ASC/competitors)
+- Ascopiave SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Ascopiave SpA's key competitors and market peers. (https://www.globaldata.com/company-profile/ascopiave-spa/competitors/)
+- Ascopiave SPA Treviso (PK) (ASCOF) Peers & Similar Stocks ... : 14 hours ago · Ascopiave SPA Treviso (PK) (ASCOF) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/USOTC/ASCOF/peers-comparison)
 
 ## Recherche web : résultats et perspectives
 
 - Bilanci annuali - Ascopiave Group : Mar 31, 2026 · Explore Ascopiave Group's annual reports and financial data for comprehensive insights into the company's performance and achievements. (https://www.gruppoascopiave.it/en/investor-relations/financial-data/annual-reports)
+- Bilanci annuali - Gruppo Ascopiave : Bilanci Annuali del Gruppo Ascopiave Ultimo aggiornamento: 31/03/2026 20:18 (https://www.gruppoascopiave.it/investor-relations/dati-finanziari/bilanci-annuali)
 - Ascopiave - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Rapports annuels Rapports semestriels Rapports trimestriels Bilans Financiers Rapports de durabilité (https://companiesmarketcap.com/fr/ascopiave-spa/rapports-annuels/)
-- Ascopiave SpA (ASC.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Ascopiave SpA (ASC.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/asc-mi/annual-report/)
-- Résultats entreprise ASCOPIAVE, chiffre d'affaires (CA) et ... : Consultez les données financières de ASCOPIAVE ASC MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gASC/)
+- Ascopiave 2025 filings — annual reports & disclosures : All 67 regulatory filings released by Ascopiave in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ascopiave/2025/)

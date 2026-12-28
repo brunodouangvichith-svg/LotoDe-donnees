@@ -1,6 +1,6 @@
 # Pharol, S.A. (PHR.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : Portugal
 - Effectif : 11
 - Devise : EUR
-- Capitalisation : 79,223,736
-- Cours / valeur comptable : 0.845614
+- Capitalisation : 76,676,080
+- Cours / valeur comptable : 0.81842107
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -1.1%
@@ -52,11 +52,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
@@ -67,4 +67,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Comptes et résultats Pharol : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Pharol : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/pharol-PTPTC0AM0009-comptes.html)
+- PHAROL Annual Report 2025 - Individual Report - 2025 : Feb 27, 2026 · The designations "PHAROL", "PHAROL GROUP", "GROUP" AND "COMPANY" REFER TO ALL THE COMPANIES THAT MAKE UP PHAROL SGPS, S.A. or to any of them, depending on the context. (https://financialfilings.com/filings/pharol/annual-report/2026/32845748/)
+- PHAROL, SGPS, S.A. Annual Report 2025 - financialfilings.com : Feb 27, 2026 · "After a financial year in 2024 marked by a significant net profit and a very substantial strengthening of shareholders' equity, 2025 confirmed the consolidation of PHAROL's financial position. (https://financialfilings.com/filings/pharol/annual-report/2026/32845751/)
+- ANNUAL REPORT - pharol.pt : During 2020, PHAROL promoted the sale of all of Oi's preferred shares and a small portion of common shares, resulting in a final stake of 5.37% of Oi's share capital. In 2021, after selling a portion of Oi's common shares again, PHAROL took a 5.38% s (https://pharol.pt/cdn/frontend/webpage/310-en-proposta-ponto-1-ag-22-03-2024-1712334274.pdf)

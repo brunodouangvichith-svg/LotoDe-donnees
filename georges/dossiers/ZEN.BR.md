@@ -1,6 +1,6 @@
 # Immo-Zenobe Gramme SA (ZEN.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -56,22 +56,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
-- Immo-Zenobe Gramme (EBR:ZEN) Stock Price, Chart & NewsImmo-Zenobe Gramme (EBR:ZEN) Statistics & Valuation MetricsImmo-Ze : 4 days ago · Fundamental and historical data is provided by S&P Global Market Intelligence. Get the latest Immo-Zenobe Gramme SA (EBR:ZEN) stock price quote with financials, statistics, dividends, charts, historical data and more. Mar 27, 2026 · Deta (https://stockanalysis.com/quote/ebr/ZEN/)
-- Immo-Zenobe Gramme (EBR:ZEN) Statistics & Valuation MetricsImmo-Zenobe Gramme SA : Sector performance - Other Real ...IM : Mar 27, 2026 · Detailed statistics for Immo-Zenobe Gramme SA (EBR:ZEN) stock, including valuation metrics, financial numbers, share information and more. Sector comparison Immo-Zenobe Gramme SA Other Real Estate Development & Operations (Real Estate) (https://stockanalysis.com/quote/ebr/ZEN/statistics/)
+- Immo-Zenobe Gramme (EBR:ZEN) Statistics & Valuation MetricsImmo-Zenobe Gramme (EBR:ZEN) Stock Price, Chart & NewsImmo-Ze : 4 days ago · Detailed statistics for Immo-Zenobe Gramme SA (EBR:ZEN) stock, including valuation metrics, financial numbers, share information and more. Dec 21, 2026 · Fundamental and historical data is provided by S&P Global Market Intelligence. Get  (https://stockanalysis.com/quote/ebr/ZEN/statistics/)
+- Immo-Zenobe Gramme (EBR:ZEN) Stock Price, Chart & NewsImmo-Zenobe Gramme SA : Sector performance - Other Real ...Secteur : Dec 21, 2026 · Fundamental and historical data is provided by S&P Global Market Intelligence. Get the latest Immo-Zenobe Gramme SA (EBR:ZEN) stock price quote with financials, statistics, dividends, charts, historical data and more. Sector comparison (https://stockanalysis.com/quote/ebr/ZEN/)
 - Immo-Zenobe Gramme SA : Sector performance - Other Real ... : Sector comparison Immo-Zenobe Gramme SA Other Real Estate Development & Operations (Real Estate) - Sector performance ZEN:EBR (https://www.marketscreener.com/quote/stock/IMMO-ZENOBE-GRAMME-SA-111312878/sector/)
-- IMMO - ZENOBE GRAMME (0456.572.664) : Chiffre d'affaires ... : Nov 16, 1995 · Prospecter dans le même secteur que IMMO - ZENOBE GRAMME Activité Location et exploitation de biens immobiliers résidentiels propres ou loués, sauf logements sociaux, activités des syndics de biens immobiliers (https://www.pappers.be/fr/company/immo-zenobe-gramme-0456572664)
+- Secteur Immo-Zenobe Gramme SA - Zonebourse.com : Comparaison sectorielle Immo-Zenobe Gramme SA Autre développement et opérations immobilières (Immobilier) - Performances sectorielles ZEN.EBR (https://www.zonebourse.com/cours/action/IMMO-ZENOBE-GRAMME-SA-111312878/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - IMMO - ZENOBE GRAMME (0456.572.664) : Chiffre d'affaires ... : Nov 16, 1995 · Connexion directe de l'IA à l'intégralité des données de Pappers BE: dirigeants, actionnaires, publications, comptes annuels, etc... Le meilleur des deux mondes : le raisonnement de l'IA associé à la fiabilité des données Pappers pour  (https://www.pappers.be/fr/company/immo-zenobe-gramme-0456572664)
 - Comptes et résultats Zenobe Gramme : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Zenobe Gramme : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/zenobe-gramme-cert-BE0003809267-comptes.html)
-- Immo - Zenobe Gramme (SA) Molenbeek-Saint-Jean (1080 ... : Jan 29, 2024 · Quel est le chiffre d'affaires annuel de Immo - Zenobe Gramme? Lors de son dernier dépôt, Immo - Zenobe Gramme a enregistré un chiffre d'affaires de 2 361 458,25 €. Consultez toutes les données de l'entreprise Immo - Zenobe Gramme situ (https://www.companyweb.be/fr/0456572664/immo-zenobe-gramme)
-- Immo-Zenobe Gramme (EBR:ZEN) Revenue - Stock Analysis : Dec 4, 2026 · Current and historical revenue information for Immo-Zenobe Gramme SA (EBR:ZEN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/ZEN/revenue/)
+- Immo Zenobe Gramme (ZEN.BR) Annual Report : Dec 1, 2026 · Immo Zenobe Gramme (ZEN.BR) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/zen-br/annual-report/)
+- Immo Zenobe Gramme (ZEN.BR) Financial Statements & Ratios : 6 days ago · Immo Zenobe Gramme (ZEN.BR) financials: annual and quarterly income statement, balance sheet and cash flow, with margins, growth rates and valuation ratios. (https://www.globalbankingandfinance.com/markets/zen-br/financials/)

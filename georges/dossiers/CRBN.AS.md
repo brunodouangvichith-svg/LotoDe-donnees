@@ -1,6 +1,6 @@
 # Corbion N.V. (CRBN.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 2,363
 - Devise : EUR
-- Capitalisation : 1,510,478,720
-- PER (12 mois) : 24.485981
-- PER (prévu) : 14.610507
-- Cours / valeur comptable : 1.9987794
+- Capitalisation : 1,505,866,496
+- PER (12 mois) : 24.411215
+- PER (prévu) : 14.565895
+- Cours / valeur comptable : 1.9926764
 - Marge nette : 5.0%
 - Marge opérationnelle : 8.0%
 - ROE : 8.4%
@@ -73,14 +73,14 @@ Prochaine publication de résultats : 2027-03-04
 
 ## Recherche web : secteur et parts de marché
 
-- Corbion NV (PK) (CSNVY) Publicly Disclosed Competitors ... : 2 days ago · Corbion NV (PK) (CSNVY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/CSNVY/competitors)
 - Corbion NV (PK) (CSNVY) Comparaison des Concurrents Déclarés ... : Corbion NV (PK) (CSNVY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/CSNVY/concurrents)
 - Top Corbion Competitors and Alternatives  Craft.co : Corbion's main competitors include BASF Group, Bayer, Lallemand, Tate & Lyle and DuPont. Compare Corbion to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/corbion/competitors)
 - Corbion N.V. (CRBN) Publicly Disclosed Competitors ... - ADVFN : Corbion N.V. (CRBN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/CRBN/competitors)
+- Corbion NV (PK) (CSNVY) Publicly Disclosed Competitors ... : 4 days ago · Corbion NV (PK) (CSNVY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/CSNVY/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Financial publications - Corbion : Dec 1, 2017 · Corbion, the Amsterdam-listed sustainable food-ingredients company that champions preservation through application of science, today publishes its results for the year ending 31 December 2025. (https://www.corbion.com/investor-relations/financial-publications)
 - Corbion Annual Report : For more than a century, Corbion has been a scientific innovator and trusted partner to the food industry, combining cutting-edge technologies with a collaborative, customer-centric approach to solve complex formulation challenges. (https://annualreport.corbion.com/annual-report-2025)
+- Financial publications - Corbion : Dec 1, 2017 · Corbion, the Amsterdam-listed sustainable food-ingredients company that champions preservation through application of science, today publishes its results for the year ending 31 December 2025. (https://www.corbion.com/investor-relations/financial-publications)
 - Comptes et résultats Corbion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Corbion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/corbion-NL0010583399-comptes.html)
 - Corbion Annual Report : This report gives an overview of Corbion’s main sustainability developments and results in 2025. Based on our double materiality assessment (DMA), we have determined the topics that are material to our stakeholders. (https://annualreport.corbion.totalservices.io/annual-report-2025/general-information-1)

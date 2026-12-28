@@ -1,6 +1,6 @@
 # SpareBank 1 SMN (MING.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,616
 - Devise : NOK
-- Capitalisation : 31,799,203,840
-- PER (12 mois) : 12.521295
-- PER (prévu) : 11.084858
-- Cours / valeur comptable : 1.0892116
+- Capitalisation : 31,979,472,896
+- PER (12 mois) : 12.592277
+- PER (prévu) : 11.147697
+- Cours / valeur comptable : 1.0953863
 - Marge nette : 46.2%
 - Marge opérationnelle : 58.4%
 - ROE : 12.9%
@@ -63,14 +63,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- SpareBank 1 SMN - Wikipedia : SpareBank 1 SMN is a Norwegian savings bank based in Trøndelag. The bank has 71 branches in 51 municipalities in Central Norway and is part of the bank alliance SpareBank 1. (https://en.wikipedia.org/wiki/SpareBank_1_SMN)
-- SpareBank 1 SMN (SRMGF) Stock Competitors & Similar Stocks ...Top SpareBank 1 SMN Alternatives, Competitors - CB Insight : SpareBank 1 SMN (SRMGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. SpareBank 1 SMN 's alternatives and competitors See how SpareBank 1 SMN compares to sim (https://seekingalpha.com/symbol/SRMGF/peers/comparison)
+- Les marques concurrente de SpareBank 1 SMN : La marque SpareBank 1 SMN, fondée en 2000 (Norvège), a 3047 marques concurrentes. SpareBank 1 SMN appartient à SpareBank 1 SMN, cotée à la bourse de Francfort. L'ISIN, code boursier de la société, est NO0006390301. Le secteur de SpareBank 1 SMN est B (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-sparebank-1-smn-40000014617-no0006390301/marques-concurrentes/)
 - Top SpareBank 1 SMN Alternatives, Competitors - CB Insights : SpareBank 1 SMN 's alternatives and competitors See how SpareBank 1 SMN compares to similar products. SpareBank 1 SMN 's top competitors include Spar Nord, Flekkefjord Sparebank, and Sparebanken More. (https://www.cbinsights.com/company/sparebank-1-smn/alternatives-competitors)
-- Best SpareBank 1 SMN Alternatives & Competitors (2026) : SpareBank 1 SMN operates in finance and serves businesses in Austins Ferry, Australia. Below is a curated list of companies that buyers most often evaluate alongside SpareBank 1 SMN, with quick access to revenue, team size, location and links to deta (https://compworth.com/company/sparebank-1-smn/alternatives)
+- SpareBank 1 SMN Peers & Key Competitors - GlobalData : Discover information and data insights on SpareBank 1 SMN's key competitors and market peers. (https://www.globaldata.com/company-profile/sparebank-1-smn/competitors/)
+- SpareBank 1 SMN (SRMGF) Stock Competitors & Similar Stocks ...SpareBank 1 SMN : Comparaison Sectorielle (Banques - Autre : SpareBank 1 SMN (SRMGF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Comparaison sectorielle SpareBank 1 SMN Banques - Autres (Services Financiers) - Perfor (https://seekingalpha.com/symbol/SRMGF/peers/comparison)
 
 ## Recherche web : résultats et perspectives
 
-- Kvartals- og årsrapporter  SpareBank 1 SMN : Kvartals- og årsrapporter fra tidligere SpareBank 1 Søre Sunnmøre Her finner du kvartals- og årsrapporter fra SpareBank 1 Søre Sunnmøre før fusjonen med SpareBank 1 SMN 2. mai 2023. (https://www.sparebank1.no/nb/smn/om-oss/investor/finansiell-info/kvartals-og-arsrapporter.html)
-- Sparebank 1 SMN (OL:MING) Annual Report - Investing.com UK : View the Sparebank 1 SMN financial summary, including income statement, balance sheet and cash flow highlights plus key OL:MING ratios. (https://uk.investing.com/equities/sparebank-1-smn-financial-summary)
+- Kvartals- og årsrapporter  SpareBank 1 SMN : Her finner du kvartals- og årsrapporter fra SpareBank 1 Søre Sunnmøre før fusjonen med SpareBank 1 SMN 2. mai 2023. (https://www.sparebank1.no/nb/smn/om-oss/investor/finansiell-info/kvartals-og-arsrapporter.html)
 - SpareBank 1 SMN 2026 filings: annual reports & disclosures : All 320 regulatory filings released by SpareBank 1 SMN in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-smn/2026/)
+- Résultats entreprise SPAREBANK 1 SMN, chiffre d'affaires (CA ... : Consultez les données financières de SPAREBANK 1 SMN SJI Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTSJI/)
 - Sparebank 1 SMN (MING) Earnings Date & Report - Investing.com : Get the latest Sparebank 1 SMN earnings report, revenues and EPS as well as upcoming MING earnings dates. (https://www.investing.com/equities/sparebank-1-smn-earnings)

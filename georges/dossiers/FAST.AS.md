@@ -1,6 +1,6 @@
 # Fastned B.V. (FAST.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 432
 - Devise : EUR
-- Capitalisation : 1,249,751,936
-- PER (prévu) : -47.438187
-- Cours / valeur comptable : 7.7648764
+- Capitalisation : 1,241,965,312
+- PER (prévu) : -47.142624
+- Cours / valeur comptable : 7.7164974
 - Marge nette : -15.1%
 - Marge opérationnelle : 5.2%
 - ROE : -27.0%
@@ -68,11 +68,14 @@ Prochaine publication de résultats : 2027-03-18
 
 ## Recherche web : secteur et parts de marché
 
-- Fastned BV (FAST) Publicly Disclosed Competitors Comparison ... : Fastned BV (FAST) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/FAST/competitors)
 - Fastned BV (FAST) Comparaison des Concurrents Déclarés ... : Fastned BV (FAST) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fastned-bv-FAST/concurrents)
+- Fastned BV (FAST) Publicly Disclosed Competitors Comparison ... : Fastned BV (FAST) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/FAST/competitors)
 - Fastned B.V. (FNEDF) Stock Competitors & Similar Stocks ... : Fastned B.V. (FNEDF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/FNEDF/peers/comparison)
-- Fastned B.V. : Performances sectorielles - Stations de recharge : Comparaison sectorielle Fastned B.V. Stations de recharge (Services aux collectivités) - Performances sectorielles FAST:AMS (https://www.zonebourse.com/cours/action/FASTNED-B-V-60225995/secteur/)
+- Analyse & Aperçu des parts de marché de Fastned B.V.  Similarweb : Voir les performances de Fastned B.V. en avril 2026, analyser l'état des actions et la situation financière de Fastned B.V., découvrir les principaux concurrents de Fastned B.V., son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/fastnedcharging.com/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Rapports financiers  Fastned : Accédez à nos derniers résultats financiers, les communiqués de presse, les webcasts et tout autre contenu pertinent. (https://www.fastnedcharging.com/fr/pour-les-entreprises/relations-investisseurs/rapports-financiers)
+- Comptes et résultats Fastned : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Fastned : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/fastned-NL0013654809-comptes.html)
+- Fastned B.V. 2026 filings — annual reports & disclosures : All 26 regulatory filings released by Fastned B.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/fastned-bv/2026/)
+- Fastned France : chiffre d'affaires, santé financière, bilans : Dec 5, 2026 · Filiale probable. Présidée par la société Fastned B V, elle fait vraisemblablement partie d'un groupe : ses comptes dépendent en partie des décisions du groupe (frais refacturés entre sociétés, trésorerie placée ou avancée, dividendes r (https://www.lescomptes.com/entreprise/fastned-france-853300010)

@@ -1,6 +1,6 @@
 # Hoffmann Green Cement Technologies Societe anonyme (ALHGR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 63
 - Devise : EUR
-- Capitalisation : 67,288,752
-- PER (prévu) : -9.125
-- Cours / valeur comptable : 1.1793215
+- Capitalisation : 66,551,336
+- PER (prévu) : -9.025
+- Cours / valeur comptable : 1.1663973
 - Marge nette : -78.4%
 - Marge opérationnelle : -64.4%
 - ROE : -29.7%
@@ -70,7 +70,7 @@ Prochaine publication de résultats : 2027-03-18
 - Hoffmann Green Cement Technologies SA : Comparaison ... : Comparaison sectorielle Hoffmann Green Cement Technologies SA Fabrication de ciment et béton (Matériaux de base) - Performances sectorielles 0VW: (https://www.zonebourse.com/cours/action/HOFFMANN-GREEN-CEMENT-TEC-125841135/secteur-consensus/)
 - HOFFMANN GREEN CEMENT TECHNOLOGIES - Societe.com : Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entreprise à partir d'u (https://www.societe.com/societe/hoffmann-green-cement-technologies-809705304.html)
 - HOFFMANN GREEN CEMENT TECHNOLOGIES : HGCT détenant la totalité des actions composant le capital social d’HOFFMANN MICROTECH, et s’engageant à les conserver jusqu’à la date de réalisation définitive de la fusion, il ne serait procédé à aucune augmentation de capital d’HGCT et aucun rappo (https://www.pappers.fr/entreprise/hoffmann-green-cement-technologies-809705304)
-- Résultats annuels 2025 : Hoffmann Green franchit un nouveau ... : COMMUNIQUÉ DE PRESSE - Mars 2026 Chaillé-sous-les-Ormeaux, le 26 mars 2026 – 8h00 CET : Hoffmann Green Cement Technologies (ISIN : FR0013451044, Mnémo : ALHGR) (« Hoffmann Green Cement » ou la « Société »), acteur industriel engagé dans la décarbonat (https://www.ciments-hoffmann.com/app/uploads/2026/03/CP_Hoffmann-Green_Resultats-annuels-2025_26032026_vf-1.pdf)
+- Informations financières - Hoffmann : Oct 30, 2026 · Retrouvez toutes les informations financières d'Hoffmann Green : résultats, rapports, indicateurs clés et performances de l’entreprise. (https://www.ciments-hoffmann.com/fr/investisseurs/informations-financieres/)
 
 ## Recherche web : résultats et perspectives
 

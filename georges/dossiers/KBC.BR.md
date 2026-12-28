@@ -1,6 +1,6 @@
 # KBC Group NV (KBC.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 39,803
 - Devise : EUR
-- Capitalisation : 44,829,749,248
-- PER (12 mois) : 11.488223
-- PER (prévu) : 9.651954
-- Cours / valeur comptable : 1.6221691
+- Capitalisation : 44,641,738,752
+- PER (12 mois) : 11.379127
+- PER (prévu) : 9.611475
+- Cours / valeur comptable : 1.6153659
 - Marge nette : 29.9%
 - Marge opérationnelle : 39.3%
 - ROE : 13.8%
@@ -62,14 +62,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- KBC Group Competitors and Alternatives (2026)  BankingNewsAI : Dec 16, 2026 · KBC competitors by market: BNP Paribas Fortis, ING and Belfius in Belgium, Revolut and bunq in payments, UniCredit in Central Europe. (https://www.bankingnewsai.com/banks/kbc/competitors)
-- KBC Competitors & Alternatives (2026) - ZoomInfo : KBC competitors & alternatives KBC Group NV is a prominent European financial institution providing integrated banking and insurance services, primarily focused on retail and SME customers in Belgium and Central Europe. As a leader in the bancassuran (https://www.zoominfo.com/competitors/kbc-group-nv/102810731)
+- KBC Competitors & Alternatives (2026) - ZoomInfo : Compare KBC competitors and alternatives. Explore top Universal Banking Services tools, key differences, features, and use cases to find the best fit. (https://www.zoominfo.com/competitors/kbc-group-nv/102810731)
+- KBC Group NV Peers & Key Competitors - GlobalData : Discover information and data insights on KBC Group NV's key competitors and market peers. KBC Group NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/kbc-group-nv/competitors/)
 - KBC Group NV (PK) (KBCSY) Publicly Disclosed Competitors ... : KBC Group NV (PK) (KBCSY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/KBCSY/competitors)
-- KBC Group NV (KDB) Competitive Analysis & Comparison (2026) : Oct 20, 2026 · Competition analysis of KBC Group NV (KDB). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/KDB/competition)
+- KBC Group NV (PK) (KBCSY) Comparaison des Concurrents ... : Sep 26, 2026 · KBC Group NV (PK) (KBCSY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/KBCSY/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- Investor Relations - KBC : 2 days ago · Assemblée générale KBC Groupe KBC share price € 107.30 +0.85 % À partir de 24.12.2026, 14:00 (https://www.kbc.com/fr/investor-relations.html)
-- Comptes et résultats KBC : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de KBC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kbc-BE0003565737-comptes.html)
+- Investor Relations - KBC : 4 days ago · KBC Groupe: Bénéfice de 1 152 millions d'euros pour le deuxième trimestre Voir plus de communiqués de presse (https://www.kbc.com/fr/investor-relations.html)
+- Comptes et résultats KBC : chiffre d'affaires, résultat net ... : 14 hours ago · Retrouvez les comptes consolidés IFRS de KBC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kbc-BE0003565737-comptes.html)
 - Corporate information - KBC Group RE : Annual report 2020 © KBC GROUP RE - 2026 Legal Disclaimer - Privacy Policy (https://www.kbcgroupre.lu/index.php?page=corporate_information&tab=annual_reports)
-- KBC Group NV (EBR:KBC) Financials Overview - Stock Analysis : 2 days ago · Financials overview for KBC Group NV (EBR:KBC) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ebr/KBC/financials/)
+- KBC Groupe NV Investor Relations: Annual Reports & Filings ... : Dec 31, 2025 · KBC Groupe NV investor relations: annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/kbc-groupe-nv/)

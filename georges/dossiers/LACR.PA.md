@@ -1,6 +1,6 @@
 # LACROIX Group SA (LACR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,807
 - Devise : EUR
-- Capitalisation : 84,045,416
-- PER (12 mois) : 5.6687894
-- PER (prévu) : 4.6233764
-- Cours / valeur comptable : 0.91403913
+- Capitalisation : 83,337,176
+- PER (12 mois) : 5.711974
+- PER (prévu) : 4.5844154
+- Cours / valeur comptable : 0.9063366
 - Marge nette : -3.8%
 - Marge opérationnelle : 5.5%
 - ROE : 9.0%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-03-30
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- LACROIX Group SA (LCRXF) Stock Competitors & Similar Stocks ...Lacroix Group SA, LACR:PAR profile - FT.com - Financial T : LACROIX Group SA (LCRXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 2 days ago · Lacroix Group SA (LACR:PAR) company profile with history, revenue, merger (https://seekingalpha.com/symbol/LCRXF/peers/comparison)
-- Lacroix Group SA, LACR:PAR profile - FT.com - Financial Times : 2 days ago · Lacroix Group SA (LACR:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=LACR:PAR)
-- LACROIX - Products, Competitors, Financials, Employees ... : About LACROIX LACROIX specializes in industrial IoT solutions and the manufacturing of electronic equipment across various sectors. The company offers products that facilitate the transition in automotive, avionics, home and connected buildings, and  (https://www.cbinsights.com/company/lacroix/alternatives-competitors)
-- Action LACROIX Group  Cours LACR Bourse Euronext Paris ...LACROIX Group: Actionnaires Dirigeants et Profil Société ...La : 2 days ago · LACROIX Group: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action LACROIX Group  LACR  FR0000066607  Euronext Paris 2 days ago · LACROIX Group est une ETI technolo (https://www.zonebourse.com/cours/action/LACROIX-GROUP-5782/)
+- LACROIX Group SA (LCRXF) Stock Competitors & Similar Stocks ...Lacroix Group (LACR) Publicly Disclosed Competitors ... - : LACROIX Group SA (LCRXF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. 4 days ago · Lacroix Group (LACR) key stats comparison - compare competitors by market (https://seekingalpha.com/symbol/LCRXF/peers/comparison)
+- Lacroix Group (LACR) Publicly Disclosed Competitors ... - ADVFN : 4 days ago · Lacroix Group (LACR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/LACR/competitors)
+- R˜port Annuel - lacroix-group.com : travers son activité Environment, LACROIX fournit également des équipements électroniques et des solutions IoT connectés et sécurisés pour optimiser la gestion des réseaux d’eau, des installations de chauffage, ventilation et climatisation, des résea (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/23/lacroix-rapport-annuel-2024.pdf)
+- LACROIX Group (EPA:LACR) Revenue - Stock Analysis : 4 hours ago · Current and historical revenue information for LACROIX Group SA (EPA:LACR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/LACR/revenue/)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats Lacroix Group : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Lacroix Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lacroix-group-FR0000066607-comptes.html)
-- R˜port Annuel - lacroix-group.com : ETI familiale cotée en bourse, avec un chiffre d’affaires de 635,5 millions d’euros en 2024, LACROIX allie l’agilité d’innovation, la capacité d’industrialisation, un savoir-faire technologique de pointe et une vision long terme au service des enjeux (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/23/lacroix-rapport-annuel-2024.pdf)
-- LACROIX Group 2025 filings — annual reports & disclosures : All 55 regulatory filings released by LACROIX Group in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lacroix-group/2025/)
-- PRESS RELEASE - lacroix-group.com : Sur l’ensemble de l’exercice 2024, LACROIX a enregistré un chiffre d’affaires consolidé (intégrant 4 mois du segment Signalisation et excluant City-Mobilité) de 635,6 M€, légèrement en deçà de la cible visé (« autour de 640 M€ »). Il est en retrait d (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/11/25-0210-cp-lacroix-ca-annuel-fr.pdf)
+- Comptes et résultats Lacroix Group : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Lacroix Group : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/lacroix-group-FR0000066607-comptes.html)
+- R˜port Annuel - lacroix-group.com : Avec près de 4 000 collaborateurs répartis dans 6 pays à travers le monde, l’activité a un chiffre d’affaires sur l’année 2024 qui s’élève à 511 millions d’euros en incluant les ventes intra-groupes, et représente environ 80% du chiffre d’affaires et (https://www.lacroix-group.com/wp-content/uploads/1/2025/03/23/lacroix-rapport-annuel-2024.pdf)
+- LACROIX Group 2026 filings: annual reports & disclosures : Jul 7, 2026 · All 44 regulatory filings released by LACROIX Group in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lacroix-group/2026/)
+- LACROIX Group Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · LACROIX Group is a technological equipment supplier that designs and manufactures electronic equipment and industrial Internet of Things (IoT) solutions. Investor relations documents and filings, free to read, in your AI assistant and  (https://financialfilings.com/companies/lacroix-group/)

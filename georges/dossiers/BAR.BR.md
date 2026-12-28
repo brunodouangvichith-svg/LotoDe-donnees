@@ -1,6 +1,6 @@
 # Barco NV (BAR.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,9 @@
 - Pays : Belgium
 - Effectif : 3,673
 - Devise : EUR
-- Capitalisation : 468,796,832
-- PER (12 mois) : 11.076924
-- PER (prévu) : 7.6451387
-- Cours / valeur comptable : 0.6920582
+- PER (12 mois) : 10.98077
+- PER (prévu) : 7.5787745
+- Cours / valeur comptable : 0.6860507
 - Marge nette : 4.7%
 - Marge opérationnelle : 5.1%
 - ROE : 6.4%
@@ -64,22 +63,22 @@ Prochaine publication de résultats : 2027-02-16
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Motley Fool · AMC vs. Roblox: Which Entertainment Stock Is a Better Buy for 2027?
 - 2026-12-19 · Simply Wall St. · How Investors May Respond To AMC Stock Blockbuster Release Buzz
 - 2026-09-25 · GuruFocus.com · Barco NV (BCNAF) (Q2 2026) Earnings Call Highlights: Order Book Climbs to EUR568 Million ...
 - 2026-08-12 · MarketBeat · Valens Semiconductor Q2 Earnings Call Highlights
 - 2026-08-12 · Moby · Valens Semiconductor Ltd. Q2 2026 Earnings Call Summary
-- 2026-05-23 · Simply Wall St. · How The Barco (ENXTBR:BAR) Investment Story Is Shifting As Analysts Turn More Cautious
 
 ## Recherche web : secteur et parts de marché
 
 - Barco NV (BCNAF) Stock Competitors & Similar Stocks ...Top Barco Competitors and Alternatives  Craft.coShareholder struc : Barco NV (BCNAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Barco's main competitors include Incotex Electronics Group, Daktronics, Leyard and Powertip Te (https://seekingalpha.com/symbol/BCNAF/peers/comparison)
 - Top Barco Competitors and Alternatives  Craft.co : Barco's main competitors include Incotex Electronics Group, Daktronics, Leyard and Powertip Technology. Compare Barco to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/barco/competitors)
-- Shareholder structure - Barco : Shareholder structure In this section, you can find an overview of shareholders who hold at least 3% of Barco's shares. (https://www.barco.com/en/about/investors/share-information/shareholder-structure)
-- Barco NV : Performances sectorielles - Ecrans d'affichage : Comparaison sectorielle Barco NV Ecrans d'affichage (Technologie) - Performances sectorielles BAR:EBR (https://www.zonebourse.com/cours/action/BARCO-NV-5972/secteur/)
+- Shareholder structure - Barco : Find an overview of shareholders holding at least 3% of Barco's shares. (https://www.barco.com/en/about/investors/share-information/shareholder-structure)
+- Barco NV Peers & Key Competitors - GlobalData : Discover information and data insights on Barco NV's key competitors and market peers. Barco NV peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/barco-nv/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Barco : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS de Barco : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/barco-BE0974362940-comptes.html)
-- BARCO NV (484939335) : Chiffre d'affaires, statuts, extrait d ...Barco NV -Annual Report 2025 - Annual financial report… : Jan 1, 2006 · BARCO NV à 8500 KORTRIJK () : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET Feb 10, 2026 · This is the Core report of Barco's 2025 integrated annual re (https://www.pappers.fr/entreprise/barco-nv-484939335)
-- Barco NV -Annual Report 2025 - Annual financial report… : Feb 10, 2026 · This is the Core report of Barco's 2025 integrated annual report. Other sections are available via the download center. (https://financialfilings.com/filings/barco-nv/annual-report/2026/39124343/)
-- Résultats entreprise BARCO, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BARCO 154852 LSE Intl : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/2u154852.LQ/)
+- BARCO NV (484939335) : Chiffre d'affaires, statuts, extrait d ...BAR - Barco NV Financials  MorningstarBarco NV -Annual  : Jan 1, 2006 · Cet historique recense les contentieux juridiques associés à l’entreprise, sans préjuger de sa responsabilité ni de l’issue des procédures. Aucune annonce BODACC n'a été publiée pour cette entreprise. 5 days ago · Review quarterly and a (https://www.pappers.fr/entreprise/barco-nv-484939335)
+- BAR - Barco NV Financials  Morningstar : 5 days ago · Review quarterly and annual revenue, net income, and cash flow for Barco NV (BAR:XBRU) stock through the last fiscal year. (https://www.morningstar.com/stocks/xbru/bar/financials)
+- Barco NV -Annual Report 2025 - Annual financial report… : Feb 10, 2026 · 2025 marked a turning point for Barco. After a challenging 2024, we navigated another year of high volatility with resilience and focus. While new headwinds emerged, we were able to stabilize our position and get back to growth - modes (https://financialfilings.com/filings/barco-nv/annual-report/2026/39124343/)

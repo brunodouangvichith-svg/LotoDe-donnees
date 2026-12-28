@@ -1,6 +1,6 @@
 # Crédit Agricole S.A. (ACA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 79,848
 - Devise : EUR
-- Capitalisation : 47,542,718,464
-- PER (12 mois) : 7.5942035
-- PER (prévu) : 6.39651
-- Cours / valeur comptable : 0.5959512
+- Capitalisation : 47,830,028,288
+- PER (12 mois) : 7.6400967
+- PER (prévu) : 6.435166
+- Cours / valeur comptable : 0.59955263
 - Marge nette : 26.0%
 - Marge opérationnelle : 41.6%
 - ROE : 9.3%
@@ -67,14 +67,14 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse SWOT du Crédit Agricole (2026) : forces, faiblesses : October 10, 2026 - Banque de détail en France : BNP Paribas, BPCE, Société Générale, Crédit Mutuel, La Banque Postale. 
-- Cours de l'action Crédit Agricole : Analyses techniques et prévisions : October 24, 2026 - Comme concurrent direct du groupe Crédit Agricole, on a entre autres : BNP Parisbas, Société Générale et bien plus encore. 
-- Action Crédit Agricole : cours, prévisions 2026 et avis : 3 weeks ago - Crédit Agricole évolue dans un secteur bancaire européen en pleine consolidation, où il doit faire face aux grands groupes… 
-- La Banque Postale, Crédit Agricole, Crédit Mutuel... Quelle banque gagne le plus d'argent ? : March 4, 2025 - En détails, le groupe Crédit Agricole détient 29,3% des parts du marché pour 17 milliards d'euros de chiffres d'affaires, BPCE… 
+- Crédit agricole — Wikipédia : Les opérations de prise de contrôle réalisées par le groupe lui ont permis, tant de conforter sa position de leader français de la banque de détail, que d'élargir sa position de banque d'investissement et de marchés et d'étoffer son réseau de succurs (https://fr.wikipedia.org/wiki/Crédit_agricole)
+- Credit Agricole SA (ACA) Comparaison des Concurrents Déclarés ... : Credit Agricole SA (ACA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/credit-agricole-ACA/concurrents)
+- Concurrents de credit-agricole.fr - Top sites comme credit ... : Les 10 sites les plus performants comme credit-agricole.fr en novembre 2026 sont classés par leur affinité avec credit-agricole.fr en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/credit-agricole.fr/competitors/)
+- Chiffres clés Crédit Agricole S.A. : Retrouvez les principaux chiffres clés sur le Crédit Agricole S.A. et le Groupe : effectifs, répartition du capital, statuts, données financières (https://www.credit-agricole.com/finance/blocs-finance/chiffres-cles-credit-agricole-s.a)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers de Crédit Agricole S.A.Banque des ... : Oct 30, 2026 · Résultats financiers de Crédit Agricole S.A. Retrouvez les derniers résultats financiers de Crédit Agricole S.A. & les interviews organisées pour la présentation des résultats. (https://www.credit-agricole.com/finance/resultats-financiers)
-- Chiffres clés Crédit Agricole S.A. : Retrouvez les principaux chiffres clés sur le Crédit Agricole S.A. et le Groupe : effectifs, répartition du capital, statuts, données financières (https://www.credit-agricole.com/finance/blocs-finance/chiffres-cles-credit-agricole-s.a)
-- Financial results  Crédit agricole : Oct 30, 2026 · Financial results Access quarterly documents and interviews presenting Crédit Agricole S.A.’s latest financial results. (https://invest.credit-agricole.com/en/financial-and-non-financial-information/financial-results)
-- Crédit Agricole S.A. : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Crédit Agricole S.A. : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/credit-agricole-FR0000045072-comptes.html)
+- CREDIT AGRICOLE SA : Résultats 4ème trimestre 2025 et de l’année 2025 - ACTIVITÉ DYNAMIQUE ET RÉSULTATS ÉLEVÉS EN 2025 : February 4, 2026 - Le chiffre d’affaires annuel atteint un niveau record de 52,4 milliards d’euros. 
+- CREDIT AGRICOLE SA : Résultats 4ème trimestre 2025 et de l’année 2025 - ACTIVITÉ DYNAMIQUE ET RÉSULTATS ÉLEVÉS EN 2025 – : Le chiffre d’affaires annuel atteint un niveau record de 52,4 milliards d’euros. 
+- RÉSULTATS DU 4EME TRIMESTRE ET DE L’ANNEE 2025 : February 6, 2026 - SOLIDITÉ FINANCIÈRE - CRÉDIT AGRICOLE S.A. ... GEA : Gestion de l’épargne et Assurances ; GC : Grandes clientèles ; SFS : Services financiers spécialisés ; BP : Banques de proximité ; AHM… 
+- Crédit Agricole SA a généré un profit net supérieur à 7 milliards d'euros en 2025 - L'Agefi : February 4, 2026 - Crédit Agricole SA publie pour l’année 2025 un résultat net de 7,07 milliards d’euros, en léger retrait par rapport au record… 

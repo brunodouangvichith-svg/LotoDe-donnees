@@ -1,6 +1,6 @@
 # Dassault Systèmes SE (DSY.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 26,999
 - Devise : EUR
-- Capitalisation : 30,847,719,424
-- PER (12 mois) : 23.70707
-- PER (prévu) : 16.17349
-- Cours / valeur comptable : 3.2137477
+- Capitalisation : 30,926,583,808
+- PER (12 mois) : 23.767677
+- PER (prévu) : 16.16782
+- Cours / valeur comptable : 3.2219636
 - Marge nette : 21.3%
 - Marge opérationnelle : 25.5%
 - ROE : 14.9%
@@ -78,11 +78,14 @@ Prochaine publication de résultats : 2027-02-03
 
 ## Recherche web : secteur et parts de marché
 
-- Top Dassault Systèmes Competitors & Alternatives 2026 ... : Learn more about the top Dassault Systèmes competitors & alternatives. Read the latest reviews and find the best Manufacturing Execution Systems software. (https://www.gartner.com/reviews/market/manufacturing-execution-systems/vendor/dassault-systemes/alternatives)
-- Dassault Systèmes : analyse du groupe et chiffres clés - Xerfi : Sep 7, 2026 · Étude de marché : Dassault Systèmes – Analyse du groupe et chiffres clés. Chiffres clés et tendances rédigés par nos directeurs d'études.. Extrait disponible (https://www.xerfi.com/presentationetude/dassault-systemes_ent69)
+- Top Dassault Systèmes Competitors & Alternatives 2026 ... : Check out real reviews verified by Gartner to see how Dassault Systèmes compares to its competitors and find the best software or service for your organization. (https://www.gartner.com/reviews/market/manufacturing-execution-systems/vendor/dassault-systemes/alternatives)
+- Dassault Systèmes : analyse du groupe et chiffres clés - Xerfi : Sep 7, 2026 · Avec un chiffre d’affaires de 6,2 Md€ en 2025, Dassault Systèmes occupe le 1er rang des éditeurs de logiciels en France et le 2e rang en Europe (derrière l’Allemand SAP). (https://www.xerfi.com/presentationetude/dassault-systemes_ent69)
 - Dassault Systemes SA (DSY) Comparaison des Concurrents ... : Dassault Systemes SA (DSY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/dassault-systemes-DSY/concurrents)
-- Top Dassault Systèmes Competitors & Alternatives 2026 ... : Learn more about the top Dassault Systèmes competitors & alternatives. Read the latest reviews and find the best Cloud Database Management Systems (Transitioning to Cloud Operational Database Management Systems) software. (https://www.gartner.com/reviews/market/cloud-database-management-systems/vendor/dassault-systemes/alternatives)
+- Top Dassault Systèmes Competitors & Alternatives 2026 ... : Learn more about the top Dassault Systèmes competitors & alternatives. Read the latest reviews and find the best Supply Chain Planning Solutions software. (https://www.gartner.com/reviews/market/supply-chain-planning-solutions/vendor/dassault-systemes/alternatives)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Rapports annuels - Dassault Systèmes : Dassault Systèmes, « The 3D EXPERIENCE Company », offre aux entreprises et aux particuliers les univers virtuels nécessaires à la conception d’innovations durables. (https://investor.3ds.com/fr/earnings-reports/annual-report)
+- Annual Reports - Dassault Systèmes : Dassault Systèmes, the 3D EXPERIENCE Company, provides business and people with virtual universes to imagine sustainable innovations. Its world-leading solutions transform the way products are designed, produced, and supported. (https://investor.3ds.com/earnings-reports/annual-report)
+- Comptes et résultats Dassault Systèmes : chiffre d'affaires ... : 14 hours ago · Retrouvez les comptes consolidés IFRS de Dassault Systèmes : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/dassault-systemes-FR0014003TT8-comptes.html)
+- Rapports d'activité - Dassault SystèmesDassault Systèmes : résultats en ligne avec les objectifs au ...Dassault Systèmes : Rapports annuels de Dassault Systèmes Nos rapports annuels rassemblent nos informations liées à la finance, à la gouvernance mais aussi à la responsabilité sociale, sociétale et environnementale. Chiffre d'affaires total et chiffre d'affaires logicie (https://www.3ds.com/fr/insights/corporate-reports)

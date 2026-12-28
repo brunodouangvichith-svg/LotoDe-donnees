@@ -1,6 +1,6 @@
 # Eurofins Scientific SE (ERF.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Luxembourg
 - Effectif : 65,000
 - Devise : EUR
-- Capitalisation : 16,094,321,664
-- PER (12 mois) : 32.6875
-- PER (prévu) : 19.726007
-- Cours / valeur comptable : 4.5142417
+- Capitalisation : 16,142,190,592
+- PER (12 mois) : 32.78472
+- PER (prévu) : 19.86092
+- Cours / valeur comptable : 4.5276685
 - Marge nette : 7.2%
 - Marge opérationnelle : 14.1%
 - ROE : 11.3%
@@ -73,11 +73,14 @@ Prochaine publication de résultats : 2027-01-28
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Eurofins Scientific : chiffres clés, concurrents, SWOT : Il intervient sur un large éventail de secteurs, de l’industrie aux services, en passant par l’énergie, les biens de consommation, le négoce ou les… 
+- Eurofins Scientific : comment les acquisitions ont façonné un leader mondial de la bioanalyse  Xerfi : October 22, 2026 - Carso et Mérieux NutriSciences figurent parmi les concurrents d’Eurofins en France, aux côtés de Phytocontrol, ALS et Qualtech. 
+- Eurofins : la rentabilisation du réseau de laboratoires à l’épreuve du ralentissement de la croissance (Deep Dive) : 2 weeks ago - Dans les analyses alimentaires, ses principaux concurrents sont SGS et Mérieux NutriSciences. 
+- Eurofins Scientific SE : La croissance peut-elle tenir ?  Zonebourse : February 17, 2022 - En effet, Eurofins Scientific n’a pas vraiment de concurrent global (on pourrait tout de même citer SGS, Bureau Veritas et Intertek) mais… 
 
 ## Recherche web : résultats et perspectives
 
 - Eurofins  Reports : Apr 22, 2026 · Latest Annual Report Read Eurofins' full year report for 2025 or see below for other financial reports, presentations and documents. (https://www.eurofins.com/en/investors/reports-and-presentations/)
-- Eurofins Scientific : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Eurofins Scientific : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurofins-scient-FR0014000MR3-comptes.html)
-- Eurofins 2025 Full Year Results Press Release : Eurofins will hold a conference call with analysts and investors today at 15:00 CET to discuss the results and the performance of Eurofins, as well as its outlook, and will be followed by a questions and answers (Q&A) session. (https://cdnmedia.eurofins.com/corporate-eurofins/media/04ufkxud/eurofins-2025-full-year-results-press-release.pdf)
 - Résultats entreprise EUROFINS SCIENTIFIC, chiffre d'affaires ... : Consultez les données financières de EUROFINS SCIENTIFIC ERF Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPERF/)
+- Eurofins Scientific : comptes, chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Eurofins Scientific : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/eurofins-scient-FR0014000MR3-comptes.html)
+- Société EUROFINS SCIENTIFIC SE : Chiffre d'affaires, statuts ... : Information générée automatiquement à partir des actes publiés par les sociétés EUROFINS SCIENTIFIC SE et EUROFINS BIOPHARMA PRODUCT TESTING & PROFESSIONAL SCIENTIFIC SERVICES FRANCE HOLDING (https://www.pappers.fr/entreprise/eurofins-scientific-se-350807947)

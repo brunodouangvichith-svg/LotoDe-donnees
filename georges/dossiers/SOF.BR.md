@@ -1,6 +1,6 @@
 # Sofina Société Anonyme (SOF.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 84
 - Devise : EUR
-- Capitalisation : 10,301,858,816
-- PER (12 mois) : 7.5622406
-- Cours / valeur comptable : 0.89317435
+- Capitalisation : 10,308,923,392
+- PER (12 mois) : 7.5674267
+- Cours / valeur comptable : 0.8937869
 - Marge nette : 93.9%
 - Marge opérationnelle : 95.6%
 - ROE : 12.8%
@@ -19,7 +19,7 @@
 - Liquidité générale : 21.98
 - Rendement du dividende (%) : 1.26
 - Bêta : 1.176
-- Plus haut 52 sem. : 292.4
+- Plus haut 52 sem. : 293.6
 - Plus bas 52 sem. : 203.6
 
 ## Activité (Yahoo Finance)
@@ -63,11 +63,11 @@ Prochaine publication de résultats : 2027-03-23
 - Sofina - Wikipedia : Sofina, Société Financière de Transports et d'Entreprises Industrielles, is a Belgian holding company, headquartered in Brussels with offices in Singapore and Luxembourg. As part of the Bel20 index, it is one of the twenty largest capitalisation in B (https://en.wikipedia.org/wiki/Sofina)
 - Sofina — Wikipédia : Plus ancienne holding ou société de portefeuille de Belgique en activité 10, elle investit dans des entreprises en Europe, aux Etats-Unis, et en Asie. Elle détient notamment des participations dans Biomérieux, Byju's, Cognita (en), Colruyt, Danone, N (https://fr.wikipedia.org/wiki/Sofina)
 - Sofina - Société d’investissement : Nous investissons dans un groupe diversifié d'entreprises innovantes en forte croissance, à travers différentes zones géographiques, secteurs et stades de développement. (https://www.sofinagroup.com/fr)
-- Sofina SA, SOF:BRU profile - FT.com - Financial Times : 2 days ago · Sofina SA (SOF:BRU) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=SOF:BRU)
+- Sofina SA, SOF:BRU profile - FT.com - Financial Times : 15 hours ago · Sofina SA is a Belgium-based company. The Company operates as a global investment company. Its activities are conducted through two complementary investment platforms, Sofina Direct and Sofina... (https://markets.ft.com/data/equities/tearsheet/profile?s=SOF:BRU)
 
 ## Recherche web : résultats et perspectives
 
+- Sofina Investor Reports and Publications : View Sofina investor annual reports, presentations, and other key resources. (https://www.sofinagroup.com/en/investors/reports-and-publications)
 - Rapports et publications - Sofina : Consultez les rapports annuels, les présentations et autres ressources clés destinés aux investisseurs de Sofina. (https://www.sofinagroup.com/fr/investisseurs/rapports-et-publications)
-- Comptes et résultats Sofina : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Sofina : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sofina-BE0003717312-comptes.html)
-- Société SARL SOFINA : Chiffre d'affaires, statuts, extrait d ... : Jul 17, 2003 · SARL SOFINA à BRON (69500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/sarl-sofina-449372994)
+- Comptes et résultats Sofina : chiffre d'affaires, résultat ... : 15 hours ago · Retrouvez les comptes consolidés IFRS de Sofina : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/sofina-BE0003717312-comptes.html)
 - Résultats entreprise SOFINA, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SOFINA BE0003717312 After Hours : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/6rPBE0003717312/)

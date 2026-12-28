@@ -1,6 +1,6 @@
 # Artmarket.com (PRC.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 50
 - Devise : EUR
-- Capitalisation : 20,952,272
-- Cours / valeur comptable : 0.67975837
+- Capitalisation : 20,885,758
+- Cours / valeur comptable : 0.6776004
 - Marge nette : -4.0%
 - Marge opérationnelle : -6.6%
 - Dette / capitaux propres (%) : 0.006
@@ -60,15 +60,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Art Market Information and Auction Data  Artmarket : Discover Artmarket, the company behind Artprice: auction data, documentary archives, market analysis and vertical AI for the global Art Market. (https://www.artmarket.com/)
+- Marché de l’Art : informations et données d’enchères  Artmarket : Découvrez Artmarket, la société à l’origine d’Artprice : données d’enchères, archives documentaires, analyses du Marché et IA verticale pour le Marché mondial de l’Art. (https://www.artmarket.com/fr/)
+- Artmarket.com : secteur d’activité, comparables et ...ARTMARKET.COM Cours Action PRC, Cotation Bourse Euronext ...Artmar : Artmarket.com et son secteur Médias : comparaison avec 55 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Le cours de l'action ARTMARKET.COM PRC en temps réel sur Boursorama : historique de la cotation su (https://www.abcbourse.com/marches/secteur/PRCp)
+- ARTMARKET.COM Cours Action PRC, Cotation Bourse Euronext ... : Le cours de l'action ARTMARKET.COM PRC en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPPRC/)
 
 ## Recherche web : résultats et perspectives
 

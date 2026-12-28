@@ -1,6 +1,6 @@
 # Sea1 Offshore Inc. (SEA1.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 756
 - Devise : NOK
-- Capitalisation : 4,291,547,392
-- PER (12 mois) : 5.2439027
-- PER (prévu) : 7.2231455
-- Cours / valeur comptable : 1.0430009
+- Capitalisation : 4,360,642,048
+- PER (12 mois) : 5.32833
+- PER (prévu) : 7.3394394
+- Cours / valeur comptable : 1.0597935
 - Marge nette : 28.5%
 - Marge opérationnelle : 20.0%
 - ROE : 20.1%
@@ -76,11 +76,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- Sea1 Offshore Inc. (SIOMF) Stock Competitors & Similar Stocks ...Sea1 Offshore Inc (0I21) Comparaison des Concurrents Dé : Sea1 Offshore Inc. (SIOMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Sea1 Offshore Inc (0I21) comparaison des indicateurs - comparez les concurrents par  (https://seekingalpha.com/symbol/SIOMF/peers/comparison)
 - Sea1 Offshore Inc (0I21) Comparaison des Concurrents Déclarés ... : Sea1 Offshore Inc (0I21) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0I21/concurrents)
+- Sea1 Offshore Inc. (SIOMF) Stock Competitors & Similar Stocks ...Sea1 Offshore Inc (OSL:SEA1) Competitors 2025 - GuruFoc : Sea1 Offshore Inc. (SIOMF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Compare Sea1 Offshore Inc (OSL:SEA1) to competitors with price, technicals, performa (https://seekingalpha.com/symbol/SIOMF/peers/comparison)
 - Sea1 Offshore Inc (OSL:SEA1) Competitors 2025 - GuruFocus : Compare Sea1 Offshore Inc (OSL:SEA1) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/OSL:SEA1/analysis)
 - Sea1 Offshore Inc. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Sea1 Offshore Inc. Services liés au pétrole (Energie) - Performances sectorielles SIOMF: (https://www.zonebourse.com/cours/action/SEA1-OFFSHORE-INC-159091249/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sea1 Offshore Inc.: Financial Data Forecasts Estimates and ... : SEA1 OFFSHORE INC. This super rating is the result of a weighted average of the rankings based on the following ratings: Valuation (Composite), EPS Revisions (4 months), and Visibility (Composite). We recommend that you carefully review the associate (https://www.marketscreener.com/quote/stock/SEA1-OFFSHORE-INC-1413278/finances/)
+- Résultats entreprise SEA1 OFFSHORE, chiffre d'affaires (CA ... : Consultez les données financières de SEA1 OFFSHORE S5H0 Tradegate : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur ... (https://www.boursorama.com/cours/societe/chiffres-cles/1mTS5H0/)
+- Sea1 Offshore Inc. publie ses résultats pour le troisième ... : Nov 6, 2026 · Au troisième trimestre, le chiffre d’affaires s’est élevé à 79,72 millions de dollars des États-Unis (USD), contre 63,44 millions de dollars un an plus tôt. Le résultat net s’est établi à 20,12... (https://www.zonebourse.com/actualite-bourse/sea1-offshore-inc-publie-ses-resultats-pour-le-troisieme-trimestre-et-les-neuf-mois-clos-le-30-sept-ce785fd2df8cf12d)
+- Sea1 Offshore Inc (OB:SEA1) Revenue - Investing.com : Dec 11, 2026 · Sea1 Offshore's operated at median revenue of 2.737 billion from fiscal years ending December 2021 to 2025. Looking back at the last 5 years, Sea1 Offshore's revenue peaked in December... (https://www.investing.com/pro/OB:SEA1/explorer/total_rev)

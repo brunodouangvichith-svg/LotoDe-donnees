@@ -1,6 +1,6 @@
 # Vogo SA (ALVGO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -70,7 +70,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- VOGO (EPA:ALVGO)  VOGO : Résultats Annuels 2025. : April 16, 2026 - Sur l’exercice, le Groupe a enregistré un chiffre d’affaires de 11,2 M€, en croissance de 6%, porté par un second semestre… 
-- Vogo : des perspectives favorables malgré une perte de 1,6 ME en 2024 : April 16, 2025 - Ainsi, le chiffre d'affaires de Vogo atteint 10,6 millions d'euros, en croissance de +10% par rapport à l'année 2023. 
-- VOGO (EPA:ALVGO)  VOGO : Résultats Annuels 2024 : Progression du chiffre d’affaires (+10%). Forte augmentation des reven : December 9, 2025 - Résultats Annuels 2024 : Progression du chiffre d’affaires (+10%) · Forte augmentation des revenus récurrents (+39%) 
-- VOGO : Résultats Annuels 2024  Zonebourse : April 16, 2025 - Chiffre d'affaires · 9 616 · 10 603 · +10% · Il s'élève à 456 K€ (contre -557 K€ en 2023). 
+- VOGO : Résultats Annuels 2025. - 16/04/2026 à 17:45 - Boursorama : Apr 16, 2026 · Sur l’exercice, le Groupe a enregistré un chiffre d’affaires de 11,2 M€, en croissance de 6%, porté par un second semestre particulièrement dynamique (+20%), traduisant le retour à une... (https://www.boursorama.com/bourse/actualites/vogo-resultats-annuels-2025-cb039e80ff52eb74a07f85292f81d86c)
+- Comptes et résultats Vogo : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Vogo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/vogo-FR0011532225-comptes.html)
+- VOGO 2026 filings — annual reports & disclosures : All 24 regulatory filings released by VOGO in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/vogo/2026/)
+- Résultats Annuels 2024 : Progression du chiffre d’affaires (+10%) : VOGO (ISIN : FR0011532225 - ALVGO) annonce la publication de ses résultats annuels au 31 décembre 2024, arrêtés par le Conseil d’Administration le 15 avril 2025. VOGO affiche des résultats en amélioration, avec en particulier un EBITDA positif sur l’ (https://www.vogo-group.com/wp-content/uploads/2025/04/VOGO-CP-RA2024-FR.pdf)

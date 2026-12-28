@@ -1,6 +1,6 @@
 # Parrot S.A. (PARRO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 469
 - Devise : EUR
-- Capitalisation : 289,601,600
-- PER (12 mois) : 133.71428
-- PER (prévu) : -40.69565
-- Cours / valeur comptable : 9.060987
+- Capitalisation : 289,292,224
+- PER (12 mois) : 133.57143
+- PER (prévu) : -40.652176
+- Cours / valeur comptable : 9.051308
 - Marge nette : 2.0%
 - Marge opérationnelle : 2.9%
 - ROE : 4.3%
@@ -66,14 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Parrot (entreprise) — Wikipédia : Parrot, officiellement Parrot Drones, est une entreprise française spécialisée dans la fabrication de drones fondée en 1994. Présente sur le marché des drones grand public (Parrot Disco, etc.), les jouets robotiques et les équipements connectés (Parr (https://fr.wikipedia.org/wiki/Parrot_(entreprise))
+- Parrot (entreprise) — Wikipédia : L'entreprise française est confrontée à une concurrence chinoise, notamment de la part de l'entreprise DJI 21, 22. Elle répond à cette concurrence en mettant en garde les pouvoirs publics européens et américains sur les risques d’attribution d’ appel (https://fr.wikipedia.org/wiki/Parrot_(entreprise))
 - Parrot (PARRO) Comparaison des Concurrents Déclarés ... : Parrot (PARRO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/parrot-PARRO/concurrents)
-- Parrot : secteur d’activité, comparables et performances ... : Parrot et son secteur Équipements de télécommunications : comparaison avec 16 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et… (https://www.abcbourse.com/marches/secteur/PARROp)
-- Parrot SA Peers & Key Competitors - GlobalData : Parrot SA peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/parrot-sa/competitors/)
+- Parrot SA Peers & Key Competitors - GlobalData : Discover information and data insights on Parrot SA's key competitors and market peers. (https://www.globaldata.com/company-profile/parrot-sa/competitors/)
+- Parrot : secteur d’activité, comparables et performances ... : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/PARROp)
 
 ## Recherche web : résultats et perspectives
 
 - Rapports financiers annuels et semestriels - Parrot : Apr 16, 2025 · RAPPORT ANNUEL / DOCUMENT D'ENREGISTREMENT UNIVERSEL Rapports financiers annuels et semestriels Cliquez sur les rapports ci-dessous pour télécharger les rapports en PDF. 2026-04-09 Document d'enregistrement universel 2025 Télécharger a (https://www.parrot.com/fr/corporate/rapports-financiers-annuels-et-semestriels)
-- Publications financières - Parrot : Jul 31, 2026 · Publications financières L'année fiscale va du 1er janvier au 31 décembre. Parrot publie son chiffre d'affaires consolidés chaque trimestres. Les publications des résultats semestriels et annuels sont complétées des éléments du compte  (https://www.parrot.com/fr/corporate/publications-financieres)
+- Publications financières - Parrot : Jul 31, 2026 · Parrot publie son chiffre d'affaires consolidés chaque trimestres. Les publications des résultats semestriels et annuels sont complétées des éléments du compte de résultat, du bilan et des flux de trésorerie consolidés. (https://www.parrot.com/fr/corporate/publications-financieres)
 - Comptes et résultats Parrot : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Parrot : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/parrot-FR0004038263-comptes.html)
-- Parrot relève sa prévision de chiffre d'affaires 2026 : Dec 10, 2026 · (Boursier.com) — Le groupe Parrot relève ses perspectives de chiffre d'affaires 2026 en annonçant bénéficier d'une dynamique commerciale de l'activité micro drones supérieure à ses ... (https://www.boursier.com/actions/actualites/news/parrot-releve-sa-prevision-de-chiffre-d-affaires-2026-1000031.html)
+- Parrot relève sa prévision de chiffre d'affaires 2026 : Dec 10, 2026 · (Boursier.com) — Le groupe Parrot relève ses perspectives de chiffre d'affaires 2026 en annonçant bénéficier d'une dynamique commerciale de l'activité micro drones supérieure à ses... (https://www.boursier.com/actions/actualites/news/parrot-releve-sa-prevision-de-chiffre-d-affaires-2026-1000031.html)

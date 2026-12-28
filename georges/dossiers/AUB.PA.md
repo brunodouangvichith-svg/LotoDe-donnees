@@ -1,6 +1,6 @@
 # Aubay Société Anonyme (AUB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -64,22 +64,22 @@ Prochaine publication de résultats : 2027-03-17
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Aubay — Wikipédia : Aubay est une entreprise de services du numérique (ESN) française, qui agit principalement auprès des grands groupes des secteurs de la banque, de la finance et de l'assurance. (https://fr.wikipedia.org/wiki/Aubay)
-- AUBAY : Experts en transformation digitale : En 2024, Aubay poursuit son développement et recrute 1 500 nouveaux consultants en transformation digitale en CDI dont près de 700 en France. (https://aubay.com/)
-- Investors - Aubay : Stock market information Euronext, Compartiment B ISIN FR0000063737-AUB Reuters AUBT.PA Bloomberg AUB:FP (https://aubay.com/en/investors/)
-- Société AUBAY (391504693) : Chiffre d'affaires, statuts ...Aubay (AUB) Comparaison des Concurrents Déclarés Publiquement : AUBAY à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... Aubay (AUB) comparaison des indicateurs - comparez les concurrents par capitalisati (https://www.pappers.fr/entreprise/aubay-391504693)
+- AUBAY : Experts en transformation digitale : Avec une équipe de plus de 9 000 consultants passionnés, en transformation digitale nous sommes un acteur majeur du secteur de l’IT en Europe, présent dans 7 pays, répartis en 23 bureaux. (https://aubay.com/)
+- Société AUBAY (391504693) : Chiffre d'affaires, statuts ...Les marques concurrente de aubayAubay: Actionnaires Dirigeant : AUBAY à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET aubay, créée en 2000 (France), a 4 marques sœurs et 2344 marques concurrentes. a (https://www.pappers.fr/entreprise/aubay-391504693)
+- Les marques concurrente de aubay : aubay, créée en 2000 (France), a 4 marques sœurs et 2344 marques concurrentes. aubay est une marque de la société Aubay Technology, cotée à la bourse de Paris. Le code ISIN de Aubay Technology (numéro mondial de société cotée) est FR0000063737. Le se (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-aubay-10074316500-fr0000063737/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - 6 – Informations financières - Aubay : 6 – Informations financières Retrouvez l’ensemble des informations financières : Les chiffres clés Les communiqués de presse d’annonce des résultats Les données semestrielles et annuelles (https://aubay.com/investisseurs/informations-financieres/)
-- 8 – Communiqués financiers - Aubay : 8 – Communiqués financiers Retrouvez l’ensemble des communiqués financiers Aubay par année. (https://aubay.com/investisseurs/communiques-financiers/)
-- Comptes et résultats Aubay : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS d'Aubay : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aubay-FR0000063737-comptes.html)
-- Société AUBAY (391504693) : Chiffre d'affaires, statuts ...EPA:AUBT Financials  Aubay - Investing.comAubay Société Anony : AUBAY à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... Explore the EPA:AUBT financials. Find the Aubay financial statements for a comprehe (https://www.pappers.fr/entreprise/aubay-391504693)
+- 8 – Communiqués financiers - Aubay : Retrouvez l’ensemble des communiqués financiers Aubay par année. Aubay et CGI annoncent un projet de rapprochement des activités d’Aubay avec CGI. Lire le Communiqué. (https://aubay.com/investisseurs/communiques-financiers/)
+- Comptes et résultats Aubay : chiffre d'affaires, résultat net ... : 14 hours ago · Retrouvez les comptes consolidés IFRS d'Aubay : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/aubay-FR0000063737-comptes.html)
+- Société AUBAY (391504693) : Chiffre d'affaires, statuts ...Résultats entreprise AUBAY, chiffre d'affaires (CA) et bilan  : AUBAY à BOULOGNE-BILLANCOURT (92100) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET Consultez les données financières de AUBAY AUB Euronext Paris : compte de résult (https://www.pappers.fr/entreprise/aubay-391504693)

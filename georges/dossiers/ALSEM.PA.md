@@ -1,6 +1,6 @@
 # SEMCO Technologies Société anonyme (ALSEM.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 59
 - Devise : EUR
-- Capitalisation : 432,675,936
-- PER (12 mois) : 36.842106
-- PER (prévu) : 25.93361
-- Cours / valeur comptable : 18.485914
+- Capitalisation : 432,160,864
+- PER (12 mois) : 36.79825
+- PER (prévu) : 25.902739
+- Cours / valeur comptable : 18.463907
 - Marge nette : 27.4%
 - Marge opérationnelle : 36.4%
 - Dette / capitaux propres (%) : 13.762
@@ -64,14 +64,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Société SEMCO TECHNOLOGIES à CASTRIES (34160). Chiffre d ... : Annonce JAL - Mouvement des Dirigeants SEMCO TECHNOLOGIES sociéte par actions simplifiée à associé unique au capital de 1 000 000 Euros Zac Via Domitia 165 Avenue des Cocardières, 34160 CASTRIES 819 668 427 R.C.S MONTPELLIER Le 5 juin 2025, lAssemblé (https://www.societe.com/societe/semco-technologies-819668427.html)
-- Société SEMCO TECHNOLOGIES : Chiffre d'affaires, statuts ... : SEMCO TECHNOLOGIES à CASTRIES (34160) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/semco-technologies-819668427)
-- Notre entreprise  Histoire, valeurs & expertises  SEMCO : Notre entreprise SEMCO Technologies SEMCO Technologies est votre partenaire exper t pour soutenir vos procédés critiques grâce à des solutions fiables et innovantes de gestion thermique des wafers avec le plus faible impact particulaire et contaminat (https://www.semco-tech.com/fr/notre-entreprise/)
-- Semco Technologies SA, ALSEM:PAR profile - FT.com : 2 days ago · Semco Technologies SA (ALSEM:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALSEM:PAR)
+- Semco Technologies SA, ALSEM:PAR profile - FT.com : 4 days ago · Semco Technologies SA (ALSEM:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALSEM:PAR)
+- Société SEMCO TECHNOLOGIES à CASTRIES (34160). Chiffre d ... : Accédez à une synthèse de toutes les informations en notre possession pour cette entreprise sur les aspects légaux, juridiques, financiers, actionnariats et de conformité. Utilisez le rapport complet officiel pour analyser une entreprise à partir d'u (https://www.societe.com/societe/semco-technologies-819668427.html)
+- Notre entreprise  Histoire, valeurs & expertises  SEMCO : La mission première de SEMCO Technologies est de fournir des solutions industrielles et technologiques de pointe à l’industrie des semi-conducteurs. Nous nous engageons à fournir des produits et des services innovants et performants qui répondent aux (https://www.semco-tech.com/fr/notre-entreprise/)
+- Semco Technologies: Actionnaires Dirigeants et Profil Société ... : 4 days ago · SEMCO Technologies est spécialisé dans la conception et la fabrication de mandrins électrostatiques destinés à la production de dispositifs à semi-conducteurs. (https://www.zonebourse.com/cours/action/SEMCO-TECHNOLOGIES-190991557/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Société SEMCO TECHNOLOGIES : Chiffre d'affaires, statuts ... : Description : SEMCO TECHNOLOGIES Société anonyme au capital de 1.026.666,60 € Siège social : Zac Via Domitia, 165 Avenue des Cocardières 34160 Castries 819 668 427 RCS Montpellier Ci-après « la Société » Avis de réunion valant avis de convocation Ass (https://www.pappers.fr/entreprise/semco-technologies-819668427)
-- Rapports financiers annuels - semco-tech-finances.com : SEMCO Technologies - site investisseurs. Le pure player dans la fabrication d’un composant stratégique pour les semi-conducteurs de pointe (https://www.semco-tech-finances.com/index.php/fr/documentation/rapports-financiers-annuels)
-- Résultats entreprise SEMCO TECHNOLOGIES, chiffre d'affaires ... : Consultez les données financières de SEMCO TECHNOLOGIES ALSEM Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALSEM/)
-- Semco Technologies : chiffre d'affaires, santé financière, bilans : Dec 9, 2026 · Semco Technologies : entreprise d'équipements électriques, 33,5 M€ de chiffre d'affaires en 2025, rentable (9,86 M€ de bénéfice). Bilans 2016-2025. (https://www.lescomptes.com/entreprise/semco-technologies-819668427)
+- recherche indisponible (No results found.)

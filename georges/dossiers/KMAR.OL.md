@@ -1,6 +1,6 @@
 # Kongsberg Maritime ASA (KMAR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 8,426
 - Devise : NOK
-- PER (12 mois) : 22.887325
-- PER (prévu) : 18.724487
-- Cours / valeur comptable : 6.5162907
+- PER (12 mois) : 22.760565
+- PER (prévu) : 18.620783
+- Cours / valeur comptable : 6.4802003
 - Marge nette : 9.1%
 - Marge opérationnelle : 11.4%
 - Dette / capitaux propres (%) : 50.12
@@ -72,10 +72,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - Kongsberg Maritime ASA (KMRRF) Stock Competitors & Similar ... : Kongsberg Maritime ASA (KMRRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/KMRRF/peers/comparison)
-- Kongsberg Maritime ASA Peers & Key Competitors - GlobalData : Kongsberg Maritime ASA - Company Profile Powered by All the sales intelligence you need on Kongsberg Maritime ASA in one solution. (https://www.globaldata.com/company-profile/kongsberg-maritime-as/competitors/)
-- Kongsberg Maritime ASA : Comparaison sectorielle par Notation ... : Jun 26, 2026 · Comparaison sectorielle Kongsberg Maritime ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles Z4Q:FRA (https://www.zonebourse.com/cours/action/KONGSBERG-MARITIME-ASA-208613750/secteur-notations/)
-- Top Kongsberg Maritime Alternatives, Competitors - CB Insights : Explore Kongsberg Maritime's alternatives and competitors. Marine Digital Marine Digital specializes in maritime logistics and energy efficiency analytics within the shipping industry. The company offers software solutions focused on vessel performan (https://www.cbinsights.com/company/kongsberg-maritime/alternatives-competitors)
+- Kongsberg Maritime ASA Peers & Key Competitors - GlobalData : Discover information and data insights on Kongsberg Maritime ASA's key competitors and market peers. (https://www.globaldata.com/company-profile/kongsberg-maritime-as/competitors/)
+- Top Kongsberg Maritime Alternatives, Competitors - CB Insights : Explore Kongsberg Maritime's alternatives and competitors. (https://www.cbinsights.com/company/kongsberg-maritime/alternatives-competitors)
+- Kongsberg Maritime ASA : Comparaison Sectorielle ... : Comparaison sectorielle Kongsberg Maritime ASA Construction et ingénierie - Autres (Valeurs industrielles) - Performances sectorielles Z4Q0:FRA (https://www.zonebourse.com/cours/action/KONGSBERG-MARITIME-ASA-213577013/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Reports and Presentations - Kongsberg Maritime : May 6, 2026 · Reports and Presentations Find the lates presentations from Kongsberg Maritime as a standalone company below. (https://www.kongsbergmaritime.com/investor-relations/reports-and-presentations/)
+- KONGSBERG MARITIME ASA 2026 filings: annual reports ... : May 6, 2026 · All 84 regulatory filings released by KONGSBERG MARITIME ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/kongsberg-maritime-asa/2026/)
+- OL:KMAR Financials  Kongsberg Maritime Asa - Investing.com : Find the Kongsberg Maritime financial statements for a comprehensive overview of the company’s financial health. This summary highlights critical numbers from key financial reports,... (https://www.investing.com/equities/kongsberg-maritime-asa-financial-summary)
+- Kongsberg Maritime ASA (OSL:KMAR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Kongsberg Maritime ASA (OSL:KMAR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/KMAR/revenue/)

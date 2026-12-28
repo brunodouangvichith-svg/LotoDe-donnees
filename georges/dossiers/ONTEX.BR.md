@@ -1,6 +1,6 @@
 # Ontex Group NV (ONTEX.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,8 +69,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Ontex Group NV (PK) (ONXYY) Comparaison des Concurrents ... : Ontex Group NV (PK) (ONXYY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/ONXYY/concurrents)
+- Ontex Group NV (ONXYY) Stock Competitors & Similar Stocks ...Ontex Group NV Peers & Key Competitors - GlobalDataOntex Gr : Ontex Group NV (ONXYY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Discover information and data insights on Ontex Group NV's key competitors and market pe (https://seekingalpha.com/symbol/ONXYY/peers/comparison)
+- Ontex Group NV Peers & Key Competitors - GlobalData : Discover information and data insights on Ontex Group NV's key competitors and market peers. (https://www.globaldata.com/company-profile/ontex-group-nv/competitors/)
+- Ontex Group NV : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Ontex Group NV Produits hygiéniques (Consommation non cyclique) - Performances sectorielles ONTEXb: (https://www.zonebourse.com/cours/action/ONTEX-GROUP-NV-111966825/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Financials · Ontex : Explore Ontex's financial information including quarterly results & annual reports. Stay informed on corporate performance & investor updates. (https://ontex.com/investor-relations/financial-information/)
+- Annual Report 2025 · Ontex : Read the integrated annual report of Ontex, a leading international personal care company. (https://ontex.com/investor-relations/annual-report-2025/)
+- Ontex : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Ontex : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/ontex-group-BE0974276082-comptes.html)
+- Ontex : chiffre d'affaires annuel de 1,762 milliard d'euros ... : Feb 12, 2026 · Ontex Group NV figure parmi les leaders mondiaux de la fabrication et de la commercialisation de produits d'hygiène jetables pour enfants et pour adultes. (https://www.zonebourse.com/actualite-bourse/ontex-chiffre-d-affaires-annuel-de-1-762-milliard-d-euros-et-perspectives-pour-2026-ce7e5ad2da8bf124)

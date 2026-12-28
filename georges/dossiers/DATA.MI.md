@@ -1,6 +1,6 @@
 # Datrix S.p.A. (DATA.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 68
 - Devise : EUR
-- Capitalisation : 15,912,614
-- PER (prévu) : 19.356153
-- Cours / valeur comptable : 2.0084567
+- Capitalisation : 15,745,113
+- PER (prévu) : 19.152405
+- Cours / valeur comptable : 1.987315
 - Marge nette : -23.1%
 - Marge opérationnelle : -23.4%
 - ROE : -24.3%
@@ -68,9 +68,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Datrix SpA Compare against Competitors - Investing.com : Compare Datrix SpA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://www.investing.com/pro/BIT:DATA/compare)
 - Datrix Spa (DATA) Comparaison des Concurrents Déclarés ... : Sep 20, 2026 · Datrix Spa (DATA) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/DATA/concurrents)
+- Datrix S.p.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Services d'apprentissage automatique et d'intelligence artificielle (https://www.zonebourse.com/cours/action/DATRIX-S-P-A-130269493/secteur-notations/)
 - Datrix Spa (DATA) Peers & Similar Stocks Comparison  ADVFN : Datrix Spa (DATA) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/BIT/DATA/peers-comparison)
-- DATRIX SPA Company Profile  MILANO, MILANO  Competitors ...Datrix - 2025 Company Profile, Funding & Competitors - Tracxn : Find company research, competitor information, contact details & financial data for DATRIX SPA of MILANO, MILANO. Get the latest business insights from Dun & Bradstreet. May 10, 2025 · Explore Datrix's in-depth company profile, including funding deta (https://www.dnb.com/business-directory/company-profiles.datrix_spa.cdbab3a0c3386b67e732d75945133e5f.html)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Datrix S.p.A. : Datrix S.p.A  Software and services Market Cap: €28.1mn  Price: €1.68  Fair Value: €2.74 (https://datrixgroup.com/wp-content/uploads/2026/04/Datrix_FY25_Final-1.pdf)
+- Investor Relations  Investors Area – Datrix Group : Dec 16, 2026 · The Board of Directors of Datrix S.p.A. reviews the preliminary consolidated financial data relating to the six-month period ended June 30, 2026, prepared in accordance with Italian accounting principles and not subject to audit. (https://datrixgroup.com/investors/)
+- Datrix SpA (DATA.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Datrix SpA (DATA.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/data-mi/annual-report/)
+- Datrix 2026 filings — annual reports & disclosures : All 59 regulatory filings released by Datrix in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/datrix/2026/)

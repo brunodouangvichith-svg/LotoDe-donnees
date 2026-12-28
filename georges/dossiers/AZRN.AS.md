@@ -1,6 +1,6 @@
 # Azerion Group N.V. (AZRN.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 912
 - Devise : EUR
-- Capitalisation : 72,153,888
-- PER (prévu) : 7.375
-- Cours / valeur comptable : 6.704545
+- Capitalisation : 70,441,760
+- PER (prévu) : 7.2
+- Cours / valeur comptable : 6.5454545
 - Marge nette : -10.6%
 - Marge opérationnelle : -0.9%
 - ROE : -501.4%
@@ -72,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Azerion Group (AMS:AZRN) Stock Price, Chart & NewsAZRN.AS -  Stock Price & Latest News  ReutersAzerion Group NV (AZRN) P : 2 days ago · Get the latest Azerion Group N.V. (AMS:AZRN) stock price quote with financials, statistics, dividends, charts, historical data and more. 21 hours ago · Get Azerion Group NV (AZRN.AS) real-time stock quotes, news, price and financial info (https://stockanalysis.com/quote/ams/AZRN/)
-- Azerion Group NV (AZRN) Peers & Similar Stocks Comparison  ADVFN : Azerion Group NV (AZRN) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/AZRN/peers-comparison)
-- Azerion Group (AMS:AZRN) Revenue - Stock Analysis : 2 days ago · Azerion Group had revenue of 127.70M EUR in the quarter ending September 30, 2026, with 6.59% growth. This brings the company's total for the last twelve months to 542.30M, up 3.47% year-over-year. In the year 2025, Azerion Group had ann (https://stockanalysis.com/quote/ams/AZRN/revenue/)
-- Azerion Group (AZRN.AS) Analyst Ratings & Price Targets : 1 day ago · Azerion Group (AZRN.AS) analyst ratings: the consensus recommendation, price targets and earnings forecasts from the brokers that cover the stock. (https://www.globalbankingandfinance.com/markets/azrn-as/analysts/)
+- Azerion Group NV (AZRN) Peers & Similar Stocks Comparison  ADVFN : Sep 21, 2026 · Azerion Group NV (AZRN) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/AZRN/peers-comparison)
+- Azerion - Financials : Apr 25, 2024 · Azerion Group N.V. – Annual Report and Audited Financial Statements 2022 Download (https://www.azerion.com/azerion-financials/)
+- Azerion - Everyone, Everywhere- Home : Oct 26, 2026 · Azerion is Europe's leading digital advertising company, offering global reach and local expertise. Our omnichannel platform offers tailored solutions to connect advertisers with the audiences that matter to them. (https://www.azerion.com/)
+- Azerion Group N.V. (AZRNA) Chiffre d'affaires - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Azerion Group N.V. car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de... (https://fr.investing.com/pro/CHIX:AZRNA/explorer/total_rev)
 
 ## Recherche web : résultats et perspectives
 
-- Azerion - Financials : Apr 25, 2024 · Azerion Group N.V. Interim Unaudited Q2 and H1 2024 results Azerion Group N.V. Interim Unaudited Q1 2024 results Azerion Interim Unaudited Q4 & Preliminary Full Year 2023 results Azerion Interim Unaudited Financial Report Q3 2023 (https://www.azerion.com/azerion-financials/)
+- Azerion - Financials : Apr 25, 2024 · Azerion Group N.V. – Annual Report and Audited Financial Statements 2021 Download (https://www.azerion.com/azerion-financials/)
+- Annual reports Archives - azerion : Apr 26, 2023 · Azerion Group N.V. – Annual Report and Audited Financial Statements 2021 December 7th, 2021 (https://www.azerion.com/report_formats/annual-reports/)
 - Comptes et résultats Azerion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Azerion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/azerion-NL00150006Z9-comptes.html)
-- Azerion Group N.V. 2026 filings — annual reports & disclosures : All 23 regulatory filings released by Azerion Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/azerion-group-nv/2026/)
-- Azerion Group N.V. Annual Report 2025 - financialfilings.com : Apr 17, 2026 · This report, prepared on a consolidated basis for Azerion Group N.V., covers the period from 1 January 2025 to 31 December 2025. It aligns with Directive 2014/95/EU (NFRD) and integrates the United Nations Sustainable Development Goals (https://financialfilings.com/filings/azerion-group-nv/annual-report/2026/34686737/)
+- Azerion Group N.V. 2026 filings: annual reports & disclosures : All 23 regulatory filings released by Azerion Group N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/azerion-group-nv/2026/)

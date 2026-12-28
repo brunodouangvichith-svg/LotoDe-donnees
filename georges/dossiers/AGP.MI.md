@@ -1,6 +1,6 @@
 # Altea Green Power S.p.A. (AGP.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 33
 - Devise : EUR
-- Capitalisation : 74,309,960
-- PER (12 mois) : 81.49999
-- PER (prévu) : 6.3761535
-- Cours / valeur comptable : 1.7259635
+- Capitalisation : 75,039,384
+- PER (12 mois) : 82.299995
+- PER (prévu) : 6.4387417
+- Cours / valeur comptable : 1.7429054
 - Marge nette : 6.9%
 - Marge opérationnelle : 25.4%
 - ROE : 1.6%
@@ -72,14 +72,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Altea Green Power S.p.A.: Sector comparison of financial health (Other Renewable Energy Equipment & Services ) : A. Other Renewable Energy Equipment & Services (Energy) - Sector performance AGP:BIT Stock AGP ALTEA GREEN POWER S.P.A. 
-- Altea Green Power (BIT:AGP) - Stock Analysis - Simply Wall St : February 16, 2026 - Research Altea Green Power's (BIT:AGP) fundamentals, past performance, valuation, dividends and more. 
-- Altea Green Power S.p.A.: Shareholders Board Members Managers and Company Profile  IT0005472730  MarketScreener : …implementation and operation for a range of plant types, particularly in the areas of photovoltaic, wind, cogeneration, biomass and energy efficiency… 
-- Altea Green Power SpA, AGP:MIL profile - FT.com : …implementation and operation for a range of plant types, particularly in the areas of photovoltaic, wind, cogeneration, biomass and energy efficiency, thus contributing to the reduction… 
+- About-us - Altea Green Power : Altea Green Power develops, delivers and selectively owns utility-scale PV, wind and BESS infrastructure — listed on Euronext STAR Milan (https://www.alteagreenpower.com/)
+- Altea Green Power S.p.A. : Segments d'activités et ... : Comprendre l'activité et la répartition du chiffre d'affaires de Altea Green Power S.p.A. (AGP). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/ALTEA-GREEN-POWER-S-P-A-132703018/finances-segments/)
+- Sector consensus Altea Green Power S.p.A. Börse Stuttgart : Sector comparison Altea Green Power S.p.A. Other Renewable Energy Equipment & Services (Energy) - Sector performance Q51: (https://www.marketscreener.com/quote/stock/ALTEA-GREEN-POWER-S-P-A-148282461/sector-consensus/)
+- Business Segments Altea Green Power S.p.A. - MarketScreener.com : Understand how activity and revenue gets distributed for Altea Green Power S.p.A. (AGP). Ten-year segmentation history. The entire stock market is on MarketScreener. (https://www.marketscreener.com/quote/stock/ALTEA-GREEN-POWER-S-P-A-132703018/finances-segments/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Statements and Periodic Reports - Altea Green Power : Mar 31, 2026 · Financial Statements and Periodic Reports Altea Green Power financials always available for investors and lenders 2026 2025 2024 2023 2022 2021 2020 (https://www.alteagreenpower.com/investor-relations/financial-statements-periodic-reports/)
-- AGP.IT  Altea Green Power S.p.A. Financial Statements - WSJ : Altea Green Power S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View AGP.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/AGP/financials)
-- ALTEA GREEN POWER S.P.A. Total Revenue (TTM) 2024-2026  Atlantis : The table above shows the trailing twelve-month revenue for ALTEA GREEN POWER S.P.A. over the last 1 years. TTM revenue sums the most recent four quarters of reported revenue. (https://atlantisdatasolutions.com/europe/altea-green-power-s-p-a/revenue)
-- ALTEA GREEN POWER S.P.A. Financial Summary  Italy  Key ... : Key financial ratios and metrics for ALTEA GREEN POWER S.P.A., a Italy-based company. This page shows P/E ratio, price-to-book, revenue, net income, margins, return on equity, and other fundamental indicators sourced from ESEF (European Single Electr (https://atlantisdatasolutions.com/europe/altea-green-power-s-p-a/summary)
+- recherche indisponible (No results found.)

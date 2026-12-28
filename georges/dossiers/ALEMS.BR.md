@@ -1,6 +1,6 @@
 # European Medical Solutions (ALEMS.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 119
 - Devise : EUR
-- Capitalisation : 14,642,163
-- PER (12 mois) : 7.521739
-- Cours / valeur comptable : 1.1136144
+- Capitalisation : 14,472,890
+- PER (12 mois) : 7.4347825
+- Cours / valeur comptable : 1.1007402
 - Marge nette : 3.8%
 - Marge opérationnelle : 5.6%
 - ROE : 16.9%
@@ -67,9 +67,9 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - European Medical Solutions : secteur d’activité, comparables ... : Cette page permet de comparer la performance boursière de l’action avec les sociétés du même secteur, d’analyser l’indice sectoriel et de visualiser l’ensemble du marché via une market map. (https://www.abcbourse.com/marches/secteur/ALEMSp)
-- Secteur — Comparaison avec European Medical Solutions  Le ... : Dec 9, 2026 · Comparez European Medical Solutions avec les autres actions du secteur : cours, variations, ISIN et fiches complètes. (https://www.leguideboursier.com/bourse/actions/european-medical-solutions/secteur/)
 - European Medical Solutions, secteur d'activité en bourse et ... : European Medical Solutions appartient au secteur d'activité Produits pharmaceutiques et biotechnologies. Comparez l'action avec les sociétés du même secteur, que ce soit leurs performances boursières ou leur capitalisation. (https://web3.abcbourse.com/marches/secteur/ALEMSp)
-- European Medical Solutions (EBR:ALEMS) Stock Price, Chart & NewsEuropean Medical Solutions : Comparaison sectorielle de  : 2 days ago · Get the latest European Medical Solutions (EBR:ALEMS) stock price quote with financials, statistics, dividends, charts, historical data and more. Comparaison sectorielle European Medical Solutions Laboratoires d'analyses médicales (Santé (https://stockanalysis.com/quote/ebr/ALEMS/)
+- Secteur — Comparaison avec European Medical Solutions  Le ... : Dec 9, 2026 · Comparez European Medical Solutions avec les autres actions du secteur : cours, variations, ISIN et fiches complètes. (https://www.leguideboursier.com/bourse/actions/european-medical-solutions/secteur/)
+- European Medical Solutions (EBR:ALEMS) Stock Price, Chart & NewsMarket - MedTech Europe - The European Medical Technolog : 4 days ago · European Medical Solutions engages in the design, development, and manufacturing of medical imaging systems for digital radiology and bone densitometry in Belgium and internationally. Oct 6, 2026 · The European medical technology market  (https://stockanalysis.com/quote/ebr/ALEMS/)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # Nicolas Miguet et Associes SA (MLNMA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,4 +61,7 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Final Rapport du CA à l'AGM 30 - nicolas-miguet-et-associes.fr : Nous allons maintenant vous présenter en détail les comptes annuels que nous soumettons à votre approbation et qui ont été établis conformément aux règles de présentation et aux méthodes d'évaluation prévues par la réglementation en vigueur. (https://www.nicolas-miguet-et-associes.fr/document-nicolas-miguet-et-associes/RapportduCAalAGM30062026.pdf)
+- Comptes et résultats Miguet et Associés : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Miguet et Associés : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/miguet-et-associes-FR0010500363-comptes.html)
+- SA NICOLAS MIGUET ET ASSOCIES  Comptes annuels - Pappers : En exécution de la mission qui nous a été confiée par l'Assemblée Générale, nous avons effectué l’audit des comptes annuels de la société Nicolas Miguet et Associés S.A. relatifs à l’exercice clos le 31 décembre 2024, tels qu’ils sont joints au prése (https://www.pappers.fr/entreprise/nicolas-miguet-associes-438055253/comptes/NICOLAS+MIGUET+&+ASSOCIES+-+Comptes+sociaux+2024+16-07-2025.pdf)
+- Résultats annuels de Nicolas Miguet et Associés SA pour l ... : Aug 13, 2025 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 0,14834 million d'euros, contre 0,137736 million d'euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/resultats-annuels-de-nicolas-miguet-et-associes-sa-pour-l-exercice-clos-au-31-decembre-2024-ce7c51dcd880f121)

@@ -1,6 +1,6 @@
 # DATE DEVEL APPLIC TECH ENERGIE (ALDAT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 29
 - Devise : EUR
-- Capitalisation : 54,662,152
-- PER (12 mois) : 66.0
-- Cours / valeur comptable : 0.7228097
+- Capitalisation : 54,376,568
+- PER (12 mois) : 65.655174
+- Cours / valeur comptable : 0.7190333
 - Marge nette : 18.0%
 - Marge opérationnelle : 19.9%
 - Dette / capitaux propres (%) : 49.403
@@ -63,11 +63,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Date Devel Applic Tech Energie (ALDAT) - ADVFN : What companies are the main peers of Date Devel Applic Tech Energie (ALDAT)? The main peers of Date Devel Applic Tech Energie (ALDAT) are Circus SE, Hydrogen-Refueling-Solutions... (https://www.advfn.com/stock-market/EURONEXT/ALDAT/peers-comparison)
-- Date Devel Applic Tech Energie (ALDAT) Comparaison des Pairs ... : Date Devel Applic Tech Energy (ALDAT) comparaison des indicateurs - comparez les pairs par valorisation, croissance, rentabilité, momentum, révisions du bénéfice par action, dividendes et... (https://fr.advfn.com/bourses/EURONEXT/date-devel-applic-tech-e-ALDAT/comparaison-des-pairs)
-- Date Devel Applic Tech Energie SA, ALDAT:PAR profile - FT.com : 2 days ago · Date Devel Applic Tech Energie SA (ALDAT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALDAT:PAR)
-- DATE DEVEL APPLIC TECH ENERGIE - Dun & Bradstreet : Find company research, competitor information, contact details & financial data for DATE DEVEL APPLIC TECH ENERGIE of LA MOTTE-D'AVEILLANS, AUVERGNE RHONE ALPES. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.date_devel_applic_tech_energie.afa2ddc6149267e0cc4b539ce91d2f14.html)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- DATE DEVEL APPLIC TECH ENERGIE  Le Journal des Entreprises : Nov 16, 2024 · DATE DEVEL APPLIC TECH ENERGIE (SIREN 314721234), La Motte-d'Aveillans : chiffre d'affaires, résultat, dirigeants, actionnaires, établissements. Fiche entreprise du Journal des... (https://www.lejournaldesentreprises.com/entreprise/date-devel-applic-tech-energie)
+- Date Devel Applic Tech Energie Stock (ALDAT.PA) - ROIC : Annual income statement  Date Devel Applic Tech Energie annual revenue, operating income and net income in EUR, 2024 to 2025. Revenue was 3.8m in 2025. (https://www.midgardfinance.com/companies/ALDAT.PA/)
+- Date (Developpement et Application des Techniques de l ... : Jun 28, 2026 · Date (Developpement et Application des Techniques de l'Energie) (38770 La Motte/d'aveillans) : Chiffre d'affaires, bilan, résultats et effectifs. Découvrez son positionnement dans le secteur 28.25Z (Fabrication d'équipements aéraulique (https://www.xerfi.com/etudes-par-entreprise/date-developpement-et-application-des-techniques-de-l-energie_314721234)
+- Date Devel Applic Tech Energie SA (ALDAT) - Investing.com : This summary highlights critical numbers from key financial reports, including the Date Devel Applic Tech Energie annual report, the income statement, balance sheet, and cash flow... (https://www.investing.com/equities/date-devel-applic-tech-energie-financial-summary)

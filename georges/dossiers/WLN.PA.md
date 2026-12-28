@@ -1,6 +1,6 @@
 # Worldline SA (WLN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 14,528
 - Devise : EUR
-- Capitalisation : 652,337,472
-- PER (prévu) : 3.065572
-- Cours / valeur comptable : 0.17500949
+- Capitalisation : 656,183,360
+- PER (prévu) : 3.0836456
+- Cours / valeur comptable : 0.17604128
 - Marge nette : -25.2%
 - Marge opérationnelle : 1.0%
 - ROE : -21.2%
@@ -72,14 +72,14 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Worldline Alternatives & Competitors - G2 : Based on reviewer data, you can see how Worldline stacks up to the competition, check reviews from current & previous users in industries like Marketing and Advertising, Financial Services, and Management Consulting, and find the best product for you (https://www.g2.com/products/worldline/competitors/alternatives)
+- Worldline SA (PK) (WRDLY) Publicly Disclosed Competitors ... : Worldline SA (PK) (WRDLY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/WRDLY/competitors)
 - Worldline SA (WLN) Comparaison des Concurrents Déclarés ... : Worldline SA (WLN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/worldline-WLN/concurrents)
+- Top 10 Worldline Alternatives & Competitors - G2 : Based on reviewer data, you can see how Worldline stacks up to the competition, check reviews from current & previous users in industries like Marketing and Advertising, Financial Services, and Management Consulting, and find the best product for you (https://www.g2.com/products/worldline/competitors/alternatives)
 - Meilleures alternatives et concurrents de 10 Worldline en ... : Basé sur les données d'évaluation de G2, Worldline est le plus couramment utilisé dans des industries comme Passerelles de paiement, Logiciel de traitement des paiements, Logiciel d'automatisation des comptes fournisseurs. (https://www.g2.com/fr/products/worldline/competitors/alternatives)
-- Worldline SA (WLN) Publicly Disclosed Competitors Comparison ... : Worldline SA (WLN) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/WLN/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats & Rapports  Worldline Global : Résultats & Rapports Derniers résultats Chiffre d’affaires du T3 2026 Communiqué de Presse au format PDF Téléchargez la présentation (EN) Rejoindre la session (https://investors.worldline.com/fr/home/resultats-et-rapports)
-- Archives des résultats  Worldline Global : Feb 25, 2026 · Chiffre d’affaires du H1 2022 27 juillet 2022 Présentation (EN) Communiqué de Presse au format PDF (FR) Écoutez le webcast (EN) Amendement au Document d’Enregistrement Universel 2021 incluant le Rapport Financier Semestriel au 30 juin  (https://investors.worldline.com/fr/home/resultats-et-rapports/archives-resultats)
+- Résultats annuels 2025  Worldline Global : Le chiffre d'affaires de Worldline pour l'exercice 2025 a atteint 4 030 millions d'euros, soit 2,7 % en dessous du niveau de 2024. Le chiffre d'affaires des Services aux Commerçants pour 2025 a atteint 3 238 millions d'euros (en baisse de 1,4 % par r (https://investors.worldline.com/fr/home/actualites-et-evenements/communiques-financiers/2026/pr-2026_02_25_02)
 - Comptes et résultats Worldline : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Worldline : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/worldline-FR00140182K6-comptes.html)
 - Worldline SA fournit ses perspectives de résultats pour 2026 : Oct 27, 2026 · Worldline SA a fourni ses perspectives de résultats pour 2026. Pour cette période, le groupe prévoit un chiffre d’affaires stable à une croissance organique légèrement positive,... (https://www.zonebourse.com/actualite-bourse/worldline-sa-fournit-ses-perspectives-de-resultats-pour-2026-ce785fdadd8af32c)

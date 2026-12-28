@@ -1,6 +1,6 @@
 # Prologue S.A. (ALPRG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 332
 - Devise : EUR
-- Capitalisation : 28,555,944
-- PER (12 mois) : 9.793103
-- PER (prévu) : 9.75945
-- Cours / valeur comptable : 0.9598486
+- Capitalisation : 28,405,120
+- PER (12 mois) : 9.741379
+- PER (prévu) : 9.707904
+- Cours / valeur comptable : 0.95477897
 - Marge nette : 4.0%
 - Marge opérationnelle : 4.8%
 - ROE : 8.3%
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Prologue (entreprise) — Wikipédia : Activité Prologue est spécialisée dans l'édition et l'intégration de solutions destinées à la gestion métiers des entreprises, Prologue propose l'exploitation de systèmes d'information et de télécommunications (41 %) l'édition de solutions de dématér (https://fr.wikipedia.org/wiki/Prologue_(entreprise))
-- Prologue SA, ALPRG:PAR profile - FT.com - Financial Times : 4 days ago · Prologue SA (ALPRG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALPRG:PAR)
-- Société PROLOGUE : Chiffre d'affaires, statuts, extrait d ... : PROLOGUE à GENNEVILLIERS (92230) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/prologue-382096451)
-- Groupe Prologue : Groupe Prologue. Smart & Tech. Prologue est un groupe technologique positionné sur les marchés à forte valeur des services informatiques, du logiciel, de la formation.Présent en France, en Espagne, en Amérique Latine et aux Etats-Unis, Prologue réali (https://prologue.fr/)
+- Prologue (entreprise) — Wikipédia : Prologue est une société française qui est à la fois éditeur de logiciels et prestataire de services. Elle est cotée à la bourse de Paris. (https://fr.wikipedia.org/wiki/Prologue_(entreprise))
+- Prologue SA, ALPRG:PAR profile - FT.com - Financial Times : 6 days ago · Prologue SA (ALPRG:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=ALPRG:PAR)
+- Prologue: Shareholders Board Members Managers and Company ... : Jun 30, 2026 · Prologue is a technology company specializing in the development of IT solutions in the fields of cloud computing, cybersecurity, IT infrastructure, connectivity and artificial intelligence. (https://www.marketscreener.com/quote/stock/PROLOGUE-40216/company/)
+- Prologue (EPA:ALPRG) Stock Price, Chart & News : Dec 17, 2026 · Get the latest Prologue S.A. (EPA:ALPRG) stock price quote with financials, statistics, dividends, charts, historical data and more. (https://stockanalysis.com/quote/epa/ALPRG/)
 
 ## Recherche web : résultats et perspectives
 
-- Espace actionnaires - Communiqués financiers - Groupe Prologue : Aug 28, 2026 · Groupe Prologue – Chiffre d’affaires annuel 2018 en très forte hausse de +11,3% Publié le 04/02/2019 Publication du chiffre d’affaires annuels 2018 avancée au 4 février 2019 Publié le 31/01/2019 (https://prologue.fr/actionnaires/communiques-financiers/)
 - Comptes et résultats Prologue : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Prologue : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/prologue-FR001401AOZ5-comptes.html)
-- Société PROLOGUE : Chiffre d'affaires, statuts, extrait d ... : PROLOGUE à GENNEVILLIERS (92230) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/prologue-382096451)
-- Prologue S.A. publie ses résultats annuels pour l'exercice ... : Apr 29, 2026 · Prologue S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 65 millions d ... (https://www.zonebourse.com/actualite-bourse/prologue-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58ded18ef22c)
+- Résultats entreprise PROLOGUE, chiffre d'affaires (CA) et ... : Consultez les données financières de PROLOGUE ALPRG Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPALPRG/)
+- Prologue S.A. publie ses résultats annuels pour l'exercice ... : Apr 29, 2026 · Prologue S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur la période, la société a enregistré un chiffre d'affaires de 65 millions... (https://www.zonebourse.com/actualite-bourse/prologue-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58ded18ef22c)
+- Chiffre d'affaires et résultat Prologue (Regroupees), comptes ... : Consultez les comptes détaillés de la société Prologue (Regroupees). Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/prologue-regroupees-FR001401AOZ5,FR.html)

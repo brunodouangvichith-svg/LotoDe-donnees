@@ -1,6 +1,6 @@
 # Sanlorenzo S.p.A. (SL.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,640
 - Devise : EUR
-- Capitalisation : 1,325,582,720
-- PER (12 mois) : 12.249181
-- PER (prévu) : 11.781178
-- Cours / valeur comptable : 2.36112
+- Capitalisation : 1,306,422,784
+- PER (12 mois) : 11.877419
+- PER (prévu) : 11.719247
+- Cours / valeur comptable : 2.3269923
 - Marge nette : 10.4%
 - Marge opérationnelle : 13.3%
 - ROE : 21.5%
@@ -84,4 +84,7 @@ Prochaine publication de résultats : 2027-03-09
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Sanlorenzo Annual Report 2025 : Mar 27, 2026 · It gives me great pleasure to share with you the 2025 results of the Sanlorenzo Group, a year that once again confirmed the enduring strength of our brand and the consistency with which we execute our vision. (https://financialfilings.com/filings/sanlorenzo/annual-report/2026/33063555/)
+- SANLORENZO S.P.A. Periodic Financial Information as at 30 ... : The sale of yachts is carried out both directly (through Sanlorenzo, other Group companies or intermediaries) and through brand representatives, each of which operates in one or more assigned regional zones. (https://www.sanlorenzoyacht.com/hubfs/Investors/Financial-results-and-financial-documents/EN/2025/5709-Sanlorenzo+-+Periodic+Financial+Information+as+at+30.09.2025.pdf)
+- Sanlorenzo S.p.A. publie ses résultats annuels pour l ... : Mar 10, 2026 · Sanlorenzo S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. (https://www.zonebourse.com/actualite-bourse/sanlorenzo-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fddda81ff24)
+- Sanlorenzo Annual Report 2025 (IT) - financialfilings.com : Mar 27, 2026 · Sanlorenzo (SL · IT0003549422) Annual Report 2025 (IT), published March 27, 2026. Covers: climate change (ESRS E1), pollution (ESRS E2), own workforce (ESRS S1), value chain workers (ESRS S2). (https://financialfilings.com/filings/sanlorenzo/annual-report/2026/33063559/)

@@ -1,6 +1,6 @@
 # Indel B S.p.A. (INDB.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 838
 - Devise : EUR
-- Capitalisation : 96,631,520
-- PER (12 mois) : 21.052631
-- PER (prévu) : 8.690136
-- Cours / valeur comptable : 0.7407956
+- Capitalisation : 97,597,840
+- PER (12 mois) : 21.263159
+- PER (prévu) : 8.777038
+- Cours / valeur comptable : 0.74820364
 - Marge nette : 2.3%
 - Marge opérationnelle : 5.6%
 - ROE : 3.6%
@@ -69,12 +69,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Analyse & Aperçu des parts de marché de Indel B S.p.A ... : Voir les performances de Indel B S.p.A en juillet 2026, analyser l'état des actions et la situation financière de Indel B S.p.A, découvrir les principaux concurrents de Indel B S.p.A, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/indelb.com/)
 - Indel B S.p.A (INDB) Publicly Disclosed Competitors ... - ADVFN : Indel B S.p.A (INDB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/INDB/competitors)
-- Indel B S.p.A. : Comparaison Sectorielle (Chauffage ... : Comparaison sectorielle Indel B S.p.A. Chauffage, Ventilation et systèmes d'air conditionné (Valeurs industrielles) - Performances sectorielles INDB:BIT (https://www.zonebourse.com/cours/action/INDEL-B-S-P-A-34973381/secteur-consensus/)
-- Indel B SpA, INDB:MIL profile - FT.com - Financial Times : 3 days ago · Indel B SpA (INDB:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=INDB:MIL)
+- Indel B SPA Compare against Competitors - Investing.com IN : Compare Indel B SPA against competitors to evaluate financial health, growth, margins, stock trends, and operational efficiency in one place. (https://in.investing.com/pro/BIT:INDB/compare/BIT:ELCBIT:DEXDB:S0VBIT:RADBIT:DLG)
+- Indel B SpA, INDB:MIL profile - FT.com - Financial Times : 5 days ago · Indel B SpA is an Italy-based company engaged in the electrical components and equipment industry. (https://markets.ft.com/data/equities/tearsheet/profile?s=INDB:MIL)
 
 ## Recherche web : résultats et perspectives
 
-- Société INDEL B FRANCE : Chiffre d'affaires, statuts, extrait ... : INDEL B FRANCE à SARTROUVILLE (78500) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/indel-b-france-352779219)
-- Indel B S.p.A. publie ses résultats annuels pour l'exercice ... : Apr 10, 2026 · Le chiffre d'affaires s'est élevé à 207,4 millions d'euros, comparativement aux 203,5 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/indel-b-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e50d9df89f320)
-- Indel B SpA, INDB:MIL profile - FT.com - Financial Times : 3 days ago · Indel B SpA (INDB:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=INDB:MIL)
-- Résultats entreprise INDEL B, chiffre d'affaires (CA) et ... : Consultez les données financières de INDEL B INDB MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gINDB/)
+- Financial reports - IndelB Group : Financial reports. Read more about IndelB Group on the website. (https://www.indelbgroup.com/en/financial-reports)
+- ANNUAL REPORT - indelbgroup.com : During 2025, we expanded our scope with the acquisition of 100% of Indel Marine and accelerated our evolution towards a strategic and profitable market. These results are the fruit of the commitment, passion and professionalism of Indel B’s global te (https://www.indelbgroup.com/downloads/5819/5897/Financial_Report_2025.pdf)
+- Indel B France : chiffre d'affaires, santé financière, bilans : Indel B France : entreprise du bâtiment, 11,9 M€ de chiffre d'affaires en 2025, rentable (402 k€ de bénéfice). Bilans 2016-2025, statuts et actes. (https://www.lescomptes.com/entreprise/indel-b-france-352779219)
+- Indel B SpA (INDB.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Indel B SpA (INDB.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/indb-mi/annual-report/)

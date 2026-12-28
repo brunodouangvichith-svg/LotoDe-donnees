@@ -1,6 +1,6 @@
 # Lakefront Biotherapeutics NV (LKFT.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 452
 - Devise : EUR
-- Capitalisation : 2,042,245,888
-- PER (12 mois) : 2.6683333
-- PER (prévu) : -17.758108
-- Cours / valeur comptable : 0.66590416
+- Capitalisation : 2,056,277,632
+- PER (12 mois) : 2.6126418
+- PER (prévu) : -17.88012
+- Cours / valeur comptable : 0.6704794
 - Marge nette : 85.9%
 - Marge opérationnelle : 63.6%
 - ROE : 27.8%
@@ -77,11 +77,11 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Lakefront Biotherapeutics NV (LKFT) Comparaison des ... : Lakefront Biotherapeutics NV (LKFT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lakefront-biotherapeutic-LKFT/concurrents)
+- Top Lakefront Biotherapeutics American Depositary Shares ... : 4 days ago · Is Lakefront Biotherapeutics American Depositary Shares (NASDAQ:LKFT) the best stock in the Biotechnology industry? Compare LKFT to competitors like RYTM and KNSA with MarketBeat's latest data. (https://www.marketbeat.com/stocks/NASDAQ/LKFT/competitors-and-alternatives/)
+- Lakefront Biotherapeutics NV (LKFT34) Comparaison des ... : Lakefront Biotherapeutics NV (LKFT34) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/bovespa/LKFT34/concurrents)
+- Lakefront Biotherapeutics NV (LKFT) Competitors Analysis : 5 days ago · Lakefront Biotherapeutics NV has a consensus price target of $33.94, signalling downside risk potential of -1.02%. On the other hand Vertex Pharmaceuticals has an analysts' consensus of $598.14 which suggests that it could grow by 13.84% (https://financhill.com/stocks/nasdaq/lkft/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Lakefront Biotherapeutics : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Lakefront Biotherapeutics : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/galapagos-BE0003818359-comptes.html)
-- Lakefront Biotherapeutics NV (LKFT) Revenue 2009-2026 : 2 days ago · Current and historical revenue information for Lakefront Biotherapeutics NV (LKFT) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/stocks/lkft/revenue/)
-- Lakefront Biotherapeutics NV Half-Year Financial Report 2026 ... : We sat down with our CEO, Henry Gosebruch, and Board Chair, Gino Santini, to discuss the company’s first six months of 2026, the strategic significance of the Ouro transaction, the evolution of Lakefront’s pipeline and the priorities for the remainde (https://reports.lakefrontbio.com/2026/q2/en/)
-- Lakefront Biotherapeutics NV (LKFT) Financials Overview : 2 days ago · Financials overview for Lakefront Biotherapeutics NV (LKFT) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/lkft/financials/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

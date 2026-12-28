@@ -1,6 +1,6 @@
 # Christian Dior SE (CDI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,8 +9,8 @@
 - Pays : France
 - Effectif : 180,957
 - Devise : EUR
-- PER (12 mois) : 16.710266
-- Cours / valeur comptable : 3.0465949
+- PER (12 mois) : 16.7499
+- Cours / valeur comptable : 3.0538213
 - Marge nette : 5.7%
 - Marge opérationnelle : 21.1%
 - ROE : 17.1%
@@ -72,10 +72,13 @@ Prochaine publication de résultats : 2027-01-26
 ## Recherche web : secteur et parts de marché
 
 - Concurrents de Dior : quelles marques rivalisent avec la ... : Feb 19, 2025 · Dior, l’illustre maison de luxe française, fait l’objet d’une concurrence féroce dans l’ industrie de la mode. Parmi ses rivaux, Chanel et Louis Vuitton occupent une place prépondérante, chacun apportant une vision unique du luxe. (https://www.modefashion.net/concurrents-de-dior-quelles-marques-rivalisent-avec-la-maison-de-luxe-francaise/)
-- Christian Dior SE SWOT Analysis 2026: Strengths, Risks and Rivals : Christian Dior SE SWOT analysis 2026: strengths, weaknesses, opportunities, threats and key rivals, with a free summary and full Premium report. (https://www.platformexecutive.com/swot_analysis/christian-dior/)
-- Quels sont les concurrents de Dior - Synonyme du motDior : analyse marketing & stratégie 2026Chiffres clés - Profil du g : 1. POSITIONNEMENT DE DIOR Christian Dior Couture est positionné dans le très haut de gamme. Son positionnement persiste grâce à la force de sa marque et à un savoir-faire qui s'articule notamment dans la justesse de sa stratégie. See full list on syn (https://www.synonyme-du-mot.com/les-articles/quels-sont-les-concurrents-de-dior)
-- Dior : analyse marketing & stratégie 2026 : Sep 10, 2026 · L'analyse de Dior révèle plusieurs enseignements transposables, quelle que soit la taille de ta marque. Le premier : « Casting égéries cohérent qui multiplie la portée par les réseaux des stars ». (https://brandyze.fr/analyse/dior)
+- Christian Dior SE (CHDRF) Stock Competitors & Similar Stocks ... : Christian Dior SE (CHDRF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/CHDRF/peers/comparison)
+- Christian Dior SA, CDI:PAR profile - FT.com - Financial Times : 14 hours ago · Christian Dior SA (CDI:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CDI:PAR)
+- Concurrent de Dior : découvrir le principal rival de la ... : Jan 17, 2026 · Dior, solidement ancrée dans la capitale française, doit composer avec la vitalité des marques italiennes, la réactivité de Gucci, la force de frappe de Vuitton, l’approche patrimoniale de Chanel. (https://mode-et-tendance.fr/concurrent-de-dior-decouvrir-le-principal-rival-de-la-marque-de-luxe/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Rapport annuel au 31 décembre 2025 - dior-finance.com : En 2025, les ventes du groupe d’activités Parfums et Cosmétiques se sont élevées à 8174 millions d’euros, soit 10 % des ventes totales du groupe Christian Dior. (https://www.dior-finance.com/pdf/d/1/1288/2025+Rapport-annuel-Christian-Dior.pdf)
+- Comptes et résultats Christian Dior : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Christian Dior : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/christian-dior-FR0000130403-comptes.html)
+- Société CHRISTIAN DIOR : Chiffre d'affaires, statuts, extrait ...Christian Dior : chiffres clés, résultats et profil de  : CHRISTIAN DIOR à PARIS (75008) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET Retrouvez les chiffres clés Christian Dior et l’analyse financière de la société : rés (https://www.pappers.fr/entreprise/christian-dior-582110987)
+- Christian Dior : chiffres clés, résultats et profil de la ... : Retrouvez les chiffres clés Christian Dior et l’analyse financière de la société : résultats, bilan, compte de résultat et principaux ratios pour évaluer la performance et la solidité du groupe. (https://www.abcbourse.com/analyses/chiffres/CDIp)

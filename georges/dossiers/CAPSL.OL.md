@@ -1,6 +1,6 @@
 # Capsol Technologies ASA (CAPSL.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 39
 - Devise : NOK
-- Capitalisation : 314,452,800
-- PER (prévu) : -112.45303
-- Cours / valeur comptable : 4.219537
+- Capitalisation : 313,702,304
+- PER (prévu) : -112.18465
+- Cours / valeur comptable : 4.209466
 - Marge nette : -246.9%
 - Marge opérationnelle : -242.7%
 - ROE : -125.6%
@@ -72,11 +72,14 @@ Prochaine publication de résultats : 2027-03-19
 
 ## Recherche web : secteur et parts de marché
 
-- Capsol Technologies ASA, CAPSL:OSL profile - FT.com : 3 days ago · Capsol Technologies ASA (CAPSL:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CAPSL:OSL)
-- Capsol Technologies ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Capsol Technologies ASA Stockage et capture de carbone (Valeurs industrielles) - Performances sectorielles CAPSL: (https://www.zonebourse.com/cours/action/CAPSOL-TECHNOLOGIES-ASA-130833552/secteur-valorisation/)
+- Compare Capsol Technologies ASA (CAPSL) vs. Competitors : Find Capsol Technologies ASA Stock competitors. Compare other Stocks that are similar to CAPSL in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:capsl/similar-stocks)
+- Capsol Technologies ASA, CAPSL:OSL profile - FT.com : 5 days ago · Capsol Technologies ASA (CAPSL:OSL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CAPSL:OSL)
 - Capsol Technologies ASA : Performances sectorielles ... : Comparaison sectorielle Capsol Technologies ASA Stockage et capture de carbone (Valeurs industrielles) - Performances sectorielles CAPSLO:STO (https://www.zonebourse.com/cours/action/CAPSOL-TECHNOLOGIES-ASA-171571043/secteur/)
-- Capsol Technologies ASA (OSL:CAPSL) Market Cap & Net Worth : 3 days ago · Capsol Technologies ASA has a market cap or net worth of 312.84 million as of December 24, 2026. It is the 32,979th most valuable company in the world and the 186th biggest in Norway. (https://stockanalysis.com/quote/osl/CAPSL/market-cap/)
+- Capsol Technologies ASA : Comparaison sectorielle par ... : Comparaison sectorielle Capsol Technologies ASA Stockage et capture de carbone (Valeurs industrielles) - Performances sectorielles ZB_178523019: (https://www.zonebourse.com/cours/action/CAPSOL-TECHNOLOGIES-ASA-178523019/secteur-notations/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Capsol Technologies ASA: Annual Report 2025 : Apr 22, 2026 · Capsol Technologies publishes its integrated Annual Report for 2025, which includes the Board of Directors’ report, financial statements, the auditors' report, and corporate governance reporting. (https://www.capsoltechnologies.com/capsol-technologies-asa-annual-report-2025)
+- Capsol Technologies ASA: Annual Report 2024 : Apr 10, 2025 · Capsol Technologies publishes its integrated Annual Report for 2024, which includes the board of directors’ report, financial statements, the auditors' report, and ESG reporting. (https://www.capsoltechnologies.com/Capsol-Technologies-ASA-Annual-report-2024)
+- Capsol Technologies ASA Investor Relations — Annual Reports ... : Dec 31, 2025 · Capsol Technologies ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/co2-capsol-as/)
+- Capsol Technologies Annual Report 2025 - Annual Report 2025 ... : Apr 22, 2026 · Capsol Technologies ASA (CAPSL · NO0010923121) Annual Report 2025 (PDF), published April 22, 2026. "Annual Report 2025 - Attachment: Capsol_Technologies_Annual_report_2025" (https://financialfilings.com/filings/co2-capsol-as/annual-report/2026/35156500/)
