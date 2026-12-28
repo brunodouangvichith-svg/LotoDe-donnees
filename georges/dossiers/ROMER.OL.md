@@ -1,6 +1,6 @@
 # Romerike Sparebank (ROMER.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 89
 - Devise : NOK
-- Capitalisation : 1,199,405,952
-- PER (12 mois) : 2.277828
-- PER (prévu) : 11.545872
-- Cours / valeur comptable : 0.49741775
+- Capitalisation : 1,207,983,360
+- PER (12 mois) : 2.2941177
+- PER (prévu) : 11.628441
+- Cours / valeur comptable : 0.50097495
 - Marge nette : 40.6%
 - Marge opérationnelle : 51.8%
 - Rendement du dividende (%) : 6.95
@@ -55,11 +55,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Analyse Romerike Sparebank de la part de marché pour mars 2026 : Voir les performances de Romerike Sparebank en mars 2026, analyser l'état des actions et la situation financière de Romerike Sparebank, découvrir les principaux concurrents de Romerike Sparebank, son empreinte numérique et bien plus encore - Cliquez  (https://www.similarweb.com/fr/company/rsbank.no/)
 - Top Romerike Sparebank Alternatives, Competitors - CB Insights : Romerike Sparebank 's top competitors include Spar Nord, Fynske Bank, and MelhusBanken. Spar Nord offers a range of personal banking services and financial products. The bank provides home financing solutions, digital banking tools, and personalized  (https://www.cbinsights.com/company/romerike-sparebank/alternatives-competitors)
+- Analyse Romerike Sparebank de la part de marché pour mars 2026 : Voir les performances de Romerike Sparebank en mars 2026, analyser l'état des actions et la situation financière de Romerike Sparebank, découvrir les principaux concurrents de Romerike Sparebank, son empreinte numérique et bien plus encore - Cliquez  (https://www.similarweb.com/fr/company/rsbank.no/)
 - Romerike Sparebank : Comparaison Sectorielle de la ... : Comparaison sectorielle Romerike Sparebank Banques commerciales (Services Financiers) - Performances sectorielles 92I: (https://www.zonebourse.com/cours/action/ROMERIKE-SPAREBANK-148282466/secteur-valorisation/)
-- Romerike Sparebank (OSL:ROMER) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Romerike Sparebank (OSL:ROMER) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ROMER/revenue/)
+- Romerike Sparebank (ROMER) Capitalisation - Investing.com : Nous avons identifié les entreprises suivantes comme étant similaires à Romerike Sparebank car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de la... (https://fr.investing.com/pro/OB:ROMER/explorer/marketcap)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Romerike Sparebank 2026 filings — annual reports ... : All 198 regulatory filings released by Romerike Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/romerike-sparebank/2026/)
+- Romerike Sparebank Investor Relations — Annual Reports ... : Dec 31, 2025 · Romerike Sparebank is an independent savings bank focused on providing financial services within the Romerike region. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from (https://financialfilings.com/companies/romerike-sparebank/)
+- Romerike Sparebank (OSL:ROMER) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Romerike Sparebank (OSL:ROMER) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ROMER/revenue/)
+- Romerike Sparebank (OSL:ROMER) Financials Overview : Dec 18, 2026 · Financials overview for Romerike Sparebank (OSL:ROMER) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/ROMER/financials/)

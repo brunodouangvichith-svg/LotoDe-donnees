@@ -1,6 +1,6 @@
 # Casino, Guichard-Perrachon S.A. (CO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 24,078
 - Devise : EUR
-- Capitalisation : 35,561,392
-- PER (prévu) : -0.889
-- Cours / valeur comptable : 0.036599424
+- Capitalisation : 51,242,004
+- PER (prévu) : -1.2809999
+- Cours / valeur comptable : 0.05273775
 - Marge nette : -6.4%
 - Marge opérationnelle : -0.2%
 - ROE : -46.7%
@@ -68,8 +68,11 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Groupe Casino - Wikipedia : In addition to its Casino supermarkets and hypermarkets, which closed in 2024, the group is developing the Géant (1970), Petit Casino and Casino Shop (1993, which became Casino in 2025) brands. (https://en.wikipedia.org/wiki/Groupe_Casino)
+- Casino Guichard : analyse, chiffres clés et valorisation : 4 days ago · Casino Guichard : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/casino-guichard-FR001400OKR3.html)
+- CASINO GUICHARD Cours Action CO, Cotation Bourse Euronext ... : Le cours de l'action CASINO GUICHARD CO en temps réel sur Boursorama : historique de la cotation sur Euronext Paris, graphique, actualités, consensus des analystes et informations boursières (https://www.boursorama.com/cours/1rPCO/)
+- Casino, Guichard-Perrachon : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Casino, Guichard-Perrachon : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/casino-guichard-FR001400OKR3-comptes.html)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

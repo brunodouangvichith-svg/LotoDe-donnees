@@ -1,6 +1,6 @@
 # Elica S.p.A. (ELC.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 2,166
 - Devise : EUR
-- Capitalisation : 52,610,560
-- PER (prévu) : 54.424244
-- Cours / valeur comptable : 0.4556063
+- Capitalisation : 52,727,728
+- PER (prévu) : 54.545452
+- Cours / valeur comptable : 0.456621
 - Marge nette : -2.4%
 - Marge opérationnelle : 0.4%
 - Dette / capitaux propres (%) : 92.778
@@ -65,13 +65,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Elica  Similarweb : Voir les performances de Elica en septembre 2026, analyser l'état des actions et la situation financière de Elica, découvrir les principaux concurrents de Elica, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/elica.it/)
+- Elica S.p.A. : Comparaison sectorielle de la santé financière ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-finances/)
 - Elica S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-notations/)
-- Elica S.p.A. : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Elica S.p.A. Appareils de cuisine (Consommation cyclique) - Performances sectorielles ELC:BIT (https://www.zonebourse.com/cours/action/ELICA-S-P-A-196490/secteur-valorisation/)
-- Concurrents de elica.com - Top sites comme elica.com  Similarweb : elica.com, ses 10 plus grands concurrents et ses alternatives. Analyser les sites comme elica.com classés par mot-clés et similarité d'audience gratuitement en un clic ici (https://www.similarweb.com/fr/website/elica.com/competitors/)
+- Concurrents de elica.com - Top sites comme elica.com  Similarweb : Les 10 sites les plus performants comme elica.com en mars 2025 sont classés par leur affinité avec elica.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/elica.com/competitors/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports and Presentations - Elica S.p.A. : Oct 30, 2026 · Explore Elica S.p.A.'s financial reports and presentations for insights into the company's performance and strategic direction. (https://investors.elica.com/en/financial-reports-and-presentations/)
-- Elica 2026 filings — annual reports & disclosures : Jul 30, 2026 · All 51 regulatory filings released by Elica in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/elica/2026/)
-- Elica S.p.A. - Rapports annuels - CompaniesMarketCap.com : Rapports annuels Elica S.p.A. de 2019 à 2025 Pour certaines années, Elica S.p.A. ne publie pas de rapport annuel distinct. Dans ces cas, le rapport intégré ou le document d'enregistrement universel est affiché à la place. (https://companiesmarketcap.com/fr/elica-spa/rapports-annuels/)
-- ELC.IT  Elica S.p.A. Annual Income Statement - WSJ : Elica S.p.A. annual income statement. View ELC.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/ELC/financials/annual/income-statement)
+- Elica S.p.A. - Rapports annuels - CompaniesMarketCap.com : Pour certaines années, Elica S.p.A. ne publie pas de rapport annuel distinct. Dans ces cas, le rapport intégré ou le document d'enregistrement universel est affiché à la place. (https://companiesmarketcap.com/fr/elica-spa/rapports-annuels/)
+- Société ELICA FRANCE : Chiffre d'affaires, statuts, extrait d ... : Jan 1, 2014 · ELICA FRANCE à NEUILLY-SUR-SEINE (92200) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/elica-france-800066417)
+- Elica S.p.A. - Annual Reports - CompaniesMarketCap.com : Elica S.p.A. is an Italian maker of kitchen appliances based in Fabriano. It is best known for its kitchen range hoods and extractor hobs. It also makes cooktops, ovens and wine coolers. Its Motors division makes electric motors for boilers, ventilat (https://companiesmarketcap.com/elica-spa/annual-reports/)

@@ -1,6 +1,6 @@
 # DBV Technologies S.A. (DBV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 179
 - Devise : EUR
-- Capitalisation : 521,255,680
-- PER (prévu) : -11.107382
-- Cours / valeur comptable : 3.9307823
+- Capitalisation : 520,310,784
+- PER (prévu) : -11.087248
+- Cours / valeur comptable : 3.923657
 - Marge nette : 0.0%
 - Marge opérationnelle : -5577.0%
 - ROE : -205.8%
@@ -72,13 +72,13 @@ Prochaine publication de résultats : 2027-03-25
 ## Recherche web : secteur et parts de marché
 
 - DBV Technologies (DBV) Comparaison des Concurrents Déclarés ... : DBV Technologies (DBV) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/dbv-technologies-DBV/concurrents)
-- Dbv Technologies S A Competitors: Market Share & Financial ... : Dec 19, 2026 · Dbv Technologies S A's Competitiveness A competitive positioning analysis and financial ratio benchmarking of Dbv Technologies S A (DBVT) against its publicly traded competitors: sales growth, net income, profitability, valuation and m (https://csimarket.com/stocks/DBVT-Competitors)
-- Concurrents de DBV TECHNOLOGIES - Fourni-Labo : Concurrents de la société DBV TECHNOLOGIES. Contactez-les directement ou demandez-leur un devis. (https://www.fourni-labo.fr/entreprise/dbv-technologies--boulogne-billancourt-500089041/concurrents)
-- Action DBV Technologies : faut-il l'acheter ? Avis des ... : 2 days ago · Action DBV Technologies : cours, consensus et objectif de cours des analystes, données financières et analyse technique. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/dbv-technologies-FR0010417345.html)
+- DBV Technologies SA (DBVT) Publicly Disclosed Competitors ... : DBV Technologies SA (DBVT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/NASDAQ/DBVT/competitors)
+- DBV Technologies S.A. (DBVT) Stock Competitors & Similar ...Concurrents de DBV TECHNOLOGIES - Fourni-LaboDbv Technologie : DBV Technologies S.A. (DBVT) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Découvrez les entreprises qui peuvent aussi proposer des prestations de Laboratoir (https://seekingalpha.com/symbol/DBVT/peers/comparison)
+- Concurrents de DBV TECHNOLOGIES - Fourni-Labo : Découvrez les entreprises qui peuvent aussi proposer des prestations de Laboratoires pharmaceutiques, similaires à DBV TECHNOLOGIES. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaust (https://www.fourni-labo.fr/entreprise/dbv-technologies--boulogne-billancourt-500089041/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- DBV Technologies publie ses résultats financiers annuels 2025 ... : Mar 26, 2026 · DBV Technologies (Euronext : DBV – ISIN : FR0010417345 – Nasdaq Capital Market : DBVT) (la « Société » ), société biopharmaceutique de stade avancé, dédiée au traitement des allergies pédiatriques, a publié aujourd’hui ses résultats fi (https://dbv-technologies.com/fr/press_releases/dbv-technologies-publie-ses-resultats-financiers-annuels-2025-et-fait-le-point-sur-ses-activites/)
-- Comptes et résultats DBV Technologies : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de DBV Technologies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/dbv-technologies-FR0010417345-comptes.html)
-- Société DBV TECHNOLOGIES : Chiffre d'affaires, statuts ... : DBV TECHNOLOGIES à CHATILLON (92320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN ... (https://www.pappers.fr/entreprise/dbv-technologies-441772522)
-- Chiffre d'affaires et résultat DBV Technologies, comptes ... : Consultez les comptes détaillés de la société DBV Technologies. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/dbv-technologies-FR0010417345,FR.html)
+- Informations financières - DBV Technologies : Mar 27, 2026 · DBV Technologies annonce un placement d’ADS pour un montant d’environ 30 millions de Dollars US dans le cadre de son programme At-The-Market (ATM) sur le Nasdaq (https://dbv-technologies.com/fr/investor-overview/informations-financieres/)
+- Société DBV TECHNOLOGIES : Chiffre d'affaires, statuts ... : DBV TECHNOLOGIES à CHATILLON (92320) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/dbv-technologies-441772522)
+- DBV Technologies publie ses résultats financiers annuels 2025 ... : Mar 26, 2026 · DBV Technologies publie ses résultats financiers annuels 2025 et fait le point sur ses activités. (https://dbv-technologies.com/fr/press_releases/dbv-technologies-publie-ses-resultats-financiers-annuels-2025-et-fait-le-point-sur-ses-activites/)
+- Comptes et résultats DBV Technologies : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de DBV Technologies : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/dbv-technologies-FR0010417345-comptes.html)

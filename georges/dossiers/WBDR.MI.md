@@ -1,6 +1,6 @@
 # Webuild S.p.A. (WBDR.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Italy
 - Effectif : 32,732
 - Devise : EUR
-- Capitalisation : 7,989,616,640
-- PER (12 mois) : 32.32
-- Cours / valeur comptable : 4.5495496
+- Capitalisation : 7,910,511,616
+- PER (12 mois) : 32.0
+- Cours / valeur comptable : 4.5045047
 - Marge nette : 1.9%
 - Marge opérationnelle : -0.9%
 - ROE : 11.9%
@@ -20,7 +20,7 @@
 - Rendement du dividende (%) : 3.22
 - Bêta : 1.03
 - Plus haut 52 sem. : 11.35
-- Plus bas 52 sem. : 7.9
+- Plus bas 52 sem. : 7.7
 
 ## Activité (Yahoo Finance)
 
@@ -72,12 +72,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - WeBuild SpA (WBD) Publicly Disclosed Competitors Comparison ... : WeBuild SpA (WBD) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/WBD/competitors)
 - WeBuild SpA (WBDR) Comparaison des Concurrents Déclarés ... : WeBuild SpA (WBDR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/BIT/WBDR/concurrents)
-- Les marques concurrente de WEBUILD : WEBUILD, créée en 2014 (Italie), appartient à notre Top notoriété web Construction, a 5 marques sœurs et 1080 marques concurrentes. La marque WEBUILD est détenue par WEBUILD S.P.A., société cotée à Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-webuild-40000026671-it0003865570/marques-concurrentes/)
 - Webuild SpA Peers & Key Competitors - GlobalData : Discover information and data insights on Webuild SpA key competitors and market peers. (https://www.globaldata.com/company-profile/webuild-spa/competitors/)
+- Les marques concurrente de WEBUILD : WEBUILD, créée en 2014 (Italie), appartient à notre Top notoriété web Construction, a 5 marques sœurs et 1080 marques concurrentes. La marque WEBUILD est détenue par WEBUILD S.P.A., société cotée à Milan. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-webuild-40000026671-it0003865570/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
 - Société WEBUILD S.P.A. : Chiffre d'affaires, statuts, extrait ... : Jan 1, 2016 · Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que WEBUILD S.P.A. applique soit différente. La croissance du trafic de Pappers a généré une augmentation de nos coûts de structure, (https://www.pappers.fr/entreprise/webuild-spa-817723554)
 - Société WEBUILD (901806000) : Chiffre d'affaires, statuts ... : Jul 19, 2021 · Descriptif : Les comptes annuels sont accompagnés d'une déclaration de confidentialité en application du premier ou deuxième alinéa de l'article L. 232-25. (https://www.pappers.fr/entreprise/webuild-901806000)
-- Webuild Results at December 31, 2024  Webuild Group : Mar 13, 2025 · Webuild Group concluded 2024 with record-breaking results, exceeding the ambitious targets set for the year. It reported double-digit growth, with revenues of €12 billion - up 20% compared to 2023 and above a guidance of more than €11  (https://www.webuildgroup.com/en/media/press-releases/webuild-results-december-31-2024/)
 - Webuild S.p.A. - Annual Reports - CompaniesMarketCap.com : Webuild S.p.A. is an Italian construction and civil engineering group based in Rozzano, near Milan. It builds large infrastructure such as railways, metros, roads, bridges and dams. (https://companiesmarketcap.com/webuild/annual-reports/)
+- Résultats entreprise WEBUILD, chiffre d'affaires (CA) et ... : Consultez les données financières de WEBUILD WBD MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gWBD/)

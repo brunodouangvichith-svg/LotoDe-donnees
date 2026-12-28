@@ -1,6 +1,6 @@
 # Telecom Italia S.p.A. (TIT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 26,082
 - Devise : EUR
-- Capitalisation : 12,867,823,616
-- PER (12 mois) : 43.085716
-- PER (prévu) : 22.400476
-- Cours / valeur comptable : 1.0499566
+- Capitalisation : 12,848,623,616
+- PER (12 mois) : 43.021427
+- PER (prévu) : 22.367054
+- Cours / valeur comptable : 1.0483899
 - Marge nette : 1.4%
 - Marge opérationnelle : 9.7%
 - ROE : 3.5%
@@ -78,11 +78,11 @@ Prochaine publication de résultats : 2027-03-10
 
 ## Recherche web : secteur et parts de marché
 
-- Telecom Italia S.p.A. : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Telecom Italia S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles TQI0:ETR (https://www.zonebourse.com/cours/action/TELECOM-ITALIA-S-P-A-457225/secteur-consensus/)
 - Taille du marché MNO des télécommunications en Italie et ... : Les services de données et d'internet représentent la plus grande part des revenus, tandis que les connexions IoT et la numérisation des entreprises stimulent la croissance incrémentale. (https://www.mordorintelligence.com/fr/industry-reports/italy-telecom-market)
+- Telecom Italia S.p.A. : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Telecom Italia S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles TQI0:ETR (https://www.zonebourse.com/cours/action/TELECOM-ITALIA-S-P-A-457225/secteur-consensus/)
 - Telecom Italia S.p.A. : Comparaison Sectorielle (Autres ... : Comparaison sectorielle Telecom Italia S.p.A. Autres services intégrés de télécommunications (Technologie) - Performances sectorielles TIT:BIT (https://www.zonebourse.com/cours/action/TELECOM-ITALIA-S-P-A-102978/secteur-consensus/)
 - Italy Telecom MNO Market Size, Competitors & Forecast : The Italy Telecom MNO market size, aligned with IoT gains, is expected to experience momentum in sectors such as logistics, smart agriculture, and utilities, where wide-area NB-IoT coverage provides economical and battery-efficient connectivity. (https://www.researchandmarkets.com/report/italy-telecoms-market)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

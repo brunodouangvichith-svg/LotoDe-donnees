@@ -1,6 +1,6 @@
 # Sogn Sparebank (SOGN.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 43
 - Devise : NOK
-- Capitalisation : 180,824,512
-- PER (12 mois) : 14.297602
-- PER (prévu) : 16.777714
-- Cours / valeur comptable : 0.12959667
+- Capitalisation : 184,167,376
+- PER (12 mois) : 14.561918
+- PER (prévu) : 17.087881
+- Cours / valeur comptable : 0.13199249
 - Marge nette : 42.7%
 - Marge opérationnelle : 53.8%
 - ROE : 8.1%
@@ -52,22 +52,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
 - 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
 
 ## Recherche web : secteur et parts de marché
 
-- Sogn Sparebank : Comparaison Sectorielle (Banques - Autres ... : Comparaison sectorielle Sogn Sparebank Banques - Autres (Services Financiers) - Performances sectorielles SOGN: (https://www.zonebourse.com/cours/action/SOGN-SPAREBANK-56798250/secteur-consensus/)
 - Top Sogn Sparebank Alternatives, Competitors - CB Insights : Sogn Sparebank 's top competitors include Sunndal Sparebank, Romerike Sparebank, and Sparebanken More. Sunndal Sparebank is a financial institution that provides banking services. The company offers personal and commercial banking solutions, includin (https://www.cbinsights.com/company/sogn-sparebank/alternatives-competitors)
 - Sogn Sparebank: Sector Comparison (Other Banks ) by Analyst ... : Sector comparison Sogn Sparebank Other Banks (Financials) - Sector performance SOGN: (https://www.marketscreener.com/quote/stock/SOGN-SPAREBANK-56798250/sector-consensus/)
-- Sogn Sparebank : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Sogn Sparebank Banques - Autres (Services Financiers) - Performances sectorielles SOGN: (https://www.zonebourse.com/cours/action/SOGN-SPAREBANK-56798250/secteur-valorisation/)
+- Sogn Sparebank - 2025 Company Profile, Competitors ... - Tracxn : Jul 31, 2025 · Explore Sogn Sparebank's in-depth company profile, including funding details, key investors, leadership, and competitors. (https://tracxn.com/d/companies/sogn-sparebank/__KgESaH2bliXn_FO-yPfPj3agaJF-NyBj5MXxBCIPNUU)
+- Sogn Sparebank (OSL:SOGN) Stock Price, Chart & NewsSogn Sparebank: Sector comparison by Surperformance© RatingSogn Spare : 4 days ago · Sogn Sparebank provides various banking products and services in Norway. The bank primarily serves small and medium-sized enterprises in Sogn and offers retail banking services nationwide, focusing on growth areas and larger cities, with (https://stockanalysis.com/quote/osl/SOGN/)
 
 ## Recherche web : résultats et perspectives
 
 - Investorinformasjon og rapportar  Sogn Sparebank : Nov 13, 2026 · Sjå årsrapportar, kvartalsrapportar, finansiell kalender og anna investorinformasjon frå Sogn Sparebank. (https://www.sognbank.no/ombanken/Investorinformasjon)
 - Sogn Sparebank 2026 filings — annual reports & disclosures : All 58 regulatory filings released by Sogn Sparebank in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sogn-sparebank/2026/)
 - Sogn Sparebank Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Sogn Sparebank investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sogn-sparebank/)
-- Sogn Sparebank (SOGN.OL) Annual Report, Segments & Filings : Sogn Sparebank (SOGN.OL) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/sogn-ol/annual-report/)
+- Sogn Sparebank (OSL:SOGN) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Sogn Sparebank (OSL:SOGN) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/SOGN/revenue/)

@@ -1,6 +1,6 @@
 # Altareit SCA (AREIT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -63,22 +63,22 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- Altareit (AREIT) Publicly Disclosed Competitors Comparison ... : Altareit (AREIT) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AREIT/competitors)
-- Altareit SCA (AREIT) - List of Industry Peers & Competitors : View the list of industry peers and competitors for Altareit SCA (AREIT). (https://fiscal.ai/company/XPAR_AREIT/industry/)
-- Société ALTAREIT : Chiffre d'affaires, statuts, extrait d ... : ALTAREIT à PARIS (75002) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/altareit-552091050)
-- Altareit SCA, AREIT:PAR profile - FT.com - Financial Times : 2 days ago · Altareit SCA (AREIT:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AREIT:PAR)
+- Altareit SCA (AREIT) - List of Industry Peers & Competitors : Market CapGross Profit MarginForward P/E Altareit SCA (AREIT) Nexity SA (NXI) Kaufman & Broad S.A. (KOF) BASSAC Société anonyme (BASS) Icade (ICAD) Gecina (GFC) Carmila S.A. (CARM) Altareit SCA (AREIT) Nexity SA (NXI) Kaufman & Broad S.A. (KOF) BASSA (https://fiscal.ai/company/XPAR_AREIT/industry/)
+- Altareit SCA, AREIT:PAR profile - FT.com - Financial Times : 4 days ago · Altareit SCA, formerly Fromageries F. Paul Renard SA, is a France-based company engaged in a real estate investment trust and development, as well as in the residential and non-residential real... (https://markets.ft.com/data/equities/tearsheet/profile?s=AREIT:PAR)
+- Altareit : secteur d’activité, comparables et performances ...Home - AltareitAltareit SCA (AREIT) - List of Industry Pee : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/AREITp)
+- Home - Altareit : Altareit, a 99.85%-owned subsidiary of the Altarea group, has expertise as a developer covering all property asset classes: housing, offices, retail, logistics, hotels, serviced residences, photovoltaic infrastructures and data centres. (https://www.altareit.com/en/home/)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 - Altareit - DEU (VFR) : Résultats annuels 2025 Après examen par le Conseil de Surveillance, la gérance a arrêté les comptes consolidés de l'exercice 2025. Les procédures d'audit sur les comptes consolidés et individuels (Altareit SCA) sont effectuées et les rapports d'audit (https://www.altareit.com/wp-content/uploads/2026/02/ALTAREIT-Resultats-Annuels-2025.pdf)
-- ALTAREIT Société en commandite par actions au ... - Pappers : La société Altareit est la société tête de groupe du régime fiscal intégré depuis le 1er janvier 2009. Cette annexe est établie en milliers d’euros. Ces comptes annuels ont été arrêtés le 24 février 2026 après examen par le conseil de surveillance. (https://www.pappers.fr/entreprise/altareit-552091050/comptes/ALTAREIT+-+Comptes+sociaux+2025+03-08-2026.pdf)
+- 2025 - Altareit - DEU (VFR) : Le chiffre d'affaires consolidé 2025 s'établit à 1 845,0 millions d'euros en baisse de -25,4 % en raison de l'extinction rapide de la contribution des opérations d'ancienne génération en Logement et de l'absence de grandes transactions Logistique en  (https://www.altareit.com/wp-content/uploads/2026/02/ALTAREIT-Resultats-Annuels-2025.pdf)
+- ALTAREIT Société en commandite par actions au ... - Pappers : En exécution de la mission qui nous a été confiée par vos assemblées générales, nous avons effectué l’audit des comptes annuels de la société Altareit relatifs à l’exercice clos le 31 décembre 2025, tels qu’ils sont joints au présent rapport. (https://www.pappers.fr/entreprise/altareit-552091050/comptes/ALTAREIT+-+Comptes+sociaux+2025+03-08-2026.pdf)
 - Comptes et résultats Altareit : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Altareit : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/altareit-FR0000039216-comptes.html)
-- RAPPORT D’ATIVI - Altareit : Paris, le 27 février 2024, 17h45. Après examen par le Conseil de Surveillance, la gérance a arrêté les comptes consolidés de l’exercice 2023. Les procédures d’audit sur les comptes consolidés et individuels (Altareit SCA) sont effectuées et les rappo (https://www.altareit.com/wp-content/uploads/2024/03/ALTAREIT-Rapport-dactivite-Resultats-annuels-2023.pdf)
+- Altareit SCA publie ses résultats annuels pour l'exercice ... : Feb 24, 2026 · Altareit SCA a publié ses résultats financiers pour l'exercice complet clos le 31 décembre 2025. Sur l'année, la société a enregistré un chiffre d'affaires de 1 951,3 millions d'euros ... (https://www.zonebourse.com/actualite-bourse/altareit-sca-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5cd8d880f020)

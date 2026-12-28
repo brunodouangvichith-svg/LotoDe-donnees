@@ -1,6 +1,6 @@
 # Constellation Oil Services Holding S.A. (COSH.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,9 +8,9 @@
 - Industrie : Oil & Gas Drilling
 - Pays : Luxembourg
 - Devise : NOK
-- Capitalisation : 10,021,758,976
-- PER (prévu) : 8.928945
-- Cours / valeur comptable : 0.62875736
+- Capitalisation : 10,108,904,448
+- PER (prévu) : 9.006587
+- Cours / valeur comptable : 0.63422483
 - Marge nette : -13.1%
 - Marge opérationnelle : 17.8%
 - ROE : -6.6%
@@ -74,8 +74,14 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Constellation Oil Services Holding S.A. : Comparaison ... : Comparaison sectorielle Constellation Oil Services Holding S.A. Pétrole / Gaz - forage - Autres (Energie) - Performances sectorielles COSH: (https://www.zonebourse.com/cours/action/CONSTELLATION-OIL-SERVICE-184004226/secteur-notations/)
+- Constellation Oil Services Holding S.A. : Comparaison ... : Comparaison sectorielle Constellation Oil Services Holding S.A. Pétrole / Gaz - forage - Autres (Energie) - Performances sectorielles COSH O:STO (https://www.zonebourse.com/cours/action/CONSTELLATION-OIL-SERVICE-209229453/secteur-notations/)
+- Constellation Oil Services Holding S.A.: Shareholders Board ... : Dec 31, 1999 · Constellation Oil Services Holding SA is a Luxembourg-based company. The Company is primarily engaged in the oil and gas contract drilling, floating production storage and offloading unit services for exploration and production. (https://www.marketscreener.com/quote/stock/CONSTELLATION-OIL-SERVICE-184004226/company/)
+- Constellation Oil Services Holding S.A. - Fitch Ratings : Nov 14, 2024 · The ratings reflect Constellation Oil Services Holding S.A.'s (B/Stable) limited business scale in the highly competitive and capital-intensive offshore drilling services sector, as well as its exposure to contract renewals. (https://www.fitchratings.com/research/corporate-finance/constellation-oil-services-holding-sa-14-11-2024)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Constellation Oil Services Holding S.A. Reports Full-Year ... : Luxembourg, March 25th, 2025 – Constellation Oil Services Holding S.A. (“Constellation” or the “Company”) a market leading provider of offshore oil and gas contract drilling services, today reported results for the year ended December 31, 2024. (https://links.sgx.com/1.0.0/corporate-announcements/ODEHI49NF452JTRP/837440_Earnings+Release+FY+2024.pdf)
+- Constellation Oil Services Holding Annual Report 2025 ... : Mar 24, 2026 · With over 46 years of continuous operating experience, Constellation Oil Services Holding S.A. (“Constellation”, “Company”, “Group”), is a market leading provider of oil and gas drilling. (https://financialfilings.com/filings/constellation-oil-services-holding-sa/annual-report/2026/49488225/)
+- Constellation Oil Services Holding S.A. publie ses résultats ... : Mar 24, 2026 · Constellation Oil Services Holding S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur l'année, la société a fait état d'un... (https://www.zonebourse.com/actualite-bourse/constellation-oil-services-holding-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-dece-ce7e5ed2db89f72c)
+- Constellation Oil Services Holding S.A.: Financial Data ... : Mar 23, 2026 · Constellation Oil Services Holding S.A.: Forcasts, revenue, earnings, analysts expectations, ratios for Constellation Oil Services Holding S.A. Stock  COSH  NO0013597419 (https://www.marketscreener.com/quote/stock/CONSTELLATION-OIL-SERVICE-184004226/finances/)

@@ -1,6 +1,6 @@
 # I Grandi Viaggi S.p.A. (IGV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 886
 - Devise : EUR
-- Capitalisation : 87,007,936
-- PER (12 mois) : 45.7
-- PER (prévu) : 24.925007
-- Cours / valeur comptable : 1.2955351
+- Capitalisation : 87,674,304
+- PER (12 mois) : 46.050003
+- PER (prévu) : 25.1159
+- Cours / valeur comptable : 1.3054571
 - Marge nette : 2.3%
 - Marge opérationnelle : 2.0%
 - ROE : 2.6%
@@ -70,14 +70,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- I Grandi Viaggi SpA, IGV:MIL profile - FT.com - Financial Times : 3 days ago · I Grandi Viaggi SpA (IGV:MIL) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=IGV:MIL)
-- I Grandi Viaggi S.p.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle I Grandi Viaggi S.p.A. Loisirs et détente (Consommation cyclique) - Performances sectorielles IGV:BIT (https://www.zonebourse.com/cours/action/I-GRANDI-VIAGGI-S-P-A-22327178/secteur-notations/)
-- I Grandi Viaggi SpA - Company Profile and SWOT Analysis : I Grandi Viaggi SpA - Company Profile and SWOT Analysis, is a source of comprehensive company data and information. The report covers the company's structure, operation, SWOT analysis, product and service offerings and corporate actions, providing a  (https://www.researchandmarkets.com/reports/4072824/i-grandi-viaggi-spa-company-profile-and-swot)
-- I Grandi Viaggi S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle I Grandi Viaggi S.p.A. Loisirs et détente (Consommation cyclique) - Performances sectorielles 95H:FRA (https://www.zonebourse.com/cours/action/I-GRANDI-VIAGGI-S-P-A-118964837/secteur-finances/)
+- I Grandi Viaggi SpA, IGV:MIL profile - FT.com - Financial Times : 14 hours ago · I Grandi Viaggi SpA is an Italy-based company that operates in the tourism and hospitality sector. The Company manages and markets its own vacation villages and resorts and markets stays at... (https://markets.ft.com/data/equities/tearsheet/profile?s=IGV:MIL)
+- I GRANDI VIAGGI  IT0005108219  Company information : Oct 11, 2026 · Company profile I Grandi Viaggi S.p.A. specializes in trip and tour organization. Net sales break down by activity as follows: trip organization (83.8%): sales of stays in hotels and vacation villages owned by the company (99.7% of net (https://live.euronext.com/en/product/equities/IT0005108219-MTAA/company-information)
+- I Grandi Viaggi SpA: Shareholders Board Members Managers and ... : Jan 10, 2009 · I Grandi Viaggi SpA is an Italy-based company that operates in the tourism and hospitality sector. The Company manages and markets its own vacation villages and resorts and markets stays at accommodations managed by third parties. (https://www.marketscreener.com/quote/stock/I-GRANDI-VIAGGI-SPA-76243/company/)
+- I Grandi Viaggi S.p.A. (IGV) Stock Price Today - WSJI Grandi Viaggi S.p.A. : Comparaison sectorielle par Notation ...I G : View the latest I Grandi Viaggi S.p.A. (IGV) stock price, news, historical charts, analyst ratings and financial information from WSJ. Comparaison sectorielle I Grandi Viaggi S.p.A. Loisirs et détente (Consommation cyclique) - Performances sectoriell (https://www.wsj.com/market-data/quotes/IT/IGV)
 
 ## Recherche web : résultats et perspectives
 
 - I Grandi Viaggi 2026 filings — annual reports & disclosures : All 65 regulatory filings released by I Grandi Viaggi in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/i-grandi-viaggi/2026/)
-- I Grandi Viaggi S.p.A. publie ses résultats annuels pour l ... : Jan 19, 2026 · I Grandi Viaggi S.p.A. a publié ses résultats financiers pour l'exercice complet clos au 31 octobre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 66,99 ... (https://www.zonebourse.com/actualite-bourse/i-grandi-viaggi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-octobre-2025-ce7e58dcdb8ef222)
-- IGV.IT  I Grandi Viaggi S.p.A. Financial Statements - WSJI Grandi Viaggi S.p.A. Reports Earnings Results for the Full .. : I Grandi Viaggi S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IGV.IT financial statements in full. Jan 18, 2026 · I Grandi Viaggi S.p.A. reported earnings results for the full year ended October 31,  (https://www.wsj.com/market-data/quotes/IT/IGV/financials)
-- I Grandi Viaggi S.p.A. Reports Earnings Results for the Full ... : Jan 18, 2026 · I Grandi Viaggi S.p.A. reported earnings results for the full year ended October 31, 2025. For the full year, the company reported sales was EUR 66.99 million compared to EUR 62.59 million a year ago. (https://www.marketscreener.com/news/i-grandi-viaggi-s-p-a-reports-earnings-results-for-the-full-year-ended-october-31-2025-ce7e58dcdb8ef222)
+- I Grandi Viaggi S.p.A. publie ses résultats annuels pour l ... : Jan 19, 2026 · Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de 66,99 millions EUR contre 62,59 millions EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/i-grandi-viaggi-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-au-31-octobre-2025-ce7e58dcdb8ef222)
+- IGV.IT  I Grandi Viaggi S.p.A. Financial Statements - WSJI Grandi Viaggi Investor Relations — Annual Reports & Filings . : I Grandi Viaggi S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View IGV.IT financial statements in full. Oct 31, 2025 · I Grandi Viaggi is a tour operator and online travel agency specializing in organizin (https://www.wsj.com/market-data/quotes/IT/IGV/financials)
+- I Grandi Viaggi Investor Relations — Annual Reports & Filings ... : Oct 31, 2025 · I Grandi Viaggi is a tour operator and online travel agency specializing in organizing and selling holiday packages. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures from  (https://financialfilings.com/companies/i-grandi-viaggi/)

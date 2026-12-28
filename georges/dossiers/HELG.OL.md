@@ -1,6 +1,6 @@
 # SpareBank 1 Helgeland (HELG.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 146
 - Devise : NOK
-- Capitalisation : 4,689,829,376
-- PER (12 mois) : 14.2655735
-- PER (prévu) : 11.438711
-- Cours / valeur comptable : 0.914955
+- Capitalisation : 4,703,842,304
+- PER (12 mois) : 14.308197
+- PER (prévu) : 11.472888
+- Cours / valeur comptable : 0.9176887
 - Marge nette : 42.4%
 - Marge opérationnelle : 57.1%
 - ROE : 8.1%
@@ -59,13 +59,13 @@ Ratios calculés :
 ## Recherche web : secteur et parts de marché
 
 - SpareBank 1 Helgeland (0EO8) Comparaison des Concurrents ... : Dec 5, 2026 · SpareBank 1 Helgeland (0EO8) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0EO8/concurrents)
-- 0EO8 SpareBank 1 Helgeland (0EO8) Competitors - ADVFN : SpareBank 1 Helgeland (0EO8) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/london/sparebank-1-helgeland-0EO8/competitors)
+- Sparebank 1 Helgeland (OB:HELG) Market Cap - Investing.com : 5 days ago · Sparebank 1 Helgeland (OB:HELG) Market Cap as of today is 4.692 B. Compare the current Market Cap against historical performance and benchmark the HELG Market Cap against competitors. (https://www.investing.com/pro/OB:HELG/explorer/marketcap)
 - SpareBank 1 Helgeland : Comparaison Sectorielle (Banques ... : Comparaison sectorielle SpareBank 1 Helgeland Banques - Autres (Services Financiers) - Performances sectorielles HELG: (https://www.zonebourse.com/cours/action/SPAREBANK-1-HELGELAND-1413166/secteur-consensus/)
-- Sparebank 1 Helgeland (OB:HELG) Market Cap - Investing.com : 3 days ago · Sparebank 1 Helgeland (OB:HELG) Market Cap as of today is 4.692 B. Compare the current Market Cap against historical performance and benchmark the HELG Market Cap against competitors. (https://www.investing.com/pro/OB:HELG/explorer/marketcap)
+- SpareBank 1 Helgeland : Performances sectorielles - Banques ... : Comparaison sectorielle SpareBank 1 Helgeland Banques - Autres (Services Financiers) - Performances sectorielles 0EO8:LON (https://www.zonebourse.com/cours/action/SPAREBANK-1-HELGELAND-5240614/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Rapporter  SpareBank 1 Helgeland : Alternative resultatmål I kvartals- og årsrapporten presenteres det alternative resultatmål (APM) i tillegg til måltall som reguleres av IFRS. Les mer om APM for SpareBank 1 Helgeland (excel) (https://www.sparebank1.no/nb/helgeland/om-oss/investor/finansiell-info/rapporter.html)
 - Reports in English  SpareBank 1 Helgeland : Here you can download financial reports and presentations from SpareBank 1 Helgeland and Helgeland Boligkreditt. (https://www.sparebank1.no/nb/helgeland/om-oss/investor/finansiell-info/rapporter1.html)
-- SpareBank 1 Helgeland 2026 filings — annual reports ... : All 169 regulatory filings released by SpareBank 1 Helgeland in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-helgeland/2026/)
+- SpareBank 1 Helgeland 2026 filings: annual reports ... : All 172 regulatory filings released by SpareBank 1 Helgeland in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-helgeland/2026/)
 - SpareBank 1 Helgeland Investor Relations — Annual Reports ... : Dec 31, 2025 · SpareBank 1 Helgeland investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sparebank-1-helgeland/)

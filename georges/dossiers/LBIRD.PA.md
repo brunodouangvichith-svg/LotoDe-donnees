@@ -1,6 +1,6 @@
 # Lumibird SA (LBIRD.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 1,078
 - Devise : EUR
-- Capitalisation : 629,973,632
-- PER (12 mois) : 44.609375
-- PER (prévu) : 34.95904
-- Cours / valeur comptable : 3.0482595
+- Capitalisation : 627,767,104
+- PER (12 mois) : 44.45313
+- PER (prévu) : 34.836594
+- Cours / valeur comptable : 3.0375829
 - Marge nette : 6.0%
 - Marge opérationnelle : 10.6%
 - ROE : 7.0%
@@ -63,15 +63,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Lumibird (LBIRD) Comparaison des Concurrents Déclarés ... : Nov 14, 2026 · Lumibird (LBIRD) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/lumibird-LBIRD/concurrents)
+- Lumibird : analyse, chiffres clés et valorisation : 4 days ago · Lumibird : analyse de l'action, chiffres clés (chiffre d'affaires, résultats, dette, capitalisation) et valorisation comparée à son secteur. Informations factuelles pour vous faire votre propre opinion. (https://www.ideal-investisseur.fr/actions/lumibird-FR0000038242.html)
+- FINANCE - Lumibird share price - Lumibird : Lumibird share price Euronext Factsheet  Market: Euronext Paris, Compartment B Trading type: Continuous Ticker / ISIN: LBIRD / FR0000038242 Reuters: LBIRD.PA Bloomberg: LBIRD:FP Eligible to PEA and PEA PME (Personal equity saving plans), eligible for (https://www.lumibird.com/en/finance-lumibird-share-price/)
+- Lumibird (EPA:LBIRD) Company Profile & DescriptionLumibird : Comparaison Sectorielle (Equipement et technologie ...LUMIB : 4 days ago · Lumibird Company Description Lumibird SA designs, manufactures, and sells various lasers for scientific, industrial, and medical applications in France, Hong Kong, the United States, Germany, South Korea, China, and Austria. The company  (https://stockanalysis.com/quote/epa/LBIRD/company/)
 
 ## Recherche web : résultats et perspectives
 

@@ -1,6 +1,6 @@
 # Entech SA (ALESE.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 230
 - Devise : EUR
-- Capitalisation : 130,076,672
-- PER (12 mois) : 55.250004
-- PER (prévu) : 12.193103
-- Cours / valeur comptable : 4.547325
+- Capitalisation : 131,695,264
+- PER (12 mois) : 55.9375
+- PER (prévu) : 12.344827
+- Cours / valeur comptable : 4.6039095
 - Marge nette : 2.0%
 - Marge opérationnelle : 4.8%
 - Dette / capitaux propres (%) : 135.848
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- ENTECH ($ALESE) - Une Pépite de l'Energie à la Bourse de Paris ? : June 17, 2026 - En prenant un SOM de 300 M€ sur un marché français de 1 à 2 Md€ par an, c’est une part de marché de 15 à 30 % sur le segment adressable. 
-- Entech: Actionnaires Dirigeants et Profil Société  ALESE  FR0014004362  Zonebourse : Entech est spécialisé dans le développement de solutions de production solaire, de stockage et de conversion électrique pilotées par des systèmes… 
-- Entech (FR0014004362) : cours, analyse, consensus des analystes et données financières : 1 week ago - Marché fermé Secteur : Énergies renouvelables – Indices : EN GROWTH ALLSHARE, EN TECH CROISSANCE 
-- Entech : forte accélération dans la transition - 14/02/2026 à 10:30 - Boursorama : February 14, 2026 - D'autant que la cote européenne contient nombre de sociétés liées de près ou de loin au secteur de l'énergie : compagnies pétrolières et… 
+- Entech SA (FRA:0AS) Competitors 2025 - GuruFocus : Compare Entech SA (FRA:0AS) to competitors with price, technicals, performance, and fundamentals comparison. (https://www.gurufocus.com/stock/FRA:0AS/analysis)
+- Top Entech Competitors and Alternatives  Craft.co : Entech's main competitors include CHINT, Woodward, Wabtec and TTM Technologies. Compare Entech to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/entech-464/competitors)
+- Indicateurs opérationnels de Entech SA (ALESE.PA) : Entech SA est une entreprise française d'énergies renouvelables basée à Quimper. Elle conçoit et construit des centrales solaires et des systèmes de stockage par batterie, surtout pour des développeurs de projets. Elle exploite aussi ses propres acti (https://companiesmarketcap.com/fr/entech-sa/indicateurs/)
+- Concurrents de ENTECH INGENIEURS CONSEILS - FranceEnvironnement : Concurrents de la société ENTECH INGENIEURS CONSEILS. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/entech-ingenieurs-conseils-400033304/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Chiffre d’affaires annuel consolidé 2025 - Entech : February 25, 2026 - Le chiffre d’affaires consolidé 2025 s’élève à 76 M€, soit une progression de 62% (prorata temporis) comparé au chiffre d’affaires de l’exercice 2024 (exercice exceptionnel de 9 mois). 
+- Forte progression des résultats et renforcement de la structure financière - Entech : March 24, 2026 - Entech a publié un chiffre d’affaires consolidé de 76 M€ au titre de l’exercice 2025, soit une progression de 62% (prorata temporis) comparé au chiffre d’affaires de l’exercice 2024… 
+- Résultats annuels 2024 : Entech poursuit sa croissance rentable, conforme à ses objectifs - Entech : March 26, 2025 - …et le positionnement d’Entech Construction sur des projets d’envergure, le groupe confirme son objectif 2025 d’un chiffre d’affaires de 80 M€ associé à une progression de la rentabilité. 
+- Entech : Chiffre d’affaires annuel consolidé 2025  Zonebourse : February 25, 2026 - …2029 correspondant à un chiffre d'affaires supérieur à 300 M€ associé à une marge d'Ebitda de 20 à 25%, incluant la… 

@@ -1,6 +1,6 @@
 # Neurones S.A. (NRO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 7,329
 - Devise : EUR
-- Capitalisation : 1,056,220,800
-- PER (12 mois) : 19.429825
-- PER (prévu) : 20.136362
-- Cours / valeur comptable : 2.8078847
+- Capitalisation : 1,049,068,032
+- PER (12 mois) : 19.298246
+- PER (prévu) : 20.0
+- Cours / valeur comptable : 2.7888699
 - Marge nette : 6.2%
 - Marge opérationnelle : 9.2%
 - ROE : 15.3%
@@ -64,19 +64,19 @@ Prochaine publication de résultats : 2027-03-10
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Neurones (NRO) Comparaison des Concurrents Déclarés ... : Neurones (NRO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/neurones-NRO/concurrents)
-- Chiffres clés - NEURONES : Created with Highcharts 5.0.0 Répartition sectorielle du chiffre d'affaires 2025 Services/ Biens de consommation 20 % Énergie/Utilities/Santé 20% Secteur public 14 % Industrie / BTP 8% Technologies/Média/ Télécoms 4 % Banque / Assurance 35% (https://www.neurones.net/fr/societe/chiffrescles/finance/resultats)
-- NEURONES: Shareholders Board Members Managers and Company ... : 2 days ago · Among the French leaders in management consulting and digital services, NEURONES assists large companies and organizations in their digital projects, in the transformation of their IT infrastructures and in the adoption of new uses. (https://www.marketscreener.com/quote/stock/NEURONES-5213/company/)
-- Regulated information - NEURONES : Avec ses 7 500 experts, NEURONES accompagne les entreprises dans leur transformation digitale grâce à l’IA. Découvrez les activités du groupe. (https://www.neurones.net/en/regulated-information)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Chiffres clés - NEURONES : Répartition sectorielle du chiffre d'affaires 2025 Répartition sectorielle du chiffre d'affaires 2025 Services/ Biens de consommation 20 % Énergie/Utilities Santé 20 % Technologies/Média/ Télécoms 4 % (https://www.neurones.net/fr/societe/chiffrescles/finance/resultats)
+- Rapport annuel - neurones.net : Avec plus de 7 200 collaborateurs et un chiffre d’affaires proche de 860 millions d’euros, NEURONES s’est hissé parmi les cinq premières capitalisations du marché français du Conseil et des Services Numériques (sociétés de Conseil en Technologies inc (https://www.neurones.net/sites/default/files/documents/NEURONES-rapport-annuel-document-d-enregistrement-universel-2025.pdf)
+- Comptes et résultats Neurones : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Neurones : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/neurones-FR0004050250-comptes.html)
+- Neurones S.A. publie ses résultats annuels pour l'exercice ... : Mar 11, 2026 · Neurones S.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice terminé le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires de... (https://www.zonebourse.com/actualite-bourse/neurones-s-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5fdcd08bf025)

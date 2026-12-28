@@ -1,6 +1,6 @@
 # HAV Group ASA (HAV.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 158
 - Devise : NOK
-- Capitalisation : 362,250,016
-- PER (prévu) : 4.107143
-- Cours / valeur comptable : 5.058651
+- Capitalisation : 371,000,000
+- PER (prévu) : 4.2063494
+- Cours / valeur comptable : 5.180841
 - Marge nette : -1.1%
 - Marge opérationnelle : 1.4%
 - ROE : -13.4%
@@ -71,14 +71,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Best HAV Group ASA Alternatives & Competitors (2026) : HAV Group ASA operates in maritime and serves businesses in Fosnavåg, Norway. Below is a curated list of companies that buyers most often evaluate alongside HAV Group ASA, with quick access to revenue, team size, location and links to detailed compar (https://compworth.com/company/hav-group-asa/alternatives)
-- HAV Group ASA : HAV Group is an international provider of technology and services tailored for the maritime and marine industries. (https://www.havgroup.no/)
-- Hav Group ASA, HAV:OSL profile - FT.com - Financial Times : 3 days ago · HAV Group ASA is a Norway-based international provider of technology and services for maritime and marine industries. The Company is engaged in developing technological and commercial... (https://markets.ft.com/data/equities/tearsheet/profile?s=HAV:OSL)
-- Investor Relations - HAV Group : HAV Group will contribute to the global green energy transition and accelerate the shift towards zero emission operations with innovative solutions within energy efficient ship design and equipment for the maritime and marine industries. (https://www.havgroup.no/investor-relations)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)
 
 ## Recherche web : résultats et perspectives
 
 - HAV Group publishes integrated annual report 2025 : Apr 30, 2026 · The Board of Directors of HAV Group ASA has approved the annual accounts for 2025. The integrated annual report for the financial year 2025 is attached to this notice. (https://www.havgroup.no/hav-group-asa-news/hav-group-publishes-integrated-annual-report-2025)
 - HAV Group ASA 2026 filings — annual reports & disclosures : All 100 regulatory filings released by HAV Group ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/hav-group-asa/2026/)
-- HAV Group ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · HAV Group ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/hav-group-asa/)
 - Hav Group ASA (HAVH) Earnings Date & Report - Investing.com : Nov 19, 2026 · On this page, you can find detailed information about Hav Group ASA earnings and financial performance, including the latest Hav Group ASA earnings report, Hav Group ASA... (https://www.investing.com/equities/hav-group-asa-earnings)
+- HAV Group ASA (OSL:HAV) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for HAV Group ASA (OSL:HAV) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/HAV/revenue/)

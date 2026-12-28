@@ -1,6 +1,6 @@
 # Almunda Professionals N.V. (AMUND.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,11 +65,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Almunda Professionals NV competitors and similar companies ... : Who Almunda Professionals NV competes with and the companies most like it, including Brunel International NV, GEE Group, Taal Tech Limited, on Seedtable. (https://seedtable.com/companies/almunda-professionals-nv/competitors)
-- Almunda Professionals NV, AMUND:AEX profile - FT.com : 4 days ago · Almunda Professionals NV (AMUND:AEX) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=AMUND:AEX)
-- Almunda Professionals NV (0QR5) Peers & Similar Stocks ... : Aug 31, 2026 · Almunda Professionals NV (0QR5) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/london/0QR5/peers-comparison)
-- Almunda Professionals (AMS:AMUND) Stock Price, Chart & NewsAlmunda - Connecting professionals and organizationsAlmunda P : 2 days ago · Get the latest Almunda Professionals N.V. (AMS:AMUND) stock price quote with financials, statistics, dividends, charts, historical data and more. Connecting professionals and organizations Over Almunda Almunda is een beursgenoteerde onde (https://stockanalysis.com/quote/ams/AMUND/)
+- Almunda Professionals NV competitors and similar companies ... : Who Almunda Professionals NV competes with and the companies most like it, including Brunel International NV, GEE Group, Sehlke Consulting Llc, on Seedtable. (https://seedtable.com/companies/almunda-professionals-nv/competitors)
+- Almunda Professionals NV, AMUND:AEX profile - FT.com : 6 days ago · About the company Almunda Professionals NV, formerly Novisource NV is a Netherlands-based company. The Company is primarily engaged in the professional services and investment holding... (https://markets.ft.com/data/equities/tearsheet/profile?s=AMUND:AEX)
+- Almunda Professionals N.V. (AMUND) Stock Price Today - WSJ : View the latest Almunda Professionals N.V. (AMUND) stock price, news, historical charts, analyst ratings and financial information from WSJ. (https://www.wsj.com/market-data/quotes/NL/XAMS/AMUND)
+- Almunda Professionals (AMS:AMUND) Stock Price, Chart & NewsAMUND  Almunda Professionals N.V. Stock Overview ... - Barron : 4 days ago · Almunda Professionals N.V. provides consultancy and support services in the Netherlands and internationally. It operates through Business IT Professionals, Healthcare Professionals, and Utility Professionals segments. 4 days ago · Almund (https://stockanalysis.com/quote/ams/AMUND/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Almunda Pro : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Almunda Pro : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/almunda-pro-nv-NL0010696704-comptes.html)
+- Almunda Professionals N.V. 2026 filings — annual reports ... : All 8 regulatory filings released by Almunda Professionals N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/almunda-professionals-nv/2026/)
+- Almunda Professionals N.V. Annual Report 2025 : Apr 28, 2026 · Almunda Professionals N.V. ("Almunda Professionals") is a listed company focused on the deployment of professionals (consultants, self-employed experts and temporary workers) within specific sectors for a wide range of clients and orga (https://financialfilings.com/filings/almunda-professionals-nv/annual-report-esef/2026/38294819/)
+- Almunda Professionals (AMS:AMUND) Financials Overview : 4 days ago · Financials overview for Almunda Professionals (AMS:AMUND) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/ams/AMUND/financials/)

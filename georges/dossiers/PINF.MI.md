@@ -1,6 +1,6 @@
 # Pininfarina S.p.A. (PINF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -65,19 +65,22 @@ Ratios calculés :
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de Pininfarina S.p.A ... : Voir les performances de Pininfarina S.p.A en septembre 2026, analyser l'état des actions et la situation financière de Pininfarina S.p.A, découvrir les principaux concurrents de Pininfarina S.p.A, son empreinte numérique et bien plus encore - Clique (https://www.similarweb.com/fr/company/pininfarina.it/)
-- Pininfarina S.p.A. : Performances sectorielles - Automobiles ... : 4 days ago · Comparaison sectorielle Pininfarina S.p.A. Automobiles et véhicules utilitaires (Consommation cyclique) - Performances sectorielles PINF:BIT (https://www.zonebourse.com/cours/action/PININFARINA-S-P-A-92079/secteur/)
 - Pininfarina Spa (PINF) Publicly Disclosed Competitors ... - ADVFN : Pininfarina Spa (PINF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/BIT/PINF/competitors)
-- Pininfarina Competitors and Alternatives - Owler : Pininfarina's top competitors include Italdesign, Zagato and Carrozzeria Touring. See the full list of Pininfarina alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/pininfarinaextra/competitors)
+- Pininfarina S.p.A. : Performances sectorielles - Automobiles ... : 6 days ago · Comparaison sectorielle Pininfarina S.p.A. Automobiles et véhicules utilitaires (Consommation cyclique) - Performances sectorielles PINF:BIT (https://www.zonebourse.com/cours/action/PININFARINA-S-P-A-92079/secteur/)
+- Pininfarina S.p.A. : Comparaison sectorielle de la santé ... : Comparaison sectorielle Pininfarina S.p.A. Automobiles et véhicules utilitaires (Consommation cyclique) - Performances sectorielles PINF:BIT (https://www.zonebourse.com/cours/action/PININFARINA-S-P-A-92079/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- PININFARINA S - d3rnwp0hscz1j9.cloudfront.net : Turning to the performance of the various group companies, Pininfarina S.p.A.’s revenue rose by roughly 9% over 2020, recording an operating profit and a returning to making a profit for the year. (https://d3rnwp0hscz1j9.cloudfront.net/storage/uploads/322da692-5ff4-47cf-8b27-17e7588e1026/2021-annual-financial-report.pdf)
+- Pininfarina 2026 filings — annual reports & disclosures : All 86 regulatory filings released by Pininfarina in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/pininfarina/2026/)
+- Résultats entreprise PININFARINA, chiffre d'affaires (CA) et ... : Consultez les données financières de PININFARINA PINF MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPINF/)
+- Pininfarina SpA (PINF.MI) Annual Report, Segments & Filings : Nov 27, 2026 · Pininfarina SpA (PINF.MI) annual report highlights: fiscal-year results, revenue by business segment and region, and where to read the company's full filings. (https://www.globalbankingandfinance.com/markets/pinf-mi/annual-report/)

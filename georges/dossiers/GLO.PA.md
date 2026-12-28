@@ -1,6 +1,6 @@
 # GL Events SA (GLO.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Specialty Business Services
 - Pays : France
 - Devise : EUR
-- Capitalisation : 907,839,040
-- PER (12 mois) : 10.85965
-- PER (prévu) : 8.33715
-- Cours / valeur comptable : 1.6580062
+- Capitalisation : 897,572,672
+- PER (12 mois) : 10.736842
+- PER (prévu) : 8.242868
+- Cours / valeur comptable : 1.6392565
 - Marge nette : 4.8%
 - Marge opérationnelle : 10.5%
 - ROE : 14.9%
@@ -62,19 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-28 · Investing.com · Metlen to sell PPC full ownership of 1,000 MW of energy storage projects
 - 2026-12-24 · Simply Wall St. · Competition Ruling Might Change The Case For Investing In Biogen Stock (BIIB)
 - 2026-12-23 · MT Newswires · Sector Update: Healthcare Stocks Higher Late Afternoon
 - 2026-12-23 · MT Newswires · Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands
 - 2026-12-23 · MT Newswires · Update: Biogen, Novartis Violated EU Competition Rules, Italian Regulator Says
-- 2026-12-23 · Simply Wall St. · Novartis (SWX:NOVN) Just Gave Investors Something To Think About
 
 ## Recherche web : secteur et parts de marché
 
 - Analyse & Aperçu des parts de marché de GL Events  Similarweb : Voir les performances de GL Events en novembre 2026, analyser l'état des actions et la situation financière de GL Events, découvrir les principaux concurrents de GL Events, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/gl-events.com/)
 - Les marques concurrente de GL events : La marque GL events, fondée en 1978 (France), fait partie de notre Top 50 Croissance Web Services aux entreprises, a 69 marques sœurs et 1035 marques concurrentes. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-gl-events-20361694300-fr0000066672/marques-concurrentes/)
 - Concurrents de gl-events-venues.com - Top sites comme gl ... : Les 10 sites les plus performants comme gl-events-venues.com en mai 2025 sont classés par leur affinité avec gl-events-venues.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/gl-events-venues.com/competitors/)
-- Concurrents de GL EVENT EXHIBITIONS - FranceEnvironnement : Concurrents potentiels de GL EVENT EXHIBITIONS Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à GL EVENT EXHIBITIONS. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle (https://www.franceenvironnement.com/entreprise/gl-events--brignais-400131221/concurrents)
+- GL Events (GLO) Comparaison des Concurrents Déclarés ... : GL Events (GLO) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/gl-events-GLO/concurrents)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- RÉSULTATS FINANCIERS - GL events : Mar 5, 2026 · Retrouvez toutes les annonces de résultats, chiffres d'affaires et toutes les dates des grands rendez-vous financiers de l'année. (https://www.gl-events.com/fr/resultats-financiers)
+- Relation investisseurs - GL events : 4 days ago · Retrouvez toutes les annonces de résultats, chiffres d'affaires et toutes les dates des grands rendez-vous financiers de l'année. Depuis son introduction en bourse, GL events développe une communication privilégiée auprès de ses actionna (https://www.gl-events.com/fr/relation-investisseurs)
+- Société GL EVENTS : Chiffre d'affaires, statuts, extrait d ...Comptes et résultats GL Events : chiffre d'affaires, résul : Organisation, préparation et conduite de tous types d'évènements, expositions, salons, concours, festivals, foires et toutes manifestations à buts commerciaux ou de publicité; conseils en organisation et direction des affaires ; services d'organisati (https://www.pappers.fr/entreprise/gl-events-351571757)
+- Comptes et résultats GL Events : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de GL Events : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/gl-events-FR0000066672-comptes.html)

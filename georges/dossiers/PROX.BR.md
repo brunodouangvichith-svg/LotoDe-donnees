@@ -1,6 +1,6 @@
 # Proximus PLC (PROX.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Belgium
 - Effectif : 12,790
 - Devise : EUR
-- Capitalisation : 2,290,549,248
-- PER (12 mois) : 6.112069
-- PER (prévu) : 7.414922
-- Cours / valeur comptable : 0.5672908
+- Capitalisation : 2,297,010,688
+- PER (12 mois) : 6.1293106
+- PER (prévu) : 7.4358387
+- Cours / valeur comptable : 0.56889105
 - Marge nette : 6.1%
 - Marge opérationnelle : 9.2%
 - ROE : 8.0%
@@ -78,10 +78,10 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- Top 10 Alternatives et concurrents de Proximus PLC : Basé sur les données d'évaluation de G2, Proximus PLC est le plus couramment utilisé dans des industries comme Services de conseil Genesys, Services de conseil UKG, Fournisseurs de conseil en cloud. (https://www.g2.com/fr/products/proximus-plc/competitors/alternatives)
 - Analyse & Aperçu des parts de marché de Proximus  Similarweb : Voir les performances de Proximus en décembre 2025, analyser l'état des actions et la situation financière de Proximus, découvrir les principaux concurrents de Proximus, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/proximus.be/)
+- Top 10 Alternatives et concurrents de Proximus PLC : Basé sur les données d'évaluation de G2, Proximus PLC est le plus couramment utilisé dans des industries comme Services de conseil Genesys, Services de conseil UKG, Fournisseurs de conseil en cloud. (https://www.g2.com/fr/products/proximus-plc/competitors/alternatives)
 - Concurrents de proximus.be - Top sites comme proximus.be ... : Les 10 sites les plus performants comme proximus.be en juillet 2026 sont classés par leur affinité avec proximus.be en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/proximus.be/competitors/)
-- Annual reports  Proximus Group : Proximus Group website Report of the auditor on the consolidated financial statements (208 KB) (https://www.proximus.com/investors/annual-reports.html)
+- Profil de la société et faits concernant Proximus PLC (PROX ... : Consultez le profil de l’entreprise Proximus PLC (PROX.BR), qui contient un aperçu de son activité, des informations relatives à son secteur/domaine, le nombre d’employés, sa gouvernance... (https://fr.finance.yahoo.com/quote/PROX.BR/profile/)
 
 ## Recherche web : résultats et perspectives
 

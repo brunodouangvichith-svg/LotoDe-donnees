@@ -1,6 +1,6 @@
 # Zelluna ASA (ZLNA.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 15
 - Devise : NOK
-- Capitalisation : 477,768,192
-- PER (prévu) : -6.1538463
-- Cours / valeur comptable : 5.52677
+- Capitalisation : 435,963,488
+- PER (prévu) : -5.615385
+- Cours / valeur comptable : 5.043178
 - Marge nette : 0.0%
 - Marge opérationnelle : -26637.3%
 - ROE : -139.9%
@@ -70,13 +70,13 @@ Prochaine publication de résultats : 2027-02-11
 ## Recherche web : secteur et parts de marché
 
 - Compare Zelluna ASA (ZLNA) vs. Competitors - TipRanks : Find Zelluna ASA Stock competitors. Compare other Stocks that are similar to ZLNA in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:zlna/similar-stocks)
-- Investors - Zelluna : Investor information for Zelluna ASA (OSE: ZLNA): share information, financial reports, press releases, governance and IR contacts. (https://zelluna.com/investors)
-- Zelluna ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ZELLUNA-ASA-127643682/secteur-valorisation/)
 - Zelluna ASA : Performances sectorielles - Recherche ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ZELLUNA-ASA-59297687/secteur/)
+- Zelluna ASA : Comparaison Sectorielle de la Valorisation ... : Principaux concurrents ... Recherche biotechnologique et médicale - Autres Bourse Actions (https://www.zonebourse.com/cours/action/ZELLUNA-ASA-127643682/secteur-valorisation/)
+- Investors - Zelluna : Investor information for Zelluna ASA (OSE: ZLNA): share information, financial reports, press releases, governance and IR contacts. (https://zelluna.com/investors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports - Zelluna : Zelluna ASA annual and quarterly reports, results presentations and financial calendar. (https://zelluna.com/investors/financial-reports)
 - Financial reports - Archive - Zelluna : Archive of earlier Zelluna ASA financial reports and presentations, including reports from before the 2025 combination with Ultimovacs. (https://zelluna.com/investors/financial-reports-archive)
-- Zelluna ASA 2026 filings — annual reports & disclosures : Aug 20, 2026 · All 121 regulatory filings released by Zelluna ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/ultimovacs/2026/)
 - Zelluna ASA ZLNA: Annual Report 2025 - BioSpace : Mar 25, 2026 · Oslo, Norway, 25 March 2026 - Zelluna ASA, a company pioneering allogeneic “off-the-shelf” T Cell Receptor-based Natural Killer (TCR-NK) cell therapies for the treatment of solid cancers, announces that the Board of Directors of Zellun (https://www.biospace.com/press-releases/zelluna-asa-zlna-annual-report-2025)
+- Zelluna ASA (OSL:ZLNA) Financials Overview - Stock Analysis : 5 days ago · Financials overview for Zelluna ASA (OSL:ZLNA) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/osl/ZLNA/financials/)

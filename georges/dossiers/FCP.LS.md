@@ -1,6 +1,6 @@
 # Futebol Clube do Porto - Futebol, S.A.D. (FCP.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -53,22 +53,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- Futebol Clube do Porto Futebol Sad (ENXTLS:FCP) Market Cap : 3 days ago · We've identified the following companies as similar to Futebol Clube do Porto Futebol Sad because they operate in a related industry or sector. (https://www.investing.com/pro/ENXTLS:FCP/explorer/marketcap)
+- Futebol Clube do Porto Futebol Sad (ENXTLS:FCP) Market Cap : 4 days ago · We've identified the following companies as similar to Futebol Clube do Porto Futebol Sad because they operate in a related industry or sector. (https://www.investing.com/pro/ENXTLS:FCP/explorer/marketcap)
+- Futebol Clube do Porto - Futebol, SAD : Sector performance ... : Sector comparison Futebol Clube do Porto - Futebol, SAD Professional Sports Venues (Consumer Cyclicals) - Sector performance FCP:ELI (https://www.marketscreener.com/quote/stock/FUTEBOL-CLUBE-DO-PORTO-FU-5791/sector/)
 - Futebol Clube do Porto - Futebol, SAD: Sector comparison of ... : May 22, 2018 · Professional Sports Venues Stock Market Equities FCP Stock 0MSQ Stock Sector Futebol Clube do Porto - Futebol, SAD Financial comparisons (https://www.marketscreener.com/quote/stock/FUTEBOL-CLUBE-DO-PORTO-FU-5240733/sector-finances/)
 - Fc Do Porto (FCP) Comparaison des Concurrents Déclarés ... : Fc Do Porto (FCP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/fc-do-porto-FCP/concurrents)
-- Futebol Clube do Porto - Futebol, SAD : Comparaison ... : Comparaison sectorielle Futebol Clube do Porto - Futebol, SAD Sites sportifs professionnels (Consommation cyclique) - Performances sectorielles FCPu: (https://www.zonebourse.com/cours/action/FUTEBOL-CLUBE-DO-PORTO-FU-111962900/secteur-finances/)
 
 ## Recherche web : résultats et perspectives
 
-- Futebol Clube do Porto - Futebol, S.A.D. (ELI:FCP) Financials ... : 2 days ago · Financials overview for Futebol Clube do Porto - Futebol, S.A.D. (ELI:FCP) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/eli/FCP/financials/)
-- FC Porto - Notícias - Destaques do Relatório e Contas : Oct 8, 2026 · O Relatório e Contas da SAD do FC Porto referente ao exercício financeiro 2025/26 pode ser consultado nesta ligação. (https://www.fcporto.pt/pt/noticias/20261008-pt-destaques-do-relatorio-e-contas)
-- Futebol Clube do Porto Investor Relations — Annual Reports ... : Jun 30, 2026 · Futebol Clube do Porto investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/futebol-clube-porto/)
+- Futebol Clube do Porto - Futebol, S.A.D. (ELI:FCP) Financials ... : 4 days ago · Financials overview for Futebol Clube do Porto - Futebol, S.A.D. (ELI:FCP) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/eli/FCP/financials/)
 - Futebol Clube do Porto : comptes, chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Futebol Clube do Porto : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/fut-clube-porto-PTFCP0AM0008-comptes.html)
+- FC Porto - Notícias - Destaques do Relatório e Contas : Oct 8, 2026 · O Relatório e Contas da SAD do FC Porto referente ao exercício financeiro 2025/26 pode ser consultado nesta ligação. (https://www.fcporto.pt/pt/noticias/20261008-pt-destaques-do-relatorio-e-contas)
+- Futebol Clube do Porto Investor Relations: Annual Reports ... : Jun 30, 2026 · Futebol Clube do Porto is a professional multi-sports club, primarily recognized for its highly successful football team that competes in the Primeira Liga. Investor relations documents and filings, free to browse, in your AI assistant (https://financialfilings.com/companies/futebol-clube-porto/)

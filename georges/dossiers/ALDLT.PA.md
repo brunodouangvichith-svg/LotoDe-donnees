@@ -1,6 +1,6 @@
 # Delta Plus Group (ALDLT.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 3,748
 - Devise : EUR
-- Capitalisation : 213,449,648
-- PER (12 mois) : 8.254848
-- PER (prévu) : 5.0168347
-- Cours / valeur comptable : 0.7432533
+- Capitalisation : 220,612,384
+- PER (12 mois) : 8.531856
+- PER (prévu) : 5.185185
+- Cours / valeur comptable : 0.7681947
 - Marge nette : 6.5%
 - Marge opérationnelle : 11.0%
 - ROE : 9.5%
@@ -67,11 +67,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Delta Plus Group - Wikipedia : Delta Plus Group is a French company created in 1977 and located in Apt, Vaucluse. 2 The company designs, standardises, manufactures and markets Personal protective equipment (PPE) and collective protective equipment for professionals. (https://en.wikipedia.org/wiki/Delta_Plus_Group)
+- Delta Plus Group : secteur d’activité, comparables et ...Profile - Delta PlusDelta Plus Group: Actionnaires Dirigeants e : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/ALDLTp)
+- Profile - Delta Plus : Delta Plus Group SA signed with the company TP ICAP (EUROPE) SA on January 2nd, 2019 a liquidity contract relating to DELTA PLUS Group common shares listed on Euronext Growth Paris. This agreement has been concluded for a one year period, renewable b (https://www.deltaplus.eu/profile)
+- Delta Plus Group: Actionnaires Dirigeants et Profil Société ... : Delta Plus Group est spécialisé dans la conception, la fabrication et la commercialisation de vêtements et d'équipements professionnels de protection individuelle. (https://www.zonebourse.com/cours/action/DELTA-PLUS-GROUP-37879274/societe/)
 
 ## Recherche web : résultats et perspectives
 
-- Action Delta Plus (ALDLT) → analyse boursière, avis, ratios et dividendes  Les Investisseurs Heureux : 3 weeks ago - Après avoir culminé à 421 Mlns € en 2023, le chiffre d’affaires s’est contracté à 390 Mlns € en 2025, entraînant une érosion de la marge d’EBITDA (ramenée de 16,4% en 2024 à… 
-- DELTA PLUS GROUP : Chiffre d'affaires annuel 2025 : 389,6 M euros (-2,6%) - Relais de croissance hors Europe et acquisit : February 12, 2026 - Chiffre d'affaires annuel 2025 : 389,6 M€ (-2,6%) Relais de croissance hors Europe et acquisitions amortissent les vents contraires de… 
-- Delta Plus Group : Chiffre d’affaires annuel 2025  Zonebourse : February 12, 2026 - Chiffre d'affaires annuel 2025 : 389,6 M€ (-2,6%) Relais de croissance hors Europe et acquisitions amortissent les vents contraires de… 
-- Delta Plus Group réalise un chiffre d’affaires de 389,6 millions d’euros en 2025 Par Investing.com : April 2, 2026 - …résultats annuels 2025 avec un chiffre d’affaires consolidé de 389,6 millions d’euros, en repli de 2,6% par rapport à 2024, selon un… 
+- recherche indisponible (No results found.)

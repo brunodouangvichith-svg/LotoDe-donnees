@@ -1,6 +1,6 @@
 # Greencoat Renewables (GRP.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -42,14 +42,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Top Greencoat Renewables (GRP) Competitors 2026  MarketBeat : 2 days ago · Greencoat Renewables's main competitors and comparable companies include Drax Group (DRX), Greencoat UK Wind (UKW), Good Energy Group (GOOD), Invinity Energy Systems (IES), and SIMEC Atlantis Energy (SAE). Companies are selected based on (https://www.marketbeat.com/stocks/LON/GRP/competitors-and-alternatives/)
+- Top Greencoat Renewables (GRP) Competitors 2026  MarketBeat : 4 days ago · Greencoat Renewables's main competitors and comparable companies include Drax Group (DRX), Greencoat UK Wind (UKW), Good Energy Group (GOOD), Invinity Energy Systems (IES), and SIMEC Atlantis Energy (SAE). Companies are selected based on (https://www.marketbeat.com/stocks/LON/GRP/competitors-and-alternatives/)
 - Top Greencoat Renewables Competitors and Alternatives - Craft : Greencoat Renewables's main competitors include Henan Senyuan Electric, Troms Kraft, Vindenergi Danmark and Verbund. Compare Greencoat Renewables to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/greencoat-renewables/competitors)
+- Top Greencoat UK Wind Alternatives, Competitors - CB Insights : Greencoat UK Wind 's top competitors include Foresight, Greenbacker Renewable Energy, and Low Carbon. Foresight is an investment manager that focuses on real assets and private equity across various sectors. The company offers investment management s (https://www.cbinsights.com/company/greencoat-uk-wind/alternatives-competitors)
 - Greencoat Renewables PLC (GRP) Competitive Analysis : Nov 18, 2025 · Competition analysis of Greencoat Renewables PLC (GRP). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/AIM/GRP/competition)
-- Top Greencoat UK Wind (UKW) Competitors 2026  MarketBeat : 2 days ago · Is Greencoat UK Wind (LON:UKW) the best stock in the Independent Power & Renewable Electricity Producers industry? Compare UKW to competitors like DRX and GOOD with MarketBeat's latest data. (https://www.marketbeat.com/stocks/LON/UKW/competitors-and-alternatives/)
 
 ## Recherche web : résultats et perspectives
 
 - Reports and publications - Greencoat Renewables : Archive of Greencoat Renewables reports and publications. (https://www.greencoat-renewables.com/investor-relations/reports-and-publications/)
-- 220128-greencoat-renewables-plc-annual-report : I’m delighted to present Greencoat Renewables PLC’s full year results for 2021 and to report a successful year of strategic diversification and growth, as we continue to execute on our business plan, benefiting from Irish market consolidation and bui (https://www.greencoat-renewables.com/application/files/9217/3581/9138/220128-greencoat-renewables-plc-annual-report-final_2.pdf)
 - Résultats entreprise GREENCOAT RENEW, chiffre d'affaires (CA ... : Consultez les données financières de GREENCOAT RENEW GRP LSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1uGRP.L/)
-- Greencoat Renewables PLC Chiffre d'affaires - Investing.com : Jan 23, 2025 · La performance de Greencoat Renewables en termes de chiffre d'affaires a baissé en 2021 (67 mille, -98,2%) et 2022 (13 mille, -80,6%) et a augmenté en 2019 (3,015 millions, +50,4%), 2020... (https://fr.investing.com/pro/AIM:GRP/explorer/total_rev)
+- Greencoat Renewables Plc Annual Report 2025 - Final Results : Mar 5, 2026 · Greencoat Renewables Plc (GRP · IE00BF2NR112) Annual Report 2025, published March 5, 2026. "Final Results" (https://financialfilings.com/filings/greencoat-renewables-plc/annual-report/2026/34566540/)
+- Greencoat Renewables PLC: Financial Data Forecasts Estimates ... : 4 days ago · Greencoat Renewables PLC: Forcasts, revenue, earnings, analysts expectations, ratios for Greencoat Renewables PLC Stock  GRP  IE00BF2NR112 (https://www.marketscreener.com/quote/stock/GREENCOAT-RENEWABLES-PLC-54842039/finances/)

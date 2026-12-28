@@ -1,6 +1,6 @@
 # X-FAB Silicon Foundries SE (XFAB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 4,000
 - Devise : EUR
-- Capitalisation : 651,853,248
-- PER (prévu) : 25.809694
-- Cours / valeur comptable : 0.7062063
+- Capitalisation : 646,366,720
+- PER (prévu) : 25.592459
+- Cours / valeur comptable : 0.7002623
 - Marge nette : -1.8%
 - Marge opérationnelle : 2.1%
 - ROE : -1.4%
@@ -75,11 +75,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- X-Fab - Wikipedia : The X-FAB Silicon Foundries is a group of semiconductor foundries. The group specializes in the fabrication of analog and mixed-signal integrated circuits for fabless semiconductor companies, as well as MEMS and solutions for high voltage application (https://en.wikipedia.org/wiki/X-Fab)
-- X-FAB Silicon Foundries SE (XFABF) Stock Competitors ...X FAB Silicon Foundries SE (0ROZ) Comparaison des Concurrents .. : X-FAB Silicon Foundries SE (XFABF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. X FAB Silicon Foundries SE (0ROZ) comparaison des indicateurs - comparez les (https://seekingalpha.com/symbol/XFABF/peers/comparison)
-- X FAB Silicon Foundries SE (0ROZ) Comparaison des Concurrents ... : X FAB Silicon Foundries SE (0ROZ) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0ROZ/concurrents)
-- X-FAB Investor RelationsLes marques concurrente de X Fab Silicon Foundries EVX-Fab - WikipediaX FAB Silicon Foundries SE : Dec 15, 2026 · With expertise in analog/mixed-signal IC production, microsystems, photonics, silicon carbide (SiC), and gallium nitride (GaN), we are the development and manufacturing partner for our customers. Créée en 2000 (Belgique), X Fab Silicon (https://www.xfab.com/investors/)
+- X-FAB Silicon Foundries SE (XFABF) Stock Competitors ...Les marques concurrente de X Fab Silicon Foundries EVX FAB Silic : X-FAB Silicon Foundries SE (XFABF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Créée en 2000 (Belgique), X Fab Silicon Foundries EV possède 1392 marques co (https://seekingalpha.com/symbol/XFABF/peers/comparison)
+- Les marques concurrente de X Fab Silicon Foundries EV : Créée en 2000 (Belgique), X Fab Silicon Foundries EV possède 1392 marques concurrentes. X Fab Silicon Foundries EV appartient à X Fab Silicon Foundries EV, cotée à la bourse de Paris. (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-x-fab-silicon-foundries-ev-40000014680-be0974310428/marques-concurrentes/)
+- X FAB Silicon Foundries SE (XFAB) Publicly Disclosed ... - ADVFN : X FAB Silicon Foundries SE (XFAB) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/XFAB/competitors)
+- Compare X-Fab Silicon Foundries SE (XFABF) vs. Competitors : Find X-Fab Silicon Foundries SE Stock competitors. Compare other Stocks that are similar to XFABF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/xfabf/similar-stocks)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- XFAB - X-FAB Silicon Foundries SE Financials  Morningstar : Dec 11, 2026 · Review quarterly and annual revenue, net income, and cash flow for X-FAB Silicon Foundries SE (XFAB:XPAR) stock through the last fiscal year. (https://www.morningstar.com/stocks/xpar/xfab/financials)
+- X-FAB Investor Relations : Dec 15, 2026 · With expertise in analog/mixed-signal IC production, microsystems, photonics, silicon carbide (SiC), and gallium nitride (GaN), we are the development and manufacturing partner for our customers. (https://www.xfab.com/investors/)
+- Comptes et résultats X-FAB : chiffre d'affaires, résultat net ... : 5 days ago · Retrouvez les comptes consolidés U.S. GAAP de X-FAB : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/x-fab-BE0974310428-comptes.html)
+- X-FAB Silicon Foundries SE (EPA:XFAB) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for X-FAB Silicon Foundries SE (EPA:XFAB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/epa/XFAB/revenue/)

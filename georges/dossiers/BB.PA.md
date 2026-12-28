@@ -1,6 +1,6 @@
 # Société BIC SA (BB.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 11,000
 - Devise : EUR
-- Capitalisation : 2,547,360,768
-- PER (12 mois) : 21.868511
-- PER (prévu) : 12.519463
-- Cours / valeur comptable : 1.4922202
+- Capitalisation : 2,531,238,144
+- PER (12 mois) : 21.50685
+- PER (prévu) : 12.440226
+- Cours / valeur comptable : 1.4827757
 - Marge nette : 5.7%
 - Marge opérationnelle : 13.4%
 - ROE : 6.9%
@@ -70,14 +70,14 @@ Prochaine publication de résultats : 2027-02-23
 
 ## Recherche web : secteur et parts de marché
 
-- Bic (entreprise) — Wikipédia : BIC est un groupe français fondé le 25 octobre 1945 par Marcel Bich. Connu pour ses stylos, il commercialise également d'autres articles de papeterie, des rasoirs, des briquets, ainsi que du matériel sportif. Contrôlé par son premier actionnaire, la  (https://fr.wikipedia.org/wiki/Bic_(entreprise))
-- Stratégie Concurrentielle de Bic  PDF  Business  Économie : Le document présente Bic, une entreprise leader dans les stylos, briquets et rasoirs jetables. Il décrit l'historique de Bic, ses chiffres clés, sa concurrence et analyse son secteur d'activité et les forces concurrentielles via le modèle des 5 force (https://fr.scribd.com/presentation/515921326/13936182)
-- Société BIC SA: Business Model, SWOT Analysis, and ... : Feb 7, 2026 · Société BIC SA's competitive position in Household & Personal Products is defined by its $2.18B market capitalization and 48.8% gross margins. Key competitive advantages include brand recognition and operational scale in the Household & (https://pitchgrade.com/companies/bic)
-- Diagnostic stratégique de BIC  PDF  Économie : Le document présente une analyse stratégique de l'entreprise BIC. Il décrit les domaines d'activité, les facteurs clés de succès, une analyse SWOT-PESTEL ainsi qu'une présentation de la stratégie et de la structure de l'entreprise. (https://fr.scribd.com/presentation/609207692/bic-221024121337-b11dc0be)
+- Stratégie Concurrentielle de Bic  PDF  Business  Économie : Il décrit l'historique de Bic, ses chiffres clés, sa concurrence et analyse son secteur d'activité et les forces concurrentielles via le modèle des 5 forces de Porter. (https://fr.scribd.com/presentation/515921326/13936182)
+- Societe BIC SA, BB:PAR profile - FT.com - Financial Times : 14 hours ago · Societe BIC SA (BB:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=BB:PAR)
+- Compare Societe BIC SA (BIF) vs. Competitors - TipRanks : Find Societe BIC SA Stock competitors. Compare other Stocks that are similar to BIF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/de:bif/similar-stocks)
+- Groupe BIC - BIC : Voici tous les sites du Groupe, en fonction de ce que vous recherchez : Vous y trouverez l'histoire de BIC, nos offres d'emploi, les engagements de BIC, notamment en matière de développement durable, etc. Cliquez ci-dessous pour découvrir ce qui fait (https://corporate.bic.com/fr-fr/)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés  BIC Investors : Chiffres clés  BIC Investors Chiffre d'affaires Résultat d'exploitation ajusté Résultat net & BPA ajusté Flux nets de trésorerie disponible (https://investors.bic.com/fr-fr/strategy-and-governance/chiffres-cles)
-- BIC Investors - Homepage : Bienvenue sur le site du Groupe BIC dédié aux investisseurs. Informations financières, résultats, publications, assemblées générales, retrouvez sur ce site toutes les informations utiles sur le Groupe BIC. (https://investors.bic.com/fr-fr)
-- Comptes et résultats BIC : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de BIC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bic-FR0000120966-comptes.html)
+- Présentations  BIC Investors : RÉSULTATS S1 2026 (en anglais) Consulter 29 avr. 2026 CHIFFRE D'AFFAIRES T1 2026 (en anglais) Consulter 25 févr. 2026 RÉSULTATS EXERCICE 2025 (en anglais) (https://investors.bic.com/fr-fr/publications/presentations)
 - Société BIC (931440754) : Chiffre d'affaires, statuts ... : Jul 16, 2024 · BIC à PARIS (75017) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/bic-931440754)
+- Comptes et résultats BIC : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de BIC : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/bic-FR0000120966-comptes.html)
+- Résultats entreprise BIC, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de BIC BB Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1rPBB/)

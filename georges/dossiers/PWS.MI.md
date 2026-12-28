@@ -1,6 +1,6 @@
 # Powersoft S.p.A. (PWS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 279
 - Devise : EUR
-- Capitalisation : 199,132,768
-- PER (12 mois) : 22.142857
-- PER (prévu) : 14.033499
-- Cours / valeur comptable : 5.3374653
+- Capitalisation : 193,993,856
+- PER (12 mois) : 21.57143
+- PER (prévu) : 13.671344
+- Cours / valeur comptable : 5.1997247
 - Marge nette : 10.4%
 - Marge opérationnelle : 20.0%
 - ROE : 27.3%
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Powersoft - Wikipedia : Powersoft S.p.A. is a worldwide company, headquartered in Scandicci, Florence, Italy, that specialises in design, production and marketing of high-end patented technologies for professional audio market. (https://en.wikipedia.org/wiki/Powersoft)
+- Top Powersoft Competitors and Alternatives  Craft.co : Powersoft's main competitors include Transcend Information, Bicker Elektronik, Zurich Instruments and J Tech Photonics. Compare Powersoft to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/powersoft/competitors)
+- Powersoft S.p.A. : Comparaison Sectorielle (Equipements et ... : Comparaison sectorielle Powersoft S.p.A. Equipements et services de production de films (Consommation cyclique) - Performances sectorielles PWS:BIT (https://www.zonebourse.com/cours/action/POWERSOFT-S-P-A-49518137/secteur-consensus/)
+- Powersoft S.p.A. : Performances sectorielles - Equipements et ... : Comparaison sectorielle Powersoft S.p.A. Equipements et services de production de films (Consommation cyclique) - Performances sectorielles PWS:BIT (https://www.zonebourse.com/cours/action/POWERSOFT-S-P-A-49518137/secteur/)
 
 ## Recherche web : résultats et perspectives
 
 - Résultats entreprise POWERSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de POWERSOFT PWS MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gPWS/)
-- Powersoft S.p.A. publie ses résultats annuels pour l'exercice ... : Mar 23, 2026 · Le chiffre d'affaires s'est établi à 94,36 millions d'euros, comparativement aux 72,36 millions d'euros de l'exercice précédent. (https://www.zonebourse.com/actualite-bourse/powersoft-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7e5ed2db89fe2c)
-- Powersoft SpA (PWS) Chiffre d'affaires - Investing.com : Le minimum en termes de chiffre d'affaires pour Powersoft sur les 5 dernières années a été atteint en décembre 2021 à 33,516 millions. La chiffre d'affaires de Powersoft a augmenté au... (https://fr.investing.com/pro/XMIL:PWS/explorer/total_rev)
-- Powersoft (BIT:PWS) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Powersoft S.p.A. (BIT:PWS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/PWS/revenue/)
+- Powersoft (BIT:PWS) Revenue - Stock Analysis : 5 days ago · Current and historical revenue information for Powersoft S.p.A. (BIT:PWS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/bit/PWS/revenue/)
+- Powersoft Investor Relations — Annual Reports & Filings ... : Dec 31, 2024 · Powersoft investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/powersoft/)
+- Résultats entreprise POWERSOFT, chiffre d'affaires (CA) et ... : Consultez les données financières de POWERSOFT IT0005353815 Best Of Book : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/5rPIT0005353815/)

@@ -1,6 +1,6 @@
 # Euronext N.V. (ENX.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Netherlands
 - Effectif : 3,056
 - Devise : EUR
-- PER (12 mois) : 24.41576
-- PER (prévu) : 19.246897
-- Cours / valeur comptable : 3.7549367
+- PER (12 mois) : 24.442934
+- PER (prévu) : 19.268318
+- Cours / valeur comptable : 3.7591157
 - Marge nette : 36.2%
 - Marge opérationnelle : 54.8%
 - ROE : 17.2%
@@ -77,14 +77,11 @@ Prochaine publication de résultats : 2027-02-18
 
 ## Recherche web : secteur et parts de marché
 
-- Euronext — Wikipédia : Euronext offre également des services à des tiers. Euronext opère le marché réglementé de Paris, Amsterdam, Bruxelles, Lisbonne, Oslo, Dublin, Athènes et Milan, ainsi que des marchés dédiés aux PME et ETI tels qu' Euronext Growth et Euronext Access. (https://fr.wikipedia.org/wiki/Euronext)
 - Euronext - Wikipedia : Euronext Paris accounts for more than 80% of Euronext’s total market cap. It also plays a key role in commodities trading, offering markets for power through Nord Pool and for fish through Fish Pool, alongside other agricultural commodities such as m (https://en.wikipedia.org/wiki/Euronext)
+- Euronext — Wikipédia : Euronext offre également des services à des tiers. Euronext opère le marché réglementé de Paris, Amsterdam, Bruxelles, Lisbonne, Oslo, Dublin, Athènes et Milan, ainsi que des marchés dédiés aux PME et ETI tels qu' Euronext Growth et Euronext Access. (https://fr.wikipedia.org/wiki/Euronext)
 - Euronext NV (ENX) Comparaison des Concurrents Déclarés ... : Euronext NV (ENX) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/euronext-nv-ENX/concurrents)
-- Euronext NV (ENX) Publicly Disclosed Competitors ... - ADVFN : Euronext NV (ENX) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/ENX/competitors)
+- Euronext N.V. (ENXB) Competitive Analysis & Comparison ... : Oct 21, 2026 · Competition analysis of Euronext N.V. (ENXB). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/XETRA/ENXB/competition)
 
 ## Recherche web : résultats et perspectives
 
-- 2025 Annual Report - euronext.com : Mar 27, 2026 · Euronext delivered record results in 2025, achieving strong top line growth, robust EBITDA and EBITDA margin, and record free cash flow generation, supported by its integrated value chain and disciplined cost management. (https://www.euronext.com/en/investor-relations/annual-report-2025)
-- Financial reports  Euronext N.V. : Mar 27, 2026 · English 01/05/2019 Euronext Semi Annual report 2016 /sites/default/files/financial-event-doc/2019-05/euronext_nv_interim_financial_statements_q2-2016_final_0.pdf (https://www.euronext.com/en/investor-relations/financial-information/financial-reports)
-- Euronext : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'Euronext : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/euronext-NL0006294274-comptes.html)
-- Euronext (ENX) : chiffre d’affaires et résultats 2020–2025 : Chiffre d’affaires, résultats et flux de trésorerie d’Euronext sur les exercices 2020–2025, tels que publiés dans ses rapports financiers annuels au format européen ESEF, déposés auprès de l’AFM, le régulateur néerlandais. (https://www.getinvestiq.com/fr/companies/euronext)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

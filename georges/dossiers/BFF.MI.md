@@ -1,6 +1,6 @@
 # BFF Bank S.p.A. (BFF.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Credit Services
 - Pays : Italy
 - Devise : EUR
-- Capitalisation : 203,255,520
-- PER (12 mois) : 9.781818
-- PER (prévu) : 1.9609272
-- Cours / valeur comptable : 0.20913509
+- Capitalisation : 177,092,992
+- PER (12 mois) : 8.522727
+- PER (prévu) : 1.7085216
+- Cours / valeur comptable : 0.18221575
 - Marge nette : 6.3%
 - Marge opérationnelle : 33.0%
 - ROE : 2.3%
@@ -64,8 +64,8 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

@@ -1,6 +1,6 @@
 # Kendrion N.V. (KENDR.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 1,259
 - Devise : EUR
-- Capitalisation : 326,627,904
-- PER (12 mois) : 19.070795
-- PER (prévu) : 14.430836
-- Cours / valeur comptable : 2.1593187
+- Capitalisation : 319,807,392
+- PER (12 mois) : 18.672567
+- PER (prévu) : 14.129496
+- Cours / valeur comptable : 2.1142285
 - Marge nette : 9.1%
 - Marge opérationnelle : 10.9%
 - ROE : 11.2%
@@ -76,11 +76,11 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Kendrion NV (KENDR) Publicly Disclosed Competitors ... - ADVFN : Kendrion NV (KENDR) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/KENDR/competitors)
+- Kendrion NV (KENDR) Comparaison des Concurrents Déclarés ... : Kendrion NV (KENDR) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/kendrion-nv-KENDR/concurrents)
+- Kendrion NV (KENDR) Peers & Similar Stocks Comparison  ADVFN : Kendrion NV (KENDR) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/KENDR/peers-comparison)
+- Kendrion N.V. : Comparaison Sectorielle (Pièces auto, camion ... : Comparaison sectorielle Kendrion N.V. Pièces auto, camion, moto - Autres (Consommation cyclique) - Performances sectorielles 0G68:LON (https://www.zonebourse.com/cours/action/KENDRION-N-V-4006929/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Financial Results & Reports - KENDRION : Here you will find all Kendrion's financial results annual integrated reports presentations financial statements & other disclosures Get access now (https://www.kendrion.com/en/about-kendrion/investor-relations/financial-results-and-reports)
-- Comptes et résultats Kendrion : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Kendrion : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/kendrion-NL0000852531-comptes.html)
-- KENDRION 2025 Kendrion: Motion Technology and Control : The Integrated Annual Report provides a true and fair account of Kendrion N.V.’s position as of 31 December 2025, as well as the developments during the financial year of Kendrion N.V. and its group of companies included in the consolidated financial (https://www.kendrion.com/fileadmin/user_upload/Downloads/Investor_Relations/Annual_Reports/2025/Kendrion_-_Integrated_Annual_Report_2025_-_FINAL.pdf)
-- KENDR.NL  Kendrion N.V. Annual Income Statement - WSJ : Kendrion N.V. annual income statement. View KENDR.NL financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/NL/KENDR/financials/annual/income-statement)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

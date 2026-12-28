@@ -1,6 +1,6 @@
 # Plastiques du Val de Loire (ALPVL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -8,10 +8,10 @@
 - Industrie : Auto Parts
 - Pays : France
 - Devise : EUR
-- Capitalisation : 46,493,836
-- PER (12 mois) : 211.0
-- PER (prévu) : 4.22
-- Cours / valeur comptable : 0.2775585
+- Capitalisation : 45,171,736
+- PER (12 mois) : 205.0
+- PER (prévu) : 4.1
+- Cours / valeur comptable : 0.26966587
 - Marge nette : 0.0%
 - Marge opérationnelle : 3.1%
 - ROE : 0.8%
@@ -67,13 +67,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Plastiques Du Val De Loire (ALPVL) Comparaison des ... : Plastiques Du Val De Loire (ALPVL) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/plastiques-du-val-de-loire-ALPVL/concurrents)
-- Le marché des plastiques et polymères : étude de marchéPlastiques du VAL de Loire (PVL) : Fiche financière, CA et ...Fou : LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions de l'analyse LES PRÉVISIONS DE XERFI POUR 2025 1. L'évolution des déterminants de l'activité 1. La production de matières plastiques de base 1. Le chiffre d'affaires des fabricants (https://www.xerfi.com/presentationetude/le-marche-des-plastiques-et-polymeres_che01)
+- Le marché des plastiques et polymères : étude de marchéPlastiques du VAL de Loire (PVL) : Fiche financière, CA et ...Pla : LA SYNTHÈSE 1. Ce qu'il faut savoir sur le secteur 1. Les conclusions de l'analyse LES PRÉVISIONS DE XERFI POUR 2025 1. L'évolution des déterminants de l'activité 1. La production de matières plastiques de base 1. Le chiffre d'affaires des fabricants (https://www.xerfi.com/presentationetude/le-marche-des-plastiques-et-polymeres_che01)
 - Plastiques du VAL de Loire (PVL) : Fiche financière, CA et ... : Feb 15, 2026 · Plastiques du VAL de Loire (PVL) (37130 Langeais) : Chiffre d'affaires, bilan, résultats et effectifs. Découvrez son positionnement dans le secteur 29.32Z (Fabrication d'autres équipements automobiles) avec les études de marché Xerfi. (https://www.xerfi.com/etudes-par-entreprise/plastiques-du-val-de-loire_644800161)
-- Fournisseurs - Groupe PLASTIVALOIRE : Le Groupe Plastivaloire est un des premiers fournisseurs européens de pièces plastiques décorées à destination des clients automobiles et industries. Nous maitrisons l’ensemble des technologies de décoration et nous appuyons fortement sur les fournis (https://groupe-plastivaloire.com/fournisseurs/)
+- Plastiques du Val de Loire: Shareholders Board Members ... : Apr 1, 2011 · Business description: Plastiques du Val de Loire Plastiques du Val-de-Loire specializes in the design, production and marketing of plastic parts, using the injection process, for convenience goods. Net sales break down by market as foll (https://www.marketscreener.com/quote/stock/PLASTIQUES-DU-VAL-DE-LOIR-5047/company/)
 
 ## Recherche web : résultats et perspectives
 
-- Finances - Groupe PLASTIVALOIRE : Chiffre d’affaires du 3ème trimestre 2025-2026 Chiffre d’affaires annuel 2025-2026 Invitation visioconférence investisseurs individuels 06-01-2027 Résultats Annuels 2025-2026 Présentation des résultats annuels 2025-2026 2024-2025 Agenda financier 202 (https://groupe-plastivaloire.com/finances/)
-- Plastiques du Val de Loire livre ses perspectives de ... : Jul 15, 2026 · Plastiques du Val de Loire a communiqué ses prévisions de résultats pour l'exercice 2025-2026. Pour cette période, la société anticipe un chiffre d'affaires d'environ 690 millions d'euros. (https://www.zonebourse.com/actualite-bourse/plastiques-du-val-de-loire-livre-ses-perspectives-de-resultats-pour-l-exercice-2025-2026-ce7f51dbdb8ff520)
-- Plastiques du Val de Loire publie ses résultats annuels pour ... : Dec 16, 2025 · Plastiques du Val de Loire a publié ses résultats financiers pour l'exercice complet clos au 30 septembre 2025. Sur l'ensemble de l'année, la société a enregistré un chiffre d'affaires de ... (https://www.zonebourse.com/actualite-bourse/plastiques-du-val-de-loire-publie-ses-resultats-annuels-pour-l-exercice-clos-au-30-septembre-2025-ce7d50dddf8bfe2c)
-- Plastiques du VAL de Loire (PVL) : Fiche financière, CA et ... : Feb 15, 2026 · Plastiques du VAL de Loire (PVL) (37130 Langeais) : Chiffre d'affaires, bilan, résultats et effectifs. Découvrez son positionnement dans le secteur 29.32Z (Fabrication d'autres équipements automobiles) avec les études de marché Xerfi. (https://www.xerfi.com/etudes-par-entreprise/plastiques-du-val-de-loire_644800161)
+- www.groupe-plastivaloire.com RAPPORT FINANCIER ANNUEL au 30 septembre 2022 SAN : Le chiffre d’affaires s’élève alors à 7,5 millions de francs. Le chiffre d’affaires atteint 85 millions de francs. 
+- PLAST.VAL LOIRE (EPA:PVL)  : 2 weeks ago - Pour l'exercice 2026-2027, dans un environnement qui devrait demeurer incertain, le Groupe anticipe un chiffre d'affaires autour de 700 M€… 
+- Plastiques du Val de Loire (DB:1R9) - Earnings & Revenue Performance - Simply Wall St : Revenues have been growing at an average rate of 1.2% per year. Discover the latest data for Plastiques du Val de Loire financials. 
+- PLAST.VAL LOIRE (EPA:PVL)  : August 27, 2026 - …ses objectifs pour l'exercice 2025-2026 d'un chiffre d'affaires autour de 690 M€, et d'une marge d'EBITDA comprise entre 8,5% et 9%. 

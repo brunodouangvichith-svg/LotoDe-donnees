@@ -1,6 +1,6 @@
 # Golden Energy Offshore Services ASA (GEOS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,14 +69,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Secteur Golden Energy Offshore Services ASA - Zonebourse.com : 4 days ago · Comparaison sectorielle Golden Energy Offshore Services ASA Pétroliers (Energie) - Performances sectorielles GEOS: (https://www.zonebourse.com/cours/action/GOLDEN-ENERGY-OFFSHORE-SE-42644717/secteur/)
 - Compare Golden Energy Offshore Services ASA (GEOS) vs ... : Find Golden Energy Offshore Services ASA Stock competitors. Compare other Stocks that are similar to GEOS in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:geos/similar-stocks)
+- Secteur Golden Energy Offshore Services ASA - Zonebourse.com : 6 days ago · Comparaison sectorielle Golden Energy Offshore Services ASA Pétroliers (Energie) - Performances sectorielles GEOS: (https://www.zonebourse.com/cours/action/GOLDEN-ENERGY-OFFSHORE-SE-42644717/secteur/)
 - Golden Energy Offshore Services ASA (GEOUF) Related Stocks ... : Golden Energy Offshore Services ASA (GEOUF) related stocks - discover similar stocks and their valuation, compare dividends and return. Compare momentum and price performance. (https://seekingalpha.com/symbol/GEOUF/peers/related-stocks)
 - Golden Energy Offshore Services Annual Report 2025 (May 20, 2026) : May 20, 2026 · The parent company of the Group is Golden Energy Offshore Services ASA, which is a Norwegian public limited company incorporated and domiciled in Norway. Golden Energy Offshore Services ASA was established in 2013 and the registered of (https://financialfilings.com/filings/golden-energy-offshore-services/annual-report/2026/46603956/)
 
 ## Recherche web : résultats et perspectives
 
 - Golden Energy Offshore Services - Annual report - Live : Golden Energy Offshore Services is a fully integrated shipowner and operator of modern and high spec offshore service vessels for the global oil and gas service industry. (https://cdn.prod.website-files.com/5d5458e4865d647faafd9aa8/6a0c18764a45733512de96ec_Golden+Energy+Offshore+Services+-+Annual+report+2025.pdf)
+- Golden Energy Offshore Services ASA - Euronext Live : May 16, 2025 · Golden Energy Offshore Services ASA (“the Group”) is an offshore service company based in Aalesund, Norway. The Company operates supply vessels, and the Group’s fleet is used within the Oil & Gas and Renewable Offshore industry. (https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/05/16/646722_GEOS+FS+2024+ENG+Financial+Statements+incl+Auditors+report+-+16052025.pdf)
 - Golden Energy Offshore Services 2026 filings — annual reports ... : All 50 regulatory filings released by Golden Energy Offshore Services in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/golden-energy-offshore-services/2026/)
 - GEOUF - Golden Energy Offshore Services ASA Financials ... : Review quarterly and annual revenue, net income, and cash flow for Golden Energy Offshore Services ASA (GEOUF:OTCM) stock through the last fiscal year. (https://www.morningstar.com/stocks/otcm/geouf/financials)
-- Golden Energy Offshore Services ASA (OSL:GEOS) Revenue : 3 days ago · Current and historical revenue information for Golden Energy Offshore Services ASA (OSL:GEOS) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/GEOS/revenue/)

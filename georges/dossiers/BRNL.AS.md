@@ -1,6 +1,6 @@
 # Brunel International N.V. (BRNL.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -11,7 +11,7 @@
 - Devise : EUR
 - Capitalisation : 341,760,256
 - PER (12 mois) : 45.266666
-- PER (prévu) : 12.017699
+- PER (prévu) : 11.912281
 - Cours / valeur comptable : 1.3067744
 - Marge nette : 0.7%
 - Marge opérationnelle : 1.8%
@@ -69,8 +69,11 @@ Prochaine publication de résultats : 2027-02-19
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Brunel International : comptes, chiffre d'affaires, résultat ... : Dec 16, 2026 · Retrouvez les comptes consolidés IFRS de Brunel International : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/brunel-internat-NL0010776944-comptes.html)
+- Brunel International N.V. 2026 filings — annual reports ... : All 26 regulatory filings released by Brunel International N.V. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/brunel-international-nv/2026/)
+- Brunel International N.V. Investor Relations — Annual Reports ... : Dec 31, 2025 · Brunel International N.V. investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/brunel-international-nv/)
+- BRNL.NL  Brunel International N.V. Financial Statements - WSJBRNL.NL  Brunel International N.V. Annual Income Statement  : Brunel International N.V. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View BRNL.NL financial statements in full. Brunel International N.V. annual income statement. View BRNL.NL financial statements in full, in (https://www.wsj.com/market-data/quotes/NL/BRNL/financials)

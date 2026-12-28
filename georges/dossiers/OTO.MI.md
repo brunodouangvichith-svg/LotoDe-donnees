@@ -1,6 +1,6 @@
 # Otofarma S.P.A. (OTO.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -61,11 +61,8 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - Compare Otofarma S.P.A. (OTO) vs. Competitors - TipRanks : Find Otofarma S.P.A. Stock competitors. Compare other Stocks that are similar to OTO in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/it:oto/similar-stocks)
 - Otofarma SpA (OTO) Peers & Similar Stocks Comparison  ADVFN : Sep 21, 2026 · What companies are the main peers of Otofarma SpA (OTO)? The main peers of Otofarma SpA (OTO) are Orange Media Group S.p.A., FAE Technology S.p.A., Giunti Psychometrics Holding S.p.A.,... (https://www.advfn.com/stock-market/BIT/OTO/peers-comparison)
 - Otofarma S.P.A. : Comparaison Sectorielle (Equipement et ... : Comparaison sectorielle Otofarma S.P.A. Equipement et technologie médicale de pointe - Autres (Santé) - Performances sectorielles OTO:BIT (https://www.zonebourse.com/cours/action/OTOFARMA-S-P-A-193155993/secteur-consensus/)
-- Otofarma S.P.A. : Comparaison sectorielle par Notation ... : Principaux concurrents ... Equipement et technologie médicale de pointe - Autres Bourse Actions (https://www.zonebourse.com/cours/action/OTOFARMA-S-P-A-193155993/secteur-notations/)
+- Otofarma S.P.A.: Sector comparison by Surperformance© Rating : Mar 19, 2026 · Sector comparison Otofarma S.P.A. Other Advanced Medical Equipment & Technology (Healthcare) - Sector performance OTO:BIT (https://www.marketscreener.com/quote/stock/OTOFARMA-S-P-A-193155993/sector-ratings/)
 
 ## Recherche web : résultats et perspectives
 
-- Otofarma S.p.A. 2026 filings — annual reports & disclosures : Dec 31, 2025 · All 40 regulatory filings released by Otofarma S.p.A. in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/otofarma-spa/2026/)
-- Otofarma S.p.A. 2025 filings — annual reports & disclosures : Jun 30, 2025 · All 15 regulatory filings released by Otofarma S.p.A. in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/otofarma-spa/2025/)
-- OTOFARMA S.P.A. : Il Bilancio Consolidato Intermedio riflette la situazione economica, patrimoniale e finanziaria del Gruppo Otofarma (nel seguito anche “il Gruppo”), la cui capogruppo è la società Otofarma SpA (nel seguito anche “la Società” o “Otofarma”). (https://www.otofarmaspa.com/wp-content/uploads/2026/09/Relazione-Finanziaria-Consolidata-Intermedia-al-30-giugno-2026.pdf)
-- Otofarma S.P.A. publie ses résultats pour le semestre clos le ... : Sep 29, 2026 · Sur la période, le chiffre d’affaires de la société s’est établi à 8,69 millions d’euros, contre 8,04 millions d’euros un an plus tôt. (https://www.zonebourse.com/actualite-bourse/otofarma-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785ddbdc8df426)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

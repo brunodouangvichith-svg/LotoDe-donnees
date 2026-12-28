@@ -1,6 +1,6 @@
 # Sbe - Varvit - Societa' Per Azioni (VARV.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -62,12 +62,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - Sbe - Varvit - Societa' Per Azioni : Comparaison Sectorielle ... : Comparaison sectorielle Sbe - Varvit - Societa' Per Azioni Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles O4W:FRA (https://www.zonebourse.com/cours/action/SBE-VARVIT-SOCIETA-PER-AZ-161977149/secteur-consensus/)
 - Secteur Sbe - Varvit - Societa' Per Azioni - Zonebourse.com : Comparaison sectorielle Sbe - Varvit - Societa' Per Azioni Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles VARV:BIT (https://www.zonebourse.com/cours/action/SBE-VARVIT-SOCIETA-PER-AZ-161745377/secteur/)
+- Azioni Sbe-Varvit: tutti i dati completi - Borsa Italiana : 5 days ago · Scopri gli indici di borsa in tempo reale e la scheda completa con quotazioni, grafici interattivi, contratti Intraday, dividendi, IPO - Initial Public Offer e le ultime notizie finanziarie di... (https://www.borsaitaliana.it/borsa/azioni/euronext-growth-milan/dati-completi.html?isin=IT0005568461)
 - Sbe - Varvit - Societa' Per Azioni : Comparaison Sectorielle ... : Comparaison sectorielle Sbe - Varvit - Societa' Per Azioni Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles O4W:FRA (https://ch.zonebourse.com/cours/action/SBE-VARVIT-SOCIETA-PER-AZ-161977149/secteur-revisions/)
-- Azioni Sbe-Varvit: Profilo Societario - Borsa Italiana : Scopri gli indici di borsa in tempo reale e la scheda completa con quotazioni, grafici interattivi, contratti Intraday, dividendi, IPO - Initial Public Offer e le ultime notizie finanziarie di... (https://www.borsaitaliana.it/borsa/azioni/profilo-societa-dettaglio.html?isin=IT0005568461)
 
 ## Recherche web : résultats et perspectives
 
 - SBE-Varvit Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · SBE-Varvit investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/sbe-varvit/)
 - Sbe - Varvit - Societa' Per Azioni: Financial Data Forecasts ... : Mar 21, 2024 · Sbe - Varvit - Societa' Per Azioni: Forcasts, revenue, earnings, analysts expectations, ratios for Sbe - Varvit - Societa' Per Azioni Stock  VARV  IT0005568461 (https://www.marketscreener.com/quote/stock/SBE-VARVIT-SOCIETA-PER-AZ-161745377/finances/)
 - SBE-Varvit closes 2025 with profit growth; forecasts rising ... : Mar 27, 2026 · (Alliance News) - SBE-Varvit Spa announced Friday that it closed the 2025 financial year with a profit of EUR35.3 million, up 0.6% from the EUR35.0 million recorded in fiscal 2024. Revenue rose by 1.5%, increasing to EUR340.4 million f (https://www.marketscreener.com/news/sbe-varvit-closes-2025-with-profit-growth-forecasts-rising-revenue-ce7e51d8d980f221)
-- Sbe Varvit : résultat net annuel de 35,5 millions d'euros : Mar 27, 2026 · Sbe Varvit SpA : Chiffre d'affaires annuel : 340,4 millions d'euros Résultat net annuel : 35,5 millions d'euros Proposition d'un dividende de 0,297 euro par action Prévoit pour 2026 une... (https://www.zonebourse.com/actualite-bourse/sbe-varvit-resultat-net-annuel-de-35-5-millions-d-euros-ce7e51d8d980f42d)
+- Résultats entreprise SBE, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SBE VARV MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gVARV/)

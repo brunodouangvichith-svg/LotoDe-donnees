@@ -1,6 +1,6 @@
 # B2 Impact ASA (B2I.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,337
 - Devise : NOK
-- Capitalisation : 8,909,691,904
-- PER (12 mois) : 11.483254
-- PER (prévu) : 9.314348
-- Cours / valeur comptable : 1.7175983
+- Capitalisation : 9,039,625,216
+- PER (12 mois) : 11.650719
+- PER (prévu) : 9.450182
+- Cours / valeur comptable : 1.7426466
 - Marge nette : 26.4%
 - Marge opérationnelle : 33.4%
 - ROE : 14.5%
@@ -73,11 +73,11 @@ Prochaine publication de résultats : 2027-02-11
 - B2 Impact ASA (0RIT) Comparaison des Concurrents Déclarés ... : B2 Impact ASA (0RIT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/0RIT/concurrents)
 - B2 Impact ASA : Comparaison Sectorielle (Services financiers ... : Comparaison sectorielle B2 Impact ASA Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles B2HO:STO (https://www.zonebourse.com/cours/action/B2-IMPACT-ASA-61747218/secteur-consensus/)
 - B2 Impact ASA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle B2 Impact ASA Services financiers aux entreprises - Autres (Services Financiers) - Performances sectorielles B2H: (https://www.zonebourse.com/cours/action/B2-IMPACT-ASA-27891175/secteur-valorisation/)
-- B2 Impact ASA (B2I.OL) Stock Price, News, Quote & History ... : Find the latest B2 Impact ASA (B2I.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/B2I.OL/?fr=sycsrp_catchall)
+- B28  B2 Impact ASA Stock Overview (Germany: Frankfurt ... : Dec 8, 2026 · B2 Impact ASA engages in the acquisition and collection management processes for non-performing loans. Its services include debt purchase, debt collection, credit information, third party... (https://www.barrons.com/market-data/stocks/b28?countrycode=de&iso=xfra)
 
 ## Recherche web : résultats et perspectives
 
-- Reports and presentations - B2 Impact : Nov 5, 2026 · Here you will find all relevant reports and presentations related to the B2 Impact share (https://www.b2-impact.com/investors/reports-and-presentations/)
 - Financial reports - B2 Impact : Feb 12, 2026 · Here you will find financial reports for B2 Impact. Interim reports and annual reports related to the share. (https://www.b2-impact.com/investors/reports-and-presentations/financial-reports/)
 - B2 Impact ASA 2026 filings — annual reports & disclosures : All 147 regulatory filings released by B2 Impact ASA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/b2holding/2026/)
 - B2 Impact ASA Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · B2 Impact ASA is a pan-European debt management company specializing in the acquisition and management of non-performing loans (NPLs). Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 year (https://financialfilings.com/companies/b2holding/)
+- B2 Impact ASA: Fourth quarter and full year results 2025 : Feb 12, 2026 · B2 Impact is one of the leading pan-European debt management companies. B2 Impact offers solutions to the challenges created by defaulted loans, and provides liquidity to financial institutions, contributing to a healthier financial sy (https://www.b2-impact.com/about-us/news/all/b2-impact-asa-fourth-quarter-and-full-year-results-2025/)

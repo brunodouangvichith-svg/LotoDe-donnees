@@ -1,6 +1,6 @@
 # RCS MediaGroup S.p.A. (RCS.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 2,922
 - Devise : EUR
-- Capitalisation : 436,156,160
-- PER (12 mois) : 8.429999
-- PER (prévu) : 7.663636
-- Cours / valeur comptable : 0.9482565
+- Capitalisation : 434,604,000
+- PER (12 mois) : 8.4
+- PER (prévu) : 7.6363635
+- Cours / valeur comptable : 0.94488186
 - Marge nette : 6.5%
 - Marge opérationnelle : 10.6%
 - ROE : 11.6%
@@ -72,11 +72,8 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Top RCS MediaGroup Competitors and Alternatives  Craft.co : RCS MediaGroup's main competitors include Politico, Chinese Universe Publishing and Media Group, The Week and Axel Springer. Compare RCS MediaGroup to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/rcs-mediagroup/competitors)
-- RCS MediaGroup S.p.A. (RCS) - List of Industry Peers and ... : See the industry peers and competitors for RCS MediaGroup S.p.A. (RCS). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/BIT-RCS/industry/)
-- RCS MediaGroup : RCS è attiva in tutti i settori dell’editoria, dai quotidiani ai periodici, dal digitale ai libri, dalla tv ai new media, oltre ad essere tra i principali operatori nel mercato della raccolta pubblicitaria e a organizzare eventi iconici e format spor (https://www.rcsmediagroup.it/en/)
-- RCS MediaGroup S.p.A. : Performances sectorielles - Edition ... : Comparaison sectorielle RCS MediaGroup S.p.A. Edition grand public - Autres (Consommation cyclique) - Performances sectorielles RCS:BIT (https://www.zonebourse.com/cours/action/RCS-MEDIAGROUP-S-P-A-13323416/secteur/)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

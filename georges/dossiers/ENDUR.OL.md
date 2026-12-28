@@ -1,6 +1,6 @@
 # Endúr ASA (ENDUR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 1,028
 - Devise : NOK
-- Capitalisation : 8,968,118,272
-- PER (12 mois) : 37.644444
-- PER (prévu) : 21.095259
-- Cours / valeur comptable : 3.4425995
+- Capitalisation : 8,894,002,176
+- PER (12 mois) : 37.333332
+- PER (prévu) : 20.92092
+- Cours / valeur comptable : 3.4141483
 - Marge nette : 3.0%
 - Marge opérationnelle : 5.3%
 - ROE : 9.7%
@@ -20,7 +20,7 @@
 - Liquidité générale : 0.956
 - Rendement du dividende (%) : 0.47
 - Bêta : 0.33
-- Plus haut 52 sem. : 170.0
+- Plus haut 52 sem. : 171.4
 - Plus bas 52 sem. : 86.0
 
 ## Activité (Yahoo Finance)
@@ -72,14 +72,14 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
-- Endúr ASA: Actionnaires Dirigeants et Profil Société  ENDUR ... : 3 days ago · Description de l'Activité: Endúr ASA Endur ASA est une société norvégienne principalement active dans le secteur de l'ingénierie et de la construction. (https://www.zonebourse.com/cours/action/END-R-ASA-55178918/societe/)
-- Endúr ASA (OSL:ENDUR) Stock Price, Chart & NewsEndúr ASA (ENDUR.OL) - Aperçu financierEndúr ASA (ENDUR.OL) Stock Price,  : 5 days ago · Get the latest Endúr ASA (OSL:ENDUR) stock price quote with financials, statistics, dividends, charts, historical data and more. En Décembre 2026, la capitalisation boursière d'Endúr ASA s'élève à 0.77 Milliard d'euros, ce qui la place a (https://stockanalysis.com/quote/osl/ENDUR/)
-- Endúr ASA (ENDUR.OL) - Aperçu financier : En Décembre 2026, la capitalisation boursière d'Endúr ASA s'élève à 0.77 Milliard d'euros, ce qui la place au rang 6476 des entreprises les plus précieuses au monde par capitalisation boursière. Selon les derniers rapports financiers d'Endúr ASA, les (https://companiesmarketcap.com/fr/endur-asa/apercu/)
-- Endúr ASA (ENDUR.OL) Stock Price, News, Quote & History ... : Find the latest Endúr ASA (ENDUR.OL) stock quote, history, news and other vital information to help you with your stock trading and investing. (https://finance.yahoo.com/quote/ENDUR.OL/?fr=sycsrp_catchall)
+- Compare Endur ASA (ENDUR) vs. Competitors - TipRanks : Find Endur ASA Stock competitors. Compare other Stocks that are similar to ENDUR in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:endur/similar-stocks)
+- Acquisition of Romarheim Entreprenør – Endúr ASA : Nov 12, 2026 · The acquisition further strengthens Endúr’s infrastructure investment strategy by adding a strong, proactive project organization, new market positions and complementary geographical coverage. Romarheim will join as a new platform comp (https://endur.no/acquisition-of-romarheim-entreprenor/)
+- Endúr ASA Company Profile  LYSAKER, AKERSHUS  Competitors ...Endúr ASAEndúr ASA (ENDUR.OL) Stock Price, News, Quote & Hi : Find company research, competitor information, contact details & financial data for Endúr ASA of LYSAKER, AKERSHUS. Get the latest business insights from Dun & Bradstreet. Endúr is a Nordic industrial group and a leading supplier for infrastructure a (https://www.dnb.com/business-directory/company-profiles.endúr_asa.b4d4839b767aa135d78a6a7414b34c9a.html)
+- Endúr ASA : Endúr is a Nordic industrial group and a leading supplier for infrastructure and innovative solutions for the land-based aquaculture industry. Specialist expertise in the rehabilitation and construction of critical infrastructure. Strong expertise in (https://endur.no/)
 
 ## Recherche web : résultats et perspectives
 
 - Financial Reports – Endúr ASA : Jun 11, 2024 · Financial Statement 2017 Financial Statement 2016 Other Endur ASA Prospectus 29th April 2025 Endur ASA Prospectus 11th June 2024 Quarterly reports and presentations Third Quarter 2026 - Report (https://endur.no/investor-relations/financial-reports/)
 - Endúr - Annual Report 2025 - endur.no : Endúr ASA operates within three key business segments: Infrastructure, Aquaculture Solutions, and Other (Maritime services). The primary inputs across these segments include materials like concrete, steel, machinery, energy products, and human resour (https://endur.no/wp-content/uploads/2026/04/Endur-Annual-Report-2025.pdf)
 - Endúr 2026 filings — annual reports & disclosures : All 165 regulatory filings released by Endúr in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/endur/2026/)
-- Endúr Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Endúr is a Nordic industrial group specializing in infrastructure and solutions for the aquaculture and maritime sectors. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 4 years of figures  (https://financialfilings.com/companies/endur/)
+- Endúr ASA (OSL:ENDUR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Endúr ASA (OSL:ENDUR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/ENDUR/revenue/)

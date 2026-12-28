@@ -1,6 +1,6 @@
 # ArcelorMittal S.A. (MT.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Luxembourg
 - Effectif : 125,554
 - Devise : EUR
-- Capitalisation : 43,130,990,592
-- PER (12 mois) : 48.610172
-- PER (prévu) : 8.930414
-- Cours / valeur comptable : 0.89653534
+- Capitalisation : 42,815,176,704
+- PER (12 mois) : 48.25424
+- PER (prévu) : 8.865025
+- Cours / valeur comptable : 0.8899707
 - Marge nette : 1.6%
 - Marge opérationnelle : 3.2%
 - ROE : 1.8%
@@ -70,22 +70,22 @@ Prochaine publication de résultats : 2027-02-04
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-26 · TIKR · A $1,200,000 Portfolio in Kraft Heinz, Vail Resorts and Plains All American Pays $81,611 a Year in Dividends. Here’s What Happens if One Cuts
 - 2026-12-22 · Simply Wall St. · How Investors Are Reacting To ArcelorMittal Stock (ENXTAM:MT) Margin Recovery Outlook
 - 2026-12-22 · Simply Wall St. · Missed MTN Group (JSE:MTN)'s Run? What Holders Had To Believe
 - 2026-12-21 · MT Newswires · European Equities Traded in the US as American Depositary Receipts Rise Monday
 - 2026-12-21 · Investing.com · Morgan Stanley names preferred European steel plays as January resets promise marg
-- 2026-12-19 · Simply Wall St. · MTN Group (JSE:MTN) Stock Fair Value Edges Higher As Analysts Weigh Growth And Risks
 
 ## Recherche web : secteur et parts de marché
 
-- Concurrents de ARCELORMITTAL - FranceEnvironnement : Concurrents potentiels de ARCELORMITTAL Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ARCELORMITTAL. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exh (https://www.franceenvironnement.com/entreprise/arcelormittal-400038611/concurrents)
 - ArcelorMittal (MT) Comparaison des Concurrents Déclarés ... : ArcelorMittal (MT) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/arcelormittal-MT/concurrents)
-- Les marques concurrente de ArcelorMittal : ArcelorMittal, créée en 2007 (Luxembourg), a 308 marques sœurs et 843 marques concurrentes. ArcelorMittal est une marque de la société ARCELORMITTAL, cotée à la bourse de Amsterdam. L'ISIN, code boursier de la société, est LU1598757687. ArcelorMittal (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-arcelormittal-40000009268-lu1598757687/marques-concurrentes/)
-- Arcelormittal Competitors: Market Share & Financial ... : Dec 19, 2026 · Arcelormittal's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/MT-Competitors)
+- Concurrents de ARCELORMITTAL - FranceEnvironnement : Concurrents potentiels de ARCELORMITTAL Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à ARCELORMITTAL. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exh (https://www.franceenvironnement.com/entreprise/arcelormittal-400038611/concurrents)
+- Arcelormittal Competitors: Market Share & Financial ... : 1 day ago · Arcelormittal's main competitors ranked by market share, revenue growth, profitability, and valuation, with side-by-side financial comparisons - CSIMarket (https://csimarket.com/stocks/MT-Competitors)
+- Arcelormittal Market share relative to its competitors, as of ... : Oct 30, 2026 · Market share of Arcelormittal relative to its competitors is part of the Supply-Chain & Business Relationship Data product, which contains sourced company-name relationships with point-in-time observed dates, plus other business relati (https://csimarket.com/stocks/competitionSEG2.php?code=MT)
 
 ## Recherche web : résultats et perspectives
 
-- Comptes et résultats ArcelorMittal : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP d'ArcelorMittal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/arcelormittal-sa-LU1598757687-comptes.html)
+- Comptes et résultats ArcelorMittal : chiffre d'affaires ... : 14 hours ago · Retrouvez les comptes consolidés U.S. GAAP d'ArcelorMittal : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/arcelormittal-sa-LU1598757687-comptes.html)
 - Reports and presentations  Investors  ArcelorMittal : ArcelorMittal Water strategy update 2026 Download:ArcelorMittal Water strategy update 2026 01 December 2026 (https://corporate.arcelormittal.com/investors/reports-and-presentations)
+- Arcelormittal France : chiffre d'affaires, santé financière ... : En bref Une entreprise de métallurgie qui réalise 4,33 Md€ de ventes, bénéficiaire (159 M€), mais avec une évolution à surveiller sur plusieurs années. Son chiffre d'affaires reste toutefois 29 % sous son niveau de 2022 (6,07 Md€). (https://www.lescomptes.com/entreprise/arcelormittal-france-562094425)
 - Résultats entreprise ARCELORMITTAL, chiffre d'affaires (CA ... : Consultez les données financières de ARCELORMITTAL MT Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAMT/)
-- ArcelorMittal S.A. (MT) Chiffre d'affaires - Investing.com : 2 days ago · ArcelorMittal a déclaré un chiffre d’affaires de 53,189 B pour les douze derniers mois se terminant le septembre 30, 2026 dans son compte de résultat. Les tableaux ci-dessous résument les... (https://fr.investing.com/pro/BRSE:MT/explorer/total_rev)

@@ -1,6 +1,6 @@
 # Galp Energia, SGPS, S.A. (GALP.LS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Portugal
 - Effectif : 6,886
 - Devise : EUR
-- Capitalisation : 13,758,522,368
-- PER (12 mois) : 13.5
-- PER (prévu) : 7.9105177
-- Cours / valeur comptable : 2.9379532
+- Capitalisation : 13,874,169,856
+- PER (12 mois) : 13.613475
+- PER (prévu) : 7.97701
+- Cours / valeur comptable : 2.9626484
 - Marge nette : 4.3%
 - Marge opérationnelle : 14.6%
 - ROE : 24.6%
@@ -77,7 +77,7 @@ Prochaine publication de résultats : 2027-03-01
 ## Recherche web : secteur et parts de marché
 
 - Galp Energia Sgps (GALP) Comparaison des Concurrents Déclarés ... : Galp Energia Sgps (GALP) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/galp-energia-sgps-GALP/concurrents)
-- Galp Energia Sgps (GALP) Publicly Disclosed Competitors ... : 2 days ago · Galp Energia Sgps (GALP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/GALP/competitors)
+- Galp Energia Sgps (GALP) Publicly Disclosed Competitors ... : Galp Energia Sgps (GALP) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/GALP/competitors)
 - Galp Energia, SGPS, S.A. : Comparaison Sectorielle (Pétrole ... : Sep 18, 2026 · Comparaison sectorielle Galp Energia, SGPS, S.A. Pétrole et gaz - compagnies intégrées (Energie) - Performances sectorielles 0B67: (https://www.zonebourse.com/cours/action/GALP-ENERGIA-SGPS-S-A-16417875/secteur-consensus/)
 - Galp Energia SA (PK) (GLPEY) Comparaison des Concurrents ... : Nov 18, 2026 · Galp Energia SA (PK) (GLPEY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/USOTC/GLPEY/concurrents)
 

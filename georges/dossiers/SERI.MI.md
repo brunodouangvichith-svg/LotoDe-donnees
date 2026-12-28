@@ -1,6 +1,6 @@
 # Seri Industrial S.p.A. (SERI.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Italy
 - Effectif : 1,324
 - Devise : EUR
-- Capitalisation : 86,798,232
-- PER (12 mois) : 5.187097
-- PER (prévu) : 5.8686137
-- Cours / valeur comptable : 0.42461053
+- Capitalisation : 86,150,480
+- PER (12 mois) : 4.8363633
+- PER (prévu) : 5.8248177
+- Cours / valeur comptable : 0.42144176
 - Marge nette : 6.6%
 - Marge opérationnelle : 7.2%
 - ROE : 9.4%
@@ -72,12 +72,12 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 - SERI Industrial Spa Competitors  Companies like SERI ... : View SERI Industrial Spa's top competitors like BASF, Clean Harbors, and Ecolab. Veolia, a global leader in environmental services, works every day to build environmental security for the benefit of public health and the competitiveness of industries (https://rocketreach.co/seri-industrial-spa-competitors_b58b2234f619d4a0)
 - Seri Industrial - 2025 Company Profile & Team - Tracxn : Sep 26, 2025 · Seri Industrial's top competitors include 24m Technologies, Enovix and Farasis Energy. What does Seri Industrial do? Production and recycling of lead and lithium batteries. It is active in the processing of plastic materials for the ba (https://tracxn.com/d/companies/seri-industrial/__Pay96T-e_If7eXwz7oKjFahTauSOKyGnLm_EmTJp3JU)
-- Seri Industrial SpA (SERI) Chiffre d'affaires - Investing.com : 3 days ago · Nous avons identifié les entreprises suivantes comme étant similaires à Seri Industrial SpA car elles opèrent dans une industrie ou un secteur connexe. Nous avons également tenu compte de... (https://fr.investing.com/pro/XMIL:SERI/explorer/total_rev)
-- Seri Industrial SpA - Company Profile and News - Bloomberg ...Seri Industrial S.p.A. (SERI) Stock Price Today - WSJSERI  : 3 days ago · Company profile page for Seri Industrial SpA including stock price, company news, executives, board members, and contact information View the latest Seri Industrial S.p.A. (SERI) stock price, news, historical charts, analyst ratings and  (https://www.bloomberg.com/profile/company/SERI:IM)
+- SERI  Seri Industrial S.p.A. Stock Overview (Italy: Milan ... : 5 days ago · Seri Industrial SpA is a holding company, which engages in the design, engineering, and implementation of solutions aimed at the production of electric accumulators and energy from renewable... (https://www.barrons.com/market-data/stocks/seri?countrycode=it)
+- Seri Industrial S.p.A. (SERI) Stock Price Today - WSJSeri Industrial SpA, SERI:MIL profile - FT.comSeri Industrial SpA - : View the latest Seri Industrial S.p.A. (SERI) stock price, news, historical charts, analyst ratings and financial information from WSJ. 15 hours ago · Seri Industrial SpA, formerly KREnergy SpA, is an Italy-based company focused on the storage batter (https://www.wsj.com/market-data/quotes/IT/XMIL/SERI)
 
 ## Recherche web : résultats et perspectives
 
+- Seri Industrial S.p.A. publie ses résultats annuels pour l ... : Apr 30, 2026 · Seri Industrial S.p.A. a communiqué ses résultats financiers pour l'ensemble de l'exercice clos le 31 décembre 2025. Sur cette période, la société a enregistré un chiffre d'affaires... (https://www.zonebourse.com/actualite-bourse/seri-industrial-s-p-a-publie-ses-resultats-annuels-pour-l-exercice-clos-le-31-decembre-2025-ce7f58dcdc8df222)
 - Résultats entreprise SERI INDUSTRIAL, chiffre d'affaires (CA ... : Consultez les données financières de SERI INDUSTRIAL SERI MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/1gSERI/)
 - Seri Industrial 2025 filings — annual reports & disclosures : All 42 regulatory filings released by Seri Industrial in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/seri-industrial/2025/)
-- Seri Industrial Investor Relations — Annual Reports & Filings ... : Dec 31, 2025 · Seri Industrial is an Italian industrial holding company whose subsidiaries produce and recycle lead-acid and lithium batteries. Investor relations documents and filings, free to read, in your AI assistant and by API, plus 5 years of f (https://financialfilings.com/companies/seri-industrial/)
-- SERI.IT  Seri Industrial S.p.A. Financial Statements - WSJ : Seri Industrial S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View SERI.IT financial statements in full. (https://www.wsj.com/market-data/quotes/IT/XMIL/SERI/financials)
+- SERI.IT  Seri Industrial S.p.A. Annual Income Statement - WSJ : Seri Industrial S.p.A. annual income statement. View SERI.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/SERI/financials/annual/income-statement)

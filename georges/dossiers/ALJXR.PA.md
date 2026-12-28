@@ -1,6 +1,6 @@
 # Archos S.A. (ALJXR.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 150
 - Devise : EUR
-- Capitalisation : 17,038,562
-- PER (12 mois) : 14.675
-- PER (prévu) : 14.675
-- Cours / valeur comptable : 48.916668
+- Capitalisation : 17,502,986
+- PER (12 mois) : 15.075
+- PER (prévu) : 15.075
+- Cours / valeur comptable : 50.25
 - Marge nette : 0.5%
 - Marge opérationnelle : -0.7%
 - ROE : 11.8%
@@ -71,8 +71,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Archos SA : Comparaison Sectorielle (Téléphones et appareils ... : Comparaison sectorielle Archos SA Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles ALJXR:EPA (https://www.zonebourse.com/cours/action/ARCHOS-SA-4812/secteur-consensus/)
+- Archos SA : Comparaison Sectorielle de la Valorisation ... : Comparaison sectorielle Archos SA Téléphones et appareils portatifs - Autres (Technologie) - Performances sectorielles ALJXR:EPA (https://www.zonebourse.com/cours/action/ARCHOS-SA-4812/secteur-valorisation/)
+- ARCHOS – CA fin novembre 2026 : ARCHOS, expert en solutions mobiles, a sans cesse révolutionné ce marché tant dans le secteur de l’électronique grand public que dans le B to B et la Défense. Désormais, ARCHOS opère sur 3 piliers : la défense et l’industrie en solutions mobiles, l’é (https://www.archos.com/wp-content/uploads/2026/12/ARCHOS_CP_CA_fin_novembre_2026_Dec-2026.pdf)
+- Rapport Financier Semestriel 2026 ARCHOS : En 2014, Logic Instrument a rejoint le groupe ARCHOS. Avec ce rapprochement stratégique Logic Instrument est devenu le pilier du Groupe sur les marchés B2B, industriels et de la Défense, en s’appuyant sur des synergies opérationnelles, industrielles  (https://www.archos.com/wp-content/uploads/2026/08/ARCHOS-Rapport-financier-30-juin-2026-publication-07-aout-2026.pdf)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Comptes et résultats Archos : chiffre d'affaires, résultat ... : Le chiffre d'affaires progresse de 52,7 %, à 48 M€ contre 31 M€ sur l'exercice précédent. Le résultat net s'établit à 740 k€ (-3,9 % vs 2024). La marge opérationnelle (EBIT / CA) se dégrade à 2,3 %, contre 3,3 % en 2024. Sur 4 ans, le chiffre d'affai (https://www.ideal-investisseur.fr/actions/archos-FR001400KO61-comptes.html)
+- Rapport Financier 2025 ARCHOS : L'intégration réussie de nos acquisitions et l'ouverture imminente de notre usine de haute technologie en Essonne ne sont que les premières étapes d'une accélération qui doit nous mener vers le cap des 120 M€ de chiffre d'affaires. (https://www.archos.com/wp-content/uploads/2026/04/ARCHOS-_-Rapport-Financier-Annuel-2025_Publication-01042026.pdf)
+- Financial information – ARCHOS : The ARCHOS Group is now targeting sales of €120 million by 2027. (https://www.archos.com/informations-financieres/)
+- Chiffre d'affaires et résultat Archos, comptes détaillés ... : Consultez les comptes détaillés de la société Archos. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/archos-FR001400KO61,FR.html)

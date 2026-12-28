@@ -1,6 +1,6 @@
 # DigiTouch S.p.A. (DGT.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -69,13 +69,13 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 ## Recherche web : secteur et parts de marché
 
 - Top DigiTouch Group Competitors and Alternatives  Craft.co : DigiTouch Group's main competitors include Clearlink, Tradedoubler, Digital Pi and Direct Online Marketing. Compare DigiTouch Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/digitouch-group/competitors)
-- Digitouch GO - Growth Orchestrator  Digitouch : Digitouch is a cloud and digital marketing business provider that supports companies in delivering digital and technological transformation projects. (https://gruppodigitouch.it/en)
-- Digitouch GO - Growth Orchestrator  Digitouch : Digitouch è un business provider nel Cloud e Digital Marketing che supporta le aziende nella realizzazione di progetti di trasformazione digitale e tecnologica. (https://gruppodigitouch.it/)
-- Digitouch - 2025 Company Profile & Competitors - TracxnDigiTouch (BIT:DGT) Stock Price, Chart & NewsDigitouch SpA - Comp : Jun 8, 2025 · Digitouch is an unfunded company based in Milan (Italy), founded in 2007. It operates as a Provider of digital marketing, branding, SEO, and other services. Digitouch has not raised any funding yet. The company has 93904 active competit (https://tracxn.com/d/companies/digitouch/__ECFCh4rmi48yEPkjRkWgvcEBNCRkgolHbAQk-OWBh34)
+- Digitouch - 2025 Company Profile & Competitors - TracxnDigitouch Competitors  Companies like Digitouch - RocketReachDigi : Jun 8, 2025 · Who are the top competitors of Digitouch? Digitouch's top competitors include S⁴Capital, Townsquare Media and Advantage Solutions. What does Digitouch do? Digitouch is a digital marketing company that provides cloud and digital marketin (https://tracxn.com/d/companies/digitouch/__ECFCh4rmi48yEPkjRkWgvcEBNCRkgolHbAQk-OWBh34)
+- Digitouch Competitors  Companies like Digitouch - RocketReach : Federica Fino HR Digital and IT Recruiter and Generalist at Digitouch Milan, IT View 1 (https://rocketreach.co/digitouch-competitors_b5cf3d4df42e09c1)
+- Digitouch SpA - Company Profile and News - Bloomberg Markets : Dec 18, 2026 · Digitouch S.P.A. operates as a digital marketing agency. The Company provides online advertising, communication, and technology services to e-commerce, finance, automotive, food and... (https://www.bloomberg.com/profile/company/DGT:IM)
 
 ## Recherche web : résultats et perspectives
 
-- DigiTouch S.p.A. publie ses résultats pour le semestre clos ... : Sep 18, 2026 · DigiTouch S.p.A. a communiqué ses résultats financiers pour le semestre clos le 30 juin 2026. Pour ce semestre, la société a enregistré un chiffre d'affaires de 19,24 millions EUR, contre 18 ... (https://www.zonebourse.com/actualite-bourse/digitouch-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785adade88f326)
-- DGT.IT  DigiTouch S.p.A. Annual Income Statement - WSJ : DigiTouch S.p.A. annual income statement. View DGT.IT financial statements in full, including balance sheets and ratios. (https://www.wsj.com/market-data/quotes/IT/XMIL/DGT/financials/annual/income-statement)
-- DGT.IT  DigiTouch S.p.A. Financial Statements - WSJDigitouch 2025 filings — annual reports & disclosuresInvestor Relatio : DigiTouch S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View DGT.IT financial statements in full. All 38 regulatory filings released by Digitouch in 2025: annual reports, quarterly results, ad-hoc disclos (https://www.wsj.com/market-data/quotes/IT/DGT/financials)
+- DigiTouch S.p.A. publie ses résultats pour le semestre clos ... : Sep 18, 2026 · Pour ce semestre, la société a enregistré un chiffre d'affaires de 19,24 millions EUR, contre 18,72 millions EUR un an plus tôt. (https://www.zonebourse.com/actualite-bourse/digitouch-s-p-a-publie-ses-resultats-pour-le-semestre-clos-le-30-juin-2026-ce785adade88f326)
+- Résultats entreprise DIGITOUCH, chiffre d'affaires (CA) et ... : Consultez les données financières de DIGITOUCH DGT MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gDGT/)
 - Digitouch 2025 filings — annual reports & disclosures : All 38 regulatory filings released by Digitouch in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/digitouch/2025/)
+- DGT.IT  DigiTouch S.p.A. Financial Statements - WSJDigiTouch S.p.A. (DGT.MI) Income Statement - Yahoo FinanceDigiTouch S : DigiTouch S.p.A. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View DGT.IT financial statements in full. Get the detailed quarterly/annual income statement for DigiTouch S.p.A. (DGT.MI). Find out the revenue, ex (https://www.wsj.com/market-data/quotes/IT/DGT/financials)

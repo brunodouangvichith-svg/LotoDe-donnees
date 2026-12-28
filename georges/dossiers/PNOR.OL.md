@@ -1,6 +1,6 @@
 # PetroNor E&P ASA (PNOR.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 10
 - Devise : NOK
-- Capitalisation : 1,654,186,496
-- PER (12 mois) : 3.1748633
-- PER (prévu) : 3.2099447
-- Cours / valeur comptable : 1.1928712
+- Capitalisation : 1,708,282,112
+- PER (12 mois) : 3.2786884
+- PER (prévu) : 3.3149173
+- Cours / valeur comptable : 1.2318808
 - Marge nette : 24.4%
 - Marge opérationnelle : 56.5%
 - ROE : 40.5%
@@ -72,10 +72,10 @@ Ratios calculés :
 
 ## Recherche web : secteur et parts de marché
 
+- PetroNor E&P ASA (PTEAF) Stock Competitors & Similar Stocks ... : PetroNor E&P ASA (PTEAF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://seekingalpha.com/symbol/PTEAF/peers/comparison)
 - Compare PetroNor E&P ASA (PNOR) vs. Competitors : Find PetroNor E&P ASA Stock competitors. Compare other Stocks that are similar to PNOR in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/no:pnor/similar-stocks)
-- PetroNor E&P ASA (OSL:PNOR) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for PetroNor E&P ASA (OSL:PNOR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PNOR/revenue/)
-- PetroNor E&P ASA (OSL:PNOR) Stock Price, Chart & NewsPetronor E&P - 2026 Company Profile & Team - TracxnHome  Petronor E : 3 days ago · PetroNor E&P ASA operates as an independent oil and gas exploration and production company in the Republic of Congo, the Gambia, and Nigeria. The company was founded in 2017 and is headquartered in Oslo, Norway. Feb 3, 2026 · Explore Pet (https://stockanalysis.com/quote/osl/PNOR/)
-- Petronor E&P - 2026 Company Profile & Team - Tracxn : Feb 3, 2026 · Explore Petronor E&P's in-depth company profile, including leadership and competitors. (https://tracxn.com/d/companies/petronor-ep/__2hQoS2TLNciaWf-m8OjBOXkFABQyalT-ergf-xo23LE)
+- PetroNor E&P ASA (OSL:PNOR) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for PetroNor E&P ASA (OSL:PNOR) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/PNOR/revenue/)
+- Home  Petronor E&P : Jun 30, 2026 · PetroNor E&P, listed on Oslo Børs (PNOR), is an independent oil and gas exploration company led by an experienced Board and management team, with substantial experience in oil and gas exploration, appraisal, development and production. (https://petronorep.com/)
 
 ## Recherche web : résultats et perspectives
 

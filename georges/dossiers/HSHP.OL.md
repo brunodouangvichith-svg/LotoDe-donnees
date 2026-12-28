@@ -1,6 +1,6 @@
 # Himalaya Shipping Ltd. (HSHP.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Bermuda
 - Effectif : 3
 - Devise : NOK
-- Capitalisation : 7,886,823,936
-- PER (12 mois) : 10.575584
-- PER (prévu) : 10.83441
-- Cours / valeur comptable : 5.1369133
+- Capitalisation : 7,990,597,632
+- PER (12 mois) : 10.714737
+- PER (prévu) : 10.976967
+- Cours / valeur comptable : 5.204504
 - Marge nette : 39.9%
 - Marge opérationnelle : 65.2%
 - ROE : 47.1%
@@ -78,13 +78,13 @@ Prochaine publication de résultats : 2027-02-10
 ## Recherche web : secteur et parts de marché
 
 - Himalaya Shipping Ltd - Competitors/Peers Analysis : Himalaya Shipping Ltd competitor comparison and performance snapshot within industry (https://us.trendlyne.com/us/fundamentals/peer-group/1539304/HSHP/himalaya-shipping-ltd/)
-- Himalaya Shipping (HSHP) Competitors: Peer Stocks Compared : Dec 18, 2026 · Himalaya Shipping (HSHP) competitors: 12 similar companies, including Safe Bulkers, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/HSHP/competitors/)
 - Himalaya Shipping Ltd Market share relative to its ... : Himalaya Shipping Ltd 's Q4 2025 quarter and 12 months market share, relative to the HSHP's competitors. Based on total revenues. (https://csimarket.com/stocks/competitionSEG2.php?code=HSHP)
-- Himalaya Shipping Ltd. : Comparaison Sectorielle (Fret et ... : Comparaison sectorielle Himalaya Shipping Ltd. Fret et logistique maritime - Autres (Valeurs industrielles) - Performances sectorielles HSHP O:STO (https://www.zonebourse.com/cours/action/HIMALAYA-SHIPPING-LTD-137177564/secteur-consensus/)
+- Himalaya Shipping (HSHP) Competitors: Peer Stocks Compared : Dec 18, 2026 · Himalaya Shipping (HSHP) competitors: 12 similar companies, including Safe Bulkers, compared on market cap, P/E, P/S, margins and growth. (https://www.gngresearch.com/stock/HSHP/competitors/)
+- Himalaya Shipping Ltd. (HSHP) Competitive Analysis : Aug 30, 2026 · Competition analysis of Himalaya Shipping Ltd. (HSHP). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/NYSE/HSHP/competition)
 
 ## Recherche web : résultats et perspectives
 
 - Himalaya Shipping 2026 filings — annual reports & disclosures : All 440 regulatory filings released by Himalaya Shipping in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/himalaya-shipping/2026/)
 - Résultats entreprise HIMALAYA SHIPPNG, chiffre d'affaires (CA ... : Consultez les données financières de HIMALAYA SHIPPNG HSHP NYSE : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur... (https://www.boursorama.com/cours/societe/chiffres-cles/HSHP/)
-- Himalaya Shipping Ltd - Quarterly Results and Financial ... : Nov 17, 2026 · Himalaya Shipping Ltd quarterly and annual financials: results, revenue, profit, P&L, balance sheet, cash flow, financial ratios, revenue mix, peer comparison, and financial documents (https://trendlyne.com/fundamentals/financials/1539304/HSHP/himalaya-shipping-ltd/)
 - Himalaya Shipping Investor Relations — Annual Reports ... : Dec 31, 2025 · Himalaya Shipping investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/himalaya-shipping/)
+- Himalaya Shipping (HSHP) Financials Overview - Stock Analysis : 3 days ago · Financials overview for Himalaya Shipping (HSHP) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/stocks/hshp/financials/)

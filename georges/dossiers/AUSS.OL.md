@@ -1,6 +1,6 @@
 # Austevoll Seafood ASA (AUSS.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Norway
 - Effectif : 7,319
 - Devise : NOK
-- Capitalisation : 18,043,072,512
-- PER (12 mois) : 20.318182
-- PER (prévu) : 8.781554
-- Cours / valeur comptable : 1.1895417
+- Capitalisation : 18,123,802,624
+- PER (12 mois) : 20.409092
+- PER (prévu) : 8.820846
+- Cours / valeur comptable : 1.194864
 - Marge nette : 2.4%
 - Marge opérationnelle : 5.9%
 - ROE : 4.9%
@@ -78,8 +78,14 @@ Prochaine publication de résultats : 2027-02-19
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Austevoll Seafood ASA (ASTVF) Stock Competitors & Similar ...Top Austevoll Seafood Competitors and Alternatives  Craft.c : Austevoll Seafood ASA (ASTVF) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Austevoll Seafood's main competitors include Bakkafrost, SalMar, Grieg Seafood an (https://seekingalpha.com/symbol/ASTVF/peers/comparison)
+- Top Austevoll Seafood Competitors and Alternatives  Craft.co : Austevoll Seafood's main competitors include Bakkafrost, SalMar, Grieg Seafood and Bakkafrost Scotland. Compare Austevoll Seafood to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/austevoll-seafood-asa-nok050/competitors)
+- Top Austevoll Seafood Alternatives, Competitors - CB Insights : It provides technology for harvesting seafood resources from the seabed, aiming to preserve marine ecosystems while providing access to seafood. Its primary customers include sectors that focus on fishing practices and marine ecosystem conservation. (https://www.cbinsights.com/company/austevoll-seafood-asa/alternatives-competitors)
+- Austevoll Seafood ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Austevoll Seafood ASA Préparation et conditionnement de produits de mer (Consommation non cyclique) - Performances sectorielles AUSS: (https://www.zonebourse.com/cours/action/AUSTEVOLL-SEAFOOD-ASA-1413089/secteur-valorisation/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Annual Report 2025 - Austevoll Seafood ASA - auss.no : Please find attached the Annual Report 2025 for Austevoll Seafood ASA, approved by the Board of Directors. Download digital report - Click here (pdf, 14 mbs) Download - ESEF file - Click here (zip, 12 mbs) (https://www.auss.no/investor/results-webcast/2025/annual-report-2025/)
+- Austevoll Seafood ASA Investor Relations — Annual Reports ... : Austevoll Seafood ASA investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/austevoll-seafood-asa/)
+- Austevoll Seafood ASA: Financial Data Forecasts Estimates and ... : Nov 10, 2026 · Austevoll Seafood ASA: Forcasts, revenue, earnings, analysts expectations, ratios for Austevoll Seafood ASA Stock  AUSS  NO0010073489 (https://www.marketscreener.com/quote/stock/AUSTEVOLL-SEAFOOD-ASA-1413089/finances/)
+- Austevoll Seafood ASA (OSL:AUSS) Filings & Investor Relations ... : Filings and investor relations documents for Austevoll Seafood ASA, including annual reports, quarterly reports, earnings releases and slides. (https://stockanalysis.com/filings/OSL:AUSS/)

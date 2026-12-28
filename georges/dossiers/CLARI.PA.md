@@ -1,6 +1,6 @@
 # Clariane SE (CLARI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 70,685
 - Devise : EUR
-- Capitalisation : 1,642,804,096
-- PER (12 mois) : 153.26668
-- PER (prévu) : 19.576788
-- Cours / valeur comptable : 0.45358586
+- Capitalisation : 1,652,093,568
+- PER (12 mois) : 154.13335
+- PER (prévu) : 19.687487
+- Cours / valeur comptable : 0.45615074
 - Marge nette : 0.2%
 - Marge opérationnelle : 9.4%
 - ROE : 0.7%
@@ -73,8 +73,14 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Clariane SE (CLARI) Comparaison des Concurrents Déclarés ... : Clariane SE (CLARI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/clariane-CLARI/concurrents)
+- Clariane SE : Comparaison sectorielle par Notation ... : Sep 30, 2026 · Principaux concurrents ... Prestataires et services de santé - Autres Bourse Actions Action CLARI (https://www.zonebourse.com/cours/action/CLARIANE-SE-37408/secteur-notations/)
+- Clariane : secteur d’activité, comparables et performances ...Clariane SE : Comparaison Sectorielle (Prestataires et ... : Clariane et son secteur Prestataires santé : comparaison avec 33 sociétés comparables, performances depuis le 1er janvier, PER, capitalisations et market map. Sep 8, 2026 · Principaux concurrents ... Prestataires et services de santé - Autres Bourse  (https://www.abcbourse.com/marches/secteur/CLARIp)
+- Clariane SE : Comparaison Sectorielle (Prestataires et ... : Sep 8, 2026 · Principaux concurrents ... Prestataires et services de santé - Autres Bourse Actions Action CLARI (https://www.zonebourse.com/cours/action/CLARIANE-SE-111964897/secteur-revisions/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Résultats - Clariane : Retrouvez les dernières publications des résultats du Groupe Clariane : communiqués de presse, rapports, présentations, webcast, transcripts... (https://www.clariane.com/espace-investisseurs/resultats)
+- Comptes et résultats Clariane : chiffre d'affaires, résultat ... : 5 days ago · Retrouvez les comptes consolidés IFRS de Clariane : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/clariane-FR0010386334-comptes.html)
+- Résultats 2025 - clariane.com : Le chiffre d'affaires en Allemagne est en amélioration de +8,0% en base organique en 2025, soutenu par la progression régulière du volume d'activité et par la poursuite du rattrapage tarifaire. (https://www.clariane.com/sites/default/files/2026-02/CP_Clariane_Résultats+FY+2025.pdf)
+- Société CLARIANE : Chiffre d'affaires, statuts, extrait d ... : PARIS (ci-après la « Société ») (Exercice social du 1 er janvier 202 5 au 31 décembre 20 2 5 ) Les comptes annuels et consolidés de la Société au 31 décembre 20 2 5 , accompagnés des rapports des Commissaires aux comptes, inclus dans le Document d’ e (https://www.pappers.fr/entreprise/clariane-447800475)

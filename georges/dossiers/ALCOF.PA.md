@@ -1,6 +1,6 @@
 # Cofidur S.A. (ALCOF.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -66,11 +66,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Action Cofidur - Guide bourse complet : …le même secteur d'activté sont : Actia group, Adeunis, Agfa-gevaert, Alpha mos, Arcure, Ask, Balyo, Cedip infrared systems, Cogelec, Cst france… 
+- Action Cofidur (ALCOF) → analyse boursière, avis, ratios et dividendes  Les Investisseurs Heureux : Face à des concurrents nationaux plus imposants comme Lacroix ou Éolane, le groupe souffre d’un déficit d’effet d’échelle. 
+- Cofidur - Marque - Cours - Action - Bourse : Son code de société cotée dit ISIN est FR0013257409. Cofidur fait partie du secteur d’activité Matériel Hardware. 
+- Cofidur défend l’électronique française : October 17, 2025 - Seico fournit tous les domaines clés de Cofidur tels que l’électronique industrielle, la défense, la sécurité, l’énergie… 
 
 ## Recherche web : résultats et perspectives
 
-- Cofidur : comptes, chiffre d'affaires, résultat net et bilan : June 8, 2026 - Le chiffre d'affaires progresse de 5,1 %, à 84 M€ contre 80 M€ sur l'exercice précédent. Le résultat net s'établit à 1 M€ (-35,0 % vs 2024). 
-- Société Actions Cofidur - ALCOF FR0013257409 - Investir : 83 593 · Profil société de l’action Cofidur SA - ALCOF - FR0013257409 - Consultez toutes les informations sur la société : les dirigeants, le chiffre d’affaires, les communiqués financiers, l’agenda, les… 
-- Cofidur (FR0013257409) : cours, analyse, consensus des analystes et données financières : July 20, 2026 - Chiffre d'affaires IFRS; Annuels 2025: 83,6 M€ 
-- Cofidur : Communiqué sur le chiffre d’affaires 2025  Zonebourse : February 3, 2026 - Laval le 3 février 2026 Le Chiffre d'Affaires du Groupe Cofidur au titre de l'exercice 2025 s'élève à 83,8 M€ soit une… 
+- Comptes et résultats Cofidur : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Cofidur : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/cofidur-FR0013257409-comptes.html)
+- Cofidur SA 2026 filings — annual reports & disclosures : All 22 regulatory filings released by Cofidur SA in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cofidur-sa/2026/)
+- Chiffre d'affaires et résultat Cofidur, comptes détaillés ... : Consultez les comptes détaillés de la société Cofidur. Retrouvez le chiffre d'affaires et les résultats trimestriels, les tableaux de bilan et de compte de résultat. (https://www.boursier.com/actions/societe/comptes-detailles/cofidur-FR0013257409,FR.html)
+- Cofidur SA -Annual Report 2025 - financialfilings.com : Apr 10, 2026 · Cette année 2025 marque la fin de notre premier plan initié en 2021 et se solde par une 5ème année consécutive de croissance avec un chiffre d'affaires à 83,6 M€. (https://financialfilings.com/filings/cofidur-sa/annual-report/2026/34552102/)

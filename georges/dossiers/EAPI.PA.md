@@ -1,6 +1,6 @@
 # Euroapi S.A. (EAPI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 3,000
 - Devise : EUR
-- Capitalisation : 81,103,816
-- PER (prévu) : -3.549331
-- Cours / valeur comptable : 0.17330067
+- Capitalisation : 80,530,648
+- PER (prévu) : -3.5242476
+- Cours / valeur comptable : 0.17207593
 - Marge nette : -40.8%
 - Marge opérationnelle : -2.5%
 - ROE : -40.0%
@@ -72,11 +72,8 @@ Prochaine publication de résultats : 2027-03-03
 - Euroapi SA (EAPI) Comparaison des Concurrents Déclarés ... : Euroapi SA (EAPI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/euroapi-EAPI/concurrents)
 - Euroapi SA (940) Comparaison des Concurrents Déclarés ... : Euroapi SA (940) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/TG/940/concurrents)
 - Top EUROAPI Competitors and Alternatives  Craft.co : EUROAPI's main competitors include GSK, Shanghai Medicilon, Hubei Guangji Pharmaceutical and Wuhan Xianlu Pharmaceutical Technology. Compare EUROAPI to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/euroapi/competitors)
-- Euroapi : secteur d’activité, comparables et performances ...EUROAPI Cours Action EAPI, Cotation Bourse Euronext Paris . : Euroapi et son secteur d’activité en bourse Cours Graphique News Analyse et conseil Société Calendrier Historiques Secteur Forum Euroapi fait partie du secteur Produits pharmaceutiques et biotechnologies, qui regroupe 63 sociétés cotées suivies par A (https://www.abcbourse.com/marches/secteur/EAPIp)
+- Euroapi : secteur d’activité, comparables et performances ...EUROAPI Cours Action EAPI, Cotation Bourse Euronext Paris . : Vous pouvez changer la période de calcul et cliquer sur les zones pour voir les fiches de chaque valeur. Vous avez aussi à votre disposition le module sectoriel qui vous permet de faire des recherches sur toutes les valeurs du marché en fonction de l (https://www.abcbourse.com/marches/secteur/EAPIp)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - EUROAPI : EUROAPI publie ses résultats annuels 2025 mardi 3 mars 2026. David Seignolle, Directeur général, et Olivier Falut, Directeur financier, animent un webcast audio le mercredi 4 mars à 8h30 (heure de Paris). (https://www.euroapi.com/fr/investisseurs/publications-et-evenements/resultats-financiers)
-- Comptes et résultats EuroAPI : chiffre d'affaires, résultat ... : 2 days ago · Retrouvez les comptes consolidés IFRS d'EuroAPI : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/euroapi-FR0014008VX5-comptes.html)
-- EUROAPI_CommuniquÃ© de presse_20260303 : Chiffre d’affaires 2025 Le chiffre d’affaires d’EUROAPI a atteint 848,2 millions d’euros en 2025 en baisse de (7,0)% sur 2024. Sur une base comparable (à taux de change constants et en excluant l’impact de périmètre de Haverhill)6, le chiffre d’affai (https://www.euroapi.com/sites/default/files/2026-03/euroapi_communique-de-presse_-resultats-annuels-2025.pdf)
-- Société EUROAPI (890974413) : Chiffre d'affaires, statuts ... : May 6, 2022 · Projet de r é solutions Parti ordinaire : Première résolution ( Approbation des comptes sociaux au titre de l’exercice clos le 31 décembre 2025 ) - L’assemblée générale, statuant aux conditions de quorum et de majorité requises pour les (https://www.pappers.fr/entreprise/euroapi-890974413)
+- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)

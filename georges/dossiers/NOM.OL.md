@@ -1,6 +1,6 @@
 # Nordic Mining ASA (NOM.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 101
 - Devise : NOK
-- Capitalisation : 29,080,682
-- PER (prévu) : 0.16607143
-- Cours / valeur comptable : 0.036568105
+- Capitalisation : 26,516,578
+- PER (prévu) : 0.15142857
+- Cours / valeur comptable : 0.033343818
 - Marge nette : 0.0%
 - Marge opérationnelle : -9099.0%
 - ROE : -70.5%
@@ -77,9 +77,9 @@ Prochaine publication de résultats : 2027-01-04
 ## Recherche web : secteur et parts de marché
 
 - Nordic Mining - Wikipedia : Nordic Mining ASA is an Anglo - Norwegian 1 mining company based in Norway. Focussing on exploration and production of industrial minerals and metals, the company is primarily involved in rutile, quartz, and lithium. (https://en.wikipedia.org/wiki/Nordic_Mining)
-- Nordic Mining ASA (0GYZ) Analyse des actions : Secteur ... : Analysez et comparez les actions Nordic Mining ASA (0GYZ) 💵 avec les concurrents du secteur et de l'industrie en fonction des ratios financiers. Analyse de données visuelles et évaluation de l’industrie. (https://finrange.com/fr/company/LSE/0GYZ/industry-analysis)
-- Home - Nordic Mining : The realization of the Engebø project will establish Nordic Mining as a long term, climate friendly supplier of natural rutile and almandine garnet. The wholly owned subsidiary Nordic Titanium is evaluating a future scenario for production of Ti spon (https://nordicmining.com/)
-- Nordic Mining ASA: Shareholders Board Members Managers and ... : May 22, 2017 · The Company is operational mainly in the Nordic region, through a number of subsidiaries, which include Keliber Oy, Nordic Mining America, Inc., Gudvangen Stein AS and Nordic Rutile AS. (https://www.marketscreener.com/quote/stock/NORDIC-MINING-ASA-1413215/company/)
+- Nordic Mining ASA Company Profile  OSLO, OSLO  Competitors ...Nordic Mining ASA : Performances sectorielles - Pierres .. : Find company research, competitor information, contact details & financial data for Nordic Mining ASA of OSLO, OSLO. Get the latest business insights from Dun & Bradstreet. Comparaison sectorielle Nordic Mining ASA Pierres minérales rares (Matériaux  (https://www.dnb.com/business-directory/company-profiles.nordic_mining_asa.897fa7e1008cb4fc7cb62488f9c7d325.html)
+- Nordic Mining ASA : Performances sectorielles - Pierres ... : Comparaison sectorielle Nordic Mining ASA Pierres minérales rares (Matériaux de base) - Performances sectorielles NOMO:STO (https://www.zonebourse.com/cours/action/NORDIC-MINING-ASA-61747338/secteur/)
+- Action Nordic Mining ASA  Cours NOM Bourse Oslo Bors ... : Feb 28, 2024 · La société opère principalement dans la région nordique, par l’intermédiaire d’un certain nombre de filiales, parmi lesquelles figurent Keliber Oy, Nordic Mining America, Inc., Gudvangen Stein... (https://www.zonebourse.com/cours/action/NORDIC-MINING-ASA-1413215/)
 
 ## Recherche web : résultats et perspectives
 

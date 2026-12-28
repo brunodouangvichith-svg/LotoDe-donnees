@@ -1,6 +1,6 @@
 # Nexity SA (NXI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 3,113
 - Devise : EUR
-- Capitalisation : 279,673,248
-- PER (prévu) : 126.25001
-- Cours / valeur comptable : 0.17791088
+- Capitalisation : 270,258,496
+- PER (prévu) : 162.66667
+- Cours / valeur comptable : 0.17192179
 - Marge nette : -6.8%
 - Marge opérationnelle : 1.0%
 - ROE : -10.0%
@@ -68,10 +68,10 @@ Prochaine publication de résultats : 2027-02-24
 
 ## Recherche web : secteur et parts de marché
 
-- Nexity — Wikipédia : Fin 2011, la société LFP Nexity Services Immobiliers est créée en partenariat avec La Française AM 15 pour regrouper ses activités de services immobiliers aux entreprises. LFP Nexity Services Immobiliers est alors détenue à 75 % par Nexity 16. (https://fr.wikipedia.org/wiki/Nexity)
 - Nexity SA (NXI) Comparaison des Concurrents Déclarés ... : Nexity SA (NXI) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/nexity-NXI/concurrents)
-- Nexity SA (NXI) Publicly Disclosed Competitors Comparison  ADVFN : Nexity SA (NXI) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/NXI/competitors)
-- Classement des promoteurs : Nexity, Altarea et Bouygues ... : Les trois leaders nationaux cèdent néanmoins des parts du gâteau, lequel rétrécit au profit d’un groupe de poursuivants aux profils différents. (https://www.lemoniteur.fr/immobilier/classement-des-promoteurs-nexity-altarea-et-bouygues-immobilier-restent-en-tete-dun-marche-decroissant.GPTO3YJ5SRIZVESKIV2W6TUYS4.html)
+- Qui sont les concurrents de Nexity - Synonyme du mot : Comme en 2015, 2016, 2017, 2018, 2019 et 2020, Nexity accède à la plus haute marche du podium du classement général des promoteurs immobiliers. Le groupe devance Altarea et Vinci Immobilier qui complètent le podium. Kaufman & Broad arrive en 4e place (https://www.synonyme-du-mot.com/les-articles/qui-sont-les-concurrents-de-nexity)
+- Aperçu financier de Nexity (NXI.PA) - CompaniesMarketCap.com : Nexity SA est un promoteur immobilier français basé à Saint-Ouen-sur-Seine. Il construit et vend des logements neufs aux particuliers, aux investisseurs et aux bailleurs sociaux. Il mène aussi des projets de renouvellement urbain et développe de l'im (https://companiesmarketcap.com/fr/nexity-sa/apercu/)
+- Classement des promoteurs : Nexity, Altarea et Bouygues ... : En perte de vitesse pour la quatrième année consécutive, Bouygues Immobilier voit les concurrents se rapprocher. (https://www.lemoniteur.fr/immobilier/classement-des-promoteurs-nexity-altarea-et-bouygues-immobilier-restent-en-tete-dun-marche-decroissant.GPTO3YJ5SRIZVESKIV2W6TUYS4.html)
 
 ## Recherche web : résultats et perspectives
 

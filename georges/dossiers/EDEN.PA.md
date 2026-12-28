@@ -1,6 +1,6 @@
 # Edenred SE (EDEN.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 12,102
 - Devise : EUR
-- Capitalisation : 5,845,520,384
-- PER (12 mois) : 12.383495
-- PER (prévu) : 10.7919
-- Cours / valeur comptable : -5.9896693
+- Capitalisation : 5,854,685,696
+- PER (12 mois) : 12.402912
+- PER (prévu) : 10.808821
+- Cours / valeur comptable : -5.999061
 - Marge nette : 18.2%
 - Marge opérationnelle : 29.6%
 - Liquidité générale : 0.836
@@ -71,11 +71,14 @@ Prochaine publication de résultats : 2027-03-02
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Analyse & Aperçu des parts de marché de Edenred  Similarweb : Voir les performances de Edenred en décembre 2025, analyser l'état des actions et la situation financière de Edenred, découvrir les principaux concurrents de Edenred, son empreinte numérique et bien plus encore - Cliquez ici. (https://www.similarweb.com/fr/company/edenred.com.uy/)
+- Top Edenred Competitors & Lookalikes : Discover Edenred's top competitors in 2026: Sodexo Benefits and Rewards Services, Edenred France, Edenred UAE. Get real-time competitive intelligence and market analysis. (https://markets.apistemic.com/companies/edenred-ldnk8)
+- Edenred SE (EDEN) Comparaison des Concurrents Déclarés ... : Edenred SE (EDEN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/edenred-EDEN/concurrents)
+- Edenred Competitors - Comparably : Edenred competitors include PayPal, EVO Payments International, BNP Paribas, Sodexo and FleetCor Technologies. Edenred ranks 1st in Overall Culture Score on Comparably vs its competitors. (https://www.comparably.com/companies/edenred/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats financiers - Edenred : Oct 21, 2026 · Accueil Résultats financiers Résultats financiers Retrouvez par année, les communiqués de presse, les présentations, les comptes consolidés et les audio/ webcasts. 21 octobre 2026 : Chiffre d’affaires du 3ème trimestre 2026 2026 2025 2 (https://www.edenred.com/fr/investisseurs-actionnaires/resultats-financiers)
-- Résultats annuels 2025  Edenred : Dec 16, 2026 · Bertrand Dumazy, Président-directeur général d'Edenred, a déclaré : « Nous avons atteint l'ensemble de nos objectifs opérationnels et financiers en 2025 et enregistré à nouveau des résultats record. Je tiens à remercier les 12 000 coll (https://media.edenred.com/resultats-annuels-2025/)
+- Résultats annuels 2025  Edenred : Dec 16, 2026 · Chiffre d'affaires opérationnel de 2 732 millions d'euros, en progression de 6,2% en données comparables et 4,7% en données publiées malgré l'impact du changement (https://media.edenred.com/resultats-annuels-2025/)
+- Résultats financiers  Edenred : Dec 16, 2026 · En 2025, grâce à sa plateforme technologique unique, Edenred a généré un volume d'affaires de 49 milliards d'euros principalement au travers d'applications mobiles, de plateformes en ligne et de cartes. (https://media.edenred.com/resultats-financiers/)
 - Chiffres et indicateurs clés - Edenred : L'essentiel pour découvrir Edenred. Mieux comprendre le volume d’émission du groupe, son modèle économique, son chiffre d’affaires. (https://www.edenred.com/fr/investisseurs-actionnaires/chiffres-et-indicateurs-cles)
-- Résultats semestriels 2026  Edenred : Dec 16, 2026 · La performance commerciale soutenue au deuxième trimestre au sein de son large portefeuille de solutions et de toutes ses zones géographiques permet à Edenred de générer une croissance intrinsèque de son chiffre d’affaires opérationnel (https://media.edenred.com/resultats-semestriels-2026/)
+- Comptes et résultats Edenred : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Edenred : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/edenred-FR0010908533-comptes.html)

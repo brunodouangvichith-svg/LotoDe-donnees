@@ -1,6 +1,6 @@
 # Trilogiq S.A. (ALTRI.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -68,11 +68,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 - Top Trilogiq Competitors and Alternatives  Craft.co : Trilogiq's main competitors include GAL, ICAM, Bag and Interlake Mecalux. Compare Trilogiq to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/trilogiq/competitors)
 - Concurrents de TRILOGIQ - Fourni-Labo : Concurrents potentiels de TRILOGIQ Découvrez les entreprises qui peuvent aussi proposer des prestations similaires à TRILOGIQ. Bien que cette liste soit la plus précise possible au vu des informations dont nous disposons, elle n'est pas exhaustive. (https://www.fourni-labo.fr/entreprise/trilogiq-500046779/concurrents)
 - Similar companies to TRILOGIQ  VentureRadar : Companies like TRILOGIQ. Similar companies and competitors including the VentureRadar Innovation and Growth scores, Company Information, Location and more. (https://www.ventureradar.com/similar/TRILOGIQ/c7e9bb9b-c270-4320-b020-dc40e3d91d17)
-- Concurrents de Tri-logic - FranceEnvironnement : Concurrents potentiels de Tri-logic Découvrez les entreprises qui peuvent aussi proposer des prestations de Collecte de papiers et de cartons, Presse à balles, similaires à Tri-logic. Bien que cette liste soit la plus précise possible au vu des infor (https://www.franceenvironnement.com/entreprise/tri-logic/concurrents)
+- Concurrents de Tri-logic - FranceEnvironnement : Concurrents de la société Tri-logic. Contactez-les directement ou demandez-leur un devis. (https://www.franceenvironnement.com/entreprise/tri-logic/concurrents)
 
 ## Recherche web : résultats et perspectives
 
+- Publications financières - Trilogiq : Sep 30, 2025 · 23/07/2024 TRILOGIQ - Rapport général des Commissaires aux Comptes sur les comptes sociaux au 31.03.2024 23/07/2024 TRILOGIQ - Rapport des Commissaires aux Comptes sur les comptes consolidés au 31.03.2024 01/07/2024 TRILOGIQ - Communiq (https://www.trilogiq.com/fr/financial)
 - Comptes et résultats Trilogiq : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS de Trilogiq : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2026. (https://www.ideal-investisseur.fr/actions/trilogiq-FR0010397901-comptes.html)
-- Publications financières - Trilogiq : Sep 30, 2025 · 25/07/2025 TRILOGIQ - Communique comptes consolidés annuels 31.03.2025.pdf 25/07/2025 TRILOGIQ - Rapport de gestion TRILOGIQ S.A. 31.03.2025 25/07/2025 TRILOGIQ - Rapport special des Commissaires aux Comptes sur les comptes sociaux 31. (https://www.trilogiq.com/fr/financial)
-- Société TRILOGIQ SA : Chiffre d'affaires, statuts, extrait d ... : Description : TRILOGIQ Société Anonyme au capital de 5 607 000 € Siège social : 5, rue Saint-Simon, Parc d'activité du Vert Galant - 95310 Saint-Ouen l'Aumône 387 452 576 RCS Pontoise Avis de réunion valant avis de convocation Mmes et Mrs les actionn (https://www.pappers.fr/entreprise/trilogiq-sa-387452576)
-- Trilogiq SA 2025 filings — annual reports & disclosures : All 4 regulatory filings released by Trilogiq SA in 2025: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/trilogiq-sa/2025/)
+- Société TRILOGIQ SA : Chiffre d'affaires, statuts, extrait d ... : TRILOGIQ SA à SAINT-OUEN-L'AUMONE (95310) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/trilogiq-sa-387452576)
+- COMPTES CONSOLIDES ANNUELS AU 31 MARS 2025 : L’exercice 2024-2025 se caractérise par une légère diminution du chiffre d’affaires consolidé de 4%, notamment du fait du ralentissement de l’activité en France (- 18%), en Belgique, en Turquie et en Slovaquie. (https://assets.trilogiq-store.com/assets/documents/financial/TRILOGIQ+-+Communique+comptes+consolidés+annuels+31.03.2025.pdf)

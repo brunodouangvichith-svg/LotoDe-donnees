@@ -1,6 +1,6 @@
 # Solocal Group S.A. (LOCAL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 2,248
 - Devise : EUR
-- Capitalisation : 133,061,496
-- PER (12 mois) : 5.4558825
-- PER (prévu) : 6.319519
-- Cours / valeur comptable : -154.58333
+- Capitalisation : 139,517,312
+- PER (12 mois) : 5.720588
+- PER (prévu) : 6.626127
+- Cours / valeur comptable : -162.08334
 - Marge nette : 7.9%
 - Marge opérationnelle : 10.8%
 - Liquidité générale : 0.612
@@ -64,10 +64,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Solocal — Wikipédia : Solocal (jusqu'en 2013 Pages Jaunes Groupe puis SoLocal Group) est une entreprise française spécialisée dans la publicité, la communication et le marketing numérique pour les entreprises locales. Solocal est cotée à la Bourse de Paris. L'entreprise,  (https://fr.wikipedia.org/wiki/Solocal)
-- Concurrents de solocalgroup.com - Top sites comme ... : Les 10 concurrents solocalgroup.com les plus visités Les 10 sites les plus performants comme solocalgroup.com en juillet 2023 sont classés par leur affinité avec solocalgroup.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauche (https://www.similarweb.com/fr/website/solocalgroup.com/competitors/)
+- Solocal — Wikipédia : Solocal (jusqu'en 2013 Pages Jaunes Groupe puis SoLocal Group) est une entreprise française spécialisée dans la publicité, la communication et le marketing numérique pour les entreprises locales. Solocal est cotée à la Bourse de Paris. (https://fr.wikipedia.org/wiki/Solocal)
+- Concurrents de solocalgroup.com - Top sites comme ... : Les 10 sites les plus performants comme solocalgroup.com en juillet 2023 sont classés par leur affinité avec solocalgroup.com en termes de trafic de mots-clés, de ciblage d'audience et de chevauchement de marché (https://www.similarweb.com/fr/website/solocalgroup.com/competitors/)
+- Solocal Group Peers & Key Competitors - GlobalData : Discover information and data insights on Solocal Group's key competitors and market peers. Solocal Group peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/solocal-group/competitors/)
 - Les marques concurrente de SOLOCAL GROUP : La marque SOLOCAL GROUP, fondée en 2013 (France), a 26 marques sœurs et 842 marques concurrentes. La marque SOLOCAL GROUP est détenue par SOLOCAL GROUP, société cotée à Paris. L'ISIN, code boursier de la société, est FR00140006O9. SOLOCAL GROUP appar (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-solocal-group-21202135800-fr00140006o9/marques-concurrentes/)
-- Solocal Group Peers & Key Competitors - GlobalData : Solocal Group peers and key competitor information including headquarters, annual revenue and number of employees. (https://www.globaldata.com/company-profile/solocal-group/competitors/)
 
 ## Recherche web : résultats et perspectives
 

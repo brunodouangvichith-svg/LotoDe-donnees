@@ -1,6 +1,6 @@
 # Moulinvest S.A. (ALMOU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 238
 - Devise : EUR
-- Capitalisation : 65,355,488
-- PER (12 mois) : 10.964467
-- PER (prévu) : 9.152543
-- Cours / valeur comptable : 0.8451365
+- Capitalisation : 62,027,200
+- PER (12 mois) : 10.406092
+- PER (prévu) : 8.686441
+- Cours / valeur comptable : 0.8020972
 - Marge nette : 6.0%
 - Marge opérationnelle : 8.2%
 - ROE : 8.1%
@@ -67,14 +67,14 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- Moulinvest - Imaginons ensemble un avenir durable : Imaginons ensemble un avenir durable Acteur industriel de premier plan de la filière bois française, Moulinvest propose à ses partenaires une gamme étendue de produits et de prestations à forte valeur ajoutée. (https://www.moulinvest.com/)
-- Action Moulinvest  Cours ALMOU Bourse Euronext Paris ...Moulinvest: Actionnaires Dirigeants et Profil Société  ALMOU ... : 2 days ago · Moulinvest: Cours de bourse, graphiques, cotations, conseils boursiers, données financières, analyses et actualités en temps réel Action Moulinvest  ALMOU  FR0011033083  Euronext Paris 3 days ago · Moulinvest: Présentation de la société  (https://www.zonebourse.com/cours/action/MOULINVEST-7784151/)
-- Moulinvest: Actionnaires Dirigeants et Profil Société  ALMOU ... : 3 days ago · Moulinvest: Présentation de la société Moulinvest, actionnaires, dirigeants, description métier, rating financiers, communiqués officiels, coordonnées et codes ... (https://www.zonebourse.com/cours/action/MOULINVEST-7784151/societe/)
-- Société MOULINVEST : Chiffre d'affaires, statuts, extrait d ... : MOULINVEST à DUNIERES (43220) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET (https://www.pappers.fr/entreprise/moulinvest-433122637)
+- Rapport annuel MOULINVEST 2026 : La stratégie volontaire de conquête de parts de marché à l’International reste trop progressive dans un environnement mondial toujours très compétitif. Les fortes tensions diplomatiques entre la France et l’Algérie expliquent en partie la baisse de c (https://www.moulinvest.com/wp-content/uploads/2026/12/20261208-Rapport-annuel-MOULINVEST-2026.pdf)
+- Our Companies - Moulinvest : The Moulinvest Group is committed to providing innovative and sustainable wood solutions while enhancing local natural resources. Explore our complete range of products and services by visiting our websites. Discover how we can meet your needs for qu (https://www.moulinvest.com/en/our-companies/)
+- Moulinvest : Segments d'activités et Répartition géographique ... : Comprendre l'activité et la répartition du chiffre d'affaires de Moulinvest (ALMOU). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/MOULINVEST-7784151/finances-segments/)
+- Moulinvest : chiffre d'affaires de 99,8 M€ (+4,9 %), porté ... : Nov 25, 2026 · Le groupe attribue ce repli en partie aux tensions diplomatiques entre la France et l'Algérie, et juge sa stratégie de conquête de parts de marché à l'international « trop progressive » dans un environnement mondial compétitif. (https://www.ideal-investisseur.fr/actions-b/moulinvest-chiffre-daffaires-de-998-m-49-porte-par-le-bois-construction/30115.html)
 
 ## Recherche web : résultats et perspectives
 
-- CP Rés annuels conso MOULINVEST 2026 (20261207) : Proposition de versement d'un dividende de 0,45 € par action MOULINVEST, Groupe industriel familial spécialisé dans l’éco-construction, le bois énergie et l’imprégnation du bois annonce la publication de ses résultats annuels consolidés (période du 1 (https://www.moulinvest.com/wp-content/uploads/2026/12/20261208-CP-Resultats-annuels-consolides-MOULINVEST-2026.pdf)
-- Comptes et résultats Moulinvest : chiffre d'affaires ... : 2 days ago · Retrouvez les comptes consolidés IFRS de Moulinvest : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/moulinvest-FR0011033083-comptes.html)
-- Moulinvest 2026 filings — annual reports & disclosures : Aug 31, 2026 · All 47 regulatory filings released by Moulinvest in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/moulinvest/2026/)
-- MOULINVEST : résultats annuels 2025-2026, chiffre d'affaires ... : Dec 8, 2026 · MOULINVEST a annoncé le 8 décembre 2026 ses résultats annuels 2025-2026, pour la période du 1er septembre 2025 au 31 août 2026. Le chiffre d'affaires consolidé atteint 99,8 millions d'euros et le résultat net part du groupe ressort à 5, (https://www.infinance.fr/actualites/actualites-moulinvest/actualite-moulinvest-resultats-annuels-2025-2026-chiffre-d-affaires-a-99-8-me-et-dividende-de-0-45-e-33544.htm)
+- Moulinvest : résultats annuels en nette amélioration : December 9, 2025 - Le chiffre d'affaires du groupe familial spécialisé dans l'éco-construction, le bois énergie et l'imprégnation du bois avait atteint 95… 
+- Moulinvest : le chiffre d'affaires progresse de près de 5% : November 24, 2026 - (Boursier.com) — Le groupe familial Moulinvest publie un chiffre d'affaires consolidé et audité annuel 2025-2026 (période du 1er septembre… 
+- MOULINVEST (EPA:ALMOU)  Résultats annuels 2024-2025 : December 9, 2025 - Le chiffre d’affaires consolidé du Groupe s’établit à 95 millions d’euros au titre de l’exercice 2024/2025 contre 91 millions d’euros sur… 
+- Moulinvest relève ses résultats 2025-2026 et propose un dividende de 0,45 euro : Sur l’exercice 2025/2026, le chiffre d’affaires consolidé s’établit à 99,8 millions d’euros, contre 95,2 millions d’euros un an plus tôt, soit une hausse de 4,9%. 

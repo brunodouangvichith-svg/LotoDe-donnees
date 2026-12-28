@@ -1,6 +1,6 @@
 # Caisse Regionale de Credit Agricole Mutuel Toulouse 31 (CAT31.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,171
 - Devise : EUR
-- Capitalisation : 125,428,360
-- PER (12 mois) : 6.1022367
-- Cours / valeur comptable : 0.18786491
+- Capitalisation : 126,610,416
+- PER (12 mois) : 6.1597447
+- Cours / valeur comptable : 0.18963537
 - Marge nette : 29.3%
 - Marge opérationnelle : 34.7%
 - ROE : 3.7%
@@ -50,16 +50,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Caisse Regionale de Credit Agricole Mutuel Toulouse 31 ... : The report includes financial and SWOT information, industry analysis, opinions, estimates, Caisse Regionale de Credit Agricole Mutuel Toulouse 31 annual and quarterly forecasts made by stock market experts. (https://www.researchandmarkets.com/reports/4098528/caisse-regionale-de-credit-agricole-mutuel)
+- Caisse regionale de credit agricole mutuel Toulouse 31 (CAT31 ... : 4 days ago · Caisse regionale de credit agricole mutuel Toulouse 31 (CAT31) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://uk.advfn.com/stock-market/EURONEXT/CAT31/peers-comparison)
+- Caisse regionale de credit agricole mutuel Toulouse 31 (CAT31) : Caisse regionale de credit agricole mutuel Toulouse 31 (CAT31) key stats comparison - compare peers by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. (https://www.advfn.com/stock-market/EURONEXT/CAT31/peers-comparison)
+- Caisse Regionale de Credit Agricole Mutuel Toulouse 31 : See the industry peers and competitors for Caisse Regionale de Credit Agricole Mutuel Toulouse 31 (CAT31). Compare market share and financial performance based on 500+ financial metrics. (https://fiscal.ai/company/ENXTPA-CAT31/industry/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Caisse Regionale de Credit Agricole Mutuel Toulouse 31 ... : Jun 29, 2026 · Discover the latest data for Caisse Regionale de Credit Agricole Mutuel Toulouse 31 financials. From earnings and revenue to ROE, net margins, growth rates and more. (https://simplywall.st/stocks/fr/banks/epa-cat31/caisse-regionale-de-credit-agricole-mutuel-toulouse-31-shares/past)
+- Crédit Agricole Toulouse 31 : comptes, chiffre d'affaires ... : 14 hours ago · Retrouvez les comptes consolidés IFRS de Crédit Agricole Toulouse 31 : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/ca-toulouse-31-cci-FR0000045544-comptes.html)
+- Résultats entreprise CA TOULOUSE 31 CCI, chiffre d'affaires ... : Consultez les données financières de CA TOULOUSE 31 CCI CAT31 Euronext Paris : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années,... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPCAT31/)
+- Caisse Regionale de Credit Agricole Mutuel Toulouse 31 (EPA ... : 4 days ago · Financials overview for Caisse Regionale de Credit Agricole Mutuel Toulouse 31 (EPA:CAT31) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends. (https://stockanalysis.com/quote/epa/CAT31/financials/)

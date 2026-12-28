@@ -1,6 +1,6 @@
 # Infotel SA (INF.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -62,22 +62,22 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
 - Les marques concurrente de INFOTEL : La marque INFOTEL, fondée en 2000 (France), a 3 marques sœurs et 2355 marques concurrentes. INFOTEL appartient à INFOTEL, cotée à la bourse de Paris. L'ISIN, code boursier de la société, est FR0000071797. INFOTEL fait partie du secteur d’activité Log (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-infotel-20180170300-fr0000071797/marques-concurrentes/)
 - Infotel (INF) Comparaison des Concurrents Déclarés ... : Sep 18, 2026 · Infotel (INF) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/infotel-INF/concurrents)
-- Infotel (INF) Publicly Disclosed Competitors Comparison  ADVFN : Infotel (INF) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/EURONEXT/INF/competitors)
 - Compare Infotel SA (INF) vs. Competitors - TipRanks : Find Infotel SA Stock competitors. Compare other Stocks that are similar to INF in performance, different metrics, and ratios. (https://www.tipranks.com/stocks/fr:inf/similar-stocks)
+- Infotel : Comparaison Sectorielle (Services et conseil en ... : Comparaison sectorielle Infotel Services et conseil en informatique - Autres (Technologie) - Performances sectorielles INF:EPA (https://www.zonebourse.com/cours/action/INFOTEL-5167/secteur-consensus/)
 
 ## Recherche web : résultats et perspectives
 
-- Communiqués financiers - Infotel : Oct 29, 2025 · 10 mars 2010 : RÉSULTATS ANNUELS 2009 28 janvier 2010 : CHIFFRE D’AFFAIRES ANNUEL 2009 3 décembre 2009 : INFOTEL ANNONCE L’ACQUISITION DE LA SOCIÉTÉ ADDAX 21 octobre 2009 : CHIFFRE D’AFFAIRES DU 3E TRIMESTRE 2009 : +4,6 % 31 aout 2009  (https://infotel.com/communiques-financiers/)
-- Résultats annuels 2025 - Infotel : Mar 18, 2026 · Prochains rendez-vous : Publication du chiffre d’affaires T1 2026 : le 13 mai 2026, après Bourse Assemblée générale des actionnaires : le 27 mai 2026 à 14h30 À propos d’Infotel Infotel intervient dans la transformation des systèmes d’i (https://infotel.com/actualites/resultats-annuels-2025/)
+- Communiqués financiers - Infotel : Oct 29, 2025 · 28 juillet 2011 : CHIFFRE D’AFFAIRES DU 1ER SEMESTRE 2011 : + 12,5 % 30 juin 2011 : PERSPECTIVES 2011 : BONNE VISIBILITÉ ASSOCIÉE À DES VECTEURS D’AMÉLIORATION DE LA RENTABILITÉ (https://infotel.com/communiques-financiers/)
+- Résultats annuels 2025 - Infotel : Mar 18, 2026 · Infotel enregistre un chiffre d’affaires de 294,0 M€ en léger repli de -0,3 %, caractérisé par une activité Services quasi stable (-0,6 %) et une activité Logiciels en progression de +7,5 %. (https://infotel.com/actualites/resultats-annuels-2025/)
 - Comptes et résultats Infotel : chiffre d'affaires, résultat ... : Retrouvez les comptes consolidés IFRS d'Infotel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/infotel-FR0000071797-comptes.html)
-- INFOTEL SA : Infotel SA est tête d’un groupe d’intégration fiscale composé de la société Infotel Conseil. L’intégration fiscale a généré un produit d’impôt complémentaire de 27 176 € constatée dans les comptes d’Infotel SA. (https://infotelcorp.com/wp-content/uploads/2026/11/INFOTEL-2026-Rapport-CAC-comptes-annuels-AG-20260527.pdf)
+- INFOTEL SA : En exécution de la mission qui nous a été confiée par l'assemblée générale, nous avons effectué l’audit des comptes annuels de la société INFOTEL SA relatifs à l’exercice clos le 31 décembre 2025, tels qu’ils sont joints au présent rapport. (https://infotelcorp.com/wp-content/uploads/2026/11/INFOTEL-2026-Rapport-CAC-comptes-annuels-AG-20260527.pdf)

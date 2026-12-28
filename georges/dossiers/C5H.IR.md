@@ -1,6 +1,6 @@
 # Cairn Homes plc (C5H.IR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -72,8 +72,14 @@ Prochaine publication de résultats : 2027-03-03
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Cairn Homes (CRN) Competitors 2026  MarketBeat : 4 days ago · Cairn Homes's main competitors and comparable companies include Howden Joinery Group (HWDN), Barratt Redrow (BTRW), Persimmon (PSN), The Berkeley Group (BKG), and Redrow (RDW). (https://www.marketbeat.com/stocks/LON/CRN/competitors-and-alternatives/)
+- Cairn Homes plc: Industry and Sector Chart  CRN ... : 4 days ago · Cairn Homes plc: Industry and sector chart comparison Homebuilding & Construction Supplies Stock Cairn Homes plc  CRN  IE00BWY4ZF18  London S.E. (https://www.marketscreener.com/quote/stock/CAIRN-HOMES-PLC-22428998/graphics-sector/)
+- Cairn Homes Plc (CRN) Comparaison des Concurrents Déclarés ... : Sep 1, 2026 · Cairn Homes Plc (CRN) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/LSE/CRN/concurrents)
+- Cairn Homes plc (CRN) Competitive Analysis & Comparison ... : Nov 20, 2025 · Competition analysis of Cairn Homes plc (CRN). Compares it with key competitors on position, financials and growth. (https://koalagains.com/stocks/LSE/CRN/competition)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Cairn Homes Investor Relations: Share Price & Reports - Cairn ... : Track the Cairn Homes plc share price with email alerts. Our Investor Relations section keeps you informed of the latest news for investors with information for shareholders, annual reports, regulatory news, and more. (https://www.cairnhomes.com/investors)
+- Shareholder Centre: Investor Information & Resources - Cairn ... : Dec 17, 2026 · An important change took place on 1 January 2025 that impacts all shareholders holding Irish securities in public limited companies whose shares are traded on a UK or EU Market in certificated form, like Cairn Homes plc. (https://www.cairnhomes.com/investors/shareholder-centre/)
+- Cairn Homes Plc 2026 filings: annual reports & disclosures : All 497 regulatory filings released by Cairn Homes Plc in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/cairn-homes-plc/2026/)
+- Cairn Homes PLC, CRN:LSE profile - FT.com - Financial Times : 4 days ago · Cairn Homes PLC (CRN:LSE) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CRN:LSE)

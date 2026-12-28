@@ -1,6 +1,6 @@
 # Akzo Nobel N.V. (AKZA.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 29,900
 - Devise : EUR
-- Capitalisation : 11,476,943,872
-- PER (12 mois) : 17.667545
-- PER (prévu) : 15.850621
-- Cours / valeur comptable : 2.3649077
+- Capitalisation : 11,473,516,544
+- PER (12 mois) : 17.66227
+- PER (prévu) : 15.845887
+- Cours / valeur comptable : 2.3642015
 - Marge nette : 6.6%
 - Marge opérationnelle : 7.6%
 - ROE : 14.9%
@@ -78,8 +78,14 @@ Prochaine publication de résultats : 2027-02-03
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Top AkzoNobel Competitors and Alternatives  Craft.co : AkzoNobel's main competitors include DSM, Sherwin-Williams, BASF Group, LANXESS and PPG Industries. Compare AkzoNobel to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/akzo-nobel/competitors)
+- Akzo Nobel N.V. (AKZOY) Stock Competitors & Similar Stocks ...Akzo Nobel NV (AKZA) Publicly Disclosed Competitors ... -  : Akzo Nobel N.V. (AKZOY) key stats comparison: compare with other stocks by metrics: valuation, growth, profitability, momentum, EPS revisions, dividends, ratings. Akzo Nobel NV (AKZA) key stats comparison - compare competitors by market cap, revenue, (https://seekingalpha.com/symbol/AKZOY/peers/comparison)
+- Akzo Nobel NV (AKZA) Publicly Disclosed Competitors ... - ADVFN : Akzo Nobel NV (AKZA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/AKZA/competitors)
+- Akzo Nobel NV (QX) (AKZOY) Publicly Disclosed Competitors ... : Akzo Nobel NV (QX) (AKZOY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/AKZOY/competitors)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (No results found.)
+- Financial results archive - AkzoNobel : Financial results archive  AkzoNobel 2020-2024 2019-2010 2009-2000 1999-1990 1989-1980 1979-1969 (https://www.akzonobel.com/en/investors/results-center/financial-results-archive)
+- Comptes et résultats Akzo Nobel : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS d'Akzo Nobel : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/akzo-nobel-NL0013267909-comptes.html)
+- Résultats entreprise AKZO NOBEL, chiffre d'affaires (CA) et ... : Consultez les données financières de AKZO NOBEL AKZA Euronext Amsterdam : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat... (https://www.boursorama.com/cours/societe/chiffres-cles/1rAAKZA/)
+- Résultats entreprise AKZO NOBEL, chiffre d'affaires (CA) et ... : Consultez les données financières de AKZO NOBEL AKU1 XETRA : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1zAKU1/)

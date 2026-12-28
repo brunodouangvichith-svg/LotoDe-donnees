@@ -1,6 +1,6 @@
 # Mercialys SA (MERY.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 179
 - Devise : EUR
-- Capitalisation : 953,714,048
-- PER (12 mois) : 18.0
-- PER (prévu) : 7.8690033
-- Cours / valeur comptable : 0.61755145
+- Capitalisation : 957,432,256
+- PER (12 mois) : 18.070175
+- PER (prévu) : 8.214699
+- Cours / valeur comptable : 0.61995906
 - Marge nette : 11.4%
 - Marge opérationnelle : 45.7%
 - ROE : 2.2%
@@ -74,13 +74,13 @@ Prochaine publication de résultats : 2027-02-11
 ## Recherche web : secteur et parts de marché
 
 - Mercialys (MERY) Comparaison des Concurrents Déclarés ... : Mercialys (MERY) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/mercialys-MERY/concurrents)
-- Mercialys SA, MERY:PAR profile - FT.com - Financial Times : 4 days ago · Mercialys SA (MERY:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MERY:PAR)
-- Mercialys : société experte dans la gestion, la ... : Jun 30, 2026 · Mercialys est une société experte dans la gestion, la transformation et la valorisation des centres commerciaux. (https://www.mercialys.fr/)
-- Mercialys: Actionnaires Dirigeants et Profil Société  MERY ... : 2 days ago · Mercialys figure parmi les principales sociétés foncières françaises, spécialisée dans la détention, la gestion et la transformation d'espaces commerciaux en anticipation des tendances de ... (https://www.zonebourse.com/cours/action/MERCIALYS-5135/societe/)
+- Mercialys (MERY) Publicly Disclosed Competitors Comparison ... : Mercialys (MERY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/EURONEXT/MERY/competitors)
+- Mercialys SA, MERY:PAR profile - FT.com - Financial Times : 14 hours ago · Mercialys SA (MERY:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MERY:PAR)
+- Société MERCIALYS MERY Euronext Paris : Secteur d'activité ...Mercialys : chiffres clés et profil de la sociétéMercialys : 3 days ago · Mercialys figure parmi les principales sociétés foncières françaises, spécialisée dans la détention, la gestion et la transformation d'espaces commerciaux en anticipation des tendances de... Mercialys est une foncière cotée spécialisée d (https://www.boursorama.com/cours/societe/profil/1rPMERY/)
 
 ## Recherche web : résultats et perspectives
 
 - Annual financial reports  Mercialys : Mercialys' annual financial reports, available as PDF downloads. (https://www.mercialys.com/publication-1/regulated-information/annual-financial-reports)
-- Annual results presentations  Mercialys : Mercialys' annual results presentations, available as PDF downloads. (https://www.mercialys.com/publication-1/financial-presentations/annual-results)
 - Rapports financiers annuels - Mercialys : Retrouver les rapports financiers annuels téléchargeables en PDF. (https://www.mercialys.fr/publication/informations-reglementees/rapports-financiers-annuels)
-- Résultats annuels 2025  Mercialys : Feb 17, 2026 · Chiffre d’affaires des commerçants en progression de +2,6%, soit +280 pb au-dessus du panel national Croissance organique des revenus locatifs de +2,8% appuyée par une réversion en hausse de +2,2% Taux d’occupation financier courant hi (https://www.mercialys.fr/investisseurs/actualites-et-communiques/communiques-financiers/resultats-annuels-2025)
+- Annual results presentations  Mercialys : Mercialys' annual results presentations, available as PDF downloads. (https://www.mercialys.com/publication-1/financial-presentations/annual-results)
+- Présentations des résultats annuels  Mercialys : Les présentations des résultats annuels de Mercialys à télécharger au format PDF. (https://www.mercialys.fr/publication/presentations-financieres/resultats-annuels)

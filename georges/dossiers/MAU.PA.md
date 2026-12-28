@@ -1,6 +1,6 @@
 # Etablissements Maurel & Prom S.A. (MAU.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 808
 - Devise : EUR
-- Capitalisation : 1,287,836,416
-- PER (12 mois) : 3.0861244
-- PER (prévu) : 5.8252745
-- Cours / valeur comptable : 0.9054178
+- Capitalisation : 1,294,824,832
+- PER (12 mois) : 3.102871
+- PER (prévu) : 5.856885
+- Cours / valeur comptable : 0.910331
 - Marge nette : 74.8%
 - Marge opérationnelle : 30.3%
 - ROE : 35.3%
@@ -72,14 +72,11 @@ Prochaine publication de résultats : 2027-03-11
 
 ## Recherche web : secteur et parts de marché
 
-- Maurel & Prom - Wikipedia : Former building of Maurel et Prom, at Saint-Louis, Senegal Maurel & Prom is an oil company specialising in the production of hydrocarbons. It is listed on Euronext Paris and has its registered office in Paris. The Group generates most of its business (https://en.wikipedia.org/wiki/Maurel_&_Prom)
-- Etablissements Maurel ET Prom (PK) (EBLMY) Publicly Disclosed ... : 2 days ago · Etablissements Maurel ET Prom (PK) (EBLMY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://uk.advfn.com/stock-market/USOTC/EBLMY/competitors)
-- Etablissements Maurel ET Prom (PK) (EBLMY) - ADVFN : Etablissements Maurel ET Prom (PK) (EBLMY) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/USOTC/EBLMY/competitors)
-- Etablissements Maurel et Prom SA, MAU:PAR profile - FT.com : 2 days ago · Etablissements Maurel et Prom SA (MAU:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=MAU:PAR)
+- Etablissements Maurel et Prom SA, MAU:PAR profile - FT.com : 4 days ago · Etablissements Maurel et Prom SA (Maurel & Prom) is a France-based company engaged in the energy industry. The Company is an independent oil company specialized in the extraction and... (https://markets.ft.com/data/equities/tearsheet/profile?s=MAU:PAR)
+- Maurel Et Prom : chiffres clés, résultats et profil de la ... : Maurel & Prom est une société française d’exploration et de production d’hydrocarbures, cotée à Paris. Le groupe produit du pétrole au Gabon, en Angola et au Venezuela, ainsi que du gaz en Tanzanie et en Colombie. (https://www.abcbourse.com/analyses/chiffres/MAUp)
+- Maurel Et Prom : analyse, conseil boursier et avis des ... : 4 days ago · Cette matrice SWOT synthétise les principaux atouts, points de vigilance, opportunités et risques à prendre en compte pour Maurel Et Prom. Maurel Et Prom est-elle sous-évaluée par rapport à sa juste valeur, aux prévisions des analystes e (https://www.abcbourse.com/analyses/conseil/MAUp)
+- Etablissements Maurel et Prom SA (MAUP.PA)  Stock Price ...Action Etablissements Maurel et Prom (MAU) → analyse ...Résul : 5 hours ago · Oil and gas producers in Venezuela need to start addressing decades of neglect of the country's energy infrastructure to reach a crude output target of 1.5 million barrels per day by the end of ... 4 days ago · Analyse complète de l’act (https://www.reuters.com/markets/companies/MAUP.PA/)
 
 ## Recherche web : résultats et perspectives
 
-- Résultats - Maurel & Prom : Maurel & Prom est un opérateur pétrolier spécialisé dans l’exploration et la production d’hydrocarbures, coté sur Euronext et dont le siège social est à Paris. (https://www.maureletprom.fr/fr/investisseurs/resultats-presentations/resultats)
-- Annual Reports - Maurel & Prom : Maurel & Prom est un opérateur pétrolier spécialisé dans l’exploration et la production d’hydrocarbures, coté sur Euronext et dont le siège social est à Paris. (https://www.maureletprom.fr/en/investisseurs/rapports-annuels)
-- Résultats entreprise MAUREL & PROM, chiffre d'affaires (CA ... : Résultat net part du groupe dilué par action (En euros) Coefficient d'exploitation Ratio international de solvabilité Chiffres d'affaires ... Source Cofisem - Dernière mise à jour : 21/12 ... (https://www.boursorama.com/cours/societe/chiffres-cles/1rPMAU/)
-- Comptes et résultats Maurel et Prom : chiffre d'affaires ... : Retrouvez les comptes consolidés U.S. GAAP de Maurel et Prom : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/maurel-et-prom-FR0000051070-comptes.html)
+- recherche indisponible (error sending request for url (https://www.mojeek.com/search)

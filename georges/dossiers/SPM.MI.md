@@ -1,6 +1,6 @@
 # Saipem SpA (SPM.MI)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,16 +9,16 @@
 - Pays : Italy
 - Effectif : 30,000
 - Devise : EUR
-- PER (12 mois) : 41.338463
-- PER (prévu) : 17.056528
-- Cours / valeur comptable : 4.30609
+- PER (12 mois) : 41.69231
+- PER (prévu) : 17.202526
+- Cours / valeur comptable : 4.342949
 - Marge nette : 1.9%
 - Marge opérationnelle : 4.2%
 - ROE : 11.9%
 - Dette / capitaux propres (%) : 42.651
 - Rendement du dividende (%) : 3.16
 - Bêta : 1.57
-- Plus haut 52 sem. : 5.424
+- Plus haut 52 sem. : 5.426
 - Plus bas 52 sem. : 2.395
 
 ## Activité (Yahoo Finance)
@@ -71,11 +71,14 @@ Prochaine publication de résultats : 2027-03-09
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Top Saipem Competitors and Alternatives  Craft.co : Saipem's main competitors include Worley, Nabors, Cobra Group, McDermott International, Oceaneering International, Bechtel, John Wood Group, Vallourec and KBR. Compare Saipem to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/saipem/competitors)
+- Top Saipem Alternatives, Competitors - CB Insights : Saipem 's top competitors include McDermott, CB&I, and Champagne Energy Solutions. McDermott provides engineering and construction solutions to the energy industry. The company offers a method to harness and transform global energy resources, providi (https://www.cbinsights.com/company/saipem/alternatives-competitors)
+- Saipem Competitors and Alternatives - Owler : Saipem's top competitors include TechnipFMC, Petrofac and Allseas. See the full list of Saipem alternatives and competitive updates on Owler, the world’s largest community-based business insights platform. (https://www.owler.com/company/saipemspa/competitors)
+- Saipem Spa (SPEA) Publicly Disclosed Competitors Comparison ... : Saipem Spa (SPEA) key stats comparison - compare competitors by market cap, revenue, net income, gross margin, and more. (https://www.advfn.com/stock-market/TG/SPEA/competitors)
 
 ## Recherche web : résultats et perspectives
 
 - Financial reports for investors  Saipem : Nov 19, 2026 · All documents on Saipem's financial statements are available, useful for investors and easily accessible and consultable. (https://www.saipem.com/en/investors/financial-documentation)
 - Quarterly financials and reports  Saipem : Check the collection of Saipem financial results and presentations to institutional investors and financial analysts. Embark on our 2025 journey, a year of great challenges and remarkable achievements towards a sustainable future. Below is the calend (https://www.saipem.com/en/investors/quarterly-results)
-- Société SAIPEM S.A : Chiffre d'affaires, statuts, extrait d ...2024 Financial Annual Report  SaipemRésultats entreprise  : SAIPEM S.A à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET Dec 31, 2024 · - Relazione finanziaria annuale al 31.12.2024 in formato XHTML** XHTML -  (https://www.pappers.fr/entreprise/saipem-sa-302588462)
+- Société SAIPEM S.A : Chiffre d'affaires, statuts, extrait d ...Résultats entreprise SAIPEM, chiffre d'affaires (CA) et b : SAIPEM S.A à PUTEAUX (92800) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET Consultez les données financières de SAIPEM SPM MIL : compte de résultat, bilan, ratios  (https://www.pappers.fr/entreprise/saipem-sa-302588462)
 - Résultats entreprise SAIPEM, chiffre d'affaires (CA) et bilan ... : Consultez les données financières de SAIPEM SPM MIL : compte de résultat, bilan, ratios financiers, CA annuels et trimestriels des 5 dernières années, résultat net... sur Boursorama (https://www.boursorama.com/cours/societe/chiffres-cles/1gSPM/)

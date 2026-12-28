@@ -1,6 +1,6 @@
 # Bolloré SE (BOL.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -73,8 +73,11 @@ Prochaine publication de résultats : 2027-03-17
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Bolloré — Wikipédia : En 2024, il se désengage des secteurs du transport et de la logistique en cédant sa filiale Bolloré Transport & Logistics aux armateurs suisse et français MSC et CMA CGM 8, 9. Le groupe Bolloré organise ensuite la scission du conglomérat Vivendi, qu' (https://fr.wikipedia.org/wiki/Bolloré)
+- Bolloré - Wikipedia : Bolloré S.E. (French pronunciation: bɔlɔʁe) is a French conglomerate headquartered in Puteaux, on the western outskirts of Paris, France. Founded in 1822, the company was originally specialized in the fine paper and plastic film industry, its histori (https://en.wikipedia.org/wiki/Bolloré)
+- Activités et participations - Bolloré : Le Groupe Bolloré dont la stratégie est basée sur la diversification, sur l’innovation et sur le développement à l’international, occupe aujourd’hui des positions fortes dans chacune de ses activités rassemblées autour de trois pôles, la logistique p (https://www.bollore.com/fr/activites-et-participations-2/)
+- Les marques concurrente de Bolloré : Créée en 1822 (France), Bolloré possède 66 marques sœurs et 3053 marques concurrentes. La marque Bolloré est détenue par Bolloré, société cotée à Paris. Le code ISIN de Bolloré (numéro mondial de société cotée) est FR0000039299. Le secteur de Bolloré (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-bollore-20405590100-fr0000039299/marques-concurrentes/)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)

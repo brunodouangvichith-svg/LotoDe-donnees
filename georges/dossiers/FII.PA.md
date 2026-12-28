@@ -1,6 +1,6 @@
 # Lisi S.A. (FII.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : France
 - Effectif : 9,455
 - Devise : EUR
-- Capitalisation : 3,255,034,368
-- PER (12 mois) : 38.074863
-- PER (prévu) : 19.713598
-- Cours / valeur comptable : 2.8699262
+- Capitalisation : 3,236,747,776
+- PER (12 mois) : 37.860966
+- PER (prévu) : 19.602848
+- Cours / valeur comptable : 2.8538032
 - Marge nette : 8.9%
 - Marge opérationnelle : 9.8%
 - ROE : 8.7%
@@ -65,22 +65,22 @@ Prochaine publication de résultats : 2027-02-25
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards
+- 2026-12-27 · Simply Wall St. · Jungheinrich (XTRA:JUN3) Stock Still Trades At A Discount Following A 48% Five Year Fall
+- 2026-12-26 · Simply Wall St. · AT And S (WBAG:ATS) Stock Looks Undervalued After Its 285% Run
 - 2026-12-24 · Zacks · How to Maximize Your Retirement Portfolio with These Top-Ranked Dividend Stocks
 - 2026-12-23 · Simply Wall St. · Lindt (SWX:LISN) Shares Slid Even Though Profit Rose
-- 2026-12-23 · Simply Wall St. · 3 Energy Storage Stocks for Investors Watching Supply Shock Risks
-- 2026-12-22 · GuruFocus.com · JPMorgan Unveils Top European Internet Stocks for 2027
-- 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 
 ## Recherche web : secteur et parts de marché
 
-- LISI S.A.: Actionnaires Dirigeants et Profil Société  FII ... : Jan 1, 2013 · Le CA par marché se répartit comme suit : - aéronautique (68,1% ; n° 2 mondial) : fixations de structure, outillages de pose, fixations moteur, etc. ; - automobile (31,9%) : fixations de moteurs,... (https://www.zonebourse.com/cours/action/LISI-S-A-5044/societe/)
 - Top LISI Group Competitors and Alternatives  Craft.co : LISI Group's main competitors include TransDigm Group, Wuerth Group, POSCO and voestalpine. Compare LISI Group to its competitors by revenue, employee growth and other metrics at Craft. (https://craft.co/lisi/competitors)
+- LISI S.A.: Actionnaires Dirigeants et Profil Société  FII ... : Jan 1, 2013 · Le CA par marché se répartit comme suit : - aéronautique (68,1% ; n° 2 mondial) : fixations de structure, outillages de pose, fixations moteur, etc. ; - automobile (31,9%) : fixations de moteurs,... (https://www.zonebourse.com/cours/action/LISI-S-A-5044/societe/)
+- Action LISI S.A.  Cours FII Bourse Euronext Paris - ZonebourseBourse - LISI GROUPLISI GROUP - Link Solutions for Industr : 4 days ago · La répartition géographique du CA est la suivante : France (33,8%), Allemagne (10,1%), Royaume-Uni (5%), Europe (12,7%), Amérique du Nord (28,6%), Chine (3,8%) et autres (6%). En octobre 2025, le... Dec 31, 2025 · Cette performance remar (https://www.zonebourse.com/cours/action/LISI-S-A-5044/)
 - Bourse - LISI GROUP : Dec 31, 2025 · Cette performance remarquable intervient dans un contexte boursier globalement favorable au secteur, porté par la reprise du trafic aérien mondial, la montée en puissance des programmes de défense européens et la dynamique observée dan (https://www.lisi-group.com/fr/bourse.html)
-- LISI GROUP - Link Solutions for Industry - Fasteners and ... : Oct 22, 2026 · LISI consolidated revenue on a like-for-like basis and at constant exchange rates continues to post double-digit growth: +10.3%, accelerating in the 3rd quarter to +12.1%. (https://www.lisi-group.com/en/index.html)
 
 ## Recherche web : résultats et perspectives
 
-- Chiffres clés - LISI GROUP : Groupe LISI - Composants et fixations pour l'assemblage dans les industries de l'aéronautique, de l'automobile et du médical. (https://www.lisi-group.com/fr/chiffres-cles.html)
 - Comptes et résultats Lisi : chiffre d'affaires, résultat net ... : Retrouvez les comptes consolidés IFRS de Lisi : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/lisi-FR0000050353-comptes.html)
 - RESULTATS ANNUELS 2025 - lisi-group.com : Groupe LISI : à taux de change et environnement macro-économique constants, le Groupe se donne pour objectif d’améliorer pour le quatrième exercice consécutif ses indicateurs financiers de référence dont le résultat opérationnel courant et dégager un (https://www.lisi-group.com/telechargement/fr/2026/presentation-resultats-analystes-2025.pdf)
+- Chiffres clés - LISI GROUP : Groupe LISI - Composants et fixations pour l'assemblage dans les industries de l'aéronautique, de l'automobile et du médical. (https://www.lisi-group.com/fr/chiffres-cles.html)
 - LISI GROUP Annual reports Archives - LISI - News LISI AUTOMOTIVE : Sep 19, 2022 · You can download here the 2016 annual report of LISI GROUP. (https://www.lisi-automotive.com/en/brochures_cat/lisi-group-anual-reports/)

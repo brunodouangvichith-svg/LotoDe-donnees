@@ -1,6 +1,6 @@
 # ABN AMRO Bank N.V. (ABN.AS)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,10 +9,10 @@
 - Pays : Netherlands
 - Effectif : 23,408
 - Devise : EUR
-- Capitalisation : 31,309,830,144
-- PER (12 mois) : 12.006249
-- PER (prévu) : 9.967389
-- Cours / valeur comptable : 1.1314309
+- Capitalisation : 31,391,326,208
+- PER (12 mois) : 12.0375
+- PER (prévu) : 9.993333
+- Cours / valeur comptable : 1.1343758
 - Marge nette : 29.8%
 - Marge opérationnelle : 41.3%
 - ROE : 10.4%
@@ -67,7 +67,7 @@ Prochaine publication de résultats : 2027-02-10
 
 ## Recherche web : résultats et perspectives
 
-- Données financières ABN AMRO Bank N.V. (ABN.AS) : Le chiffre d'affaires 2025 de la société ABN AMRO Bank N.V. est de 16.88 Mrd (EUR), en diminution de -13.43%. 
-- ABN AMRO Bank N.V.: Prévisions et Estimations des Analystes  AAVMY  Zonebourse Suisse : Période Fiscale : Décembre: Chiffre d'affaires ^ 1; 2021: 7 597; 2022: 7 841; 2023: 8 618; 2024: 8 861; 2025: 8 716; 2026: 9 641; 2027: 10… 
-- ABN AMRO Bank N.V. : Compte de Résultat publiés (10 ans) - Données financières AB2 Bourse Xetra  Zonebourse : Total Chiffre d'affaires · 5,61 Md · 7,64 Md · 7,8 Md · 8,78 Md · 8,88 Md 
-- ABN AMRO Bank N.V. Annual Report 2025 1 : March 10, 2026 - 2025 to 31 December 2025. It also describes the bank’s 
+- Financial Disclosures ABN AMRO - Financial reports and ... : Nov 11, 2026 · This page provides information about ABN AMRO and provides access to our financial reports and investor presentations. Download the latest financial results of ABN AMRO Bank here. (https://www.abnamro.com/nl/investor-relations/financiele-resultaten)
+- ABN AMRO : comptes, chiffre d'affaires, résultat net et bilan : Retrouvez les comptes consolidés IFRS d'ABN AMRO : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. Dernier exercice : 2025. (https://www.ideal-investisseur.fr/actions/abn-amro-bank-n-v-NL0011540547-comptes.html)
+- Your Annual Financial Summary - ABN AMRO : Your Annual Financial Summary provides you with a summary of all your bank transactions. Check if your latest summary is ready to download. (https://www.abnamro.nl/en/personal/payments/annual-financial-summary/index.html)
+- Société ABN AMRO BANK N.V. : Chiffre d'affaires, statuts ... : Nous avons estimé cette convention collective statistiquement : il se peut que la convention collective que ABN AMRO Bank N.V. applique soit différente. Produits pharmaceutiques, spéciaux ou non, objets pour pansements, désinfectants, produits vétéri (https://www.pappers.fr/entreprise/abn-amro-bank-nv-850479718)

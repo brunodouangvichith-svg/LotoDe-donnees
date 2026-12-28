@@ -1,6 +1,6 @@
 # Gévelot SA (ALGEV.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -62,15 +62,18 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Actualités récentes (Yahoo Finance)
 
+- 2026-12-27 · Simply Wall St. · Why Did Peab (OM:PEAB B) Climb After Its Latest Update?
 - 2026-12-25 · 99bitcoins · Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap
 - 2026-12-24 · CryptoProwl · Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App
 - 2026-12-22 · Simply Wall St. · 3 European Cybersecurity Stocks Linked To Rising Digital Sovereignty Spending
 - 2026-12-22 · Packaging Gateway · Metsä Group names Leena Craelius as CFO
-- 2026-12-18 · Financial Post · Canada’s CGI to buy France’s Aubay in $1.5-billion all-cash deal
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Gévelot S.A. : Comparaison sectorielle par Notation ... : Comparaison sectorielle Gévelot S.A. Machines et équipements industriels - Autres (Valeurs industrielles) - Performances sectorielles ALGEV:EPA (https://www.zonebourse.com/cours/action/GEVELOT-S-A-9293384/secteur-notations/)
+- Gévelot - Accueil : Le chiffre d’affaires consolidé du Groupe s’élève à 81,8 M€, en progression de 2,1 % par rapport au premier semestre 2025, soit 3,9 % à taux de change constants. Cette croissance, mesurée, recouvre des situations contrastées selon les zones géographi (https://www.gevelot-sa.fr/)
+- Gévelot SA - Rapports annuels - CompaniesMarketCap.com : Gévelot S.A. est une holding industrielle française basée à Levallois-Perret. Par sa filiale PCM, elle fabrique des pompes et des équipements de manutention des fluides. Ses clients appartiennent aux industries pétrolière et gazière, agroalimentaire, (https://companiesmarketcap.com/fr/gevelot-sa/rapports-annuels/)
+- Gévelot S.A.: Shareholders Board Members Managers and Company ... : Jul 6, 2010 · Gévelot S.A.: Company profile, business summary, shareholders, managers, financial ratings, industry, sector and market information  Euronext Paris: ALGEV ... (https://www.marketscreener.com/quote/stock/GEVELOT-S-A-9293384/company/)
 
 ## Recherche web : résultats et perspectives
 

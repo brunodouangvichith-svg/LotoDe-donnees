@@ -1,6 +1,6 @@
 # Tessenderlo Group NV (TESB.BR)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Belgium
 - Effectif : 6,945
 - Devise : EUR
-- Capitalisation : 920,289,920
-- PER (prévu) : 10.331126
-- Cours / valeur comptable : 0.5394191
+- Capitalisation : 923,829,504
+- PER (prévu) : 10.370861
+- Cours / valeur comptable : 0.5414938
 - Marge nette : -0.2%
 - Marge opérationnelle : 2.6%
 - ROE : -0.3%
@@ -73,13 +73,13 @@ Prochaine publication de résultats : 2027-03-25
 ## Recherche web : secteur et parts de marché
 
 - Les marques concurrente de TESSENDERLO GROUP : Créée en 2006 (Belgique), TESSENDERLO GROUP possède 54 marques sœurs et 598 marques concurrentes. TESSENDERLO GROUP appartient à Tessenderlo, cotée à la bourse de Bruxelles. Son code de société cotée dit ISIN est BE0003555639. TESSENDERLO GROUP appar (https://www.mesmarques-enbourse.com/marque/cours-action-bourse-tessenderlo-group-20552869100-be0003555639/marques-concurrentes/)
-- Tessenderlo Group NV Chiffre d'affaires - Investing.com : Oct 29, 2026 · Le Chiffre d'affaires de 3,162 B de Tessenderlo Group NV se situe dans le 88,8% percentile pour le Secteur. Le tableau suivant fournit des statistiques récapitulatives supplémentaires :... (https://fr.investing.com/pro/OTCPK:TSDOF/explorer/total_rev)
-- Tessenderlo Group NV, TESB:BRU profile - FT.com : 2 days ago · Tessenderlo Group NV, formerly Tessenderlo Chemie NV, (also known as Tessenderlo Group), is a Belgium-based chemicals, plastics and gelatins manufacturer and distributor. (https://markets.ft.com/data/equities/tearsheet/profile?s=TESB:BRU)
-- Tessenderlo Groupe - Cours, graphiques et actualités ... : Dans l'attente de la décision de la BCE sur ses taux, les marchés européens sont en hausse ce mercredi. Le Bel 20 limite sa progression, plombé par Ageas qui cote ex-dividende. (https://www.lecho.be/les-marches/actions/tessenderlo.60115408.html)
+- Tessenderlo Group NV, TESB:BRU profile - FT.com : 4 days ago · Tessenderlo Group NV, formerly Tessenderlo Chemie NV, (also known as Tessenderlo Group), is a Belgium-based chemicals, plastics and gelatins manufacturer and distributor. (https://markets.ft.com/data/equities/tearsheet/profile?s=TESB:BRU)
+- Tessenderlo Group NV (EBR:TESB) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Tessenderlo Group NV (EBR:TESB) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/ebr/TESB/revenue/)
+- Tessenderlo Group NV (TSDOF) Stock Price, Chart & NewsTessenderlo Group nv : Comparaison Sectorielle (Produits ...Tessen : Nov 16, 2026 · Tessenderlo Group NV, together with its subsidiaries, engages in the agriculture, valorizing bio-residuals, machinery, mechanical engineering, electronics, energy, and industrial solution businesses worldwide. Comparaison sectorielle T (https://stockanalysis.com/quote/otc/TSDOF/)
 
 ## Recherche web : résultats et perspectives
 
 - Key figures - Tessenderlo : For the group financials we refer to the online report where you can consult and download the full financial report. (https://www.tessenderlo.com/investor-relations/key-figures)
+- TESSENDERLO GROUP (344529086) : Chiffre d'affaires, statuts ...Tessenderlo Group nv Investor Relations: Annual Reports . : Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Dec 31, 2025 · Tessenderlo Group nv investor  (https://www.pappers.fr/entreprise/tessenderlo-group-344529086)
+- Tessenderlo Group nv Investor Relations: Annual Reports ... : Dec 31, 2025 · Tessenderlo Group nv investor relations: annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/tessenderlo-group-nv/)
 - Comptes et résultats Tessenderlo : chiffre d'affaires ... : Retrouvez les comptes consolidés IFRS de Tessenderlo : chiffre d'affaires, résultat net, marge, capitaux propres, trésorerie et historique des résultats annuels. (https://www.ideal-investisseur.fr/actions/tessenderlo-BE0003555639-comptes.html)
-- TESSENDERLO GROUP (344529086) : Chiffre d'affaires, statuts ...Tessenderlo Group nv Investor Relations — Annual Reports  : Les données liées aux bénéficiaires effectifs (identité des actionnaires, parts, droits de vote, etc.) sont réservées aux personnes habilitées. Aucune annonce BODACC n'a été publiée pour cette entreprise. Dec 31, 2025 · Tessenderlo Group nv investor  (https://www.pappers.fr/entreprise/tessenderlo-group-344529086)
-- Tessenderlo Group nv Investor Relations — Annual Reports ... : Dec 31, 2025 · Tessenderlo Group nv investor relations — annual reports, interim results, earnings releases and regulatory filings. Free to browse on FinancialFilings. (https://financialfilings.com/companies/tessenderlo-group-nv/)

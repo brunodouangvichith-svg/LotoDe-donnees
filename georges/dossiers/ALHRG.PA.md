@@ -1,6 +1,6 @@
 # Herige (ALHRG.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 1,700
 - Devise : EUR
-- Capitalisation : 47,997,240
-- PER (prévu) : 2.1358023
-- Cours / valeur comptable : 0.34784356
+- Capitalisation : 46,887,476
+- PER (prévu) : 2.0864196
+- Cours / valeur comptable : 0.33980092
 - Marge nette : -1.6%
 - Marge opérationnelle : -1.0%
 - ROE : -4.3%
@@ -66,7 +66,10 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (No results found.)
+- Herige SA (ALHRG) Comparaison des Concurrents Déclarés ... : Herige SA (ALHRG) comparaison des indicateurs - comparez les concurrents par capitalisation boursière, chiffre d'affaires, résultat net, marge brute et plus. (https://fr.advfn.com/bourses/EURONEXT/herige-ALHRG/concurrents)
+- Investisseurs - HERIGE Industries : 5 days ago · Dans un marché de la construction qui reste marqué par une demande faible et une forte pression concurrentielle, cette performance illustre la bonne tenue de l’activité du Groupe. HERIGE Industries publie ce jour ses résultats pour le 1e (https://www.herige-industries.fr/investisseurs/)
+- Analyse concurrentielle comment comparer votre part de marche ... : L'analyse concurrentielle est un aspect crucial de la stratégie commerciale qui implique d'évaluer et de comparer votre part de marché à celle de vos concurrents. (https://fastercapital.com/fr/contenu/Analyse-concurrentielle---comment-comparer-votre-part-de-marche-a-celle-de-vos-concurrents.html)
+- Chiffre d'affaires du 3ème trimestre 2026 - HERIGE Industries : Nov 3, 2026 · Dans ce contexte, HERIGE poursuit ses actions commerciales et opérationnelles afin de renforcer ses positions, préserver ses parts de marché et améliorer sa performance, tout en maintenant une gestion rigoureuse et en poursuivant le dév (https://www.herige-industries.fr/chiffre-daffaires-du-3eme-trimestre-2026/)
 
 ## Recherche web : résultats et perspectives
 

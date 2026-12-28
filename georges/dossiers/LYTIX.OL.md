@@ -1,6 +1,6 @@
 # Lytix Biopharma ASA (LYTIX.OL)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : Norway
 - Effectif : 14
 - Devise : NOK
-- Capitalisation : 751,394,304
-- PER (prévu) : -6.3088236
-- Cours / valeur comptable : 9.480663
+- Capitalisation : 788,175,872
+- PER (prévu) : -6.617647
+- Cours / valeur comptable : 9.944752
 - Marge nette : 0.0%
 - Marge opérationnelle : 0.0%
 - ROE : -137.0%
@@ -69,11 +69,14 @@ Prochaine publication de résultats : 2027-02-11
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Lytix Biopharma ASA : Comparaison Sectorielle de la ... : Comparaison sectorielle Lytix Biopharma ASA Recherche biotechnologique et médicale - Autres (Santé) - Performances sectorielles 6BG:FRA (https://www.zonebourse.com/cours/action/LYTIX-BIOPHARMA-ASA-123863819/secteur-valorisation/)
+- Lytix Biopharma ASA (OSL:LYTIX) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Lytix Biopharma ASA (OSL:LYTIX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/LYTIX/revenue/)
+- Lytix Biopharma ASA : Segments d'activités et Répartition ... : Comprendre l'activité et la répartition du chiffre d'affaires de Lytix Biopharma ASA (LYTIX). Historique de la segmentation sur 10 ans. Toute la bourse est sur Zonebourse (https://www.zonebourse.com/cours/action/LYTIX-BIOPHARMA-ASA-123687662/finances-segments/)
+- Lytix Biopharma ASA (OSL:LYTIX) Stock Price, Chart & NewsSector ratings Lytix Biopharma ASA Börse StuttgartLargest Share : 4 days ago · Get the latest Lytix Biopharma ASA (OSL:LYTIX) stock price quote with financials, statistics, dividends, charts, historical data and more. Sector comparison Lytix Biopharma ASA Other Biotechnology & Medical Research (Healthcare) - Sector (https://stockanalysis.com/quote/osl/LYTIX/)
 
 ## Recherche web : résultats et perspectives
 
 - Lytix Biopharma  Oncolytic Immunotherapy : Lytix Biopharma is developing first-in-class oncolytic molecule therapies that kill cancer with direct and abscopal tumor effects. Redefining the standard of care in the neoadjuvant setting. (https://www.lytixbiopharma.com/investors/reports-and-presentations/financial-reports)
-- Lytix Biopharma ASA (OSL:LYTIX) Revenue - Stock Analysis : 3 days ago · Current and historical revenue information for Lytix Biopharma ASA (OSL:LYTIX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/LYTIX/revenue/)
-- Lytix Biopharma AS 2026 filings — annual reports & disclosures : All 98 regulatory filings released by Lytix Biopharma AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lytix-biopharma-as/2026/)
-- OL:LYTIX Financials  Lytix Biopharma AS - Investing.com : OL:LYTIX Financials Explore the OL:LYTIX financials. Find the Lytix Biopharma AS financial statements for a comprehensive overview of the company’s financial health. (https://www.investing.com/equities/lytix-biopharma-as-financial-summary)
+- Financial Calendar  Investors  Lytix Biopharma : Mar 24, 2026 · Key financial reporting dates and events for Lytix Biopharma in 2026. (https://www.lytixbiopharma.com/investors/financial-calendar)
+- Lytix Biopharma AS 2026 filings: annual reports & disclosures : All 98 regulatory filings released by Lytix Biopharma AS in 2026: annual reports, quarterly results, ad-hoc disclosures, and corporate notices, indexed on FinancialFilings. (https://financialfilings.com/companies/lytix-biopharma-as/2026/)
+- Lytix Biopharma ASA (OSL:LYTIX) Revenue - Stock Analysis : 4 days ago · Current and historical revenue information for Lytix Biopharma ASA (OSL:LYTIX) stock, including a chart and comparison to related stocks. (https://stockanalysis.com/quote/osl/LYTIX/revenue/)

@@ -1,6 +1,6 @@
 # Caisse Régionale de Crédit Agricole Mutuel du Languedoc Société coopérative (CRLA.PA)
 
-*Mis à jour le 26/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
+*Mis à jour le 28/12/2026 (UTC). Informatif, pas un conseil financier. Données Yahoo Finance et DuckDuckGo, non vérifiées, en devise locale. Les passages « web » viennent d'Internet : ce sont des extraits bruts, pas des faits établis.*
 
 ## Fiche
 
@@ -9,9 +9,9 @@
 - Pays : France
 - Effectif : 2,420
 - Devise : EUR
-- Capitalisation : 1,222,516,480
-- PER (12 mois) : 5.7674417
-- Cours / valeur comptable : 0.19513546
+- Capitalisation : 1,252,093,568
+- PER (12 mois) : 5.9069767
+- Cours / valeur comptable : 0.19985649
 - Marge nette : 33.5%
 - Marge opérationnelle : 40.0%
 - ROE : 3.5%
@@ -55,8 +55,11 @@ Comptes trimestriels non disponibles chez Yahoo pour ce titre (beaucoup de soci�
 
 ## Recherche web : secteur et parts de marché
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- Caisse Régionale de Crédit Agricole Mutuel du Languedoc ... : Jun 17, 2011 · A regional bank and member of the Crédit Agricole group, the Caisse Régionale de Crédit Agricole Mutuel du Languedoc (a cooperative company with variable capital) is one of 13 institutions that issue Cooperative Investment Certificates (https://www.marketscreener.com/quote/stock/CAISSE-REGIONALE-DE-CREDI-50476/company/)
+- CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DU LANGUEDOC : Find company research, competitor information, contact details & financial data for CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DU LANGUEDOC of MONTPELLIER, OCCITANIE. Get the latest business insights from Dun & Bradstreet. (https://www.dnb.com/business-directory/company-profiles.caisse_regionale_de_credit_agricole_mutuel_du_languedoc.4d98cef539cd7bc5cc5f1a74dfeb2b79.html)
+- Caisse Regionale de Credit Agricole Mutuel du Languedoc : Nov 29, 2026 · We've identified the following companies as similar to Caisse Regionale de Credit Agricole Mutuel du Languedoc because they operate in a related industry or sector. We also... (https://www.investing.com/pro/ENXTPA:CRLA/explorer/marketcap)
+- Caisse Regionale de Credit Agricole Mutuel du Languedoc : 5 days ago · Caisse Regionale de Credit Agricole Mutuel du Languedoc (CRLA:PAR) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more. (https://markets.ft.com/data/equities/tearsheet/profile?s=CRLA:PAR)
 
 ## Recherche web : résultats et perspectives
 
-- recherche indisponible (error sending request for url (https://html.duckduckgo.com/h)
+- recherche indisponible (No results found.)
