@@ -1,0 +1,6425 @@
+{
+"date": "2026-12-28",
+"sites": {
+"74SW.PA": {
+"nom": "74Software",
+"site": "https://www.74software.com",
+"source": "yahoo"
+},
+"A2A.MI": {
+"nom": "A2A S.p.A.",
+"site": "https://www.gruppoa2a.it/it/home",
+"source": "yahoo"
+},
+"A5G.IR": {
+"nom": "AIB Group plc",
+"site": "https://aib.ie/group",
+"source": "yahoo"
+},
+"AAA.PA": {
+"nom": "Alan Allman Associates",
+"site": "https://www.alan-allman.com",
+"source": "yahoo"
+},
+"AALB.AS": {
+"nom": "Aalberts N.V.",
+"site": "https://www.aalberts.com",
+"source": "yahoo"
+},
+"AASB.OL": {
+"nom": "Aasen Sparebank",
+"site": "https://aasen-sparebank.no",
+"source": "yahoo"
+},
+"AAT.MI": {
+"nom": "AATECH S.p.A. Società Benefit",
+"site": "https://aatech.it",
+"source": "yahoo"
+},
+"AB.PA": {
+"nom": "AB Science S.A.",
+"site": "https://www.ab-science.com",
+"source": "yahoo"
+},
+"ABC.MI": {
+"nom": "ABC Company S.p.A.",
+"site": "https://www.abccompany.it",
+"source": "yahoo"
+},
+"ABCA.PA": {
+"nom": "ABC arbitrage SA",
+"site": "https://www.abc-arbitrage.com",
+"source": "yahoo"
+},
+"ABEO.PA": {
+"nom": "Abéo SA",
+"site": "https://www.groupe-abeo.com",
+"source": "yahoo"
+},
+"ABG.OL": {
+"nom": "ABG Sundal Collier Holding ASA",
+"site": "https://www.abgsc.com",
+"source": "yahoo"
+},
+"ABI.BR": {
+"nom": "Anheuser-Busch InBev SA/NV",
+"site": "https://www.ab-inbev.com",
+"source": "yahoo"
+},
+"ABLD.PA": {
+"nom": "ABL Texcell Diagnostics SA",
+"site": "https://www.abldiagnostics.com",
+"source": "yahoo"
+},
+"ABN.AS": {
+"nom": "ABN AMRO Bank N.V.",
+"site": "https://www.abnamro.com",
+"source": "yahoo"
+},
+"ABNX.PA": {
+"nom": "ABIONYX Pharma SA",
+"site": "https://abionyx.com",
+"source": "yahoo"
+},
+"ABO.BR": {
+"nom": "ABO-Group Environment NV",
+"site": "https://www.abo-group.eu",
+"source": "yahoo"
+},
+"ABP.MI": {
+"nom": "Azienda Bresciana Petroli Nocivelli S.p.A.",
+"site": "https://www.abpnocivelli.com",
+"source": "yahoo"
+},
+"ABS.OL": {
+"nom": "Arctic Bioscience AS",
+"site": "https://www.arctic-bioscience.com",
+"source": "yahoo"
+},
+"ABTEC.OL": {
+"nom": "Aqua Bio Technology ASA",
+"site": "https://aquabiotechnology.com",
+"source": "yahoo"
+},
+"ABVX.PA": {
+"nom": "ABIVAX Société Anonyme",
+"site": "https://www.abivax.com",
+"source": "yahoo"
+},
+"AC.PA": {
+"nom": "Accor SA",
+"site": "https://group.accor.com",
+"source": "yahoo"
+},
+"AC5.MI": {
+"nom": "Acinque S.p.A.",
+"site": "https://gruppoacinque.it",
+"source": "yahoo"
+},
+"ACA.PA": {
+"nom": "Crédit Agricole S.A.",
+"site": "https://www.credit-agricole.com",
+"source": "yahoo"
+},
+"ACAN.PA": {
+"nom": "Acanthe Développement",
+"site": "https://www.acanthedeveloppement.fr",
+"source": "yahoo"
+},
+"ACCB.BR": {
+"nom": "Accentis N.V.",
+"site": "https://www.accentis.com",
+"source": "yahoo"
+},
+"ACE.MI": {
+"nom": "ACEA S.p.A.",
+"site": "https://www.gruppoacea.it",
+"source": "yahoo"
+},
+"ACED.OL": {
+"nom": "Ace Digital AS",
+"site": "https://www.acedigital.no",
+"source": "yahoo"
+},
+"ACKB.BR": {
+"nom": "Ackermans & Van Haaren NV",
+"site": "https://www.avh.be",
+"source": "yahoo"
+},
+"ACOMO.AS": {
+"nom": "Acomo N.V.",
+"site": "https://www.acomo.nl",
+"source": "yahoo"
+},
+"ACR.OL": {
+"nom": "Axactor ASA",
+"site": "https://www.axactor.com",
+"source": "yahoo"
+},
+"AD.AS": {
+"nom": "Koninklijke Ahold Delhaize N.V.",
+"site": "https://aholddelhaize.com",
+"source": "yahoo"
+},
+"ADB.MI": {
+"nom": "Aeroporto Guglielmo Marconi di Bologna S.p.A.",
+"site": "https://www.bologna-airport.it",
+"source": "yahoo"
+},
+"ADOC.PA": {
+"nom": "Adocia SA",
+"site": "https://www.adocia.com",
+"source": "yahoo"
+},
+"ADP.PA": {
+"nom": "Aeroports de Paris SA",
+"site": "https://www.parisaeroport.fr",
+"source": "yahoo"
+},
+"ADS.OL": {
+"nom": "ADS Maritime Holding Plc",
+"site": "https://www.adsmh.com",
+"source": "yahoo"
+},
+"ADV.MI": {
+"nom": "Adventure S.p.A.",
+"site": "https://adventurespa.it",
+"source": "yahoo"
+},
+"ADYEN.AS": {
+"nom": "Adyen N.V.",
+"site": "https://www.adyen.com",
+"source": "yahoo"
+},
+"AED.BR": {
+"nom": "Aedifica NV/SA",
+"site": "https://www.aedifica.eu",
+"source": "yahoo"
+},
+"AEDES.MI": {
+"nom": "Aedes Spa",
+"site": "https://www.aedes1905.it",
+"source": "yahoo"
+},
+"AF.PA": {
+"nom": "Air France-KLM SA",
+"site": "https://www.airfranceklm.com",
+"source": "yahoo"
+},
+"AFG.OL": {
+"nom": "AF Gruppen ASA",
+"site": "https://afgruppen.com",
+"source": "yahoo"
+},
+"AFISH.OL": {
+"nom": "Arctic Fish Holding AS",
+"site": "https://www.arcticfish.is",
+"source": "yahoo"
+},
+"AFK.OL": {
+"nom": "Arendals Fossekompani ASA",
+"site": "https://arendalsfossekompani.no",
+"source": "yahoo"
+},
+"AGFB.BR": {
+"nom": "Agfa-Gevaert NV",
+"site": "https://www.agfa.com",
+"source": "yahoo"
+},
+"AGLX.OL": {
+"nom": "Agilyx ASA",
+"site": "https://agilyx.com",
+"source": "yahoo"
+},
+"AGN.AS": {
+"nom": "Aegon Ltd.",
+"site": "https://www.aegon.com",
+"source": "yahoo"
+},
+"AGP.MI": {
+"nom": "Altea Green Power S.p.A.",
+"site": "https://www.alteagreenpower.com",
+"source": "yahoo"
+},
+"AGS.BR": {
+"nom": "ageas SA/NV",
+"site": "https://www.ageas.com",
+"source": "yahoo"
+},
+"AHTS.OL": {
+"nom": "AHTS Group Ltd.",
+"site": "https://2020bulkers.com",
+"source": "yahoo"
+},
+"AI.PA": {
+"nom": "L'Air Liquide S.A.",
+"site": "https://www.airliquide.com",
+"source": "yahoo"
+},
+"AIR.PA": {
+"nom": "Airbus SE",
+"site": "https://www.airbus.com",
+"source": "yahoo"
+},
+"AIX.OL": {
+"nom": "Ayfie International AS",
+"site": "https://www.ayfie.com",
+"source": "yahoo"
+},
+"AJAX.AS": {
+"nom": "AFC Ajax NV",
+"site": "https://www.ajax.nl",
+"source": "yahoo"
+},
+"AJAXR.OL": {
+"nom": "Ajax Resources Plc",
+"site": "https://www.ajaxresources.com",
+"source": "yahoo"
+},
+"AKAST.OL": {
+"nom": "Akastor ASA",
+"site": "https://akastor.com",
+"source": "yahoo"
+},
+"AKE.PA": {
+"nom": "Arkema S.A.",
+"site": "https://www.arkema.com",
+"source": "yahoo"
+},
+"AKER.OL": {
+"nom": "Aker ASA",
+"site": "https://www.akerasa.com",
+"source": "yahoo"
+},
+"AKOBO.OL": {
+"nom": "Akobo Minerals AB (publ)",
+"site": "https://akobominerals.com",
+"source": "yahoo"
+},
+"AKRBP.OL": {
+"nom": "Aker BP ASA",
+"site": "https://akerbp.com",
+"source": "yahoo"
+},
+"AKSO.OL": {
+"nom": "Aker Solutions ASA",
+"site": "https://akersolutions.com",
+"source": "yahoo"
+},
+"AKW.PA": {
+"nom": "Akwel SA",
+"site": "https://akwel-automotive.com",
+"source": "yahoo"
+},
+"AKZA.AS": {
+"nom": "Akzo Nobel N.V.",
+"site": "https://www.akzonobel.com",
+"source": "yahoo"
+},
+"AL2SI.PA": {
+"nom": "2CRSI S.A.",
+"site": "https://2crsi.com",
+"source": "yahoo"
+},
+"ALAFY.PA": {
+"nom": "AFYREN SAS",
+"site": "https://afyren.com",
+"source": "yahoo"
+},
+"ALATA.PA": {
+"nom": "Atari SA",
+"site": "https://www.atari.com",
+"source": "yahoo"
+},
+"ALATI.PA": {
+"nom": "ACTIA Group S.A.",
+"site": "https://www.actia.com",
+"source": "yahoo"
+},
+"ALAUD.PA": {
+"nom": "Audacia SA",
+"site": "https://www.audacia.fr",
+"source": "yahoo"
+},
+"ALAVI.PA": {
+"nom": "AdVini S.A.",
+"site": "https://www.advini.com",
+"source": "yahoo"
+},
+"ALBFR.PA": {
+"nom": "Sidetrade SA",
+"site": "https://www.sidetrade.com",
+"source": "yahoo"
+},
+"ALBI.PA": {
+"nom": "Gascogne SA",
+"site": "https://www.groupe-gascogne.com",
+"source": "yahoo"
+},
+"ALBIO.PA": {
+"nom": "Biosynex SA",
+"site": "https://www.biosynex.com",
+"source": "yahoo"
+},
+"ALBIZ.PA": {
+"nom": "Obiz S.A.",
+"site": "https://www.obiz-concept.fr",
+"source": "yahoo"
+},
+"ALBKK.PA": {
+"nom": "Baikowski SA",
+"site": "https://www.baikowski.com",
+"source": "yahoo"
+},
+"ALBLD.PA": {
+"nom": "Bilendi SA",
+"site": "https://www.bilendi.fr",
+"source": "yahoo"
+},
+"ALBON.PA": {
+"nom": "Compagnie Lebon",
+"site": "https://compagnielebon.fr",
+"source": "yahoo"
+},
+"ALBPK.PA": {
+"nom": "Broadpeak Société anonyme",
+"site": "https://broadpeak.tv",
+"source": "yahoo"
+},
+"ALBPS.PA": {
+"nom": "Biophytis S.A.",
+"site": "https://www.biophytis.com",
+"source": "yahoo"
+},
+"ALCAF.PA": {
+"nom": "Centrale d'Achat Française pour l'Outre-Mer Société Anonyme",
+"site": "https://www.cafom.com",
+"source": "yahoo"
+},
+"ALCAT.PA": {
+"nom": "SA Catana Group",
+"site": "https://www.catanagroup.com",
+"source": "yahoo"
+},
+"ALCBI.PA": {
+"nom": "Crypto Blockchain Industries",
+"site": "https://www.cbicorp.io",
+"source": "yahoo"
+},
+"ALCGM.PA": {
+"nom": "Cegedim SA",
+"site": "https://www.cegedim.com",
+"source": "yahoo"
+},
+"ALCIS.PA": {
+"nom": "Catering International & Services Société Anonyme",
+"site": "https://www.cis-integratedservices.com",
+"source": "yahoo"
+},
+"ALCJ.PA": {
+"nom": "Crossject Société Anonyme",
+"site": "https://www.crossject.com",
+"source": "yahoo"
+},
+"ALCLA.PA": {
+"nom": "Claranova SE",
+"site": "https://www.claranova.com",
+"source": "yahoo"
+},
+"ALCLS.PA": {
+"nom": "Cellectis S.A.",
+"site": "https://www.cellectis.com",
+"source": "yahoo"
+},
+"ALCOF.PA": {
+"nom": "Cofidur S.A.",
+"site": "https://www.cofidur-groupe.com",
+"source": "yahoo"
+},
+"ALCOG.PA": {
+"nom": "Cogra 48 Société Anonyme",
+"site": "https://www.cogra.fr",
+"source": "yahoo"
+},
+"ALCOX.PA": {
+"nom": "Nicox S.A.",
+"site": "https://www.nicox.com",
+"source": "yahoo"
+},
+"ALCPA.PA": {
+"nom": "Macompta.fr",
+"site": "https://www.macompta.fr",
+"source": "yahoo"
+},
+"ALCPB.PA": {
+"nom": "Capital B",
+"site": "https://cptlb.com",
+"source": "yahoo"
+},
+"ALCRB.PA": {
+"nom": "Carbios SAS",
+"site": "https://www.carbios.com",
+"source": "yahoo"
+},
+"ALCUR.PA": {
+"nom": "Arcure S.A.",
+"site": "https://blaxtair.com",
+"source": "yahoo"
+},
+"ALCWE.PA": {
+"nom": "Charwood Energy SA",
+"site": "https://www.charwood.energy",
+"source": "yahoo"
+},
+"ALDAR.PA": {
+"nom": "Damartex",
+"site": "https://www.damartex.com",
+"source": "yahoo"
+},
+"ALDAT.PA": {
+"nom": "DATE DEVEL APPLIC TECH ENERGIE",
+"site": "https://date.fr",
+"source": "yahoo"
+},
+"ALDEL.PA": {
+"nom": "Delfingen Société Anonyme",
+"site": "https://delfingen.com",
+"source": "yahoo"
+},
+"ALDLS.PA": {
+"nom": "DLSI",
+"site": "https://www.groupedlsi.com",
+"source": "yahoo"
+},
+"ALDLT.PA": {
+"nom": "Delta Plus Group",
+"site": "https://www.deltaplus.eu",
+"source": "yahoo"
+},
+"ALDMS.PA": {
+"nom": "Diagnostic Medical Systems S.A.",
+"site": "https://www.dms-imaging.com",
+"source": "yahoo"
+},
+"ALDNX.PA": {
+"nom": "DNXCorp SE",
+"site": "https://www.dnxcorp.com",
+"source": "yahoo"
+},
+"ALDRV.PA": {
+"nom": "Drone Volt SA",
+"site": "https://www.dronevolt.com",
+"source": "yahoo"
+},
+"ALEAC.PA": {
+"nom": "EdiliziAcrobatica S.p.A.",
+"site": "https://ediliziacrobatica.com",
+"source": "yahoo"
+},
+"ALECO.PA": {
+"nom": "écomiam SA",
+"site": "https://www.ecomiam.com",
+"source": "yahoo"
+},
+"ALECP.PA": {
+"nom": "EuropaCorp",
+"site": "https://europacorp.com",
+"source": "yahoo"
+},
+"ALECR.PA": {
+"nom": "Eurofins-Cerep SA",
+"site": "https://www.eurofins.fr/cerep",
+"source": "yahoo"
+},
+"ALEMG.PA": {
+"nom": "Laboratoires Euromedis Société anonyme",
+"site": "https://www.laboratoires-euromedis.fr",
+"source": "yahoo"
+},
+"ALEMS.BR": {
+"nom": "European Medical Solutions",
+"site": "https://www.european-medical-solutions.eu",
+"source": "yahoo"
+},
+"ALEMV.PA": {
+"nom": "Emova Group SA",
+"site": "https://www.emova-group.com",
+"source": "yahoo"
+},
+"ALENO.PA": {
+"nom": "Enogia SAS",
+"site": "https://www.enogia.com",
+"source": "yahoo"
+},
+"ALESE.PA": {
+"nom": "Entech SA",
+"site": "https://entech-se.com",
+"source": "yahoo"
+},
+"ALETC.PA": {
+"nom": "Energy Solar Tech, S.A.",
+"site": "https://www.energysolartech.com",
+"source": "yahoo"
+},
+"ALEXA.PA": {
+"nom": "Exacompta Clairefontaine S.A.",
+"site": "https://www.exacomptaclairefontaine.fr",
+"source": "yahoo"
+},
+"ALFEN.AS": {
+"nom": "Alfen N.V.",
+"site": "https://alfen.com",
+"source": "yahoo"
+},
+"ALFER.PA": {
+"nom": "SergeFerrari Group SA",
+"site": "https://www.sergeferrari.com",
+"source": "yahoo"
+},
+"ALFLE.PA": {
+"nom": "Fleury Michon SA",
+"site": "https://www.fleurymichon.fr",
+"source": "yahoo"
+},
+"ALFOR.PA": {
+"nom": "Forsee Power S.A.",
+"site": "https://www.forseepower.com",
+"source": "yahoo"
+},
+"ALFPC.PA": {
+"nom": "Fountaine Pajot SA",
+"site": "https://www.fountaine-pajot.com",
+"source": "yahoo"
+},
+"ALFRE.PA": {
+"nom": "Freelance.com SA",
+"site": "https://www.freelance.com",
+"source": "yahoo"
+},
+"ALFUM.PA": {
+"nom": "Fill Up Media S.A.",
+"site": "https://www.fillupmedia.fr",
+"source": "yahoo"
+},
+"ALGAE.PA": {
+"nom": "Fermentalg SA",
+"site": "https://www.fermentalg.com",
+"source": "yahoo"
+},
+"ALGEN.PA": {
+"nom": "genOway Société anonyme",
+"site": "https://www.genoway.com",
+"source": "yahoo"
+},
+"ALGEV.PA": {
+"nom": "Gévelot SA",
+"site": "https://www.gevelot-sa.fr",
+"source": "yahoo"
+},
+"ALGID.PA": {
+"nom": "Egide S.A.",
+"site": "https://www.egide-group.com",
+"source": "yahoo"
+},
+"ALGIL.PA": {
+"nom": "Groupe Guillin S.A.",
+"site": "https://www.groupeguillin.fr",
+"source": "yahoo"
+},
+"ALGIR.PA": {
+"nom": "Signaux Girod S.A.",
+"site": "https://www.signaux-girod.fr",
+"source": "yahoo"
+},
+"ALGLD.PA": {
+"nom": "Gold By Gold SA",
+"site": "https://www.goldbygold.com",
+"source": "yahoo"
+},
+"ALHAF.PA": {
+"nom": "Haffner Energy S.A.",
+"site": "https://www.haffner-energy.com",
+"source": "yahoo"
+},
+"ALHEX.PA": {
+"nom": "Hexaom S.A.",
+"site": "https://www.hexaom.fr",
+"source": "yahoo"
+},
+"ALHF.PA": {
+"nom": "HF Company SA",
+"site": "https://www.hfcompany.com",
+"source": "yahoo"
+},
+"ALHG.PA": {
+"nom": "Louis Hachette Group S.A.",
+"site": "https://www.louishachettegroup.com",
+"source": "yahoo"
+},
+"ALHGR.PA": {
+"nom": "Hoffmann Green Cement Technologies Societe anonyme",
+"site": "https://www.ciments-hoffmann.fr",
+"source": "yahoo"
+},
+"ALHIT.PA": {
+"nom": "HITECHPROS Société anonyme",
+"site": "https://www.hitechpros.com",
+"source": "yahoo"
+},
+"ALHOP.PA": {
+"nom": "Hopscotch Global PR Group",
+"site": "https://www.hopscotch.one",
+"source": "yahoo"
+},
+"ALHRG.PA": {
+"nom": "Herige",
+"site": "https://www.herige-industries.fr",
+"source": "yahoo"
+},
+"ALHUN.PA": {
+"nom": "Hunyvers SA",
+"site": "https://www.hunyvers.com",
+"source": "yahoo"
+},
+"ALHYF.PA": {
+"nom": "LHYFE S.A.",
+"site": "https://www.lhyfe.com",
+"source": "yahoo"
+},
+"ALHYP.PA": {
+"nom": "HiPay Group SA",
+"site": "https://www.hipay.com",
+"source": "yahoo"
+},
+"ALI2S.PA": {
+"nom": "i2S SA",
+"site": "https://www.i2s.fr",
+"source": "yahoo"
+},
+"ALIBR.PA": {
+"nom": "Calibre",
+"site": "https://cybergun.com",
+"source": "yahoo"
+},
+"ALICA.PA": {
+"nom": "Icape Holding S.A.",
+"site": "https://www.icape-group.com",
+"source": "yahoo"
+},
+"ALIEV.PA": {
+"nom": "IEVA Group S.A.",
+"site": "https://ievagroup.com/en",
+"source": "yahoo"
+},
+"ALIKO.PA": {
+"nom": "Ikonisys S.A.",
+"site": "https://ikonisys.com",
+"source": "yahoo"
+},
+"ALIMP.PA": {
+"nom": "Implanet S.A.",
+"site": "https://www.implanet.com",
+"source": "yahoo"
+},
+"ALISP.PA": {
+"nom": "ISPD Network, S.A.",
+"site": "https://www.ispd.com",
+"source": "yahoo"
+},
+"ALITL.PA": {
+"nom": "IT Link SA",
+"site": "https://www.itlink.fr",
+"source": "yahoo"
+},
+"ALJXR.PA": {
+"nom": "Archos S.A.",
+"site": "https://www.archos.com",
+"source": "yahoo"
+},
+"ALKAL.PA": {
+"nom": "Kalray S.A.",
+"site": "https://www.kalrayinc.com",
+"source": "yahoo"
+},
+"ALKEY.PA": {
+"nom": "Keyrus S.A.",
+"site": "https://www.keyrus.com",
+"source": "yahoo"
+},
+"ALKKO.PA": {
+"nom": "KKO International SA",
+"site": "https://kko-international.com",
+"source": "yahoo"
+},
+"ALKLH.PA": {
+"nom": "Klea Holding SA",
+"site": "https://www.kleaholding.com",
+"source": "yahoo"
+},
+"ALKLN.PA": {
+"nom": "Kaleon S.p.A.",
+"site": "https://kaleon.com",
+"source": "yahoo"
+},
+"ALLDL.PA": {
+"nom": "Groupe LDLC société anonyme",
+"site": "https://www.groupe-ldlc.com",
+"source": "yahoo"
+},
+"ALLFG.AS": {
+"nom": "Allfunds Group plc",
+"site": "https://allfunds.com/en",
+"source": "yahoo"
+},
+"ALLHB.PA": {
+"nom": "Les Hôtels Baverez S.A.",
+"site": "https://www.leshotelsbaverez-sa.com",
+"source": "yahoo"
+},
+"ALLIX.PA": {
+"nom": "WALLIX GROUP SA",
+"site": "https://www.wallix.com",
+"source": "yahoo"
+},
+"ALLLN.PA": {
+"nom": "LleidaNetworks Serveis Telemàtics, S.A.",
+"site": "https://www.lleida.net",
+"source": "yahoo"
+},
+"ALLOG.PA": {
+"nom": "Logic Instrument S.A.",
+"site": "https://logic-instrument.com",
+"source": "yahoo"
+},
+"ALLSF.PA": {
+"nom": "Le Slip Francais, SA",
+"site": "https://www.leslipfrancais.fr",
+"source": "yahoo"
+},
+"ALMCE.PA": {
+"nom": "Mon Courtier Energie Groupe S.A.",
+"site": "https://www.moncourtierenergie.com",
+"source": "yahoo"
+},
+"ALMDG.PA": {
+"nom": "MGI Digital Technology Société Anonyme",
+"site": "https://www.mgi-fr.com",
+"source": "yahoo"
+},
+"ALMDT.PA": {
+"nom": "Median Technologies SA",
+"site": "https://mediantechnologies.com",
+"source": "yahoo"
+},
+"ALMER.PA": {
+"nom": "Sapmer SA",
+"site": "https://www.sapmer.com",
+"source": "yahoo"
+},
+"ALMEX.PA": {
+"nom": "Mexedia Società Per Azioni S.B.",
+"site": "https://www.mexedia.com",
+"source": "yahoo"
+},
+"ALMGI.PA": {
+"nom": "MG International S.A.",
+"site": "https://www.mginternational.fr",
+"source": "yahoo"
+},
+"ALMIB.PA": {
+"nom": "Amoéba S.A.",
+"site": "https://amoeba-nature.com",
+"source": "yahoo"
+},
+"ALMIN.PA": {
+"nom": "MINT Société anonyme",
+"site": "https://www.mint.eco",
+"source": "yahoo"
+},
+"ALMKS.PA": {
+"nom": "Making Science Group, S.A.",
+"site": "https://www.makingscience.com",
+"source": "yahoo"
+},
+"ALMKT.PA": {
+"nom": "Mauna Kea Technologies SA",
+"site": "https://www.maunakeatech.com",
+"source": "yahoo"
+},
+"ALMLB.PA": {
+"nom": "Miliboo Société anonyme",
+"site": "https://www.miliboo.com",
+"source": "yahoo"
+},
+"ALMOU.PA": {
+"nom": "Moulinvest S.A.",
+"site": "https://www.moulinvest.com",
+"source": "yahoo"
+},
+"ALMRB.PA": {
+"nom": "Mr.Bricolage S.A.",
+"site": "https://mr-bricolage.com",
+"source": "yahoo"
+},
+"ALMS.MI": {
+"nom": "Alia Mentis Spa",
+"site": "https://www.alia-mentis.com",
+"source": "yahoo"
+},
+"ALN4.PA": {
+"nom": "N4 Group S.A.",
+"site": "https://n4group.fr",
+"source": "yahoo"
+},
+"ALNG.OL": {
+"nom": "ALNG ASA",
+"site": "https://www.alngasa.no",
+"source": "yahoo"
+},
+"ALNOV.PA": {
+"nom": "Novacyt S.A.",
+"site": "https://www.novacyt.com",
+"source": "yahoo"
+},
+"ALNRG.PA": {
+"nom": "SA Energisme",
+"site": "https://energisme.com",
+"source": "yahoo"
+},
+"ALNSC.PA": {
+"nom": "NSC Groupe SA",
+"site": "https://www.nsc-groupe.com",
+"source": "yahoo"
+},
+"ALNSE.PA": {
+"nom": "NSE S.A.",
+"site": "https://www.nse-groupe.com",
+"source": "yahoo"
+},
+"ALNTG.PA": {
+"nom": "Netgem SA",
+"site": "https://www.netgem.com",
+"source": "yahoo"
+},
+"ALO.PA": {
+"nom": "Alstom SA",
+"site": "https://www.alstom.com",
+"source": "yahoo"
+},
+"ALODC.PA": {
+"nom": "Omer-Decugis & Cie SA",
+"site": "https://www.omerdecugis.com",
+"source": "yahoo"
+},
+"ALODY.PA": {
+"nom": "Odyssee Technologies",
+"site": "https://www.odyssee-technologies.com",
+"source": "yahoo"
+},
+"ALPAS.PA": {
+"nom": "Passat Société Anonyme",
+"site": "https://www.passat.fr",
+"source": "yahoo"
+},
+"ALPDX.PA": {
+"nom": "Piscines Desjoyaux SA",
+"site": "https://www.desjoyaux.com",
+"source": "yahoo"
+},
+"ALPER.PA": {
+"nom": "Gérard Perrier Industrie S.A.",
+"site": "https://www.gerard-perrier.com",
+"source": "yahoo"
+},
+"ALPET.PA": {
+"nom": "Pet Service Holding N.V.",
+"site": "https://www.petserviceholding.com",
+"source": "yahoo"
+},
+"ALPG.PA": {
+"nom": "PREATONI Group",
+"site": "https://www.preatonigroup.com",
+"source": "yahoo"
+},
+"ALPHI.PA": {
+"nom": "Facephi Biometria, S.A.",
+"site": "https://www.facephi.com",
+"source": "yahoo"
+},
+"ALPJT.PA": {
+"nom": "Poujoulat SA",
+"site": "https://www.poujoulat.fr",
+"source": "yahoo"
+},
+"ALPM.PA": {
+"nom": "Precia S.A.",
+"site": "https://www.preciamolen.com",
+"source": "yahoo"
+},
+"ALPRG.PA": {
+"nom": "Prologue S.A.",
+"site": "https://www.prologue.fr",
+"source": "yahoo"
+},
+"ALPRI.PA": {
+"nom": "Prismaflex International, S.A.",
+"site": "https://www.prismaflex.com",
+"source": "yahoo"
+},
+"ALPUL.PA": {
+"nom": "Pullup Entertainment Société anonyme",
+"site": "https://pullupent.com",
+"source": "yahoo"
+},
+"ALPVL.PA": {
+"nom": "Plastiques du Val de Loire",
+"site": "https://groupe-plastivaloire.com",
+"source": "yahoo"
+},
+"ALPWG.PA": {
+"nom": "Prodways Group SA",
+"site": "https://www.prodways-group.com",
+"source": "yahoo"
+},
+"ALRFG.PA": {
+"nom": "Racing Force S.P.A.",
+"site": "https://racingforce.com",
+"source": "yahoo"
+},
+"ALRGR.PA": {
+"nom": "Rougier S.A.",
+"site": "https://www.rougier.fr",
+"source": "yahoo"
+},
+"ALRIB.PA": {
+"nom": "Riber S.A.",
+"site": "https://www.riber.com",
+"source": "yahoo"
+},
+"ALRIS.PA": {
+"nom": "Rising Stone S.A.",
+"site": "https://www.rising-stone.com",
+"source": "yahoo"
+},
+"ALROC.PA": {
+"nom": "RocTool S.A.",
+"site": "https://www.roctool.com",
+"source": "yahoo"
+},
+"ALSAS.PA": {
+"nom": "Stradim Espace Finances SA",
+"site": "https://www.stradim.fr",
+"source": "yahoo"
+},
+"ALSEC.PA": {
+"nom": "Soditech SA",
+"site": "https://soditech.com",
+"source": "yahoo"
+},
+"ALSEM.PA": {
+"nom": "SEMCO Technologies Société anonyme",
+"site": "https://www.semco-tech.com",
+"source": "yahoo"
+},
+"ALSEN.PA": {
+"nom": "Sensorion SA",
+"site": "https://www.sensorion.com",
+"source": "yahoo"
+},
+"ALSMA.PA": {
+"nom": "S.M.A.I.O S.A.",
+"site": "https://smaio.com",
+"source": "yahoo"
+},
+"ALSOG.PA": {
+"nom": "Sogeclair SA",
+"site": "https://www.sogeclair.com",
+"source": "yahoo"
+},
+"ALSTI.PA": {
+"nom": "STIF Société anonyme",
+"site": "https://www.stifnet.com",
+"source": "yahoo"
+},
+"ALSTW.PA": {
+"nom": "Streamwide S.A.",
+"site": "https://www.streamwide.com",
+"source": "yahoo"
+},
+"ALTA.PA": {
+"nom": "Altarea SCA",
+"site": "https://www.altarea.com",
+"source": "yahoo"
+},
+"ALTAI.PA": {
+"nom": "LightOn SA",
+"site": "https://www.lighton.ai",
+"source": "yahoo"
+},
+"ALTD.PA": {
+"nom": "Tonner Drones S.A.",
+"site": "https://tonnerdrones.com",
+"source": "yahoo"
+},
+"ALTHE.PA": {
+"nom": "Theraclion SA",
+"site": "https://www.theraclion.com",
+"source": "yahoo"
+},
+"ALTHX.PA": {
+"nom": "THX Pharma Société Anonyme",
+"site": "https://www.theranexus.com",
+"source": "yahoo"
+},
+"ALTME.PA": {
+"nom": "TME Pharma N.V.",
+"site": "https://www.tmepharma.com",
+"source": "yahoo"
+},
+"ALTOU.PA": {
+"nom": "Touax SCA",
+"site": "https://www.touax.com",
+"source": "yahoo"
+},
+"ALTPC.PA": {
+"nom": "Société Marseillaise du Tunnel Prado Carénage",
+"site": "https://www.tunnelsprado.com",
+"source": "yahoo"
+},
+"ALTR.LS": {
+"nom": "Altri, SGPS, S.A.",
+"site": "https://altri.pt",
+"source": "yahoo"
+},
+"ALTRI.PA": {
+"nom": "Trilogiq S.A.",
+"site": "https://www.trilogiq.com",
+"source": "yahoo"
+},
+"ALTUV.PA": {
+"nom": "BIO-UV Group S.A.",
+"site": "https://www.bio-uv.com",
+"source": "yahoo"
+},
+"ALTXC.PA": {
+"nom": "TXCOM Société Anonyme",
+"site": "https://txcom-group.com",
+"source": "yahoo"
+},
+"ALU10.PA": {
+"nom": "U10 Corp",
+"site": "https://www.u10.fr",
+"source": "yahoo"
+},
+"ALUAV.PA": {
+"nom": "Embention Sistemas Inteligentes, S.A.",
+"site": "https://www.embention.com",
+"source": "yahoo"
+},
+"ALUNI.PA": {
+"nom": "Unify Group SA",
+"site": "https://www.reworldmedia.com",
+"source": "yahoo"
+},
+"ALVAL.PA": {
+"nom": "Valbiotis SA",
+"site": "https://www.valbiotis.com",
+"source": "yahoo"
+},
+"ALVAN.PA": {
+"nom": "Vantiva S.A.",
+"site": "https://www.vantiva.com",
+"source": "yahoo"
+},
+"ALVAZ.PA": {
+"nom": "Vaziva Société anonyme",
+"site": "https://vaziva.group",
+"source": "yahoo"
+},
+"ALVGO.PA": {
+"nom": "Vogo SA",
+"site": "https://www.vogo-group.com",
+"source": "yahoo"
+},
+"ALVIN.PA": {
+"nom": "Vinpai SAS",
+"site": "https://www.vinpai.com",
+"source": "yahoo"
+},
+"ALVIO.PA": {
+"nom": "Valerio Therapeutics Société anonyme",
+"site": "https://valeriotx.com",
+"source": "yahoo"
+},
+"ALVIR.PA": {
+"nom": "Virtualware 2007 S.A.",
+"site": "https://www.virtualwareco.com",
+"source": "yahoo"
+},
+"ALVU.PA": {
+"nom": "Vente-Unique.com SA",
+"site": "https://www.vente-unique.com",
+"source": "yahoo"
+},
+"ALWEC.PA": {
+"nom": "We.Connect SA",
+"site": "https://www.connect-we.fr",
+"source": "yahoo"
+},
+"ALWIT.PA": {
+"nom": "Witbe S.A.",
+"site": "https://www.witbe.net",
+"source": "yahoo"
+},
+"ALWTR.PA": {
+"nom": "Watera",
+"site": "https://www.watera.com",
+"source": "yahoo"
+},
+"ALX.AS": {
+"nom": "Alumexx N.V.",
+"site": "https://alumexx.nl",
+"source": "yahoo"
+},
+"ALXIL.PA": {
+"nom": "Xilam Animation",
+"site": "https://xilam.com",
+"source": "yahoo"
+},
+"AM.PA": {
+"nom": "Dassault Aviation société anonyme",
+"site": "https://www.dassault-aviation.com",
+"source": "yahoo"
+},
+"AMG.AS": {
+"nom": "AMG Critical Materials N.V.",
+"site": "https://amg-nv.com",
+"source": "yahoo"
+},
+"AMI.MI": {
+"nom": "Friends S.p.A.",
+"site": "https://www.friendsitalia.it",
+"source": "yahoo"
+},
+"AMP.MI": {
+"nom": "Amplifon S.p.A.",
+"site": "https://www.amplifon.com",
+"source": "yahoo"
+},
+"AMUN.PA": {
+"nom": "Amundi S.A.",
+"site": "https://legroupe.amundi.com",
+"source": "yahoo"
+},
+"AMUND.AS": {
+"nom": "Almunda Professionals N.V.",
+"site": "https://www.novisource.nl",
+"source": "yahoo"
+},
+"ANDF.OL": {
+"nom": "Andfjord Salmon Group AS",
+"site": "https://www.andfjordsalmon.com",
+"source": "yahoo"
+},
+"ANIM.MI": {
+"nom": "Anima Holding SpA",
+"site": "https://www.animaholding.it",
+"source": "yahoo"
+},
+"ANTIN.PA": {
+"nom": "Antin Infrastructure Partners S.A.",
+"site": "https://www.antin-ip.com",
+"source": "yahoo"
+},
+"APAM.AS": {
+"nom": "Aperam S.A.",
+"site": "https://www.aperam.com",
+"source": "yahoo"
+},
+"APR.OL": {
+"nom": "Appear ASA",
+"site": "https://www.appear.net",
+"source": "yahoo"
+},
+"AQUA.OL": {
+"nom": "Aqualis ASA",
+"site": "https://aqualis-group.com",
+"source": "yahoo"
+},
+"ARAMI.PA": {
+"nom": "Aramis Group SAS",
+"site": "https://aramis.group",
+"source": "yahoo"
+},
+"ARBS.MI": {
+"nom": "Arterra Bioscience S.p.A.",
+"site": "https://www.arterrabio.it",
+"source": "yahoo"
+},
+"ARCAD.AS": {
+"nom": "Arcadis NV",
+"site": "https://www.arcadis.com",
+"source": "yahoo"
+},
+"ARCH.OL": {
+"nom": "Archer Limited",
+"site": "https://www.archerwell.com",
+"source": "yahoo"
+},
+"AREIT.PA": {
+"nom": "Altareit SCA",
+"site": "https://www.altareit.com",
+"source": "yahoo"
+},
+"ARG.PA": {
+"nom": "Argan SA",
+"site": "https://www.argan.fr",
+"source": "yahoo"
+},
+"ARGX.BR": {
+"nom": "argenx SE",
+"site": "https://argenx.com",
+"source": "yahoo"
+},
+"ARIS.MI": {
+"nom": "Ariston Holding N.V.",
+"site": "https://www.aristongroup.com",
+"source": "yahoo"
+},
+"ARN.MI": {
+"nom": "Alerion Clean Power S.p.A.",
+"site": "https://www.alerion.it",
+"source": "yahoo"
+},
+"ARR.OL": {
+"nom": "Arribatec Group ASA",
+"site": "https://www.arribatec.com",
+"source": "yahoo"
+},
+"ARTE.PA": {
+"nom": "Artea SA",
+"site": "https://www.groupe-artea.fr",
+"source": "yahoo"
+},
+"ARTO.PA": {
+"nom": "Société Industrielle et Financière de l'Artois Société anonyme",
+"site": "https://sif-artois.fr",
+"source": "yahoo"
+},
+"ARVEN.PA": {
+"nom": "Arverne Group S.A.",
+"site": "https://www.arverne.earth",
+"source": "yahoo"
+},
+"ASC.MI": {
+"nom": "Ascopiave S.p.A.",
+"site": "https://www.gruppoascopiave.it",
+"source": "yahoo"
+},
+"ASCE.BR": {
+"nom": "Ascencio SA",
+"site": "https://www.ascencio.be",
+"source": "yahoo"
+},
+"ASM.AS": {
+"nom": "ASM International NV",
+"site": "https://www.asm.com",
+"source": "yahoo"
+},
+"ASML.AS": {
+"nom": "ASML Holding N.V.",
+"site": "https://www.asml.com",
+"source": "yahoo"
+},
+"ASRNL.AS": {
+"nom": "ASR Nederland N.V.",
+"site": "https://www.asrnl.com",
+"source": "yahoo"
+},
+"ASY.PA": {
+"nom": "Assystem S.A.",
+"site": "https://www.assystem.com",
+"source": "yahoo"
+},
+"ATE.PA": {
+"nom": "Alten S.A.",
+"site": "https://www.alten.com",
+"source": "yahoo"
+},
+"ATEA.OL": {
+"nom": "Atea ASA",
+"site": "https://www.atea.com",
+"source": "yahoo"
+},
+"ATEB.BR": {
+"nom": "Atenor SA",
+"site": "https://www.atenor.eu",
+"source": "yahoo"
+},
+"ATEME.PA": {
+"nom": "ATEME SA",
+"site": "https://www.ateme.com",
+"source": "yahoo"
+},
+"ATLD.PA": {
+"nom": "Atland SAS",
+"site": "https://www.fonciere-atland.fr",
+"source": "yahoo"
+},
+"ATO.PA": {
+"nom": "Atos Group",
+"site": "https://www.atosgroup.com",
+"source": "yahoo"
+},
+"AUB.PA": {
+"nom": "Aubay Société Anonyme",
+"site": "https://www.aubay.com",
+"source": "yahoo"
+},
+"AURE.PA": {
+"nom": "Aurea SA",
+"site": "https://www.aurea-france.com",
+"source": "yahoo"
+},
+"AURG.OL": {
+"nom": "Aurskog Sparebank",
+"site": "https://aurskog-sparebank.no",
+"source": "yahoo"
+},
+"AUSS.OL": {
+"nom": "Austevoll Seafood ASA",
+"site": "https://www.auss.no",
+"source": "yahoo"
+},
+"AUTME.MI": {
+"nom": "Autostrade Meridionali S.p.A.",
+"site": "https://www.autostrademeridionali.it",
+"source": "yahoo"
+},
+"AUTO.OL": {
+"nom": "AutoStore Holdings Ltd.",
+"site": "https://www.autostoresystem.com",
+"source": "yahoo"
+},
+"AVIO.MI": {
+"nom": "Avio S.p.A.",
+"site": "https://www.avio.com",
+"source": "yahoo"
+},
+"AVTX.AS": {
+"nom": "Avantium N.V.",
+"site": "https://www.avantium.com",
+"source": "yahoo"
+},
+"AXS.AS": {
+"nom": "Accsys Technologies PLC",
+"site": "https://www.accsysplc.com",
+"source": "yahoo"
+},
+"AYV.PA": {
+"nom": "Ayvens",
+"site": "https://www.ayvens.com",
+"source": "yahoo"
+},
+"AZE.BR": {
+"nom": "Azelis Group NV",
+"site": "https://www.azelis.com",
+"source": "yahoo"
+},
+"AZM.MI": {
+"nom": "Azimut Holding S.p.A.",
+"site": "https://www.azimut-group.com",
+"source": "yahoo"
+},
+"AZRN.AS": {
+"nom": "Azerion Group N.V.",
+"site": "https://www.azerion.com",
+"source": "yahoo"
+},
+"AZT.OL": {
+"nom": "ArcticZymes Technologies ASA",
+"site": "https://www.arcticzymes.com",
+"source": "yahoo"
+},
+"B.MI": {
+"nom": "Bastogi S.p.A.",
+"site": "https://www.bastogi.com",
+"source": "yahoo"
+},
+"B2I.OL": {
+"nom": "B2 Impact ASA",
+"site": "https://www.b2-impact.com",
+"source": "yahoo"
+},
+"BAIN.PA": {
+"nom": "Société Anonyme des Bains de Mer et du Cercle des Étrangers à Monaco",
+"site": "https://www.montecarlosbm.com",
+"source": "yahoo"
+},
+"BAKKA.OL": {
+"nom": "P/F Bakkafrost",
+"site": "https://www.bakkafrost.com",
+"source": "yahoo"
+},
+"BALT.OL": {
+"nom": "Baltic Sea Properties AS",
+"site": "https://www.balticsea.no",
+"source": "yahoo"
+},
+"BAMI.MI": {
+"nom": "Banco BPM S.p.A.",
+"site": "https://www.bancobpm.it",
+"source": "yahoo"
+},
+"BAMNB.AS": {
+"nom": "Koninklijke BAM Groep nv",
+"site": "https://www.bam.com",
+"source": "yahoo"
+},
+"BAN.MI": {
+"nom": "BasicNet S.p.A.",
+"site": "https://www.basicnet.com",
+"source": "yahoo"
+},
+"BANI.BR": {
+"nom": "Banimmo SA",
+"site": "https://www.banimmo.be",
+"source": "yahoo"
+},
+"BANQ.BR": {
+"nom": "Banqup Group SA",
+"site": "https://www.banqup.com",
+"source": "yahoo"
+},
+"BAR.BR": {
+"nom": "Barco NV",
+"site": "https://www.barco.com",
+"source": "yahoo"
+},
+"BARRA.OL": {
+"nom": "Barramundi Group Ltd.",
+"site": "https://barramundi.com",
+"source": "yahoo"
+},
+"BASS.PA": {
+"nom": "BASSAC Société anonyme",
+"site": "https://www.bassac.fr",
+"source": "yahoo"
+},
+"BB.PA": {
+"nom": "Société BIC SA",
+"site": "https://corporate.bic.com/en-us",
+"source": "yahoo"
+},
+"BC.MI": {
+"nom": "Brunello Cucinelli S.p.A.",
+"site": "https://www.brunellocucinelli.it",
+"source": "yahoo"
+},
+"BCP.LS": {
+"nom": "Banco Comercial Português, S.A.",
+"site": "https://www.millenniumbcp.pt",
+"source": "yahoo"
+},
+"BCS.OL": {
+"nom": "Bergen Carbon Solutions AS",
+"site": "https://bergencarbonsolutions.com",
+"source": "yahoo"
+},
+"BDB.MI": {
+"nom": "Banco di Desio e della Brianza S.p.A.",
+"site": "https://www.bancodesio.it",
+"source": "yahoo"
+},
+"BEC.MI": {
+"nom": "B&C Speakers S.p.A.",
+"site": "https://www.bcspeakers.com",
+"source": "yahoo"
+},
+"BEKB.BR": {
+"nom": "NV Bekaert SA",
+"site": "https://www.bekaert.com",
+"source": "yahoo"
+},
+"BELL.MI": {
+"nom": "Bellini Nautica S.p.A.",
+"site": "https://www.bellininautica.it",
+"source": "yahoo"
+},
+"BELYS.BR": {
+"nom": "Belysse Group NV",
+"site": "https://www.belysse.com",
+"source": "yahoo"
+},
+"BEN.PA": {
+"nom": "Bénéteau S.A.",
+"site": "https://beneteau-group.com",
+"source": "yahoo"
+},
+"BESI.AS": {
+"nom": "BE Semiconductor Industries N.V.",
+"site": "https://www.besi.com",
+"source": "yahoo"
+},
+"BEWI.OL": {
+"nom": "BEWI ASA",
+"site": "https://bewi.com",
+"source": "yahoo"
+},
+"BFF.MI": {
+"nom": "BFF Bank S.p.A.",
+"site": "https://www.bff.com",
+"source": "yahoo"
+},
+"BFG.MI": {
+"nom": "B.F. S.p.A.",
+"site": "https://www.bfspa.it",
+"source": "yahoo"
+},
+"BFIT.AS": {
+"nom": "Basic-Fit N.V.",
+"site": "https://corporate.basic-fit.com",
+"source": "yahoo"
+},
+"BGN.MI": {
+"nom": "Banca Generali S.p.A.",
+"site": "https://www.bancagenerali.com",
+"source": "yahoo"
+},
+"BGO.PA": {
+"nom": "Belgrano",
+"site": "https://chargeurs.com",
+"source": "yahoo"
+},
+"BIEN.OL": {
+"nom": "Bien Sparebank ASA",
+"site": "https://www.bien.no",
+"source": "yahoo"
+},
+"BIM.PA": {
+"nom": "bioMérieux S.A.",
+"site": "https://www.biomerieux.com",
+"source": "yahoo"
+},
+"BINT.OL": {
+"nom": "Bevest ASA",
+"site": "https://bewiinvest.com",
+"source": "yahoo"
+},
+"BIRG.IR": {
+"nom": "Bank of Ireland Group plc",
+"site": "https://www.bankofireland.com",
+"source": "yahoo"
+},
+"BLC.PA": {
+"nom": "Bastide Le Confort Médical SA",
+"site": "https://www.bastideleconfortmedical.com",
+"source": "yahoo"
+},
+"BLEE.PA": {
+"nom": "Bleecker Société Anonyme",
+"site": "https://www.bleecker.fr",
+"source": "yahoo"
+},
+"BMA.OL": {
+"nom": "Byggma ASA",
+"site": "https://www.byggma.no",
+"source": "yahoo"
+},
+"BMED.MI": {
+"nom": "Banca Mediolanum S.p.A.",
+"site": "https://www.bancamediolanum.it",
+"source": "yahoo"
+},
+"BMPS.MI": {
+"nom": "Banca Monte dei Paschi di Siena S.p.A.",
+"site": "https://www.gruppomps.it",
+"source": "yahoo"
+},
+"BN.PA": {
+"nom": "Danone S.A.",
+"site": "https://www.danone.com",
+"source": "yahoo"
+},
+"BNB.BR": {
+"nom": "Banque nationale de Belgique SA",
+"site": "https://www.nbb.be",
+"source": "yahoo"
+},
+"BNBS.PA": {
+"nom": "Delta Drone SA",
+"site": "https://tonnerdrones.com/",
+"source": "recherche"
+},
+"BNJ.AS": {
+"nom": "Banijay Group N.V.",
+"site": "https://group.banijay.com",
+"source": "yahoo"
+},
+"BNOR.OL": {
+"nom": "BlueNord ASA",
+"site": "https://www.bluenord.com",
+"source": "yahoo"
+},
+"BNORE28-PRO-ESG.OL": {
+"nom": "Bane NOR Eiendom AS 23/29 5.00p",
+"site": "https://www.banenoreiendom.no/",
+"source": "recherche"
+},
+"BNP.PA": {
+"nom": "BNP Paribas SA",
+"site": "https://group.bnpparibas",
+"source": "yahoo"
+},
+"BO.MI": {
+"nom": "Borgosesia S.p.A.",
+"site": "https://www.borgosesiaspa.com",
+"source": "yahoo"
+},
+"BOHUS.OL": {
+"nom": "Bohus ASA",
+"site": "https://www.bohusasa.com",
+"source": "yahoo"
+},
+"BOI.PA": {
+"nom": "Boiron SA",
+"site": "https://www.boiron.fr",
+"source": "yahoo"
+},
+"BOL.PA": {
+"nom": "Bolloré SE",
+"site": "https://www.bollore.com",
+"source": "yahoo"
+},
+"BON.PA": {
+"nom": "Bonduelle SCA",
+"site": "https://www.bonduelle.com",
+"source": "yahoo"
+},
+"BONHR.OL": {
+"nom": "Bonheur ASA",
+"site": "https://www.bonheur.no",
+"source": "yahoo"
+},
+"BOR.OL": {
+"nom": "Borgestad ASA",
+"site": "https://borgestad.no",
+"source": "yahoo"
+},
+"BORR.OL": {
+"nom": "Borr Drilling Limited",
+"site": "https://borrdrilling.com",
+"source": "yahoo"
+},
+"BOUV.OL": {
+"nom": "Bouvet ASA",
+"site": "https://www.bouvet.no",
+"source": "yahoo"
+},
+"BPE.MI": {
+"nom": "BPER Banca SpA",
+"site": "https://www.bper.it",
+"source": "yahoo"
+},
+"BPOST.BR": {
+"nom": "bpost NV/SA",
+"site": "https://bnode.com",
+"source": "yahoo"
+},
+"BRE.MI": {
+"nom": "Brembo N.V.",
+"site": "https://www.brembo.com",
+"source": "yahoo"
+},
+"BREB.BR": {
+"nom": "Brederode SA",
+"site": "https://www.brederode.eu",
+"source": "yahoo"
+},
+"BRG.OL": {
+"nom": "Borregaard ASA",
+"site": "https://www.borregaard.com",
+"source": "yahoo"
+},
+"BRI.MI": {
+"nom": "Brioschi Sviluppo Immobiliare S.p.A.",
+"site": "https://www.brioschi.it",
+"source": "yahoo"
+},
+"BRNL.AS": {
+"nom": "Brunel International N.V.",
+"site": "https://brunelinternational.net",
+"source": "yahoo"
+},
+"BSD.PA": {
+"nom": "Bourse Direct SA",
+"site": "https://groupe.boursedirect.fr",
+"source": "yahoo"
+},
+"BSS.MI": {
+"nom": "Biesse S.p.A.",
+"site": "https://www.biesse.com",
+"source": "yahoo"
+},
+"BST.MI": {
+"nom": "Banca Sistema S.p.A.",
+"site": "https://www.bancasistema.it",
+"source": "yahoo"
+},
+"BTLS.BR": {
+"nom": "Biotalys NV",
+"site": "https://biotalys.com",
+"source": "yahoo"
+},
+"BUR.PA": {
+"nom": "Burelle SA",
+"site": "https://burelle.fr",
+"source": "yahoo"
+},
+"BVI.PA": {
+"nom": "Bureau Veritas SA",
+"site": "https://group.bureauveritas.com",
+"source": "yahoo"
+},
+"BWE.OL": {
+"nom": "BW Energy Limited",
+"site": "https://www.bwenergy.no",
+"source": "yahoo"
+},
+"BWLPG.OL": {
+"nom": "BW LPG Limited",
+"site": "https://www.bwlpg.com",
+"source": "yahoo"
+},
+"BWO.OL": {
+"nom": "BW Offshore Limited",
+"site": "https://www.bwoffshore.com",
+"source": "yahoo"
+},
+"BZU.MI": {
+"nom": "Buzzi S.p.A.",
+"site": "https://www.buzzi.com",
+"source": "yahoo"
+},
+"C5H.IR": {
+"nom": "Cairn Homes plc",
+"site": "https://www.cairnhomes.com",
+"source": "yahoo"
+},
+"CA.PA": {
+"nom": "Carrefour SA",
+"site": "https://www.carrefour.com",
+"source": "yahoo"
+},
+"CABKA.AS": {
+"nom": "Cabka N.V.",
+"site": "https://www.cabka.com",
+"source": "yahoo"
+},
+"CAF.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel de Paris et d'Ile-de-France",
+"site": "https://www.credit-agricole.fr/ca-paris/particulier.html",
+"source": "yahoo"
+},
+"CAI.MI": {
+"nom": "Cairo Communication S.p.A.",
+"site": "https://www.cairocommunication.it",
+"source": "yahoo"
+},
+"CALT.MI": {
+"nom": "Caltagirone SpA",
+"site": "https://www.caltagironespa.it",
+"source": "yahoo"
+},
+"CAMB.BR": {
+"nom": "Campine NV",
+"site": "https://www.campine.com",
+"source": "yahoo"
+},
+"CAMBI.OL": {
+"nom": "Cambi ASA",
+"site": "https://www.cambi.com",
+"source": "yahoo"
+},
+"CAP.PA": {
+"nom": "Capgemini SE",
+"site": "https://www.capgemini.com",
+"source": "yahoo"
+},
+"CAPSL.OL": {
+"nom": "Capsol Technologies ASA",
+"site": "https://www.capsoltechnologies.com",
+"source": "yahoo"
+},
+"CAPT.OL": {
+"nom": "Capital Tankers Corp.",
+"site": "https://www.capitaltankers.com",
+"source": "yahoo"
+},
+"CARM.PA": {
+"nom": "Carmila S.A.",
+"site": "https://www.carmila.com",
+"source": "yahoo"
+},
+"CAT31.PA": {
+"nom": "Caisse Regionale de Credit Agricole Mutuel Toulouse 31",
+"site": "https://www.credit-agricole.fr/ca-toulouse31/particulier.html",
+"source": "yahoo"
+},
+"CAVEN.OL": {
+"nom": "Cavendish Hydrogen ASA",
+"site": "https://cavendishh2.com",
+"source": "yahoo"
+},
+"CBDG.PA": {
+"nom": "Compagnie du Cambodge",
+"site": "https://www.compagnie-du-cambodge.com/fr-fr",
+"source": "yahoo"
+},
+"CBOT.PA": {
+"nom": "CBo Territoria SA",
+"site": "https://www.cboterritoria.com",
+"source": "yahoo"
+},
+"CBSAB.PA": {
+"nom": "Crypto Blockchain Industries SA",
+"site": "https://www.blockchain.com/",
+"source": "recherche"
+},
+"CCEP.AS": {
+"nom": "Coca-Cola Europacific Partners PLC",
+"site": "https://www.cocacolaep.com",
+"source": "yahoo"
+},
+"CCN.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel de Normandie-Seine Société coopérative",
+"site": "https://www.credit-agricole.fr/ca-normandie-seine/particulier.html",
+"source": "yahoo"
+},
+"CDA.PA": {
+"nom": "Compagnie des Alpes SA",
+"site": "https://www.compagniedesalpes.com",
+"source": "yahoo"
+},
+"CDG.MI": {
+"nom": "Casta Diva Group S.p.A.",
+"site": "https://www.castadivagroup.com",
+"source": "yahoo"
+},
+"CDI.PA": {
+"nom": "Christian Dior SE",
+"site": "https://www.dior-finance.com",
+"source": "yahoo"
+},
+"CDLR.OL": {
+"nom": "Cadeler plc",
+"site": "https://www.cadeler.com",
+"source": "yahoo"
+},
+"CE.MI": {
+"nom": "Credito Emiliano S.p.A.",
+"site": "https://www.credem.it",
+"source": "yahoo"
+},
+"CED.MI": {
+"nom": "Caltagirone Editore SpA",
+"site": "https://www.caltagironeeditore.com",
+"source": "yahoo"
+},
+"CELL.MI": {
+"nom": "Cellularline S.p.A.",
+"site": "https://www.cellularlinegroup.com",
+"source": "yahoo"
+},
+"CEM.MI": {
+"nom": "Cementir Holding N.V.",
+"site": "https://www.cementirholding.com",
+"source": "yahoo"
+},
+"CEN.PA": {
+"nom": "Groupe CRIT SA",
+"site": "https://www.groupe-crit.com",
+"source": "yahoo"
+},
+"CENER.BR": {
+"nom": "Cenergy Holdings SA",
+"site": "https://cenergyholdings.com",
+"source": "yahoo"
+},
+"CFEB.BR": {
+"nom": "Compagnie d'Entreprises CFE SA",
+"site": "https://www.cfe.be",
+"source": "yahoo"
+},
+"CFL.MI": {
+"nom": "Cofle S.p.A.",
+"site": "https://www.cofle.com",
+"source": "yahoo"
+},
+"CFV.MI": {
+"nom": "Confinvest Oro S.p.A.",
+"site": "https://www.confinvest.it",
+"source": "yahoo"
+},
+"CGF.MI": {
+"nom": "Cogefeed S.p.A.",
+"site": "https://www.cogefeed.it",
+"source": "yahoo"
+},
+"CIR.MI": {
+"nom": "CIR S.p.A. - Compagnie Industriali Riunite",
+"site": "https://www.cirgroup.it",
+"source": "yahoo"
+},
+"CIRC.MI": {
+"nom": "Circle S.p.A.",
+"site": "https://www.circlegroup.eu",
+"source": "yahoo"
+},
+"CIV.PA": {
+"nom": "Caisse régionale de Crédit Agricole Mutuel d'Ille-et-Vilaine Société coopérative",
+"site": "https://www.credit-agricole.fr/ca-illeetvilaine/particulier.html",
+"source": "yahoo"
+},
+"CLARI.PA": {
+"nom": "Clariane SE",
+"site": "https://www.clariane.com",
+"source": "yahoo"
+},
+"CLE.MI": {
+"nom": "Class Editori Spa",
+"site": "https://www.classeditori.it",
+"source": "yahoo"
+},
+"CLF.MI": {
+"nom": "Caleffi S.p.A.",
+"site": "https://www.caleffigroup.it",
+"source": "yahoo"
+},
+"CLI.MI": {
+"nom": "Centrale del Latte d'Italia S.p.A.",
+"site": "https://centralelatteitalia.com",
+"source": "yahoo"
+},
+"CLOUD.OL": {
+"nom": "Cloudberry Clean Energy ASA",
+"site": "https://www.cloudberry.no",
+"source": "yahoo"
+},
+"CMB.MI": {
+"nom": "Cembre S.p.A.",
+"site": "https://www.cembre.it",
+"source": "yahoo"
+},
+"CMBT.BR": {
+"nom": "Cmb.Tech NV",
+"site": "https://www.cmb.tech",
+"source": "yahoo"
+},
+"CMBTO.OL": {
+"nom": "Cmb.Tech NV",
+"site": "https://www.cmb.tech",
+"source": "yahoo"
+},
+"CMCOM.AS": {
+"nom": "CM.com N.V.",
+"site": "https://www.cm.com",
+"source": "yahoo"
+},
+"CMO.PA": {
+"nom": "Caisse Régionale de Crédit Agricole du Morbihan",
+"site": "https://www.credit-agricole.fr/ca-morbihan/particulier.html",
+"source": "yahoo"
+},
+"CMTL.MI": {
+"nom": "Com.Tel S.p.A.",
+"site": "https://www.comtelitalia.it",
+"source": "yahoo"
+},
+"CNDF.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel Nord de France Société coopérative",
+"site": "https://communication.ca-norddefrance.fr/",
+"source": "yahoo"
+},
+"CO.PA": {
+"nom": "Casino, Guichard-Perrachon S.A.",
+"site": "https://www.plesio.fr",
+"source": "yahoo"
+},
+"COBH.BR": {
+"nom": "Brouwerij Handelsmaatschappij NV",
+"site": "https://haacht.com",
+"source": "yahoo"
+},
+"CODE.OL": {
+"nom": "CodeLab Capital AS",
+"site": "https://www.codelabcapital.com",
+"source": "yahoo"
+},
+"COFA.PA": {
+"nom": "COFACE SA",
+"site": "https://www.coface.com",
+"source": "yahoo"
+},
+"COH.PA": {
+"nom": "Coheris SA",
+"site": "https://www.chapsvision.com/fr/solution/crm/",
+"source": "yahoo"
+},
+"COLR.BR": {
+"nom": "Colruyt Group N.V.",
+"site": "https://www.colruytgroup.com",
+"source": "yahoo"
+},
+"COLT.AS": {
+"nom": "Colt CZ Group SE",
+"site": "https://www.coltczgroup.com",
+"source": "yahoo"
+},
+"COM.MI": {
+"nom": "Comer Industries S.p.A.",
+"site": "https://www.comerindustries.com",
+"source": "yahoo"
+},
+"COMB.BR": {
+"nom": "Compagnie du Bois Sauvage S.A.",
+"site": "https://www.bois-sauvage.be",
+"source": "yahoo"
+},
+"CONTX.OL": {
+"nom": "ContextVision AB (publ)",
+"site": "https://www.contextvision.se",
+"source": "yahoo"
+},
+"COR.LS": {
+"nom": "Corticeira Amorim, S.G.P.S., S.A.",
+"site": "https://www.amorim.com",
+"source": "yahoo"
+},
+"CORE.MI": {
+"nom": "Allcore S.p.A.",
+"site": "https://allcore.it",
+"source": "yahoo"
+},
+"COSH.OL": {
+"nom": "Constellation Oil Services Holding S.A.",
+"site": "https://www.theconstellation.com",
+"source": "yahoo"
+},
+"COSMO.MI": {
+"nom": "Farmacosmo S.p.A.",
+"site": "https://www.farmacosmo.it",
+"source": "yahoo"
+},
+"COTY.PA": {
+"nom": "Coty Inc.",
+"site": "https://www.coty.com",
+"source": "yahoo"
+},
+"COV.PA": {
+"nom": "Covivio",
+"site": "https://www.covivio.eu/en",
+"source": "yahoo"
+},
+"COVH.PA": {
+"nom": "Covivio Hotels",
+"site": "https://www.covivio-hotels.fr",
+"source": "yahoo"
+},
+"CPINV.BR": {
+"nom": "Care Property Invest NV",
+"site": "https://carepropertyinvest.be",
+"source": "yahoo"
+},
+"CPR.MI": {
+"nom": "Davide Campari-Milano N.V.",
+"site": "https://www.camparigroup.com",
+"source": "yahoo"
+},
+"CRAP.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel Alpes Provence Société coopérative",
+"site": "https://www.credit-agricole.fr/ca-alpesprovence/particulier.html",
+"source": "yahoo"
+},
+"CRAV.PA": {
+"nom": "Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée",
+"site": "https://www.credit-agricole.fr/ca-atlantique-vendee",
+"source": "yahoo"
+},
+"CRBN.AS": {
+"nom": "Corbion N.V.",
+"site": "https://www.corbion.com",
+"source": "yahoo"
+},
+"CRBP2.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel Brie Picardie Société coopérative",
+"site": "https://ca-briepicardie.com",
+"source": "yahoo"
+},
+"CRL.MI": {
+"nom": "Carel Industries S.p.A.",
+"site": "https://www.carel.com",
+"source": "yahoo"
+},
+"CRLA.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel du Languedoc Société coopérative",
+"site": "https://www.credit-agricole.fr/ca-languedoc/particulier.html",
+"source": "yahoo"
+},
+"CRLO.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel Loire Haute-Loire Société coopérative",
+"site": "https://www.credit-agricole.fr",
+"source": "yahoo"
+},
+"CRNA.OL": {
+"nom": "Circio Holding ASA",
+"site": "https://www.circio.com",
+"source": "yahoo"
+},
+"CROS.PA": {
+"nom": "Crosswood SA",
+"site": "https://www.crosswood.fr",
+"source": "yahoo"
+},
+"CRSU.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel Sud Rhône Alpes",
+"site": "https://www.credit-agricole.fr/ca-sudrhonealpes/particulier.html",
+"source": "yahoo"
+},
+"CRTO.PA": {
+"nom": "Caisse Régionale de Crédit Agricole Mutuel de la Touraine et du Poitou Société Coopérative",
+"site": "https://www.credit-agricole.fr",
+"source": "yahoo"
+},
+"CS.PA": {
+"nom": "AXA SA",
+"site": "https://www.axa.com",
+"source": "yahoo"
+},
+"CSG.AS": {
+"nom": "CSG N.V.",
+"site": "https://csg.com",
+"source": "yahoo"
+},
+"CSP.MI": {
+"nom": "CSP International Fashion Group S.p.A.",
+"site": "https://cspinternational.it",
+"source": "yahoo"
+},
+"CTAC.AS": {
+"nom": "Ctac N.V.",
+"site": "https://www.ctac.nl",
+"source": "yahoo"
+},
+"CTPNV.AS": {
+"nom": "CTP N.V.",
+"site": "https://www.ctp.eu",
+"source": "yahoo"
+},
+"CTT.LS": {
+"nom": "CTT - Correios De Portugal, S.A.",
+"site": "https://www.ctt.pt",
+"source": "yahoo"
+},
+"CTUS.OL": {
+"nom": "Cetus Maritime Holdings Limited",
+"site": "https://www.cetusmaritime.com",
+"source": "yahoo"
+},
+"CVC.AS": {
+"nom": "CVC Capital Partners plc",
+"site": "https://www.cvc.com",
+"source": "yahoo"
+},
+"CVG.MI": {
+"nom": "Convergenze S.p.A. Società Benefit",
+"site": "https://convergenze.it",
+"source": "yahoo"
+},
+"CVX.PA": {
+"nom": "Carvolix SA",
+"site": "https://www.carvolix.eu",
+"source": "yahoo"
+},
+"CY4.MI": {
+"nom": "Cy4gate S.p.A.",
+"site": "https://www.cy4gate.com",
+"source": "yahoo"
+},
+"CYB.MI": {
+"nom": "Cyberoo S.p.A.",
+"site": "https://cyberoo.com",
+"source": "yahoo"
+},
+"CYVIZ.OL": {
+"nom": "Cyviz AS",
+"site": "https://www.cyviz.com",
+"source": "yahoo"
+},
+"D.MI": {
+"nom": "Directa Sim S.p.A.",
+"site": "https://www.directa.it",
+"source": "yahoo"
+},
+"DAN.MI": {
+"nom": "Danieli & C. Officine Meccaniche S.p.A.",
+"site": "https://www.danieli.com",
+"source": "yahoo"
+},
+"DATA.MI": {
+"nom": "Datrix S.p.A.",
+"site": "https://datrixgroup.com",
+"source": "yahoo"
+},
+"DBA.MI": {
+"nom": "DBA Group S.p.A.",
+"site": "https://www.dbagroup.it",
+"source": "yahoo"
+},
+"DBG.PA": {
+"nom": "Derichebourg SA",
+"site": "https://www.derichebourg.com",
+"source": "yahoo"
+},
+"DBV.PA": {
+"nom": "DBV Technologies S.A.",
+"site": "https://www.dbv-technologies.com",
+"source": "yahoo"
+},
+"DDM.MI": {
+"nom": "Dedem S.p.A.",
+"site": "https://dedem.it",
+"source": "yahoo"
+},
+"DDRIL.OL": {
+"nom": "Dolphin Drilling AS",
+"site": "https://www.dolphindrilling.com",
+"source": "yahoo"
+},
+"DEA.MI": {
+"nom": "Distribuzione Elettrica Adriatica S.p.a.",
+"site": "https://www.deaelettrica.it/",
+"source": "recherche"
+},
+"DEC.PA": {
+"nom": "JCDecaux SE",
+"site": "https://www.jcdecaux.com",
+"source": "yahoo"
+},
+"DECB.BR": {
+"nom": "Deceuninck NV",
+"site": "https://www.deceuninck.com",
+"source": "yahoo"
+},
+"DEEZR.PA": {
+"nom": "Deezer S.A.",
+"site": "https://www.deezer.com",
+"source": "yahoo"
+},
+"DELIA.OL": {
+"nom": "Dellia Group ASA",
+"site": "https://www.dellia.com",
+"source": "yahoo"
+},
+"DEME.BR": {
+"nom": "DEME Group NV",
+"site": "https://www.deme-group.com",
+"source": "yahoo"
+},
+"DEX.MI": {
+"nom": "Dexelance S.p.A.",
+"site": "https://dexelance.com",
+"source": "yahoo"
+},
+"DFENS.OL": {
+"nom": "Fjord Defence Group ASA",
+"site": "https://www.fjorddefencegroup.no",
+"source": "yahoo"
+},
+"DG.PA": {
+"nom": "Vinci SA",
+"site": "https://www.vinci.com",
+"source": "yahoo"
+},
+"DGT.MI": {
+"nom": "DigiTouch S.p.A.",
+"site": "https://www.gruppodigitouch.it",
+"source": "yahoo"
+},
+"DHH.MI": {
+"nom": "Dominion Hosting Holding S.p.A.",
+"site": null,
+"source": null
+},
+"DIA.MI": {
+"nom": "DiaSorin S.p.A.",
+"site": "https://int.diasorin.com",
+"source": "yahoo"
+},
+"DIB.MI": {
+"nom": "Digital Bros S.p.A.",
+"site": "https://digitalbros.com",
+"source": "yahoo"
+},
+"DIE.BR": {
+"nom": "D'Ieteren Group SA",
+"site": "https://www.dieterengroup.com",
+"source": "yahoo"
+},
+"DIEG.BR": {
+"nom": "Immolease Trust NV",
+"site": "https://www.immolease.be/",
+"source": "recherche"
+},
+"DIM.PA": {
+"nom": "Sartorius Stedim Biotech S.A.",
+"site": "https://www.sartorius.com",
+"source": "yahoo"
+},
+"DIS.MI": {
+"nom": "d'Amico International Shipping S.A.",
+"site": "https://damicointernationalshipping.com",
+"source": "yahoo"
+},
+"DKUPL.PA": {
+"nom": "ADLPartner SA",
+"site": "https://www.dekuple.com/en",
+"source": "yahoo"
+},
+"DLG.MI": {
+"nom": "De'Longhi S.p.A.",
+"site": "https://www.delonghigroup.com/it",
+"source": "yahoo"
+},
+"DNB.OL": {
+"nom": "DNB Bank ASA",
+"site": "https://www.dnb.no",
+"source": "yahoo"
+},
+"DNO.OL": {
+"nom": "DNO ASA",
+"site": "https://www.dno.no",
+"source": "yahoo"
+},
+"DNR.MI": {
+"nom": "Industrie De Nora S.p.A.",
+"site": "https://www.denora.com",
+"source": "yahoo"
+},
+"DOFG.OL": {
+"nom": "DOF Group ASA",
+"site": "https://www.dof.com",
+"source": "yahoo"
+},
+"DOV.MI": {
+"nom": "doValue S.p.A.",
+"site": "https://www.dovalue.it",
+"source": "yahoo"
+},
+"DOX.MI": {
+"nom": "Doxee S.p.A.",
+"site": "https://www.doxee.com",
+"source": "yahoo"
+},
+"DPAM.PA": {
+"nom": "Les Docks des Pétroles d'Ambès -SA",
+"site": "https://www.dpasa.fr",
+"source": "yahoo"
+},
+"DPG.MI": {
+"nom": "Dipietro Group S.r.l.",
+"site": "https://www.dipietrogroup.it",
+"source": "yahoo"
+},
+"DPT.PA": {
+"nom": "S.T. Dupont S.A.",
+"site": "https://www.st-dupont.com",
+"source": "yahoo"
+},
+"DSFIR.AS": {
+"nom": "DSM-Firmenich AG",
+"site": "https://www.dsm-firmenich.com",
+"source": "yahoo"
+},
+"DSRT.OL": {
+"nom": "Desert Control AS",
+"site": "https://www.desertcontrol.com",
+"source": "yahoo"
+},
+"DSY.PA": {
+"nom": "Dassault Systèmes SE",
+"site": "https://www.3ds.com",
+"source": "yahoo"
+},
+"DVD.OL": {
+"nom": "3030 DVD AS",
+"site": "https://www.deepvaluedriller.no",
+"source": "yahoo"
+},
+"EAM.OL": {
+"nom": "EAM Solar AS",
+"site": "https://www.eam.no",
+"source": "yahoo"
+},
+"EAPI.PA": {
+"nom": "Euroapi S.A.",
+"site": "https://www.euroapi.com",
+"source": "yahoo"
+},
+"EARTH.AS": {
+"nom": "Green Earth Group N.V.",
+"site": "https://www.green.earth",
+"source": "yahoo"
+},
+"EAS2P.AS": {
+"nom": "Ease2pay N.V.",
+"site": "https://www.ease2pay.com",
+"source": "yahoo"
+},
+"EBUS.AS": {
+"nom": "Ebusco Holding N.V.",
+"site": "https://www.ebusco.com",
+"source": "yahoo"
+},
+"EC.PA": {
+"nom": "TotalEnergies EP Gabon Société Anonyme",
+"site": "https://ep.totalenergies.ga",
+"source": "yahoo"
+},
+"ECK.MI": {
+"nom": "Ecosuntek S.p.A.",
+"site": "https://www.ecosuntek.com",
+"source": "yahoo"
+},
+"ECMB.MI": {
+"nom": "Ecomembrane S.p.A.",
+"site": "https://www.ecomembrane.com",
+"source": "yahoo"
+},
+"ECMPA.AS": {
+"nom": "Eurocommercial Properties N.V.",
+"site": "https://www.eurocommercialproperties.com",
+"source": "yahoo"
+},
+"ECMPM.MI": {
+"nom": "Eurocommercial Properties N.V.",
+"site": "https://www.eurocommercialproperties.com",
+"source": "yahoo"
+},
+"ECNL.MI": {
+"nom": "Aquafil S.p.A.",
+"site": "https://www.aquafil.com",
+"source": "yahoo"
+},
+"ECONB.BR": {
+"nom": "Econocom Group SE",
+"site": "https://www.econocom.com",
+"source": "yahoo"
+},
+"EDAC.MI": {
+"nom": "EdiliziAcrobatica S.p.A.",
+"site": "https://ediliziacrobatica.com",
+"source": "yahoo"
+},
+"EDEN.PA": {
+"nom": "Edenred SE",
+"site": "https://www.edenred.com",
+"source": "yahoo"
+},
+"EDNR.MI": {
+"nom": "Edison S.p.A.",
+"site": "https://www.edison.it/it",
+"source": "yahoo"
+},
+"EDP.LS": {
+"nom": "EDP, S.A.",
+"site": "https://edp.com",
+"source": "yahoo"
+},
+"EDPR.LS": {
+"nom": "EDP Renewables, S.A.",
+"site": "https://www.edpr-investors.com",
+"source": "yahoo"
+},
+"EG7.IR": {
+"nom": "FBD Holdings plc",
+"site": "https://www.fbdgroup.com",
+"source": "yahoo"
+},
+"EGL.LS": {
+"nom": "Mota-Engil, SGPS, S.A.",
+"site": "https://www.mota-engil.com",
+"source": "yahoo"
+},
+"EGLA.MI": {
+"nom": "EuroGroup Laminations S.p.A.",
+"site": "https://www.eglagroup.com",
+"source": "yahoo"
+},
+"EIOF.OL": {
+"nom": "Eidesvik Offshore ASA",
+"site": "https://www.eidesvik.no",
+"source": "yahoo"
+},
+"EKI.PA": {
+"nom": "EKINOPS S.A.",
+"site": "https://www.ekinops.com",
+"source": "yahoo"
+},
+"EL.PA": {
+"nom": "EssilorLuxottica Société anonyme",
+"site": "https://www.essilorluxottica.com",
+"source": "yahoo"
+},
+"ELABS.OL": {
+"nom": "Elliptic Laboratories ASA",
+"site": "https://www.ellipticlabs.com",
+"source": "yahoo"
+},
+"ELB.MI": {
+"nom": "EdgeLab S.p.A.",
+"site": "https://www.edgelab.eu",
+"source": "yahoo"
+},
+"ELC.MI": {
+"nom": "Elica S.p.A.",
+"site": "https://www.elica.com",
+"source": "yahoo"
+},
+"ELEC.PA": {
+"nom": "Électricite de Strasbourg Société Anonyme",
+"site": "https://www.es.fr",
+"source": "yahoo"
+},
+"ELI.BR": {
+"nom": "Elia Group SA/NV",
+"site": "https://www.eliagroup.eu",
+"source": "yahoo"
+},
+"ELIOR.PA": {
+"nom": "Elior Group SA",
+"site": "https://www.eliorgroup.com",
+"source": "yahoo"
+},
+"ELIS.PA": {
+"nom": "Elis SA",
+"site": "https://www.fr.elis.com/en",
+"source": "yahoo"
+},
+"ELK.OL": {
+"nom": "Elkem ASA",
+"site": "https://www.elkem.com",
+"source": "yahoo"
+},
+"ELN.MI": {
+"nom": "EL.En. S.p.A.",
+"site": "https://elengroup.com",
+"source": "yahoo"
+},
+"ELO.OL": {
+"nom": "Elopak ASA",
+"site": "https://www.elopak.com",
+"source": "yahoo"
+},
+"EM.MI": {
+"nom": "Emak S.p.A.",
+"site": "https://www.emakgroup.it",
+"source": "yahoo"
+},
+"EMEIS.PA": {
+"nom": "emeis Société anonyme",
+"site": "https://www.emeis.com",
+"source": "yahoo"
+},
+"EN.PA": {
+"nom": "Bouygues SA",
+"site": "https://www.bouygues.com",
+"source": "yahoo"
+},
+"ENAV.MI": {
+"nom": "ENAV S.p.A.",
+"site": "https://www.enav.it",
+"source": "yahoo"
+},
+"ENDUR.OL": {
+"nom": "Endúr ASA",
+"site": "https://endur.no",
+"source": "yahoo"
+},
+"ENEL.MI": {
+"nom": "Enel SpA",
+"site": "https://www.enel.com",
+"source": "yahoo"
+},
+"ENERG.OL": {
+"nom": "Energeia AS",
+"site": "https://www.energeia.no",
+"source": "yahoo"
+},
+"ENGI.PA": {
+"nom": "Engie SA",
+"site": "https://www.engie.com",
+"source": "yahoo"
+},
+"ENH.OL": {
+"nom": "SED Energy Holdings Plc",
+"site": "https://www.energyholdings.cy",
+"source": "yahoo"
+},
+"ENI.MI": {
+"nom": "Eni S.p.A.",
+"site": "https://www.eni.com",
+"source": "yahoo"
+},
+"ENRGY.BR": {
+"nom": "EnergyVision NV",
+"site": "https://www.energyvision.be",
+"source": "yahoo"
+},
+"ENSU.OL": {
+"nom": "Ensurge Micropower ASA",
+"site": "https://www.ensurge.com",
+"source": "yahoo"
+},
+"ENTRA.OL": {
+"nom": "Entra ASA",
+"site": "https://www.entra.no",
+"source": "yahoo"
+},
+"ENV.MI": {
+"nom": "Enervit S.p.A.",
+"site": "https://www.enervit.com",
+"source": "yahoo"
+},
+"ENVI.AS": {
+"nom": "Envipco Holding N.V.",
+"site": "https://www.envipco.com",
+"source": "yahoo"
+},
+"ENVIP.OL": {
+"nom": "Envipco Holding N.V.",
+"site": "https://www.envipco.com",
+"source": "yahoo"
+},
+"ENX.PA": {
+"nom": "Euronext N.V.",
+"site": "https://www.euronext.com",
+"source": "yahoo"
+},
+"ENY.MI": {
+"nom": "Energy S.p.A.",
+"site": "https://www.energysynt.com",
+"source": "yahoo"
+},
+"EPR.OL": {
+"nom": "Europris ASA",
+"site": "https://www.europris.no",
+"source": "yahoo"
+},
+"EQNR.OL": {
+"nom": "Equinor ASA",
+"site": "https://www.equinor.com",
+"source": "yahoo"
+},
+"EQS.PA": {
+"nom": "Equasens Société anonyme",
+"site": "https://equasens.com",
+"source": "yahoo"
+},
+"EQUI.MI": {
+"nom": "Equita Group S.p.A.",
+"site": "https://www.equita.eu",
+"source": "yahoo"
+},
+"EQVA.OL": {
+"nom": "Eqva ASA",
+"site": "https://www.eqva.no",
+"source": "yahoo"
+},
+"ERA.PA": {
+"nom": "ERAMET S.A.",
+"site": "https://www.eramet.com",
+"source": "yahoo"
+},
+"ERC.AS": {
+"nom": "ER Capital N.V.",
+"site": "https://www.ercapital.nl/en",
+"source": "yahoo"
+},
+"ERF.PA": {
+"nom": "Eurofins Scientific SE",
+"site": "https://www.eurofins.com",
+"source": "yahoo"
+},
+"ERG.MI": {
+"nom": "ERG S.p.A.",
+"site": "https://www.erg.eu",
+"source": "yahoo"
+},
+"ESAU.MI": {
+"nom": "Esautomotion S.p.A.",
+"site": "https://www.esautomotion.com",
+"source": "yahoo"
+},
+"ESF.MI": {
+"nom": "Edil San Felice S.p.A.",
+"site": "https://www.edilsanfelice.it",
+"source": "yahoo"
+},
+"ESI.MI": {
+"nom": "ESI S.p.A.",
+"site": "https://www.esi-spa.com",
+"source": "yahoo"
+},
+"ESON.LS": {
+"nom": "Estoril Sol, SGPS, S.A.",
+"site": "https://www.estoril-solsgps.com",
+"source": "yahoo"
+},
+"ESPE.MI": {
+"nom": "Espe S.p.A.",
+"site": "https://www.espe.it",
+"source": "yahoo"
+},
+"ET.MI": {
+"nom": "Energy Time S.P.A.",
+"site": "https://www.energytime.it",
+"source": "yahoo"
+},
+"ETH.MI": {
+"nom": "Eurotech S.p.A.",
+"site": "https://www.eurotech.com",
+"source": "yahoo"
+},
+"ETL.PA": {
+"nom": "Eutelsat Communications S.A.",
+"site": "https://www.eutelsat.com",
+"source": "yahoo"
+},
+"ETS.MI": {
+"nom": "E.T.S. S.P.A. Engineering and Technical Services",
+"site": "https://www.etseng.it",
+"source": "yahoo"
+},
+"EUK.MI": {
+"nom": "EuKedos S.p.A.",
+"site": "https://www.eukedos.it",
+"source": "yahoo"
+},
+"EVISO.MI": {
+"nom": "eVISO S.p.A.",
+"site": "https://eviso.ai",
+"source": "yahoo"
+},
+"EVS.BR": {
+"nom": "EVS SA",
+"site": "https://www.evs.com",
+"source": "yahoo"
+},
+"EXA.PA": {
+"nom": "Exail Technologies",
+"site": "https://www.exail-technologies.com",
+"source": "yahoo"
+},
+"EXAI.MI": {
+"nom": "Expert.ai S.p.A.",
+"site": "https://www.expert.ai",
+"source": "yahoo"
+},
+"EXE.PA": {
+"nom": "EXEL Industries SA",
+"site": "https://www.exel-industries.com",
+"source": "yahoo"
+},
+"EXENS.PA": {
+"nom": "Exosens",
+"site": "https://www.exosens.com",
+"source": "yahoo"
+},
+"EXM.BR": {
+"nom": "Exmar NV",
+"site": "https://www.exmar.com",
+"source": "yahoo"
+},
+"EXO.AS": {
+"nom": "Exor N.V.",
+"site": "https://www.exor.com",
+"source": "yahoo"
+},
+"EXPL.PA": {
+"nom": "EPC Groupe",
+"site": "https://www.epc-groupe.com",
+"source": "yahoo"
+},
+"FAE.MI": {
+"nom": "FAE Technology S.p.A.",
+"site": "https://www.fae.technology",
+"source": "yahoo"
+},
+"FAGR.BR": {
+"nom": "Fagron NV",
+"site": "https://fagron.com",
+"source": "yahoo"
+},
+"FARM.MI": {
+"nom": "H-FARM S.p.A.",
+"site": "https://www.h-farm.com/en",
+"source": "yahoo"
+},
+"FAST.AS": {
+"nom": "Fastned B.V.",
+"site": "https://fastnedcharging.com",
+"source": "yahoo"
+},
+"FBK.MI": {
+"nom": "FinecoBank Banca Fineco S.p.A.",
+"site": "https://about.finecobank.com",
+"source": "yahoo"
+},
+"FCH.MI": {
+"nom": "Franchetti S.p.A.",
+"site": "https://www.franchetti.tech",
+"source": "yahoo"
+},
+"FCP.LS": {
+"nom": "Futebol Clube do Porto - Futebol, S.A.D.",
+"site": "https://www.fcporto.pt",
+"source": "yahoo"
+},
+"FCT.MI": {
+"nom": "Fincantieri S.p.A.",
+"site": "https://www.fincantieri.com",
+"source": "yahoo"
+},
+"FDA.MI": {
+"nom": "Fidia S.p.A.",
+"site": "https://www.fidia.it",
+"source": "yahoo"
+},
+"FDE.PA": {
+"nom": "La Française de l'Energie S.A.",
+"site": "https://www.francaisedelenergie.fr",
+"source": "yahoo"
+},
+"FDJU.PA": {
+"nom": "FDJ United",
+"site": "https://www.fdjunited.com",
+"source": "yahoo"
+},
+"FERGR.AS": {
+"nom": "Ferrari Group PLC",
+"site": "https://www.ferrarigroup.net",
+"source": "yahoo"
+},
+"FF.MI": {
+"nom": "Fine Foods & Pharmaceuticals N.T.M. S.p.A.",
+"site": "https://www.finefoods.it",
+"source": "yahoo"
+},
+"FFARM.AS": {
+"nom": "ForFarmers N.V.",
+"site": "https://www.forfarmersgroup.eu",
+"source": "yahoo"
+},
+"FFSB.OL": {
+"nom": "Flekkefjord Sparebank",
+"site": "https://flekkefjordsparebank.no",
+"source": "yahoo"
+},
+"FGA.PA": {
+"nom": "Figeac Aero Société Anonyme",
+"site": "https://www.figeac-aero.com",
+"source": "yahoo"
+},
+"FGR.PA": {
+"nom": "Eiffage SA",
+"site": "https://www.eiffage.com",
+"source": "yahoo"
+},
+"FIC.MI": {
+"nom": "First Capital S.p.A.",
+"site": "https://www.firstcapital.it",
+"source": "yahoo"
+},
+"FII.PA": {
+"nom": "Lisi S.A.",
+"site": "https://www.lisi-group.com",
+"source": "yahoo"
+},
+"FILA.MI": {
+"nom": "F.I.L.A. - Fabbrica Italiana Lapis ed Affini S.p.A.",
+"site": "https://www.filagroup.it",
+"source": "yahoo"
+},
+"FINM.PA": {
+"nom": "Financière Marjos SA",
+"site": "https://www.financiere-marjos.com",
+"source": "yahoo"
+},
+"FIPP.PA": {
+"nom": "FIPP S.A.",
+"site": "https://www.f-i-p-p.com",
+"source": "yahoo"
+},
+"FLOB.BR": {
+"nom": "Floridienne S.A.",
+"site": "https://www.floridienne.be",
+"source": "yahoo"
+},
+"FLOW.AS": {
+"nom": "Flow Traders Ltd.",
+"site": "https://www.flowtraders.com",
+"source": "yahoo"
+},
+"FLSP.BR": {
+"nom": "Flowsparks NV",
+"site": "https://www.flowsparks.com",
+"source": "yahoo"
+},
+"FLUX.BR": {
+"nom": "Fluxys Belgium SA",
+"site": "https://www.fluxys.com/en/about-us/fluxys-belgium",
+"source": "yahoo"
+},
+"FM.MI": {
+"nom": "Fiera Milano S.p.A.",
+"site": "https://www.fieramilano.it",
+"source": "yahoo"
+},
+"FMONC.PA": {
+"nom": "Financière Moncey Société anonyme",
+"site": "https://www.financiere-moncey.com",
+"source": "yahoo"
+},
+"FNAC.PA": {
+"nom": "Fnac Darty SA",
+"site": "https://www.fnacdarty.com",
+"source": "yahoo"
+},
+"FNM.MI": {
+"nom": "FNM S.p.A.",
+"site": "https://www.fnmgroup.it",
+"source": "yahoo"
+},
+"FORE.PA": {
+"nom": "La Forestière Equatoriale SA",
+"site": "https://www.forestiere-equatoriale.com",
+"source": "yahoo"
+},
+"FPE.MI": {
+"nom": "Fope S.p.A.",
+"site": "https://www.fope.com",
+"source": "yahoo"
+},
+"FR.PA": {
+"nom": "Valeo SE",
+"site": "https://www.valeo.com",
+"source": "yahoo"
+},
+"FRE.MI": {
+"nom": "Frendy Energy S.p.A.",
+"site": "https://frendyenergy.edison.it",
+"source": "yahoo"
+},
+"FREY.PA": {
+"nom": "Frey SA",
+"site": "https://www.frey.fr",
+"source": "yahoo"
+},
+"FRO.OL": {
+"nom": "Frontline plc",
+"site": "https://www.frontlineplc.cy",
+"source": "yahoo"
+},
+"FRVIA.PA": {
+"nom": "Forvia SE",
+"site": "https://www.forvia.com",
+"source": "yahoo"
+},
+"FSDV.PA": {
+"nom": "FSDV Société anonyme",
+"site": "https://fsdv.fr",
+"source": "yahoo"
+},
+"FUM.MI": {
+"nom": "Franchi Umberto Marmi S.p.A.",
+"site": "https://www.fum.it",
+"source": "yahoo"
+},
+"FUR.AS": {
+"nom": "Fugro N.V.",
+"site": "https://www.fugro.com",
+"source": "yahoo"
+},
+"G.MI": {
+"nom": "Assicurazioni Generali S.p.A.",
+"site": "https://www.generali.com",
+"source": "yahoo"
+},
+"GAB.MI": {
+"nom": "Gabetti Property Solutions S.p.A.",
+"site": "https://gabettigroup.com",
+"source": "yahoo"
+},
+"GALP.LS": {
+"nom": "Galp Energia, SGPS, S.A.",
+"site": "https://www.galp.com",
+"source": "yahoo"
+},
+"GAM.PA": {
+"nom": "Gaumont SA",
+"site": "https://www.gaumont.com",
+"source": "yahoo"
+},
+"GBLB.BR": {
+"nom": "Groupe Bruxelles Lambert SA",
+"site": "https://www.gbl.com",
+"source": "yahoo"
+},
+"GBT.PA": {
+"nom": "Guerbet SA",
+"site": "https://www.guerbet.com",
+"source": "yahoo"
+},
+"GDS.PA": {
+"nom": "Ramsay Générale de Santé SA",
+"site": "https://www.ramsaysante.fr",
+"source": "yahoo"
+},
+"GDT.MI": {
+"nom": "Guidotti Ships S.R.L.",
+"site": "https://www.guidottiships.it",
+"source": "yahoo"
+},
+"GE.MI": {
+"nom": "Gefran S.p.A.",
+"site": "https://www.gefran.com",
+"source": "yahoo"
+},
+"GEA.PA": {
+"nom": "Grenobloise d'Electronique et d'Automatismes Société Anonyme",
+"site": "https://www.gea.fr",
+"source": "yahoo"
+},
+"GEM.OL": {
+"nom": "Green Minerals AS",
+"site": "https://greenminerals.no",
+"source": "yahoo"
+},
+"GENO.OL": {
+"nom": "General Oceans ASA",
+"site": "https://www.generaloceans.com",
+"source": "yahoo"
+},
+"GENT.OL": {
+"nom": "Gentian Diagnostics ASA",
+"site": "https://www.gentian.com",
+"source": "yahoo"
+},
+"GEO.MI": {
+"nom": "Geox S.p.A.",
+"site": "https://www.geox.biz",
+"source": "yahoo"
+},
+"GEOS.OL": {
+"nom": "Golden Energy Offshore Services ASA",
+"site": "https://www.geoff.no",
+"source": "yahoo"
+},
+"GET.PA": {
+"nom": "Getlink SE",
+"site": "https://www.getlinkgroup.com",
+"source": "yahoo"
+},
+"GF.MI": {
+"nom": "Generalfinance S.p.A.",
+"site": "https://generalfinance.eu",
+"source": "yahoo"
+},
+"GFC.PA": {
+"nom": "Gecina",
+"site": "https://www.gecina.fr",
+"source": "yahoo"
+},
+"GHC.MI": {
+"nom": "Garofalo Health Care S.p.A.",
+"site": "https://www.garofalohealthcare.com",
+"source": "yahoo"
+},
+"GIGA.OL": {
+"nom": "Gigante Salmon AS",
+"site": "https://gigantesalmon.no",
+"source": "yahoo"
+},
+"GIMB.BR": {
+"nom": "Gimv NV",
+"site": "https://www.gimv.com/en/",
+"source": "yahoo"
+},
+"GJF.OL": {
+"nom": "Gjensidige Forsikring ASA",
+"site": "https://www.gjensidige.com",
+"source": "yahoo"
+},
+"GKP.OL": {
+"nom": "Gulf Keystone Petroleum Limited",
+"site": "https://www.gulfkeystone.com",
+"source": "yahoo"
+},
+"GL9.IR": {
+"nom": "Glanbia plc",
+"site": "https://www.glanbia.com",
+"source": "yahoo"
+},
+"GLE.PA": {
+"nom": "Société Générale Société anonyme",
+"site": "https://www.societegenerale.com",
+"source": "yahoo"
+},
+"GLINT.LS": {
+"nom": "Glintt Global, S.A.",
+"site": "https://www.glinttglobal.com",
+"source": "yahoo"
+},
+"GLO.PA": {
+"nom": "GL Events SA",
+"site": "https://www.gl-events.com",
+"source": "yahoo"
+},
+"GM.MI": {
+"nom": "Gentili Mosconi S.p.A.",
+"site": "https://www.gentilimosconi.it",
+"source": "yahoo"
+},
+"GMS.MI": {
+"nom": "Giocamondo Study S.p.A.",
+"site": "https://www.giocamondostudy.it",
+"source": "yahoo"
+},
+"GNFT.PA": {
+"nom": "Genfit S.A.",
+"site": "https://www.genfit.com",
+"source": "yahoo"
+},
+"GOD.OL": {
+"nom": "Goodtech ASA",
+"site": "https://goodtech.no",
+"source": "yahoo"
+},
+"GOLDR.OL": {
+"nom": "Gold Road International p.l.c.",
+"site": "https://goldroadplc.com",
+"source": "yahoo"
+},
+"GPE.PA": {
+"nom": "Groupe Pizzorno Environnement",
+"site": "https://www.pizzorno.com",
+"source": "yahoo"
+},
+"GPI.MI": {
+"nom": "GPI S.p.A.",
+"site": "https://www.gpigroup.com",
+"source": "yahoo"
+},
+"GPSY.MI": {
+"nom": "Giunti Psychometrics Holding S.p.A.",
+"site": "https://corporate.giuntipsy.com/en-en",
+"source": "yahoo"
+},
+"GRN.MI": {
+"nom": "Green Oleo S.p.A.",
+"site": "https://www.greenoleo.com",
+"source": "yahoo"
+},
+"GRONG.OL": {
+"nom": "Grong Sparebank",
+"site": "https://www.grong-sparebank.no",
+"source": "yahoo"
+},
+"GROW.MI": {
+"nom": "Growens S.p.A.",
+"site": "https://www.growens.io/en",
+"source": "yahoo"
+},
+"GRP.IR": {
+"nom": "Greencoat Renewables PLC",
+"site": "https://www.greencoat-renewables.com",
+"source": "yahoo"
+},
+"GRVO.PA": {
+"nom": "Graines Voltz S.A.",
+"site": "https://www.graines-voltz.com",
+"source": "yahoo"
+},
+"GSF.OL": {
+"nom": "Grieg Seafood ASA",
+"site": "https://griegseafood.com",
+"source": "yahoo"
+},
+"GSP.MI": {
+"nom": "Gas Plus S.p.A.",
+"site": "https://www.gasplus.it",
+"source": "yahoo"
+},
+"GTT.PA": {
+"nom": "Gaztransport & Technigaz SA",
+"site": "https://www.gtt.fr",
+"source": "yahoo"
+},
+"GUI.PA": {
+"nom": "Guillemot Corporation S.A.",
+"site": "https://www.guillemot.com",
+"source": "yahoo"
+},
+"GVR.IR": {
+"nom": "Glenveagh Properties PLC",
+"site": "https://glenveagh.ie",
+"source": "yahoo"
+},
+"GVS.MI": {
+"nom": "GVS S.p.A.",
+"site": "https://www.gvs.com",
+"source": "yahoo"
+},
+"GYL.OL": {
+"nom": "Gyldendal ASA",
+"site": "https://www.gyldendalasa.no",
+"source": "yahoo"
+},
+"HAFNI.OL": {
+"nom": "Hafnia Limited",
+"site": "https://hafnia.com",
+"source": "yahoo"
+},
+"HAL.AS": {
+"nom": "HAL Holding N.V",
+"site": "https://www.halholding.com",
+"source": "yahoo"
+},
+"HAUTO.OL": {
+"nom": "Höegh Autoliners ASA",
+"site": "https://www.hoeghautoliners.com",
+"source": "yahoo"
+},
+"HAV.OL": {
+"nom": "HAV Group ASA",
+"site": "https://www.havgroup.no",
+"source": "yahoo"
+},
+"HAVAS.AS": {
+"nom": "Havas N.V.",
+"site": "https://www.havas.com",
+"source": "yahoo"
+},
+"HAVI.OL": {
+"nom": "Havila Shipping ASA",
+"site": "https://www.havilashipping.no",
+"source": "yahoo"
+},
+"HBC.OL": {
+"nom": "Hofseth BioCare ASA",
+"site": "https://www.hofsethbiocare.com",
+"source": "yahoo"
+},
+"HCO.PA": {
+"nom": "High Co. SA",
+"site": "https://www.highco.com",
+"source": "yahoo"
+},
+"HDF.PA": {
+"nom": "Hydrogène de France Société anonyme",
+"site": "https://www.hdf-energy.com",
+"source": "yahoo"
+},
+"HDLY.OL": {
+"nom": "Huddly AS",
+"site": "https://www.huddly.com",
+"source": "yahoo"
+},
+"HDP.PA": {
+"nom": "Les Hôtels de Paris SA",
+"site": "https://www.leshotelsdeparis.com",
+"source": "yahoo"
+},
+"HEDER.OL": {
+"nom": "HEDER BANK ASA",
+"site": "https://hederbank.no",
+"source": "yahoo"
+},
+"HEIA.AS": {
+"nom": "Heineken N.V.",
+"site": "https://www.theheinekencompany.com",
+"source": "yahoo"
+},
+"HEIJM.AS": {
+"nom": "Koninklijke Heijmans N.V.",
+"site": "https://www.heijmans.nl",
+"source": "yahoo"
+},
+"HEIO.AS": {
+"nom": "Heineken Holding N.V.",
+"site": "https://www.heinekenholding.com",
+"source": "yahoo"
+},
+"HELG.OL": {
+"nom": "SpareBank 1 Helgeland",
+"site": "https://www.sparebank1.no/nb/helgeland/privat.html",
+"source": "yahoo"
+},
+"HER.MI": {
+"nom": "Hera S.p.A.",
+"site": "https://www.gruppohera.it",
+"source": "yahoo"
+},
+"HERMA.OL": {
+"nom": "Hermana Holding ASA",
+"site": "https://hermanaholding.com",
+"source": "yahoo"
+},
+"HEX.OL": {
+"nom": "Hexagon Composites ASA",
+"site": "https://www.hexagongroup.com",
+"source": "yahoo"
+},
+"HGSB.OL": {
+"nom": "Haugesund Sparebank",
+"site": "https://www.haugesund-sparebank.no",
+"source": "yahoo"
+},
+"HIK.MI": {
+"nom": "Haiki+ S.p.a",
+"site": "https://www.haikiplus.it",
+"source": "yahoo"
+},
+"HKY.OL": {
+"nom": "Havila Kystruten AS",
+"site": "https://www.havilavoyages.com",
+"source": "yahoo"
+},
+"HLX.MI": {
+"nom": "Helyx Industries S.p.A.",
+"site": "https://www.helyx.bio",
+"source": "yahoo"
+},
+"HO.PA": {
+"nom": "Thales S.A.",
+"site": "https://www.thalesgroup.com",
+"source": "yahoo"
+},
+"HOLCO.AS": {
+"nom": "Holland Colours N.V.",
+"site": "https://www.hollandcolours.com",
+"source": "yahoo"
+},
+"HOMI.BR": {
+"nom": "Home Invest Belgium S.A.",
+"site": "https://www.homeinvestbelgium.be",
+"source": "yahoo"
+},
+"HPUR.OL": {
+"nom": "Hexagon Purus ASA",
+"site": "https://hexagonpurus.com",
+"source": "yahoo"
+},
+"HSHP.OL": {
+"nom": "Himalaya Shipping Ltd.",
+"site": "https://himalaya-shipping.com",
+"source": "yahoo"
+},
+"HSPG.OL": {
+"nom": "Høland og Setskog Sparebank",
+"site": "https://www.hsbank.no",
+"source": "yahoo"
+},
+"HUDL.OL": {
+"nom": "Huddlestock Fintech AS",
+"site": "https://huddlestock.com",
+"source": "yahoo"
+},
+"HUGOO.OL": {
+"nom": "5th Planet Games A/S",
+"site": "https://www.5thplanetgames.com/",
+"source": "recherche"
+},
+"HUNT.OL": {
+"nom": "Hunter Group ASA",
+"site": "https://huntergroup.no",
+"source": "yahoo"
+},
+"HYDRA.AS": {
+"nom": "Hydratec Industries NV",
+"site": "https://www.hydratec.nl",
+"source": "yahoo"
+},
+"HYL.BR": {
+"nom": "Hyloris Pharmaceuticals SA",
+"site": "https://hyloris.com",
+"source": "yahoo"
+},
+"HYSG.BR": {
+"nom": "Hybrid Software Group PLC",
+"site": "https://www.hybridsoftware.group",
+"source": "yahoo"
+},
+"IAM.PA": {
+"nom": "Itissalat Al-Maghrib (IAM) S.A.",
+"site": "https://www.iam.ma",
+"source": "yahoo"
+},
+"IB.MI": {
+"nom": "Iniziative Bresciane S.p.A.",
+"site": "https://iniziativebrescianespa.it",
+"source": "yahoo"
+},
+"IBAB.BR": {
+"nom": "Ion Beam Applications SA",
+"site": "https://www.iba-worldwide.com",
+"source": "yahoo"
+},
+"IBS.LS": {
+"nom": "Ibersol, S.G.P.S., S.A.",
+"site": "https://www.ibersol.pt",
+"source": "yahoo"
+},
+"ICAD.PA": {
+"nom": "Icade",
+"site": "https://www.icade.fr",
+"source": "yahoo"
+},
+"ICF.MI": {
+"nom": "Industrie Chimiche Forestali S.p.A.",
+"site": "https://www.forestali.it",
+"source": "yahoo"
+},
+"ICOP.MI": {
+"nom": "ICOP S.p.A. Società Benefit",
+"site": "https://www.icop.it",
+"source": "yahoo"
+},
+"ICOS.MI": {
+"nom": "Intercos S.p.A.",
+"site": "https://www.intercos.com",
+"source": "yahoo"
+},
+"IDEX.OL": {
+"nom": "IDEX Biometrics ASA",
+"site": "https://www.idexbiometrics.com",
+"source": "yahoo"
+},
+"IDIP.PA": {
+"nom": "IDI",
+"site": "https://www.idi.fr/en",
+"source": "yahoo"
+},
+"IDL.PA": {
+"nom": "ID Logistics Group SA",
+"site": "https://www.id-logistics.com",
+"source": "yahoo"
+},
+"IDNTT.MI": {
+"nom": "IDNTT SA",
+"site": "https://www.idntt.ch",
+"source": "yahoo"
+},
+"IEG.MI": {
+"nom": "Italian Exhibition Group S.p.A.",
+"site": "https://www.iegexpo.it",
+"source": "yahoo"
+},
+"IF.MI": {
+"nom": "Banca IFIS S.p.A.",
+"site": "https://www.bancaifis.it",
+"source": "yahoo"
+},
+"IG.MI": {
+"nom": "Italgas S.p.A.",
+"site": "https://www.italgas.it",
+"source": "yahoo"
+},
+"IGD.MI": {
+"nom": "Immobiliare Grande Distribuzione SIIQ S.p.A.",
+"site": "https://www.gruppoigd.it",
+"source": "yahoo"
+},
+"IGV.MI": {
+"nom": "I Grandi Viaggi S.p.A.",
+"site": "https://www.igrandiviaggi.it",
+"source": "yahoo"
+},
+"ILP.MI": {
+"nom": "ILPRA S.p.A.",
+"site": "https://www.ilpra.com",
+"source": "yahoo"
+},
+"IMCD.AS": {
+"nom": "IMCD N.V.",
+"site": "https://www.imcdgroup.com",
+"source": "yahoo"
+},
+"IMD.MI": {
+"nom": "I.M.D. International Medical Devices S.p.A.",
+"site": "https://www.imdgroup.it",
+"source": "yahoo"
+},
+"IMDA.PA": {
+"nom": "Immobiliere Dassault SA",
+"site": "https://www.immobiliere-dassault.com",
+"source": "yahoo"
+},
+"IMMO.BR": {
+"nom": "Immobel SA",
+"site": "https://www.immobelgroup.com",
+"source": "yahoo"
+},
+"IMMOU.BR": {
+"nom": "Immo Moury SCA",
+"site": "https://www.immomoury.com",
+"source": "yahoo"
+},
+"IMS.MI": {
+"nom": "Immsi S.p.A.",
+"site": "https://www.immsi.it",
+"source": "yahoo"
+},
+"INCLU.BR": {
+"nom": "Inclusio SA",
+"site": "https://www.inclusio.be",
+"source": "yahoo"
+},
+"INDB.MI": {
+"nom": "Indel B S.p.A.",
+"site": "https://www.indelb.com",
+"source": "yahoo"
+},
+"INDCT.OL": {
+"nom": "Induct AS",
+"site": "https://www.web.induct.net",
+"source": "yahoo"
+},
+"INEA.PA": {
+"nom": "Fonciere Inea S.A.",
+"site": "https://fonciere-inea.com/mentions-legales/",
+"source": "yahoo"
+},
+"INF.PA": {
+"nom": "Infotel SA",
+"site": "https://www.infotel.com",
+"source": "yahoo"
+},
+"INGA.AS": {
+"nom": "ING Groep N.V.",
+"site": "https://ing.com",
+"source": "yahoo"
+},
+"INIFY.OL": {
+"nom": "Inify Laboratories AB (publ)",
+"site": "https://www.inify.com",
+"source": "yahoo"
+},
+"ININ.OL": {
+"nom": "Inin Group AS",
+"site": "https://inin.no",
+"source": "yahoo"
+},
+"INSTA.OL": {
+"nom": "Instabank ASA",
+"site": "https://www.instabank.no",
+"source": "yahoo"
+},
+"INW.MI": {
+"nom": "Infrastrutture Wireless Italiane S.p.A.",
+"site": "https://www.inwit.it",
+"source": "yahoo"
+},
+"IOT.MI": {
+"nom": "Seco S.p.A.",
+"site": "https://usa.seco.com",
+"source": "yahoo"
+},
+"IOX.OL": {
+"nom": "Interoil Exploration and Production ASA",
+"site": "https://www.interoil.no",
+"source": "yahoo"
+},
+"IP.MI": {
+"nom": "Interpump Group S.p.A.",
+"site": "https://www.interpumpgroup.it",
+"source": "yahoo"
+},
+"IPH.PA": {
+"nom": "Innate Pharma S.A.",
+"site": "https://www.innate-pharma.com",
+"source": "yahoo"
+},
+"IPN.PA": {
+"nom": "Ipsen S.A.",
+"site": "https://www.ipsen.com",
+"source": "yahoo"
+},
+"IPR.LS": {
+"nom": "Impresa - Sociedade Gestora de Participações Sociais, S.A.",
+"site": "https://www.impresa.pt",
+"source": "yahoo"
+},
+"IPS.PA": {
+"nom": "Ipsos SA",
+"site": "https://ipsos.com",
+"source": "yahoo"
+},
+"IRC.MI": {
+"nom": "IRCE S.p.A.",
+"site": "https://www.irce.it",
+"source": "yahoo"
+},
+"IRE.MI": {
+"nom": "Iren SpA",
+"site": "https://www.gruppoiren.it",
+"source": "yahoo"
+},
+"IRES.IR": {
+"nom": "Irish Residential Properties REIT Plc",
+"site": "https://www.iresreit.ie",
+"source": "yahoo"
+},
+"ISC.MI": {
+"nom": "Integrated System Credit Consulting Fintech S.p.A.",
+"site": "https://www.isccfintech.it",
+"source": "yahoo"
+},
+"ISLAX.OL": {
+"nom": "Icelandic Salmon AS",
+"site": "https://arnarlax.is",
+"source": "yahoo"
+},
+"ISP.MI": {
+"nom": "Intesa Sanpaolo S.p.A.",
+"site": "https://www.intesasanpaolo.com",
+"source": "yahoo"
+},
+"ITD.MI": {
+"nom": "Intred S.p.A.",
+"site": "https://www.intred.it",
+"source": "yahoo"
+},
+"ITERA.OL": {
+"nom": "Itera ASA",
+"site": "https://www.itera.com",
+"source": "yahoo"
+},
+"ITM.MI": {
+"nom": "Italmobiliare S.p.A.",
+"site": "https://www.italmobiliare.it",
+"source": "yahoo"
+},
+"ITP.PA": {
+"nom": "Interparfums SA",
+"site": "https://www.interparfums-finance.fr",
+"source": "yahoo"
+},
+"IVA.PA": {
+"nom": "Inventiva S.A.",
+"site": "https://inventivapharma.com",
+"source": "yahoo"
+},
+"IVG.MI": {
+"nom": "Iveco Group N.V.",
+"site": "https://www.ivecogroup.com",
+"source": "yahoo"
+},
+"IWB.MI": {
+"nom": "Italian Wine Brands S.p.A.",
+"site": "https://www.italianwinebrands.it",
+"source": "yahoo"
+},
+"IWS.OL": {
+"nom": "Integrated Wind Solutions ASA",
+"site": "https://www.integratedwind.com",
+"source": "yahoo"
+},
+"JAREN.OL": {
+"nom": "Jæren Sparebank",
+"site": "https://www.jaerensparebank.no",
+"source": "yahoo"
+},
+"JBOG.PA": {
+"nom": "Jacques Bogart S.A.",
+"site": "https://www.groupe-bogart.com",
+"source": "yahoo"
+},
+"JCQ.PA": {
+"nom": "Jacquet Metals SA",
+"site": "https://www.jacquetmetals.com",
+"source": "yahoo"
+},
+"JEN.BR": {
+"nom": "Jensen-Group NV",
+"site": "https://www.jensen-group.com",
+"source": "yahoo"
+},
+"JMT.LS": {
+"nom": "Jerónimo Martins, SGPS, S.A.",
+"site": "https://www.jeronimomartins.com",
+"source": "yahoo"
+},
+"JUVE.MI": {
+"nom": "Juventus Football Club S.p.A.",
+"site": "https://www.juventus.com",
+"source": "yahoo"
+},
+"KBC.BR": {
+"nom": "KBC Group NV",
+"site": "https://www.kbc.com",
+"source": "yahoo"
+},
+"KBCA.BR": {
+"nom": "KBC Ancora SA",
+"site": "https://www.kbcancora.be",
+"source": "yahoo"
+},
+"KCC.OL": {
+"nom": "Klaveness Combination Carriers ASA",
+"site": "https://www.combinationcarriers.com",
+"source": "yahoo"
+},
+"KENDR.AS": {
+"nom": "Kendrion N.V.",
+"site": "https://www.kendrion.com",
+"source": "yahoo"
+},
+"KER.PA": {
+"nom": "Kering SA",
+"site": "https://www.kering.com",
+"source": "yahoo"
+},
+"KID.OL": {
+"nom": "Kid ASA",
+"site": "https://www.kid.no",
+"source": "yahoo"
+},
+"KIN.BR": {
+"nom": "Kinepolis Group NV",
+"site": "https://www.kinepolis.com",
+"source": "yahoo"
+},
+"KING.OL": {
+"nom": "The Kingfish Company N.V.",
+"site": "https://www.thekingfishcompany.com",
+"source": "yahoo"
+},
+"KIT.OL": {
+"nom": "Kitron ASA",
+"site": "https://kitron.com",
+"source": "yahoo"
+},
+"KK.MI": {
+"nom": "Kruso Kapital S.p.A.",
+"site": "https://www.krusokapital.com",
+"source": "yahoo"
+},
+"KLDVK.OL": {
+"nom": "Kaldvik AS",
+"site": "https://kaldvik.is",
+"source": "yahoo"
+},
+"KLN.MI": {
+"nom": "Kaleon S.p.A.",
+"site": "https://kaleon.com",
+"source": "yahoo"
+},
+"KMAR.OL": {
+"nom": "Kongsberg Maritime ASA",
+"site": "https://www.kongsberg.com/maritime",
+"source": "yahoo"
+},
+"KMER.MI": {
+"nom": "KME Group S.p.A.",
+"site": "https://www.itkgroup.it",
+"source": "yahoo"
+},
+"KMR.IR": {
+"nom": "Kenmare Resources plc",
+"site": "https://www.kenmareresources.com",
+"source": "yahoo"
+},
+"KOA.OL": {
+"nom": "Kongsberg Automotive ASA",
+"site": "https://www.kongsbergautomotive.com",
+"source": "yahoo"
+},
+"KOF.PA": {
+"nom": "Kaufman & Broad S.A.",
+"site": "https://www.kaufmanbroad.fr",
+"source": "yahoo"
+},
+"KOG.OL": {
+"nom": "Kongsberg Gruppen ASA",
+"site": "https://www.kongsberg.com",
+"source": "yahoo"
+},
+"KOMPL.OL": {
+"nom": "Komplett ASA",
+"site": "https://www.komplettgroup.com",
+"source": "yahoo"
+},
+"KPN.AS": {
+"nom": "Koninklijke KPN N.V.",
+"site": "https://www.kpn.com",
+"source": "yahoo"
+},
+"KRAB.OL": {
+"nom": "Kraft Bank ASA",
+"site": "https://kraftbank.no",
+"source": "yahoo"
+},
+"KRX.IR": {
+"nom": "Kingspan Group plc",
+"site": "https://www.kingspan.com",
+"source": "yahoo"
+},
+"KRZ.IR": {
+"nom": "Kerry Group plc",
+"site": "https://www.kerry.com",
+"source": "yahoo"
+},
+"KSGHD.AS": {
+"nom": "Kempen Capital Management - Kempen Sustainable Global High Dividend Fund N.V.",
+"site": null,
+"source": null
+},
+"LACR.PA": {
+"nom": "LACROIX Group SA",
+"site": "https://www.lacroix-group.com",
+"source": "yahoo"
+},
+"LAES.PA": {
+"nom": "SEALSQ CORP",
+"site": "https://www.sealsq.com",
+"source": "yahoo"
+},
+"LAT.PA": {
+"nom": "Latécoère S.A.",
+"site": "https://www.latecoere.aero",
+"source": "yahoo"
+},
+"LBIRD.PA": {
+"nom": "Lumibird SA",
+"site": "https://www.lumibird.com",
+"source": "yahoo"
+},
+"LDB.MI": {
+"nom": "Lindbergh S.p.A.",
+"site": "https://www.lindberghspa.it",
+"source": "yahoo"
+},
+"LDO.MI": {
+"nom": "Leonardo S.p.a.",
+"site": "https://www.leonardo.com",
+"source": "yahoo"
+},
+"LFG.MI": {
+"nom": "Leone Film Group S.p.A.",
+"site": "https://www.leonefilmgroup.com",
+"source": "yahoo"
+},
+"LI.PA": {
+"nom": "Klépierre SA",
+"site": "https://www.klepierre.com",
+"source": "yahoo"
+},
+"LIFE.OL": {
+"nom": "Lifecare ASA",
+"site": "https://lifecare.no",
+"source": "yahoo"
+},
+"LIGHT.AS": {
+"nom": "Signify N.V.",
+"site": "https://www.signify.com",
+"source": "yahoo"
+},
+"LIN.PA": {
+"nom": "Linedata Services S.A.",
+"site": "https://www.linedata.com",
+"source": "yahoo"
+},
+"LINK.OL": {
+"nom": "LINK Mobility Group Holding ASA",
+"site": "https://www.linkmobility.com",
+"source": "yahoo"
+},
+"LKFT.AS": {
+"nom": "Lakefront Biotherapeutics NV",
+"site": "https://lakefrontbio.com",
+"source": "yahoo"
+},
+"LNA.PA": {
+"nom": "LNA Santé SA",
+"site": "https://www.lna-sante.com",
+"source": "yahoo"
+},
+"LNDR.MI": {
+"nom": "Landi Renzo S.p.A.",
+"site": "https://www.landirenzogroup.com",
+"source": "yahoo"
+},
+"LOCAL.PA": {
+"nom": "Solocal Group S.A.",
+"site": "https://www.solocal.com",
+"source": "yahoo"
+},
+"LOKO.OL": {
+"nom": "Lokotech Group AS",
+"site": "https://www.lokotechgroup.com",
+"source": "yahoo"
+},
+"LOTB.BR": {
+"nom": "Lotus Bakeries NV",
+"site": "https://www.lotusbakeries.com",
+"source": "yahoo"
+},
+"LOUP.PA": {
+"nom": "L.D.C. S.A.",
+"site": "https://www.ldc.fr",
+"source": "yahoo"
+},
+"LPE.PA": {
+"nom": "Laurent-Perrier S.A.",
+"site": "https://www.laurent-perrier.com",
+"source": "yahoo"
+},
+"LR.PA": {
+"nom": "Legrand SA",
+"site": "https://www.legrand.com",
+"source": "yahoo"
+},
+"LSG.OL": {
+"nom": "Lerøy Seafood Group ASA",
+"site": "https://www.leroyseafood.com",
+"source": "yahoo"
+},
+"LSS.PA": {
+"nom": "Lectra SA",
+"site": "https://www.lectra.com",
+"source": "yahoo"
+},
+"LTA.PA": {
+"nom": "Altamir SCA",
+"site": "https://www.altamir.fr/fr/",
+"source": "yahoo"
+},
+"LTMC.MI": {
+"nom": "Lottomatica Group S.p.A.",
+"site": "https://lottomaticagroup.com",
+"source": "yahoo"
+},
+"LUMI.OL": {
+"nom": "Lumi Education Group AS",
+"site": "https://lumiinvestor.com",
+"source": "yahoo"
+},
+"LUVE.MI": {
+"nom": "LU-VE S.p.A.",
+"site": "https://lu-ve.com",
+"source": "yahoo"
+},
+"LYTIX.OL": {
+"nom": "Lytix Biopharma ASA",
+"site": "https://www.lytixbiopharma.com",
+"source": "yahoo"
+},
+"MAAT.PA": {
+"nom": "MaaT Pharma SA",
+"site": "https://www.maatpharma.com",
+"source": "yahoo"
+},
+"MAIRE.MI": {
+"nom": "Maire S.p.A.",
+"site": "https://www.groupmaire.com",
+"source": "yahoo"
+},
+"MALT.PA": {
+"nom": "Malteries Franco-Belges Société Anonyme",
+"site": "https://www.malteriesfrancobelges.fr",
+"source": "yahoo"
+},
+"MAPS.MI": {
+"nom": "Maps S.p.A.",
+"site": "https://mapsgroup.it",
+"source": "yahoo"
+},
+"MAR.LS": {
+"nom": "Martifer SGPS, S.A.",
+"site": "https://www.martifer.pt",
+"source": "yahoo"
+},
+"MARE.MI": {
+"nom": "Mare Group S.p.A.",
+"site": "https://www.maregroup.it",
+"source": "yahoo"
+},
+"MARK.MI": {
+"nom": "Markbass S.p.A.",
+"site": "https://markbass.it",
+"source": "yahoo"
+},
+"MARP.MI": {
+"nom": "Marzocchi Pompe S.p.A.",
+"site": "https://www.marzocchipompe.com",
+"source": "yahoo"
+},
+"MARR.MI": {
+"nom": "MARR S.p.A.",
+"site": "https://www.marr.it",
+"source": "yahoo"
+},
+"MAS.OL": {
+"nom": "Måsøval AS",
+"site": "https://www.masoval.no",
+"source": "yahoo"
+},
+"MASI.MI": {
+"nom": "Masi Agricola S.p.A.",
+"site": "https://www.masi.it",
+"source": "yahoo"
+},
+"MAU.PA": {
+"nom": "Etablissements Maurel & Prom S.A.",
+"site": "https://www.maureletprom.fr",
+"source": "yahoo"
+},
+"MB.MI": {
+"nom": "Mediobanca Banca di Credito Finanziario S.p.A.",
+"site": "https://www.mediobanca.com",
+"source": "yahoo"
+},
+"MBWS.PA": {
+"nom": "Marie Brizard Wine & Spirits SA",
+"site": "https://www.mbws.com",
+"source": "yahoo"
+},
+"MC.PA": {
+"nom": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+"site": "https://www.lvmh.com",
+"source": "yahoo"
+},
+"MCC.BR": {
+"nom": "Immo Mechelen City Center Naamloze vennootschap",
+"site": null,
+"source": null
+},
+"MDATA.OL": {
+"nom": "Magnora Data Center ASA",
+"site": "https://magnoradc.com",
+"source": "yahoo"
+},
+"MDM.PA": {
+"nom": "Maisons du Monde S.A.",
+"site": "https://corporate.maisonsdumonde.com",
+"source": "yahoo"
+},
+"MEDCL.PA": {
+"nom": "MedinCell S.A.",
+"site": "https://www.medincell.com",
+"source": "yahoo"
+},
+"MEDI.OL": {
+"nom": "Medistim ASA",
+"site": "https://www.medistim.com",
+"source": "yahoo"
+},
+"MELE.BR": {
+"nom": "Melexis NV",
+"site": "https://www.melexis.com",
+"source": "yahoo"
+},
+"MELG.OL": {
+"nom": "Melhus Sparebank",
+"site": "https://www.melhusbanken.no",
+"source": "yahoo"
+},
+"MEMS.PA": {
+"nom": "MEMSCAP, S.A.",
+"site": "https://www.memscap.com",
+"source": "yahoo"
+},
+"MERY.PA": {
+"nom": "Mercialys SA",
+"site": "https://www.mercialys.com",
+"source": "yahoo"
+},
+"MET.MI": {
+"nom": "Met.Extra Group S.p.A.",
+"site": "https://www.metextragroup.com",
+"source": "yahoo"
+},
+"MF.PA": {
+"nom": "Wendel",
+"site": "https://www.wendelgroup.com/en/",
+"source": "yahoo"
+},
+"MFEB.MI": {
+"nom": "MFE-Mediaforeurope N.V.",
+"site": "https://www.mfemediaforeurope.com",
+"source": "yahoo"
+},
+"MFT.MI": {
+"nom": "Matica Fintec S.p.A.",
+"site": "https://www.maticafintec.com",
+"source": "yahoo"
+},
+"MGN.OL": {
+"nom": "Magnora ASA",
+"site": "https://www.magnoraasa.com",
+"source": "yahoo"
+},
+"MGS.MI": {
+"nom": "Magis S.p.A.",
+"site": "https://www.magis.it",
+"source": "yahoo"
+},
+"MICC.AS": {
+"nom": "The Magnum Ice Cream Company N.V.",
+"site": "https://corporate.magnumicecream.com",
+"source": "yahoo"
+},
+"MIKO.BR": {
+"nom": "Miko NV",
+"site": "https://www.mikogroup.be",
+"source": "yahoo"
+},
+"MING.OL": {
+"nom": "SpareBank 1 SMN",
+"site": "https://www.sparebank1.no",
+"source": "yahoo"
+},
+"MIO.IR": {
+"nom": "Mincon Group plc",
+"site": "https://mincon.com",
+"source": "yahoo"
+},
+"ML.PA": {
+"nom": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
+"site": "https://www.michelin.com/",
+"source": "recherche"
+},
+"MLAPX.PA": {
+"nom": "Apex Critical Metals Corp.",
+"site": "https://apexcriticalmetals.com",
+"source": "yahoo"
+},
+"MLBSP.PA": {
+"nom": "Blue Shark Power System",
+"site": "https://bluesharkpower.eu",
+"source": "yahoo"
+},
+"MLC.IR": {
+"nom": "Malin Corporation plc",
+"site": "https://malinplc.com",
+"source": "yahoo"
+},
+"MLCFD.PA": {
+"nom": "Compagnie de Chemins de Fer Départementaux Société Anonyme",
+"site": "https://www.cfd.fr",
+"source": "yahoo"
+},
+"MLCMB.PA": {
+"nom": "Compagnie Du Mont-Blanc",
+"site": "https://www.compagniedumontblanc.fr",
+"source": "yahoo"
+},
+"MLGAI.PA": {
+"nom": "Grande Armee Investissement SA",
+"site": "https://www.ga-investissement.fr",
+"source": "yahoo"
+},
+"MLHBP.PA": {
+"nom": "Hoteles BESTPRICE, S.A.",
+"site": "https://www.hotelesbestprice.com",
+"source": "yahoo"
+},
+"MLHK.PA": {
+"nom": "H&K AG",
+"site": "https://www.heckler-koch.com",
+"source": "yahoo"
+},
+"MLMTP.PA": {
+"nom": "Montepino Logística, SOCIMI, S.A.",
+"site": "https://www.montepino.net",
+"source": "yahoo"
+},
+"MLNMA.PA": {
+"nom": "Nicolas Miguet et Associes SA",
+"site": "https://www.nicolas-miguet-et-associes.fr",
+"source": "yahoo"
+},
+"MLNOV.PA": {
+"nom": "Novatech Industries",
+"site": "https://www.novatech-groupe.com",
+"source": "yahoo"
+},
+"MLOCT.PA": {
+"nom": "Octopus Biosafety SA",
+"site": "https://www.octopusbiosafety.com",
+"source": "yahoo"
+},
+"MLODT.PA": {
+"nom": "Odiot S.A.",
+"site": "https://www.odiotholding.com",
+"source": "yahoo"
+},
+"MLPTZ.PA": {
+"nom": "Reboost Blockchain Corp.",
+"site": "https://www.pyratzlabs.com",
+"source": "yahoo"
+},
+"MLROT.PA": {
+"nom": "Roth Mions S.A.",
+"site": "https://roth2.com",
+"source": "yahoo"
+},
+"MLSRP.PA": {
+"nom": "Speed Rabbit Pizza SA",
+"site": "https://www.speedrabbitpizza.com",
+"source": "yahoo"
+},
+"MLVIN.PA": {
+"nom": "Foncière Vindi Société Anonyme",
+"site": "https://www.foncierevindi.com",
+"source": "yahoo"
+},
+"MLZAM.PA": {
+"nom": "ZCCM Investments Holdings Plc",
+"site": "https://www.zccm-ih.com.zm",
+"source": "yahoo"
+},
+"MMB.PA": {
+"nom": "Lagardere SA",
+"site": "https://www.lagardere.com",
+"source": "yahoo"
+},
+"MMT.PA": {
+"nom": "Métropole Télévision S.A.",
+"site": "https://www.groupem6.fr",
+"source": "yahoo"
+},
+"MN.MI": {
+"nom": "Arnoldo Mondadori Editore S.p.A.",
+"site": "https://www.gruppomondadori.it",
+"source": "yahoo"
+},
+"MOL.MI": {
+"nom": "Moltiply Group S.p.A.",
+"site": "https://www.moltiplygroup.com",
+"source": "yahoo"
+},
+"MONC.MI": {
+"nom": "Moncler S.p.A.",
+"site": "https://www.monclergroup.com",
+"source": "yahoo"
+},
+"MONNI.BR": {
+"nom": "Monni NV",
+"site": "https://monni.be",
+"source": "yahoo"
+},
+"MONT.BR": {
+"nom": "Montea Comm. VA",
+"site": "https://www.montea.com",
+"source": "yahoo"
+},
+"MORE.AS": {
+"nom": "Morefield Group N.V.",
+"site": "https://www.morefieldgroup.nl",
+"source": "yahoo"
+},
+"MORG.OL": {
+"nom": "Sparebanken Møre",
+"site": "https://www.sbm.no",
+"source": "yahoo"
+},
+"MORLD.OL": {
+"nom": "Moreld ASA",
+"site": "https://www.moreld.com",
+"source": "yahoo"
+},
+"MOUR.BR": {
+"nom": "Moury Construct SA",
+"site": "https://www.moury-construct.be",
+"source": "yahoo"
+},
+"MOWI.OL": {
+"nom": "Mowi ASA",
+"site": "https://www.mowi.com",
+"source": "yahoo"
+},
+"MPCC.OL": {
+"nom": "MPC Container Ships ASA",
+"site": "https://www.mpc-container.com",
+"source": "yahoo"
+},
+"MPCES.OL": {
+"nom": "MPC Energy Solutions N.V.",
+"site": "https://www.mpc-energysolutions.com",
+"source": "yahoo"
+},
+"MRL.LS": {
+"nom": "MERLIN Properties SOCIMI, S.A.",
+"site": "https://www.merlinproperties.com",
+"source": "yahoo"
+},
+"MRN.PA": {
+"nom": "Mersen S.A.",
+"site": "https://www.mersen.com",
+"source": "yahoo"
+},
+"MS.MI": {
+"nom": "Misitano & Stracuzzi S.p.A.",
+"site": "https://misitanoestracuzzi.com",
+"source": "yahoo"
+},
+"MT.AS": {
+"nom": "ArcelorMittal S.A.",
+"site": "https://corporate.arcelormittal.com",
+"source": "yahoo"
+},
+"MTK.MI": {
+"nom": "Metriks AI S.p.A. Società Benefit",
+"site": "https://www.metriks.ai",
+"source": "yahoo"
+},
+"MTLS.BR": {
+"nom": "Materialise NV",
+"site": "https://www.materialise.com",
+"source": "yahoo"
+},
+"MTRK.AS": {
+"nom": "MotorK plc",
+"site": "https://www.motork.io",
+"source": "yahoo"
+},
+"MTU.PA": {
+"nom": "Manitou BF SA",
+"site": "https://www.manitou.com",
+"source": "yahoo"
+},
+"MULTI.OL": {
+"nom": "Multiconsult ASA",
+"site": "https://www.multiconsultgroup.com",
+"source": "yahoo"
+},
+"MVW.OL": {
+"nom": "M Vest Water AS",
+"site": "https://mvestwater.com",
+"source": "yahoo"
+},
+"NABLA.MI": {
+"nom": "NABLA",
+"site": "https://www.nabla-group.com",
+"source": "yahoo"
+},
+"NAE.PA": {
+"nom": "North Atlantic Energies",
+"site": "https://northatlantic.fr",
+"source": "yahoo"
+},
+"NAI.AS": {
+"nom": "New Amsterdam Invest N.V.",
+"site": "https://www.newamsterdaminvest.nl",
+"source": "yahoo"
+},
+"NANO.PA": {
+"nom": "Nanobiotix S.A.",
+"site": "https://www.nanobiotix.com",
+"source": "yahoo"
+},
+"NAPA.OL": {
+"nom": "Napatech A/S",
+"site": "https://www.napatech.com",
+"source": "yahoo"
+},
+"NAPAO.OL": {
+"nom": "SEK/INR",
+"site": null,
+"source": null
+},
+"NAS.OL": {
+"nom": "Norwegian Air Shuttle ASA",
+"site": "https://www.norwegian.com",
+"source": "yahoo"
+},
+"NAVA.OL": {
+"nom": "Navamedic ASA",
+"site": "https://navamedic.com",
+"source": "yahoo"
+},
+"NBA.LS": {
+"nom": "Novabase S.G.P.S., S.A.",
+"site": "https://www.novabase.com",
+"source": "yahoo"
+},
+"NBX.OL": {
+"nom": "Norwegian Block Exchange AS",
+"site": "https://nbx.com",
+"source": "yahoo"
+},
+"NCOD.OL": {
+"nom": "Norcod AS",
+"site": "https://www.norcod.com",
+"source": "yahoo"
+},
+"NDT.MI": {
+"nom": "Neodecortech S.p.A.",
+"site": "https://www.neodecortech.it",
+"source": "yahoo"
+},
+"NEDAP.AS": {
+"nom": "Nedap N.V.",
+"site": "https://nedap.com",
+"source": "yahoo"
+},
+"NEL.OL": {
+"nom": "Nel ASA",
+"site": "https://nelhydrogen.com",
+"source": "yahoo"
+},
+"NEWT.BR": {
+"nom": "Newtree S.A.",
+"site": "https://www.newtree.com",
+"source": "yahoo"
+},
+"NEX.PA": {
+"nom": "Nexans S.A.",
+"site": "https://www.nexans.com",
+"source": "yahoo"
+},
+"NEXI.MI": {
+"nom": "Nexi S.p.A.",
+"site": "https://www.nexigroup.com",
+"source": "yahoo"
+},
+"NEXTA.BR": {
+"nom": "Nextensa NV/SA",
+"site": "https://nextensa.eu/en/",
+"source": "yahoo"
+},
+"NGS.OL": {
+"nom": "Nord Gas Solutions ASA",
+"site": "https://www.nordgassolutions.com",
+"source": "yahoo"
+},
+"NHY.OL": {
+"nom": "Norsk Hydro ASA",
+"site": "https://www.hydro.com",
+"source": "yahoo"
+},
+"NISB.OL": {
+"nom": "Nidaros Sparebank",
+"site": "https://www.nidaros-sparebank.no",
+"source": "yahoo"
+},
+"NK.PA": {
+"nom": "Imerys S.A.",
+"site": "https://www.imerys.com",
+"source": "yahoo"
+},
+"NKR.OL": {
+"nom": "Nekkar ASA",
+"site": "https://nekkar.com",
+"source": "yahoo"
+},
+"NN.AS": {
+"nom": "NN Group N.V.",
+"site": "https://www.nn-group.com",
+"source": "yahoo"
+},
+"NOAP.OL": {
+"nom": "Nordic Aqua Partners A/S",
+"site": "https://www.nordicaquapartners.com",
+"source": "yahoo"
+},
+"NOD.OL": {
+"nom": "Nordic Semiconductor ASA",
+"site": "https://www.nordicsemi.com",
+"source": "yahoo"
+},
+"NOFIN.OL": {
+"nom": "Nordic Financials ASA",
+"site": "https://nordicfinancials.no",
+"source": "yahoo"
+},
+"NOHAL.OL": {
+"nom": "Nordic Halibut AS",
+"site": "https://www.nordichalibut.com",
+"source": "yahoo"
+},
+"NOL.OL": {
+"nom": "Northern Ocean Ltd.",
+"site": "https://www.northernocean.no",
+"source": "yahoo"
+},
+"NOM.OL": {
+"nom": "Nordic Mining ASA",
+"site": "https://www.nordicmining.com",
+"source": "yahoo"
+},
+"NONG.OL": {
+"nom": "SpareBank 1 Nord-Norge",
+"site": "https://www.sparebank1.no",
+"source": "yahoo"
+},
+"NORAM.OL": {
+"nom": "NorAm Drilling AS",
+"site": "https://www.noramdrilling.com",
+"source": "yahoo"
+},
+"NORBT.OL": {
+"nom": "Norbit ASA",
+"site": "https://norbit.com",
+"source": "yahoo"
+},
+"NORCO.OL": {
+"nom": "Norconsult ASA",
+"site": "https://norconsult.com",
+"source": "yahoo"
+},
+"NORDH.OL": {
+"nom": "Nordhealth AS",
+"site": "https://nordhealth.com",
+"source": "yahoo"
+},
+"NORTH.OL": {
+"nom": "North Energy ASA",
+"site": "https://www.northenergy.no",
+"source": "yahoo"
+},
+"NOS.LS": {
+"nom": "NOS, S.G.P.S., S.A.",
+"site": "https://www.nos.pt",
+"source": "yahoo"
+},
+"NOSN.OL": {
+"nom": "NOS Nova AS",
+"site": "https://www.nosnova.com",
+"source": "yahoo"
+},
+"NOVA.MI": {
+"nom": "Novamarine S.p.A.",
+"site": "https://www.novamarine.com",
+"source": "yahoo"
+},
+"NRC.OL": {
+"nom": "NRC Group ASA",
+"site": "https://www.nrcgroup.com",
+"source": "yahoo"
+},
+"NRG.PA": {
+"nom": "NRJ Group SA",
+"site": "https://www.nrjgroup.fr",
+"source": "yahoo"
+},
+"NRO.PA": {
+"nom": "Neurones S.A.",
+"site": "https://www.neurones.net",
+"source": "yahoo"
+},
+"NRP.AS": {
+"nom": "NEPI Rockcastle N.V.",
+"site": "https://www.nepirockcastle.com",
+"source": "yahoo"
+},
+"NRST.MI": {
+"nom": "Neurosoft Software Production S.A.",
+"site": "https://neurosoft.gr",
+"source": "yahoo"
+},
+"NSI.AS": {
+"nom": "NSI N.V.",
+"site": "https://www.nsi.nl",
+"source": "yahoo"
+},
+"NSKOG.OL": {
+"nom": "Norske Skog ASA",
+"site": "https://www.norskeskog.com",
+"source": "yahoo"
+},
+"NTG.OL": {
+"nom": "Nordic Technology Group AS",
+"site": "https://www.ntechgroup.no",
+"source": "yahoo"
+},
+"NTI.OL": {
+"nom": "Norsk Titanium AS",
+"site": "https://www.norsktitanium.com",
+"source": "yahoo"
+},
+"NUS.MI": {
+"nom": "Nusco S.p.A.",
+"site": "https://www.nuscospa.com",
+"source": "yahoo"
+},
+"NVG.LS": {
+"nom": "The Navigator Company, S.A.",
+"site": "https://www.thenavigatorcompany.com",
+"source": "yahoo"
+},
+"NWL.MI": {
+"nom": "NewPrinces S.p.A.",
+"site": "https://www.newprinces.it",
+"source": "yahoo"
+},
+"NXFIL.AS": {
+"nom": "NX Filtration N.V.",
+"site": "https://www.nxfiltration.com",
+"source": "yahoo"
+},
+"NXI.PA": {
+"nom": "Nexity SA",
+"site": "https://www.nexity.fr",
+"source": "yahoo"
+},
+"NXT.MI": {
+"nom": "Next Geosolutions Europe SpA",
+"site": "https://www.nextgeo.eu",
+"source": "yahoo"
+},
+"NYKD.OL": {
+"nom": "Nykode Therapeutics AS",
+"site": "https://nykode.com",
+"source": "yahoo"
+},
+"NYR.BR": {
+"nom": "Nyrstar NV",
+"site": "https://www.nyrstarnv.be",
+"source": "yahoo"
+},
+"NYXH.BR": {
+"nom": "Nyxoah SA",
+"site": "https://www.nyxoah.com",
+"source": "yahoo"
+},
+"OBEL.BR": {
+"nom": "Orange Belgium S.A.",
+"site": "https://www.orange.be",
+"source": "yahoo"
+},
+"OBSRV.OL": {
+"nom": "Observe Medical ASA",
+"site": "https://observemedical.com",
+"source": "yahoo"
+},
+"OCEAN.OL": {
+"nom": "Ocean GeoLoop AS",
+"site": "https://www.oceangeoloop.com",
+"source": "yahoo"
+},
+"ODET.PA": {
+"nom": "Compagnie de l'Odet",
+"site": "https://www.compagniedelodet.net",
+"source": "yahoo"
+},
+"ODF.OL": {
+"nom": "Odfjell SE",
+"site": "https://www.odfjell.com",
+"source": "yahoo"
+},
+"ODFB.OL": {
+"nom": "Odfjell SE",
+"site": "https://www.odfjell.com",
+"source": "yahoo"
+},
+"ODL.OL": {
+"nom": "Odfjell Drilling Ltd.",
+"site": "https://www.odfjelldrilling.com",
+"source": "yahoo"
+},
+"OET.OL": {
+"nom": "Okeanis Eco Tankers Corp.",
+"site": "https://www.okeanisecotankers.com",
+"source": "yahoo"
+},
+"OIZ.IR": {
+"nom": "Origin Enterprises plc",
+"site": "https://originenterprises.com",
+"source": "yahoo"
+},
+"OKEA.OL": {
+"nom": "OKEA ASA",
+"site": "https://okea.no",
+"source": "yahoo"
+},
+"OLG.PA": {
+"nom": "Olympique Lyonnais Groupe Société Anonyme",
+"site": "https://finance.ol.fr",
+"source": "yahoo"
+},
+"OLI.MI": {
+"nom": "Olidata S.p.A.",
+"site": "https://olidata.com",
+"source": "yahoo"
+},
+"OMC.OL": {
+"nom": "OMC Tankers Ltd.",
+"site": "https://omctankers.com",
+"source": "yahoo"
+},
+"OMDA.OL": {
+"nom": "Omda AS",
+"site": "https://omda.com",
+"source": "yahoo"
+},
+"OMER.MI": {
+"nom": "OMER S.p.A.",
+"site": "https://omerspa.com",
+"source": "yahoo"
+},
+"ONCIN.OL": {
+"nom": "Oncoinvent ASA",
+"site": "https://www.oncoinvent.com",
+"source": "yahoo"
+},
+"ONTEX.BR": {
+"nom": "Ontex Group NV",
+"site": "https://ontex.com",
+"source": "yahoo"
+},
+"ONWD.BR": {
+"nom": "Onward Medical N.V.",
+"site": "https://www.onwd.com",
+"source": "yahoo"
+},
+"OPM.PA": {
+"nom": "OPmobility SE",
+"site": "https://www.opmobility.com",
+"source": "yahoo"
+},
+"OR.PA": {
+"nom": "L'Oréal S.A.",
+"site": "https://www.loreal.com",
+"source": "yahoo"
+},
+"ORA.PA": {
+"nom": "Orange S.A.",
+"site": "https://www.orange.com",
+"source": "yahoo"
+},
+"OREGE.PA": {
+"nom": "Orege Société Anonyme",
+"site": "https://www.orege.com",
+"source": "yahoo"
+},
+"ORIA.PA": {
+"nom": "Fiducial Real Estate SA",
+"site": "https://www.fiducial-real-estate.fr",
+"source": "yahoo"
+},
+"ORK.OL": {
+"nom": "Orkla ASA",
+"site": "https://www.orkla.com",
+"source": "yahoo"
+},
+"OROX.MI": {
+"nom": "Gens Aurea S.p.A.",
+"site": "https://www.gens-aurea.it",
+"source": "yahoo"
+},
+"ORS.MI": {
+"nom": "Orsero S.p.A.",
+"site": "https://www.orserogroup.it",
+"source": "yahoo"
+},
+"OS.MI": {
+"nom": "Officina Stellare S.p.A.",
+"site": "https://www.officinastellare.com",
+"source": "yahoo"
+},
+"OSE.PA": {
+"nom": "OSE Immunotherapeutics SA",
+"site": "https://www.ose-immuno.com",
+"source": "yahoo"
+},
+"OSUN.OL": {
+"nom": "Ocean Sun AS",
+"site": "https://oceansun.no",
+"source": "yahoo"
+},
+"OTEC.OL": {
+"nom": "Otello Corporation ASA",
+"site": "https://otellocorp.com",
+"source": "yahoo"
+},
+"OTL.OL": {
+"nom": "Odfjell Technology Ltd.",
+"site": "https://www.odfjelltechnology.com",
+"source": "yahoo"
+},
+"OTO.MI": {
+"nom": "Otofarma S.P.A.",
+"site": "https://www.otofarmaspa.com",
+"source": "yahoo"
+},
+"OTOVO.OL": {
+"nom": "Otovo ASA",
+"site": "https://www.otovo.com",
+"source": "yahoo"
+},
+"OUTLT.OL": {
+"nom": "OUTLET GROUP HOLDING ASA",
+"site": "https://outletgroup.com",
+"source": "yahoo"
+},
+"OVH.PA": {
+"nom": "OVH Groupe S.A.",
+"site": "https://corporate.ovhcloud.com",
+"source": "yahoo"
+},
+"OVS.MI": {
+"nom": "OVS S.p.A.",
+"site": "https://www.ovscorporate.it",
+"source": "yahoo"
+},
+"PAG.MI": {
+"nom": "Porto Aviation Group S.p.A.",
+"site": "https://www.portoaviationgroup.com",
+"source": "yahoo"
+},
+"PAR.PA": {
+"nom": "Paref SA",
+"site": "https://www.paref.com",
+"source": "yahoo"
+},
+"PARB.OL": {
+"nom": "Pareto Bank ASA",
+"site": "https://paretobank.no",
+"source": "yahoo"
+},
+"PARP.PA": {
+"nom": "Groupe Partouche SA",
+"site": "https://www.groupepartouche.com",
+"source": "yahoo"
+},
+"PARRO.PA": {
+"nom": "Parrot S.A.",
+"site": "https://www.parrot.com",
+"source": "yahoo"
+},
+"PAT.PA": {
+"nom": "Patrimoine et Commerce SA",
+"site": "https://www.patrimoine-commerce.com",
+"source": "yahoo"
+},
+"PAY.BR": {
+"nom": "Payton Planar Magnetics Ltd.",
+"site": "https://www.paytongroup.com",
+"source": "yahoo"
+},
+"PBH.AS": {
+"nom": "PB Holding N.V.",
+"site": "https://www.pb-holding.nl",
+"source": "yahoo"
+},
+"PEN.OL": {
+"nom": "Panoro Energy ASA",
+"site": "https://www.panoroenergy.com",
+"source": "yahoo"
+},
+"PEUG.PA": {
+"nom": "Peugeot Invest Société anonyme",
+"site": "https://www.peugeot-invest.com",
+"source": "yahoo"
+},
+"PEXIP.OL": {
+"nom": "Pexip Holding ASA",
+"site": "https://www.pexip.com",
+"source": "yahoo"
+},
+"PHARM.AS": {
+"nom": "Pharming Group N.V.",
+"site": "https://www.pharming.com",
+"source": "yahoo"
+},
+"PHIA.AS": {
+"nom": "Koninklijke Philips N.V.",
+"site": "https://www.philips.com",
+"source": "yahoo"
+},
+"PHIL.MI": {
+"nom": "Philogen S.p.A.",
+"site": "https://www.philogen.com",
+"source": "yahoo"
+},
+"PHN.MI": {
+"nom": "Pharmanutra S.p.A.",
+"site": "https://www.pharmanutra.it",
+"source": "yahoo"
+},
+"PHO.OL": {
+"nom": "Photocure ASA",
+"site": "https://www.photocure.com",
+"source": "yahoo"
+},
+"PHR.LS": {
+"nom": "Pharol, S.A.",
+"site": "https://pharol.pt",
+"source": "yahoo"
+},
+"PIA.MI": {
+"nom": "Piaggio & C. SpA",
+"site": "https://www.piaggiogroup.com",
+"source": "yahoo"
+},
+"PIG.PA": {
+"nom": "Haulotte Group SA",
+"site": "https://www.haulotte.com",
+"source": "yahoo"
+},
+"PINF.MI": {
+"nom": "Pininfarina S.p.A.",
+"site": "https://pininfarina.it",
+"source": "yahoo"
+},
+"PIRC.MI": {
+"nom": "Pirelli & C. S.p.A.",
+"site": "https://www.pirelli.com",
+"source": "yahoo"
+},
+"PLCAN.OL": {
+"nom": "Pelican Aqua Holding Plc",
+"site": "https://pelicanaquaplc.com",
+"source": "yahoo"
+},
+"PLGC.OL": {
+"nom": "Pelagic Credit Plc",
+"site": "https://www.pelagic-credit.com",
+"source": "yahoo"
+},
+"PLN.MI": {
+"nom": "Planetel S.p.A.",
+"site": "https://www.planetel.it",
+"source": "yahoo"
+},
+"PLNW.PA": {
+"nom": "Planisware SAS",
+"site": "https://planisware.com",
+"source": "yahoo"
+},
+"PLSV.OL": {
+"nom": "Paratus Energy Services Ltd.",
+"site": "https://www.paratus-energy.com",
+"source": "yahoo"
+},
+"PLT.OL": {
+"nom": "poLight ASA",
+"site": "https://www.polight.com",
+"source": "yahoo"
+},
+"PLX.PA": {
+"nom": "Pluxee N.V.",
+"site": "https://www.pluxeegroup.com",
+"source": "yahoo"
+},
+"PMED.MI": {
+"nom": "PiùMedical S.p.A.",
+"site": "https://www.piumedical.com",
+"source": "yahoo"
+},
+"PMT.MI": {
+"nom": "Promotica S.p.A.",
+"site": "https://www.promotica.it",
+"source": "yahoo"
+},
+"PNL.AS": {
+"nom": "PostNL N.V.",
+"site": "https://www.postnl.nl",
+"source": "yahoo"
+},
+"PNOR.OL": {
+"nom": "PetroNor E&P ASA",
+"site": "https://petronorep.com",
+"source": "yahoo"
+},
+"POL.OL": {
+"nom": "Polaris Media ASA",
+"site": "https://www.polarismedia.no",
+"source": "yahoo"
+},
+"POLAR.OL": {
+"nom": "Polar Resources AS",
+"site": "https://www.polarresources.no",
+"source": "yahoo"
+},
+"POMRY.PA": {
+"nom": "Maison Pommery & Associés",
+"site": "https://www.maisonpommery.com",
+"source": "yahoo"
+},
+"POPR.MI": {
+"nom": "Poligrafici Printing S.p.A.",
+"site": "https://www.poligraficiprinting.it",
+"source": "yahoo"
+},
+"PORF.AS": {
+"nom": "B.V. Delftsch Aardewerkfabriek \"De Porceleyne Fles Anno 1653\"",
+"site": "https://www.royaldelft.com",
+"source": "yahoo"
+},
+"POZ.MI": {
+"nom": "Pozzi Milano S.p.A.",
+"site": "https://www.pozzimilano.it",
+"source": "yahoo"
+},
+"PPG.OL": {
+"nom": "Pioneer Property Group ASA",
+"site": "https://www.pioneerproperty.no",
+"source": "yahoo"
+},
+"PQ.MI": {
+"nom": "Piquadro S.p.A.",
+"site": "https://www.piquadro.com",
+"source": "yahoo"
+},
+"PRC.PA": {
+"nom": "Artmarket.com",
+"site": "https://www.artprice.com",
+"source": "yahoo"
+},
+"PRO.MI": {
+"nom": "Banca Profilo S.p.A.",
+"site": "https://www.bancaprofilo.it",
+"source": "yahoo"
+},
+"PROT.OL": {
+"nom": "Protector Forsikring ASA",
+"site": "https://www.protectorforsikring.no",
+"source": "yahoo"
+},
+"PROX.BR": {
+"nom": "Proximus PLC",
+"site": "https://www.proximus.com",
+"source": "yahoo"
+},
+"PROXI.OL": {
+"nom": "Proximar Seafood AS",
+"site": "https://proximarseafood.com",
+"source": "yahoo"
+},
+"PRS.OL": {
+"nom": "Prosafe SE",
+"site": "https://www.prosafe.com",
+"source": "yahoo"
+},
+"PRT.MI": {
+"nom": "Esprinet S.p.A.",
+"site": "https://www.esprinet.com",
+"source": "yahoo"
+},
+"PRX.AS": {
+"nom": "Prosus N.V.",
+"site": "https://www.prosus.com",
+"source": "yahoo"
+},
+"PRY.MI": {
+"nom": "Prysmian S.p.A.",
+"site": "https://www.prysmian.com",
+"source": "yahoo"
+},
+"PSE.OL": {
+"nom": "Petrolia SE",
+"site": "https://www.petrolia.eu",
+"source": "yahoo"
+},
+"PST.MI": {
+"nom": "Poste Italiane S.p.A.",
+"site": "https://www.posteitaliane.it",
+"source": "yahoo"
+},
+"PTR.MI": {
+"nom": "Pattern S.p.A.",
+"site": "https://www.patterngroup.it",
+"source": "yahoo"
+},
+"PTSB.IR": {
+"nom": "Permanent TSB Group Holdings plc",
+"site": "https://www.permanenttsbgroup.ie",
+"source": "yahoo"
+},
+"PUB.PA": {
+"nom": "Publicis Groupe S.A.",
+"site": "https://www.publicisgroupe.com",
+"source": "yahoo"
+},
+"PUBLI.OL": {
+"nom": "PPI Public Property Invest AB (publ)",
+"site": "https://www.publicproperty.se",
+"source": "yahoo"
+},
+"PWS.MI": {
+"nom": "Powersoft S.p.A.",
+"site": "https://www.powersoft.com",
+"source": "yahoo"
+},
+"PYRUM.OL": {
+"nom": "Pyrum Innovations AG",
+"site": "https://www.pyrum.net",
+"source": "yahoo"
+},
+"QDT.PA": {
+"nom": "Quadient S.A.",
+"site": "https://www.quadient.com",
+"source": "yahoo"
+},
+"QEC.OL": {
+"nom": "Questerre Energy Corporation",
+"site": "https://www.questerre.com",
+"source": "yahoo"
+},
+"QRF.BR": {
+"nom": "Qrf Comm. VA",
+"site": "https://investor.qrf.be/en",
+"source": "yahoo"
+},
+"RACE.MI": {
+"nom": "Ferrari N.V.",
+"site": "https://www.ferrari.com",
+"source": "yahoo"
+},
+"RAM.LS": {
+"nom": "Ramada Investimentos e Industria, S.A.",
+"site": "https://www.ramadainvestimentos.pt",
+"source": "yahoo"
+},
+"RAND.AS": {
+"nom": "Randstad N.V.",
+"site": "https://www.randstad.com",
+"source": "yahoo"
+},
+"RAT.MI": {
+"nom": "Ratti S.p.A.",
+"site": "https://www.ratti.it",
+"source": "yahoo"
+},
+"RBO.PA": {
+"nom": "Roche Bobois S.A.",
+"site": "https://www.roche-bobois.com",
+"source": "yahoo"
+},
+"RBT.PA": {
+"nom": "Robertet SA",
+"site": "https://www.robertet.com",
+"source": "yahoo"
+},
+"RCO.PA": {
+"nom": "Rémy Cointreau SA",
+"site": "https://www.remy-cointreau.com",
+"source": "yahoo"
+},
+"RCS.MI": {
+"nom": "RCS MediaGroup S.p.A.",
+"site": "https://www.rcsmediagroup.it",
+"source": "yahoo"
+},
+"RDF.MI": {
+"nom": "Redelfi S.p.A.",
+"site": "https://redelfi.com",
+"source": "yahoo"
+},
+"RDUE.MI": {
+"nom": "ErreDue S.p.A.",
+"site": "https://www.erreduegas.it",
+"source": "yahoo"
+},
+"RFG.MI": {
+"nom": "Racing Force S.P.A.",
+"site": "https://racingforce.com",
+"source": "yahoo"
+},
+"RFLTC.MI": {
+"nom": "RedFish LongTerm Capital S.p.A.",
+"site": "https://www.longterm.redfish.capital",
+"source": "yahoo"
+},
+"RI.PA": {
+"nom": "Pernod Ricard SA",
+"site": "https://www.pernod-ricard.com",
+"source": "yahoo"
+},
+"RING.OL": {
+"nom": "SpareBank 1 Ringerike Hadeland",
+"site": "https://www.sparebank1.no/ringerike-hadeland",
+"source": "yahoo"
+},
+"RMS.PA": {
+"nom": "Hermès International Société en commandite par actions",
+"site": "https://finance.hermes.com",
+"source": "yahoo"
+},
+"RN.MI": {
+"nom": "Risanamento SpA",
+"site": "https://www.risanamentospa.com",
+"source": "yahoo"
+},
+"RNO.PA": {
+"nom": "Renault SA",
+"site": "https://www.renaultgroup.com",
+"source": "yahoo"
+},
+"ROCK.BR": {
+"nom": "Whitestone Group SA",
+"site": "https://www.whitestone.eu",
+"source": "yahoo"
+},
+"ROGS.OL": {
+"nom": "Rogaland Sparebank",
+"site": "https://www.rogalandsparebank.no",
+"source": "yahoo"
+},
+"ROMER.OL": {
+"nom": "Romerike Sparebank",
+"site": "https://www.rsbank.no",
+"source": "yahoo"
+},
+"ROU.BR": {
+"nom": "Roularta Media Group NV",
+"site": "https://www.roularta.com",
+"source": "yahoo"
+},
+"RTL.MI": {
+"nom": "RT&L S.p.A.",
+"site": "https://rtlproject.com",
+"source": "yahoo"
+},
+"RUI.PA": {
+"nom": "Rubis",
+"site": "https://www.rubis.fr",
+"source": "yahoo"
+},
+"RWAY.MI": {
+"nom": "Rai Way S.p.A.",
+"site": "https://www.raiway.it",
+"source": "yahoo"
+},
+"RXL.PA": {
+"nom": "Rexel S.A.",
+"site": "https://www.rexel.com",
+"source": "yahoo"
+},
+"RYA.IR": {
+"nom": "Ryanair Holdings plc",
+"site": "https://www.ryanair.com",
+"source": "yahoo"
+},
+"S30.PA": {
+"nom": "Solutions 30 SE",
+"site": "https://www.solutions30.com",
+"source": "yahoo"
+},
+"SAB.MI": {
+"nom": "Sabaf S.p.A.",
+"site": "https://www.sabafgroup.com",
+"source": "yahoo"
+},
+"SABE.PA": {
+"nom": "Saint Jean Groupe Société anonyme",
+"site": "https://saint-jean-groupe.fr",
+"source": "yahoo"
+},
+"SAF.PA": {
+"nom": "Safran SA",
+"site": "https://www.safran-group.com",
+"source": "yahoo"
+},
+"SAGA.OL": {
+"nom": "Saga Pure ASA",
+"site": "https://www.sagapure.com",
+"source": "yahoo"
+},
+"SALM.OL": {
+"nom": "SalMar ASA",
+"site": "https://www.salmar.no",
+"source": "yahoo"
+},
+"SALME.OL": {
+"nom": "Salmon Evolution ASA",
+"site": "https://www.salmonevolution.no",
+"source": "yahoo"
+},
+"SAMS.PA": {
+"nom": "Samse SA",
+"site": "https://www.groupe-samse.fr",
+"source": "yahoo"
+},
+"SAN.PA": {
+"nom": "Sanofi",
+"site": "https://www.sanofi.com",
+"source": "yahoo"
+},
+"SATS.OL": {
+"nom": "Sats ASA",
+"site": "https://www.satsgroup.com",
+"source": "yahoo"
+},
+"SAVE.PA": {
+"nom": "Savencia SA",
+"site": "https://savencia-fromagedairy.com",
+"source": "yahoo"
+},
+"SB1NO.OL": {
+"nom": "SpareBank 1 Sør-Norge ASA",
+"site": "https://www.sparebank1.no/",
+"source": "yahoo"
+},
+"SB68.OL": {
+"nom": "Sparebank 68° Nord",
+"site": "https://68nord.no",
+"source": "yahoo"
+},
+"SBC.MI": {
+"nom": "Sicily by Car S.p.A.",
+"site": "https://group.sbc.it",
+"source": "yahoo"
+},
+"SBMO.AS": {
+"nom": "SBM Offshore N.V.",
+"site": "https://www.sbmoffshore.com",
+"source": "yahoo"
+},
+"SBNOR.OL": {
+"nom": "Sparebanken Norge",
+"site": "https://www.sbnorge.no",
+"source": "yahoo"
+},
+"SBO.OL": {
+"nom": "Selvaag Bolig ASA",
+"site": "https://www.selvaagboligasa.no",
+"source": "yahoo"
+},
+"SBT.PA": {
+"nom": "Oeneo SA",
+"site": "https://oeneo.com",
+"source": "yahoo"
+},
+"SCANA.OL": {
+"nom": "Scana ASA",
+"site": "https://scana.no",
+"source": "yahoo"
+},
+"SCATC.OL": {
+"nom": "Scatec ASA",
+"site": "https://scatec.com",
+"source": "yahoo"
+},
+"SCHP.PA": {
+"nom": "Séché Environnement SA",
+"site": "https://www.groupe-seche.com",
+"source": "yahoo"
+},
+"SCP.LS": {
+"nom": "Sporting Clube de Portugal - Futebol, SAD",
+"site": "https://www.sporting.pt",
+"source": "yahoo"
+},
+"SCR.PA": {
+"nom": "SCOR SE",
+"site": "https://www.scor.com",
+"source": "yahoo"
+},
+"SCT.LS": {
+"nom": "Toyota Caetano Portugal, S.A.",
+"site": "https://www.toyotacaetano.pt",
+"source": "yahoo"
+},
+"SDG.PA": {
+"nom": "Synergie SE",
+"site": "https://www.synergie.com",
+"source": "yahoo"
+},
+"SDSD.OL": {
+"nom": "S.D. Standard ETC Plc",
+"site": "https://www.standard-etc.com",
+"source": "yahoo"
+},
+"SEA1.OL": {
+"nom": "Sea1 Offshore Inc.",
+"site": "https://www.sea1offshore.com",
+"source": "yahoo"
+},
+"SELER.PA": {
+"nom": "Selectirente",
+"site": "https://www.selectirente.com",
+"source": "yahoo"
+},
+"SEM.LS": {
+"nom": "Semapa - Sociedade de Investimento e Gestão, SGPS, S.A.",
+"site": "https://www.semapa.pt",
+"source": "yahoo"
+},
+"SERI.MI": {
+"nom": "Seri Industrial S.p.A.",
+"site": "https://www.seri-industrial.it",
+"source": "yahoo"
+},
+"SES.MI": {
+"nom": "SeSa S.p.A.",
+"site": "https://www.sesa.it",
+"source": "yahoo"
+},
+"SESG.PA": {
+"nom": "SES S.A.",
+"site": "https://www.ses.com",
+"source": "yahoo"
+},
+"SFCA.PA": {
+"nom": "Société Française de Casinos Société Anonyme",
+"site": "https://www.casinos-sfc.com",
+"source": "yahoo"
+},
+"SFER.MI": {
+"nom": "Salvatore Ferragamo S.p.A.",
+"site": "https://group.ferragamo.com",
+"source": "yahoo"
+},
+"SFL.MI": {
+"nom": "Safilo Group S.p.A.",
+"site": "https://www.safilogroup.com",
+"source": "yahoo"
+},
+"SFPI.PA": {
+"nom": "GROUPE SFPI SA",
+"site": "https://www.sfpi-group.com",
+"source": "yahoo"
+},
+"SFT.MI": {
+"nom": "Softlab S.p.A.",
+"site": "https://soft.it/softlab-spa/",
+"source": "yahoo"
+},
+"SGC.MI": {
+"nom": "SG Company S.p.A.",
+"site": "https://www.sg-company.it",
+"source": "yahoo"
+},
+"SGF.MI": {
+"nom": "Sogefi S.p.A.",
+"site": "https://www.sogefigroup.com",
+"source": "yahoo"
+},
+"SGO.PA": {
+"nom": "Compagnie de Saint-Gobain S.A.",
+"site": "https://www.saint-gobain.com",
+"source": "yahoo"
+},
+"SHELL.AS": {
+"nom": "Shell plc",
+"site": "https://www.shell.com",
+"source": "yahoo"
+},
+"SHUR.BR": {
+"nom": "Shurgard Self Storage Ltd",
+"site": "https://www.shurgard.com",
+"source": "yahoo"
+},
+"SIAV.MI": {
+"nom": "Siav S.p.A.",
+"site": "https://www.siav.com",
+"source": "yahoo"
+},
+"SIFG.AS": {
+"nom": "Sif Holding N.V.",
+"site": "https://sif-group.com",
+"source": "yahoo"
+},
+"SIGHT.PA": {
+"nom": "GenSight Biologics S.A.",
+"site": "https://www.gensight-biologics.com",
+"source": "yahoo"
+},
+"SIP.BR": {
+"nom": "Sipef NV",
+"site": "https://www.sipef.com",
+"source": "yahoo"
+},
+"SIT.MI": {
+"nom": "SIT S.p.A.",
+"site": "https://www.sitcorporate.it",
+"source": "yahoo"
+},
+"SK.PA": {
+"nom": "SEB SA",
+"site": "https://www.groupeseb.com",
+"source": "yahoo"
+},
+"SKAND.OL": {
+"nom": "Skandia GreenPower AS",
+"site": "https://skandiagreenpower.no",
+"source": "yahoo"
+},
+"SKUE.OL": {
+"nom": "Skue Sparebank",
+"site": "https://skuesparebank.no",
+"source": "yahoo"
+},
+"SL.MI": {
+"nom": "Sanlorenzo S.p.A.",
+"site": "https://www.sanlorenzoyacht.com",
+"source": "yahoo"
+},
+"SLBEN.LS": {
+"nom": "Sport Lisboa e Benfica - Futebol, SAD",
+"site": "https://www.slbenfica.pt",
+"source": "yahoo"
+},
+"SLIGR.AS": {
+"nom": "Sligro Food Group N.V.",
+"site": "https://www.sligrofoodgroup.nl",
+"source": "yahoo"
+},
+"SMCAP.MI": {
+"nom": "Smart Capital S.p.A.",
+"site": "https://www.smart-capital.it",
+"source": "yahoo"
+},
+"SMCP.PA": {
+"nom": "SMCP S.A.",
+"site": "https://www.smcp.com",
+"source": "yahoo"
+},
+"SMOP.OL": {
+"nom": "Smartoptics Group ASA",
+"site": "https://www.smartoptics.com",
+"source": "yahoo"
+},
+"SNC.LS": {
+"nom": "Sonaecom, SGPS, S.A.",
+"site": "https://www.sonaecom.pt",
+"source": "yahoo"
+},
+"SNI.OL": {
+"nom": "Stolt-Nielsen Limited",
+"site": "https://www.stolt-nielsen.com",
+"source": "yahoo"
+},
+"SNM.OL": {
+"nom": "ShaMaran Petroleum Ltd.",
+"site": "https://shamaranpetroleum.com",
+"source": "yahoo"
+},
+"SNOR.OL": {
+"nom": "SpareBank 1 Nordmøre",
+"site": "https://www.sparebank1.no/nb/nordmore/",
+"source": "yahoo"
+},
+"SNTIA.OL": {
+"nom": "Sentia ASA",
+"site": "https://www.sentiagruppen.com",
+"source": "yahoo"
+},
+"SOAG.OL": {
+"nom": "SpareBank 1 Østfold Akershus",
+"site": "https://www.sparebank1.no/nb/ostfold-akershus/privat.html",
+"source": "yahoo"
+},
+"SOF.BR": {
+"nom": "Sofina Société Anonyme",
+"site": "https://www.sofinagroup.com/en",
+"source": "yahoo"
+},
+"SOFF.OL": {
+"nom": "Solstad Offshore ASA",
+"site": "https://www.solstad.com",
+"source": "yahoo"
+},
+"SOFTX.OL": {
+"nom": "SoftOx Solutions AS",
+"site": "https://soft-ox.com",
+"source": "yahoo"
+},
+"SOGN.OL": {
+"nom": "Sogn Sparebank",
+"site": "https://sognbank.no",
+"source": "yahoo"
+},
+"SOI.PA": {
+"nom": "Soitec SA",
+"site": "https://www.soitec.com",
+"source": "yahoo"
+},
+"SOL.MI": {
+"nom": "SOL S.p.A.",
+"site": "https://www.solgroup.com",
+"source": "yahoo"
+},
+"SOLB.BR": {
+"nom": "Solvay SA",
+"site": "https://www.solvay.com",
+"source": "yahoo"
+},
+"SOLV.BR": {
+"nom": "Solvac S.A.",
+"site": "https://www.solvac.be",
+"source": "yahoo"
+},
+"SOM.MI": {
+"nom": "Somec S.p.A.",
+"site": "https://www.somecgruppo.com",
+"source": "yahoo"
+},
+"SOMA.OL": {
+"nom": "Solstad Maritime ASA",
+"site": "https://www.solstad.com",
+"source": "yahoo"
+},
+"SON.LS": {
+"nom": "Sonae, SGPS, S.A.",
+"site": "https://www.sonae.pt",
+"source": "yahoo"
+},
+"SOP.PA": {
+"nom": "Sopra Steria Group SA",
+"site": "https://www.soprasteria.com",
+"source": "yahoo"
+},
+"SPA.BR": {
+"nom": "Spadel SA",
+"site": "https://www.spadel.com",
+"source": "yahoo"
+},
+"SPEL.PA": {
+"nom": "Foncière Volta",
+"site": "https://www.foncierevolta.com",
+"source": "yahoo"
+},
+"SPIE.PA": {
+"nom": "SPIE SA",
+"site": "https://www.spie.com",
+"source": "yahoo"
+},
+"SPM.MI": {
+"nom": "Saipem SpA",
+"site": "https://www.saipem.com",
+"source": "yahoo"
+},
+"SPOG.OL": {
+"nom": "Sparebanken Øst",
+"site": "https://www.oest.no",
+"source": "yahoo"
+},
+"SPOL.OL": {
+"nom": "SpareBank 1 Østlandet",
+"site": "https://www.sparebank1.no/nb/ostlandet/privat.html",
+"source": "yahoo"
+},
+"SRG.MI": {
+"nom": "Snam S.p.A.",
+"site": "https://www.snam.it",
+"source": "yahoo"
+},
+"SRP.PA": {
+"nom": "SRP Groupe S.A.",
+"site": "https://www.showroomprivegroup.com",
+"source": "yahoo"
+},
+"SSL.MI": {
+"nom": "S.S. Lazio S.p.A.",
+"site": "https://www.sslazio.it",
+"source": "yahoo"
+},
+"STB.OL": {
+"nom": "Storebrand ASA",
+"site": "https://www.storebrand.no",
+"source": "yahoo"
+},
+"STECH.OL": {
+"nom": "Soiltech ASA",
+"site": "https://soiltech.no",
+"source": "yahoo"
+},
+"STF.PA": {
+"nom": "STEF SA",
+"site": "https://www.stef.com",
+"source": "yahoo"
+},
+"STLAM.MI": {
+"nom": "Stellantis N.V.",
+"site": "https://www.stellantis.com",
+"source": "yahoo"
+},
+"STLAP.PA": {
+"nom": "Stellantis N.V.",
+"site": "https://www.stellantis.com",
+"source": "yahoo"
+},
+"STMMI.MI": {
+"nom": "STMicroelectronics N.V.",
+"site": "https://www.st.com",
+"source": "yahoo"
+},
+"STMPA.PA": {
+"nom": "STMicroelectronics N.V.",
+"site": "https://www.st.com",
+"source": "yahoo"
+},
+"STRO.OL": {
+"nom": "StrongPoint ASA",
+"site": "https://www.strongpoint.com",
+"source": "yahoo"
+},
+"STST.OL": {
+"nom": "Stainless Tankers ASA",
+"site": "https://stainlesstankers.com",
+"source": "yahoo"
+},
+"SU.PA": {
+"nom": "Schneider Electric S.E.",
+"site": "https://www.se.com",
+"source": "yahoo"
+},
+"SUBC.OL": {
+"nom": "Subsea 7 S.A.",
+"site": "https://www.subsea7.com",
+"source": "yahoo"
+},
+"SVS.MI": {
+"nom": "Svas Biosana S.p.A.",
+"site": "https://svas.it",
+"source": "yahoo"
+},
+"SW.PA": {
+"nom": "Sodexo S.A.",
+"site": "https://www.sodexo.com",
+"source": "yahoo"
+},
+"SWICH.AS": {
+"nom": "SWI Capital Holding Ltd.",
+"site": "https://swi.com",
+"source": "yahoo"
+},
+"SWON.OL": {
+"nom": "SoftwareOne Holding AG",
+"site": "https://www.softwareone.com",
+"source": "yahoo"
+},
+"SWP.PA": {
+"nom": "Sword Group S.E.",
+"site": "https://www.sword-group.com",
+"source": "yahoo"
+},
+"SYENS.BR": {
+"nom": "Syensqo SA/NV",
+"site": "https://www.syensqo.com",
+"source": "yahoo"
+},
+"SYS.MI": {
+"nom": "SYS-DAT S.p.A.",
+"site": "https://www.sys-datgroup.com",
+"source": "yahoo"
+},
+"TBSO.PA": {
+"nom": "Societe de Tayninh SA",
+"site": "https://www.tayninh.fr/W/do/centre/accueil.html",
+"source": "yahoo"
+},
+"TCG.MI": {
+"nom": "Tecno S.p.a.",
+"site": "https://www.tecnospa.com",
+"source": "yahoo"
+},
+"TDBS.PA": {
+"nom": "Tonner Drones SA",
+"site": "https://tonnerdrones.com/",
+"source": "recherche"
+},
+"TDSA.LS": {
+"nom": "Teixeira Duarte, S.A.",
+"site": "https://www.teixeiraduarte.pt",
+"source": "yahoo"
+},
+"TE.PA": {
+"nom": "Technip Energies N.V.",
+"site": "https://www.ten.com/en",
+"source": "yahoo"
+},
+"TECH.OL": {
+"nom": "Techstep ASA",
+"site": "https://www.techstep.io",
+"source": "yahoo"
+},
+"TEKNA.OL": {
+"nom": "Tekna Holding ASA",
+"site": "https://www.tekna.com",
+"source": "yahoo"
+},
+"TEL.OL": {
+"nom": "Telenor ASA",
+"site": "https://www.telenor.com",
+"source": "yahoo"
+},
+"TEN.MI": {
+"nom": "Tenaris S.A.",
+"site": "https://www.tenaris.com",
+"source": "yahoo"
+},
+"TEP.PA": {
+"nom": "Teleperformance SE",
+"site": "https://www.tp.com",
+"source": "yahoo"
+},
+"TER.MI": {
+"nom": "TERNIENERGIA PROGETTI",
+"site": "https://www.ternienergia.com",
+"source": "yahoo"
+},
+"TES.MI": {
+"nom": "Tesmec S.p.A.",
+"site": "https://www.tesmec.com",
+"source": "yahoo"
+},
+"TESB.BR": {
+"nom": "Tessenderlo Group NV",
+"site": "https://www.tessenderlo.com",
+"source": "yahoo"
+},
+"TEXF.BR": {
+"nom": "Texaf S.A.",
+"site": "https://www.texaf.be",
+"source": "yahoo"
+},
+"TFF.PA": {
+"nom": "TFF Group",
+"site": "https://www.tff-group.com",
+"source": "yahoo"
+},
+"TFG.AS": {
+"nom": "Tetragon Financial Group Limited",
+"site": "https://www.tetragoninv.com",
+"source": "yahoo"
+},
+"TFI.PA": {
+"nom": "TF1 SA",
+"site": "https://www.groupe-tf1.fr",
+"source": "yahoo"
+},
+"TGS.OL": {
+"nom": "TGS ASA",
+"site": "https://www.tgs.com",
+"source": "yahoo"
+},
+"TGYM.MI": {
+"nom": "Technogym S.p.A.",
+"site": "https://www.technogym.com",
+"source": "yahoo"
+},
+"THEON.AS": {
+"nom": "Theon International Plc",
+"site": "https://theon.com",
+"source": "yahoo"
+},
+"THEP.PA": {
+"nom": "Thermador Groupe SA",
+"site": "https://www.thermador-groupe.fr",
+"source": "yahoo"
+},
+"TINC.BR": {
+"nom": "TINC NV",
+"site": "https://www.tincinvest.com",
+"source": "yahoo"
+},
+"TINDE.OL": {
+"nom": "Tinde Sparebank",
+"site": "https://www.tinde.no",
+"source": "yahoo"
+},
+"TIP.MI": {
+"nom": "Tamburi Investment Partners S.p.A.",
+"site": "https://www.tipspa.it",
+"source": "yahoo"
+},
+"TIT.MI": {
+"nom": "Telecom Italia S.p.A.",
+"site": "https://www.gruppotim.it/en.html",
+"source": "yahoo"
+},
+"TITC.BR": {
+"nom": "Titan S.A.",
+"site": "https://www.titanmaterials.com",
+"source": "yahoo"
+},
+"TKO.PA": {
+"nom": "Tikehau Capital",
+"site": "https://www.tikehaucapital.com/en",
+"source": "yahoo"
+},
+"TNG.PA": {
+"nom": "Transgene SA",
+"site": "https://www.transgene.com",
+"source": "yahoo"
+},
+"TOM.OL": {
+"nom": "Tomra Systems ASA",
+"site": "https://www.tomra.com",
+"source": "yahoo"
+},
+"TOM2.AS": {
+"nom": "TomTom N.V.",
+"site": "https://www.tomtom.com",
+"source": "yahoo"
+},
+"TPB.PA": {
+"nom": "BNP Paribas SA IDX/LKD SNR BDS PERP EUR152.45",
+"site": null,
+"source": null
+},
+"TPRO.MI": {
+"nom": "Technoprobe S.p.A.",
+"site": "https://www.technoprobe.com",
+"source": "yahoo"
+},
+"TPS.MI": {
+"nom": "Technical Publications Service S.p.A.",
+"site": "https://tps-group.it",
+"source": "yahoo"
+},
+"TRI.PA": {
+"nom": "Trigano S.A.",
+"site": "https://trigano.com",
+"source": "yahoo"
+},
+"TRIO.AS": {
+"nom": "Triodos Bank N.V.",
+"site": "https://www.triodos.com/en",
+"source": "yahoo"
+},
+"TRMED.OL": {
+"nom": "Thor Medical ASA",
+"site": "https://www.thormedical.no",
+"source": "yahoo"
+},
+"TRN.MI": {
+"nom": "Terna S.p.A.",
+"site": "https://www.terna.it",
+"source": "yahoo"
+},
+"TRSB.OL": {
+"nom": "Trøndelag Sparebank",
+"site": "https://www.trondelagsparebank.no",
+"source": "yahoo"
+},
+"TTE.PA": {
+"nom": "TotalEnergies SE",
+"site": "https://totalenergies.com",
+"source": "yahoo"
+},
+"TUB.BR": {
+"nom": "Financière de Tubize SA",
+"site": "https://www.financiere-tubize.be",
+"source": "yahoo"
+},
+"TVRB.PA": {
+"nom": "Téléverbier SA",
+"site": "https://verbier4vallees.ch",
+"source": "yahoo"
+},
+"TWEKA.AS": {
+"nom": "TKH Group N.V.",
+"site": "https://www.tkhgroup.com",
+"source": "yahoo"
+},
+"TWL.MI": {
+"nom": "TraWell Co S.p.A.",
+"site": "https://www.safe-bag.com",
+"source": "yahoo"
+},
+"TXT.MI": {
+"nom": "TXT e-solutions S.p.A.",
+"site": "https://www.txtgroup.com",
+"source": "yahoo"
+},
+"TYA.MI": {
+"nom": "Toscana Aeroporti S.p.A.",
+"site": "https://www.toscana-aeroporti.com",
+"source": "yahoo"
+},
+"UBA.MI": {
+"nom": "Ubaldi Costruzioni S.p.A.",
+"site": "https://www.impresaubaldi.com",
+"source": "yahoo"
+},
+"UBI.PA": {
+"nom": "Ubisoft Entertainment SA",
+"site": "https://www.ubisoft.com",
+"source": "yahoo"
+},
+"UCB.BR": {
+"nom": "UCB SA",
+"site": "https://www.ucb.com",
+"source": "yahoo"
+},
+"UCG.MI": {
+"nom": "UniCredit S.p.A.",
+"site": "https://www.unicreditgroup.eu",
+"source": "yahoo"
+},
+"UD.MI": {
+"nom": "Unidata S.p.A.",
+"site": "https://www.unidata.it",
+"source": "yahoo"
+},
+"UMG.AS": {
+"nom": "Universal Music Group N.V.",
+"site": "https://www.universalmusic.com",
+"source": "yahoo"
+},
+"UMI.BR": {
+"nom": "Umicore SA",
+"site": "https://www.umicore.com",
+"source": "yahoo"
+},
+"UNA.AS": {
+"nom": "Unilever PLC",
+"site": "https://www.unilever.com",
+"source": "yahoo"
+},
+"UNI.MI": {
+"nom": "Unipol Assicurazioni S.p.A.",
+"site": "https://www.unipol.it",
+"source": "yahoo"
+},
+"UPR.IR": {
+"nom": "Uniphar plc",
+"site": "https://www.uniphar.ie",
+"source": "yahoo"
+},
+"URW.PA": {
+"nom": "Unibail-Rodamco-Westfield SE",
+"site": "https://www.urw.com",
+"source": "yahoo"
+},
+"VAC.PA": {
+"nom": "Pierre et Vacances SA",
+"site": "https://www.groupepvcp.com",
+"source": "yahoo"
+},
+"VALUE.AS": {
+"nom": "Value8 N.V.",
+"site": "https://www.value8.com",
+"source": "yahoo"
+},
+"VAN.BR": {
+"nom": "Van de Velde NV",
+"site": "https://www.vandevelde.eu",
+"source": "yahoo"
+},
+"VAR.OL": {
+"nom": "Vår Energi ASA",
+"site": "https://varenergi.no",
+"source": "yahoo"
+},
+"VARV.MI": {
+"nom": "Sbe - Varvit - Societa' Per Azioni",
+"site": "https://www.sbe.it",
+"source": "yahoo"
+},
+"VASTB.BR": {
+"nom": "Vastned",
+"site": "https://www.vastned.be",
+"source": "yahoo"
+},
+"VCT.PA": {
+"nom": "Vicat S.A.",
+"site": "https://www.vicat.com",
+"source": "yahoo"
+},
+"VEI.OL": {
+"nom": "Veidekke ASA",
+"site": "https://www.veidekke.com",
+"source": "yahoo"
+},
+"VEND.OL": {
+"nom": "Vend Marketplaces ASA",
+"site": "https://vend.com",
+"source": "yahoo"
+},
+"VETO.PA": {
+"nom": "Vetoquinol SA",
+"site": "https://www.vetoquinol.com",
+"source": "yahoo"
+},
+"VGP.BR": {
+"nom": "VGP NV",
+"site": "https://www.vgpparks.eu",
+"source": "yahoo"
+},
+"VIE.PA": {
+"nom": "Veolia Environnement SA",
+"site": "https://www.veolia.com",
+"source": "yahoo"
+},
+"VIL.PA": {
+"nom": "VIEL & Cie, société anonyme",
+"site": "https://www.viel.com",
+"source": "yahoo"
+},
+"VIM.MI": {
+"nom": "Vimi Fasteners S.p.A.",
+"site": "https://www.vimifasteners.com",
+"source": "yahoo"
+},
+"VIO.BR": {
+"nom": "Viohalco S.A.",
+"site": "https://www.viohalco.com",
+"source": "yahoo"
+},
+"VIRI.PA": {
+"nom": "Viridien Société anonyme",
+"site": "https://www.viridiengroup.com",
+"source": "yahoo"
+},
+"VIRP.PA": {
+"nom": "Virbac SA",
+"site": "https://corporate.virbac.com",
+"source": "yahoo"
+},
+"VISTN.OL": {
+"nom": "Vistin Pharma ASA",
+"site": "https://www.vistin.com",
+"source": "yahoo"
+},
+"VIV.PA": {
+"nom": "Vivendi SE",
+"site": "https://www.vivendi.com",
+"source": "yahoo"
+},
+"VK.PA": {
+"nom": "Vallourec S.A.",
+"site": "https://www.vallourec.com",
+"source": "yahoo"
+},
+"VLA.PA": {
+"nom": "Valneva SE",
+"site": "https://valneva.com",
+"source": "yahoo"
+},
+"VLCC.OL": {
+"nom": "Volare Shipping Ltd.",
+"site": "https://www.volareshipping.com",
+"source": "yahoo"
+},
+"VLK.AS": {
+"nom": "Van Lanschot Kempen NV",
+"site": "https://www.vanlanschotkempen.com",
+"source": "yahoo"
+},
+"VLS.MI": {
+"nom": "Valsoia S.p.A.",
+"site": "https://www.valsoiaspa.com",
+"source": "yahoo"
+},
+"VLTSA.PA": {
+"nom": "Voltalia SA",
+"site": "https://www.voltalia.com",
+"source": "yahoo"
+},
+"VMX.PA": {
+"nom": "Verimatrix SA",
+"site": "https://www.verimatrix.com",
+"source": "yahoo"
+},
+"VNE.MI": {
+"nom": "VNE S.p.A.",
+"site": "https://www.vne.it",
+"source": "yahoo"
+},
+"VNT.MI": {
+"nom": "Vantea SMART S.p.A.",
+"site": "https://www.vantea.com",
+"source": "yahoo"
+},
+"VOW.OL": {
+"nom": "Vow ASA",
+"site": "https://www.vowasa.com",
+"source": "yahoo"
+},
+"VPK.AS": {
+"nom": "Koninklijke Vopak N.V.",
+"site": "https://www.vopak.com",
+"source": "yahoo"
+},
+"VRLA.PA": {
+"nom": "Verallia Société Anonyme",
+"site": "https://www.verallia.com",
+"source": "yahoo"
+},
+"VTA.AS": {
+"nom": "Volta Finance Limited",
+"site": "https://www.voltafinance.com",
+"source": "yahoo"
+},
+"VTR.PA": {
+"nom": "Vitura SA",
+"site": "https://www.vitura.fr",
+"source": "yahoo"
+},
+"VTURA.OL": {
+"nom": "Ventura Offshore Holding Ltd.",
+"site": "https://ventura-offshore.com",
+"source": "yahoo"
+},
+"VU.PA": {
+"nom": "Vusion S.A.",
+"site": "https://vusion.com",
+"source": "yahoo"
+},
+"VVL.OL": {
+"nom": "Voss Veksel- og Landmandsbank ASA",
+"site": "https://vekselbanken.no",
+"source": "yahoo"
+},
+"VVY.AS": {
+"nom": "Vivoryon Therapeutics N.V.",
+"site": "https://www.vivoryon.com",
+"source": "yahoo"
+},
+"WAGA.PA": {
+"nom": "Waga Energy SA",
+"site": "https://waga-energy.com",
+"source": "yahoo"
+},
+"WAVE.PA": {
+"nom": "Wavestone SA",
+"site": "https://www.wavestone.com",
+"source": "yahoo"
+},
+"WAWI.OL": {
+"nom": "Wallenius Wilhelmsen ASA",
+"site": "https://www.walleniuswilhelmsen.com",
+"source": "yahoo"
+},
+"WBDR.MI": {
+"nom": "Webuild S.p.A.",
+"site": "https://www.webuildgroup.com",
+"source": "yahoo"
+},
+"WBS.MI": {
+"nom": "Websolute S.p.A.",
+"site": "https://www.websolute.com",
+"source": "yahoo"
+},
+"WDP.BR": {
+"nom": "Warehouses De Pauw SA",
+"site": "https://www.wdp.eu",
+"source": "yahoo"
+},
+"WEB.BR": {
+"nom": "Warehouses Estates Belgium S.C.A.",
+"site": "https://www.w-e-b.be",
+"source": "yahoo"
+},
+"WEHB.BR": {
+"nom": "Wereldhave Belgium",
+"site": "https://www.wereldhavebelgium.com",
+"source": "yahoo"
+},
+"WEST.OL": {
+"nom": "Western Bulk Chartering AS",
+"site": "https://www.westernbulk.com",
+"source": "yahoo"
+},
+"WHA.AS": {
+"nom": "Wereldhave N.V.",
+"site": "https://www.wereldhave.com",
+"source": "yahoo"
+},
+"WIIT.MI": {
+"nom": "Wiit S.p.A.",
+"site": "https://www.wiit.cloud",
+"source": "yahoo"
+},
+"WKL.AS": {
+"nom": "Wolters Kluwer N.V.",
+"site": "https://www.wolterskluwer.com",
+"source": "yahoo"
+},
+"WLN.PA": {
+"nom": "Worldline SA",
+"site": "https://worldline.com",
+"source": "yahoo"
+},
+"WSTEP.OL": {
+"nom": "Webstep ASA",
+"site": "https://webstep.no",
+"source": "yahoo"
+},
+"WWI.OL": {
+"nom": "Wilh. Wilhelmsen Holding ASA",
+"site": "https://www.wilhelmsen.com",
+"source": "yahoo"
+},
+"XFAB.PA": {
+"nom": "X-FAB Silicon Foundries SE",
+"site": "https://www.xfab.com",
+"source": "yahoo"
+},
+"XIOR.BR": {
+"nom": "Xior Student Housing NV",
+"site": "https://www.xior.be",
+"source": "yahoo"
+},
+"XPLRA.OL": {
+"nom": "Xplora Technologies AS",
+"site": "https://www.myxplora.com",
+"source": "yahoo"
+},
+"YACHT.MI": {
+"nom": "Ferretti S.p.A.",
+"site": "https://www.ferrettigroup.com",
+"source": "yahoo"
+},
+"YAR.OL": {
+"nom": "Yara International ASA",
+"site": "https://www.yara.com",
+"source": "yahoo"
+},
+"YKY.MI": {
+"nom": "Yakkyo S.p.A.",
+"site": "https://www.yakkyo.com",
+"source": "yahoo"
+},
+"YOUNI.PA": {
+"nom": "Younited Financial S.A.",
+"site": "https://www.younited.com",
+"source": "yahoo"
+},
+"YRM.MI": {
+"nom": "Rosetti Marino SpA",
+"site": "https://www.rosetti.it",
+"source": "yahoo"
+},
+"ZAP.OL": {
+"nom": "Zaptec ASA",
+"site": "https://www.zaptec.com",
+"source": "yahoo"
+},
+"ZEN.BR": {
+"nom": "Immo-Zenobe Gramme SA",
+"site": null,
+"source": null
+},
+"ZENA.OL": {
+"nom": "Zenith Energy Ltd.",
+"site": "https://zenithenergy.ca",
+"source": "yahoo"
+},
+"ZEST.MI": {
+"nom": "Zest S.p.A.",
+"site": "https://zestgroup.vc/it",
+"source": "yahoo"
+},
+"ZLNA.OL": {
+"nom": "Zelluna ASA",
+"site": "https://zelluna.com",
+"source": "yahoo"
+},
+"ZV.MI": {
+"nom": "Zignago Vetro S.p.A.",
+"site": "https://zignagovetro.com",
+"source": "yahoo"
+}
+}
+}
