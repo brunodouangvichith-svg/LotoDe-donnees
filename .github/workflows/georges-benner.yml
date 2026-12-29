@@ -1,0 +1,39 @@
+name: Georges, collecte du cycle de Benner
+
+# Chaque dimanche à 15 h UTC, avant l'essaim local de 21 h à Paris, et lancement manuel possible. Extraits recopiés des pages, sans IA.
+on:
+  schedule:
+    - cron: "0 15 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: georges-benner
+
+jobs:
+  benner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r georges/requirements.txt pypdf==6.*
+      - run: python -X utf8 georges/benner_ci.py --test
+      - run: python -X utf8 georges/benner_ci.py
+      - name: Enregistrer la collecte
+        env: { BRANCHE: "${{ github.ref_name }}" }
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add georges/benner_collecte.json
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -q -m "Collecte du cycle de Benner"
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase origin "$BRANCHE" && git push -q origin "HEAD:$BRANCHE" && exit 0
+            sleep $((RANDOM % 12 + 3))
+          done
+          exit 1

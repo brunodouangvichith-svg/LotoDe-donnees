@@ -1,0 +1,250 @@
+[
+ {
+  "nom": "Indice avancé (LEI)",
+  "sources": [
+   "https://signalnewsbinghamton.com/press-releases/174926/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november/"
+  ]
+ },
+ {
+  "nom": "Permis de construire",
+  "sources": [
+   "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf"
+  ]
+ },
+ {
+  "nom": "CAPE de Shiller",
+  "sources": [
+   "https://www.thetrading.tools/shiller-cape",
+   "https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv"
+  ]
+ },
+ {
+  "nom": "Indicateur de Buffett",
+  "sources": [
+   "https://www.webull.com/news/15978193866105856"
+  ]
+ },
+ {
+  "nom": "Dette sur marge",
+  "sources": [
+   "https://www.advisorperspectives.com/dshort/updates/2026/12/23/margin-debt-finra-november-2026"
+  ]
+ },
+ {
+  "nom": "PMI composite S&P (provisoire)",
+  "sources": [
+   "https://pro.thestreet.com/market-commentary/flash-pmi-slides-to-a-9-month-low-as-factory-output-shrinks"
+  ]
+ },
+ {
+  "nom": "Écart de crédit à haut rendement",
+  "sources": [
+   "https://govspending.org/series/BAMLH0A0HYM2/"
+  ]
+ },
+ {
+  "nom": "Confiance des ménages (Michigan)",
+  "sources": [
+   "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+  ]
+ },
+ {
+  "nom": "Courbe des taux",
+  "sources": [
+   "https://econotimes.com/US-recession-gauges-show-no-alarms-as-of-Dec-28-1790299",
+   "https://fred.stlouisfed.org/graph/?g=ptQw"
+  ]
+ },
+ {
+  "nom": "Règle de Sahm",
+  "sources": [
+   "https://econotimes.com/US-recession-gauges-show-no-alarms-as-of-Dec-28-1790299"
+  ]
+ },
+ {
+  "nom": "Inscriptions au chômage",
+  "sources": [
+   "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+  ]
+ },
+ {
+  "nom": "VIX",
+  "sources": [
+   "https://riotimesonline.com/global-economy-briefing-december-29-2026"
+  ]
+ },
+ {
+  "nom": "Taux américain à 10 ans",
+  "sources": [
+   "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+  ]
+ },
+ {
+  "nom": "Risque de récession (Goldman Sachs)",
+  "sources": [
+   "https://www.fool.com/investing/2026/12/24/recession-odds-in-2027-are-increasing-heres-what-history-says-investors-should-do/"
+  ]
+ },
+ {
+  "nom": "Monde : usage de l’IA générative, 15-64 ans (Microsoft)",
+  "sources": [
+   "https://blogs.microsoft.com/on-the-issues/2026/09/21/the-continued-state-of-global-ai-diffusion-in-2026/"
+  ]
+ },
+ {
+  "nom": "France : même mesure (Microsoft)",
+  "sources": [
+   "https://news.microsoft.com/source/emea/2026/09/new-microsoft-data-ai-adoption-continues-to-rise-switzerland-remains-well-above-the-global-average/"
+  ]
+ },
+ {
+  "nom": "France : usage de l’IA générative, 12 ans et plus (Arcep, Crédoc)",
+  "sources": [
+   "https://www.credoc.fr/publications/barometre-du-numerique-2026-rapport"
+  ]
+ },
+ {
+  "nom": "UE : particuliers de 16 à 74 ans (Eurostat)",
+  "sources": [
+   "https://www.leptidigital.fr/intelligence-artificielle-ia/chiffres-adoption-ia-entreprises-europe-eurostat-2026-110731/"
+  ]
+ },
+ {
+  "nom": "UE : entreprises de 10 salariés et plus utilisant l’IA (Eurostat)",
+  "sources": [
+   "https://www.leptidigital.fr/intelligence-artificielle-ia/chiffres-adoption-ia-entreprises-europe-eurostat-2026-110731/"
+  ]
+ },
+ {
+  "nom": "UE : grandes entreprises, 250 salariés et plus",
+  "sources": [
+   "https://www.leptidigital.fr/intelligence-artificielle-ia/chiffres-adoption-ia-entreprises-europe-eurostat-2026-110731/"
+  ]
+ },
+ {
+  "nom": "France : entreprises de 10 salariés et plus (Eurostat)",
+  "sources": [
+   "https://ymhb-web.com/chiffres-cles/intelligence-artificielle-entreprises"
+  ]
+ },
+ {
+  "nom": "UE : particuliers utilisant l’IA générative au travail",
+  "sources": [
+   "https://www.leptidigital.fr/intelligence-artificielle-ia/chiffres-adoption-ia-entreprises-europe-eurostat-2026-110731/"
+  ]
+ },
+ {
+  "nom": "États-Unis : entreprises utilisant l’IA (Census)",
+  "sources": [
+   "https://fourweekmba.com/ai-us-factories-ai-use-nearly-doubled-in-a-year-census-says/"
+  ]
+ },
+ {
+  "nom": "États-Unis : salariés (Gallup)",
+  "sources": [
+   "https://www.gallup.com/699797/indicator-artificial-intelligence.aspx"
+  ]
+ },
+ {
+  "nom": "Suppressions de postes annoncées citant l’IA, États-Unis (Challenger)",
+  "sources": [
+   "https://www.hcamag.com/us/specialization/recruitment/ai-job-cuts-near-21000-the-highest-monthly-total-since-may/600171"
+  ]
+ },
+ {
+  "nom": "Investissements des 4 géants du cloud, haut des prévisions",
+  "sources": [
+   "https://www.mobileworldlive.com/ai-cloud/ai-spending-spree-closes-in-on-1-trillion/"
+  ]
+ },
+ {
+  "nom": "Projection Goldman Sachs",
+  "sources": [
+   "https://cryptobriefing.com/stifel-hyperscaler-capex-1-1-trillion-2027/"
+  ]
+ },
+ {
+  "nom": "France : entreprises prévoyant de recruter un cadre (Apec)",
+  "sources": [
+   "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/barometre-apec-4e-trimestre-2026.html"
+  ]
+ },
+ {
+  "nom": "France : cadres se sentant menacés de licenciement (Apec)",
+  "sources": [
+   "https://corporate.apec.fr/home/nos-etudes/toutes-nos-etudes/barometre-apec-4e-trimestre-2026.html"
+  ]
+ },
+ {
+  "nom": "France : taux de chômage, tous actifs (Insee)",
+  "sources": [
+   "https://www.inzejob.com/article/120115/marche-emploi-fin-2026-chomage-recrutements-cadres/"
+  ]
+ },
+ {
+  "nom": "États-Unis : services professionnels et aux entreprises",
+  "sources": [
+   "https://www.marketplace.org/story/2026/11/06/latest-jobs-report-shows-a-whitecollar-hiring-turnaround"
+  ]
+ },
+ {
+  "nom": "États-Unis : chômage des jeunes diplômés (Fed de New York)",
+  "sources": [
+   "http://ictpost.com/the-white-collar-recession-ai-is-coming-for-americas-six-figure-jobs/"
+  ]
+ },
+ {
+  "nom": "États-Unis : 22-25 ans dans les métiers très exposés à l’IA (Stanford, données ADP)",
+  "sources": [
+   "http://ictpost.com/the-white-collar-recession-ai-is-coming-for-americas-six-figure-jobs/"
+  ]
+ },
+ {
+  "nom": "Créations d’entreprises (Insee)",
+  "sources": [
+   "https://www.insee.fr/fr/statistiques/9193578"
+  ]
+ },
+ {
+  "nom": "Créations depuis janvier",
+  "sources": [
+   "https://www.legalplace.fr/actualites/bilan-creation-entreprise-2026/"
+  ]
+ },
+ {
+  "nom": "Défaillances sur 12 mois (Banque de France)",
+  "sources": [
+   "https://www.lejournaldesentreprises.com/article/la-banque-de-france-recense-71153-defaillances-dentreprises-sur-douze-mois-2148959"
+  ]
+ },
+ {
+  "nom": "Demandes de création (Census)",
+  "sources": [
+   "https://www.census.gov/econ/bfs/pdf/bfs_current.pdf"
+  ]
+ },
+ {
+  "nom": "Demandes depuis janvier",
+  "sources": [
+   "https://unusualwhales.com/news/business-applications-record-2026-census"
+  ]
+ },
+ {
+  "nom": "Faillites commerciales (Epiq)",
+  "sources": [
+   "https://www.abi.org/node/1005689"
+  ]
+ },
+ {
+  "nom": "dont Chapter 11",
+  "sources": [
+   "https://www.abi.org/node/1005689"
+  ]
+ },
+ {
+  "nom": "Faillites commerciales depuis janvier",
+  "sources": [
+   "https://www.abi.org/node/1004094"
+  ]
+ }
+]
