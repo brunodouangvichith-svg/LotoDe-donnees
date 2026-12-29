@@ -1,0 +1,46 @@
+name: Grille BB
+
+# Recopie les numéros de la grille BB Euromillions (calculée dans le dépôt privé) dans public/bb.json.
+# Aucun calcul ici. Secret LOTODE_TOKEN : jeton en lecture seule sur le dépôt LotoDe.
+on:
+  schedule:
+    - cron: "53 22 * * 2,5"
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grille-bb
+
+jobs:
+  bb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recopier la grille
+        env:
+          LOTODE_TOKEN: ${{ secrets.LOTODE_TOKEN }}
+        run: |
+          if [ -z "$LOTODE_TOKEN" ]; then echo "::warning::Secret LOTODE_TOKEN absent, rien à faire."; exit 0; fi
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+          url = "https://api.github.com/repos/brunodouangvichith-svg/LotoDe/contents/grilles_euromillions.json"
+          req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["LOTODE_TOKEN"],
+              "Accept": "application/vnd.github.raw+json"})
+          prive = json.load(urllib.request.urlopen(req, timeout=30))
+          g = next(x for x in prive["grilles"] if x["cle"] == "D1")
+          f = Path("public/bb.json")
+          bb = json.loads(f.read_text()) if f.exists() else {}
+          bb[prive["depuis"]] = {"boules": g["boules"], "etoiles": g["etoiles"]}
+          f.write_text(json.dumps(bb, separators=(",", ":"), sort_keys=True))
+          PY
+          git add public/bb.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Grille BB"
+          git pull --rebase && git push
