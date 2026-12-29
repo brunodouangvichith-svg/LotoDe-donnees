@@ -5,6 +5,7 @@ name: Georges, historique des prix
 on:
   schedule:
     - cron: "30 18 * * 1-5"
+    - cron: "0 5 * * 2-6"  # rattrapage : des séances de la veille manquent parfois chez Yahoo au premier passage
   workflow_dispatch:
 
 permissions:
