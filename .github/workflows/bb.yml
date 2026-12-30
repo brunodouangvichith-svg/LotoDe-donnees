@@ -1,7 +1,7 @@
 name: Grille BB
 
 # Recopie les numéros des grilles BB Euromillions (public/bb.json) et N1 Loto (public/n1.json),
-# calculées dans le dépôt privé.
+# calculées dans le dépôt privé, et les résultats de l'essai de réglage (public/essai.json).
 # Aucun calcul ici. Secret LOTODE_TOKEN : jeton en lecture seule sur le dépôt LotoDe.
 on:
   schedule:
@@ -53,7 +53,18 @@ jobs:
               n1[prive["depuis"]] = {"boules": g["boules"], "chance": g["chance"]}
               f.write_text(json.dumps(n1, separators=(",", ":"), sort_keys=True))
           PY
-          git add public/bb.json
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+          url = "https://api.github.com/repos/brunodouangvichith-svg/LotoDe/contents/resultats_loto/essai.json"
+          req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["LOTODE_TOKEN"],
+              "Accept": "application/vnd.github.raw+json"})
+          e = json.load(urllib.request.urlopen(req, timeout=30))
+          cles = ("date", "avant", "apres", "grille_avant", "chance_avant", "bons_avant",
+                  "grille_apres", "chance_apres", "exact", "moyenne")
+          Path("public/essai.json").write_text(json.dumps({k: e[k] for k in cles}, separators=(",", ":")))
+          PY
+          git add public/bb.json public/essai.json
           [ -f public/n1.json ] && git add public/n1.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
