@@ -1,10 +1,11 @@
 name: Grille BB
 
-# Recopie les numéros de la grille BB Euromillions (calculée dans le dépôt privé) dans public/bb.json.
+# Recopie les numéros des grilles BB Euromillions (public/bb.json) et N1 Loto (public/n1.json),
+# calculées dans le dépôt privé.
 # Aucun calcul ici. Secret LOTODE_TOKEN : jeton en lecture seule sur le dépôt LotoDe.
 on:
   schedule:
-    - cron: "53 22 * * 2,5"
+    - cron: "53 22 * * 1,2,3,5,6"
     - cron: "23 9 * * *"
   workflow_dispatch:
 
@@ -38,7 +39,22 @@ jobs:
           bb[prive["depuis"]] = {"boules": g["boules"], "etoiles": g["etoiles"]}
           f.write_text(json.dumps(bb, separators=(",", ":"), sort_keys=True))
           PY
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+          url = "https://api.github.com/repos/brunodouangvichith-svg/LotoDe/contents/grilles.json"
+          req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["LOTODE_TOKEN"],
+              "Accept": "application/vnd.github.raw+json"})
+          prive = json.load(urllib.request.urlopen(req, timeout=30))
+          g = next((x for x in prive["grilles"] if x["cle"] == "N1"), None)
+          if g:
+              f = Path("public/n1.json")
+              n1 = json.loads(f.read_text()) if f.exists() else {}
+              n1[prive["depuis"]] = {"boules": g["boules"], "chance": g["chance"]}
+              f.write_text(json.dumps(n1, separators=(",", ":"), sort_keys=True))
+          PY
           git add public/bb.json
+          [ -f public/n1.json ] && git add public/n1.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
