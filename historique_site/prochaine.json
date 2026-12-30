@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2026-12-30",
-   "heure": "13:55",
-   "lieu": "Deauville",
-   "nom": "Prix De Giverny",
-   "discipline": "plat",
-   "distance": 1900,
-   "partants": 16
-  },
-  {
    "date": "2026-12-31",
    "heure": "15:15",
    "lieu": "Vincennes",
@@ -17,6 +8,24 @@
    "discipline": "trot attelé",
    "distance": 2700,
    "partants": 15
+  },
+  {
+   "date": "2027-01-01",
+   "heure": "15:15",
+   "lieu": "Vincennes",
+   "nom": "Prix Dominik Cordeau",
+   "discipline": "trot attelé",
+   "distance": 2100,
+   "partants": 16
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "15:15",
+   "lieu": "Vincennes",
+   "nom": "Prix De Nozay",
+   "discipline": "trot attelé",
+   "distance": 2700,
+   "partants": 18
   }
  ],
  "favoris": {
