@@ -154,6 +154,51 @@
      "cote": 18.0
     }
    ]
+  },
+  "2026-12-30": {
+   "releve": "30/12 à 03 h 34",
+   "chevaux": [
+    {
+     "num": 12,
+     "nom": "HER CHRISTOPHER",
+     "cote": 2.9
+    },
+    {
+     "num": 7,
+     "nom": "JUST JIM",
+     "cote": 9.0
+    },
+    {
+     "num": 14,
+     "nom": "HERMES WOOD",
+     "cote": 9.0
+    },
+    {
+     "num": 5,
+     "nom": "FEVE",
+     "cote": 9.4
+    },
+    {
+     "num": 10,
+     "nom": "PIQUOISEAU",
+     "cote": 10.0
+    },
+    {
+     "num": 16,
+     "nom": "ROCKY RUN",
+     "cote": 13.0
+    },
+    {
+     "num": 9,
+     "nom": "ABIAT",
+     "cote": 18.0
+    },
+    {
+     "num": 13,
+     "nom": "ALMAROMY",
+     "cote": 18.0
+    }
+   ]
   }
  }
 }
