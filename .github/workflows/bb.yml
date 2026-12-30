@@ -2,7 +2,7 @@ name: Grille BB
 
 # Recopie les numéros des grilles BB Euromillions (public/bb.json) et N1 Loto (public/n1.json),
 # calculées dans le dépôt privé, et les résultats de l'essai de réglage (public/essai.json).
-# Copie aussi le Powerball (public/powerball.json et essai-powerball.json).
+# Copie aussi le Powerball (public/powerball.json, essai-powerball.json et semaine-powerball.json).
 # Aucun calcul ici. Secret LOTODE_TOKEN : jeton en lecture seule sur le dépôt LotoDe.
 on:
   schedule:
@@ -76,6 +76,17 @@ jobs:
               d = json.load(urllib.request.urlopen(req, timeout=30))
               Path("public/" + cible).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
           PY
+          python3 - <<'PY'
+          # Powerball, carte « Cette semaine » : ses seuls résultats (aucun programme)
+          import json, os, urllib.request
+          from pathlib import Path
+          url = "https://api.github.com/repos/brunodouangvichith-svg/LotoDe/contents/resultats_powerball/semaine.json"
+          req = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["LOTODE_TOKEN"],
+              "Accept": "application/vnd.github.raw+json"})
+          d = json.load(urllib.request.urlopen(req, timeout=30))
+          Path("public/semaine-powerball.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+          PY
+          git add public/semaine-powerball.json
           git add public/bb.json public/essai.json
           git add public/powerball.json public/essai-powerball.json
           [ -f public/n1.json ] && git add public/n1.json
