@@ -208,6 +208,51 @@
      "cote": 18.0
     }
    ]
+  },
+  "2026-12-31": {
+   "releve": "31/12 à 15 h 14",
+   "chevaux": [
+    {
+     "num": 9,
+     "nom": "JUST A LADY (DEN)",
+     "cote": 2.5
+    },
+    {
+     "num": 14,
+     "nom": "KOUREAS D'ELA",
+     "cote": 4.7
+    },
+    {
+     "num": 10,
+     "nom": "NILLA LANE",
+     "cote": 7.6
+    },
+    {
+     "num": 12,
+     "nom": "ESPERIA FONT",
+     "cote": 13.0
+    },
+    {
+     "num": 4,
+     "nom": "KASSYA",
+     "cote": 15.0
+    },
+    {
+     "num": 5,
+     "nom": "KEY LADY",
+     "cote": 15.0
+    },
+    {
+     "num": 6,
+     "nom": "JAFLOSA GIRL",
+     "cote": 18.0
+    },
+    {
+     "num": 8,
+     "nom": "KOUFRA IRIS'EYES",
+     "cote": 18.0
+    }
+   ]
   }
  }
 }
