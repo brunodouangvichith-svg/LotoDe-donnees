@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2026-12-31",
-   "heure": "15:15",
-   "lieu": "Vincennes",
-   "nom": "Prix De Salvanhac",
-   "discipline": "trot attelé",
-   "distance": 2700,
-   "partants": 15
-  },
-  {
    "date": "2027-01-01",
    "heure": "15:15",
    "lieu": "Vincennes",
@@ -25,6 +16,15 @@
    "nom": "Prix De Nozay",
    "discipline": "trot attelé",
    "distance": 2700,
+   "partants": 18
+  },
+  {
+   "date": "2027-01-03",
+   "heure": "15:15",
+   "lieu": "Vincennes",
+   "nom": "Prix De Bourgogne-Amerique Races Q5",
+   "discipline": "trot attelé",
+   "distance": 2100,
    "partants": 18
   }
  ],
