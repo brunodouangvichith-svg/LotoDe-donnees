@@ -1,15 +1,6 @@
 {
  "courses": [
   {
-   "date": "2027-01-01",
-   "heure": "15:15",
-   "lieu": "Vincennes",
-   "nom": "Prix Dominik Cordeau",
-   "discipline": "trot attelé",
-   "distance": 2100,
-   "partants": 16
-  },
-  {
    "date": "2027-01-02",
    "heure": "15:15",
    "lieu": "Vincennes",
@@ -26,6 +17,15 @@
    "discipline": "trot attelé",
    "distance": 2100,
    "partants": 18
+  },
+  {
+   "date": "2027-01-04",
+   "heure": "13:55",
+   "lieu": "Vincennes",
+   "nom": "Prix De Sainte-Marie-Du-Mont",
+   "discipline": "trot attelé",
+   "distance": 2850,
+   "partants": 16
   }
  ],
  "favoris": {
