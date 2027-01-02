@@ -1,5 +1,5 @@
 {
- "dernier_tirage": "2026-12-29",
+ "dernier_tirage": "2027-01-01",
  "historique": [
   {
    "annee": 2005,
@@ -330,16 +330,31 @@
     "Poids appris": 8,
     "Réseau de neurones": 12
    }
+  },
+  {
+   "annee": 2027,
+   "tirages": 1,
+   "choix": "Témoin au hasard",
+   "succes_agent": 0,
+   "succes": {
+    "Fréquences hautes": 0,
+    "Fréquences basses": 0,
+    "Récentes (2 ans)": 0,
+    "Retard": 0,
+    "Témoin au hasard": 0,
+    "Poids appris": 0,
+    "Réseau de neurones": 0
+   }
   }
  ],
  "poids": {
-  "Fréquences hautes": 0.19019797387519957,
+  "Fréquences hautes": 0.1901979738751996,
   "Fréquences basses": 0.26891056889688975,
-  "Récentes (2 ans)": 0.011085123541399476,
-  "Retard": 0.03709509198957604,
+  "Récentes (2 ans)": 0.011085123541399478,
+  "Retard": 0.03709509198957605,
   "Témoin au hasard": 0.30152743024042516,
   "Poids appris": 0.07075190591511193,
-  "Réseau de neurones": 0.12043190554139796
+  "Réseau de neurones": 0.12043190554139797
  },
  "poids_appris": {
   "par_annee": {
@@ -486,66 +501,72 @@
     "100 derniers tirages": 0.0387,
     "20 derniers tirages": 0.0247,
     "retard": -0.0049
+   },
+   "2028": {
+    "fréquence totale": 0.0288,
+    "100 derniers tirages": 0.0434,
+    "20 derniers tirages": 0.0312,
+    "retard": -0.0072
    }
   },
   "par_tirage": {
-   "tirages": 1756,
-   "bons_par_tirage": 0.4971526195899772,
+   "tirages": 1757,
+   "bons_par_tirage": 0.4974388161639158,
    "hasard": 0.5,
-   "ecarts_types": -0.18560653996241458
+   "ecarts_types": -0.16699834195326377
   }
  },
  "reseau": {
   "par_tirage": {
-   "tirages": 1756,
-   "bons_par_tirage": 0.4886104783599089,
+   "tirages": 1757,
+   "bons_par_tirage": 0.48833238474672735,
    "hasard": 0.5,
-   "ecarts_types": -0.7424261598496511
+   "ecarts_types": -0.7607702244537615
   },
   "grille": {
    "boules": [
     10,
-    17,
     23,
+    37,
     42,
     44
    ],
    "etoiles": [
-    2,
-    6
+    6,
+    8
    ],
    "poids": {}
   },
   "graines": [
    {
-    "tirages": 1756,
-    "bons_par_tirage": 0.4886104783599089,
+    "tirages": 1757,
+    "bons_par_tirage": 0.48833238474672735,
     "hasard": 0.5,
-    "ecarts_types": -0.7424261598496511
+    "ecarts_types": -0.7607702244537615
    },
    {
-    "tirages": 1756,
-    "bons_par_tirage": 0.474373576309795,
+    "tirages": 1757,
+    "bons_par_tirage": 0.4746727376209448,
     "hasard": 0.5,
-    "ecarts_types": -1.6704588596617167
+    "ecarts_types": -1.6514280482045027
    },
    {
-    "tirages": 1756,
-    "bons_par_tirage": 0.48120728929384965,
+    "tirages": 1757,
+    "bons_par_tirage": 0.4809334092202618,
     "hasard": 0.5,
-    "ecarts_types": -1.225003163751926
+    "ecarts_types": -1.2432098789854145
    },
    {
-    "tirages": 1756,
-    "bons_par_tirage": 0.4886104783599089,
+    "tirages": 1757,
+    "bons_par_tirage": 0.4889015367103017,
     "hasard": 0.5,
-    "ecarts_types": -0.7424261598496511
+    "ecarts_types": -0.7236594817974775
    },
    {
-    "tirages": 1756,
-    "bons_par_tirage": 0.48006833712984054,
+    "tirages": 1757,
+    "bons_par_tirage": 0.4803642572566875,
     "hasard": 0.5,
-    "ecarts_types": -1.2992457797368913
+    "ecarts_types": -1.280320621641695
    }
   ],
   "structure": {
@@ -573,7 +594,7 @@
      0.004,
      -0.238,
      -0.026,
-     -0.119,
+     -0.118,
      -0.057
     ],
     [
@@ -584,11 +605,11 @@
      -0.005,
      0.135,
      -0.074,
-     0.023
+     0.024
     ],
     [
-     0.088,
-     0.016,
+     0.089,
+     0.015,
      -0.071,
      -0.089,
      -0.051,
@@ -598,89 +619,89 @@
     ]
    ],
    "sorties": [
-    -0.012,
-    0.041,
+    -0.013,
+    0.04,
     -0.004,
     0.018,
-    -0.089,
+    -0.09,
     -0.025,
-    0.04,
+    0.039,
     0.118
    ],
    "estimations": [
-    9.77,
+    9.75,
     9.86,
-    9.96,
     9.98,
-    10.09,
-    9.83,
-    10.1,
     9.97,
-    9.79,
-    10.29,
-    9.91,
+    10.07,
+    9.81,
+    10.1,
+    9.96,
+    9.77,
+    10.3,
+    9.9,
     10.03,
     10.1,
-    10.15,
+    10.16,
     10.01,
-    10.07,
+    10.08,
     10.26,
     9.81,
-    10.22,
-    9.93,
-    10.05,
+    10.21,
+    9.91,
+    10.04,
     9.62,
     10.27,
-    10.05,
-    10.09,
+    10.04,
+    10.08,
     10.1,
     10.06,
-    9.91,
-    10.1,
-    9.93,
+    9.9,
+    10.06,
+    9.92,
     9.9,
     9.74,
-    9.71,
+    9.77,
     10.01,
-    10.18,
-    9.86,
-    10.23,
+    10.19,
+    9.87,
+    10.27,
     10.02,
-    10.02,
-    9.71,
-    9.88,
-    10.28,
-    9.78,
-    10.33,
-    10.11,
+    10.04,
+    9.69,
+    9.89,
+    10.27,
+    9.77,
+    10.34,
+    10.14,
     9.81,
-    9.96,
-    10.02,
+    9.98,
+    10.03,
     10.0,
-    10.15
+    10.12
    ]
   }
  },
  "bilan": {
-  "tirages": 1964,
+  "tirages": 1965,
   "succes": 135,
-  "taux": 0.06873727087576374,
+  "taux": 0.06870229007633588,
   "hasard": 0.0770797541958504,
-  "ecarts_types": -1.386161529762254
+  "ecarts_types": -1.3923281595367327
  },
  "projection": {
-  "annee": 2027,
+  "annee": 2028,
   "strategie": "Témoin au hasard",
   "boules": [
-   1,
-   6,
-   7,
-   30,
-   42
+   2,
+   12,
+   23,
+   24,
+   46
   ],
   "etoiles": [
-   6,
-   7
+   5,
+   6
   ],
   "probabilite_succes": 0.0770797541958504
  },
@@ -689,314 +710,314 @@
    {
     "numero": 1,
     "apparitions": 187,
-    "pourcentage": 1.859771258080557
+    "pourcentage": 1.8588469184890657
    },
    {
     "numero": 2,
     "apparitions": 187,
-    "pourcentage": 1.859771258080557
+    "pourcentage": 1.8588469184890657
    },
    {
     "numero": 3,
-    "apparitions": 197,
-    "pourcentage": 1.9592242665340627
+    "apparitions": 198,
+    "pourcentage": 1.9681908548707754
    },
    {
     "numero": 4,
     "apparitions": 201,
-    "pourcentage": 1.999005469915465
+    "pourcentage": 1.9980119284294235
    },
    {
     "numero": 5,
     "apparitions": 205,
-    "pourcentage": 2.038786673296867
+    "pourcentage": 2.0377733598409544
    },
    {
     "numero": 6,
     "apparitions": 193,
-    "pourcentage": 1.9194430631526604
+    "pourcentage": 1.9184890656063618
    },
    {
     "numero": 7,
     "apparitions": 208,
-    "pourcentage": 2.068622575832919
+    "pourcentage": 2.0675944333996026
    },
    {
     "numero": 8,
     "apparitions": 194,
-    "pourcentage": 1.929388363998011
+    "pourcentage": 1.9284294234592445
    },
    {
     "numero": 9,
     "apparitions": 187,
-    "pourcentage": 1.859771258080557
+    "pourcentage": 1.8588469184890657
    },
    {
     "numero": 10,
     "apparitions": 221,
-    "pourcentage": 2.1979114868224765
+    "pourcentage": 2.1968190854870775
    },
    {
     "numero": 11,
     "apparitions": 196,
-    "pourcentage": 1.9492789656887122
+    "pourcentage": 1.94831013916501
    },
    {
     "numero": 12,
     "apparitions": 202,
-    "pourcentage": 2.0089507707608156
+    "pourcentage": 2.0079522862823063
    },
    {
     "numero": 13,
     "apparitions": 207,
-    "pourcentage": 2.0586772749875686
+    "pourcentage": 2.05765407554672
    },
    {
     "numero": 14,
     "apparitions": 209,
-    "pourcentage": 2.0785678766782696
+    "pourcentage": 2.0775347912524853
    },
    {
     "numero": 15,
     "apparitions": 206,
-    "pourcentage": 2.0487319741422176
+    "pourcentage": 2.047713717693837
    },
    {
     "numero": 16,
     "apparitions": 201,
-    "pourcentage": 1.999005469915465
+    "pourcentage": 1.9980119284294235
    },
    {
     "numero": 17,
     "apparitions": 221,
-    "pourcentage": 2.1979114868224765
+    "pourcentage": 2.1968190854870775
    },
    {
     "numero": 18,
     "apparitions": 180,
-    "pourcentage": 1.790154152163103
+    "pourcentage": 1.7892644135188867
    },
    {
     "numero": 19,
     "apparitions": 222,
-    "pourcentage": 2.207856787667827
+    "pourcentage": 2.20675944333996
    },
    {
     "numero": 20,
     "apparitions": 204,
-    "pourcentage": 2.0288413724515166
+    "pourcentage": 2.0278330019880717
    },
    {
     "numero": 21,
     "apparitions": 216,
-    "pourcentage": 2.1481849825957235
+    "pourcentage": 2.147117296222664
    },
    {
     "numero": 22,
     "apparitions": 160,
-    "pourcentage": 1.5912481352560914
+    "pourcentage": 1.5904572564612327
    },
    {
     "numero": 23,
     "apparitions": 226,
-    "pourcentage": 2.2476379910492295
+    "pourcentage": 2.246520874751491
    },
    {
     "numero": 24,
     "apparitions": 205,
-    "pourcentage": 2.038786673296867
+    "pourcentage": 2.0377733598409544
    },
    {
     "numero": 25,
     "apparitions": 211,
-    "pourcentage": 2.0984584783689706
+    "pourcentage": 2.0974155069582503
    },
    {
     "numero": 26,
     "apparitions": 209,
-    "pourcentage": 2.0785678766782696
+    "pourcentage": 2.0775347912524853
    },
    {
     "numero": 27,
     "apparitions": 208,
-    "pourcentage": 2.068622575832919
+    "pourcentage": 2.0675944333996026
    },
    {
     "numero": 28,
     "apparitions": 192,
-    "pourcentage": 1.9094977623073097
+    "pourcentage": 1.908548707753479
    },
    {
     "numero": 29,
     "apparitions": 219,
-    "pourcentage": 2.178020885131775
+    "pourcentage": 2.176938369781312
    },
    {
     "numero": 30,
     "apparitions": 200,
-    "pourcentage": 1.9890601690701144
+    "pourcentage": 1.9880715705765408
    },
    {
     "numero": 31,
     "apparitions": 190,
-    "pourcentage": 1.8896071606166087
+    "pourcentage": 1.8886679920477136
    },
    {
     "numero": 32,
     "apparitions": 183,
-    "pourcentage": 1.8199900546991548
+    "pourcentage": 1.8190854870775348
    },
    {
     "numero": 33,
-    "apparitions": 175,
-    "pourcentage": 1.74042764793635
+    "apparitions": 176,
+    "pourcentage": 1.7495029821073558
    },
    {
     "numero": 34,
     "apparitions": 201,
-    "pourcentage": 1.999005469915465
+    "pourcentage": 1.9980119284294235
    },
    {
     "numero": 35,
     "apparitions": 213,
-    "pourcentage": 2.1183490800596716
+    "pourcentage": 2.1172962226640157
    },
    {
     "numero": 36,
     "apparitions": 191,
-    "pourcentage": 1.8995524614619592
+    "pourcentage": 1.8986083499005963
    },
    {
     "numero": 37,
-    "apparitions": 220,
-    "pourcentage": 2.187966185977126
+    "apparitions": 221,
+    "pourcentage": 2.1968190854870775
    },
    {
     "numero": 38,
     "apparitions": 205,
-    "pourcentage": 2.038786673296867
+    "pourcentage": 2.0377733598409544
    },
    {
     "numero": 39,
-    "apparitions": 201,
-    "pourcentage": 1.999005469915465
+    "apparitions": 202,
+    "pourcentage": 2.0079522862823063
    },
    {
     "numero": 40,
     "apparitions": 180,
-    "pourcentage": 1.790154152163103
+    "pourcentage": 1.7892644135188867
    },
    {
     "numero": 41,
     "apparitions": 185,
-    "pourcentage": 1.8398806563898558
+    "pourcentage": 1.8389662027833003
    },
    {
     "numero": 42,
     "apparitions": 226,
-    "pourcentage": 2.2476379910492295
+    "pourcentage": 2.246520874751491
    },
    {
     "numero": 43,
     "apparitions": 182,
-    "pourcentage": 1.810044753853804
+    "pourcentage": 1.809145129224652
    },
    {
     "numero": 44,
     "apparitions": 231,
-    "pourcentage": 2.297364495275982
+    "pourcentage": 2.2962226640159047
    },
    {
     "numero": 45,
-    "apparitions": 211,
-    "pourcentage": 2.0984584783689706
+    "apparitions": 212,
+    "pourcentage": 2.107355864811133
    },
    {
     "numero": 46,
     "apparitions": 178,
-    "pourcentage": 1.7702635504724018
+    "pourcentage": 1.7693836978131212
    },
    {
     "numero": 47,
     "apparitions": 190,
-    "pourcentage": 1.8896071606166087
+    "pourcentage": 1.8886679920477136
    },
    {
     "numero": 48,
     "apparitions": 201,
-    "pourcentage": 1.999005469915465
+    "pourcentage": 1.9980119284294235
    },
    {
     "numero": 49,
     "apparitions": 203,
-    "pourcentage": 2.018896071606166
+    "pourcentage": 2.017892644135189
    },
    {
     "numero": 50,
     "apparitions": 215,
-    "pourcentage": 2.138239681750373
+    "pourcentage": 2.137176938369781
    }
   ],
   "etoiles": [
    {
     "numero": 1,
-    "apparitions": 161,
-    "pourcentage": 7.516339869281046
+    "apparitions": 162,
+    "pourcentage": 7.5559701492537314
    },
    {
     "numero": 2,
     "apparitions": 208,
-    "pourcentage": 9.710550887021475
+    "pourcentage": 9.701492537313433
    },
    {
     "numero": 3,
     "apparitions": 200,
-    "pourcentage": 9.337068160597573
+    "pourcentage": 9.328358208955224
    },
    {
     "numero": 4,
     "apparitions": 161,
-    "pourcentage": 7.516339869281046
+    "pourcentage": 7.509328358208955
    },
    {
     "numero": 5,
     "apparitions": 168,
-    "pourcentage": 7.8431372549019605
+    "pourcentage": 7.835820895522388
    },
    {
     "numero": 6,
     "apparitions": 193,
-    "pourcentage": 9.010270774976657
+    "pourcentage": 9.001865671641792
    },
    {
     "numero": 7,
     "apparitions": 168,
-    "pourcentage": 7.8431372549019605
+    "pourcentage": 7.835820895522388
    },
    {
     "numero": 8,
-    "apparitions": 180,
-    "pourcentage": 8.403361344537815
+    "apparitions": 181,
+    "pourcentage": 8.442164179104477
    },
    {
     "numero": 9,
     "apparitions": 178,
-    "pourcentage": 8.30999066293184
+    "pourcentage": 8.302238805970148
    },
    {
     "numero": 10,
     "apparitions": 170,
-    "pourcentage": 7.936507936507937
+    "pourcentage": 7.92910447761194
    },
    {
     "numero": 11,
     "apparitions": 170,
-    "pourcentage": 7.936507936507937
+    "pourcentage": 7.92910447761194
    },
    {
     "numero": 12,
     "apparitions": 185,
-    "pourcentage": 8.636788048552754
+    "pourcentage": 8.628731343283581
    }
   ]
  }
