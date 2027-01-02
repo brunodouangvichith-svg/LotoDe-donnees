@@ -1,5 +1,5 @@
 {
-"date": "2026-12-28",
+"date": "2027-01-02",
 "sites": {
 "74SW.PA": {
 "nom": "74Software",
@@ -2348,8 +2348,8 @@
 },
 "DHH.MI": {
 "nom": "Dominion Hosting Holding S.p.A.",
-"site": null,
-"source": null
+"site": "https://www.dominion-global.com/",
+"source": "recherche"
 },
 "DIA.MI": {
 "nom": "DiaSorin S.p.A.",
@@ -3883,8 +3883,8 @@
 },
 "KSGHD.AS": {
 "nom": "Kempen Capital Management - Kempen Sustainable Global High Dividend Fund N.V.",
-"site": null,
-"source": null
+"site": "https://www.vanlanschotkempen.com/",
+"source": "recherche"
 },
 "LACR.PA": {
 "nom": "LACROIX Group SA",
@@ -5226,6 +5226,66 @@
 "site": "https://www.erreduegas.it",
 "source": "yahoo"
 },
+"REACH.OL": {
+"nom": "Reach Subsea ASA",
+"site": "https://reachsubsea.no",
+"source": "yahoo"
+},
+"RECT.BR": {
+"nom": "Recticel SA/NV",
+"site": "https://www.recticel.com",
+"source": "yahoo"
+},
+"REFL.OL": {
+"nom": "ReFuels N.V.",
+"site": "https://refuels.com",
+"source": "yahoo"
+},
+"REINA.AS": {
+"nom": "Reinet Investments S.C.A.",
+"site": "https://www.reinet.com",
+"source": "yahoo"
+},
+"REN.AS": {
+"nom": "RELX PLC",
+"site": "https://www.relx.com",
+"source": "yahoo"
+},
+"RENE.LS": {
+"nom": "REN - Redes Energéticas Nacionais, SGPS, S.A.",
+"site": "https://www.ren.pt",
+"source": "yahoo"
+},
+"RES.MI": {
+"nom": "Recupero Etico Sostenibile S.p.A.",
+"site": "https://recuperoeticosostenibile.it",
+"source": "yahoo"
+},
+"RET.BR": {
+"nom": "Retail Estates N.V.",
+"site": "https://www.retailestates.com",
+"source": "yahoo"
+},
+"RETI.MI": {
+"nom": "Reti S.p.A.",
+"site": "https://reti.it",
+"source": "yahoo"
+},
+"REVO.MI": {
+"nom": "REVO Insurance S.p.A.",
+"site": "https://www.revoinsurance.com",
+"source": "yahoo"
+},
+"REY.MI": {
+"nom": "Reply S.p.A.",
+"site": "https://www.reply.com",
+"source": "yahoo"
+},
+"RF.PA": {
+"nom": "Eurazeo SE",
+"site": "https://www.eurazeo.com/en",
+"source": "yahoo"
+},
 "RFG.MI": {
 "nom": "Racing Force S.P.A.",
 "site": "https://racingforce.com",
@@ -5963,8 +6023,8 @@
 },
 "TPB.PA": {
 "nom": "BNP Paribas SA IDX/LKD SNR BDS PERP EUR152.45",
-"site": null,
-"source": null
+"site": "https://marketlinkedproducts.bnpparibas.com/",
+"source": "recherche"
 },
 "TPRO.MI": {
 "nom": "Technoprobe S.p.A.",
