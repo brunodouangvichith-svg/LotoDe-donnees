@@ -1,4 +1,4 @@
-# Veille juridique entreprise : 2027-01-01
+# Veille juridique entreprise : 2027-01-02
 
 *Tri automatique par mots-clés à partir de flux officiels : à vérifier sur le texte source, ce n'est pas un avis juridique.*
 
