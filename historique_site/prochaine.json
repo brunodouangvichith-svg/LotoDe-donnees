@@ -210,47 +210,47 @@
    ]
   },
   "2027-01-02": {
-   "releve": "02/01 à 03 h 33",
+   "releve": "02/01 à 14 h 25",
    "chevaux": [
     {
      "num": 15,
      "nom": "IMPERATUR AM",
-     "cote": 1.7
-    },
-    {
-     "num": 10,
-     "nom": "INDY DE MAI",
-     "cote": 6.4
+     "cote": 3.9
     },
     {
      "num": 18,
      "nom": "IN LOVE D'ECAJEUL",
-     "cote": 6.9
+     "cote": 5.1
     },
     {
-     "num": 7,
-     "nom": "HOPE YOU CAN",
-     "cote": 7.6
-    },
-    {
-     "num": 13,
-     "nom": "ADAMO DIPA",
-     "cote": 9.8
+     "num": 10,
+     "nom": "INDY DE MAI",
+     "cote": 5.6
     },
     {
      "num": 12,
      "nom": "IDEFIX DHELPA",
-     "cote": 34.0
+     "cote": 9.3
     },
     {
-     "num": 3,
-     "nom": "ISEA DU QUENNE",
-     "cote": 69.0
+     "num": 8,
+     "nom": "ITALICA",
+     "cote": 11.0
     },
     {
-     "num": 6,
-     "nom": "IDEAL MOSSA",
-     "cote": 69.0
+     "num": 13,
+     "nom": "ADAMO DIPA",
+     "cote": 18.0
+    },
+    {
+     "num": 7,
+     "nom": "HOPE YOU CAN",
+     "cote": 21.0
+    },
+    {
+     "num": 16,
+     "nom": "INSTINCTIF",
+     "cote": 21.0
     }
    ]
   }
